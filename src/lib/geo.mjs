@@ -1,0 +1,5 @@
+export const km=(a,b)=>{const r=Math.PI/180,x=Math.sin((b[0]-a[0])*r/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin((b[1]-a[1])*r/2)**2;return 12742*Math.asin(Math.sqrt(x))};
+export const say=d=>d<.95?`${Math.max(50,Math.round(d*20)*50)} מטר`:d<10?`${d.toFixed(1)} ק"מ`:`${Math.round(d)} ק"מ`;
+// Shortest comfortable order for a day: best start, then nearest next, then 2-opt.
+export function order(P){if(P.length<3)return P;const L=a=>a.slice(1).reduce((s,p,i)=>s+km(a[i].ll,p.ll),0);let best=null;for(let s=0;s<P.length;s++){const r=[...P],o=r.splice(s,1);while(r.length){let k=0;for(let i=1;i<r.length;i++)if(km(o.at(-1).ll,r[i].ll)<km(o.at(-1).ll,r[k].ll))k=i;o.push(r.splice(k,1)[0])}let c=true;while(c){c=false;for(let i=0;i<o.length-1;i++)for(let j=i+1;j<o.length;j++){const n=[...o.slice(0,i),...o.slice(i,j+1).reverse(),...o.slice(j+1)];if(L(n)<L(o)-1e-6){o.splice(0,o.length,...n);c=true}}}if(!best||L(o)<L(best))best=[...o]}return best}
+export const locate=()=>new Promise((y,n)=>navigator.geolocation?navigator.geolocation.getCurrentPosition(p=>y([p.coords.latitude,p.coords.longitude]),n,{timeout:12000,maximumAge:3e5}):n(Error('none')));

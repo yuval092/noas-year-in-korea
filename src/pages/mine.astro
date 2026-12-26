@@ -1,0 +1,4 @@
+---
+import Head from '../components/Head.astro';import Base from '../layouts/Base.astro';import Mine from '../islands/Mine.svelte';import rates from '../data/rates.json';import {routes} from '../lib/data.mjs';
+---
+<Base title="שלי" tab="mine" acc="indigo"><Head t="שלי" lead="" id="h-mine" k="lane" c="kr"/><div class="wrap sec narrow" style="max-width:820px"><Mine client:only="svelte" rates={rates.perShekel} routes={routes.map(t=>({key:t.key,title:t.title,url:t.url,r:t.regionHe,days:t.days.length}))}/><noscript><p class="note">העמוד הזה צריך JavaScript.</p></noscript></div></Base>

@@ -1,0 +1,4 @@
+---
+import Head from '../components/Head.astro';import Base from '../layouts/Base.astro';import Trip from '../islands/Trip.svelte';import {routes} from '../lib/data.mjs';
+---
+<Base art title="הטיול שלי" tab="trip" desc="בונים טיול מהמקומות באתר, עם סדר לפי מרחק." acc="indigo"><Head t="הטיול שלי" lead="" id="h-trip" k="cable" c="kr"/><div class="wrap sec" style="max-width:820px"><Trip client:only="svelte" routes={routes.map(t=>({k:t.key,t:t.title,d:t.days.map(d=>[d.main,...d.also])}))}/></div></Base>

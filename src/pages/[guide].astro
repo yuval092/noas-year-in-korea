@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';import Sources from '../components/Sources.astro';import Calc from '../islands/Calc.svelte';import {guides} from '../lib/data.mjs';import {guide,rich} from '../lib/text.mjs';import Screen from '../components/Screen.astro';import budget from '../data/budget.json';import rates from '../data/rates.json';
+export const getStaticPaths=()=>Object.values(guides).map(g=>({params:{guide:g.id},props:{g}}));
+const {g}=Astro.props;const {html,toc}=guide(g.body);const AC={visa:'indigo',budget:'green',work:'indigo',safety:'indigo','going-out':'persimmon','meeting-people':'green','dating-apps':'persimmon','israeli-life':'indigo','first-month':'green',eating:'persimmon','learning-korean':'indigo',health:'green','shopping-beauty':'persimmon',seasons:'green','kpop-drama':'indigo'};
+const K={visa:'train',budget:'market',work:'cafe',safety:'light','going-out':'night','meeting-people':'cafe','dating-apps':'bridge','israeli-life':'bowl','first-month':'train',eating:'bowl','learning-korean':'book',health:'tea','shopping-beauty':'market',seasons:'flower','kpop-drama':'pop'};
+const f=n=>n.toLocaleString('en-US');const one=budget.oneOff.reduce((s,x)=>s+(x.krw||0),0);
+---
+<Base title={g.title} acc={AC[g.id]||'green'} tab={['visa','budget'].includes(g.id)?g.id:''} desc={g.lead}>
+<header class="fd"><Screen id={"g-"+g.id} k={K[g.id]}/><div class="wrap" style="padding-block:22px 26px"><h1>{g.title}</h1><p class="lead" style="margin:10px 0 0;max-width:58ch" set:html={rich(g.lead)}/></div></header>
+<div class="wrap sec"><nav aria-label="בעמוד הזה" class="toc"><ul>{toc.map(t=><li><a href={`#${t.id}`} set:html={t.t}/></li>)}</ul></nav>
+{g.id==='budget'&&<><Calc client:load rate={budget.rate} nhis={budget.nhis} oneOff={one}/><h2>שלושה חודשים לדוגמה</h2><p>{budget.rateNote}</p><div class="mo">{budget.months.map(m=><section><h3>{m.title}</h3><p class="t"><bdi dir="ltr">₩{f(m.total)}</bdi> <small>(כ-<bdi dir="ltr">₪{f(Math.round(m.total/budget.rate/10)*10)}</bdi>)</small></p><table>{m.lines.map(l=><tr><th scope="row">{l.label}{l.note&&<small set:html={rich(l.note)}/>}</th><td><bdi dir="ltr">₩{f(l.krw)}</bdi></td></tr>)}</table>{m.note&&<p class="n" set:html={rich(m.note)}/>}</section>)}</div><h2>הוצאות חד-פעמיות</h2><div class="tbl" tabindex="0" role="region" aria-label="הוצאות חד-פעמיות"><table>{budget.oneOff.map(l=><tr><th scope="row">{l.label}</th><td>{l.krw?<bdi dir="ltr">₩{f(l.krw)}</bdi>:''}</td><td set:html={rich(l.note||'')}/></tr>)}</table></div></>}
+{g.id==='visa'&&<p><a class="btn" href="/visa/plan/">תוכנית טיול באנגלית, למילוי והדפסה</a></p>}
+<div class="prose" set:html={html}/>
+<div class="prose"><Sources items={[...g.sources,...(g.id==='budget'?budget.sources:[])]} checked={g.checked}/></div></div></Base>
+<style>
+.gh{height:clamp(170px,40vw,340px);overflow:hidden}.gh :global(svg){width:100%;height:100%}
+.toc ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;padding:0;margin:0 0 6px}.toc a{display:inline-block;padding-block:7px;font-weight:600}
+.mo{display:grid;gap:18px;margin-block:10px 22px}.mo section{border-top:8px solid var(--buttercup);background:var(--card);padding:14px 16px}.mo section:nth-child(1){border-color:var(--green)}.mo section:nth-child(3){border-color:var(--persimmon)}.t{font-weight:700;font-size:1.6rem;margin:4px 0 8px}.t small{font:600 1rem var(--txt)}.mo table{width:100%;border-collapse:collapse}.mo th,.mo td{text-align:start;border-top:1px solid var(--line);padding:8px 0;vertical-align:top;font-weight:600}.mo th small{display:block;font-weight:400;color:var(--soft);line-height:1.4}.mo td{white-space:nowrap;padding-inline-start:10px}.n{font-size:.97rem;color:var(--soft);margin:10px 0 0}
+@media(min-width:900px){.mo{grid-template-columns:repeat(3,1fr)}}
+</style>

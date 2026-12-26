@@ -1,0 +1,4 @@
+---
+import {TOUR} from '../lib/data.mjs';const {n}=Astro.props;
+---
+{n&&<span class={`tm t${n}`}><i aria-hidden="true">{[1,2,3,4,5].map(i=><b class:list={{o:i<=n}}></b>)}</i>{TOUR[n]}</span>}

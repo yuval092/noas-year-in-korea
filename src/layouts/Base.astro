@@ -1,0 +1,34 @@
+---
+import kar from '@fontsource/karantina/files/karantina-hebrew-700-normal.woff2?url';import plex from '@fontsource/ibm-plex-sans-hebrew/files/ibm-plex-sans-hebrew-hebrew-400-normal.woff2?url';import '../styles/main.css';
+import Icon from '../components/Icon.astro';import {sprite} from '../lib/art.mjs';import {logo,beam} from '../lib/motif.mjs';
+const {title,desc='מדריך לשנה בקוריאה: מה עושים קודם, לאן נוסעים בכל חודש, ואיך מסתדרים בדרך.',acc='green',tab='',plain=false,art=false}=Astro.props;
+const T=[['home','/','בית','house'],['todo','/todo/','משימות','list-checks'],['explore','/explore/','לגלות','compass'],['calendar','/calendar/','לוח שנה','calendar-days'],['mine','/mine/','שלי','bookmark']];
+const S=[['year','/year/','השנה שלי','sprout'],['lists','/lists/','רשימות','list'],['trip','/trip/','הטיול שלי','luggage'],['surprise','/surprise/','תפתיעי אותי','dices'],['routes','/routes/','מסלולים','route'],['festivals','/kr/festivals/','פסטיבלים','party-popper'],['map','/map/','מפה','map'],['passport','/passport/','דרכון חותמות','stamp'],['budget','/budget/','תקציב','wallet'],['visa','/visa/','ויזה','file-check']];
+const body=await Astro.slots.render('default');
+const full=title==='השנה של נועה בקוריאה'?title:`${title} | השנה של נועה בקוריאה`;
+---
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-acc={acc} data-theme="light" data-season="spring">
+<head>
+<meta charset="utf-8"><script is:inline src="/boot.js"></script><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{full}</title><meta name="description" content={desc}>
+<meta property="og:title" content={full}><meta property="og:description" content={desc}><meta property="og:type" content="website"><meta property="og:locale" content="he_IL">
+<meta name="theme-color" content="#F1F7F4"><link rel="preload" href={kar} as="font" type="font/woff2" crossorigin><link rel="preload" href={plex} as="font" type="font/woff2" crossorigin><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="נועה בקוריאה">
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<nav class="side" aria-label="תפריט ראשי">
+{[...T,...S].map(([k,h,l,i])=><a href={h} aria-current={tab===k?'page':undefined}><Icon n={i}/><span>{l}</span></a>)}
+</nav>
+<header class="top"><div><a class="brand" href="/"><Fragment set:html={logo()}/>השנה של נועה בקוריאה</a>
+<button class="ib" type="button" data-theme-btn aria-label="מצב לילה"><Icon n="moon"/></button><a class="ib" href="/search/" aria-label="חיפוש"><Icon n="search"/></a><a class="ib sos" href="/emergency/" aria-label="חירום"><Icon n="siren"/></a></div></header>
+<Fragment set:html={sprite(art?undefined:body)}/>
+<main id="main"><Fragment set:html={body}/></main>
+<footer class="foot"><div class="wrap"><nav aria-label="כל העמודים">{[...S.map(x=>[x[1],x[2]]),['/money/','המרת מטבע'],['/first-month/','החודש הראשון'],['/eating/','איך אוכלים כאן'],['/learning-korean/','ללמוד קוריאנית'],['/health/','בריאות'],['/shopping-beauty/','קניות וטיפוח'],['/seasons/','מזג האוויר בגוף'],['/kpop-drama/','קיי-פופ ודרמות'],['/work/','עבודה'],['/safety/','בטיחות'],['/going-out/','יציאות בלילה'],['/meeting-people/','להכיר אנשים'],['/dating-apps/','דייטים'],['/israeli-life/','חיים ישראליים'],['/places/','כל המקומות'],['/about/','על האתר']].map(([h,l])=><a href={h}>{l}</a>)}</nav></div></footer>
+<nav class="tabs" aria-label="תפריט תחתון">{T.map(([k,h,l,i])=><a href={h} aria-current={tab===k?'page':undefined}><Icon n={i}/>{l}</a>)}</nav>
+<div class="vh" role="status" aria-live="polite" id="live"></div>
+<script>
+import '../lib/app.js';
+</script>
+</body></html>

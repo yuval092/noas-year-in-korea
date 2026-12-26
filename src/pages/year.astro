@@ -1,0 +1,6 @@
+---
+import Head from '../components/Head.astro';import Base from '../layouts/Base.astro';import Year from '../islands/Year.svelte';import Y from '../data/year.json';import tasks from '../data/checklist.json';import {region,regions,country,routes,COUNTRIES} from '../lib/data.mjs';
+const R=id=>{const r=region(id);return r&&{he:r.he.split(':')[0],url:r.url,c:COUNTRIES[r.country].he}};const s=(region('seoul-historic')||regions[0]).scores;const kr=country('kr');
+const D=Y.map(x=>({...x,main:R(x.main),also:x.also.map(R).filter(Boolean),away:x.away?R(x.away):null,score:s[x.m-1],F:kr.festivals.filter(f=>f.months.includes(x.m)&&(x.m!==2||f.id==='yangpyeong-ice')).slice(0,4).map(({id,name,where})=>({id,name,where}))})).filter(x=>x.main);
+---
+<Base art title="השנה שלי" tab="year" desc="שנה בקוריאה, חודש אחרי חודש: לאן נוסעים, מה קורה ודבר קטן אחד לכל חודש." acc="persimmon"><Head t="השנה שלי" lead="לא תוכנית, יותר כיוון. לכל חודש אזור אחד לנסוע אליו ודבר קטן אחד לעשות, והיומן מתמלא תוך כדי." id="h-year" k="flower" c="kr"/><div class="wrap sec" style="max-width:900px"><Year client:load Y={D} tasks={tasks.map(({id,title,day})=>({id,title,day}))} routes={routes.map(t=>({key:t.key,title:t.title,url:t.url}))}/></div></Base>

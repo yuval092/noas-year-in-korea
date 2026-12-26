@@ -1,0 +1,4 @@
+---
+import Base from '../layouts/Base.astro';import Gift from '../islands/Gift.svelte';
+---
+<Base title="מכתב לנועה"><div class="wrap sec narrow"><h1>מכתב לנועה</h1><p class="lead">כותבים כמה מילים, ומקבלים קישור. כשהיא פותחת אותו, מחכה לה מעטפה בעמוד הבית.</p><p>המכתב נמצא בתוך הקישור עצמו, לא באתר ולא בשום שרת. מי שיש לו את הקישור יכול לקרוא אותו, אז שולחים בהודעה פרטית.</p><Gift client:load/><noscript><p class="note">העמוד הזה צריך JavaScript.</p></noscript></div></Base>

@@ -1,0 +1,4 @@
+---
+import {rich} from '../lib/text.mjs';const {t,c='kr'}=Astro.props;
+---
+<Fragment set:html={rich(t,c)}/>

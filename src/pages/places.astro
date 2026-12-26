@@ -1,0 +1,4 @@
+---
+import Head from '../components/Head.astro';import Base from '../layouts/Base.astro';import Places from '../islands/Places.svelte';import {CATS,COUNTRIES,places} from '../lib/data.mjs';
+---
+<Base art title="כל המקומות" tab="explore" acc="green"><Head t="כל המקומות" lead="" id="h-places" k="island" c="kr"/><div class="wrap sec"><Places client:load cats={Object.entries(CATS).filter(([k])=>places.some(p=>p.category===k))} countries={Object.entries(COUNTRIES).filter(([c])=>places.some(p=>p.country===c)).map(([k,v])=>[k,v.he])}/></div></Base>

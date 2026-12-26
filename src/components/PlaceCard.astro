@@ -1,0 +1,9 @@
+---
+import Art from './Art.astro';import Icon from './Icon.astro';import Rich from './Rich.astro';import Touristy from './Touristy.astro';import {CATS} from '../lib/data.mjs';import {shekels} from '../lib/text.mjs';
+const {p,h='h3',where=false,rank=false}=Astro.props;const H=h;const cost=p.priceAmount===0?'חינם':shekels(p.priceAmount,p.country);
+---
+<article class="pc" data-acc={p.accent} data-rk={p.rank} data-tour={p.touristy||3} data-fit={p.fit} data-ll={p.coords.join(',')} data-hid={p.hidden?1:0} data-rain={p.rain?1:0} data-cat={p.category}><div class="art"><Art id={p.id} k={p.k} c={p.country} photo={p.photo} alt={p.photo?p.name.he:''}/>{rank&&<span class="rk"><span class="vh">מקום </span>{p.rank}</span>}</div>
+<div class="in"><div class="tags"><span class="tag c">{CATS[p.category]}</span>{p.hidden&&<span class="tag h">פחות מוכר</span>}{p.rain&&<span class="tag">טוב לגשם</span>}</div>
+<H><a href={p.url}>{p.name.he}</a></H><span class="loc-n"><Rich t={p.name.local} c={p.country}/>{where&&<>, {p.regionHe}</>}</span>
+<p><Rich t={p.summary} c={p.country}/></p><Touristy n={p.touristy}/>
+<div class="ft"><span class="meta"><span data-km></span>{cost}</span><button class="sv" type="button" data-tg={`save:${p.id}`} data-on="נשמר" data-off="לשמור" aria-pressed="false" aria-label={`לשמור: ${p.name.he}`}><Icon n="bookmark"/><span data-l>לשמור</span></button></div></div></article>

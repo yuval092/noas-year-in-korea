@@ -1,0 +1,4 @@
+---
+import Head from '../components/Head.astro';import Base from '../layouts/Base.astro';import Money from '../islands/Money.svelte';import rates from '../data/rates.json';
+---
+<Base title="המרת מטבע" tab="budget" desc="וון, ין, דולר טאיוואני ושקל. עובד גם בלי רשת." acc="green"><Head t="כמה זה בשקלים" lead="" id="h-money" k="market" c="kr"/><div class="wrap sec"><Money client:load rates={rates}/><p style="margin-top:20px"><a href="/mine/#spending">לרשום הוצאה</a></p></div></Base>

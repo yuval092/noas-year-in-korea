@@ -1,0 +1,4 @@
+---
+import {art} from '../lib/art.mjs';const {id,k='peak',c='kr',photo,alt='',eager=false}=Astro.props;
+---
+{photo?<img src={photo.src} srcset={photo.srcset} sizes={photo.sizes||'(min-width:900px) 380px, 100vw'} alt={alt} loading={eager?'eager':'lazy'} decoding="async" width="800" height="450">:<Fragment set:html={art(id,k,c)}/>}

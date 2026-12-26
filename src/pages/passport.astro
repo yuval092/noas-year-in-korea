@@ -1,0 +1,4 @@
+---
+import Head from '../components/Head.astro';import Base from '../layouts/Base.astro';import Passport from '../islands/Passport.svelte';import {regions} from '../lib/data.mjs';
+---
+<Base title="דרכון חותמות" tab="passport" desc="חותמת לכל אזור שביקרת בו." acc="persimmon"><Head t="דרכון חותמות" lead="" id="h-passport" k="train" c="kr"/><div class="wrap sec"><Passport client:only="svelte" regions={regions.map(r=>({id:r.id,c:r.country,he:r.he,a:r.accent,loc:r.local,url:r.url}))}/></div></Base>

@@ -1,0 +1,4 @@
+---
+const {items,checked,title='מקורות'}=Astro.props;const u=new Map(items.map(s=>[s.url,s]));const L={ko:'קוריאנית',en:'אנגלית',he:'עברית',ja:'יפנית',zh:'סינית',fr:'צרפתית',nl:'הולנדית'};
+---
+<section class="src"><h2 style="font-size:1.15rem;margin-bottom:8px">{title}</h2><ul>{[...u.values()].map(s=><li><a href={s.url} target="_blank" rel="noopener"><bdi>{s.title}</bdi></a>{L[s.lang]&&<> ({L[s.lang]})</>}{s.official===true&&<> (רשמי)</>}</li>)}</ul>{checked&&<p style="margin-top:10px">נבדק לאחרונה: <bdi class="num" dir="ltr">{checked.split('-').reverse().join('.')}</bdi></p>}</section>
