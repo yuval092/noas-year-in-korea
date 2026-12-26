@@ -1,0 +1,1479 @@
+{
+ "id": "gansu",
+ "en": "Gansu and the Silk Road",
+ "he": "גאנסו ודרך המשי",
+ "local": "甘肃·丝绸之路",
+ "pin": [
+  38,
+  98.9
+ ],
+ "tagline": "Painted caves, desert dunes, striped hills and a Tibetan monastery",
+ "intro": "Gansu is a long, narrow province along the old Silk Road, the trade route to the west. Trains link Lanzhou, Zhangye, Jiayuguan and Dunhuang like beads on a string. In the south, buses climb to a Tibetan monastery town. Distances are big, so choose one of these two directions.",
+ "climate": [
+  [
+   -0.8,
+   54,
+   1.2
+  ],
+  [
+   6,
+   39,
+   0.5
+  ],
+  [
+   14.3,
+   33,
+   2.1
+  ],
+  [
+   22.4,
+   28,
+   3.2
+  ],
+  [
+   27.7,
+   30,
+   5.7
+  ],
+  [
+   31.9,
+   37,
+   8.7
+  ],
+  [
+   33.5,
+   42,
+   11.2
+  ],
+  [
+   32.3,
+   44,
+   5.9
+  ],
+  [
+   27.3,
+   45,
+   2.7
+  ],
+  [
+   19.4,
+   45,
+   0.9
+  ],
+  [
+   9.3,
+   49,
+   1.1
+  ],
+  [
+   0.6,
+   56,
+   1.4
+  ]
+ ],
+ "station": {
+  "name": "Dunhuang, 1991-2020",
+  "url": "https://en.wikipedia.org/wiki/Dunhuang"
+ },
+ "weather": "May, June, September and October are best. The land is dry, the sun is strong and nights are cold. The Tibetan south is high, so it is much colder.",
+ "getThere": [
+  {
+   "from": "Seoul",
+   "how": "Fly from Incheon to Lanzhou (LHW), usually about 7 or 8 hours, so check for a change. From the airport, take the airport train to Lanzhou West (兰州西站)."
+  },
+  {
+   "from": "Xi'an",
+   "how": "Fast train from Xi'an North (西安北站) to Lanzhou West (兰州西站), about 3 hours, from around ¥120 to ¥200 in second class."
+  },
+  {
+   "from": "Beijing or Shanghai",
+   "how": "Flying to Dunhuang or Lanzhou is the sensible way, because the train takes very long."
+  }
+ ],
+ "getAround": "Along the corridor, use trains from Lanzhou West to Zhangye West (张掖西站), about 3 hours, then Jiayuguan South (嘉峪关南站), about 1 hour. To Dunhuang, a few direct D trains leave Lanzhou West each day and take about 6 hours. You can also go to Liuyuan South (柳园南站) and take a bus. The Tibetan south is by bus only. Bring your passport for every ticket.",
+ "stay": [
+  {
+   "area": "Dunhuang, near the night market",
+   "why": "You can walk to food in the evening, and it is a short ride to the dunes. Prices jump in summer."
+  },
+  {
+   "area": "Zhangye old town",
+   "why": "Close to the Giant Buddha and local food, and a good base for the hills and caves."
+  },
+  {
+   "area": "Xiahe town, near the monastery",
+   "why": "You can walk the prayer path at dawn. Confirm that the guesthouse accepts foreigners."
+  }
+ ],
+ "food": [
+  {
+   "name": "Lanzhou beef noodles",
+   "local": "牛肉面",
+   "text": "Hand pulled noodles in clear beef soup, about ¥8 to ¥15. Locals eat it for breakfast, and many shops close early."
+  },
+  {
+   "name": "Donkey meat with yellow noodles",
+   "local": "驴肉黄面",
+   "text": "The famous dish of Dunhuang. Thin yellow noodles with sauce and slices of donkey meat."
+  },
+  {
+   "name": "Apricot drink",
+   "local": "杏皮水",
+   "text": "A cold, sweet and sour drink made from dried apricot skins. Perfect after the desert."
+  },
+  {
+   "name": "Grilled lamb skewers",
+   "local": "烤肉",
+   "text": "Jiayuguan is known for skewers with cumin and chilli, best at the evening stalls."
+  },
+  {
+   "name": "Zhangye beef and noodle soup",
+   "local": "牛肉小饭",
+   "text": "A bowl of soup with tiny pieces of dough and beef, a local breakfast."
+  },
+  {
+   "name": "Tibetan dumplings and butter tea",
+   "local": "藏包·酥油茶",
+   "text": "In Xiahe try steamed dumplings, salty butter tea and thick yak yoghurt with honey."
+  }
+ ],
+ "routes": [
+  {
+   "id": "gansu-dunhuang-two-days",
+   "title": "Two days in Dunhuang",
+   "summary": "Caves and the night market first, then the dunes at sunset. Book the caves before you book the trains.",
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "days": [
+    {
+     "title": "The painted caves",
+     "text": "Start at the visitor centre for the films, then visit the Mogao Caves with your guide. Rest in the afternoon and eat your way through the night market after sunset.",
+     "stops": [
+      "dunhuang-mogao-caves",
+      "dunhuang-night-market"
+     ]
+    },
+    {
+     "title": "West to the old passes, then the sand",
+     "text": "Join a morning tour to the old Silk Road pass at Yangguan. Return in the afternoon and go to the dunes when the light turns soft and the sand cools.",
+     "stops": [
+      "dunhuang-yangguan-passes",
+      "dunhuang-singing-dunes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gansu-zhangye-two-days",
+   "title": "Zhangye: striped hills and cliff caves",
+   "summary": "One day for the Buddha and the coloured hills, one for the cliff temple. A hired car helps a lot.",
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "days": [
+    {
+     "title": "Buddha, then sunset colours",
+     "text": "Spend the morning with the huge sleeping Buddha in town. After lunch, ride out to the rainbow hills and stay until the low sun makes the colours strong.",
+     "stops": [
+      "zhangye-giant-buddha",
+      "zhangye-rainbow-mountains"
+     ]
+    },
+    {
+     "title": "Climbing inside a cliff",
+     "text": "Drive south to Mati Temple and climb through the narrow cave passages. Walk a little on the grassland below before you head back.",
+     "stops": [
+      "zhangye-mati-temple"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gansu-jiayuguan-day",
+   "title": "The western end of the Great Wall",
+   "summary": "The fort and both nearby wall sites in one day with a taxi.",
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "days": [
+    {
+     "title": "Fort, wall and gorge",
+     "text": "Begin at the fort in the morning. Take a taxi to climb the steep wall on the dark hills, and end at the last beacon above the river gorge late in the day.",
+     "stops": [
+      "jiayuguan-fort",
+      "jiayuguan-overhanging-wall",
+      "jiayuguan-first-beacon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gansu-lanzhou-xiahe",
+   "title": "Lanzhou and Tibetan Xiahe",
+   "summary": "A museum day in the city, then up by bus to the monastery and grassland. Go slowly because of the height.",
+   "months": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "days": [
+    {
+     "title": "Silk Road in the museum",
+     "text": "See the Gansu Museum with your booking, then walk to the old iron bridge over the Yellow River in the evening and try the night snacks.",
+     "stops": [
+      "lanzhou-museum",
+      "lanzhou-yellow-river-bridge"
+     ]
+    },
+    {
+     "title": "Bus to the monastery",
+     "text": "Take the morning bus to Xiahe, about four hours. Rest, then walk part of the prayer wheel path with the pilgrims before dinner.",
+     "stops": [
+      "xiahe-labrang-monastery"
+     ]
+    },
+    {
+     "title": "Halls and grassland",
+     "text": "Visit the monastery halls in the morning. In the afternoon ride out to Sangke grassland, drink butter tea and come back before evening.",
+     "stops": [
+      "xiahe-labrang-monastery",
+      "xiahe-sangke-grassland"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Dunhuang - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dunhuang"
+  },
+  {
+   "title": "Xi'an to Lanzhou high speed train - TravelChinaGuide",
+   "url": "https://www.travelchinaguide.com/china-trains/high-speed/xian-lanzhou.htm"
+  },
+  {
+   "title": "Lanzhou to Dunhuang train - China Highlights",
+   "url": "https://www.chinahighlights.com/china-trains/lanzhou-dunhuang-train.htm"
+  },
+  {
+   "title": "Incheon to Lanzhou - Rome2Rio",
+   "url": "https://www.rome2rio.com/s/Incheon/Lanzhou"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Trip.com: Best things to do in Gansu",
+   "url": "https://www.trip.com/toplist/tripbest/gansu-best-things-to-do-10071000609111"
+  },
+  {
+   "title": "China Highlights: Top things to do in Gansu",
+   "url": "https://www.chinahighlights.com/gansu/top-things-to-do.htm"
+  }
+ ],
+ "c": "cn",
+ "area": "old-china",
+ "months": [
+  {
+   "adj": 0,
+   "text": "Freezing and very quiet, with cheaper cave tickets. Snow on the dunes is rare and lovely."
+  },
+  {
+   "adj": 0,
+   "text": "Still very cold. The big winter prayer festival at Labrang can be around this time."
+  },
+  {
+   "adj": -1,
+   "text": "Cool days and cold nights, but spring sandstorms can close the caves and dunes."
+  },
+  {
+   "adj": 0,
+   "text": "Good for the desert cities, warm by day and cold at night. Dusty wind is possible."
+  },
+  {
+   "adj": 0,
+   "text": "One of the best months. Avoid the holiday of 1-5 May, when caves and dunes are packed."
+  },
+  {
+   "adj": 0,
+   "text": "Hot in the desert but green and pleasant on the Tibetan grassland."
+  },
+  {
+   "adj": 0,
+   "text": "Very hot at midday in Dunhuang and busy. Best month for the high grassland."
+  },
+  {
+   "adj": 0,
+   "text": "Still hot and crowded in the desert, and lovely in the Tibetan south."
+  },
+  {
+   "adj": 0,
+   "text": "A wonderful month with clear light and mild days, everywhere in the province."
+  },
+  {
+   "adj": 0,
+   "text": "Clear and golden. The holiday of 1-7 October is the most crowded week."
+  },
+  {
+   "adj": 0,
+   "text": "Cold arrives and it is quiet. The corridor cities work, the high south gets hard."
+  },
+  {
+   "adj": 0,
+   "text": "Very cold, empty and cheap. Some places in the Tibetan south close."
+  }
+ ],
+ "places": [
+  {
+   "id": "dunhuang-mogao-caves",
+   "en": "Mogao Caves",
+   "he": "מערות מוגאו",
+   "local": "莫高窟",
+   "ll": [
+    40.0373,
+    94.8042
+   ],
+   "address": "甘肃省酒泉市敦煌市莫高窟",
+   "art": "museum",
+   "cats": [
+    "temple",
+    "museum",
+    "history"
+   ],
+   "rank": 1,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 238,
+   "short": "A cliff full of thousand year old Buddhist paintings",
+   "desc": "Monks and donors dug hundreds of caves into a desert cliff and covered the walls with paintings and statues. A guide opens a set of caves for you, and you first watch two films in a visitor centre. It is one of the great sights of China, and worth planning your whole trip around.",
+   "do": [
+    {
+     "t": "Films first",
+     "x": "The films at the digital centre explain the history and show caves you cannot enter."
+    },
+    {
+     "t": "Guided cave visit",
+     "x": "You see about eight caves. Ask about an English guide when you book, since it depends on availability."
+    },
+    {
+     "t": "Special caves",
+     "x": "Some famous caves open with a separate ticket, about ¥100 to ¥200 each, bought at the site if available."
+    }
+   ],
+   "eat": [],
+   "story": "In 1900 a Daoist priest who looked after the site found a sealed room. Inside were tens of thousands of old manuscripts, hidden for about 900 years. Foreign explorers soon bought and carried many of them away, and they are now in museums around the world.",
+   "best": "A weekday in May, September or October, with a morning slot",
+   "tip": "Book up to 30 days ahead on the official WeChat account (莫高窟参观预约网). Bring the same passport and arrive 30 minutes early. Summer and holidays sell out.",
+   "skip": "Do not buy from unofficial sellers, because tickets are tied to your name.",
+   "getThere": "About 25 km from town. Go to the Mogao Digital Exhibition Center (莫高窟数字展示中心) by taxi. The ticket includes the shuttle to the caves.",
+   "hours": "About 8:00-18:00 from April to mid November, 9:00-17:00 in winter",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥238 in the main season, about ¥140 from December to March",
+   "time": "3 to 4 hours",
+   "warn": "No photos or video inside the caves. Sandstorms or heavy rain can suspend visits.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Mogao Caves: tickets and booking rules - The China Journey",
+     "url": "https://www.thechinajourney.com/mogao-caves/",
+     "lang": "en"
+    },
+    {
+     "title": "Dunhuang Mogao Caves visitor guide - China Survival Kit",
+     "url": "https://chinasurvivalkit.com/blog/dunhuang-mogao-caves",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.thechinajourney.com/mogao-caves/",
+    "title": "Mogao Caves: tickets and booking rules - The China Journey"
+   }
+  },
+  {
+   "id": "dunhuang-singing-dunes",
+   "en": "Mingsha Sand Dunes and Crescent Lake",
+   "he": "דיונות מינגשה ואגם הסהר",
+   "local": "鸣沙山·月牙泉",
+   "ll": [
+    40.0874,
+    94.6693
+   ],
+   "address": "甘肃省酒泉市敦煌市鸣沙山月牙泉景区",
+   "art": "mountain",
+   "cats": [
+    "mountain",
+    "water"
+   ],
+   "rank": 2,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 110,
+   "short": "Huge sand dunes with a half moon lake between them",
+   "desc": "Right at the edge of town, high dunes of golden sand rise around a small curved lake with a pavilion beside it. You can climb the ridge, ride a camel or slide down on a board. Come in the late afternoon and stay for the sunset. It is the classic Dunhuang evening.",
+   "do": [
+    {
+     "t": "Climb the ridge",
+     "x": "Use the wooden ladder laid on the sand, then walk along the top away from the crowd."
+    },
+    {
+     "t": "Sunset over the lake",
+     "x": "Watch the colours change from above the lake. The buildings are lit after dark."
+    },
+    {
+     "t": "Camel ride",
+     "x": "A short ride in a line costs about ¥100. Follow the handler and do not feed the animals."
+    }
+   ],
+   "eat": [],
+   "story": "The name Mingsha means singing sand, because the dunes can hum when sand slides down. The little lake has survived among them for a very long time. In recent decades its water fell, and people now help to keep it filled.",
+   "best": "From late afternoon to dusk, in May, June, September or October",
+   "tip": "Book online with your passport, because the ticket window is closed. One ticket works for 3 days. Rent orange shoe covers against sand.",
+   "skip": "Skip the midday hours in summer, when the sand is burning.",
+   "getThere": "About 5 km from the centre. Take bus 3 or a taxi with Didi (the taxi app).",
+   "hours": "Winter entry 7:30-18:00, longer in the warm season",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥110 in the main season, ¥55 in winter and spring",
+   "time": "3 to 4 hours",
+   "warn": "Carry water and cover your face in wind. A sandstorm can stop everything.",
+   "why": "Warm but not burning, with clear sunsets.",
+   "sources": [
+    {
+     "title": "鸣沙山月牙泉冬季开放时间与门票 2026 - 新浪旅游",
+     "url": "https://travel.sina.cn/2026-12-11/detail-inkcsycz5141990.d.html",
+     "lang": "zh"
+    },
+    {
+     "title": "鸣沙山节假日公告 - 澎湃新闻",
+     "url": "https://m.thepaper.cn/newsDetail_forward_34103215",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://travel.sina.cn/2026-12-11/detail-inkcsycz5141990.d.html",
+    "title": "鸣沙山月牙泉冬季开放时间与门票 2026 - 新浪旅游"
+   }
+  },
+  {
+   "id": "zhangye-rainbow-mountains",
+   "en": "Zhangye Rainbow Danxia",
+   "he": "הרי הקשת של ג׳אנגייה",
+   "local": "张掖七彩丹霞",
+   "ll": [
+    38.9713,
+    100.0617
+   ],
+   "address": "甘肃省张掖市临泽县倪家营镇七彩丹霞景区",
+   "art": "mountain",
+   "cats": [
+    "mountain"
+   ],
+   "rank": 3,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": null,
+   "short": "Hills striped in red, yellow and white rock",
+   "desc": "These bare hills have bands of colour, made by layers of rock over millions of years. A sightseeing bus takes you between several viewing platforms. The colours are strongest in low sun, so the last two hours of the day are the best. It is a photo lover's place.",
+   "do": [
+    {
+     "t": "Ride between platforms",
+     "x": "Get off at each stop and walk the stairs. The higher steps usually have wider views."
+    },
+    {
+     "t": "Stay for the low sun",
+     "x": "Choose your favourite platform early and wait there as the light turns gold."
+    }
+   ],
+   "eat": [],
+   "story": "The colours come from minerals in old mud and sand that settled long ago and were later pushed up by the earth. Wind and water then cut the layers into ridges. The place became famous in China only quite recently, partly through photos and films.",
+   "best": "The last two hours before sunset, ideally after light rain",
+   "tip": "Do not step off the paths, because footprints damage the surface for many years. Bring water, a hat and a windbreaker.",
+   "skip": "Skip a grey, dull afternoon if you can move it, because colours look flat.",
+   "getThere": "From Zhangye West station (张掖西站), about an hour by tourist bus or taxi to the Danxia visitor centre.",
+   "hours": "Roughly 6:00 to 18:00 or later, changing with the season",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥75 to ¥110 with the sightseeing bus, depending on the season",
+   "time": "3 to 4 hours",
+   "warn": null,
+   "why": "Mild weather and clear low light make the stripes glow.",
+   "sources": [
+    {
+     "title": "Zhangye Colorful Danxia tickets - Klook",
+     "url": "https://www.klook.com/activity/243679-zhangye-colorful-danxia-scenic-spot/",
+     "lang": "en"
+    },
+    {
+     "title": "Zhangye Danxia traveller notes - Trip.com",
+     "url": "https://uk.trip.com/moments/linze-2791/",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.klook.com/activity/243679-zhangye-colorful-danxia-scenic-spot/",
+    "title": "Zhangye Colorful Danxia tickets - Klook"
+   }
+  },
+  {
+   "id": "jiayuguan-fort",
+   "en": "Jiayuguan Fort",
+   "he": "מבצר ג׳יאיוגואן",
+   "local": "嘉峪关关城",
+   "ll": [
+    39.8022,
+    98.2178
+   ],
+   "address": "甘肃省嘉峪关市关城南路与蜀雍路交叉口西南",
+   "art": "wall",
+   "cats": [
+    "palace",
+    "history"
+   ],
+   "rank": 4,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 110,
+   "short": "The great desert fort where the Ming wall ends",
+   "desc": "This fort guarded the narrow pass between snowy mountains and dark hills, at the western end of the Ming Great Wall. You walk on the walls, through double gates and past tall wooden towers. Much has been restored. Go to feel what it meant to leave China here.",
+   "do": [
+    {
+     "t": "Walk the walls",
+     "x": "Climb up and circle the inner fort. Find the trap yard between two gates where attackers got stuck."
+    },
+    {
+     "t": "Wall museum",
+     "x": "The Great Wall museum on site explains how the frontier worked. It helps to see it first."
+    }
+   ],
+   "eat": [],
+   "story": "The fort was started in 1372, early in the Ming dynasty. A story says one builder calculated the number of bricks so exactly that only one was left over. People still point to that spare brick on a gate tower.",
+   "best": "A clear morning, when the snowy mountains show behind the towers",
+   "tip": "The two other wall sites are some kilometres away, so agree a price for a taxi for half a day.",
+   "skip": "Skip the night show if you only want history.",
+   "getThere": "About 15 to 20 minutes by taxi from Jiayuguan South station (嘉峪关南站) or the city centre.",
+   "hours": "8:00-18:30 in the main season, shorter in winter",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥110 for the day in the main season, cheaper in winter",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "嘉峪关文物景区调整旺季开放时间及票价公告 - 澎湃新闻",
+     "url": "https://m.thepaper.cn/newsDetail_forward_30740969",
+     "lang": "zh"
+    },
+    {
+     "title": "嘉峪关关城门票 - 去哪儿",
+     "url": "https://touch.piao.qunar.com/touch/detail.htm?id=10766",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://m.thepaper.cn/newsDetail_forward_30740969",
+    "title": "嘉峪关文物景区调整旺季开放时间及票价公告 - 澎湃新闻"
+   }
+  },
+  {
+   "id": "xiahe-labrang-monastery",
+   "en": "Labrang Monastery",
+   "he": "מנזר לאבראנג",
+   "local": "拉卜楞寺",
+   "ll": [
+    35.194,
+    102.5064
+   ],
+   "address": "甘肃省甘南藏族自治州夏河县拉卜楞镇",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "village"
+   ],
+   "rank": 5,
+   "fame": 4,
+   "fit": 5,
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 40,
+   "short": "A living Tibetan monastery town with endless prayer wheels",
+   "desc": "Labrang is one of the most important monasteries of the Gelug school of Tibetan Buddhism. Golden roofs, red robed monks and pilgrims fill the west side of Xiahe town. A path of prayer wheels about 3.5 km long goes around it. You do not need a Tibet permit to visit.",
+   "do": [
+    {
+     "t": "Walk the kora at dawn",
+     "x": "The kora is the holy walk around the monastery. Go clockwise, turn the wheels and keep quiet. It is free."
+    },
+    {
+     "t": "Visit the halls",
+     "x": "With a ticket you see assembly halls, butter sculptures and painted walls, often with a monk as guide."
+    },
+    {
+     "t": "View from the hill",
+     "x": "Cross the river and climb a little to see all the golden roofs together."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Yak yoghurt",
+     "local": "牦牛酸奶",
+     "x": "Thick and sour, eaten with sugar or honey."
+    }
+   ],
+   "story": "The monastery was founded in 1709 by a great teacher known as Jamyang Zhepa. It grew into a university for monks with several colleges, and once had thousands of students. Monks still study philosophy, medicine and ritual here today.",
+   "best": "Early morning from May to October",
+   "tip": "Cover shoulders and knees, remove hats in halls and ask before photographing people. The town is at 2,920 m, so take the first day easy.",
+   "skip": "Skip visiting between about 11:00 and 14:00, when prayers are held.",
+   "getThere": "Bus from Lanzhou South bus station (兰州汽车南站) to Xiahe (夏河), about 4 hours and ¥70 to ¥120. Walk from town.",
+   "hours": "From about 7:00 until late afternoon, the kora at any time",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥40 from April to October, ¥30 in winter",
+   "time": "Half a day, better two nights",
+   "warn": "The height can cause headaches and nausea. Carry your passport and confirm your guesthouse accepts foreigners.",
+   "why": "The high plateau is warm enough and roads are easy.",
+   "sources": [
+    {
+     "title": "Labrang Monastery - Into Travel China",
+     "url": "https://intotravelchina.com/attractions/gansu-attraction/labrang-monastery.html",
+     "lang": "en"
+    },
+    {
+     "title": "Gannan attraction ticket prices - 17tr",
+     "url": "https://travel.17tr.com/attractions/17883.shtml",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://intotravelchina.com/attractions/gansu-attraction/labrang-monastery.html",
+    "title": "Labrang Monastery - Into Travel China"
+   }
+  },
+  {
+   "id": "dunhuang-night-market",
+   "en": "Shazhou Night Market",
+   "he": "שוק הלילה שאג׳ואו",
+   "local": "沙洲夜市",
+   "ll": [
+    40.1388,
+    94.6664
+   ],
+   "address": "甘肃省酒泉市敦煌市阳关东路沙州夜市",
+   "art": "night",
+   "cats": [
+    "food",
+    "night",
+    "shopping"
+   ],
+   "rank": 6,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "Desert town food stalls and crafts under evening lights",
+   "desc": "After a hot day, the whole town seems to come out to this market in the centre. Old style gates lead to rows of food stalls, craft shops and musicians. Sit down with skewers and apricot drink and watch people. It is the easy, friendly end to any day in Dunhuang.",
+   "do": [
+    {
+     "t": "Eat at a shared table",
+     "x": "Order from two or three stalls. Ask the price first, especially for meat sold by weight."
+    },
+    {
+     "t": "Look for crafts",
+     "x": "You find painted copies of cave art, small camels and dried apricots from the area."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Donkey meat yellow noodles",
+     "local": "驴肉黄面",
+     "x": "The local speciality, with thin noodles and meat on the side."
+    },
+    {
+     "name": "Apricot drink",
+     "local": "杏皮水",
+     "x": "Cold and sweet and sour, sold everywhere here."
+    }
+   ],
+   "story": "Shazhou is an old name of Dunhuang and means sand district. For centuries caravans stopped in this oasis to rest and trade before or after the desert. The market is modern, but its buildings copy the style of the Tang dynasty.",
+   "best": "After sunset on any warm evening",
+   "tip": "It stays light late in summer, so dinner here after the dunes is normal. Pay with Alipay or WeChat.",
+   "skip": "Skip buying jade or antiques here.",
+   "getThere": "In the town centre on Yangguan East Road (阳关东路), a short walk or taxi ride from most hotels.",
+   "hours": "About 11:00-24:00, best in the evening",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free entry, pay for food",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Dunhuang Night Market - China Bound",
+     "url": "https://www.chinabound.cn/s/202602/05/WS6984681b498e23165e06d4c9/dunhuang-night-market.html",
+     "lang": "en"
+    },
+    {
+     "title": "Shazhou Night Market - China Xian Tour",
+     "url": "https://www.chinaxiantour.com/dunhuang-attractions/shazhou-night-market",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.chinabound.cn/s/202602/05/WS6984681b498e23165e06d4c9/dunhuang-night-market.html",
+    "title": "Dunhuang Night Market - China Bound"
+   }
+  },
+  {
+   "id": "lanzhou-museum",
+   "en": "Gansu Provincial Museum",
+   "he": "מוזיאון מחוז גאנסו",
+   "local": "甘肃省博物馆",
+   "ll": [
+    36.0668,
+    103.772
+   ],
+   "address": "甘肃省兰州市七里河区西津西路3号",
+   "art": "museum",
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "rank": 7,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": true,
+   "short": "The flying bronze horse and Silk Road treasures",
+   "desc": "This museum in Lanzhou tells the story of the Silk Road through objects found in Gansu. The star is a small bronze horse galloping with one hoof on a flying bird. There are also painted pottery, old wooden writing strips and Buddhist art. It is a great first stop before the corridor.",
+   "do": [
+    {
+     "t": "Find the bronze horse",
+     "x": "Look at how all the weight rests on one small point. The image became a symbol of Chinese tourism."
+    },
+    {
+     "t": "Silk Road galleries",
+     "x": "Read the wooden strips and coins to see how letters, goods and soldiers moved west."
+    }
+   ],
+   "eat": [],
+   "story": "The bronze horse was found in 1969 in a Han dynasty tomb in Wuwei, a city in Gansu. It was part of a long parade of bronze horses and carriages. It is almost two thousand years old.",
+   "best": "A weekday morning",
+   "tip": "Book free entry up to 3 days ahead through the museum's WeChat account. Bring the same passport you booked with.",
+   "skip": null,
+   "getThere": "Metro line 1 towards Lanzhou West, or a taxi. It is on West Xijin Road (西津西路).",
+   "hours": "9:00-17:00, last entry 16:30",
+   "closed": "Mondays, except public holidays",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "Free with booking",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "甘肃省博物馆门票预约公告 - 澎湃新闻",
+     "url": "https://m.thepaper.cn/newsDetail_forward_30956523",
+     "lang": "zh"
+    },
+    {
+     "title": "甘肃省博物馆 - 携程",
+     "url": "https://gs.ctrip.com/html5/you/sight/231/9586.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://m.thepaper.cn/newsDetail_forward_30956523",
+    "title": "甘肃省博物馆门票预约公告 - 澎湃新闻"
+   }
+  },
+  {
+   "id": "lanzhou-yellow-river-bridge",
+   "en": "Zhongshan Bridge and Yellow River Walk",
+   "he": "גשר ג׳ונגשאן וטיילת הנהר הצהוב",
+   "local": "中山桥",
+   "ll": [
+    36.0648,
+    103.8146
+   ],
+   "address": "甘肃省兰州市城关区中山桥",
+   "art": "city",
+   "cats": [
+    "city",
+    "water",
+    "night"
+   ],
+   "rank": 8,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "An old iron bridge and a walk by the Yellow River",
+   "desc": "Lanzhou is a long city along the Yellow River, and this iron bridge is its symbol. Walk across it, stroll the river path and climb the hill with the white pagoda on the other side. Come in the evening, when local people are out and the lights are on.",
+   "do": [
+    {
+     "t": "Climb to the White Pagoda",
+     "x": "Baita Shan park starts just across the bridge. The steps give a wide view over river and city."
+    },
+    {
+     "t": "Night snacks",
+     "x": "Take a short ride to Zhengning Road night market for sweet egg and milk soup and skewers."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Egg and milk sweet rice soup",
+     "local": "牛奶鸡蛋醪糟",
+     "x": "A warm sweet bowl that people queue for at Zhengning Road."
+    }
+   ],
+   "story": "Before this bridge, people crossed the river here on a floating bridge of boats. The iron bridge was finished in 1909 with German engineers and materials, and it is often called the first bridge over the Yellow River. Today only people walk on it.",
+   "best": "At dusk in spring or autumn",
+   "tip": "The wind by the river is cold even in summer evenings. Keep your bag closed in the crowded market.",
+   "skip": "If the queue for the sweet soup is long, the same dish is sold in other places.",
+   "getThere": "A taxi or bus to Zhongshan Bridge (中山桥) on the south bank of the river.",
+   "hours": "The bridge is open all day, the market in the evening",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Zhongshan Bridge - AAA Trip Canvas",
+     "url": "https://www.aaa.com/tripcanvas/attraction/zhongshan-bridge-yellow-river-iron-bridge-VA100975",
+     "lang": "en"
+    },
+    {
+     "title": "Top night attractions in Lanzhou - Trip.com",
+     "url": "https://uk.trip.com/toplist/tripbest/lanzhou-best-nightspots-10070000231141",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.aaa.com/tripcanvas/attraction/zhongshan-bridge-yellow-river-iron-bridge-VA100975",
+    "title": "Zhongshan Bridge - AAA Trip Canvas"
+   }
+  },
+  {
+   "id": "zhangye-giant-buddha",
+   "en": "Zhangye Giant Buddha Temple",
+   "he": "מקדש הבודהה הענק בג׳אנגייה",
+   "local": "张掖大佛寺",
+   "ll": [
+    38.9301,
+    100.4547
+   ],
+   "address": "甘肃省张掖市甘州区民主西街大佛寺巷",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "history"
+   ],
+   "rank": 9,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 40,
+   "short": "A huge sleeping Buddha in an old wooden hall",
+   "desc": "In the middle of town a large wooden hall holds a reclining Buddha 34.5 m long, lying on his side. The hall is dark and quiet, and you feel very small. The grounds also have a white pagoda and old scriptures. It is an easy, calm hour before or after the hills.",
+   "do": [
+    {
+     "t": "Walk around the Buddha",
+     "x": "Go slowly along the whole length and look at the painted disciples and walls behind."
+    },
+    {
+     "t": "Scripture hall",
+     "x": "See old printed Buddhist texts and the carved boards used to print them."
+    }
+   ],
+   "eat": [],
+   "story": "The temple was built in 1098, in the Western Xia kingdom, which ruled this area before the Mongols. It was repaired many times under later dynasties. The traveller Marco Polo wrote about large lying statues in this city.",
+   "best": "A morning or a hot midday",
+   "tip": "Ask before you take photos inside the hall, and do not use flash.",
+   "skip": null,
+   "getThere": "In the old town of Zhangye, a short taxi ride from either railway station.",
+   "hours": "About 8:00-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥40, it may be less off season",
+   "time": "1 to 1.5 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Giant Buddha Temple - TravelChinaGuide",
+     "url": "https://travelchinaguide.com/attraction/gansu/zhangye/giant-buddha-temple.htm",
+     "lang": "en"
+    },
+    {
+     "title": "张掖大佛寺门票 - 去哪儿",
+     "url": "https://touch.piao.qunar.com/touch/detail.htm?id=7864",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://travelchinaguide.com/attraction/gansu/zhangye/giant-buddha-temple.htm",
+    "title": "Giant Buddha Temple - TravelChinaGuide"
+   }
+  },
+  {
+   "id": "jiayuguan-overhanging-wall",
+   "en": "Overhanging Great Wall",
+   "he": "החומה הגדולה התלויה",
+   "local": "悬壁长城",
+   "ll": [
+    39.8518,
+    98.1765
+   ],
+   "address": "甘肃省嘉峪关市峪泉镇悬壁长城",
+   "art": "wall",
+   "cats": [
+    "palace",
+    "mountain"
+   ],
+   "rank": 10,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 21,
+   "short": "A steep stretch of wall climbing a bare dark hill",
+   "desc": "North of the fort, a restored piece of the Great Wall goes sharply up a rocky ridge and seems to hang from it. The climb is short but steep. From the top you see the desert and, on clear days, snowy mountains. It suits you if you want to move and see far.",
+   "do": [
+    {
+     "t": "Climb to the top",
+     "x": "Walk up the steps at your own pace and hold the side of the wall on the steepest part."
+    },
+    {
+     "t": "Look over the pass",
+     "x": "See how narrow the gap is between the mountains. That is why the wall stands here."
+    }
+   ],
+   "eat": [],
+   "story": "The first wall here was built in 1539, in the Ming dynasty, to close the gap north of the fort. It was made of packed earth and stones. Much of what you climb today was rebuilt in the late 20th century.",
+   "best": "Late afternoon in spring or autumn",
+   "tip": "There is no shade and the wind is strong. Wear shoes with grip and take water.",
+   "skip": "If your knees hurt, look from below and save your energy for the fort.",
+   "getThere": "About 8 km north of the fort, with no handy bus. Take a taxi.",
+   "hours": "8:00-20:00 in the main season, last entry about 20:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥21",
+   "time": "1 hour",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "嘉峪关文物景区调整旺季开放时间及票价公告 - 澎湃新闻",
+     "url": "https://m.thepaper.cn/newsDetail_forward_30740969",
+     "lang": "zh"
+    },
+    {
+     "title": "Overhanging Great Wall - Lonely Planet",
+     "url": "https://www.lonelyplanet.com/china/gansu/jiayuguan/attractions/overhanging-great-wall/a/poi-sig/1239525/355965",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://m.thepaper.cn/newsDetail_forward_30740969",
+    "title": "嘉峪关文物景区调整旺季开放时间及票价公告 - 澎湃新闻"
+   }
+  },
+  {
+   "id": "dunhuang-yangguan-passes",
+   "en": "Yangguan and Yumen Passes",
+   "he": "מעברי יאנגגואן ויומן",
+   "local": "阳关·玉门关",
+   "ll": [
+    39.9273,
+    94.0591
+   ],
+   "address": "甘肃省酒泉市敦煌市阳关镇阳关景区",
+   "art": "mountain",
+   "cats": [
+    "history"
+   ],
+   "rank": 11,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": null,
+   "short": "Ancient desert gates where travellers left China behind",
+   "desc": "These two passes were the western doors of China on the Silk Road. Today you see broken earth towers, pieces of the Han dynasty wall and a lot of empty space. The long day tour often also visits the Yardang park, where wind has carved rocks into ship shapes.",
+   "do": [
+    {
+     "t": "Yangguan tower",
+     "x": "See the old beacon on the ridge and the small museum about the pass."
+    },
+    {
+     "t": "Yumen Pass",
+     "x": "A square earth fort stands alone in the desert. Its name means Jade Gate."
+    },
+    {
+     "t": "Yardang park at sunset",
+     "x": "A park bus drives among the wind carved rocks, about ¥70 plus the bus. Ask if your tour includes it."
+    }
+   ],
+   "eat": [],
+   "story": "A famous Tang poem asks a friend to drink one more cup of wine, because west of Yangguan there are no old friends. Chinese people still quote it when saying goodbye. Traders carrying jade from the west gave Yumen its name.",
+   "best": "A long clear day in May, June, September or October",
+   "tip": "There is no useful public transport. Join a shared tour or hire a driver, and take water and food.",
+   "skip": "If long empty drives bore you, stay in town and see the dunes twice.",
+   "getThere": "By tour or hired car from Dunhuang. Yangguan is closer, and Yumen Pass is about 90 km out.",
+   "hours": "About 8:00-18:00, check before you go",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥50 for Yangguan and ¥40 for Yumen Pass",
+   "time": "A full day",
+   "warn": "Strong sun and sand wind with no shade. Stay near your group.",
+   "why": null,
+   "sources": [
+    {
+     "title": "敦煌景区门票 2026 - 新浪旅游",
+     "url": "https://travel.sina.cn/2026-07-11/detail-inihmvnx4971226.d.html",
+     "lang": "zh"
+    },
+    {
+     "title": "Dunhuang Yardang and Yumen Pass day tour - Klook",
+     "url": "https://www.klook.com/activity/218543-dunhuang-yadan-yumen-pass-full-day-tour-with-tickets/",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://travel.sina.cn/2026-07-11/detail-inihmvnx4971226.d.html",
+    "title": "敦煌景区门票 2026 - 新浪旅游"
+   }
+  },
+  {
+   "id": "zhangye-mati-temple",
+   "en": "Mati Temple Cliff Caves",
+   "he": "מערות המקדש מאטי",
+   "local": "马蹄寺石窟",
+   "ll": [
+    38.4842,
+    100.4174
+   ],
+   "address": "甘肃省张掖市肃南裕固族自治县马蹄藏族乡马蹄寺石窟群",
+   "art": "mountain",
+   "cats": [
+    "temple",
+    "mountain"
+   ],
+   "rank": 12,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": null,
+   "short": "Narrow stairs inside a red cliff full of shrines",
+   "desc": "South of Zhangye, small Buddhist temples were cut into a red rock face, with grassland and snowy mountains around. In the Thirty-Three Heavens caves you climb up through tight tunnels and steep steps. It is fun and unusual. The area is home to the Yugur people and Tibetans.",
+   "do": [
+    {
+     "t": "Climb the Thirty-Three Heavens",
+     "x": "Book this part a day ahead. Go with a small bag, and expect to bend and pull yourself up."
+    },
+    {
+     "t": "Walk on the grassland",
+     "x": "Take a short walk below the cliffs, where you may see yaks and horses."
+    }
+   ],
+   "eat": [],
+   "story": "The name means Horse Hoof Temple. A legend says a heavenly horse came down here and left the print of its hoof in the rock. People began to carve caves in these cliffs about 1,500 years ago and went on for centuries.",
+   "best": "A dry day from May to October",
+   "tip": "Tickets are tied to your passport and entry has time slots. Gloves help on the climb.",
+   "skip": "If tight dark spaces scare you, look from outside and skip the climb.",
+   "getThere": "About 65 km from Zhangye. A hired car or day tour is easiest, as buses go only part of the way.",
+   "hours": "8:00-18:00, ticket sales stop 16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥75",
+   "time": "4 to 5 hours",
+   "warn": "The cave stairs are steep and narrow and may close with ice or snow.",
+   "why": null,
+   "sources": [
+    {
+     "title": "马蹄石窟群旅游区预约公告 - 凤凰网",
+     "url": "https://i.ifeng.com/c/8wsMCflzv06",
+     "lang": "zh"
+    },
+    {
+     "title": "Mati Temple Scenic Area guide - Trip.com",
+     "url": "https://ca.trip.com/travel-guide/attraction/sunan/mati-temple-78403?curr=USD",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://i.ifeng.com/c/8wsMCflzv06",
+    "title": "马蹄石窟群旅游区预约公告 - 凤凰网"
+   }
+  },
+  {
+   "id": "jiayuguan-first-beacon",
+   "en": "First Beacon Tower of the Great Wall",
+   "he": "מגדל האיתות הראשון של החומה",
+   "local": "长城第一墩",
+   "ll": [
+    39.7435,
+    98.2007
+   ],
+   "address": "甘肃省嘉峪关市文殊镇长城第一墩",
+   "art": "mountain",
+   "cats": [
+    "history",
+    "water"
+   ],
+   "rank": 13,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 21,
+   "short": "The last old watchtower above a deep river gorge",
+   "desc": "A worn mound of earth marks the western start of the Ming Great Wall. It stands at the edge of a sheer gorge cut by the Taolai River. There is little left of the tower itself, but the cliff is dramatic. Come for the empty feeling at the edge of an empire.",
+   "do": [
+    {
+     "t": "Look into the gorge",
+     "x": "Walk to the viewing platform over the river. It has a glass floor, so look down if you dare."
+    },
+    {
+     "t": "Follow the old wall",
+     "x": "See the low remains of earth wall running north towards the fort."
+    }
+   ],
+   "eat": [],
+   "story": "The tower was built in 1539. Soldiers on watch used smoke by day and fire by night to send warnings from tower to tower. That way news of an attack could travel much faster than a horse.",
+   "best": "Late afternoon, when the low light shapes the cliffs",
+   "tip": "Keep the same taxi for the return, because few cars wait here.",
+   "skip": "With little time, see the fort and leave this one out.",
+   "getThere": "About 10 km south of the fort by taxi.",
+   "hours": "8:00-20:00 in the main season",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥21",
+   "time": "45 to 60 minutes",
+   "warn": "Stay behind the fences. The gorge edge is crumbly and the wind is strong.",
+   "why": null,
+   "sources": [
+    {
+     "title": "嘉峪关文物景区调整旺季开放时间及票价公告 - 澎湃新闻",
+     "url": "https://m.thepaper.cn/newsDetail_forward_30740969",
+     "lang": "zh"
+    },
+    {
+     "title": "First Pier of the Great Wall - China Highlights",
+     "url": "https://www.chinahighlights.com/greatwall/section/the-first-strategic-post.htm",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://m.thepaper.cn/newsDetail_forward_30740969",
+    "title": "嘉峪关文物景区调整旺季开放时间及票价公告 - 澎湃新闻"
+   }
+  },
+  {
+   "id": "xiahe-sangke-grassland",
+   "en": "Sangke Grassland",
+   "he": "ערבת סאנגקה",
+   "local": "桑科草原",
+   "ll": [
+    35.1357,
+    102.4587
+   ],
+   "address": "甘肃省甘南藏族自治州夏河县桑科镇桑科草原",
+   "art": "mountain",
+   "cats": [
+    "garden",
+    "fun"
+   ],
+   "rank": 14,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": null,
+   "short": "Wide green plateau with yaks, horses and tents",
+   "desc": "A short ride from Xiahe the valley opens into high, flat grassland. In summer there are flowers, herds of yaks and tents that serve tea and food. You can walk or ride a horse. Parts near the road are set up for tourists, so go a bit further for quiet.",
+   "do": [
+    {
+     "t": "Ride a horse",
+     "x": "Agree the price and time before you start, usually about ¥50 to ¥150."
+    },
+    {
+     "t": "Tea in a tent",
+     "x": "Sit with a bowl of butter tea and yak yoghurt, and ask the price first."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Butter tea",
+     "local": "酥油茶",
+     "x": "Salty tea with yak butter, filling and warming."
+    }
+   ],
+   "story": "Herding families have grazed yaks and sheep on this plateau for many generations, moving with the seasons. In summer some communities hold a festival with horse racing, songs and tents. Ask in Xiahe for the dates, because they change.",
+   "best": "June to August, when the grass is green",
+   "tip": "The sun burns at this height, and a cold shower can arrive suddenly. Bring layers and sunscreen.",
+   "skip": "Outside summer the grass is brown, so you can give it a miss.",
+   "getThere": "About 10 km from Xiahe. Take a taxi for about ¥30 to ¥60, or cycle.",
+   "hours": "Daylight hours",
+   "closed": null,
+   "closedDays": [],
+   "price": "Some areas charge entry, riding costs extra",
+   "time": "2 to 4 hours",
+   "warn": "You are at about 3,000 m. Walk slowly, and be careful of herding dogs.",
+   "why": "The grass and flowers are at their best only in summer.",
+   "sources": [
+    {
+     "title": "Sangke Grassland - TravelChinaGuide",
+     "url": "https://www.travelchinaguide.com/attraction/gansu/xiahe/sangke-grassland.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Sangke Grasslands - Lonely Planet",
+     "url": "https://www.lonelyplanet.com/points-of-interest/sangke-grasslands/1529234",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.travelchinaguide.com/attraction/gansu/xiahe/sangke-grassland.htm",
+    "title": "Sangke Grassland - TravelChinaGuide"
+   }
+  },
+  {
+   "id": "dunhuang-yulin-caves",
+   "en": "Yulin Caves",
+   "he": "מערות יולין",
+   "local": "榆林窟",
+   "ll": [
+    40.0586,
+    95.9338
+   ],
+   "address": "甘肃省酒泉市瓜州县锁阳城镇榆林窟",
+   "art": "museum",
+   "cats": [
+    "temple",
+    "museum"
+   ],
+   "rank": 15,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 40,
+   "short": "Quiet painted caves in a hidden desert river valley",
+   "desc": "East of Dunhuang, caves line both sides of a small river gorge. Their paintings are famous among art lovers, especially those from the Western Xia and Mongol periods. Far fewer people come than to Mogao. Go if you loved Mogao and want more, or could not get a ticket.",
+   "do": [
+    {
+     "t": "Guided caves",
+     "x": "A guide with a torch shows several caves. Ask about the famous water and moon Guanyin painting."
+    },
+    {
+     "t": "See the gorge",
+     "x": "Look down at the green line of trees along the river, a surprise in the desert."
+    }
+   ],
+   "eat": [],
+   "story": "The caves were carved from around the Tang dynasty and painted again by later rulers. Guanyin is the Buddhist figure of compassion. One painting shows a traveller monk and a monkey, and some see it as an early picture of the Monkey King.",
+   "best": "A clear day in spring or autumn",
+   "tip": "Photos are not allowed inside. Check opening before you go, since the trip is long.",
+   "skip": "If you have only two days in Dunhuang, leave it for another time.",
+   "getThere": "About 170 km east, near Guazhou (瓜州). A hired car or tour takes a full day.",
+   "hours": "About 8:00-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥40, special caves ¥100 to ¥200 extra",
+   "time": "A full day with the drive",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "敦煌景区门票 2026 - 新浪旅游",
+     "url": "https://travel.sina.cn/2026-07-11/detail-inihmvnx4971226.d.html",
+     "lang": "zh"
+    },
+    {
+     "title": "瓜州榆林窟 - 携程",
+     "url": "https://gs.ctrip.com/html5/you/sight/8/4956.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://travel.sina.cn/2026-07-11/detail-inihmvnx4971226.d.html",
+    "title": "敦煌景区门票 2026 - 新浪旅游"
+   }
+  }
+ ]
+}

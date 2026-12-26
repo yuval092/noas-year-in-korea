@@ -1,6 +1,6 @@
 // The calendar: everything with a date, for the screen and for the phone's own calendar.
 import {data} from './data.mjs';import {tr} from '../i18n/index.mjs';
-export const NAMES={kr:'Korea',jp:'Japan',tw:'Taiwan',il:'Jewish and Israeli'};const LG={kr:'ko',jp:'ja',tw:'zh-Hant',il:'he'};
+export const NAMES={kr:'Korea',jp:'Japan',tw:'Taiwan',cn:'China',il:'Jewish and Israeli'};const LG={kr:'ko',jp:'ja',tw:'zh-Hant',cn:'zh-Hans',il:'he'};
 const made={};
 export const events=(lang='en')=>{if(made[lang])return made[lang];const {calendar,region}=data(lang);return made[lang]=calendar.map(e=>{const r=e.r&&region(e.r);return{...e,lg:LG[e.c],...(r?{rn:r.name,ru:r.url}:{})}})};
 const esc=s=>String(s||'').replace(/\\/g,'\\\\').replace(/([,;])/g,'\\$1').replace(/\n/g,'\\n');const next=s=>new Date(Date.parse(s)+864e5).toISOString().slice(0,10).replaceAll('-','');

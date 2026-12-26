@@ -1,0 +1,1851 @@
+{
+ "id": "fujian",
+ "en": "Xiamen and Fujian",
+ "he": "שיאמן ופוג׳יאן",
+ "local": "福建",
+ "pin": [
+  25.3,
+  118.3
+ ],
+ "tagline": "Sea cities, round earth houses and tea mountains",
+ "intro": "Fujian is a green province on the coast across from Taiwan. Come for the islands and food of Xiamen, the old temples of Quanzhou and the huge round houses called tulou. Add the rafts and tea of Wuyi Mountain. Fast trains link most of it, so pick a line and follow it.",
+ "climate": [
+  [
+   17.5,
+   73,
+   42
+  ],
+  [
+   17.9,
+   77,
+   70.2
+  ],
+  [
+   20.2,
+   78,
+   98.5
+  ],
+  [
+   24.3,
+   79,
+   120.1
+  ],
+  [
+   27.6,
+   82,
+   171
+  ],
+  [
+   30.1,
+   85,
+   203.2
+  ],
+  [
+   32.5,
+   80,
+   130.5
+  ],
+  [
+   32.2,
+   80,
+   215.6
+  ],
+  [
+   30.8,
+   75,
+   121.7
+  ],
+  [
+   27.7,
+   67,
+   49
+  ],
+  [
+   24.1,
+   70,
+   36.7
+  ],
+  [
+   19.5,
+   70,
+   42.7
+  ]
+ ],
+ "station": {
+  "name": "Xiamen, 1991-2020",
+  "url": "https://en.wikipedia.org/wiki/Xiamen"
+ },
+ "weather": "The south coast is mild all year. March, April and October to December are nicest. Summer is hot and humid, with typhoons. The mountains are cooler.",
+ "getThere": [
+  {
+   "from": "Seoul",
+   "how": "Fly from Incheon to Xiamen (XMN), about 3 hours. There are usually direct flights, but check for your date. The airport is close to the city."
+  },
+  {
+   "from": "Shenzhen",
+   "how": "Fast train from Shenzhen North (深圳北) to Xiamen, about 3.5 hours and about ¥150."
+  },
+  {
+   "from": "Shanghai",
+   "how": "Fast train from Shanghai Hongqiao (上海虹桥) to Xiamen North (厦门北), about 5 to 6 hours. Check the price on 12306."
+  }
+ ],
+ "getAround": "Fast trains link Wuyishan, Fuzhou, Quanzhou and Xiamen. Xiamen has a metro, Quanzhou does not, so use taxis there. The tulou are the one hard part, and a tour or a shared car is the easy way. Carry your passport for every ticket.",
+ "stay": [
+  {
+   "area": "Xiamen old town near Zhongshan Road",
+   "why": "You walk to food, the market and the ferries. Check that the hotel accepts foreigners."
+  },
+  {
+   "area": "Quanzhou old city near West Street",
+   "why": "Temples and breakfast are outside your door, early and late when it is calm."
+  },
+  {
+   "area": "Wuyishan resort area",
+   "why": "Close to the park entrance and the bus, with many guesthouses."
+  }
+ ],
+ "food": [
+  {
+   "name": "Shacha noodles",
+   "local": "沙茶面",
+   "text": "Xiamen's noodle soup with a thick peanut and seafood broth. You choose the toppings."
+  },
+  {
+   "name": "Oyster omelette",
+   "local": "海蛎煎",
+   "text": "Small oysters fried with egg and sweet potato starch, soft inside and crisp outside."
+  },
+  {
+   "name": "Thin noodle soup",
+   "local": "面线糊",
+   "text": "Quanzhou breakfast. Pick pork, egg or seafood to go in it."
+  },
+  {
+   "name": "Rice dumpling with pork",
+   "local": "烧肉粽",
+   "text": "Sticky rice with pork, mushrooms and egg, wrapped in a leaf and served with sauce."
+  },
+  {
+   "name": "Fuzhou fish balls",
+   "local": "鱼丸",
+   "text": "Springy fish balls with a meat centre in a light soup."
+  },
+  {
+   "name": "Wuyi rock tea",
+   "local": "武夷岩茶",
+   "text": "Roasted oolong grown between cliffs. Drink it in tiny cups, several times from the same leaves."
+  }
+ ],
+ "routes": [
+  {
+   "id": "fujian-xiamen-two-days",
+   "title": "Two days in Xiamen",
+   "summary": "The island of old villas, then the university, the harbour and the coast.",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Gulangyu and the market",
+     "text": "Take an early ferry to Gulangyu and spend most of the day in its lanes and gardens. Come back in the afternoon and eat at Bashi Market, then walk Zhongshan Road when the lights come on.",
+     "stops": [
+      "xiamen-gulangyu",
+      "xiamen-bashi"
+     ]
+    },
+    {
+     "title": "Temple, harbour, coast",
+     "text": "Start at Nanputuo and the campus with your booking and passport. Have coffee in Shapowei, which is close by. In the late afternoon rent a bike and ride the coast road toward Zengcuoan.",
+     "stops": [
+      "xiamen-nanputuo",
+      "xiamen-shapowei",
+      "xiamen-huandao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fujian-quanzhou-day",
+   "title": "Quanzhou: temples and flower crowns",
+   "summary": "A full day from Xiamen by train, or a night in the old city.",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Old port city",
+     "text": "Go to Kaiyuan Temple when it opens, then walk West Street and south past the mosque and temples. In the afternoon take a taxi to Xunpu for a flower crown, then eat by the harbour.",
+     "stops": [
+      "quanzhou-kaiyuan",
+      "quanzhou-west-street",
+      "quanzhou-xunpu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fujian-tulou-two-days",
+   "title": "Two days among the tulou",
+   "summary": "Both sides of the tulou country with one night in a village. You need a driver or a tour.",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Nanjing side",
+     "text": "Ride the train to Nanjing station and meet your driver. See Tianluokeng from the viewpoint, then continue to Yunshuiyao. Walk the stream path in the evening and sleep there.",
+     "stops": [
+      "tulou-tianluokeng",
+      "tulou-yunshuiyao"
+     ]
+    },
+    {
+     "title": "Yongding side",
+     "text": "Enjoy the village before the buses, then drive to Hongkeng and see Zhencheng building inside. Leave in the afternoon for Longyan station or drive back to Xiamen.",
+     "stops": [
+      "tulou-yunshuiyao",
+      "tulou-hongkeng"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fujian-wuyishan-two-days",
+   "title": "Two days on Wuyi Mountain",
+   "summary": "The peak, the raft and the tea valleys. Book the park entry and the raft ahead.",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Peak and tea trail",
+     "text": "Climb Tianyou early with a multi-day bus pass. Rest, then walk from the Da Hong Pao bushes to Water Curtain cave and end with a tea tasting.",
+     "stops": [
+      "wuyishan-tianyou",
+      "wuyishan-dahongpao"
+     ]
+    },
+    {
+     "title": "The raft",
+     "text": "Take a morning raft down the Nine Bends. It ends near the old street by the park, and the afternoon is free. If rain cancels the raft, swap the days.",
+     "stops": [
+      "wuyishan-nine-bends",
+      "wuyishan-tianyou"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fujian-coast-line",
+   "title": "Four days down the coast",
+   "summary": "Fuzhou, Quanzhou and Xiamen by fast train, moving south.",
+   "months": [
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Fuzhou",
+     "text": "Climb or ride up Gushan in the morning. Spend the late afternoon in the Three Lanes and Seven Alleys and stay for the lanterns and a bowl of fish balls.",
+     "stops": [
+      "fuzhou-gushan",
+      "fuzhou-sanfang-qixiang"
+     ]
+    },
+    {
+     "title": "To Quanzhou",
+     "text": "Take the morning train south, about 1 to 1.5 hours. See Kaiyuan Temple and the old city on foot, and sleep near West Street.",
+     "stops": [
+      "quanzhou-kaiyuan",
+      "quanzhou-west-street"
+     ]
+    },
+    {
+     "title": "To Xiamen",
+     "text": "The train takes about 30 to 40 minutes. Visit Nanputuo, then have coffee and watch the evening at Shapowei.",
+     "stops": [
+      "xiamen-nanputuo",
+      "xiamen-shapowei"
+     ]
+    },
+    {
+     "title": "Gulangyu",
+     "text": "Give the last day to the island with a ferry booked ahead. In the evening eat seafood at Bashi Market before you move on.",
+     "stops": [
+      "xiamen-gulangyu",
+      "xiamen-bashi"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikivoyage: Xiamen",
+   "url": "https://en.wikivoyage.org/wiki/Xiamen"
+  },
+  {
+   "title": "Wikivoyage: Quanzhou",
+   "url": "https://en.wikivoyage.org/wiki/Quanzhou"
+  },
+  {
+   "title": "Wikivoyage: Fujian Tulou",
+   "url": "https://en.wikivoyage.org/wiki/Fujian_Tulou"
+  },
+  {
+   "title": "Wikipedia: Xiamen",
+   "url": "https://en.wikipedia.org/wiki/Xiamen"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Trip.com: best things to do in Fujian",
+   "url": "https://www.trip.com/toplist/tripbest/fujian-best-things-to-do-10071000389111"
+  },
+  {
+   "title": "Wikivoyage: Xiamen",
+   "url": "https://en.wikivoyage.org/wiki/Xiamen"
+  },
+  {
+   "title": "Wikivoyage: Quanzhou",
+   "url": "https://en.wikivoyage.org/wiki/Quanzhou"
+  }
+ ],
+ "c": "cn",
+ "area": "southeast-china",
+ "months": [
+  {
+   "adj": 0,
+   "text": "Mild and dry. A calm time for cities and temples on the coast."
+  },
+  {
+   "adj": 0,
+   "text": "Mild. Spring Festival is crowded, and Quanzhou lanterns are wonderful."
+  },
+  {
+   "adj": 0,
+   "text": "Green and mild, sometimes rainy and misty. Fewer visitors."
+  },
+  {
+   "adj": 0,
+   "text": "One of the nicest months. Spring tea starts and Pingtan may glow."
+  },
+  {
+   "adj": 0,
+   "text": "Warm and humid. Tea season, but the 1-5 May holiday is packed."
+  },
+  {
+   "adj": 0,
+   "text": "Hot, sticky and rainy. Start early and rest at noon."
+  },
+  {
+   "adj": 0,
+   "text": "Very hot beach weather, with school holiday crowds and typhoon risk."
+  },
+  {
+   "adj": -1,
+   "text": "Hot and wet, and typhoons can stop ferries and trains for days."
+  },
+  {
+   "adj": 0,
+   "text": "Still hot, slowly drier. Mid-Autumn brings a dice game in Xiamen."
+  },
+  {
+   "adj": 0,
+   "text": "Clear and dry, excellent. Avoid the crowded 1-7 October holiday."
+  },
+  {
+   "adj": 0,
+   "text": "Dry and comfortable, among the best months for the whole province."
+  },
+  {
+   "adj": 0,
+   "text": "Cool, dry and quiet. Good for walking, too cold for swimming."
+  }
+ ],
+ "places": [
+  {
+   "id": "xiamen-gulangyu",
+   "en": "Gulangyu Island",
+   "he": "האי גולאנגיו",
+   "local": "鼓浪屿",
+   "ll": [
+    24.447,
+    118.065
+   ],
+   "address": "福建省厦门市思明区鼓浪屿",
+   "art": "sea",
+   "cats": [
+    "history",
+    "sea",
+    "museum"
+   ],
+   "rank": 1,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 35,
+   "short": "Car-free island with old villas, five minutes by ferry",
+   "desc": "Gulangyu is a small island off Xiamen with no cars or bikes. Foreign powers ran it from the 19th century, so it is full of old villas, consulates and churches, and it is now on the UNESCO list. Walk the lanes, climb Sunlight Rock and see a garden by the sea.",
+   "do": [
+    {
+     "t": "Sunlight Rock",
+     "x": "This is the high point of the island, with a view over the roofs and the city. A ticket costs about ¥60."
+    },
+    {
+     "t": "Shuzhuang Garden",
+     "x": "A garden with bridges over the sea and a piano museum inside. It costs about ¥30."
+    },
+    {
+     "t": "Get lost in the back lanes",
+     "x": "Leave the main shopping street and walk west. The quiet villa streets are the best part."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Shacha noodles",
+     "local": "沙茶面",
+     "x": "Noodles in a thick, slightly spicy peanut and seafood broth. It is the dish of Xiamen."
+    }
+   ],
+   "story": "People call Gulangyu the piano island. In the treaty port years, foreign families and church schools brought Western music here. Many local children learned to play, and the island still has a piano museum, an organ museum and a concert hall where most concerts are free.",
+   "best": "A weekday in spring or autumn, on an early ferry. The island is crowded by 10:00.",
+   "tip": "Tickets open 15 days ahead at 09:00. The booking app often rejects foreign passports, so buy at the Dongdu counter or ask your hotel.",
+   "skip": "The wax museums and novelty shows add little. Save the money.",
+   "getThere": "In the daytime visitors sail from Dongdu cruise terminal (东渡邮轮中心厦鼓码头) to Sanqiutian or Neicuo'ao pier. In the evening boats leave from Lundu (轮渡码头).",
+   "hours": "The island is always open. Sights are usually 07:30 to 20:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Ferry ¥35 return, sights extra",
+   "time": "A full day",
+   "warn": "Tickets sell out in busy seasons, and without one you cannot go. Touts near the piers are common.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikivoyage: Gulangyu",
+     "url": "https://en.wikivoyage.org/wiki/Xiamen/Gulangyu",
+     "lang": "en"
+    },
+    {
+     "title": "新浪旅游: 鼓浪屿船票",
+     "url": "https://travel.sina.cn/2026-06-18/detail-inicvfcr6521760.d.html",
+     "lang": "zh"
+    },
+    {
+     "title": "China Discovery: ferry to Gulangyu",
+     "url": "https://chinadiscovery.com/xiamen-tours/transportation/get-to-gulangyu-island.html",
+     "lang": "en"
+    },
+    {
+     "title": "Amoy Journeys: Gulangyu ferry tickets for foreigners",
+     "url": "https://amoyjourneys.com/gulangyu-ferry-tickets",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://en.wikivoyage.org/wiki/Xiamen/Gulangyu",
+    "title": "Wikivoyage: Gulangyu"
+   }
+  },
+  {
+   "id": "tulou-tianluokeng",
+   "en": "Tianluokeng Tulou cluster",
+   "he": "בתי הטולואו של טיאנלואוקנג",
+   "local": "田螺坑土楼群",
+   "ll": [
+    24.5872,
+    117.0553
+   ],
+   "address": "福建省漳州市南靖县书洋镇田螺坑村",
+   "art": "village",
+   "cats": [
+    "village",
+    "history"
+   ],
+   "rank": 2,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 100,
+   "short": "Four round and one square earth house on a hillside",
+   "desc": "A tulou is a huge clan house with thick earth walls. At Tianluokeng five of them stand together, and Chinese visitors call the sight four dishes and one soup. See them from the viewpoint above, then go down and step inside. The ticket also covers nearby Yuchang building.",
+   "do": [
+    {
+     "t": "Viewpoint above",
+     "x": "The short steep climb gives the famous view of all five roofs."
+    },
+    {
+     "t": "Leaning Yuchang building",
+     "x": "Its inner wooden posts lean clearly to the side and have stood like that for centuries."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Hakka stuffed tofu",
+     "local": "客家酿豆腐",
+     "x": "Tofu filled with minced meat and braised. The Hakka are the people who built many tulou."
+    }
+   ],
+   "story": "These houses were forts for families. Walls more than a metre thick, one strong gate and no low windows kept bandits out. Inside, a whole clan shared wells, storerooms and an ancestral hall. In 2008 UNESCO listed 46 tulou in Fujian, and people still live in many of them.",
+   "best": "A weekday in spring or autumn. Dusk is lovely if you sleep nearby.",
+   "tip": "Clusters are far apart. From Xiamen, a small group tour or a shared car is much easier than buses.",
+   "skip": null,
+   "getThere": "Take the train to Nanjing station (南靖站), about 1 to 1.5 hours from Xiamen, then a bus or car of 1 to 1.5 hours.",
+   "hours": "Usually daytime",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥100",
+   "time": "2 to 3 hours",
+   "warn": "These are homes. Do not go upstairs or into rooms without being invited.",
+   "why": null,
+   "sources": [
+    {
+     "title": "维基百科: 田螺坑土楼群",
+     "url": "https://zh.wikipedia.org/wiki/%E7%94%B0%E8%9E%BA%E5%9D%91%E5%9C%9F%E6%A5%BC%E7%BE%A4",
+     "lang": "zh"
+    },
+    {
+     "title": "Wikivoyage: Fujian Tulou",
+     "url": "https://en.wikivoyage.org/wiki/Fujian_Tulou",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://zh.wikipedia.org/wiki/%E7%94%B0%E8%9E%BA%E5%9D%91%E5%9C%9F%E6%A5%BC%E7%BE%A4",
+    "title": "维基百科: 田螺坑土楼群"
+   }
+  },
+  {
+   "id": "wuyishan-nine-bends",
+   "en": "Nine Bends River bamboo raft",
+   "he": "שיט רפסודת במבוק בנהר תשעת הפיתולים",
+   "local": "九曲溪竹筏漂流",
+   "ll": [
+    27.6374,
+    117.9212
+   ],
+   "address": "福建省南平市武夷山市星村镇九曲溪竹筏码头",
+   "art": "mountain",
+   "cats": [
+    "water",
+    "fun",
+    "mountain"
+   ],
+   "rank": 3,
+   "fame": 4,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 130,
+   "short": "Drift on a bamboo raft under red rock cliffs",
+   "desc": "This is the signature trip of Wuyi Mountain. A boatman poles a flat raft of bamboo down nine bends of a clear river. It takes about an hour and a half, between steep red sandstone peaks. You sit in a chair and look up. It is calm and suits anyone.",
+   "do": [
+    {
+     "t": "Morning raft",
+     "x": "Morning departures are the nicest, with softer light and sometimes mist."
+    },
+    {
+     "t": "Spot the boat coffins",
+     "x": "Look high on the cliffs for old wooden coffins left in cracks in the rock."
+    }
+   ],
+   "eat": [],
+   "story": "The coffins in the cliffs are about 3,800 years old and are shaped like boats. How people lifted them so high is still debated. Wuyi is on the UNESCO list both for nature and for culture, and the river passes both, the old graves and the forest.",
+   "best": "March to May and October to November, when the water level is good.",
+   "tip": "Book the raft days ahead with your passport, as soon as your dates are fixed. It is a separate ticket from the park entry.",
+   "skip": null,
+   "getThere": "The raft starts at Xingcun pier (星村码头). Take the park bus or a taxi from the resort area.",
+   "hours": "Daytime sailings, book a time",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥130",
+   "time": "2 hours with boarding",
+   "warn": "Heavy rain raises the river and rafts are cancelled. Keep a spare day.",
+   "why": null,
+   "sources": [
+    {
+     "title": "新浪: 2026 武夷山免票与竹筏",
+     "url": "https://k.sina.cn/article_7879849925_1d5acf7c506801fea8.html",
+     "lang": "zh"
+    },
+    {
+     "title": "Wikipedia: Wuyi Mountains",
+     "url": "https://en.wikipedia.org/wiki/Wuyi_Mountains",
+     "lang": "en"
+    },
+    {
+     "title": "TravelChinaGuide: Mount Wuyi",
+     "url": "https://www.travelchinaguide.com/attraction/fujian/wu-yi-shan.htm",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://k.sina.cn/article_7879849925_1d5acf7c506801fea8.html",
+    "title": "新浪: 2026 武夷山免票与竹筏"
+   }
+  },
+  {
+   "id": "xiamen-nanputuo",
+   "en": "Nanputuo Temple and Xiamen University",
+   "he": "מקדש נאנפוטואו ואוניברסיטת שיאמן",
+   "local": "南普陀寺·厦门大学",
+   "ll": [
+    24.4431,
+    118.0916
+   ],
+   "address": "福建省厦门市思明区思明南路515号",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "garden",
+    "mountain"
+   ],
+   "rank": 4,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "A busy temple, a hill behind it and a beautiful campus",
+   "desc": "Nanputuo is a working Buddhist temple at the foot of a green hill, next to Xiamen University, one of the prettiest campuses in China. Light incense or just watch, eat vegetarian food, climb behind the temple and then walk by the lake on campus.",
+   "do": [
+    {
+     "t": "Temple halls",
+     "x": "Walk through the main halls. Keep quiet and dress politely, because people come here to pray."
+    },
+    {
+     "t": "Climb Five Old Peaks",
+     "x": "The path behind the temple takes about an hour to 1.5 hours and gives a view of the sea."
+    },
+    {
+     "t": "University campus",
+     "x": "Visitor numbers are limited and you need a time slot booked ahead. Bring your passport."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Temple vegetarian meal",
+     "local": "素菜",
+     "x": "The temple restaurant serves well known meat-free dishes."
+    }
+   ],
+   "story": "Xiamen University was founded in 1921 by Tan Kah Kee, a man from a village near Xiamen who became rich in Southeast Asia. He spent much of his fortune on schools at home. The campus buildings mix Chinese curved roofs with Western walls, a style people now link with his name.",
+   "best": "A weekday morning. Holidays fill both the temple and the campus quota.",
+   "tip": "Book the temple and campus before you go, and check the current rules, because they change.",
+   "skip": null,
+   "getThere": "Take a bus or taxi to the Xiamen University stop (厦大). The temple gate is beside the university.",
+   "hours": "Temple usually about 8:00 to 18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, book ahead",
+   "time": "2 to 4 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "维基百科: 南普陀寺",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E6%99%AE%E9%99%80%E5%AF%BA",
+     "lang": "zh"
+    },
+    {
+     "title": "Nanputuo Temple opening hours",
+     "url": "https://intotravelchina.com/en/articles/1777255848861334056.html",
+     "lang": "en"
+    },
+    {
+     "title": "Wikipedia: Xiamen University",
+     "url": "https://en.wikipedia.org/wiki/Xiamen_University",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E6%99%AE%E9%99%80%E5%AF%BA",
+    "title": "维基百科: 南普陀寺"
+   }
+  },
+  {
+   "id": "tulou-hongkeng",
+   "en": "Hongkeng Tulou cluster in Yongding",
+   "he": "בתי הטולואו של חונגקנג ביונגדינג",
+   "local": "洪坑土楼群",
+   "ll": [
+    24.6637,
+    116.974
+   ],
+   "address": "福建省龙岩市永定区湖坑镇洪坑村",
+   "art": "village",
+   "cats": [
+    "village",
+    "history",
+    "museum"
+   ],
+   "rank": 5,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 90,
+   "short": "Zhencheng, the grand tulou with Western touches",
+   "desc": "Hongkeng is the classic village on the Yongding side, with dozens of buildings along a stream and a small museum about them. The star is Zhencheng building from 1912, round outside and carefully decorated inside, with some Western details. It is easy to walk the whole village.",
+   "do": [
+    {
+     "t": "Inside Zhencheng",
+     "x": "Look at the rings, the central hall with its columns and the side courtyards."
+    },
+    {
+     "t": "Add Chengqi building",
+     "x": "In the separate Gaobei cluster stands the largest one, from 1709, with four rings and about 400 rooms."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Taro dumplings",
+     "local": "芋子包",
+     "x": "A Hakka dumpling with a soft taro skin and a savoury filling."
+    }
+   ],
+   "story": "Zhencheng was built by a family that made money from tobacco knives and trade. They planned it on the eight trigrams, the old Chinese symbols, split into eight sections with firewalls between them. If one part caught fire, the doors could be closed and the rest stayed safe.",
+   "best": "Morning on a weekday in March to May or October and November.",
+   "tip": "Yongding and Nanjing sell separate tickets, and there is no pass for both.",
+   "skip": null,
+   "getThere": "Buses run from Longyan (龙岩) in about 2 hours, or from Xiamen in about 3 hours.",
+   "hours": "Usually daytime",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥90",
+   "time": "Half a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "维基百科: 洪坑土楼群",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%9D%91%E5%9C%9F%E6%A5%BC%E7%BE%A4",
+     "lang": "zh"
+    },
+    {
+     "title": "Wikivoyage: Fujian Tulou",
+     "url": "https://en.wikivoyage.org/wiki/Fujian_Tulou",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%9D%91%E5%9C%9F%E6%A5%BC%E7%BE%A4",
+    "title": "维基百科: 洪坑土楼群"
+   }
+  },
+  {
+   "id": "quanzhou-kaiyuan",
+   "en": "Kaiyuan Temple and its twin pagodas",
+   "he": "מקדש קאייואן ופגודות התאומים",
+   "local": "泉州开元寺",
+   "ll": [
+    24.9172,
+    118.581
+   ],
+   "address": "福建省泉州市鲤城区西街176号",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "history"
+   ],
+   "rank": 6,
+   "fame": 4,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "A great old temple with two stone pagodas",
+   "desc": "Kaiyuan is the main sight of Quanzhou, a large Buddhist temple founded in 686. Two tall stone towers from the Song dynasty stand on both sides of a wide courtyard with old trees. Some carved columns at the back are Hindu in style, from a temple that no longer exists.",
+   "do": [
+    {
+     "t": "Find the Hindu columns",
+     "x": "Go around to the back of the main hall and look at the stone carvings closely."
+    },
+    {
+     "t": "Twin pagodas",
+     "x": "The towers are about 48 metres high and are the symbol of the city. Walk around both."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Thin rice noodle soup",
+     "local": "面线糊",
+     "x": "A thick soup of very fine noodles, eaten at breakfast with toppings you pick. Small shops on West Street serve it."
+    }
+   ],
+   "story": "In the Song and Yuan periods Quanzhou was one of the great ports of the world. Traders from India, Persia and Arabia lived here and built their own holy places. That is why a Buddhist temple holds Hindu carvings, and why UNESCO listed 22 sites around the city in 2021.",
+   "best": "At opening time, before the tour groups.",
+   "tip": "The small memorial hall for the monk Hongyi inside has its own shorter hours and needs a booking by QR code.",
+   "skip": null,
+   "getThere": "It stands on West Street (西街) in the old city. Take a taxi from Quanzhou station (泉州站), about 20 minutes.",
+   "hours": "6:30-17:00, the temple shuts its gates at 17:40",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: Kaiyuan Temple (Quanzhou)",
+     "url": "https://en.wikipedia.org/wiki/Kaiyuan_Temple_(Quanzhou)",
+     "lang": "en"
+    },
+    {
+     "title": "搜狐: 泉州景区开放时间",
+     "url": "https://www.sohu.com/a/985959707_667779",
+     "lang": "zh"
+    },
+    {
+     "title": "Wikivoyage: Quanzhou",
+     "url": "https://en.wikivoyage.org/wiki/Quanzhou",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://en.wikipedia.org/wiki/Kaiyuan_Temple_(Quanzhou)",
+    "title": "Wikipedia: Kaiyuan Temple (Quanzhou)"
+   }
+  },
+  {
+   "id": "xiamen-huandao",
+   "en": "Huandao Road beaches and Zengcuoan",
+   "he": "חופי כביש האי וזנגצואואן",
+   "local": "环岛路·曾厝垵",
+   "ll": [
+    24.4292,
+    118.1205
+   ],
+   "address": "福建省厦门市思明区环岛南路曾厝垵",
+   "art": "sea",
+   "cats": [
+    "sea",
+    "fun",
+    "food"
+   ],
+   "rank": 7,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "Cycle the coast path past sandy beaches",
+   "desc": "A road with a separate bike path follows the south and east coast of Xiamen Island. Rent a shared bike near the university and ride past Baicheng beach, the old fishing village of Zengcuoan and on to Huangcuo. It is easy and open, and good for one relaxed afternoon.",
+   "do": [
+    {
+     "t": "Ride to Yefengzhai",
+     "x": "The nicest stretch runs from the university beach to Yefengzhai. Go early or late to avoid the sun."
+    },
+    {
+     "t": "Stop in Zengcuoan",
+     "x": "It is now a very commercial food village. Come for a snack and a short walk, not for old charm."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Oyster omelette",
+     "local": "海蛎煎",
+     "x": "Small oysters fried with egg and sweet potato starch, a common coast snack here."
+    }
+   ],
+   "story": "Zengcuoan was a real fishing village before the coast road brought visitors. Houses turned into guesthouses, snack counters and souvenir shops. It shows what happens to many pretty places in China in a few years, so enjoy it for what it is now.",
+   "best": "Late afternoon in March to May or October and November. Swimming works from April to November.",
+   "tip": "Shared bikes need Alipay or WeChat on your phone. Set it up before you arrive.",
+   "skip": null,
+   "getThere": "Start at the Xiamen University beach (白城沙滩). Buses and taxis run along the coast road.",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, bike rental extra",
+   "time": "Half a day",
+   "warn": "Summer brings jellyfish, strong sun and typhoons. Check the weather before you swim.",
+   "why": null,
+   "sources": [
+    {
+     "title": "China Daily: 4 cycling routes in Xiamen",
+     "url": "https://govt.chinadaily.com.cn/s/201807/27/WS5b78195f498e855160e8b4b5/4-recommended-xiamen-cycling-routes.html",
+     "lang": "en"
+    },
+    {
+     "title": "Wikivoyage: Xiamen",
+     "url": "https://en.wikivoyage.org/wiki/Xiamen",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://govt.chinadaily.com.cn/s/201807/27/WS5b78195f498e855160e8b4b5/4-recommended-xiamen-cycling-routes.html",
+    "title": "China Daily: 4 cycling routes in Xiamen"
+   }
+  },
+  {
+   "id": "wuyishan-tianyou",
+   "en": "Tianyou Peak",
+   "he": "פסגת טיאניו",
+   "local": "天游峰",
+   "ll": [
+    27.6556,
+    117.9484
+   ],
+   "address": "福建省南平市武夷山市武夷山风景名胜区天游峰",
+   "art": "mountain",
+   "cats": [
+    "mountain",
+    "water"
+   ],
+   "rank": 8,
+   "fame": 4,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "short": "Climb stone steps for the river bends from above",
+   "desc": "Tianyou is the best viewpoint in Wuyi. About 800 stone steps go up a bare rock face, and from the top you see the river curving far below between the peaks. The climb takes 1 to 1.5 hours. It is steep but not technical, so go slowly.",
+   "do": [
+    {
+     "t": "Climb to the top",
+     "x": "Start early, before the steps fill up and the sun gets strong."
+    },
+    {
+     "t": "Loop through Yunwo",
+     "x": "Come down by the quieter side past Peach Source cave. The full loop takes 3 to 4 hours."
+    }
+   ],
+   "eat": [],
+   "story": "The philosopher Zhu Xi taught in these hills in the 12th century. His version of Confucian thought later became the base of state exams in China. It shaped Korea deeply too. The 1,000 won note shows Yi Hwang, a great Korean scholar of his ideas.",
+   "best": "Before 08:00 on a clear day in spring or autumn.",
+   "tip": "Park entry was free until the end of 2026, with a booking. Check the price for 2027. The bus costs ¥70 for one day.",
+   "skip": "Skip it if you fear heights or have bad knees.",
+   "getThere": "Ride the park sightseeing bus (观光车) to the Tianyou Peak stop.",
+   "hours": "May to October 6:30-18:00, November to April 7:00-17:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Park bus from ¥70. Entry for 2027: check",
+   "time": "2 to 4 hours",
+   "warn": "Wet steps are slippery, and queues on the narrow stairs are long on holidays.",
+   "why": null,
+   "sources": [
+    {
+     "title": "TravelChinaGuide: Mount Wuyi",
+     "url": "https://www.travelchinaguide.com/attraction/fujian/wu-yi-shan.htm",
+     "lang": "en"
+    },
+    {
+     "title": "新浪: 2026 武夷山免票政策",
+     "url": "https://k.sina.cn/article_7879849925_1d5acf7c506801fea8.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.travelchinaguide.com/attraction/fujian/wu-yi-shan.htm",
+    "title": "TravelChinaGuide: Mount Wuyi"
+   }
+  },
+  {
+   "id": "fuzhou-sanfang-qixiang",
+   "en": "Three Lanes and Seven Alleys",
+   "he": "שלוש הסמטאות ושבעת המבואות",
+   "local": "三坊七巷",
+   "ll": [
+    26.0851,
+    119.292
+   ],
+   "address": "福建省福州市鼓楼区南后街139号",
+   "art": "village",
+   "cats": [
+    "village",
+    "history",
+    "food"
+   ],
+   "rank": 9,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "Old family courtyards in the middle of Fuzhou",
+   "desc": "This is a large grid of lanes with houses from the Ming and Qing dynasties. Officials, writers and reformers lived here. One main street, Nanhou Street, is for shops and snacks, and the side lanes are quiet with white walls. Walking is free, and some houses sell tickets.",
+   "do": [
+    {
+     "t": "Side lanes",
+     "x": "Try Wenru and Guanglu lanes, which feel more lived in than the shopping street."
+    },
+    {
+     "t": "Visit one house",
+     "x": "The house of the thinker Yan Fu costs about ¥15, and a small stage over water about ¥20."
+    },
+    {
+     "t": "Lin Zexu museum",
+     "x": "A free museum just south of the lanes, closed on Mondays."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Fish balls",
+     "local": "鱼丸",
+     "x": "Bouncy balls of fish paste with a little minced pork inside, in clear soup."
+    },
+    {
+     "name": "Meat wontons",
+     "local": "肉燕",
+     "x": "The wrapper is made of pork pounded very thin with starch."
+    }
+   ],
+   "story": "Lin Zexu, born in Fuzhou, was the official sent to stop the opium trade. In 1839 he destroyed large amounts of British opium in Guangdong, and the First Opium War followed. China remembers him as a hero, and his city keeps a museum for him beside these lanes.",
+   "best": "Early morning, or after 19:00 when the lanterns are on.",
+   "tip": "Houses have separate tickets, and there is a combined one for three of them for about ¥55.",
+   "skip": null,
+   "getThere": "Take metro line 1 to Nanmendou (南门兜), exit A1, and walk north.",
+   "hours": "Lanes open all day, houses by day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, houses about ¥15 to 55",
+   "time": "2 to 4 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "去哪儿: 三坊七巷",
+     "url": "https://touch.piao.qunar.com/touch/detail.htm?id=14221",
+     "lang": "zh"
+    },
+    {
+     "title": "Wikivoyage: Fuzhou",
+     "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://touch.piao.qunar.com/touch/detail.htm?id=14221",
+    "title": "去哪儿: 三坊七巷"
+   }
+  },
+  {
+   "id": "quanzhou-west-street",
+   "en": "West Street and the old city of Quanzhou",
+   "he": "הרחוב המערבי והעיר העתיקה של צ׳ואנג׳ואו",
+   "local": "泉州西街·古城",
+   "ll": [
+    24.9167,
+    118.586
+   ],
+   "address": "福建省泉州市鲤城区西街",
+   "art": "village",
+   "cats": [
+    "village",
+    "food",
+    "temple"
+   ],
+   "rank": 10,
+   "fame": 3,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "A lived-in old street, snacks and temples of many faiths",
+   "desc": "The old city is still a real neighbourhood, not a museum. Walk West Street with its arcades and sweet shops, then go south to the Qingjing Mosque, the Guan Yu temple and the Mazu temple. In one walk of about 4 to 6 kilometres you pass several religions.",
+   "do": [
+    {
+     "t": "Qingjing Mosque",
+     "x": "A stone mosque from 1009, one of the oldest in China. The ticket is about ¥3."
+    },
+    {
+     "t": "Guan Yu temple",
+     "x": "A small, smoky and very busy temple where locals pray. Stand aside and watch."
+    },
+    {
+     "t": "Puppets and Nanyin",
+     "x": "Look for a string puppet show or Nanyin, an old local style of music. Check the times that day."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Spring roll wrap",
+     "local": "润饼菜",
+     "x": "A thin soft wrap filled with vegetables, meat and peanut powder."
+    },
+    {
+     "name": "Sweet jelly drink",
+     "local": "石花膏",
+     "x": "A cold seaweed jelly with syrup, very good on a hot day."
+    }
+   ],
+   "story": "Marco Polo knew this port as Zayton. The mosque gate looks like buildings from the Middle East. The Mazu temple became a parent temple for sea worshippers in Taiwan and Southeast Asia. Nearby stands a Confucian temple. Sailors brought their gods with them and the city made room.",
+   "best": "Before 09:00 or after 18:00. Lantern Festival time in February is special.",
+   "tip": "The mosque is closed on Fridays according to Wikivoyage, so check before you walk there.",
+   "skip": "Skip long lines at internet-famous snack stalls. The plain neighbourhood shops are often better.",
+   "getThere": "Start at the Kaiyuan Temple gate on West Street (西街) and walk toward the clock tower (钟楼).",
+   "hours": "Streets open all day, temples usually by day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, small fees at a few sites",
+   "time": "Half a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikivoyage: Quanzhou",
+     "url": "https://en.wikivoyage.org/wiki/Quanzhou",
+     "lang": "en"
+    },
+    {
+     "title": "澎湃: 泉州免费景点",
+     "url": "https://m.thepaper.cn/newsDetail_forward_33008621",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikivoyage.org/wiki/Quanzhou",
+    "title": "Wikivoyage: Quanzhou"
+   }
+  },
+  {
+   "id": "tulou-yunshuiyao",
+   "en": "Yunshuiyao village and its tulou",
+   "he": "הכפר יונשוייאו ובתי הטולואו",
+   "local": "云水谣古镇",
+   "ll": [
+    24.6681,
+    117.0897
+   ],
+   "address": "福建省漳州市南靖县书洋镇官洋村",
+   "art": "village",
+   "cats": [
+    "village",
+    "water",
+    "history"
+   ],
+   "rank": 11,
+   "fame": 3,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 90,
+   "short": "Old trees, a stream path and two special tulou",
+   "desc": "This village lies along a clear stream under giant banyan trees, with an old stone path, water wheels and tea houses. Two tulou stand a short way off, a tall square one and a neat round one. It is the most comfortable place to sleep in the tulou area.",
+   "do": [
+    {
+     "t": "Banyan stream walk",
+     "x": "Follow the stone path beside the water and stop for tea under the trees."
+    },
+    {
+     "t": "Hegui and Huaiyuan",
+     "x": "Hegui is square and built on soft mud. Huaiyuan is round with a lovely inner ring."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Hakka ground tea",
+     "local": "擂茶",
+     "x": "Tea leaves, nuts and seeds ground into a bowl and mixed with hot water."
+    }
+   ],
+   "story": "The village was called Changjiao for centuries. A film called Yunshuiyao, about lovers separated between the mainland and Taiwan, was shot around here in the 2000s. The film was popular, and the village took its name as the new name for visitors.",
+   "best": "Early morning after a night in the village, before buses arrive.",
+   "tip": "Guesthouses usually cost ¥150 to 400. Ask if the bathroom is shared.",
+   "skip": null,
+   "getThere": "Come with a driver or on a tour from Nanjing station (南靖站). Yunshuiyao is not walking distance from Tianluokeng.",
+   "hours": "Usually daytime for ticketed buildings",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥90",
+   "time": "Half a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikivoyage: Fujian Tulou",
+     "url": "https://en.wikivoyage.org/wiki/Fujian_Tulou",
+     "lang": "en"
+    },
+    {
+     "title": "Trip.com: best things to do in Fujian",
+     "url": "https://www.trip.com/toplist/tripbest/fujian-best-things-to-do-10071000389111",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://en.wikivoyage.org/wiki/Fujian_Tulou",
+    "title": "Wikivoyage: Fujian Tulou"
+   }
+  },
+  {
+   "id": "xiamen-bashi",
+   "en": "Bashi Market and Zhongshan Road",
+   "he": "שוק באשה ורחוב ג׳ונגשאן",
+   "local": "第八市场·中山路",
+   "ll": [
+    24.461,
+    118.0697
+   ],
+   "address": "福建省厦门市思明区开禾路第八市场",
+   "art": "food",
+   "cats": [
+    "food",
+    "shopping",
+    "city"
+   ],
+   "rank": 12,
+   "fame": 3,
+   "fit": 5,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "The wet market where locals eat, plus old arcades",
+   "desc": "Bashi, the Eighth Market, is a crowded fresh market with seafood, snacks and small kitchens. A short walk away, Zhongshan Road is a shopping street of old buildings with covered pavements. Come hungry and use it as your best food half day in Xiamen.",
+   "do": [
+    {
+     "t": "Buy seafood and cook it",
+     "x": "Choose at a stall and a nearby kitchen cooks it for a fee. Ask the price before they weigh it."
+    },
+    {
+     "t": "Walk the arcades",
+     "x": "Zhongshan Road is pretty in the evening, but the shops are touristy and often expensive."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Peanut soup",
+     "local": "花生汤",
+     "x": "A sweet, soft soup that locals eat for breakfast or as dessert."
+    },
+    {
+     "name": "Sea worm jelly",
+     "local": "土笋冻",
+     "x": "A clear cold jelly with small sea worms. Try it only if strange textures do not scare you."
+    }
+   ],
+   "story": "Much of the food here is Minnan, from southern Fujian. Many people from this coast moved to Southeast Asia and Taiwan and took their dishes with them. If you have eaten oyster omelettes in Taiwan or noodle soups in Singapore, you will find their relatives here.",
+   "best": "Morning for the market, evening for Zhongshan Road.",
+   "tip": "A seafood meal usually costs ¥80 to 200 per person.",
+   "skip": null,
+   "getThere": "Take the metro or a taxi to the Zhongshan Road area (中山路), then walk north to the market.",
+   "hours": "Market from early morning, shops until late",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free to enter",
+   "time": "3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Trip.com guide: Bashi Market",
+     "url": "https://id.trip.com/guide/attraction/bashi-market-xiamen.html",
+     "lang": "en"
+    },
+    {
+     "title": "Xiamen government: attractions",
+     "url": "https://www.xm.gov.cn/english/services/citytour/attractions/201801/t20180122_1842510.html",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://id.trip.com/guide/attraction/bashi-market-xiamen.html",
+    "title": "Trip.com guide: Bashi Market"
+   }
+  },
+  {
+   "id": "xiamen-shapowei",
+   "en": "Shapowei old harbour",
+   "he": "הנמל הישן שאפוואיי",
+   "local": "沙坡尾",
+   "ll": [
+    24.4399,
+    118.0829
+   ],
+   "address": "福建省厦门市思明区沙坡尾",
+   "art": "cafe",
+   "cats": [
+    "cafe",
+    "city",
+    "shopping"
+   ],
+   "rank": 13,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "Small fishing harbour turned into cafes and studios",
+   "desc": "Shapowei is an old fishing basin near the university. Old sheds now hold coffee shops, craft stores and an art zone. It is calmer and more local than Zengcuoan. Come for coffee, a slow walk around the water and the lights in the evening.",
+   "do": [
+    {
+     "t": "Cafe hopping",
+     "x": "Xiamen takes coffee seriously. Look in the side lanes behind the harbour, not only on the front."
+    },
+    {
+     "t": "Sunset by the bridge",
+     "x": "Walk a few minutes to the sea and see the big bridge and the twin towers light up."
+    }
+   ],
+   "eat": [],
+   "story": "The curved basin was made to shelter fishing boats, and families here lived from the sea for generations. As the city grew and the boats left, young owners opened small businesses in the empty buildings. The old shape of the harbour is still easy to see.",
+   "best": "Late afternoon into the evening.",
+   "tip": "Join it with Nanputuo and the university, which are a short walk or ride away.",
+   "skip": null,
+   "getThere": "Walk from Xiamen University or take a short taxi ride to Shapowei (沙坡尾).",
+   "hours": "Open all day, shops usually from late morning",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "去哪儿: 厦门沙坡尾攻略",
+     "url": "https://touch.travel.qunar.com/comment/88528623",
+     "lang": "zh"
+    },
+    {
+     "title": "MTR high speed rail: 厦门景点指南",
+     "url": "https://www.highspeed.mtr.com.hk/res/pdf/Attraction-Guide-Xiamen_sc.pdf",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://touch.travel.qunar.com/comment/88528623",
+    "title": "去哪儿: 厦门沙坡尾攻略"
+   }
+  },
+  {
+   "id": "quanzhou-xunpu",
+   "en": "Xunpu flower crown village",
+   "he": "כפר כתרי הפרחים שונפו",
+   "local": "蟳埔村",
+   "ll": [
+    24.8646,
+    118.6478
+   ],
+   "address": "福建省泉州市丰泽区东海街道蟳埔村",
+   "art": "village",
+   "cats": [
+    "village",
+    "workshop",
+    "sea"
+   ],
+   "rank": 14,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "Get a crown of fresh flowers in a fishing village",
+   "desc": "Women in this fishing village have long worn rings of flowers in their hair. Today many shops pin up your hair, add the flowers and lend you local dress for photos. Walk the lanes too, past old houses whose walls are covered in oyster shells.",
+   "do": [
+    {
+     "t": "Flower crown styling",
+     "x": "It usually costs ¥80 to 200 with a costume. Agree on the price and photos before you sit down."
+    },
+    {
+     "t": "Oyster shell houses",
+     "x": "Look for the rough white walls made of large shells. People live in them, so do not go in."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Fried oysters",
+     "local": "海蛎煎",
+     "x": "Oysters come from this coast, and they are cooked fresh near the harbour."
+    }
+   ],
+   "story": "The shells in the walls came from far away. Ships that sailed from old Quanzhou carried heavy shells home as ballast, the weight that keeps an empty ship stable. Villagers built them into their houses, which stay cool and resist salty wind. So the walls remember the sea trade.",
+   "best": "A weekday morning. By 11:00 the lanes are full of photo shoots.",
+   "tip": "You can also get the flowers at rental shops on West Street if you have no time for the village.",
+   "skip": "Skip it on weekends if you dislike queues.",
+   "getThere": "Take a taxi from the old city to Xunpu village (蟳埔村). There is no metro in Quanzhou.",
+   "hours": "Village open all day, shops by day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, styling usually ¥80 to 200",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "新华网: 泉州蟳埔",
+     "url": "https://www.news.cn/photo/20261129/bf36b9d1edca43768460d9a289ed4f72/c.html",
+     "lang": "zh"
+    },
+    {
+     "title": "搜狐: 泉州景区活动",
+     "url": "https://www.sohu.com/a/985959707_667779",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.news.cn/photo/20261129/bf36b9d1edca43768460d9a289ed4f72/c.html",
+    "title": "新华网: 泉州蟳埔"
+   }
+  },
+  {
+   "id": "wuyishan-dahongpao",
+   "en": "Da Hong Pao tea trail",
+   "he": "שביל התה דה חונג פאו",
+   "local": "大红袍·水帘洞",
+   "ll": [
+    27.6715,
+    117.9551
+   ],
+   "address": "福建省南平市武夷山市武夷山风景名胜区大红袍景区",
+   "art": "mountain",
+   "cats": [
+    "garden",
+    "mountain",
+    "water"
+   ],
+   "rank": 15,
+   "fame": 3,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "short": "Flat walk between tea bushes and cliffs",
+   "desc": "An easy path of about 3 kilometres runs through narrow valleys where rock tea grows. You pass the famous old Da Hong Pao bushes high on a cliff and reach the Water Curtain cave, where water falls from an overhang. It is the gentle day after the peak.",
+   "do": [
+    {
+     "t": "See the mother bushes",
+     "x": "The few old plants grow on a ledge. Their leaves are not for sale."
+    },
+    {
+     "t": "Taste rock tea",
+     "x": "Sit with a tea farmer for small cups of roasted oolong. Serious tastings cost ¥100 to 500."
+    }
+   ],
+   "eat": [],
+   "story": "Da Hong Pao means big red robe. One story says this tea cured a sick scholar. He passed his exam and came back to lay his red official robe over the bushes to thank them. Today anyone who offers you tea from the mother bushes is not telling the truth.",
+   "best": "Late April to mid May, when the spring leaves are picked and processed.",
+   "tip": "Buy tea from a farm or a serious shop, not from stalls at the gate.",
+   "skip": null,
+   "getThere": "Take the park bus to the Da Hong Pao stop (大红袍) and walk to Water Curtain cave (水帘洞).",
+   "hours": "Same as the park, daytime",
+   "closed": null,
+   "closedDays": [],
+   "price": "Park bus extra. Entry for 2027: check",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": "Spring picking season brings the tea workshops to life",
+   "sources": [
+    {
+     "title": "TravelChinaGuide: Mount Wuyi",
+     "url": "https://www.travelchinaguide.com/attraction/fujian/wu-yi-shan.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Wikipedia: Wuyi Mountains",
+     "url": "https://en.wikipedia.org/wiki/Wuyi_Mountains",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.travelchinaguide.com/attraction/fujian/wu-yi-shan.htm",
+    "title": "TravelChinaGuide: Mount Wuyi"
+   }
+  },
+  {
+   "id": "pingtan-island",
+   "en": "Pingtan Island",
+   "he": "האי פינגטאן",
+   "local": "平潭岛",
+   "ll": [
+    25.5867,
+    119.8245
+   ],
+   "address": "福建省福州市平潭县君山镇北港村",
+   "art": "sea",
+   "cats": [
+    "sea",
+    "village",
+    "night"
+   ],
+   "rank": 16,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    4,
+    5,
+    6
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "Stone villages, windy beaches and glowing blue waves",
+   "desc": "Pingtan is a big rocky island near Fuzhou, and the closest part of the mainland to Taiwan. See granite houses in Beigang village, wind turbines on the coast and long sand at Tannan Bay. From April to June the sea sometimes glows blue at night.",
+   "do": [
+    {
+     "t": "Beigang stone village",
+     "x": "Old granite houses now hold cafes and guesthouses. It is the best place to sleep on the island."
+    },
+    {
+     "t": "Look for blue tears",
+     "x": "Tiny sea creatures light up in breaking waves on dark nights. There is no guarantee at all."
+    },
+    {
+     "t": "Turbines at Changjiang Ao",
+     "x": "A wide beach under a line of giant wind turbines, lovely at sunset."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Pingtan seafood",
+     "local": "海鲜大排档",
+     "x": "Choose from tanks at simple open restaurants. It usually costs ¥80 to 200 per person."
+    }
+   ],
+   "story": "The island is one of the windiest places in China. So people built low houses of granite and laid rows of stones on the roof tiles to hold them down. You can still see those stones. The same wind now turns turbines and brings kitesurfers.",
+   "best": "May is the peak of the glowing sea. Give it at least 2 nights.",
+   "tip": "Buses are few and slow. Take taxis or a car with a driver for the night trips.",
+   "skip": "The rebuilt Haitan old town is mostly shops.",
+   "getThere": "Trains from Fuzhou reach Pingtan station (平潭站) in about 40 to 60 minutes. Check times, because there are only a few a day.",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, some sites charge",
+   "time": "2 days",
+   "warn": "Currents can be strong and summer brings typhoons. Military areas face Taiwan, so do not photograph them or fly a drone.",
+   "why": "The glowing sea appears mostly from April to June",
+   "sources": [
+    {
+     "title": "Wikipedia: Pingtan Island",
+     "url": "https://en.wikipedia.org/wiki/Pingtan_Island",
+     "lang": "en"
+    },
+    {
+     "title": "Trip.com: Pingtan travel guide",
+     "url": "https://us.trip.com/travel-guide/destination/pingtan-county-2652/",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Pingtan_Island",
+    "title": "Wikipedia: Pingtan Island"
+   }
+  },
+  {
+   "id": "fuzhou-gushan",
+   "en": "Gushan mountain and Yongquan Temple",
+   "he": "הר גושאן ומקדש יונגצ׳ואן",
+   "local": "鼓山·涌泉寺",
+   "ll": [
+    26.0585,
+    119.3906
+   ],
+   "address": "福建省福州市晋安区鼓山",
+   "art": "mountain",
+   "cats": [
+    "mountain",
+    "temple"
+   ],
+   "rank": 17,
+   "fame": 2,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 40,
+   "short": "A forest mountain and old temple inside the city",
+   "desc": "Gushan, or Drum Mountain, rises at the eastern edge of Fuzhou. An old stone stairway climbs through forest past many carved inscriptions to Yongquan Temple near the top. Walk up if you like a workout, or take the cable car. It is a good escape from the city.",
+   "do": [
+    {
+     "t": "The ancient stairway",
+     "x": "The climb takes about 1.5 to 2 hours and is shaded most of the way."
+    },
+    {
+     "t": "Yongquan Temple",
+     "x": "A large active monastery. It is open about 6:30 to 17:30 and costs ¥40."
+    },
+    {
+     "t": "Cable car",
+     "x": "It runs 8:00-17:30 with a break from 12:30 to 14:00. It costs ¥50 one way or ¥70 return."
+    }
+   ],
+   "eat": [],
+   "story": "The mountain takes its name from a large flat rock near the top that looks like a drum. People say you can hear it beat in wind and rain. For a thousand years visitors have carved poems and names into the rocks here, and you pass hundreds of them.",
+   "best": "A cool, clear morning from October to December.",
+   "tip": "Walk up and ride down, but plan around the lunch break of the cable car.",
+   "skip": null,
+   "getThere": "Take metro line 2 to Gushan station (鼓山), exit B, which leads to the entrance.",
+   "hours": "Temple 6:30-17:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Temple ¥40, cable car extra",
+   "time": "Half a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Gushan Mountain travel guide",
+     "url": "https://www.eastchinatrip.com/gushan-mountain-fuzhou-travel-guide/",
+     "lang": "en"
+    },
+    {
+     "title": "维基百科: 鼓山",
+     "url": "https://zh.wikipedia.org/wiki/%E9%BC%93%E5%B1%B1",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.eastchinatrip.com/gushan-mountain-fuzhou-travel-guide/",
+    "title": "Gushan Mountain travel guide"
+   }
+  },
+  {
+   "id": "quanzhou-luoyang-bridge",
+   "en": "Luoyang Bridge",
+   "he": "גשר לואויאנג",
+   "local": "洛阳桥",
+   "ll": [
+    24.9545,
+    118.6762
+   ],
+   "address": "福建省泉州市洛江区与惠安县之间洛阳江上",
+   "art": "lake",
+   "cats": [
+    "history",
+    "water"
+   ],
+   "rank": 18,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "short": "Walk a long stone bridge built in the Song dynasty",
+   "desc": "A long, low bridge of stone slabs crosses the river mouth just outside Quanzhou. It is about 731 metres and was built in the 11th century. You walk across over mudflats and mangroves, past stone lions and small pagodas. It is flat, quiet and good at low light.",
+   "do": [
+    {
+     "t": "Walk to the far side",
+     "x": "Cross slowly and look at the boat-shaped piers, which split the current."
+    },
+    {
+     "t": "Watch the tide and birds",
+     "x": "The view changes with the water level, and wading birds feed on the mud."
+    }
+   ],
+   "eat": [],
+   "story": "The builders had soft riverbed and strong tides. They dropped a wide bed of stones across the river and then raised oysters on the piers. The oysters glued the blocks together as they grew. It is often told as one of the first uses of living things as building cement.",
+   "best": "Late afternoon on a clear autumn day.",
+   "tip": "There is little shade, so take water and a hat.",
+   "skip": "Skip it if you have only one day in Quanzhou.",
+   "getThere": "Take a taxi to Luoyang Bridge (洛阳桥), about 30 minutes from the old city.",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 hour",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: Luoyang Bridge",
+     "url": "https://en.wikipedia.org/wiki/Luoyang_Bridge",
+     "lang": "en"
+    },
+    {
+     "title": "Wikivoyage: Quanzhou",
+     "url": "https://en.wikivoyage.org/wiki/Quanzhou",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Luoyang_Bridge",
+    "title": "Wikipedia: Luoyang Bridge"
+   }
+  }
+ ]
+}

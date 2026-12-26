@@ -6,7 +6,7 @@ const file=(lang,f)=>(lang==='he'&&G[`../data/he/${f}`])||G[`../data/${f}`];cons
 export {COUNTRIES,rates};
 export const GUIDES=[['Arriving',[['visa','ticket'],['first-month','suitcase-rolling']]],['Every day',[['eating','bowl-food'],['health','heartbeat'],['safety','shield-check'],['shopping-beauty','shopping-bag'],['learning-korean','graduation-cap'],['work','wallet']]],['People and fun',[['meeting-people','chats-circle'],['going-out','moon-stars'],['kpop-drama','microphone-stage']]],['From home',[['israeli-life','star-of-david']]]];
 export const pinClass=a=>({food:'food',night:'food',cafe:'food',mountain:'nature',sea:'nature',garden:'nature',lake:'nature'}[a]||'');
-export const pinIcon=a=>({palace:'bank-fill',village:'house-line-fill',food:'bowl-food-fill',night:'moon-stars-fill',mountain:'mountains-fill',sea:'waves-fill',garden:'flower-lotus-fill',museum:'palette-fill',cafe:'coffee-fill',spring:'drop-fill',city:'buildings-fill',lake:'waves-fill',train:'train-simple-fill'}[a]);
+export const pinIcon=a=>({palace:'bank-fill',wall:'bank-fill',village:'house-line-fill',food:'bowl-food-fill',night:'moon-stars-fill',mountain:'mountains-fill',sea:'waves-fill',garden:'flower-lotus-fill',museum:'palette-fill',cafe:'coffee-fill',spring:'drop-fill',city:'buildings-fill',lake:'waves-fill',train:'train-simple-fill'}[a]);
 const made={};
 // every country, area, region and place has: en and he (always), name (in this language) and alt (in the other one)
 export function data(lang='en'){if(made[lang])return made[lang];const he=lang==='he',to=link(lang),T=tr(lang);const named=o=>({...o,name:he?o.he:o.en,alt:he?o.en:o.he});

@@ -1,0 +1,1409 @@
+{
+ "id": "guangxi-south",
+ "en": "The south coast of Guangxi",
+ "he": "החוף הדרומי של גואנגשי",
+ "local": "广西南部",
+ "pin": [
+  22.4,
+  108
+ ],
+ "tagline": "Big waterfall, green valleys and a volcanic island",
+ "intro": "South Guangxi is warm, green and much less visited than Guilin. You find a huge waterfall on the Vietnam border, quiet river valleys, red rock paintings, cheap seafood and a volcanic island. Nanning is the base. Trains help a lot, but border sights often need a hired car or a tour.",
+ "climate": [
+  [
+   16.9,
+   78,
+   43.2
+  ],
+  [
+   19,
+   79,
+   31.8
+  ],
+  [
+   21.7,
+   82,
+   67
+  ],
+  [
+   27.2,
+   80,
+   75.4
+  ],
+  [
+   30.7,
+   79,
+   159.9
+  ],
+  [
+   32.2,
+   82,
+   215.6
+  ],
+  [
+   32.8,
+   82,
+   245.3
+  ],
+  [
+   32.9,
+   82,
+   188.4
+  ],
+  [
+   31.7,
+   79,
+   115.4
+  ],
+  [
+   28.7,
+   75,
+   64.6
+  ],
+  [
+   24.5,
+   75,
+   45.6
+  ],
+  [
+   19.5,
+   74,
+   33.6
+  ]
+ ],
+ "station": {
+  "name": "Nanning, 1991-2020",
+  "url": "https://en.wikipedia.org/wiki/Nanning"
+ },
+ "weather": "October to December and April are best. Summer is very hot and wet, with typhoons on the coast, but the waterfalls are full. Winter is mild.",
+ "getThere": [
+  {
+   "from": "Seoul",
+   "how": "Look for a direct flight to Nanning airport (NNG). If there is none on your date, change in Guangzhou. A train runs from the airport to the city in about 20 to 40 minutes."
+  },
+  {
+   "from": "Guangzhou",
+   "how": "The fast train from Guangzhou South (广州南) to Nanning East (南宁东) takes about 3.5 hours. Bring your passport."
+  },
+  {
+   "from": "Guilin",
+   "how": "The fast train from Guilin North (桂林北) to Nanning East (南宁东) takes about 2.5 hours."
+  }
+ ],
+ "getAround": "Fast trains link Nanning with Beihai in about 1 to 1.5 hours and with Chongzuo in about an hour. Near the border buses are few, so join a tour from Nanning or hire a driver. On Weizhou Island rent an electric scooter or ride the island carts.",
+ "stay": [
+  {
+   "area": "Nanning, near Chaoyang Square or Nanning East",
+   "why": "The centre is near food streets. The east station is handy for early trains."
+  },
+  {
+   "area": "Mingshi valley",
+   "why": "Sleep among the peaks and see the fields before day tours arrive."
+  },
+  {
+   "area": "Beihai old town or Weizhou Island",
+   "why": "Beihai is good for food and the ferry. The island is better for sunsets."
+  }
+ ],
+ "food": [
+  {
+   "name": "Laoyou noodles",
+   "local": "老友粉",
+   "text": "A Nanning noodle soup with fermented bamboo shoots, black beans and chilli. It is sour and hot."
+  },
+  {
+   "name": "Sour pickled fruit",
+   "local": "酸嘢",
+   "text": "Fresh fruit and vegetables soaked in vinegar, sugar and chilli. A cheap street snack."
+  },
+  {
+   "name": "Lemon duck",
+   "local": "柠檬鸭",
+   "text": "Duck fried with pickled lemon and ginger. It is a dish to share."
+  },
+  {
+   "name": "Rolled rice noodles",
+   "local": "卷筒粉",
+   "text": "Soft steamed rice sheets rolled around minced meat, with sauce. Good for breakfast."
+  },
+  {
+   "name": "Shrimp cakes",
+   "local": "虾饼",
+   "text": "Fried batter with whole small shrimp on top. You see it everywhere in Beihai."
+  },
+  {
+   "name": "Seafood porridge",
+   "local": "海鲜粥",
+   "text": "Soft rice soup with crab, shrimp or shellfish. Ask the price before you order."
+  },
+  {
+   "name": "Pig trotter noodles",
+   "local": "猪脚粉",
+   "text": "A filling bowl of rice noodles with soft pork trotter, eaten on Weizhou Island."
+  }
+ ],
+ "routes": [
+  {
+   "id": "guangxi-south-coast",
+   "title": "Beihai and Weizhou Island",
+   "summary": "Old street, silver sand and two days on the volcanic island.",
+   "months": [
+    4,
+    5,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Beihai",
+     "text": "Come by train from Nanning. Walk the old street with its arches, ride to Silver Beach for the afternoon and eat seafood in Qiaogang in the evening.",
+     "stops": [
+      "guangxi-beihai-old-street",
+      "guangxi-beihai-silver-beach"
+     ]
+    },
+    {
+     "title": "To the volcano",
+     "text": "Take a morning ferry that you booked days ago. Drop your bag, then walk the cliff path at Crocodile Mountain in the afternoon and eat near Nanwan harbour.",
+     "stops": [
+      "guangxi-weizhou-volcano"
+     ]
+    },
+    {
+     "title": "Around the island",
+     "text": "See the sunrise on the flat rocks, visit the old stone church and rest on a west beach. Take the late ferry back only if the sea is calm.",
+     "stops": [
+      "guangxi-weizhou-church-beaches"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guangxi-south-border",
+   "title": "The border loop",
+   "summary": "Rafts, a giant waterfall and canyons, best with a driver or small tour.",
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Mingshi valley",
+     "text": "Ride the train to Chongzuo South and a shuttle or car to Mingshi. Float on the river, cycle at sunset and sleep in a village guesthouse.",
+     "stops": [
+      "guangxi-mingshi-valley"
+     ]
+    },
+    {
+     "title": "The waterfall",
+     "text": "Drive about an hour to Detian early, before the tour buses. Take the raft to the foot of the falls, then continue to Jingxi for the night.",
+     "stops": [
+      "guangxi-detian-falls"
+     ]
+    },
+    {
+     "title": "Canyon day",
+     "text": "Choose the walk to the tall waterfall at Tongling, or the raft through caves at Gulongshan. Both in one day is tiring, so pick one and go slowly.",
+     "stops": [
+      "guangxi-tongling-canyon",
+      "guangxi-gulongshan-canyon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guangxi-south-chongzuo-wildlife",
+   "title": "Rare monkeys and red paintings",
+   "summary": "Two short days from Chongzuo for nature and history.",
+   "months": [
+    10,
+    11,
+    3,
+    4
+   ],
+   "days": [
+    {
+     "title": "Langurs at dawn",
+     "text": "Sleep in Chongzuo and leave very early by hired car to the langur reserve. Watch the monkeys leave their caves, then rest in town.",
+     "stops": [
+      "guangxi-chongzuo-langurs"
+     ]
+    },
+    {
+     "title": "The painted cliff",
+     "text": "Take the train to Ningming East and a taxi to the visitor centre. Sail to the cliff paintings and return to Nanning in the evening.",
+     "stops": [
+      "guangxi-huashan-rock-art"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guangxi-south-nanning-day",
+   "title": "One warm day in Nanning",
+   "summary": "A green hill in the morning and old street food at night.",
+   "months": [
+    11,
+    12,
+    3,
+    4
+   ],
+   "days": [
+    {
+     "title": "Park and food",
+     "text": "Spend the morning on Qingxiu Mountain before the heat. Rest, then walk the rebuilt old lanes and eat your way along the street in the evening.",
+     "stops": [
+      "guangxi-nanning-qingxiu",
+      "guangxi-nanning-old-streets"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Nanning (climate)",
+   "url": "https://en.wikipedia.org/wiki/Nanning"
+  },
+  {
+   "title": "TravelChinaGuide: Guangxi",
+   "url": "https://www.travelchinaguide.com/cityguides/guangxi"
+  },
+  {
+   "title": "Wikipedia: Ban Gioc-Detian Falls",
+   "url": "https://en.wikipedia.org/wiki/Detian_Falls"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Trip.com: Things to do in Nanning",
+   "url": "https://uk.trip.com//toplist/tripbest/recommend/nanning/best-things-to-do/10071669000000"
+  },
+  {
+   "title": "TravelChinaGuide: Guangxi travel guide",
+   "url": "https://www.travelchinaguide.com/cityguides/guangxi/index.htm"
+  }
+ ],
+ "c": "cn",
+ "area": "south-china",
+ "months": [
+  {
+   "adj": 0,
+   "text": "Mild and grey, fine for the city. Too cold to swim, and the waterfall is thin."
+  },
+  {
+   "adj": 0,
+   "text": "Mild and often cloudy. Spring Festival fills trains and ferries, so book early."
+  },
+  {
+   "adj": 0,
+   "text": "Warm and damp, with green fields. Good for cycling and for the coast."
+  },
+  {
+   "adj": 0,
+   "text": "A very good month: warm, not too wet. The island is pleasant."
+  },
+  {
+   "adj": 0,
+   "text": "Hot and getting wet. Swim now, and expect crowds on 1-5 May."
+  },
+  {
+   "adj": 0,
+   "text": "Hot, humid and rainy. The waterfall grows strong."
+  },
+  {
+   "adj": 0,
+   "text": "Very hot with storms and typhoons. Great water at Detian, but ferries can stop."
+  },
+  {
+   "adj": 0,
+   "text": "Very hot, typhoon season and busy beaches. Keep spare days."
+  },
+  {
+   "adj": 0,
+   "text": "Still hot but drier. Strong waterfall and a quieter island."
+  },
+  {
+   "adj": 0,
+   "text": "Excellent: warm, dry and clear. Avoid the crowded week of 1-7 October."
+  },
+  {
+   "adj": 0,
+   "text": "Excellent for everything: comfortable days, little rain and clear rivers."
+  },
+  {
+   "adj": 0,
+   "text": "Mild and dry, nice for Nanning and the valleys. Swimming is cold."
+  }
+ ],
+ "places": [
+  {
+   "id": "guangxi-detian-falls",
+   "en": "Detian Waterfall",
+   "he": "מפל דטיאן",
+   "local": "德天跨国瀑布",
+   "ll": [
+    22.8564,
+    106.722
+   ],
+   "address": "广西壮族自治区崇左市大新县硕龙镇德天村",
+   "art": "lake",
+   "cats": [
+    "water",
+    "mountain"
+   ],
+   "rank": 1,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 115,
+   "short": "A wide white waterfall on the Vietnam border",
+   "desc": "The water falls in three steps over a wide cliff, with green peaks around it. Half of the falls is in China and half in Vietnam. You see it from paths and from a raft that goes close to the spray. It is the main sight of south Guangxi.",
+   "do": [
+    {
+     "t": "Raft to the falls",
+     "x": "The raft ride costs about ¥30 to ¥48. You will get a little wet."
+    },
+    {
+     "t": "Walk to marker 836",
+     "x": "An old stone marks the border, with a small market beside it."
+    }
+   ],
+   "eat": [],
+   "story": "The river is called Guichun. It comes out of China, forms the border for a stretch and then turns into Vietnam. On the other side the falls are called Ban Gioc. In 1979 the two countries fought a war, and today tourist rafts from both sides pass each other.",
+   "best": "Late summer and early autumn for strong water. Come early in the day.",
+   "tip": "From December to May the falls are thinner. Water is said to be released in Vietnam about 11:30-14:00, so midday may look better.",
+   "skip": "Skip the night show if you came only for the water.",
+   "getThere": "Take the train to Chongzuo South (崇左南), then the tourist shuttle, about 1.5 to 2 hours. Day tours from Nanning are the easy option.",
+   "hours": "About 7:30-18:30, last entry 17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥80 plus ¥35 for the shuttle",
+   "time": "Half a day",
+   "warn": "This is a border. Carry your passport, do not fly a drone and stay on the marked paths.",
+   "why": "The falls are fullest after the summer rains and into autumn.",
+   "sources": [
+    {
+     "title": "Sina: 德天跨国瀑布景区开放时间",
+     "url": "https://travel.sina.cn/2026-07-01/detail-iniffyth6389173.d.html",
+     "lang": "zh"
+    },
+    {
+     "title": "Wikipedia: Ban Gioc-Detian Falls",
+     "url": "https://en.wikipedia.org/wiki/Detian_Falls",
+     "lang": "en"
+    },
+    {
+     "title": "Ctrip: 德天跨国瀑布",
+     "url": "https://gs.ctrip.com/html5/you/sight/963/8842.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://travel.sina.cn/2026-07-01/detail-iniffyth6389173.d.html",
+    "title": "Sina: 德天跨国瀑布景区开放时间"
+   }
+  },
+  {
+   "id": "guangxi-weizhou-volcano",
+   "en": "Weizhou Island: Crocodile Mountain volcano",
+   "he": "האי וויג׳ואו: הר הגעש הר התנין",
+   "local": "涠洲岛鳄鱼山",
+   "ll": [
+    21.015,
+    109.095
+   ],
+   "address": "广西壮族自治区北海市海城区涠洲镇鳄鱼山景区",
+   "art": "sea",
+   "cats": [
+    "sea",
+    "mountain",
+    "history"
+   ],
+   "rank": 2,
+   "fame": 4,
+   "fit": 5,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 98,
+   "short": "Cliff paths over black lava and blue sea",
+   "desc": "Weizhou is a young volcanic island off Beihai. Its main park has boardwalks along layered cliffs, sea caves, cactus and a lighthouse. It is the most striking landscape on the island and worth the ferry ride.",
+   "do": [
+    {
+     "t": "Walk the cliff path",
+     "x": "Follow the boardwalk past old crater walls and sea caves. It takes about 2 hours."
+    },
+    {
+     "t": "Watch the sunset",
+     "x": "The west facing points turn gold in the evening."
+    }
+   ],
+   "eat": [],
+   "story": "The island was built by volcanic eruptions, the last of them thousands of years ago. Waves then cut the ash layers into shelves and caves. Later, settlers from the mainland farmed bananas in the rich black soil.",
+   "best": "April, September and October, late in the day.",
+   "tip": "The island ticket, ¥98 for 7 days, covers this and the other main sights. The ferry is separate, about ¥150 each way.",
+   "skip": "Skip the island if a typhoon is forecast.",
+   "getThere": "Take the ferry from Beihai international passenger port (北海国际客运港) to Weizhou (涠洲岛), then a scooter or electric cart.",
+   "hours": "Daytime",
+   "closed": "Ferries stop in rough seas",
+   "closedDays": [],
+   "price": "Island ticket ¥98, ferry about ¥150 each way",
+   "time": "Half a day",
+   "warn": "Ferries sell out in holidays and cancel in storms. Book early and keep a spare day.",
+   "why": "Spring and early autumn bring warm sea and lower typhoon risk.",
+   "sources": [
+    {
+     "title": "Sina: 涠洲岛门票",
+     "url": "https://www.sina.cn/gc/article/nkfevhr7108558.html",
+     "lang": "zh"
+    },
+    {
+     "title": "Wikipedia: Weizhou Island",
+     "url": "https://en.wikipedia.org/wiki/Weizhou_Island",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.sina.cn/gc/article/nkfevhr7108558.html",
+    "title": "Sina: 涠洲岛门票"
+   }
+  },
+  {
+   "id": "guangxi-beihai-silver-beach",
+   "en": "Beihai Silver Beach",
+   "he": "חוף הכסף של ביהאי",
+   "local": "北海银滩",
+   "ll": [
+    21.4044,
+    109.1499
+   ],
+   "address": "广西壮族自治区北海市银海区银滩",
+   "art": "sea",
+   "cats": [
+    "sea"
+   ],
+   "rank": 3,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "A very long, flat beach of pale sand",
+   "desc": "The sand here is fine and pale and the water is shallow for a long way. The beach is wide and runs for many kilometres. It is a busy Chinese family resort, not a wild paradise, but it is free and easy to reach.",
+   "do": [
+    {
+     "t": "Walk at low tide",
+     "x": "The sand becomes very wide and you can watch people dig for shellfish."
+    },
+    {
+     "t": "Swim in season",
+     "x": "Swim only in the marked areas with guards, from about May to October."
+    }
+   ],
+   "eat": [],
+   "story": "The sand has a lot of white quartz, which shines in the sun. That is where the name silver beach comes from. Local promoters like to call it the number one beach in China.",
+   "best": "Late afternoon in May, September or October.",
+   "tip": "Bring sun cream and a hat, because there is little shade.",
+   "skip": "Skip the paid rides and photo sellers.",
+   "getThere": "From Beihai station take bus 3 or 22, or a taxi of about 15 to 20 minutes, to Silver Beach (银滩).",
+   "hours": "Always open",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "2 to 4 hours",
+   "warn": "Watch the flags and the tide. Typhoons from July to September can close the beach.",
+   "why": "Spring and early autumn are warm enough to swim, with fewer people.",
+   "sources": [
+    {
+     "title": "Wikipedia: 北海银滩",
+     "url": "https://zh.wikipedia.org/wiki/北海银滩",
+     "lang": "zh"
+    },
+    {
+     "title": "Wikipedia: Beihai",
+     "url": "https://en.wikipedia.org/wiki/Beihai",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://zh.wikipedia.org/wiki/北海银滩",
+    "title": "Wikipedia: 北海银滩"
+   }
+  },
+  {
+   "id": "guangxi-mingshi-valley",
+   "en": "Mingshi countryside valley",
+   "he": "עמק הכפרי מינגשה",
+   "local": "明仕田园",
+   "ll": [
+    22.7995,
+    106.9488
+   ],
+   "address": "广西壮族自治区崇左市大新县堪圩乡明仕村",
+   "art": "mountain",
+   "cats": [
+    "water",
+    "mountain",
+    "village"
+   ],
+   "rank": 4,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "amount": null,
+   "short": "Quiet river, rice fields and steep peaks",
+   "desc": "A calm valley where a small river winds between pointed hills and Zhuang villages. You can float on a bamboo raft, cycle the flat lanes or just sit and look. It is like a small, quiet Guilin. Stay one night if you can.",
+   "do": [
+    {
+     "t": "Bamboo raft",
+     "x": "A boatman poles you along the river. It costs about ¥128."
+    },
+    {
+     "t": "Cycle at sunrise",
+     "x": "Borrow a bike from your guesthouse and ride while the roads are empty."
+    }
+   ],
+   "eat": [],
+   "story": "The valley became known to many Chinese viewers when a popular fantasy series was filmed here. Before that it was simply a farming area of the Zhuang, the largest minority group in China.",
+   "best": "Early morning or dusk in October or April.",
+   "tip": "There is little public transport inside the valley, so ask your guesthouse for a lift.",
+   "skip": "Skip it in heavy rain, when rafts and paths can close.",
+   "getThere": "From Chongzuo South (崇左南) take the shuttle or a taxi. From Detian it is about one hour by car.",
+   "hours": "Rafts about 8:00-17:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Valley free, raft about ¥128",
+   "time": "Half a day or one night",
+   "warn": null,
+   "why": "Autumn brings gold rice and spring brings fresh green.",
+   "sources": [
+    {
+     "title": "Ctrip: 明仕田园",
+     "url": "https://gs.ctrip.com/html5/you/sight/963/54425.html",
+     "lang": "zh"
+    },
+    {
+     "title": "Qunar: 明仕田园",
+     "url": "https://touch.travel.qunar.com/poi/720394",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://gs.ctrip.com/html5/you/sight/963/54425.html",
+    "title": "Ctrip: 明仕田园"
+   }
+  },
+  {
+   "id": "guangxi-beihai-old-street",
+   "en": "Beihai Old Street and Qiaogang food",
+   "he": "הרחוב העתיק של ביהאי ואוכל בצ׳יאוגאנג",
+   "local": "北海老街·侨港",
+   "ll": [
+    21.484,
+    109.118
+   ],
+   "address": "广西壮族自治区北海市海城区珠海路",
+   "art": "village",
+   "cats": [
+    "village",
+    "food",
+    "history"
+   ],
+   "rank": 5,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    1,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "Old arcades by day, seafood streets at night",
+   "desc": "A long street of old two floor buildings with arches, built when foreign traders came to the port. There are small shops and snacks. Later, take a taxi to Qiaogang, where families from Vietnam settled, for seafood and Vietnamese dishes.",
+   "do": [
+    {
+     "t": "Walk Zhuhai Road",
+     "x": "Look up at the carved fronts and old shop signs."
+    },
+    {
+     "t": "Eat in Qiaogang",
+     "x": "Try rice rolls, shrimp cakes and a sweet soup."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Shrimp cakes",
+     "local": "虾饼",
+     "x": "Fried and crisp, with small shrimp on top."
+    }
+   ],
+   "story": "In 1876 an agreement between China and Britain opened Beihai to foreign trade, and consulates and trading houses followed. In the late 1970s many ethnic Chinese left Vietnam, and thousands built a new life in Qiaogang.",
+   "best": "The end of the afternoon, staying into the evening.",
+   "tip": "Ask the price of seafood before it is cooked.",
+   "skip": "Skip the souvenir pearls unless you know pearls well.",
+   "getThere": "It is a 10 to 20 minute taxi from Beihai station to the Old Street (北海老街).",
+   "hours": "Always open",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: Beihai",
+     "url": "https://en.wikipedia.org/wiki/Beihai",
+     "lang": "en"
+    },
+    {
+     "title": "TravelChinaGuide: Guangxi",
+     "url": "https://www.travelchinaguide.com/cityguides/guangxi/index.htm",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Beihai",
+    "title": "Wikipedia: Beihai"
+   }
+  },
+  {
+   "id": "guangxi-nanning-qingxiu",
+   "en": "Qingxiu Mountain park, Nanning",
+   "he": "פארק הר צ׳ינגשיו, ננינג",
+   "local": "青秀山风景区",
+   "ll": [
+    22.79,
+    108.39
+   ],
+   "address": "广西壮族自治区南宁市青秀区凤岭南路6-6号",
+   "art": "garden",
+   "cats": [
+    "garden",
+    "mountain"
+   ],
+   "rank": 6,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 20,
+   "short": "The big green hill park above the river",
+   "desc": "Nanning's favourite park covers many low hills beside the Yong River. You find tropical gardens, orchids, old cycad plants, a temple and a tall pagoda with city views. It is a relaxed half day between long journeys.",
+   "do": [
+    {
+     "t": "Climb the pagoda",
+     "x": "Longxiang pagoda looks over the river and the city."
+    },
+    {
+     "t": "See the gardens",
+     "x": "Walk the orchid garden and the peach island. Small park buses save your legs."
+    }
+   ],
+   "eat": [],
+   "story": "Nanning is called the Green City because of its trees. This hill was already a well known outing place in the Ming dynasty. The pagoda you see today was rebuilt in modern times after the old one was destroyed.",
+   "best": "A cool morning from November to April.",
+   "tip": "The park is large, so choose two or three gardens and use the park bus.",
+   "skip": "Skip it at noon in summer.",
+   "getThere": "Take the metro towards Qingxiu Mountain (青秀山) or a short taxi from the centre.",
+   "hours": "About 6:00-23:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥20",
+   "time": "3 hours",
+   "warn": null,
+   "why": "Cooler, drier months make the walking pleasant and spring brings blossom.",
+   "sources": [
+    {
+     "title": "Ctrip: 南宁青秀山",
+     "url": "https://gs.ctrip.com/html5/you/sight/166/8810.html",
+     "lang": "zh"
+    },
+    {
+     "title": "Wikipedia: 青秀山",
+     "url": "https://zh.wikipedia.org/wiki/青秀山",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://gs.ctrip.com/html5/you/sight/166/8810.html",
+    "title": "Ctrip: 南宁青秀山"
+   }
+  },
+  {
+   "id": "guangxi-nanning-old-streets",
+   "en": "Nanning old streets and night food",
+   "he": "הרחובות הישנים ואוכל הלילה של ננינג",
+   "local": "三街两巷·中山路",
+   "ll": [
+    22.818,
+    108.318
+   ],
+   "address": "广西壮族自治区南宁市兴宁区兴宁路三街两巷",
+   "art": "food",
+   "cats": [
+    "food",
+    "night",
+    "village"
+   ],
+   "rank": 7,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "Rebuilt old lanes and a famous food street",
+   "desc": "The old centre has arcaded buildings, partly restored, with shops and snack places. In the evening Zhongshan Road and the streets near it fill with stalls. It is the best way to meet Nanning, by eating small dishes one after another.",
+   "do": [
+    {
+     "t": "Walk the arcades",
+     "x": "Start on Xingning Road and continue to Water Street for older food shops."
+    },
+    {
+     "t": "Try a local market",
+     "x": "Jianzheng Road has a night market that locals like."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Laoyou noodles",
+     "local": "老友粉",
+     "x": "The city's own sour and spicy noodle soup."
+    },
+    {
+     "name": "Sour pickled fruit",
+     "local": "酸嘢",
+     "x": "A cold, sour snack for hot evenings."
+    }
+   ],
+   "story": "Laoyou means old friend. The story says a tea house owner made a hot, sour noodle soup for a regular guest who had a cold. The guest felt better and thanked him with a sign that said old friend.",
+   "best": "From about 18:00, when it is cooler.",
+   "tip": "Pay with Alipay or WeChat, and keep your bag in front of you in crowds.",
+   "skip": "Skip the stalls with no prices shown.",
+   "getThere": "Take the metro to Chaoyang Square (朝阳广场) and walk.",
+   "hours": "Busiest in the evening",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free to walk",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Trip.com: Things to do in Nanning",
+     "url": "https://th.trip.com/guide/activity/things-to-do-in-nanning.html",
+     "lang": "en"
+    },
+    {
+     "title": "TravelChinaGuide: Nanning",
+     "url": "https://www.travelchinaguide.com/cityguides/guangxi/nanning/index.htm",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://th.trip.com/guide/activity/things-to-do-in-nanning.html",
+    "title": "Trip.com: Things to do in Nanning"
+   }
+  },
+  {
+   "id": "guangxi-weizhou-church-beaches",
+   "en": "Weizhou Island: stone church and beaches",
+   "he": "האי וויג׳ואו: כנסיית האבן והחופים",
+   "local": "涠洲岛天主教堂·滴水丹屏",
+   "ll": [
+    21.06,
+    109.12
+   ],
+   "address": "广西壮族自治区北海市海城区涠洲镇盛塘村",
+   "art": "sea",
+   "cats": [
+    "sea",
+    "temple",
+    "history"
+   ],
+   "rank": 8,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 98,
+   "short": "A coral stone church and quiet sunset shores",
+   "desc": "Away from the volcano park you find a church built of coral rock, banana fields and several beaches. Ride around on a scooter or cart. Dishui Danping in the west is known for sunsets, and Wucai Beach in the east for sunrise.",
+   "do": [
+    {
+     "t": "Visit the church",
+     "x": "Go quietly inside, because people still worship here."
+    },
+    {
+     "t": "Sunrise and sunset",
+     "x": "Start the day on the flat rocks of Wucai Beach and end it on the west side."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Pig trotter noodles",
+     "local": "猪脚粉",
+     "x": "A filling island breakfast."
+    }
+   ],
+   "story": "French missionaries came to the island in the 19th century with settlers who had fled fighting on the mainland. Over about ten years they built the church from coral blocks and local stone, because other materials were hard to bring.",
+   "best": "A calm, sunny day in April or October.",
+   "tip": "Rent a scooter only if you have the right licence and experience. The carts are a good choice.",
+   "skip": "Skip swimming off rocky shores.",
+   "getThere": "The church is in Shengtang village (盛塘村). Take an electric cart or a taxi from Nanwan (南湾).",
+   "hours": "Daytime",
+   "closed": null,
+   "closedDays": [],
+   "price": "Part of the ¥98 island ticket",
+   "time": "One day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: Weizhou Island",
+     "url": "https://en.wikipedia.org/wiki/Weizhou_Island",
+     "lang": "en"
+    },
+    {
+     "title": "Sina: 涠洲岛门票",
+     "url": "https://www.sina.cn/gc/article/nkfevhr7108558.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://en.wikipedia.org/wiki/Weizhou_Island",
+    "title": "Wikipedia: Weizhou Island"
+   }
+  },
+  {
+   "id": "guangxi-tongling-canyon",
+   "en": "Tongling Grand Canyon, Jingxi",
+   "he": "הקניון הגדול טונגלינג, ג׳ינגשי",
+   "local": "通灵大峡谷",
+   "ll": [
+    23.0226,
+    106.6515
+   ],
+   "address": "广西壮族自治区百色市靖西市湖润镇新灵村",
+   "art": "lake",
+   "cats": [
+    "water",
+    "garden"
+   ],
+   "rank": 9,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 115,
+   "short": "A jungle canyon with a very tall waterfall",
+   "desc": "You walk down stairs into a deep green canyon full of ferns and vines. At the end a waterfall of about 188 m drops down and disappears into an underground river. It suits people who like walking and do not mind climbing back up.",
+   "do": [
+    {
+     "t": "Walk to the falls",
+     "x": "Follow the boardwalk down through cave passages and forest."
+    },
+    {
+     "t": "E Spring nearby",
+     "x": "E Spring (鹅泉), near Jingxi town, has a low old bridge and clear water."
+    }
+   ],
+   "eat": [],
+   "story": "The name means something like the canyon of the spirits, a place people feel is connected to another world. The gorge is so deep and closed that rainforest plants survive inside it, although the land above is farmed.",
+   "best": "Summer and early autumn, when the waterfall is strong.",
+   "tip": "Wear shoes with grip and carry a light rain jacket.",
+   "skip": "Skip it in winter if the waterfall is your main reason.",
+   "getThere": "From Jingxi (靖西) take a taxi of about 30 to 40 minutes. Most visitors come by hired car on the way from Detian.",
+   "hours": "8:00-17:30 in summer, to 17:00 in winter",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥115",
+   "time": "2 to 3 hours",
+   "warn": "The way back up is steep and the steps are damp.",
+   "why": "Rain months give the waterfall its power.",
+   "sources": [
+    {
+     "title": "Ctrip: 通灵大瀑布",
+     "url": "https://gs.ctrip.com/html5/you/sight/524/110159.html",
+     "lang": "zh"
+    },
+    {
+     "title": "Qunar: 通灵大峡谷门票",
+     "url": "https://touch.piao.qunar.com/touch/detail.htm?id=5656",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://gs.ctrip.com/html5/you/sight/524/110159.html",
+    "title": "Ctrip: 通灵大瀑布"
+   }
+  },
+  {
+   "id": "guangxi-huashan-rock-art",
+   "en": "Huashan Rock Art",
+   "he": "ציורי הסלע בהואשאן",
+   "local": "花山岩画",
+   "ll": [
+    22.2556,
+    107.0231
+   ],
+   "address": "广西壮族自治区崇左市宁明县花山岩画景区",
+   "art": "mountain",
+   "cats": [
+    "history",
+    "water"
+   ],
+   "rank": 10,
+   "fame": 2,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 80,
+   "short": "Ancient red figures on a cliff by the river",
+   "desc": "A huge cliff above the Ming River is covered with red painted people, dogs and drums, about two thousand years old. You sail to it by boat. It is a UNESCO World Heritage site, quiet and mysterious. Choose it if you like history.",
+   "do": [
+    {
+     "t": "Boat to the cliff",
+     "x": "The boats leave from the visitor centre at set times. Look up as you pass slowly."
+    },
+    {
+     "t": "See the museum",
+     "x": "It explains who painted the figures and how."
+    }
+   ],
+   "eat": [],
+   "story": "The painters were the Luoyue people, ancestors of today's Zhuang. Many figures stand with bent arms and legs, like frogs. No one knows for sure how they reached such heights, or what the pictures asked for. Some think they prayed for rain.",
+   "best": "A dry, clear afternoon, when you can see the cliff well.",
+   "tip": "Book boat tickets the day before, because the adult boat sold online leaves at 14:30. Bring binoculars, because the figures are high up.",
+   "skip": "Skip it if you want to stand right next to the art.",
+   "getThere": "Take the train to Ningming East (宁明东), then a taxi of about 10 to 15 minutes to the visitor centre (游客中心).",
+   "hours": "Daytime, boats at set times",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥80 to ¥90 with the boat",
+   "time": "Half a day",
+   "warn": "Floods after summer storms can stop the boats.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: Zuojiang Huashan Rock Art",
+     "url": "https://en.wikipedia.org/wiki/Zuojiang_Huashan_Rock_Art_Cultural_Landscape",
+     "lang": "en"
+    },
+    {
+     "title": "China Daily: Huashan Rock Art",
+     "url": "https://regional.chinadaily.com.cn/guangxi/2025-01/24/c_1066968.htm",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Zuojiang_Huashan_Rock_Art_Cultural_Landscape",
+    "title": "Wikipedia: Zuojiang Huashan Rock Art"
+   }
+  },
+  {
+   "id": "guangxi-chongzuo-langurs",
+   "en": "White-headed langur reserve",
+   "he": "שמורת הלנגורים לבני הראש",
+   "local": "崇左白头叶猴生态旅游区",
+   "ll": [
+    22.242,
+    107.483
+   ],
+   "address": "广西壮族自治区崇左市江州区板利乡",
+   "art": "garden",
+   "cats": [
+    "fun",
+    "garden",
+    "mountain"
+   ],
+   "rank": 11,
+   "fame": 2,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 80,
+   "short": "Watch very rare monkeys on stone cliffs",
+   "desc": "These black monkeys with white heads live only in a small part of this area and nowhere else. A guide takes you with telescopes to watch them on the cliffs. It is quiet and simple, and good for animal lovers who do not mind waking early.",
+   "do": [
+    {
+     "t": "Watch them wake",
+     "x": "Around 7:30-9:30 they leave their sleeping caves to eat leaves."
+    },
+    {
+     "t": "Walk the paths",
+     "x": "Short trails pass cycad plants and yellow camellias in the karst forest."
+    }
+   ],
+   "eat": [],
+   "story": "The white-headed langur is one of the rarest primates in the world. Hunting and farming left only a few hundred in the 1990s. Local protection helped their number grow again, to more than 1,000.",
+   "best": "A dry morning in spring or autumn, as early as you can.",
+   "tip": "Call ahead through your hotel to ask when the monkeys come out.",
+   "skip": "Skip it on a rainy morning, when they stay in the caves.",
+   "getThere": "Take the train to Chongzuo South (崇左南), then a hired car of about 30 to 40 minutes to Banli (板利). There is no regular bus.",
+   "hours": "About 8:00-18:00, last entry 17:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥80",
+   "time": "Half a day",
+   "warn": "Do not feed them, shout or use flash. A sighting is never guaranteed.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Ctrip: 崇左白头叶猴生态旅游区",
+     "url": "https://gs.ctrip.com/html5/you/sight/Chongzuo837/1713995.html",
+     "lang": "zh"
+    },
+    {
+     "title": "Wikipedia: White-headed langur",
+     "url": "https://en.wikipedia.org/wiki/White-headed_langur",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://gs.ctrip.com/html5/you/sight/Chongzuo837/1713995.html",
+    "title": "Ctrip: 崇左白头叶猴生态旅游区"
+   }
+  },
+  {
+   "id": "guangxi-gulongshan-canyon",
+   "en": "Gulongshan canyon cave rafting",
+   "he": "שיט מערות בקניון גולונגשאן",
+   "local": "古龙山大峡谷",
+   "ll": [
+    23.0075,
+    106.6905
+   ],
+   "address": "广西壮族自治区百色市靖西市湖润镇新灵村",
+   "art": "spring",
+   "cats": [
+    "water",
+    "fun"
+   ],
+   "rank": 12,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": null,
+   "short": "A raft ride through gorges and dark caves",
+   "desc": "The river goes from green gorge into black cave and back into daylight, several times. You sit in a small boat and get wet. There is also a walking route if you prefer to stay dry. It is for people who like a little adventure.",
+   "do": [
+    {
+     "t": "Cave rafting",
+     "x": "The classic route passes three caves and three gorges. Wear the life jacket all the time."
+    },
+    {
+     "t": "Walk the gorge",
+     "x": "A path leads to a tall waterfall among vines."
+    }
+   ],
+   "eat": [],
+   "story": "In this limestone land, rain cuts tunnels under the hills. Where the roof of an old cave fell in, a gorge opened. That is why one river here can run under the ground and under the sky in turn.",
+   "best": "A hot, dry day from June to September.",
+   "tip": "Bring a full change of clothes and a waterproof bag for your phone and passport.",
+   "skip": "Skip the raft if you do not like dark, closed places.",
+   "getThere": "It is on the same road as Tongling canyon, about 30 km from Jingxi (靖西). Use a hired car or taxi.",
+   "hours": "About 8:00-16:30",
+   "closed": "Stops in bad weather",
+   "closedDays": [],
+   "price": "About ¥180 to ¥210 with rafting",
+   "time": "4 to 5 hours",
+   "warn": "Heavy rain and floods can close the river at short notice.",
+   "why": "Warm months with good water make the raft ride fun.",
+   "sources": [
+    {
+     "title": "Ctrip: 古龙山大峡谷漂流",
+     "url": "https://gs.ctrip.com/html5/you/sight/711/4225537.html",
+     "lang": "zh"
+    },
+    {
+     "title": "大河票务: 古龙山大峡谷",
+     "url": "https://www.dahepiao.com/lvyounews1/20251011533275.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://gs.ctrip.com/html5/you/sight/711/4225537.html",
+    "title": "Ctrip: 古龙山大峡谷漂流"
+   }
+  },
+  {
+   "id": "guangxi-dongxing-jing-islands",
+   "en": "Dongxing border town and Jing beach",
+   "he": "עיירת הגבול דונגשינג וחוף בני ג׳ינג",
+   "local": "东兴·京族三岛",
+   "ll": [
+    21.51,
+    108.15
+   ],
+   "address": "广西壮族自治区防城港市东兴市江平镇万尾村",
+   "art": "sea",
+   "cats": [
+    "sea",
+    "city",
+    "village"
+   ],
+   "rank": 13,
+   "fame": 2,
+   "fit": 2,
+   "months": [
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "A Vietnam border gate and a golden beach",
+   "desc": "Dongxing sits across a small river from Vietnam, with a busy border gate and markets. South of town live the Jing people, who are related to the Vietnamese, beside a long sandy beach. Go if borders and small cultures interest you.",
+   "do": [
+    {
+     "t": "See the border river",
+     "x": "Walk by the gate and look at Mong Cai on the other side."
+    },
+    {
+     "t": "Wanwei beach",
+     "x": "Visit the free Jing museum and then watch the sunset on the sand."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Vietnamese rice rolls",
+     "local": "越南卷粉",
+     "x": "Common in the town, as is strong Vietnamese coffee."
+    }
+   ],
+   "story": "The Jing came from the coast of Vietnam about five hundred years ago, following the fish. Some fishermen walk on tall stilts in the shallow water to push their nets. Their main festival is the Ha festival, with singing and dancing.",
+   "best": "October, November or April. The Ha festival is in summer.",
+   "tip": "Do not cross into Vietnam without the right visa and a way back into China.",
+   "skip": "Skip it if you only want a beautiful beach. Weizhou is better.",
+   "getThere": "Take the train to Fangchenggang North (防城港北), then a taxi of about 35 to 40 minutes to Dongxing (东兴).",
+   "hours": "Always open",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "One day",
+   "warn": "This is a border zone. Carry your passport and do not fly a drone.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: Dongxing, Guangxi",
+     "url": "https://en.wikipedia.org/wiki/Dongxing,_Guangxi",
+     "lang": "en"
+    },
+    {
+     "title": "Wikipedia: 京族三岛",
+     "url": "https://zh.wikipedia.org/wiki/京族三岛",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Dongxing,_Guangxi",
+    "title": "Wikipedia: Dongxing, Guangxi"
+   }
+  },
+  {
+   "id": "guangxi-sanmenhai",
+   "en": "Sanmenhai sky windows",
+   "he": "חלונות השמיים של סאנמנחאי",
+   "local": "三门海",
+   "ll": [
+    24.5472,
+    107.0541
+   ],
+   "address": "广西壮族自治区河池市凤山县袍里乡坡心村",
+   "art": "lake",
+   "cats": [
+    "water",
+    "mountain"
+   ],
+   "rank": 14,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    4,
+    5,
+    6,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 98,
+   "short": "Boat through turquoise pools and caves",
+   "desc": "An underground river comes to the surface in round holes in the rock, called sky windows. A small boat takes you through caves from one blue green pool to the next. It is far from everything, so go only on a longer trip.",
+   "do": [
+    {
+     "t": "Take the boat",
+     "x": "The ride lasts about 40 to 60 minutes. Midday light makes the water glow."
+    },
+    {
+     "t": "Walk above",
+     "x": "A free path shows the openings from the top."
+    }
+   ],
+   "eat": [],
+   "story": "Water dissolved the limestone until the roofs of the caves fell in here and there. The row of openings lets daylight into the river. The name means the sea with three gates, although it is far from any sea.",
+   "best": "A dry week in spring or autumn, around noon.",
+   "tip": "Hire a car for this part of the province, because buses are few.",
+   "skip": "Skip it after heavy rain, when the water turns muddy.",
+   "getThere": "From Bama (巴马) it is about 1.5 hours by car to Poxin village (坡心村) in Fengshan.",
+   "hours": "8:30-17:30, last entry 17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "From about ¥98",
+   "time": "Half a day",
+   "warn": null,
+   "why": "The water is clearest in spring and late autumn.",
+   "sources": [
+    {
+     "title": "Ctrip: 三门海",
+     "url": "https://gs.ctrip.com/html5/you/sight/838/131888.html",
+     "lang": "zh"
+    },
+    {
+     "title": "Qunar: 三门海",
+     "url": "https://touch.travel.qunar.com/poi/701635",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://gs.ctrip.com/html5/you/sight/838/131888.html",
+    "title": "Ctrip: 三门海"
+   }
+  }
+ ]
+}

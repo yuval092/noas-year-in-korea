@@ -1,7 +1,7 @@
 import {marked} from 'marked';import {link} from '../i18n/index.mjs';
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 const CJK=/((?:\d+(?:-\d+)*)?[\u1100-\u11ff\u3040-\u30ff\u3400-\u9fff\uac00-\ud7a3](?:[\u1100-\u11ff\u3040-\u30ff\u3400-\u9fff\uac00-\ud7a3·・々ー0-9]|-(?=\d)|\s(?=[\u1100-\u11ff\u3040-\u30ff\u3400-\u9fff\uac00-\ud7a3])|\s(?=\d+(?:[,.)]|號|$)))*(?:(?<=[요까])[?!])?)|((?:₩|¥|₪|NT\$)\s?\d[\d,.]*\d|(?:₩|¥|₪|NT\$)\s?\d)/g;
-const LANG={kr:'ko',jp:'ja',tw:'zh-Hant'};
+const LANG={kr:'ko',jp:'ja',tw:'zh-Hant',cn:'zh-Hans'};
 // marks Korean, Japanese and Chinese runs with their language, and keeps prices on one line
 export const mark=(html,c='kr',he=false)=>html.split(/(<[^>]+>)/).map(x=>x.startsWith('<')?x:x.replace(CJK,(m,l)=>l?`<span dir="ltr" lang="${/[\uac00-\ud7a3]/.test(l)?'ko':LANG[c]}">${m}</span>`:he?m:`<span class="num">${m}</span>`)).join('');
 // in Hebrew, prices, times and ranges stay left to right, or 6,000 to 8,000 would read backwards

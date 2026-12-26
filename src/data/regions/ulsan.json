@@ -664,7 +664,6 @@
     "d": "2026-12-25"
    },
    "cats": [
-    "fun",
     "mountain"
    ],
    "why": "Silver grass in autumn, frosty views in winter."
@@ -739,6 +738,7 @@
     "d": "2026-12-25"
    },
    "cats": [
+    "palace",
     "history"
    ]
   },
@@ -827,79 +827,6 @@
    ]
   },
   {
-   "id": "ulsan-pyochungsa",
-   "en": "Pyochungsa Temple",
-   "local": "표충사",
-   "he": "מקדש פיוצ׳ונג",
-   "ll": [
-    35.53285,
-    128.95943
-   ],
-   "art": "palace",
-   "address": "경상남도 밀양시 단장면 표충사",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": false,
-   "fame": 3,
-   "fit": 3,
-   "rank": 10,
-   "short": "A mountain temple that honours a fighting monk",
-   "desc": "Come here if you have seen a few temples and want something different. Inside this Buddhist temple there is a Confucian school (for an old Chinese way of thinking) that honours heroes. It is the only known case in a Korean temple. The wide yard under Mount Jaeyak is calm and open. Give it a relaxed morning of its own.",
-   "do": [
-    {
-     "t": "The portrait hall",
-     "x": "Find the three portraits. Samyeong is in the middle and his teacher is on the east side."
-    },
-    {
-     "t": "The Confucian school",
-     "x": "Compare the simple 표충서원 with the colourful temple halls."
-    },
-    {
-     "t": "The temple museum",
-     "x": "Ask for 호국박물관. It has an incense burner from 1177 with silver decoration, and it is a national treasure."
-    }
-   ],
-   "eat": [],
-   "story": "People say the monk Wonhyo started a temple here in 654. Its name today honours Samyeong, who led an army of monks against the Japanese invasion. He was sent to Japan as a messenger in 1604. He came back in 1605 with about 3,000 Koreans who had been taken as prisoners.",
-   "best": "Go in the middle of the week for quiet. The autumn colours bring more people.",
-   "tip": "Ask your taxi to wait, or set a time for it to pick you up. If you go back by bus, check the time of the last bus as soon as you get off.",
-   "skip": null,
-   "getThere": "It is a long bus or taxi ride from Miryang to 표충사. Check the times there and back on the map.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "1.5 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "천황산 표충사 일원 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/천황산_표충사_일원",
-     "lang": "ko"
-    },
-    {
-     "title": "Pyochungsa",
-     "url": "https://en.wikipedia.org/wiki/Pyochungsa",
-     "lang": "en"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   },
-   "cats": [
-    "temple",
-    "history"
-   ]
-  },
-  {
    "id": "ulsan-eonyang",
    "en": "Eonyang Alps Market",
    "local": "언양알프스시장",
@@ -927,7 +854,7 @@
    "free": false,
    "fame": 3,
    "fit": 4,
-   "rank": 11,
+   "rank": 10,
    "short": "Covered market and famous grilled beef",
    "desc": "This is a covered market of medium size. The town gave its name to a kind of bulgogi, which is thin beef cooked over fire without the soupy sauce. The stalls sell more food shopping and home things than food for photos. There is also an old town wall, simple and empty, and it is good for a short walk after you eat.",
    "do": [
@@ -1011,7 +938,7 @@
    "free": true,
    "fame": 2,
    "fit": 4,
-   "rank": 12,
+   "rank": 11,
    "short": "Potters still make Korea's big food jars",
    "desc": "If you love Korean food, come and see the pot behind it. Onggi (옹기) are the big brown jars for soybean paste, chilli paste and kimchi, and they are everywhere here. It is a quiet village where people work. There is no ticket for the village and no fixed route, and some workshops may be closed on weekdays.",
    "do": [
@@ -1087,7 +1014,7 @@
    "free": true,
    "fame": 3,
    "fit": 3,
-   "rank": 13,
+   "rank": 12,
    "short": "An old pond with white spring flowers in the water",
    "desc": "People dug this pond to water their fields. It has five small islands, footbridges and a small pavilion that was in the drama Moon Lovers. A flat walk around it takes about half an hour. It is lovely in late April and early May. At other times it is quiet and nice, but not worth a special trip.",
    "do": [
@@ -1136,6 +1063,79 @@
     "garden"
    ],
    "why": "Fringe trees bloom white for about two weeks in late spring."
+  },
+  {
+   "id": "ulsan-pyochungsa",
+   "en": "Pyochungsa Temple",
+   "local": "표충사",
+   "he": "מקדש פיוצ׳ונג",
+   "ll": [
+    35.53285,
+    128.95943
+   ],
+   "art": "palace",
+   "address": "경상남도 밀양시 단장면 표충사",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 13,
+   "short": "A mountain temple that honours a fighting monk",
+   "desc": "Come here if you have seen a few temples and want something different. Inside this Buddhist temple there is a Confucian school (for an old Chinese way of thinking) that honours heroes. It is the only known case in a Korean temple. The wide yard under Mount Jaeyak is calm and open. Give it a relaxed morning of its own.",
+   "do": [
+    {
+     "t": "The portrait hall",
+     "x": "Find the three portraits. Samyeong is in the middle and his teacher is on the east side."
+    },
+    {
+     "t": "The Confucian school",
+     "x": "Compare the simple 표충서원 with the colourful temple halls."
+    },
+    {
+     "t": "The temple museum",
+     "x": "Ask for 호국박물관. It has an incense burner from 1177 with silver decoration, and it is a national treasure."
+    }
+   ],
+   "eat": [],
+   "story": "People say the monk Wonhyo started a temple here in 654. Its name today honours Samyeong, who led an army of monks against the Japanese invasion. He was sent to Japan as a messenger in 1604. He came back in 1605 with about 3,000 Koreans who had been taken as prisoners.",
+   "best": "Go in the middle of the week for quiet. The autumn colours bring more people.",
+   "tip": "Ask your taxi to wait, or set a time for it to pick you up. If you go back by bus, check the time of the last bus as soon as you get off.",
+   "skip": null,
+   "getThere": "It is a long bus or taxi ride from Miryang to 표충사. Check the times there and back on the map.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "천황산 표충사 일원 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/천황산_표충사_일원",
+     "lang": "ko"
+    },
+    {
+     "title": "Pyochungsa",
+     "url": "https://en.wikipedia.org/wiki/Pyochungsa",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "temple",
+    "history"
+   ]
   },
   {
    "id": "ulsan-seosaengpo",
@@ -1603,14 +1603,6 @@
   {
    "title": "Wikitree: Ulsan places in Korea Tourism 100",
    "url": "https://www.wikitree.co.kr/articles/1019917"
-  },
-  {
-   "title": "Gyeongnam Shinmun: Yangsan visitor data, Tongdosa and top Gyeongnam spots",
-   "url": "https://knnews.co.kr/news/articleView.php?idxno=1432357"
-  },
-  {
-   "title": "Statista: Ulsan attractions by visitor numbers",
-   "url": "https://statista.com/statistics/1411297/south-korea-main-tourist-attractions-in-ulsan-by-visitor-numbers"
   }
  ],
  "months": [

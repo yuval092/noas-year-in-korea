@@ -1,0 +1,1784 @@
+{
+ "id": "dali-lijiang",
+ "en": "Dali and Lijiang",
+ "he": "דאלי וליג׳יאנג",
+ "local": "大理·丽江",
+ "pin": [
+  26.3,
+  100.25
+ ],
+ "tagline": "Old towns, mountain lakes and a snow peak",
+ "intro": "This is the classic trip in north-west Yunnan. Dali has a big lake and Bai villages, and Lijiang has canals and a snow mountain. Fast trains join them. The old towns are busy, but a short ride takes you to quiet places. Give it a week or more.",
+ "climate": [
+  [
+   15.9,
+   55,
+   29.3
+  ],
+  [
+   17.8,
+   51,
+   28.2
+  ],
+  [
+   20.5,
+   49,
+   34.2
+  ],
+  [
+   23.2,
+   53,
+   27.6
+  ],
+  [
+   24.8,
+   63,
+   82.5
+  ],
+  [
+   25.7,
+   74,
+   131.3
+  ],
+  [
+   24.9,
+   82,
+   199.7
+  ],
+  [
+   24.9,
+   83,
+   220.4
+  ],
+  [
+   23.9,
+   82,
+   157.3
+  ],
+  [
+   21.8,
+   77,
+   91.8
+  ],
+  [
+   18.9,
+   69,
+   24.6
+  ],
+  [
+   16.5,
+   64,
+   11.1
+  ]
+ ],
+ "station": {
+  "name": "Dali, 1991-2020",
+  "url": "https://en.wikipedia.org/wiki/Dali_City"
+ },
+ "weather": "Mild all year because it is high. Dry and sunny from November to April, rainy from June to September. Lijiang is colder than Dali.",
+ "getThere": [
+  {
+   "from": "Seoul",
+   "how": "Fly to Kunming, direct or with one change, then take the fast train from Kunming (昆明) to Dali in about 2 hours."
+  },
+  {
+   "from": "Kunming",
+   "how": "Fast trains go to Dali station (大理站) in about 2 hours and to Lijiang station (丽江站) in about 3 hours. Bring your passport."
+  },
+  {
+   "from": "Big Chinese cities",
+   "how": "Fly straight to Lijiang Sanyi airport (丽江三义机场), about 28 km from town. The airport bus costs about ¥20."
+  }
+ ],
+ "getAround": "Walk in the old towns. Use fast trains between Dali and Lijiang, about 2 hours. Around Erhai Lake, ride a bicycle or take a scenic bus. For Lugu Lake, take a coach from Lijiang.",
+ "stay": [
+  {
+   "area": "Dali Old Town",
+   "why": "Many hostels, easy food and buses to everything. Choose a side lane if you want to sleep."
+  },
+  {
+   "area": "Caicun or Xizhou",
+   "why": "Quiet nights by the lake and the fields, good for cycling."
+  },
+  {
+   "area": "Shuhe, Lijiang",
+   "why": "Calmer and often cheaper than the main old town. Ask if the guesthouse accepts foreigners."
+  }
+ ],
+ "food": [
+  {
+   "name": "Xizhou baba",
+   "local": "喜洲粑粑",
+   "text": "A round baked flatbread from Xizhou, sweet or with meat."
+  },
+  {
+   "name": "Sour and spicy fish",
+   "local": "酸辣鱼",
+   "text": "A Bai soup of lake fish. Ask the price before you order."
+  },
+  {
+   "name": "Fried cheese sheets",
+   "local": "乳扇",
+   "text": "A thin milk cheese sold at street stalls in Dali."
+  },
+  {
+   "name": "Cured pork rib hot pot",
+   "local": "腊排骨火锅",
+   "text": "The Lijiang dinner for cold evenings, best shared."
+  },
+  {
+   "name": "Chickpea jelly",
+   "local": "鸡豆凉粉",
+   "text": "A Naxi snack, cold with chilli or fried. It can be made without meat."
+  },
+  {
+   "name": "One-strand noodles",
+   "local": "一根面",
+   "text": "A Weishan speciality: one very long noodle fills the bowl."
+  }
+ ],
+ "routes": [
+  {
+   "id": "dali-lake-days",
+   "title": "Dali: old town and the lake",
+   "summary": "Two easy days with the old town, the pagodas, a bike ride and Xizhou.",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Old town and pagodas",
+     "text": "See the Three Pagodas in the morning, when the sun is on them. Then come back to the old town for lunch, the gates and the evening street life on Renmin Road.",
+     "stops": [
+      "dali-three-pagodas",
+      "dali-old-town"
+     ]
+    },
+    {
+     "title": "Ride to Xizhou",
+     "text": "Rent a bicycle at Caicun and ride north on the lake path to Xizhou. Eat the hot flatbread, walk in the fields and take a taxi back if your legs are tired.",
+     "stops": [
+      "dali-erhai",
+      "dali-xizhou"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dali-lijiang-classic",
+   "title": "Dali to Lijiang in four days",
+   "summary": "The classic line by fast train: lake, old towns and the snow mountain.",
+   "months": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Dali Old Town",
+     "text": "Arrive by train, take the scenic bus to the south gate and spend a slow afternoon in the old town and at the pagodas.",
+     "stops": [
+      "dali-old-town",
+      "dali-three-pagodas"
+     ]
+    },
+    {
+     "title": "On the lake",
+     "text": "Ride along Erhai in the morning and eat in Xizhou. Keep the evening free, because the next day starts with a train.",
+     "stops": [
+      "dali-erhai",
+      "dali-xizhou"
+     ]
+    },
+    {
+     "title": "Train to Lijiang",
+     "text": "Take a morning train to Lijiang. Rest, walk to Black Dragon Pool, then wander in the old town at dusk.",
+     "stops": [
+      "lijiang-black-dragon-pool",
+      "lijiang-old-town"
+     ]
+    },
+    {
+     "title": "Snow mountain",
+     "text": "Leave early with your cable car ticket. Do the glacier first, because wind rises later, and finish at the blue pools below.",
+     "stops": [
+      "lijiang-yulong-glacier",
+      "lijiang-blue-moon-valley"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lijiang-villages",
+   "title": "Lijiang villages and old town",
+   "summary": "One calm day in Shuhe and Baisha, one early morning in town.",
+   "months": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Early old town",
+     "text": "Walk the lanes before 8:00, when the shops are still closed. Then go up to Black Dragon Pool to see if the mountain is out.",
+     "stops": [
+      "lijiang-old-town",
+      "lijiang-black-dragon-pool"
+     ]
+    },
+    {
+     "title": "Shuhe and Baisha",
+     "text": "Ride or take a taxi to Shuhe for coffee by the stream, then continue to Baisha for the murals and the mountain view.",
+     "stops": [
+      "lijiang-shuhe",
+      "lijiang-baisha"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lijiang-lugu-lake",
+   "title": "Three days at Lugu Lake",
+   "summary": "A slow side trip from Lijiang to the Mosuo lake, by coach.",
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Road to the lake",
+     "text": "Take the morning coach from Lijiang and arrive in the afternoon. Walk around Lige and watch the light change on the water.",
+     "stops": [
+      "lijiang-lugu-lige"
+     ]
+    },
+    {
+     "title": "Around to Caohai",
+     "text": "Get up for the sunrise. Then go around the lake by e-bike or shared car to the reed marsh and the long bridge on the Sichuan side.",
+     "stops": [
+      "lijiang-lugu-caohai"
+     ]
+    },
+    {
+     "title": "Boat and back",
+     "text": "Take a short boat ride in the morning, then the coach back to Lijiang. Do not plan a flight for the same evening.",
+     "stops": [
+      "lijiang-lugu-lige"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dali-old-towns-south",
+   "title": "Quiet old towns around Dali",
+   "summary": "Three days of real towns with good food and few foreigners.",
+   "months": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Weishan by train",
+     "text": "Take the short train to Weishan, eat your way down the old street and come back to Dali to sleep.",
+     "stops": [
+      "dali-weishan"
+     ]
+    },
+    {
+     "title": "Bus to Shaxi",
+     "text": "Take the direct bus to Shaxi and stay the night. The square and the bridge are at their best after the day visitors leave.",
+     "stops": [
+      "dali-shaxi"
+     ]
+    },
+    {
+     "title": "Shaxi morning, then Lijiang",
+     "text": "Walk to the river in the morning mist. Then take the shuttle to Lijiang, about 1.5 hours, and settle in the old town.",
+     "stops": [
+      "dali-shaxi",
+      "lijiang-old-town"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Dali City - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dali_City"
+  },
+  {
+   "title": "Old Town of Lijiang - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Old_Town_of_Lijiang"
+  },
+  {
+   "title": "New 50-yuan fee for Lijiang Ancient Town (ECNS)",
+   "url": "https://www.ecns.cn/m/news/society/2025-07-18/detail-ihetkhrv8787025.shtml"
+  },
+  {
+   "title": "Jade Dragon Snow Mountain guide",
+   "url": "https://chinafortravelers.com/guides/jade-dragon-snow-mountain/"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Top 10 Things to Do in Dali (TravelChinaGuide)",
+   "url": "https://www.travelchinaguide.com/cityguides/yunnan/dali/things-to-do.htm"
+  },
+  {
+   "title": "Top 10 Things to Do in Lijiang (ChinaTravel)",
+   "url": "https://www.chinatravel.com/lijiang/things-to-do"
+  }
+ ],
+ "c": "cn",
+ "area": "yunnan",
+ "months": [
+  {
+   "adj": 0,
+   "text": "Dry, sunny days and cold nights. Quiet and clear, good for mountain views."
+  },
+  {
+   "adj": 0,
+   "text": "Sunny and mild by day. Chinese New Year brings crowds for about a week."
+  },
+  {
+   "adj": 0,
+   "text": "Spring blossom, dry air and comfortable days. A very good month."
+  },
+  {
+   "adj": 0,
+   "text": "Warm and dry, great for cycling. Dali holds its Third Month Fair around now."
+  },
+  {
+   "adj": 0,
+   "text": "Warm, with the first rains. Avoid the crowded holiday of 1 to 5 May."
+  },
+  {
+   "adj": 0,
+   "text": "The rainy season starts. Green fields, more cloud over the mountains."
+  },
+  {
+   "adj": 0,
+   "text": "Rainy and full of Chinese holidaymakers. Mountain views are often hidden."
+  },
+  {
+   "adj": 0,
+   "text": "The wettest month and still busy. Mountain roads can be blocked."
+  },
+  {
+   "adj": 0,
+   "text": "Rain slowly eases. Late September is often pleasant."
+  },
+  {
+   "adj": 0,
+   "text": "Clear air and mild days. Skip 1 to 7 October, when it is packed."
+  },
+  {
+   "adj": 0,
+   "text": "One of the best months: dry, clear and calm after the holidays."
+  },
+  {
+   "adj": 0,
+   "text": "Dry and bright with cold nights. Good snow views and fewer people."
+  }
+ ],
+ "places": [
+  {
+   "id": "lijiang-old-town",
+   "en": "Lijiang Old Town",
+   "he": "העיר העתיקה של ליג׳יאנג",
+   "local": "丽江古城（大研古城）",
+   "ll": [
+    26.872,
+    100.236
+   ],
+   "address": "云南省丽江市古城区大研古城",
+   "art": "village",
+   "cats": [
+    "village",
+    "history",
+    "night"
+   ],
+   "rank": 1,
+   "fame": 5,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "short": "Canals, stone lanes and wooden houses of the Naxi",
+   "desc": "An old town of the Naxi people, with canals, small bridges and wooden houses, on the UNESCO list. It is very busy and full of shops. It is still beautiful early in the morning, and it is the easiest base for the mountain and the gorge.",
+   "do": [
+    {
+     "t": "Walk before 8:00",
+     "x": "Start at Sifang Square and follow the water uphill. The lanes are almost empty then."
+    },
+    {
+     "t": "Visit the Mu Mansion",
+     "x": "This was the home of the family that ruled the town. Entry is about ¥40."
+    },
+    {
+     "t": "Hear Naxi music",
+     "x": "Ask your guesthouse about a small concert of old Naxi music in the evening."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Cured pork rib hot pot",
+     "local": "腊排骨火锅",
+     "x": "A salty, warming pot that people share. Ask for a small one if you are alone."
+    },
+    {
+     "name": "Lijiang baba",
+     "local": "丽江粑粑",
+     "x": "A thick fried flatbread, sweet or salty, that is good for breakfast."
+    }
+   ],
+   "story": "The Naxi built the town around water, so canals run past the doors. A strong earthquake hit the area in 1996. Many wooden houses stayed standing better than newer concrete ones. The town was repaired in the old style, and in 1997 UNESCO added it to its list.",
+   "best": "Early morning in March, April, October or November. Stay away in the Chinese holidays.",
+   "tip": "Save the Chinese name of your guesthouse and its gate, because the lanes all look the same at night.",
+   "skip": "Skip the loud bar street and the horse riding packages that people sell in town.",
+   "getThere": "From Lijiang railway station (丽江站) take bus 4, 18, 26 or 28 for ¥2, or a taxi for about ¥25.",
+   "hours": "Open all day. Sights inside have their own hours",
+   "closed": null,
+   "closedDays": [],
+   "price": "Old town fee ¥50, valid for a year. It is checked at some points",
+   "time": "half a day to a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Old Town of Lijiang - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Old_Town_of_Lijiang",
+     "lang": "en"
+    },
+    {
+     "title": "New 50-yuan fee for Lijiang Ancient Town (ECNS)",
+     "url": "https://www.ecns.cn/m/news/society/2025-07-18/detail-ihetkhrv8787025.shtml",
+     "lang": "en"
+    }
+   ],
+   "amount": 50,
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://en.wikipedia.org/wiki/Old_Town_of_Lijiang",
+    "title": "Old Town of Lijiang - Wikipedia"
+   }
+  },
+  {
+   "id": "dali-old-town",
+   "en": "Dali Old Town",
+   "he": "העיר העתיקה של דאלי",
+   "local": "大理古城",
+   "ll": [
+    25.694,
+    100.163
+   ],
+   "address": "云南省大理白族自治州大理市大理古城",
+   "art": "village",
+   "cats": [
+    "village",
+    "city",
+    "food"
+   ],
+   "rank": 2,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "A walled Bai town between a lake and mountains",
+   "desc": "The old town of the Bai people sits between Erhai Lake and the Cang Mountains. It has city gates, straight stone streets, markets and many cafes. It is touristy but relaxed and easy to like. It is a great base if you travel alone, because hostels are everywhere.",
+   "do": [
+    {
+     "t": "Walk Renmin Road",
+     "x": "This street (人民路) has small shops, street sellers and cafes. It is liveliest in the evening."
+    },
+    {
+     "t": "Visit the south gate",
+     "x": "Start at the south gate and walk north through the town to the other end."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Fried cheese sheets",
+     "local": "乳扇",
+     "x": "A thin Bai milk cheese that is fried or grilled, often with sweet sauce."
+    },
+    {
+     "name": "Three-course tea",
+     "local": "三道茶",
+     "x": "A Bai tea ritual with one bitter cup, one sweet cup and one with spices."
+    }
+   ],
+   "story": "This area was the heart of two kingdoms, Nanzhao and later Dali, that were not ruled by China. They lasted for centuries and traded with Tibet and Southeast Asia. In 1253 the army of Kublai Khan took the Dali kingdom. The Bai people still live here and keep their own language.",
+   "best": "March to May and September to November. Mornings are quiet, evenings are lively.",
+   "tip": "The train station is in Xiaguan, about 13 km away. Take the direct scenic bus (景区直通车) to the south gate for ¥5.",
+   "skip": "If you do not like loud bars, sleep in Caicun or Xizhou instead.",
+   "getThere": "From Dali station (大理站) take the scenic bus to the south gate, about 40 minutes, or bus 4 or 8 for ¥3.",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "half a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Things to do in Dali - TravelChinaGuide",
+     "url": "https://www.travelchinaguide.com/cityguides/yunnan/dali/things-to-do.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Dali City - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dali_City",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.travelchinaguide.com/cityguides/yunnan/dali/things-to-do.htm",
+    "title": "Things to do in Dali - TravelChinaGuide"
+   }
+  },
+  {
+   "id": "lijiang-yulong-glacier",
+   "en": "Jade Dragon Snow Mountain Glacier Cable Car",
+   "he": "הרכבל לקרחון בהר השלג של דרקון הירקן",
+   "local": "玉龙雪山冰川公园",
+   "ll": [
+    27.106,
+    100.196
+   ],
+   "address": "云南省丽江市玉龙纳西族自治县玉龙雪山景区",
+   "art": "mountain",
+   "cats": [
+    "mountain"
+   ],
+   "rank": 3,
+   "fame": 5,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "short": "A cable car to a glacier view at 4506 metres",
+   "desc": "The big cable car climbs to a platform at 4506 metres, and wooden stairs go up to 4680 metres. You stand next to ice and rock without any hiking skill. It is expensive and crowded, and tickets are hard to get. It is for you if you feel well at height.",
+   "do": [
+    {
+     "t": "Climb the boardwalk",
+     "x": "Go slowly and rest often. Turn back if you feel dizzy or your head hurts."
+    },
+    {
+     "t": "See Blue Moon Valley after",
+     "x": "The park bus stops at the blue lakes below, so do them after the cable car."
+    }
+   ],
+   "eat": [],
+   "story": "The Naxi people see this mountain as holy. Its highest peak is 5,596 metres and is much harder than it looks. It has been climbed only once, by two Americans in 1987. The cable car takes visitors to a point far below that summit.",
+   "best": "A clear morning from October to February. Wind often stops the cable car later in the day.",
+   "tip": "Tickets for the big cable car open about 7 days ahead at 20:00 and go very fast. The Trip.com app takes foreign cards.",
+   "skip": "If there are no tickets, take the smaller cable car to Spruce Meadow (云杉坪) instead.",
+   "getThere": "Take bus 101 from the old town area to the visitor centre at Ganhaizi (甘海子), about 1 hour and ¥15. Then use the park bus.",
+   "hours": "About 7:00 to 18:00, last entry 16:00",
+   "closed": "Can close in strong wind",
+   "closedDays": [],
+   "price": "About ¥100 entry and ¥140 for the big cable car with the park bus",
+   "time": "a full day",
+   "warn": "4680 metres can cause altitude sickness. Skip it if you have heart or lung problems.",
+   "why": "October to February give the clearest views and the best snow on the peaks",
+   "sources": [
+    {
+     "title": "Jade Dragon Snow Mountain guide",
+     "url": "https://chinafortravelers.com/guides/jade-dragon-snow-mountain/",
+     "lang": "en"
+    },
+    {
+     "title": "Jade Dragon Snow Mountain - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jade_Dragon_Snow_Mountain",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://chinafortravelers.com/guides/jade-dragon-snow-mountain/",
+    "title": "Jade Dragon Snow Mountain guide"
+   }
+  },
+  {
+   "id": "dali-erhai",
+   "en": "Erhai Lake cycling path",
+   "he": "שביל האופניים של אגם ארחאי",
+   "local": "洱海生态廊道",
+   "ll": [
+    25.705,
+    100.189
+   ],
+   "address": "云南省大理白族自治州大理市才村码头",
+   "art": "lake",
+   "cats": [
+    "water",
+    "fun"
+   ],
+   "rank": 4,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "Ride a bike along a big mountain lake",
+   "desc": "Erhai is a long lake under the Cang Mountains. On the west shore there is a path only for walkers and bicycles, past fields, villages and water. It is the best easy day in Dali. You do not need to ride the whole lake, a few hours are enough.",
+   "do": [
+    {
+     "t": "Rent a bicycle",
+     "x": "Rentals start at about ¥10 a day. E-bikes are not allowed on the lake path."
+    },
+    {
+     "t": "Ride to the S-bend",
+     "x": "Go from Caicun north to the S-shaped bend near Panxi (磻溪) and turn back when you are tired."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Sour and spicy fish",
+     "local": "酸辣鱼",
+     "x": "A Bai fish soup. Ask the price per weight before you order."
+    }
+   ],
+   "story": "The name means ear sea, because the lake is shaped like an ear. Bai fishermen here used to fish with trained birds called cormorants. A ring on the bird's neck stopped it from swallowing big fish. Today the shore is protected, and cars are kept away from parts of it.",
+   "best": "Start in the morning, before the midday sun and the crowds.",
+   "tip": "Take sunscreen and a wind jacket. The sun is strong at 2000 metres.",
+   "skip": "Do not try the full loop of about 120 km by bicycle unless you ride a lot.",
+   "getThere": "From Dali Old Town go to Caicun (才村), a short taxi or a 30 minute bike ride east.",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, bike rental from about ¥10",
+   "time": "3 hours to a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Erhai Lake - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Erhai_Lake",
+     "lang": "en"
+    },
+    {
+     "title": "Dali Biking Guide - ChinaTravel",
+     "url": "https://www.chinatravel.com/dali/dali-biking-guide",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Erhai_Lake",
+    "title": "Erhai Lake - Wikipedia"
+   }
+  },
+  {
+   "id": "dali-three-pagodas",
+   "en": "Three Pagodas of Chongsheng Temple",
+   "he": "שלוש הפגודות של מקדש צ׳ונגשנג",
+   "local": "崇圣寺三塔",
+   "ll": [
+    25.7087,
+    100.1472
+   ],
+   "address": "云南省大理白族自治州大理市大理古城北崇圣寺三塔文化旅游区",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "history"
+   ],
+   "rank": 5,
+   "fame": 5,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 75,
+   "short": "Three white towers that are the symbol of Dali",
+   "desc": "Three tall pagodas (Buddhist towers) stand with the mountains behind them. They are more than a thousand years old and survived many earthquakes. Behind them is a large temple that was rebuilt in recent times. Come for the towers and the view, and walk the temple only if you have energy.",
+   "do": [
+    {
+     "t": "Find the reflection pool",
+     "x": "A pond in the grounds reflects the three towers on a calm day."
+    },
+    {
+     "t": "Walk up through the temple",
+     "x": "The halls climb the hill. The view back to Erhai Lake gets better as you go."
+    }
+   ],
+   "eat": [],
+   "story": "The tallest tower was built in the 9th century, in the time of the Nanzhao kingdom. People tell that an earthquake in 1515 split it, and that another shake ten days later closed the crack. The old temple around the towers burned long ago, and the halls you see are new.",
+   "best": "A clear morning, when the sun is on the towers.",
+   "tip": "The inside of the pagodas is closed, so look from outside. The price may have gone up, so check.",
+   "skip": "Skip the electric cart if you like to walk.",
+   "getThere": "The park is just north of Dali Old Town. Take a short taxi or ride a bike.",
+   "hours": "About 7:10-19:00 from May to October, 7:30-18:30 from November to April",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥75",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Three Pagodas - TravelChinaGuide",
+     "url": "https://www.travelchinaguide.com/attraction/yunnan/dali/3pagodas.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Three Pagodas - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Three_Pagodas",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.travelchinaguide.com/attraction/yunnan/dali/3pagodas.htm",
+    "title": "Three Pagodas - TravelChinaGuide"
+   }
+  },
+  {
+   "id": "lijiang-blue-moon-valley",
+   "en": "Blue Moon Valley",
+   "he": "עמק הירח הכחול",
+   "local": "蓝月谷",
+   "ll": [
+    27.13,
+    100.24
+   ],
+   "address": "云南省丽江市玉龙纳西族自治县玉龙雪山景区蓝月谷",
+   "art": "lake",
+   "cats": [
+    "water",
+    "mountain"
+   ],
+   "rank": 6,
+   "fame": 5,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "short": "Milky blue pools under a snow mountain",
+   "desc": "A chain of blue-green pools and low waterfalls lies at the foot of Jade Dragon Snow Mountain. The paths are easy and the height is much lower than the glacier. It is good if you do not want to go very high, or as the second half of a mountain day.",
+   "do": [
+    {
+     "t": "Walk along the pools",
+     "x": "Follow the path from the lowest pool upwards. Carts are there if you are tired."
+    },
+    {
+     "t": "Look back at the peaks",
+     "x": "On a clear day the snow peaks stand right above the water."
+    }
+   ],
+   "eat": [],
+   "story": "The water comes from snow and ice high on the mountain. Minerals in it give the pale blue colour. After heavy summer rain the pools can turn cloudy and brown or white. Its old name is White Water River, and the new name comes from the curved shape of the valley.",
+   "best": "A dry, sunny day outside the summer rains, when the water is clear.",
+   "tip": "You pay the mountain entry and the park bus. You do not need a cable car ticket for the valley.",
+   "skip": "Skip the paid photo spots with yaks.",
+   "getThere": "Take bus 101 to the visitor centre at Ganhaizi (甘海子), then the park bus to Blue Moon Valley (蓝月谷).",
+   "hours": "Daytime, with the mountain park",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥100 mountain entry and ¥20 park bus",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Blue Moon Valley - TravelChinaGuide",
+     "url": "https://www.travelchinaguide.com/attraction/yunnan/lijiang/white-water-river.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Jade Dragon Snow Mountain - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jade_Dragon_Snow_Mountain",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.travelchinaguide.com/attraction/yunnan/lijiang/white-water-river.htm",
+    "title": "Blue Moon Valley - TravelChinaGuide"
+   }
+  },
+  {
+   "id": "dali-cangshan",
+   "en": "Cang Mountains cable cars",
+   "he": "הרי צאנג והרכבלים",
+   "local": "苍山",
+   "ll": [
+    25.702,
+    100.137
+   ],
+   "address": "云南省大理白族自治州大理市苍山洗马潭索道下站",
+   "art": "mountain",
+   "cats": [
+    "mountain"
+   ],
+   "rank": 7,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "short": "Cable cars and a high path above Dali",
+   "desc": "The Cang Mountains rise right behind the old town. Cable cars take you up, and the Jade Cloud Road is a flat stone path along the side of the range. The highest line goes to Xima Pool at about 3900 metres. Choose by your energy, your money and the weather.",
+   "do": [
+    {
+     "t": "Walk the Jade Cloud Road",
+     "x": "Take the Gantong cable car (感通索道) and walk part of the flat path with lake views."
+    },
+    {
+     "t": "Go up to Xima Pool",
+     "x": "This high cable car (洗马潭索道) is for a clear day. Take warm clothes."
+    }
+   ],
+   "eat": [],
+   "story": "The Chinese word for marble is Dali stone (大理石), after this place. The stone was cut from these mountains, and people liked pieces whose lines look like a painted landscape. You can still see such marble in shops and in old Bai houses.",
+   "best": "A clear day from October to April, going up in the morning.",
+   "tip": "Look at the mountain before you pay. In cloud you will see nothing from the top.",
+   "skip": "Skip summit hikes alone. They need a guide.",
+   "getThere": "Take a short taxi from Dali Old Town to the lower station of the cable car you chose.",
+   "hours": "Daytime, cable cars stop in the afternoon",
+   "closed": "Can close in wind or rain",
+   "closedDays": [],
+   "price": "Return about ¥80 to ¥110 for Gantong and ¥300 for Xima Pool, plus park entry. Check",
+   "time": "half a day",
+   "warn": "Xima Pool is high and cold. Go slowly.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Cang Mountain - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cang_Mountain",
+     "lang": "en"
+    },
+    {
+     "title": "Cangshan cable car guide",
+     "url": "https://travelchinawith.me/attractions/yunnan/dali/cangshan-cable-cars/",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://en.wikipedia.org/wiki/Cang_Mountain",
+    "title": "Cang Mountain - Wikipedia"
+   }
+  },
+  {
+   "id": "lijiang-black-dragon-pool",
+   "en": "Black Dragon Pool",
+   "he": "בריכת הדרקון השחור",
+   "local": "黑龙潭公园",
+   "ll": [
+    26.888,
+    100.233
+   ],
+   "address": "云南省丽江市古城区民主路黑龙潭公园",
+   "art": "garden",
+   "cats": [
+    "garden",
+    "water"
+   ],
+   "rank": 8,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "short": "A park pond with the snow mountain behind it",
+   "desc": "This park is a short walk north of the old town. A white stone bridge and a pavilion stand in the water, and on clear days the snow mountain is behind them. It is the classic Lijiang photo. It is also a calm place to sit after the crowded lanes.",
+   "do": [
+    {
+     "t": "Take the classic photo",
+     "x": "Stand on the south side of the pond and look north to the bridge and the mountain."
+    },
+    {
+     "t": "See the Five Phoenix Tower",
+     "x": "An old wooden hall with many curved roof corners, moved here from a temple."
+    }
+   ],
+   "eat": [],
+   "story": "The pool is fed by springs under a hill, and its water flows on into the canals of the old town. In some dry years the springs stopped and the pool was almost empty. So the mirror view is not promised, and local people watch the water level with care.",
+   "best": "A clear morning in the dry season, when the mountain is out.",
+   "tip": "Check the sky first. In cloud you will not see the mountain.",
+   "skip": null,
+   "getThere": "Walk about 15 minutes north from the old town along the canal to Black Dragon Pool (黑龙潭).",
+   "hours": "Daytime",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free if you paid the ¥50 old town fee",
+   "time": "1 hour",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Black Dragon Pool Park - TravelChinaGuide",
+     "url": "https://www.travelchinaguide.com/attraction/yunnan/lijiang/heilongtan.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Things to do in Lijiang - ChinaTravel",
+     "url": "https://www.chinatravel.com/lijiang/things-to-do",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.travelchinaguide.com/attraction/yunnan/lijiang/heilongtan.htm",
+    "title": "Black Dragon Pool Park - TravelChinaGuide"
+   }
+  },
+  {
+   "id": "lijiang-shuhe",
+   "en": "Shuhe Old Town",
+   "he": "העיר העתיקה שוחה",
+   "local": "束河古镇",
+   "ll": [
+    26.921,
+    100.206
+   ],
+   "address": "云南省丽江市古城区束河古镇",
+   "art": "village",
+   "cats": [
+    "village",
+    "cafe"
+   ],
+   "rank": 9,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "A calmer sister of Lijiang Old Town",
+   "desc": "Shuhe is a small old town a few kilometres from Lijiang, with clear streams, stone lanes and cafes. It has shops too, but it is slower and has more room. Many travellers sleep here to get quiet nights. It is a nice half day by bus or taxi.",
+   "do": [
+    {
+     "t": "Follow the stream",
+     "x": "Walk from the main square along the water to the old stone bridge."
+    },
+    {
+     "t": "Sit in a courtyard cafe",
+     "x": "Choose a place off the main street, where it is quieter and often cheaper."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Chickpea jelly",
+     "local": "鸡豆凉粉",
+     "x": "A Lijiang snack of bean jelly, eaten cold with sauce or fried hot."
+    }
+   ],
+   "story": "Shuhe was a stop on the Tea Horse Road, the mountain trade route to Tibet. Its people were known for leather work and shoes for the caravans. UNESCO lists it together with the old town of Lijiang and the village of Baisha.",
+   "best": "A weekday afternoon in spring or autumn.",
+   "tip": "Join it with Baisha in one day, because they are on the same side of the city.",
+   "skip": null,
+   "getThere": "Shuhe (束河) is about 4 km northwest of the old town. Take a city bus or a short taxi.",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free to walk. The ¥50 old town fee may be checked",
+   "time": "3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Old Town of Lijiang - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Old_Town_of_Lijiang",
+     "lang": "en"
+    },
+    {
+     "title": "Things to do in Lijiang - ChinaTravel",
+     "url": "https://www.chinatravel.com/lijiang/things-to-do",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Old_Town_of_Lijiang",
+    "title": "Old Town of Lijiang - Wikipedia"
+   }
+  },
+  {
+   "id": "lijiang-lugu-lige",
+   "en": "Lugu Lake: Lige and the Yunnan shore",
+   "he": "אגם לוגו: ליגה והגדה של יונאן",
+   "local": "泸沽湖里格半岛",
+   "ll": [
+    27.737,
+    100.757
+   ],
+   "address": "云南省丽江市宁蒗彝族自治县永宁镇里格村",
+   "art": "lake",
+   "cats": [
+    "water",
+    "village"
+   ],
+   "rank": 10,
+   "fame": 4,
+   "fit": 5,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 70,
+   "short": "A clear mountain lake and Mosuo villages",
+   "desc": "Lugu is a high, clear lake on the border of Yunnan and Sichuan. It is the home of the Mosuo people, where families follow the mother's line. Lige is a small village on a peninsula with guesthouses on the water. Come for two or three slow days with a sunrise and a bike ride.",
+   "do": [
+    {
+     "t": "Ride part of the loop",
+     "x": "The road around the lake is about 70 km with hills. An e-bike helps a lot."
+    },
+    {
+     "t": "Take a wooden boat",
+     "x": "Local boatmen row long narrow boats. Agree on the price before you get in."
+    },
+    {
+     "t": "Climb Gemu Mountain",
+     "x": "A cable car goes up the goddess mountain for a view of the whole lake."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Cured pork",
+     "local": "猪膘肉",
+     "x": "A Mosuo food: fatty salted pork kept for a long time."
+    }
+   ],
+   "story": "Many Mosuo families are led by women, and children stay with the mother's family. In the custom called walking marriage, a partner visits at night and goes home in the morning. Tourists often hear a simple and romantic version. Real family life is more serious, so listen with respect.",
+   "best": "April to May and September to November, at sunrise.",
+   "tip": "The entry ticket may need booking ahead in WeChat with your passport, so check. Book rooms early for holidays.",
+   "skip": "Skip the trip if you have only one day, because the road takes too long.",
+   "getThere": "Take a coach from Lijiang express bus station (丽江高快客运站) to Lige or Daluoshui, about 4 to 6 hours and ¥65 to ¥98.",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Lake entry about ¥70 to ¥80, boats and cable car extra",
+   "time": "2 to 3 days",
+   "warn": "The mountain road is winding and can be slow or blocked after rain.",
+   "why": "April, May and September to November are clear, with calm water",
+   "sources": [
+    {
+     "title": "Lugu Lake - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lugu_Lake",
+     "lang": "en"
+    },
+    {
+     "title": "泸沽湖门票信息 - 新浪",
+     "url": "https://www.sina.cn/gc/article/nkfevft6324017.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://en.wikipedia.org/wiki/Lugu_Lake",
+    "title": "Lugu Lake - Wikipedia"
+   }
+  },
+  {
+   "id": "dali-shuanglang",
+   "en": "Shuanglang",
+   "he": "שואנגלאנג",
+   "local": "双廊古镇",
+   "ll": [
+    25.907,
+    100.19
+   ],
+   "address": "云南省大理白族自治州大理市双廊镇",
+   "art": "lake",
+   "cats": [
+    "village",
+    "water",
+    "cafe"
+   ],
+   "rank": 11,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "A lakeside village with cafes and sunsets",
+   "desc": "Shuanglang is on the east shore of Erhai Lake and looks across the water to the Cang Mountains. It has narrow lanes, a small peninsula and many cafes with terraces. It is popular and commercial. Come for the afternoon light and the view, or sleep there for the morning.",
+   "do": [
+    {
+     "t": "Walk Yuji peninsula",
+     "x": "The small peninsula (玉几岛) has lanes by the water. Entry is about ¥15."
+    },
+    {
+     "t": "Watch the sunset",
+     "x": "Pick a terrace that faces west and check the price of a drink first."
+    }
+   ],
+   "eat": [],
+   "story": "Shuanglang was a plain fishing village. The famous dancer Yang Liping, a Bai woman from the Dali area, built a house on the tip of the peninsula. Visitors started to come, guesthouses followed, and the village became one of the best known spots on the lake.",
+   "best": "A weekday afternoon in spring or autumn.",
+   "tip": "The direct bus from the old town area costs about ¥40 and takes about 1 hour.",
+   "skip": "If you want quiet, choose Xizhou or Caicun.",
+   "getThere": "Take the scenic bus (景区直通车) from Dali Old Town or the Three Pagodas to Shuanglang (双廊).",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, the peninsula about ¥15",
+   "time": "half a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Things to do in Dali - TravelChinaGuide",
+     "url": "https://www.travelchinaguide.com/cityguides/yunnan/dali/things-to-do.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Erhai Lake - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Erhai_Lake",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.travelchinaguide.com/cityguides/yunnan/dali/things-to-do.htm",
+    "title": "Things to do in Dali - TravelChinaGuide"
+   }
+  },
+  {
+   "id": "dali-xizhou",
+   "en": "Xizhou village",
+   "he": "הכפר שיג׳ואו",
+   "local": "喜洲古镇",
+   "ll": [
+    25.852,
+    100.129
+   ],
+   "address": "云南省大理白族自治州大理市喜洲镇",
+   "art": "village",
+   "cats": [
+    "village",
+    "history",
+    "food"
+   ],
+   "rank": 12,
+   "fame": 4,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "White Bai courtyard houses among rice fields",
+   "desc": "Xizhou is a Bai town north of Dali, with white houses, painted gates and open fields. It is calmer than the old town and a good place to see how the houses were built. Eat the local flatbread, walk to the fields, and stay the night if you want quiet.",
+   "do": [
+    {
+     "t": "Visit a courtyard house",
+     "x": "Some large old family houses are open. Look at the screen wall that faces the gate."
+    },
+    {
+     "t": "Walk into the fields",
+     "x": "The fields start at the edge of town, with the mountains behind them."
+    },
+    {
+     "t": "Try tie-dye",
+     "x": "Nearby Zhoucheng village (周城) is known for blue tie-dye, and workshops let you try."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Xizhou baba",
+     "local": "喜洲粑粑",
+     "x": "A round flatbread baked between two fires, sweet or with meat. Eat it hot."
+    }
+   ],
+   "story": "Merchants from Xizhou grew rich on long trade routes and built the big houses you see. During the war with Japan, Huazhong University moved here from Wuhan, far from the fighting. Students studied in local temples and halls until 1946.",
+   "best": "Morning, for the market and soft light on the walls.",
+   "tip": "Come by bicycle on the lake path if you like riding. It is a long but pretty way.",
+   "skip": null,
+   "getThere": "Take a local bus or a taxi north from Dali Old Town to Xizhou (喜洲).",
+   "hours": "Open all day, houses in the daytime",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free to walk, some houses charge",
+   "time": "half a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "喜洲镇 - 维基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E5%96%9C%E6%B4%B2%E9%95%87",
+     "lang": "zh"
+    },
+    {
+     "title": "Things to do in Dali - TravelChinaGuide",
+     "url": "https://www.travelchinaguide.com/cityguides/yunnan/dali/things-to-do.htm",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://zh.wikipedia.org/wiki/%E5%96%9C%E6%B4%B2%E9%95%87",
+    "title": "喜洲镇 - 维基百科"
+   }
+  },
+  {
+   "id": "lijiang-baisha",
+   "en": "Baisha village",
+   "he": "הכפר באישה",
+   "local": "白沙古镇",
+   "ll": [
+    26.958,
+    100.218
+   ],
+   "address": "云南省丽江市玉龙纳西族自治县白沙古镇",
+   "art": "village",
+   "cats": [
+    "village",
+    "history"
+   ],
+   "rank": 13,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "An old Naxi village with murals and mountain views",
+   "desc": "Baisha was a centre of the Naxi before Lijiang grew. It is a small village of low stone and wood houses with the snow mountain right above the street. Old temple paintings, the Baisha murals, are its main sight. It suits you if you want calm and local craft.",
+   "do": [
+    {
+     "t": "See the murals",
+     "x": "The wall paintings mix Buddhist, Daoist and Tibetan figures. The ticket is about ¥30."
+    },
+    {
+     "t": "Watch embroidery",
+     "x": "Some workshops in the village show Naxi embroidery. You do not have to buy."
+    }
+   ],
+   "eat": [],
+   "story": "The murals were painted mostly in the Ming period, when the local ruling family brought painters of different traditions together. That is why one wall can hold figures from three religions. Some paintings were damaged in the 20th century, and what is left is protected.",
+   "best": "A clear morning, when the mountain shows above the main street.",
+   "tip": "Rent a bicycle and ride between Shuhe and Baisha on flat roads.",
+   "skip": null,
+   "getThere": "Take a city bus or a taxi about 10 km north from Lijiang to Baisha (白沙).",
+   "hours": "Village all day, murals in the daytime",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free to walk, murals about ¥30. The ¥50 old town fee may be checked",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Old Town of Lijiang - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Old_Town_of_Lijiang",
+     "lang": "en"
+    },
+    {
+     "title": "Baisha Murals - Trip.com",
+     "url": "https://www.trip.com/travel-guide/attraction/yulong/baisha-murals-75921",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Old_Town_of_Lijiang",
+    "title": "Old Town of Lijiang - Wikipedia"
+   }
+  },
+  {
+   "id": "dali-shaxi",
+   "en": "Shaxi Ancient Town",
+   "he": "העיירה העתיקה שאשי",
+   "local": "沙溪古镇",
+   "ll": [
+    26.322,
+    99.855
+   ],
+   "address": "云南省大理白族自治州剑川县沙溪镇寺登街",
+   "art": "village",
+   "cats": [
+    "village",
+    "history"
+   ],
+   "rank": 14,
+   "fame": 3,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "short": "A quiet market town on an old tea route",
+   "desc": "Shaxi has a stone square with an old theatre stage and a temple, an arched bridge over the river and fields all around. It is much calmer than Dali or Lijiang. Stay one night, walk at sunset and in the early morning, and do very little. That is the point.",
+   "do": [
+    {
+     "t": "Stand on Yujin Bridge",
+     "x": "The arched bridge (玉津桥) is lovely in the morning mist."
+    },
+    {
+     "t": "Come on Friday",
+     "x": "The weekly market is still a real one, where villagers buy and sell."
+    },
+    {
+     "t": "See Shibao Mountain",
+     "x": "Buddhist carvings in caves are a half day trip. The ticket is about ¥50."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Milk cheese cake",
+     "local": "乳饼",
+     "x": "A firm fresh cheese from the Jianchuan area, fried or steamed."
+    }
+   ],
+   "story": "Horse caravans carried tea through here to Tibet and Burma, and the town lived from them. When the roads changed, Shaxi was forgotten and slowly fell apart. In 2001 its market square went on a world list of sites in danger. Then a Swiss university and the county repaired it.",
+   "best": "October, November or March to May. Sleep there to have the quiet hours.",
+   "tip": "Since 2026 there is a direct bus from Dali Old Town, about 2.5 to 3 hours. Book it in the DiDi app (滴滴站点巴士).",
+   "skip": "If you want nightlife or many sights, stay in Dali.",
+   "getThere": "Take the direct bus from Dali Old Town, or a coach to Jianchuan (剑川) and then a minibus. From Lijiang there is a shuttle of about 1.5 hours.",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 to 2 days",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Shaxi - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Shaxi,_Yunnan",
+     "lang": "en"
+    },
+    {
+     "title": "剑川沙溪古镇 - 携程",
+     "url": "https://gs.ctrip.com/html5/you/sight/2215/128356.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Shaxi,_Yunnan",
+    "title": "Shaxi - Wikipedia"
+   }
+  },
+  {
+   "id": "lijiang-lugu-caohai",
+   "en": "Lugu Lake: Caohai marsh and bridge",
+   "he": "אגם לוגו: ביצת צאוחאי והגשר",
+   "local": "泸沽湖草海走婚桥",
+   "ll": [
+    27.696,
+    100.85
+   ],
+   "address": "四川省凉山彝族自治州盐源县泸沽湖镇草海",
+   "art": "lake",
+   "cats": [
+    "water",
+    "village"
+   ],
+   "rank": 15,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "short": "A long wooden bridge over a reed marsh",
+   "desc": "On the Sichuan side of Lugu Lake the water turns into a wide field of reeds. A long wooden bridge, the walking marriage bridge, crosses it. This side is calmer than the Yunnan side. Go by bike or car from Lige as part of a loop around the lake.",
+   "do": [
+    {
+     "t": "Cross the bridge",
+     "x": "Walk over the reeds and look for birds. The light is best late in the day."
+    },
+    {
+     "t": "Stop at Nüshen Bay",
+     "x": "This quiet bay (女神湾) on the Sichuan side is good for the sunset."
+    }
+   ],
+   "eat": [],
+   "story": "The bridge got its name from the Mosuo custom of walking marriage. People say that men crossed it at night to visit their partners in villages on the other side of the marsh. It is told to every visitor, so take it as a local story and not as a full picture.",
+   "best": "A dry afternoon in spring or autumn.",
+   "tip": "Ask if your lake ticket is valid on both sides before you cross to Sichuan.",
+   "skip": "Skip it if you have only one day at the lake and stay near Lige.",
+   "getThere": "From Lige or Daluoshui take a shared car or an e-bike around the lake to Caohai (草海).",
+   "hours": "Daytime",
+   "closed": null,
+   "closedDays": [],
+   "price": "Included in the lake entry of about ¥70",
+   "time": "half a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Lugu Lake - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lugu_Lake",
+     "lang": "en"
+    },
+    {
+     "title": "泸沽湖门票信息 - 新浪",
+     "url": "https://www.sina.cn/gc/article/nkfevft6324017.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Lugu_Lake",
+    "title": "Lugu Lake - Wikipedia"
+   }
+  },
+  {
+   "id": "dali-jizu-mountain",
+   "en": "Jizu Mountain",
+   "he": "הר ג׳יזו",
+   "local": "鸡足山",
+   "ll": [
+    25.9469,
+    100.3913
+   ],
+   "address": "云南省大理白族自治州宾川县鸡足山景区",
+   "art": "mountain",
+   "cats": [
+    "mountain",
+    "temple"
+   ],
+   "rank": 16,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "short": "A Buddhist mountain with a sunrise from the top",
+   "desc": "Jizu is a holy mountain with temples in the forest and a pagoda on the summit. A shuttle and a cable car do most of the climb, or you walk the stone steps. It is for you if you like temples, forest and quiet. Sleep near the top for the sunrise.",
+   "do": [
+    {
+     "t": "Reach the Golden Summit",
+     "x": "Take the cable car (about ¥75 return) and walk the last part to the pagoda."
+    },
+    {
+     "t": "Eat temple food",
+     "x": "Some monasteries serve simple vegetarian meals to visitors."
+    }
+   ],
+   "eat": [],
+   "story": "The name means chicken foot, because the ridges spread like toes. Buddhists believe that Mahakasyapa, a close student of the Buddha, waits inside this mountain. He holds the Buddha's robe to give it to the Buddha of the future. Pilgrims from China and Tibet have come for centuries.",
+   "best": "October, November, March or April. In July and August fog often covers the top.",
+   "tip": "Leave Dali early, because buses go only in the morning. Take warm layers for the summit at 3240 metres.",
+   "skip": "Skip it if you have only two days in Dali.",
+   "getThere": "From the Dali east bus station (大理汽车客运东站) take the direct bus to Jizu Mountain (鸡足山), or go by way of Binchuan (宾川).",
+   "hours": "Shuttle and cable car about 8:30 to 17:30, check",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥60 entry, cable car ¥75 return, shuttle extra",
+   "time": "a full day or overnight",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "鸡足山 - 维基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E9%B8%A1%E8%B6%B3%E5%B1%B1",
+     "lang": "zh"
+    },
+    {
+     "title": "宾川鸡足山索道 - 携程",
+     "url": "https://gs.ctrip.com/html5/you/sight/pajang1479659/1827132.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://zh.wikipedia.org/wiki/%E9%B8%A1%E8%B6%B3%E5%B1%B1",
+    "title": "鸡足山 - 维基百科"
+   }
+  },
+  {
+   "id": "dali-weishan",
+   "en": "Weishan Ancient Town",
+   "he": "העיירה העתיקה ווישאן",
+   "local": "巍山古城",
+   "ll": [
+    25.228,
+    100.307
+   ],
+   "address": "云南省大理白族自治州巍山彝族回族自治县南诏镇",
+   "art": "village",
+   "cats": [
+    "village",
+    "food",
+    "history"
+   ],
+   "rank": 17,
+   "fame": 2,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "short": "A real local town with great cheap food",
+   "desc": "Weishan is an old town south of Dali where people still live their normal lives. There are straight old streets, a big gate tower, markets and food stalls, and very few foreigners. It is an easy day trip by train. Come hungry.",
+   "do": [
+    {
+     "t": "Walk Nanzhao old street",
+     "x": "The main lane (南诏古街) runs past the Gongchen gate tower."
+    },
+    {
+     "t": "Climb Weibao Mountain",
+     "x": "Daoist temples in the forest, about 10 km out. The ticket is about ¥40."
+    }
+   ],
+   "eat": [
+    {
+     "name": "One-strand noodles",
+     "local": "一根面",
+     "x": "The whole bowl is made from one long noodle."
+    },
+    {
+     "name": "Pea porridge",
+     "local": "稀豆粉",
+     "x": "A thick warm porridge of peas, eaten for breakfast."
+    }
+   ],
+   "story": "The Nanzhao kingdom began in this valley and later ruled much of Yunnan. The gate tower in the middle of town was first built in 1389. It burned in January 2015 and was built again, so the wood you see now is new.",
+   "best": "Spring or autumn, in the morning when the market is busy.",
+   "tip": "The train from Dali takes about 22 minutes and costs about ¥20. Then take the shuttle for ¥2.",
+   "skip": null,
+   "getThere": "Take a train from Dali station to Weishan station (巍山站), then the shuttle (摆渡车) to the old town.",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "half a day to a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "巍山古城 - 维基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B7%8D%E5%B1%B1%E5%8F%A4%E5%9F%8E",
+     "lang": "zh"
+    },
+    {
+     "title": "Weishan Ancient City - TravelChinaGuide",
+     "url": "https://travelchinaguide.com/attraction/yunnan/dali/weishan-ancient-city.htm",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://zh.wikipedia.org/wiki/%E5%B7%8D%E5%B1%B1%E5%8F%A4%E5%9F%8E",
+    "title": "巍山古城 - 维基百科"
+   }
+  },
+  {
+   "id": "dali-nuodeng",
+   "en": "Nuodeng salt village",
+   "he": "כפר המלח נואודנג",
+   "local": "诺邓古村",
+   "ll": [
+    25.867,
+    99.3912
+   ],
+   "address": "云南省大理白族自治州云龙县诺邓镇诺邓村",
+   "art": "village",
+   "cats": [
+    "village",
+    "history",
+    "food"
+   ],
+   "rank": 18,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "short": "A steep old salt village famous for ham",
+   "desc": "Nuodeng is a small Bai village built up a hillside, with stone steps, old courtyards and an ancient salt well. It is famous for its salted ham. It is far and quiet. Choose it if you like real villages and do not mind a bus ride and many stairs.",
+   "do": [
+    {
+     "t": "See the salt well",
+     "x": "The well and the small salt museum show how salt was boiled from salty water."
+    },
+    {
+     "t": "Climb to Yuhuang Pavilion",
+     "x": "Stone lanes lead up to temples (玉皇阁) with a view over the roofs."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Nuodeng ham",
+     "local": "诺邓火腿",
+     "x": "Ham cured with the local salt, eaten steamed or fried. Old ham is also eaten raw."
+    }
+   ],
+   "story": "For about a thousand years the village lived from its salt well, and horse caravans took the salt away. When that trade ended, it became a sleepy place. In 2012 the television series A Bite of China showed its ham, and suddenly people all over China wanted it.",
+   "best": "A dry spring or autumn day, with a night in the village.",
+   "tip": "Pack light, because you carry your bag up stairs. In the rainy months check that the road is open.",
+   "skip": "Skip it if you are short of time.",
+   "getThere": "Take a minibus from Dali Xingshenglu station (兴盛路客运站) to Yunlong (云龙), about 3 to 3.5 hours, then a small car up.",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Nuodeng Village - Trip.com",
+     "url": "https://www.trip.com/travel-guide/city/nuodeng-village-10520878/",
+     "lang": "en"
+    },
+    {
+     "title": "In pictures: China's village of salt - Al Jazeera",
+     "url": "https://www.aljazeera.com/gallery/2013/12/11/in-pictures-chinas-village-of-salt",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.trip.com/travel-guide/city/nuodeng-village-10520878/",
+    "title": "Nuodeng Village - Trip.com"
+   }
+  }
+ ]
+}

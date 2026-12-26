@@ -99,9 +99,10 @@ The site has two languages. English texts are in `src/data`, and the same files 
 | How the visa plan is written | `src/lib/itinerary.mjs` |
 | Special days on Today | `src/data/today.json` |
 | Emergency numbers and phrases | `src/data/emergency.json` |
+| China | the same files as the other countries, with `cn`. Prices there are in yuan and written ¥ |
 | Areas and which region is in which | `src/data/areas.mjs` |
 | Width of the side bar and of the map beside a page | `--side` and `--pane` in `src/styles/main.css` |
-| The 18 drawings | `src/lib/art.mjs` |
+| The 19 drawings | `src/lib/art.mjs` |
 | Look of the map | `public/map/style.json` |
 | Exchange rates | `src/data/rates.json` |
 

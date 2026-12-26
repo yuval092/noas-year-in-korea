@@ -1,0 +1,1415 @@
+{
+ "id": "shangri-la",
+ "en": "Shangri-La and the gorges",
+ "he": "שנגרי-לה והקניונים",
+ "local": "香格里拉·怒江",
+ "pin": [
+  27.83,
+  99.71
+ ],
+ "tagline": "Tibetan Yunnan, holy peaks and deep river gorges",
+ "intro": "This is the high northwest corner of Yunnan. You find a Tibetan town with golden monasteries, a famous river gorge, a holy mountain at sunrise and a quiet river valley. Come from Lijiang by train, sleep a few nights in Shangri-La, and only then go higher or further.",
+ "climate": [
+  [
+   6.9,
+   57,
+   12
+  ],
+  [
+   7.8,
+   59,
+   15
+  ],
+  [
+   9.9,
+   62,
+   31
+  ],
+  [
+   13,
+   64,
+   27
+  ],
+  [
+   16.8,
+   66,
+   45
+  ],
+  [
+   19.7,
+   70,
+   72
+  ],
+  [
+   19.4,
+   78,
+   160
+  ],
+  [
+   19.2,
+   79,
+   156
+  ],
+  [
+   17.9,
+   77,
+   80
+  ],
+  [
+   14.9,
+   70,
+   33
+  ],
+  [
+   11.6,
+   61,
+   9
+  ],
+  [
+   8.9,
+   55,
+   4
+  ]
+ ],
+ "station": {
+  "name": "Shangri-La (3,342 m), 1991-2020",
+  "url": "https://en.wikipedia.org/wiki/Shangri-La,_Yunnan"
+ },
+ "weather": "The plateau is cool all year and cold at night. July and August are rainy. October and November are clearest, winter is bright and freezing, and the lower gorges are warmer.",
+ "getThere": [
+  {
+   "from": "Seoul",
+   "how": "Fly to Kunming or Lijiang, often with one change, and check current flights. Then continue by train."
+  },
+  {
+   "from": "Lijiang",
+   "how": "Take the fast train to Shangri-La Station (香格里拉站), about 1 hour 10 minutes to 1.5 hours and ¥49 to ¥70."
+  },
+  {
+   "from": "Kunming",
+   "how": "Direct trains take a bit over 5 hours. There are also flights to Diqing Shangri-La airport (迪庆香格里拉机场)."
+  },
+  {
+   "from": "Dali, for the Nujiang valley",
+   "how": "A coach from Dali Xiaguan station (大理下关客运站) to Liuku (六库) takes about 2.5 to 3 hours and costs ¥68 to ¥88."
+  }
+ ],
+ "getAround": "Town is easy on foot, and buses and taxis reach the nearby sights. For the mountains use coaches from Shangri-La bus station or a shared van (拼车, you pay for one seat). Buses to far places are few and leave early. Winter ice on high passes and summer landslides can cancel them.",
+ "stay": [
+  {
+   "area": "Dukezong old town, Shangri-La",
+   "why": "Guesthouses, food and walking distance to the big prayer wheel. A good place to adjust to 3,300 m."
+  },
+  {
+   "area": "Feilaisi, near Deqin",
+   "why": "Rooms face the holy mountain, so you can see sunrise without going far."
+  },
+  {
+   "area": "Laomudeng or Bingzhongluo, Nujiang",
+   "why": "Small village guesthouses for a slow stay above the river."
+  }
+ ],
+ "food": [
+  {
+   "name": "Yak hotpot",
+   "local": "牦牛肉火锅",
+   "text": "A warming shared pot, the usual dinner on cold evenings."
+  },
+  {
+   "name": "Butter tea",
+   "local": "酥油茶",
+   "text": "Salty tea churned with yak butter."
+  },
+  {
+   "name": "Barley flatbread",
+   "local": "青稞饼",
+   "text": "Made from highland barley, filling and good for the road."
+  },
+  {
+   "name": "Tibetan pork",
+   "local": "藏香猪",
+   "text": "Meat from small pigs that roam free on the plateau."
+  },
+  {
+   "name": "Lacquer-oil chicken",
+   "local": "漆油鸡",
+   "text": "A Lisu dish in the Nujiang valley. The oil can cause an allergy, so ask first."
+  }
+ ],
+ "routes": [
+  {
+   "id": "shangri-la-town-days",
+   "title": "Two days in Shangri-La",
+   "summary": "A soft landing at 3,300 m: old town, the big monastery and a lake park.",
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "days": [
+    {
+     "title": "Town and monastery",
+     "text": "Arrive by train and rest first. Visit Songzanlin in the afternoon, walking slowly up the steps, and finish in Dukezong with the giant prayer wheel after dark.",
+     "stops": [
+      "shangrila-songzanlin",
+      "shangrila-dukezong"
+     ]
+    },
+    {
+     "title": "Lakes and meadows",
+     "text": "Take the morning bus to Pudacuo and follow the lakeside walkways. If you still have energy, share a taxi to Napa Lake for the late afternoon light.",
+     "stops": [
+      "shangrila-pudacuo",
+      "shangrila-napa-lake"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shangri-la-gorge-and-terraces",
+   "title": "Gorge, white terraces, plateau",
+   "summary": "The road from Lijiang to Shangri-La the slow way, in three days.",
+   "months": [
+    4,
+    5,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Tiger Leaping Gorge",
+     "text": "Take a morning van from Lijiang to the gorge and see the river from the upper viewpoint. Ask what else is open, and do not walk the High Trail, which is closed. Sleep nearby.",
+     "stops": [
+      "tiger-leaping-gorge"
+     ]
+    },
+    {
+     "title": "White terraces",
+     "text": "Share a car to Baishuitai, which has few buses. See the white pools around midday, then continue to Shangri-La the same afternoon so you sleep in town.",
+     "stops": [
+      "shangrila-baishuitai"
+     ]
+    },
+    {
+     "title": "Shangri-La",
+     "text": "Spend a calm day getting used to the height. Visit the monastery in the morning and walk the old town lanes in the evening, with a warm yak hotpot.",
+     "stops": [
+      "shangrila-songzanlin",
+      "shangrila-dukezong"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shangri-la-meili-yubeng",
+   "title": "The holy mountain and Yubeng",
+   "summary": "Sunrise on Kawagarbo, then a village below it with a walk to a sacred waterfall.",
+   "months": [
+    5,
+    6,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "To Feilaisi",
+     "text": "Take the coach from Shangri-La to Deqin, about 4 hours over a high pass, then a taxi up to Feilaisi. Sleep in a room that faces the mountain.",
+     "stops": [
+      "meili-feilaisi"
+     ]
+    },
+    {
+     "title": "Into Yubeng",
+     "text": "Watch the sunrise, drive to Xidang and take the scenic shuttle or walk into the village. Rest in the afternoon and agree on tomorrow with your host.",
+     "stops": [
+      "meili-feilaisi",
+      "meili-yubeng"
+     ]
+    },
+    {
+     "title": "Sacred Waterfall",
+     "text": "Walk to the Sacred Waterfall with other hikers, about 5 to 6 hours there and back. The Ice Lake is closed, so do not go there even if someone offers.",
+     "stops": [
+      "meili-yubeng"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shangri-la-nujiang-valley",
+   "title": "Up the Nujiang River",
+   "summary": "A slow valley road with village churches, river bends and very few tourists.",
+   "months": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Into the valley",
+     "text": "Come from Dali to Liuku in the morning and continue north by county bus or shared car. Watch the gorge from the window and stop for the night near Fugong.",
+     "stops": [
+      "nujiang-valley"
+     ]
+    },
+    {
+     "title": "Laomudeng village",
+     "text": "Ride up to Laomudeng, visit the church quietly and walk toward the old empty town of Zhiziluo. Sleep in a village guesthouse with a view of the mountains.",
+     "stops": [
+      "nujiang-laomudeng"
+     ]
+    },
+    {
+     "title": "Bingzhongluo",
+     "text": "Continue north by bus through Gongshan to Bingzhongluo, a long day. Stop at the first bend viewpoint if the driver agrees, and arrive before dark.",
+     "stops": [
+      "nujiang-bingzhongluo"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Shangri-La, Yunnan",
+   "url": "https://en.wikipedia.org/wiki/Shangri-La,_Yunnan"
+  },
+  {
+   "title": "澎湃: 雨崩接驳车试运营",
+   "url": "https://m.thepaper.cn/newsDetail_forward_34124897"
+  },
+  {
+   "title": "光明网: 雨崩冰湖暂不开放",
+   "url": "https://m.gmw.cn/2026-03/12/content_1304373224.htm"
+  },
+  {
+   "title": "The China Journey: Tiger Leaping Gorge",
+   "url": "https://www.thechinajourney.com/tiger-leaping-gorge-hiking-guide/"
+  },
+  {
+   "title": "China Daily: Potatso National Park",
+   "url": "https://govt.chinadaily.com.cn/s/202601/15/WS69689258498e368550339e14/potatso-national-park-shangri-la.html"
+  },
+  {
+   "title": "澎湃: 关于禁止进入哈巴雪山未开发未开放区域的公告 (2026-09-29)",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34176584"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Trip.com: best things to do in Diqing",
+   "url": "https://uk.trip.com/toplist/tripbest/diqing-best-things-to-do-10071200099111"
+  },
+  {
+   "title": "Trip.com: best things to do in Shangri-La",
+   "url": "https://uk.trip.com/toplist/tripbest/shangri-la-best-things-to-do-100001412080"
+  }
+ ],
+ "c": "cn",
+ "area": "yunnan",
+ "months": [
+  {
+   "adj": 0,
+   "text": "Cold and sunny, good for seeing the holy peaks. Passes can be icy and some places are quiet or shut."
+  },
+  {
+   "adj": 0,
+   "text": "Still wintry. Clear mornings, freezing nights, and Chinese New Year travel around 6 February 2027."
+  },
+  {
+   "adj": 0,
+   "text": "Cool and fairly dry, with brown grass. Mountain snow can still close passes."
+  },
+  {
+   "adj": 0,
+   "text": "A nice month for the gorge, dry and mild lower down, still cold on the plateau."
+  },
+  {
+   "adj": 0,
+   "text": "Very good: fresh green, rhododendrons and mild days. Avoid the 1-5 May holiday."
+  },
+  {
+   "adj": 0,
+   "text": "Flowers on the meadows and pleasant days. Rain begins toward the end of the month."
+  },
+  {
+   "adj": -1,
+   "text": "The rainy season. Peaks hide in cloud, and rockfall can close gorge paths and roads."
+  },
+  {
+   "adj": -1,
+   "text": "Green and cool but wet. Landslides can stop buses, especially in the Nujiang valley."
+  },
+  {
+   "adj": 0,
+   "text": "Rain eases and colour starts. A very good time late in the month."
+  },
+  {
+   "adj": 1,
+   "text": "Golden forests, red meadows and clear peaks, the best month. Skip the 1-7 October holiday."
+  },
+  {
+   "adj": 0,
+   "text": "Dry, clear and quiet, with cold nights. Great for sunrise on the peaks."
+  },
+  {
+   "adj": 0,
+   "text": "Very cold nights, bright days and few visitors. Check mountain roads before every trip."
+  }
+ ],
+ "places": [
+  {
+   "id": "tiger-leaping-gorge",
+   "en": "Tiger Leaping Gorge",
+   "he": "קניון קפיצת הנמר",
+   "local": "虎跳峡",
+   "ll": [
+    27.1767,
+    100.1413
+   ],
+   "address": "云南省迪庆藏族自治州香格里拉市虎跳峡镇",
+   "art": "mountain",
+   "cats": [
+    "mountain",
+    "water"
+   ],
+   "rank": 1,
+   "fame": 5,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 45,
+   "short": "A roaring river between two huge snow mountains",
+   "desc": "The upper Yangtze is squeezed between two snow mountains of over 5,000 m. You see the rapids from a built viewpoint with steps down to the water. The famous High Trail above the gorge is officially closed now, so plan only for the open viewpoint.",
+   "do": [
+    {
+     "t": "Upper gorge viewpoint",
+     "x": "Steps lead down to the river (上虎跳). An escalator runs back up only when conditions allow."
+    },
+    {
+     "t": "High Trail: closed now",
+     "x": "A notice of 29 September 2026 bans entry. Old blogs still describe the 2-day hike. Do not follow them, even if a driver offers to take you."
+    }
+   ],
+   "eat": [],
+   "story": "The name comes from a legend. A tiger escaped a hunter by jumping across the river at its narrowest point, using a rock in the middle. The gorge is one of the deepest in the world, with the mountains rising almost 4,000 m above the water.",
+   "best": "October, November, April and May, when it is dry and clear",
+   "tip": "Before you go, call the scenic area (+86 887 8806982) or ask your guesthouse what is open. Start early to avoid tour groups.",
+   "skip": "Do not take side paths down to the river in the middle gorge. It is closed and people have died there.",
+   "getThere": "From Lijiang a bus or shared van takes about 2 hours to the gorge entrance (虎跳峡), about ¥40 to ¥70. From Shangri-La it is also about 2 hours.",
+   "hours": "Upper gorge 6:30-20:00 from April to October, 8:00-19:00 from November to March",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥45 at the upper gorge on the Shangri-La side",
+   "time": "Half a day",
+   "warn": "The High Trail, middle gorge and lower gorge are officially closed, with no end date. Ask if this changed before you come.",
+   "why": "Dry spring and autumn mean clearer peaks and less danger of falling rocks",
+   "sources": [
+    {
+     "title": "The China Journey: Tiger Leaping Gorge hiking guide",
+     "url": "https://www.thechinajourney.com/tiger-leaping-gorge-hiking-guide/",
+     "lang": "en"
+    },
+    {
+     "title": "什么值得买: 虎跳峡上中高三段状态",
+     "url": "https://post.smzdm.com/p/agg52n86/",
+     "lang": "zh"
+    },
+    {
+     "title": "澎湃: 关于禁止进入哈巴雪山未开发未开放区域的公告 (2026-09-29)",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34176584",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.thechinajourney.com/tiger-leaping-gorge-hiking-guide/",
+    "title": "The China Journey: Tiger Leaping Gorge hiking guide"
+   }
+  },
+  {
+   "id": "shangrila-songzanlin",
+   "en": "Songzanlin Monastery",
+   "he": "מנזר סונגדזאנלין",
+   "local": "噶丹松赞林寺",
+   "ll": [
+    27.862,
+    99.705
+   ],
+   "address": "云南省迪庆藏族自治州香格里拉市尼旺路",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "history"
+   ],
+   "rank": 2,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 55,
+   "short": "Golden roofs on a hill above a small lake",
+   "desc": "This is the largest Tibetan monastery in Yunnan, often called the Little Potala. White and ochre houses climb a hill up to golden halls where monks still live and pray. You climb the stairs, visit the halls and circle the small lake in front.",
+   "do": [
+    {
+     "t": "Visit the main halls",
+     "x": "Go clockwise, take off your hat and do not take photos inside."
+    },
+    {
+     "t": "Walk around the lake",
+     "x": "The path around Lamu Yangcuo lake (拉姆央措) gives the best view of the whole monastery, best in the morning."
+    }
+   ],
+   "eat": [],
+   "story": "The monastery was founded in the 17th century, in the time of the 5th Dalai Lama, and follows the Gelug school, the yellow hat tradition. It was badly damaged in the Cultural Revolution and rebuilt from the 1980s. Today hundreds of monks are attached to it.",
+   "best": "A clear morning in spring or autumn, before the tour groups",
+   "tip": "The stairs are steep at 3,300 m. Climb slowly and stop often.",
+   "skip": "Skip the guided tour package if you prefer to walk at your own pace.",
+   "getThere": "Take bus 3 (3路) from town to the gate, about ¥2, then the park shuttle up.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "From ¥55, from ¥75 with the shuttle",
+   "time": "2 to 3 hours",
+   "warn": "Dress modestly and do not touch religious objects.",
+   "why": null,
+   "sources": [
+    {
+     "title": "去哪儿: 松赞林景区",
+     "url": "https://touch.piao.qunar.com/touch/detail.htm?id=515427",
+     "lang": "zh"
+    },
+    {
+     "title": "Trip.com: best things to do in Shangri-La",
+     "url": "https://uk.trip.com/toplist/tripbest/shangri-la-best-things-to-do-100001412080",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://touch.piao.qunar.com/touch/detail.htm?id=515427",
+    "title": "去哪儿: 松赞林景区"
+   }
+  },
+  {
+   "id": "shangrila-dukezong",
+   "en": "Dukezong Old Town",
+   "he": "העיר העתיקה דוקדזונג",
+   "local": "独克宗古城",
+   "ll": [
+    27.813,
+    99.706
+   ],
+   "address": "云南省迪庆藏族自治州香格里拉市独克宗古城",
+   "art": "village",
+   "cats": [
+    "village",
+    "temple",
+    "city"
+   ],
+   "rank": 3,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "Tibetan lanes and a giant golden prayer wheel",
+   "desc": "Dukezong is the old Tibetan quarter of Shangri-La, with stone lanes, wooden houses, cafes and craft shops. On the small hill at its edge stands a huge golden prayer wheel. It is the natural base for your first days and nice in the evening.",
+   "do": [
+    {
+     "t": "Turn the prayer wheel",
+     "x": "It is so big that several people push it together, clockwise, on Guishan hill (龟山公园)."
+    },
+    {
+     "t": "Join the square dance",
+     "x": "In the evening locals often dance Tibetan circle dances in the square."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Yak hotpot",
+     "local": "牦牛肉火锅",
+     "x": "Many small places in and around the old town serve it."
+    }
+   ],
+   "story": "The name means something like town of moonlight. In 2001 the whole county was renamed Shangri-La, after the hidden paradise in a 1933 British novel. In January 2014 a fire destroyed much of the old town, so many of the wooden houses you see are new.",
+   "best": "Evening, when the wheel is lit, in any season",
+   "tip": "Spend your first day here gently. No alcohol and no running.",
+   "skip": "Skip the shops that all sell the same silver.",
+   "getThere": "From Shangri-La Station (香格里拉站) it is about 4 km, a taxi costs about ¥15 to ¥20.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "2 to 3 hours",
+   "warn": "The town is at about 3,300 m.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: Shangri-La, Yunnan",
+     "url": "https://en.wikipedia.org/wiki/Shangri-La,_Yunnan",
+     "lang": "en"
+    },
+    {
+     "title": "Trip.com: best things to do in Diqing",
+     "url": "https://uk.trip.com/toplist/tripbest/diqing-best-things-to-do-10071200099111",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Shangri-La,_Yunnan",
+    "title": "Wikipedia: Shangri-La, Yunnan"
+   }
+  },
+  {
+   "id": "shangrila-pudacuo",
+   "en": "Pudacuo National Park",
+   "he": "הפארק הלאומי פודאצואו",
+   "local": "普达措国家公园",
+   "ll": [
+    27.83,
+    99.93
+   ],
+   "address": "云南省迪庆藏族自治州香格里拉市普达措国家公园",
+   "art": "lake",
+   "cats": [
+    "water",
+    "garden",
+    "mountain"
+   ],
+   "rank": 4,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 138,
+   "short": "Calm lakes, forest and yak meadows on walkways",
+   "desc": "A large park of clear lakes, spruce forest and meadows, about 22 km from town and higher than it. A bus carries you between stops and you walk on flat wooden walkways. It suits anyone who wants nature without a hard hike.",
+   "do": [
+    {
+     "t": "Walk by Shudu Lake",
+     "x": "A walkway follows the water of Shudu Lake (属都湖) through old forest. Boat rides cost extra."
+    },
+    {
+     "t": "See Bita Lake",
+     "x": "The second big lake (碧塔海) is quieter. Its loop walkway was closed for repair until at least the end of 2026, so ask first."
+    }
+   ],
+   "eat": [],
+   "story": "It opened in 2007 and is called China's first national park. The name Potatso comes from a local Tibetan word about divine help that keeps people in boats safe on the lakes. The park lies inside the Three Parallel Rivers, a UNESCO World Heritage area.",
+   "best": "May to July for flowers, September and October for colour",
+   "tip": "Take warm clothes, water and snacks, and walk slowly.",
+   "skip": "On a rainy day, the monastery is a better choice.",
+   "getThere": "Buses from Shangri-La bus station and the old town take about 40 minutes, about ¥15 to ¥25. A taxi also works.",
+   "hours": "About 8:00-16:30 in summer, 8:30-16:00 in winter, last entry 15:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥138: ¥68 entry and ¥70 for the park bus",
+   "time": "Half a day",
+   "warn": "The park is high, about 3,500 m or more. Go down if you feel unwell.",
+   "why": "Flowers in late spring and golden grass in autumn",
+   "sources": [
+    {
+     "title": "China Daily: Potatso National Park",
+     "url": "https://govt.chinadaily.com.cn/s/202601/15/WS69689258498e368550339e14/potatso-national-park-shangri-la.html",
+     "lang": "en"
+    },
+    {
+     "title": "Klook: Pudacuo National Park",
+     "url": "https://www.klook.com/activity/222915-pudacuo-national-park/",
+     "lang": "en"
+    },
+    {
+     "title": "YunnanHub: Pudacuo tickets (2026-11)",
+     "url": "https://yunnanhub.com/zh-hans/tickets/diqing-pudacuo/",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://govt.chinadaily.com.cn/s/202601/15/WS69689258498e368550339e14/potatso-national-park-shangri-la.html",
+    "title": "China Daily: Potatso National Park"
+   }
+  },
+  {
+   "id": "meili-feilaisi",
+   "en": "Meili Snow Mountain from Feilaisi",
+   "he": "הר השלג מייליי מפייליסה",
+   "local": "梅里雪山·飞来寺",
+   "ll": [
+    28.43,
+    98.86
+   ],
+   "address": "云南省迪庆藏族自治州德钦县升平镇飞来寺",
+   "art": "mountain",
+   "cats": [
+    "mountain",
+    "temple"
+   ],
+   "rank": 5,
+   "fame": 4,
+   "fit": 5,
+   "months": [
+    10,
+    11,
+    12,
+    1
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "Sunrise turns a holy snow peak gold",
+   "desc": "Feilaisi is a roadside village facing Kawagarbo, 6,740 m, the highest peak of the Meili range. People come to see the first sun colour the snow. No hiking is needed, so it suits everyone who can manage the long road and the altitude.",
+   "do": [
+    {
+     "t": "Watch the golden sunrise",
+     "x": "Be outside before sunrise with warm clothes. Cloud can hide the peak for days, so give it 2 mornings."
+    },
+    {
+     "t": "Stop on the way",
+     "x": "The road from Shangri-La crosses the high Baima pass and passes other viewpoints, such as Wunongding (雾浓顶)."
+    }
+   ],
+   "eat": [],
+   "story": "Kawagarbo is one of the most sacred mountains for Tibetans, and pilgrims walk for days around it. No one has reached the summit. In 1991 an avalanche killed 17 members of a Chinese and Japanese climbing team, and climbing was later banned out of respect for local belief.",
+   "best": "October to January, at sunrise, when the air is clearest",
+   "tip": "Ask in the morning whether the bus back runs through the tunnel or over the pass, because snow can stop the pass road.",
+   "skip": "Do not come for one night only in the rainy summer.",
+   "getThere": "Coach from Shangri-La bus station to Deqin (德钦), about 4 hours and ¥60 to ¥70. Then a taxi or minibus for about 10 km.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "The viewpoint has been free since June 2023",
+   "time": "One night",
+   "warn": "About 3,400 m, and the road can ice over in winter.",
+   "why": "Late autumn and winter give the best chance of a clear peak",
+   "sources": [
+    {
+     "title": "Trip.com: best things to do in Diqing",
+     "url": "https://uk.trip.com/toplist/tripbest/diqing-best-things-to-do-10071200099111",
+     "lang": "en"
+    },
+    {
+     "title": "澎湃: 德钦梅里雪山发布通告",
+     "url": "https://m.thepaper.cn/newsDetail_forward_33085173",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://uk.trip.com/toplist/tripbest/diqing-best-things-to-do-10071200099111",
+    "title": "Trip.com: best things to do in Diqing"
+   }
+  },
+  {
+   "id": "meili-yubeng",
+   "en": "Yubeng Village",
+   "he": "הכפר יוביינג",
+   "local": "雨崩村",
+   "ll": [
+    28.4,
+    98.8
+   ],
+   "address": "云南省迪庆藏族自治州德钦县云岭乡雨崩村",
+   "art": "village",
+   "cats": [
+    "mountain",
+    "village",
+    "water"
+   ],
+   "rank": 6,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    5,
+    6,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 55,
+   "short": "A valley village with hikes under holy peaks",
+   "desc": "Yubeng has two small parts, upper and lower, in a valley under the Meili peaks. You stay in Tibetan family lodges and walk to a sacred waterfall through forest. It is for a fit walker with at least 2 nights. A new shuttle road now makes getting in easier.",
+   "do": [
+    {
+     "t": "Walk to Sacred Waterfall",
+     "x": "From Lower Yubeng it is about 5 to 6 hours there and back. Pilgrims walk under the falling water."
+    },
+    {
+     "t": "Leave through Ninong gorge",
+     "x": "The lower trail (尼农峡谷) takes a few hours down the valley, and then you need a car from Ninong village."
+    }
+   ],
+   "eat": [],
+   "story": "For a long time the village could be reached only on foot or by mule over a high pass. In September 2026 a shuttle service started on a trial basis from Xidang, and private cars and motorbikes are not allowed in. The hiking trails are separate and still open.",
+   "best": "May, June, October and November",
+   "tip": "Carry cash and a warm layer, and walk with other hikers. Tell your host where you are going.",
+   "skip": "Skip the Ice Lake. It is closed and not an official route, and rescue there is at your own cost.",
+   "getThere": "From Deqin or Feilaisi go to Xidang (西当) by car. From there the shuttle takes about 45 minutes, or you walk over Nanzong pass for 4 to 6 hours.",
+   "hours": "The shuttle was 7:00-18:30 in autumn 2026",
+   "closed": "The Ice Lake route is closed",
+   "closedDays": [],
+   "price": "Entry ¥55. Shuttle one way ¥167 to Upper, ¥198 to Lower Yubeng",
+   "time": "2 to 4 days",
+   "warn": "Hikes go up to about 3,900 m. Snow, mud and avalanches are real risks. Stay on open trails only.",
+   "why": "Late spring and autumn give dry trails and clearer views",
+   "sources": [
+    {
+     "title": "澎湃: 雨崩村接驳车开始试运营",
+     "url": "https://m.thepaper.cn/newsDetail_forward_34124897",
+     "lang": "zh"
+    },
+    {
+     "title": "光明网: 雨崩冰湖暂不开放",
+     "url": "https://m.gmw.cn/2026-03/12/content_1304373224.htm",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://m.thepaper.cn/newsDetail_forward_34124897",
+    "title": "澎湃: 雨崩村接驳车开始试运营"
+   }
+  },
+  {
+   "id": "shangrila-balagezong",
+   "en": "Balagezong Grand Canyon",
+   "he": "הקניון הגדול באלאגדזונג",
+   "local": "巴拉格宗·香格里拉大峡谷",
+   "ll": [
+    28.34,
+    99.4623
+   ],
+   "address": "云南省迪庆藏族自治州香格里拉市尼西乡巴拉格宗景区",
+   "art": "mountain",
+   "cats": [
+    "mountain",
+    "water",
+    "village"
+   ],
+   "rank": 7,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 170,
+   "short": "Narrow gorge, cliff walkways and a mountain village",
+   "desc": "A large managed park with a deep river gorge, a Tibetan village high on the slope and glass walkways on the cliff. Park buses take you between stops. It suits you if you want big scenery without hard hiking and accept the price.",
+   "do": [
+    {
+     "t": "Walk the gorge boardwalk",
+     "x": "A wooden path of about 2.5 km follows the river between high walls."
+    },
+    {
+     "t": "Visit Bala village",
+     "x": "Timber houses at about 2,900 m, and you can stay the night."
+    }
+   ],
+   "eat": [],
+   "story": "The village in the valley was once almost cut off from the world. A local man, Sinadingzhu, spent about 10 years and his own money building a road in. The park's main route now runs on the road that he opened.",
+   "best": "September and October for colour, May and June for green",
+   "tip": "Take the shuttle from Dukezong and confirm the return time before you set out.",
+   "skip": "Skip it on a small budget. Tiger Leaping Gorge costs much less.",
+   "getThere": "A tourist shuttle leaves from Dukezong old town in the morning, about ¥60 return and 1.5 hours each way.",
+   "hours": "8:00-16:30",
+   "closed": "Upper parts can close for snow",
+   "closedDays": [],
+   "price": "About ¥170 for entry, shuttle from town extra",
+   "time": "A full day",
+   "warn": "The road is winding and high. Sit in front if you get carsick.",
+   "why": "Clear autumn skies and green early summer",
+   "sources": [
+    {
+     "title": "TravelChinaGuide: Balagezong",
+     "url": "https://www.travelchinaguide.com/attraction/yunnan/shangri_la/balagezong.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Trip.com: best things to do in Shangri-La",
+     "url": "https://uk.trip.com/toplist/tripbest/shangri-la-best-things-to-do-100001412080",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.travelchinaguide.com/attraction/yunnan/shangri_la/balagezong.htm",
+    "title": "TravelChinaGuide: Balagezong"
+   }
+  },
+  {
+   "id": "shangrila-napa-lake",
+   "en": "Napa Lake",
+   "he": "אגם נאפה",
+   "local": "纳帕海",
+   "ll": [
+    27.91,
+    99.645
+   ],
+   "address": "云南省迪庆藏族自治州香格里拉市纳帕海",
+   "art": "lake",
+   "cats": [
+    "water",
+    "garden"
+   ],
+   "rank": 8,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    9,
+    10,
+    11,
+    12,
+    1
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "A seasonal lake with yaks, horses and cranes",
+   "desc": "Just outside town, Napa is a lake in the wet season and a wide grassland in the dry one. You ride or drive the road around it and watch animals grazing. It is an easy half day, good for your first days at altitude.",
+   "do": [
+    {
+     "t": "Ride round the lake",
+     "x": "The loop is about 35 km, so take an e-bike or a taxi, not a long walk."
+    },
+    {
+     "t": "Look for cranes",
+     "x": "In winter black-necked cranes, a rare Tibetan plateau bird, feed here. Stay far from them."
+    }
+   ],
+   "eat": [],
+   "story": "The water has no normal river out. It drains slowly through holes in the limestone under the ground, so the size of the lake changes a lot with the rains. In autumn parts of the meadow turn yellow and red, and horses walk in the shallow water.",
+   "best": "September and October for colour, winter for cranes",
+   "tip": "Agree on a taxi price for the full loop with stops before you leave.",
+   "skip": "In a dry spring it looks brown and flat, so it is fine to skip.",
+   "getThere": "There is no reliable bus. From town take a taxi or an e-bike, a few kilometres north.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free from the ring road, about ¥60 for the ticketed area",
+   "time": "2 to 4 hours",
+   "warn": "The sun and wind are strong. Use sunscreen.",
+   "why": "Autumn colour and winter cranes",
+   "sources": [
+    {
+     "title": "Wikipedia: Shangri-La, Yunnan",
+     "url": "https://en.wikipedia.org/wiki/Shangri-La,_Yunnan",
+     "lang": "en"
+    },
+    {
+     "title": "Trip.com: best things to do in Diqing",
+     "url": "https://uk.trip.com/toplist/tripbest/diqing-best-things-to-do-10071200099111",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Shangri-La,_Yunnan",
+    "title": "Wikipedia: Shangri-La, Yunnan"
+   }
+  },
+  {
+   "id": "shangrila-baishuitai",
+   "en": "Baishuitai White Terraces",
+   "he": "הטרסות הלבנות באישואיטאי",
+   "local": "白水台",
+   "ll": [
+    27.3967,
+    100.0813
+   ],
+   "address": "云南省迪庆藏族自治州香格里拉市三坝乡白地村",
+   "art": "spring",
+   "cats": [
+    "water",
+    "village"
+   ],
+   "rank": 9,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 30,
+   "short": "White stone pools on a hill above a village",
+   "desc": "Spring water full of minerals has built white steps and small pools down a hillside. A short climb of 15 to 30 minutes takes you up. It is a quiet stop between Tiger Leaping Gorge and Shangri-La, not a full day.",
+   "do": [
+    {
+     "t": "Climb beside the pools",
+     "x": "Stay on the paths. The white crust is fragile and protected."
+    },
+    {
+     "t": "Walk in Baidi village",
+     "x": "This is a Naxi village, connected with the old Dongba religion and its picture writing."
+    }
+   ],
+   "eat": [],
+   "story": "The Naxi people see Baidi as a cradle of their Dongba culture. Dongba priests write with small pictures, one of the few picture scripts still in use, and travelled here to study. The terraces themselves are a holy place for the village.",
+   "best": "Late morning in April, May, October or November, when the pools are blue",
+   "tip": "Ask the day before at the Shangri-La bus station about the early bus, and plan your way out too.",
+   "skip": "Skip it if you need to hire a car just for this.",
+   "getThere": "Few buses run from Shangri-La toward Sanba (三坝), about 2 to 3 hours. A shared car from the gorge takes about 2.5 hours.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥30",
+   "time": "1 to 2 hours",
+   "warn": "Do not miss the last ride. This is a remote village.",
+   "why": null,
+   "sources": [
+    {
+     "title": "去哪儿: 白水台",
+     "url": "https://touch.piao.qunar.com/touch/detail.htm?id=4793",
+     "lang": "zh"
+    },
+    {
+     "title": "新华网: 香格里拉白水台",
+     "url": "https://www.news.cn/photo/20250627/46beaa7509a84e0f8afe9683604e51cf/c.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://touch.piao.qunar.com/touch/detail.htm?id=4793",
+    "title": "去哪儿: 白水台"
+   }
+  },
+  {
+   "id": "nujiang-bingzhongluo",
+   "en": "Bingzhongluo, Nujiang",
+   "he": "בינגג׳ונגלואו, עמק נוג׳יאנג",
+   "local": "丙中洛",
+   "ll": [
+    28.0163,
+    98.6202
+   ],
+   "address": "云南省怒江傈僳族自治州贡山独龙族怒族自治县丙中洛镇",
+   "art": "village",
+   "cats": [
+    "village",
+    "water",
+    "temple"
+   ],
+   "rank": 10,
+   "fame": 2,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "short": "Quiet valley town at a great river bend",
+   "desc": "Bingzhongluo sits near the top of the Nujiang gorge, with terraced fields, snow ridges and villages of several peoples. Tibetan temples and Christian churches share the valley. It is for a patient traveller who has at least 4 days and likes quiet.",
+   "do": [
+    {
+     "t": "First Bend viewpoint",
+     "x": "The river makes a wide loop (怒江第一湾) around a green piece of land."
+    },
+    {
+     "t": "Walk to Wuli village",
+     "x": "A short path on the old tea and horse road leads to Wuli (雾里村), above the river."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Lacquer-oil chicken",
+     "local": "漆油鸡",
+     "x": "A local Lisu and Nu dish. The oil can cause a rash, so ask before trying."
+    }
+   ],
+   "story": "People here call it the place where gods and humans live together. Nu, Tibetan, Lisu and Dulong families live in one valley. European missionaries came in the 19th and 20th centuries, so a small village may have a church near a Buddhist temple.",
+   "best": "October, November, March and April, dry months",
+   "tip": "Keep a spare day for road closures and take enough cash. Carry your passport for checks.",
+   "skip": "Skip it in July and August, when landslides are common.",
+   "getThere": "County buses run from Liuku (六库) through Fugong to Gongshan (贡山), then on to Bingzhongluo. Driving the whole road is about 5 hours, by bus longer.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 to 2 days",
+   "warn": "The road to Deqin over the mountains can close with snow from November to March.",
+   "why": "Dry autumn and spring keep the valley road open",
+   "sources": [
+    {
+     "title": "新华网: 走进峡谷秘境丙中洛",
+     "url": "https://www.news.cn/photo/20261017/028addaed02e45d98f3ba357d6518f2a/c.html",
+     "lang": "zh"
+    },
+    {
+     "title": "Yunnan Explorer: Gongshan",
+     "url": "https://www.yunnanexplorer.com/regions/yunnan/nujiang/gongshan",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.news.cn/photo/20261017/028addaed02e45d98f3ba357d6518f2a/c.html",
+    "title": "新华网: 走进峡谷秘境丙中洛"
+   }
+  },
+  {
+   "id": "weixi-golden-monkey",
+   "en": "Golden Monkey Park, Tacheng",
+   "he": "פארק הקופים המוזהבים בטאצ׳נג",
+   "local": "滇金丝猴国家公园",
+   "ll": [
+    27.4167,
+    99.3712
+   ],
+   "address": "云南省迪庆藏族自治州维西傈僳族自治县塔城镇响鼓箐",
+   "art": "garden",
+   "cats": [
+    "fun",
+    "garden",
+    "mountain"
+   ],
+   "rank": 11,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 70,
+   "short": "Rare snub-nosed monkeys in a mountain forest",
+   "desc": "In a forest at about 2,800 to 3,000 m you can see the Yunnan snub-nosed monkey, black and white with pink lips. Rangers bring food in the morning and the monkeys come close. It suits an animal lover who is already travelling between Lijiang and Shangri-La.",
+   "do": [
+    {
+     "t": "Morning feeding",
+     "x": "Food goes out from about 9:00. After about 11:00 the monkeys move higher."
+    },
+    {
+     "t": "Watch quietly",
+     "x": "Keep your distance, use no flash and do not feed them."
+    }
+   ],
+   "eat": [],
+   "story": "This monkey lives only in high forests in northwest Yunnan and nearby Tibet. It eats lichen, a plant-like growth that hangs from old trees. It was in serious danger from hunting and tree cutting, and protection has helped the numbers grow to a few thousand.",
+   "best": "A dry morning in April, May, October or November",
+   "tip": "Sleep in Tacheng the night before, and check that the park is open.",
+   "skip": "Skip it if it means a whole extra day of difficult travel for you.",
+   "getThere": "Take a coach from Shangri-La or Lijiang to Tacheng town (塔城镇), then a local car to the park. From Shangri-La it is about 120 km.",
+   "hours": "Come in the morning, before 11:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥70 entry plus ¥50 for the park bus",
+   "time": "Half a day",
+   "warn": null,
+   "why": "Dry mornings in spring and autumn make the forest road easier",
+   "sources": [
+    {
+     "title": "去哪儿: 滇金丝猴国家公园",
+     "url": "https://touch.piao.qunar.com/touch/detail.htm?id=37364",
+     "lang": "zh"
+    },
+    {
+     "title": "Yunnan Exploration: Tacheng monkey park",
+     "url": "https://www.yunnanexploration.com/?p=2429",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://touch.piao.qunar.com/touch/detail.htm?id=37364",
+    "title": "去哪儿: 滇金丝猴国家公园"
+   }
+  },
+  {
+   "id": "nujiang-laomudeng",
+   "en": "Laomudeng and Zhiziluo",
+   "he": "לאומודנג וג׳יזילואו",
+   "local": "老姆登·知子罗",
+   "ll": [
+    26.545,
+    98.921
+   ],
+   "address": "云南省怒江傈僳族自治州福贡县匹河怒族乡老姆登村",
+   "art": "village",
+   "cats": [
+    "village",
+    "temple",
+    "mountain"
+   ],
+   "rank": 12,
+   "fame": 2,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "short": "Hill village church and an emptied old town",
+   "desc": "Laomudeng is a village high above the Nu River with a well known church and wide views. Nearby Zhiziluo was once the county seat and was largely left, so it looks stuck in the 1970s. Come for a slow night and short walks.",
+   "do": [
+    {
+     "t": "Visit the church",
+     "x": "Local Nu Christians pray here. If there is a service, sit quietly at the back and ask before photos."
+    },
+    {
+     "t": "Walk to Zhiziluo",
+     "x": "Follow the road to the old town and look at the empty buildings from outside."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Hand rice",
+     "local": "手抓饭",
+     "x": "A Nu meal shared from one large tray. Order with others."
+    }
+   ],
+   "story": "Protestant missionaries reached the Nujiang valley in the early 20th century, and many Lisu and Nu people became Christians. That is why you can hear hymns sung in several voices in a Chinese mountain village. Zhiziluo lost its role when the county government moved down to the river.",
+   "best": "Sunday morning in a dry month, if you want to hear singing",
+   "tip": "Book a village guesthouse and ask it to arrange a ride up.",
+   "skip": "Do not go into the empty buildings. They may be unsafe.",
+   "getThere": "Take the valley bus toward Fugong, get off near Pihe (匹河) and take a local car up the hill.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "One night",
+   "warn": "The hill road is narrow. Do not walk it after dark.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Trip.com: Nujiang travel guide",
+     "url": "https://uk.trip.com//travel-guide/destination/nujiang-681",
+     "lang": "en"
+    },
+    {
+     "title": "GoKunming: Nujiang",
+     "url": "https://www.gokunming.com/en/blog/item/4486/going-with-the-flow-cycling-the-nujiang",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://uk.trip.com//travel-guide/destination/nujiang-681",
+    "title": "Trip.com: Nujiang travel guide"
+   }
+  },
+  {
+   "id": "nujiang-valley",
+   "en": "Nujiang Grand Canyon Road",
+   "he": "כביש הקניון הגדול של נוג׳יאנג",
+   "local": "怒江大峡谷·美丽公路",
+   "ll": [
+    27.18,
+    98.9
+   ],
+   "address": "云南省怒江傈僳族自治州福贡县怒江美丽公路石月亮段",
+   "art": "mountain",
+   "cats": [
+    "water",
+    "mountain",
+    "village"
+   ],
+   "rank": 13,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "short": "A river road between very steep green walls",
+   "desc": "A good road follows the Nu River north for 286 km through one of the deepest valleys in China. You see hanging bridges, fields on steep slopes and a natural hole in a ridge called the Stone Moon. The journey itself is the sight.",
+   "do": [
+    {
+     "t": "Spot the Stone Moon",
+     "x": "The arch (石月亮) is high up near Fugong. It shows only in clear weather."
+    },
+    {
+     "t": "Stop at river villages",
+     "x": "Market days bring Lisu and Nu people down to the road. Ask before photographing anyone."
+    }
+   ],
+   "eat": [],
+   "story": "The Nu is one of three great rivers that run side by side here without meeting, together with the upper Yangtze and the Mekong. This is a UNESCO World Heritage area. Before the bridges, people crossed the river on a rope, hanging from a sliding hook.",
+   "best": "October, November, March and April",
+   "tip": "Sit on the river side of the bus and travel only in daylight.",
+   "skip": "Skip it if you have less than 3 days for the valley.",
+   "getThere": "From Dali take the coach to Liuku (六库), then county buses north toward Fugong and Gongshan.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, you pay only for transport",
+   "time": "1 to 2 days",
+   "warn": "Summer rain can cause landslides and close the road.",
+   "why": "The dry months keep the road safer and the river clearer",
+   "sources": [
+    {
+     "title": "GoKunming: Nujiang",
+     "url": "https://www.gokunming.com/en/blog/item/2190/",
+     "lang": "en"
+    },
+    {
+     "title": "中新网: 贡山七十载",
+     "url": "https://www.chinanews.com.cn/txy/2026/10-14/10714194.shtml",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.gokunming.com/en/blog/item/2190/",
+    "title": "GoKunming: Nujiang"
+   }
+  },
+  {
+   "id": "shangrila-niru",
+   "en": "Niru Village",
+   "he": "הכפר ניברו",
+   "local": "尼汝村",
+   "ll": [
+    28.0213,
+    99.9481
+   ],
+   "address": "云南省迪庆藏族自治州香格里拉市洛吉乡尼汝村",
+   "art": "village",
+   "cats": [
+    "village",
+    "mountain",
+    "water"
+   ],
+   "rank": 14,
+   "fame": 1,
+   "fit": 3,
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "short": "A remote Tibetan village with a forest waterfall",
+   "desc": "Niru lies deep in the mountains behind Pudacuo, at about 2,700 m. You sleep in a simple homestay and walk to meadows and the Seven-Coloured Waterfall. It suits a hiker who wants quiet and can share a car and a guide with others.",
+   "do": [
+    {
+     "t": "Waterfall day walk",
+     "x": "Go with a local guide to the Seven-Coloured Waterfall (七彩瀑布), because signs are poor."
+    },
+    {
+     "t": "Village loop",
+     "x": "A walk of about 12 km and 6 to 7 hours passes meadows and pine forest."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Tsampa and butter tea",
+     "local": "糌粑·酥油茶",
+     "x": "Served in village homes."
+    }
+   ],
+   "story": "The village stayed cut off for a long time, and the forests and pastures around it are still in very good shape. Chinese hikers call it the world's first eco village. The name is their praise, not an official title.",
+   "best": "May and June for flowers, September and October for colour",
+   "tip": "Let your Shangri-La guesthouse arrange the driver and homestay, and take cash.",
+   "skip": "Do not go alone or on a short schedule.",
+   "getThere": "There is no bus. A car from Shangri-La takes about 3 to 4 hours on a rough road, about ¥600 to ¥1000 one way.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "The village is free, the car is the main cost",
+   "time": "2 to 3 days",
+   "warn": "Weak or no phone signal. Heavy rain or snow can close the road.",
+   "why": "Flowers in late spring and clear colour in autumn",
+   "sources": [
+    {
+     "title": "Trip.com: best things to do in Shangri-La",
+     "url": "https://uk.trip.com/toplist/tripbest/shangri-la-best-things-to-do-100001412080",
+     "lang": "en"
+    },
+    {
+     "title": "澎湃: 哈巴雪山未开发区域禁入公告",
+     "url": "https://m.thepaper.cn/newsDetail_forward_34176584",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://uk.trip.com/toplist/tripbest/shangri-la-best-things-to-do-100001412080",
+    "title": "Trip.com: best things to do in Shangri-La"
+   }
+  }
+ ]
+}

@@ -1,13 +1,13 @@
 // The one map of the site. Every page that shows a map uses mount().
 import {ART} from './art.mjs';import {icon} from './icons.mjs';import {tr} from '../i18n/index.mjs';
 let ml;const load=async()=>{if(!ml){const [m]=await Promise.all([import('maplibre-gl'),import('maplibre-gl/dist/maplibre-gl.css')]);ml=m.Map?m:m.default;ml.setWorkerUrl('/ml/maplibre-gl-worker.mjs')}return ml};
-export const VIEW={kr:[[125.7,33],[131.2,38.6]],jp:[[128.5,30.8],[145.6,45.4]],tw:[[118.2,21.8],[122.1,26.2]]};
+export const VIEW={kr:[[125.7,33],[131.2,38.6]],jp:[[128.5,30.8],[145.6,45.4]],tw:[[118.2,21.8],[122.1,26.2]],cn:[[93.5,20.5],[123,41.5]]};
 const CLS=a=>['mountain','sea','garden','lake'].includes(a)?'nature':['food','night','cafe'].includes(a)?'food':'rose';
 // the map cannot read CSS, so it gets the theme's colours as plain values
 const tok=n=>getComputedStyle(document.documentElement).getPropertyValue('--'+n).trim();let BG={};
 const SWAP={'#26262B':'land','#15171C':'sea','#36363C':'road-2','#46464E':'road-3','#303036':'road','#2C2C32':'raise','#24302C':'park','#928D94':'text-3'};
 const style=async()=>{const t=await fetch('/map/style.json').then(r=>r.json());BG={rose:[tok('accent'),tok('on-accent')],nature:[tok('celadon'),'#10201A'],food:[tok('lantern'),'#2B1E08']};if(!document.documentElement.dataset.theme)return t;return JSON.parse(JSON.stringify(t).replace(/#[0-9A-Fa-f]{6}\b/g,c=>SWAP[c.toUpperCase()]?tok(SWAP[c.toUpperCase()]):c))};
-const IC={palace:'bank-fill',village:'house-line-fill',food:'bowl-food-fill',night:'moon-stars-fill',mountain:'mountains-fill',sea:'waves-fill',garden:'flower-lotus-fill',museum:'palette-fill',cafe:'coffee-fill',spring:'drop-fill',city:'buildings-fill',lake:'waves-fill',train:'train-simple-fill'};
+const IC={palace:'bank-fill',wall:'bank-fill',village:'house-line-fill',food:'bowl-food-fill',night:'moon-stars-fill',mountain:'mountains-fill',sea:'waves-fill',garden:'flower-lotus-fill',museum:'palette-fill',cafe:'coffee-fill',spring:'drop-fill',city:'buildings-fill',lake:'waves-fill',train:'train-simple-fill'};
 // draws each pin once, as a picture the map can repeat a thousand times
 const png=(art,big)=>new Promise(ok=>{const s=big?48:34,r=2,[bg,fg]=BG[CLS(art)];const inner=icon(IC[art]).replace(/<svg[^>]*>/,'').replace('</svg>','');const k=big?25:18,o=(s-k)/2;const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${s*r}" height="${s*r}" viewBox="0 0 ${s} ${s}"><circle cx="${s/2}" cy="${s/2}" r="${s/2-1.5}" fill="${bg}" stroke="${big?'#F4F1F2':tok('land')}" stroke-width="2.5"/><g transform="translate(${o} ${o}) scale(${k/256})" fill="${fg}">${inner}</g></svg>`;const i=new Image(s*r,s*r);i.onload=()=>{const c=document.createElement('canvas');c.width=c.height=s*r;c.getContext('2d').drawImage(i,0,0,s*r,s*r);ok(c.getContext('2d').getImageData(0,0,s*r,s*r))};i.onerror=()=>ok(null);i.src='data:image/svg+xml,'+encodeURIComponent(svg)});
 const fc=f=>({type:'FeatureCollection',features:f});export const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;

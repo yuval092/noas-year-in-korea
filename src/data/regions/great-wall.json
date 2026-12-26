@@ -1,0 +1,1444 @@
+{
+ "id": "great-wall",
+ "en": "The Great Wall and Chengde",
+ "he": "החומה הגדולה וצ׳נגדה",
+ "local": "长城·承德·天津",
+ "pin": [
+  40.3,
+  116.9
+ ],
+ "tagline": "The Great Wall, a summer palace and a port city",
+ "intro": "These are the best trips around Beijing. You can walk the Great Wall in the mountains, see the emperors' summer capital at Chengde, or spend a day among European buildings in Tianjin. Each one works without a car. Pick one wall section, and add the others if you have more days.",
+ "climate": [
+  [
+   -1.4,
+   52,
+   2
+  ],
+  [
+   3.4,
+   46,
+   4
+  ],
+  [
+   11.1,
+   41,
+   8
+  ],
+  [
+   19.6,
+   40,
+   23
+  ],
+  [
+   26,
+   47,
+   50
+  ],
+  [
+   29.4,
+   62,
+   96
+  ],
+  [
+   30.7,
+   73,
+   141
+  ],
+  [
+   29.5,
+   74,
+   102
+  ],
+  [
+   24.9,
+   70,
+   49
+  ],
+  [
+   17.3,
+   61,
+   31
+  ],
+  [
+   7.2,
+   58,
+   10
+  ],
+  [
+   -0.5,
+   55,
+   2
+  ]
+ ],
+ "station": {
+  "name": "Chengde, 1991-2020 (Tianjin is warmer)",
+  "url": "https://en.wikipedia.org/wiki/Chengde"
+ },
+ "weather": "April, May, September and October are best. Summer is hot with storms. Winter is very cold and dry, especially in the hills.",
+ "getThere": [
+  {
+   "from": "Seoul",
+   "how": "Fly from Incheon to Beijing in about two hours, then continue by bus or train. There are also flights to Tianjin, so compare both."
+  },
+  {
+   "from": "Busan",
+   "how": "Fly from Gimhae to Beijing or Tianjin. There are fewer flights than from Seoul, so check the days first."
+  },
+  {
+   "from": "Beijing to the Wall",
+   "how": "Direct tourist buses leave from Dongzhimen (东直门) for some sections, about two hours each way. Times are few, so check and book ahead."
+  },
+  {
+   "from": "Beijing to Chengde",
+   "how": "Take the fast train from Beijing Chaoyang (北京朝阳) to Chengde South (承德南), about 1 to 1.5 hours and roughly ¥100."
+  },
+  {
+   "from": "Beijing to Tianjin",
+   "how": "Take the fast train from Beijing South (北京南) to Tianjin (天津). It takes about 30 to 40 minutes and costs about ¥55."
+  }
+ ],
+ "getAround": "For the Wall, use official direct buses or a booked transfer, because local buses are slow. In Chengde take taxis or DiDi, since the temples are spread out. In Tianjin the metro is easy. Carry your passport for every train and most tickets.",
+ "stay": [
+  {
+   "area": "Beijing, as a base",
+   "why": "It is the simplest choice for one Wall day or a day in Tianjin, because you keep your room and travel light."
+  },
+  {
+   "area": "Gubei Water Town",
+   "why": "Sleep here to see the lit Wall at night. Hotels are expensive and fill up, so book early and check they accept foreigners."
+  },
+  {
+   "area": "Chengde, near the Mountain Resort",
+   "why": "Cheap city hotels are close to the park gate and to places for dinner, which helps you start early."
+  }
+ ],
+ "food": [
+  {
+   "name": "Tianjin crepe",
+   "local": "煎饼果子",
+   "text": "A thin pancake with egg, spring onion, sauce and something crispy, folded while you watch. It is the famous Tianjin breakfast."
+  },
+  {
+   "name": "Goubuli buns",
+   "local": "狗不理包子",
+   "text": "Steamed pork buns from a famous old brand. They cost more than street buns, so try a small basket."
+  },
+  {
+   "name": "Fried dough twists",
+   "local": "十八街麻花",
+   "text": "Crunchy sweet twists of fried dough. They travel well and make a good present."
+  },
+  {
+   "name": "Mutton soup",
+   "local": "平泉羊汤",
+   "text": "A rich soup from the Chengde area with lamb meat and offal. It is very warming on a cold day."
+  },
+  {
+   "name": "Buckwheat noodles",
+   "local": "荞面饸饹",
+   "text": "Noodles pressed from buckwheat dough and served in broth. It is a common, cheap meal in Chengde."
+  },
+  {
+   "name": "Chestnuts and trout",
+   "local": "板栗·虹鳟鱼",
+   "text": "The hills near Mutianyu are known for sweet chestnuts and grilled trout, served in village restaurants."
+  }
+ ],
+ "routes": [
+  {
+   "id": "great-wall-one-day",
+   "title": "The Wall in one day",
+   "summary": "The easiest and safest choice, with a chairlift up and a slide down.",
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Mutianyu there and back",
+     "text": "Take a morning bus from Beijing. Ride the chairlift up, walk between the towers for two or three hours, and slide down. You are back in the city for dinner.",
+     "stops": [
+      "greatwall-mutianyu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "great-wall-night-and-hike",
+   "title": "Wild ridges and a lit wall",
+   "summary": "A long hike one day, then a canal town and the Wall at night.",
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "days": [
+    {
+     "title": "Hike at Jinshanling",
+     "text": "Leave Beijing early and walk the ridge towers for four to six hours. In the evening take a taxi around to Gubei Water Town and sleep there.",
+     "stops": [
+      "greatwall-jinshanling",
+      "greatwall-gubei-town"
+     ]
+    },
+    {
+     "title": "Simatai after a slow morning",
+     "text": "Rest, walk the canals and use the hot springs. Late in the afternoon go up to Simatai and stay for the lights, if the night ticket is running.",
+     "stops": [
+      "greatwall-gubei-town",
+      "greatwall-simatai"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chengde-two-days",
+   "title": "Two days in Chengde",
+   "summary": "The summer palace park, then the great temples around it.",
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "days": [
+    {
+     "title": "The Mountain Resort",
+     "text": "Arrive by morning train. See the plain palace halls first, then the lakes, and take the park vehicle into the hills. Walk out in the late afternoon.",
+     "stops": [
+      "chengde-mountain-resort"
+     ]
+    },
+    {
+     "title": "Temples and a strange rock",
+     "text": "Start at Putuo Zongcheng, then take a taxi to Puning Temple. If you still have energy, finish with the chairlift to Hammer Rock before the train.",
+     "stops": [
+      "chengde-putuo-temple",
+      "chengde-puning-temple",
+      "chengde-hammer-rock"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tianjin-day",
+   "title": "A day in Tianjin",
+   "summary": "Breakfast, old crafts, European streets and the river at night.",
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Old city to riverside",
+     "text": "Take an early train and eat breakfast near Ancient Culture Street. Walk or cycle the Five Great Avenues after lunch. End in the Italian quarter and by the river wheel.",
+     "stops": [
+      "tianjin-ancient-culture-street",
+      "tianjin-five-avenues",
+      "tianjin-italian-quarter"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Chengde - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chengde"
+  },
+  {
+   "title": "Mutianyu - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mutianyu"
+  },
+  {
+   "title": "Tianjin - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tianjin"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "ChinaHighlights: best Great Wall sections",
+   "url": "https://www.chinahighlights.com/greatwall/section/"
+  },
+  {
+   "title": "Trip.com: best things to do in Tianjin",
+   "url": "https://uk.trip.com/toplist/tripbest/tianjin-best-things-to-do-100001406757/"
+  }
+ ],
+ "c": "cn",
+ "area": "north-china",
+ "months": [
+  {
+   "adj": 0,
+   "text": "Very cold, dry and quiet. Snow on the Wall is beautiful, but steps can be icy."
+  },
+  {
+   "adj": 0,
+   "text": "Still freezing in the hills. Spring Festival travel makes trains and buses busy."
+  },
+  {
+   "adj": 0,
+   "text": "Cool, dry and windy. The Wall is quiet, but the hills are still brown."
+  },
+  {
+   "adj": 0,
+   "text": "Mild, with blossom and fresh green. A great month for walking the Wall."
+  },
+  {
+   "adj": 0,
+   "text": "Warm and green. Excellent for hikes, except in the holiday from 1 to 5 May."
+  },
+  {
+   "adj": 0,
+   "text": "Hot, so start early. Chengde is pleasant and the gorges are green."
+  },
+  {
+   "adj": 0,
+   "text": "Hot, humid and stormy, the wettest month. The open Wall has little shade."
+  },
+  {
+   "adj": 0,
+   "text": "Still hot and wet with school holidays. Watch the forecast before a hike."
+  },
+  {
+   "adj": 0,
+   "text": "Clear, mild days and green hills. One of the best months here."
+  },
+  {
+   "adj": 0,
+   "text": "Crisp air and autumn colour on the Wall. Skip 1 to 7 October."
+  },
+  {
+   "adj": 0,
+   "text": "Cold, dry and clear. Early in the month the hills can still be colourful."
+  },
+  {
+   "adj": 0,
+   "text": "Freezing and quiet. Go on a sunny day, dressed in many warm layers."
+  }
+ ],
+ "places": [
+  {
+   "id": "greatwall-mutianyu",
+   "en": "Mutianyu Great Wall",
+   "he": "החומה הגדולה במוטיאניו",
+   "local": "慕田峪长城",
+   "ll": [
+    40.438,
+    116.5619
+   ],
+   "address": "北京市怀柔区渤海镇慕田峪村",
+   "art": "wall",
+   "cats": [
+    "history",
+    "mountain"
+   ],
+   "rank": 1,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 45,
+   "short": "The best first Great Wall, with a slide down",
+   "desc": "A restored stretch of the Wall on forested ridges, with many watchtowers close together. You can go up by cable car or chairlift and walk as far as you like. From the chairlift side you can ride down on a toboggan (a small sled on a metal track). It is less crowded than Badaling.",
+   "do": [
+    {
+     "t": "Towers 14 to 20",
+     "x": "Walk this part for the best ridge views. The last climb to tower 20 is very steep."
+    },
+    {
+     "t": "Toboggan down",
+     "x": "Ride the metal slide from the Wall to the village. You control the speed with a brake."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Chestnuts and trout",
+     "local": "虹鳟鱼",
+     "x": "Village restaurants in the Huairou area serve grilled rainbow trout and chicken with chestnuts."
+    }
+   ],
+   "story": "Walls stood here before, but what you see is mostly from the Ming dynasty. In the 16th century the general Qi Jiguang strengthened this line to protect the capital and the imperial tombs. Many towers here are unusually close to each other for that reason.",
+   "best": "A weekday at opening time, in spring or autumn.",
+   "tip": "For the slide, buy the chairlift and toboggan ticket, not the cable car. They are separate companies. Wear shoes with grip.",
+   "skip": "Skip sellers and drivers at Dongzhimen who offer cheap tours. Do not walk to the unrestored Jiankou section alone.",
+   "getThere": "A tourist bus from Dongzhimen (东直门) takes 1.5 to 2 hours; one leaving at 9:10 was listed in 2026. Or take bus 916 fast (916快) to Huairou, then a local bus or taxi.",
+   "hours": "7:30-18:00 from 16 March to 15 November, 8:00-17:30 in winter",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥45 entry and ¥15 shuttle; chairlift up and slide down ¥140",
+   "time": "A full day from Beijing",
+   "warn": "The cable car and slide can close in strong wind or rain.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Beijing government: Mutianyu Great Wall",
+     "url": "https://english.beijing.gov.cn/travellinginbeijing/attractions/202603/t20260325_4566115.html",
+     "lang": "en"
+    },
+    {
+     "title": "Mutianyu - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mutianyu",
+     "lang": "en"
+    },
+    {
+     "title": "慕田峪长城 - 维基百科",
+     "url": "https://zh.wikipedia.org/wiki/慕田峪长城",
+     "lang": "zh"
+    },
+    {
+     "title": "Mutianyu Great Wall official site: tickets",
+     "url": "https://en.mutianyugreatwall.com/article/4Sfg4mr302D",
+     "lang": "en"
+    },
+    {
+     "title": "Trip.com: Mutianyu guide",
+     "url": "https://www.trip.com/blog/mutianyu-great-wall",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://english.beijing.gov.cn/travellinginbeijing/attractions/202603/t20260325_4566115.html",
+    "title": "Beijing government: Mutianyu Great Wall"
+   }
+  },
+  {
+   "id": "greatwall-badaling",
+   "en": "Badaling Great Wall",
+   "he": "החומה הגדולה בבאדאלינג",
+   "local": "八达岭长城",
+   "ll": [
+    40.3542,
+    116.0069
+   ],
+   "address": "北京市延庆区八达岭镇",
+   "art": "wall",
+   "cats": [
+    "history",
+    "mountain"
+   ],
+   "rank": 2,
+   "fame": 5,
+   "fit": 3,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 40,
+   "short": "The most famous section, easy to reach and very crowded",
+   "desc": "This is the Wall of many official visits and postcards. It is wide, fully restored and the easiest to reach by train. It is also often packed, and you move slowly in a line of people. Choose it if you have little time, and choose Mutianyu if you want space.",
+   "do": [
+    {
+     "t": "North or south side",
+     "x": "The north side climbs higher and is busier. Try the south side for a calmer walk."
+    },
+    {
+     "t": "Ride the fast train",
+     "x": "The line from Beijing stops deep under the mountain, and it is an experience in itself."
+    }
+   ],
+   "eat": [],
+   "story": "Badaling guarded the road from the north to Beijing, together with the Juyong Pass below. It was one of the first sections restored for visitors, in the 1950s. Many foreign leaders were brought here, among them Richard Nixon in 1972.",
+   "best": "A weekday early in the morning, never in the May or October holidays.",
+   "tip": "Book both the train and the Wall ticket ahead with your passport.",
+   "skip": "If you hate crowds, skip it completely.",
+   "getThere": "Take the fast train from Qinghe (清河) or Beijing North (北京北) to Badaling Great Wall station (八达岭长城), about 30 to 60 minutes.",
+   "hours": "6:30-16:30 from April to October, 7:30-16:00 from November to March",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥40 from April to October, ¥35 from November to March",
+   "time": "Half a day",
+   "warn": "On holidays entry can be limited and tickets sell out.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Badaling - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Badaling",
+     "lang": "en"
+    },
+    {
+     "title": "八达岭 - 维基百科",
+     "url": "https://zh.wikipedia.org/wiki/八达岭",
+     "lang": "zh"
+    },
+    {
+     "title": "Beijing government: Badaling Great Wall",
+     "url": "https://english.beijing.gov.cn/specials/ticketing/attractions/202407/t20240717_3751609.html",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://en.wikipedia.org/wiki/Badaling",
+    "title": "Badaling - Wikipedia"
+   }
+  },
+  {
+   "id": "greatwall-jinshanling",
+   "en": "Jinshanling Great Wall",
+   "he": "החומה הגדולה בג׳ינשאנלינג",
+   "local": "金山岭长城",
+   "ll": [
+    40.6764,
+    117.2444
+   ],
+   "address": "河北省承德市滦平县金山岭",
+   "art": "wall",
+   "cats": [
+    "mountain",
+    "history"
+   ],
+   "rank": 3,
+   "fame": 3,
+   "fit": 5,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 65,
+   "short": "A long, quiet hike between old towers",
+   "desc": "About 10 kilometres of partly restored Wall run over open ridges with many watchtowers. Loose bricks, steep stairs and very few people make it feel real. It is for good walkers who want a day on the Wall, not a quick photo.",
+   "do": [
+    {
+     "t": "The tower traverse",
+     "x": "Walk from Zhuanduokou past Kufang and Jiangjun towers to Wangjing tower, about five or six hours."
+    },
+    {
+     "t": "Shorter version",
+     "x": "Go as far as the Kufang tower and turn back, for about half a day."
+    }
+   ],
+   "eat": [],
+   "story": "The Ming general Qi Jiguang rebuilt this line in the 16th century. He added low inner walls on the walkway, so soldiers could keep fighting even after enemies climbed up. You can still see these small barrier walls here.",
+   "best": "A clear weekday in spring or autumn. After rain the valleys can fill with cloud.",
+   "tip": "Take two litres of water, food and sun cream. Tell someone your plan, because phone signal is patchy.",
+   "skip": "Skip it if you are afraid of heights or have bad knees.",
+   "getThere": "The easiest way is a direct tourist bus from Beijing, about 2.5 hours, booked online. Or take the train to Chengde South (承德南) or Luanping (滦平) and a taxi.",
+   "hours": "About 5:00-18:00, or 6:30-17:30 from November to March",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥65, or ¥55 from November to March",
+   "time": "A full day",
+   "warn": "The walk is exposed, with steep drops. Do not go in snow, ice or storms.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Jinshanling - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jinshanling",
+     "lang": "en"
+    },
+    {
+     "title": "金山岭长城 - 维基百科",
+     "url": "https://zh.wikipedia.org/wiki/金山岭长城",
+     "lang": "zh"
+    },
+    {
+     "title": "Chinatripedia: Jinshanling tickets and hours",
+     "url": "https://chinatripedia.com/jinshanling-great-wall-ticket-price-opening-hours-location-and-highlights",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Jinshanling",
+    "title": "Jinshanling - Wikipedia"
+   }
+  },
+  {
+   "id": "chengde-mountain-resort",
+   "en": "Chengde Mountain Resort",
+   "he": "אתר הנופש ההררי בצ׳נגדה",
+   "local": "承德避暑山庄",
+   "ll": [
+    40.9875,
+    117.9375
+   ],
+   "address": "河北省承德市双桥区丽正门大街20号",
+   "art": "palace",
+   "cats": [
+    "palace",
+    "garden",
+    "water"
+   ],
+   "rank": 4,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 130,
+   "short": "The emperors' summer palace in a huge park",
+   "desc": "The Qing emperors moved here to escape the Beijing heat. Simple grey palace halls open onto lakes with pavilions, wide meadows and forested hills, all inside one long wall. It is enormous and calmer than the sights in Beijing. Give it a full day.",
+   "do": [
+    {
+     "t": "Lakes district",
+     "x": "Cross the bridges between small islands and pavilions copied from gardens in southern China."
+    },
+    {
+     "t": "Vehicle into the hills",
+     "x": "Take the park vehicle up to the high pavilions for a view of the outer temples."
+    }
+   ],
+   "eat": [],
+   "story": "The Kangxi emperor began the resort in 1703, and work went on for almost 90 years. Here the emperors hunted and received leaders from Mongolia and Tibet. In 1793 the British envoy Macartney met the Qianlong emperor in this park.",
+   "best": "A weekday from May to October. Summer is cooler than in Beijing.",
+   "tip": "Enter at opening and decide at the gate which park vehicle or boat you want.",
+   "skip": "In winter the park is bare and some services stop.",
+   "getThere": "From Chengde South (承德南) station take a taxi or city bus, about 20 to 30 minutes.",
+   "hours": "About 7:00-18:00; 8:00-17:30 from 10 October to March",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥130 from April to October, ¥90 in winter; vehicle extra",
+   "time": "A full day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "携程: 避暑山庄",
+     "url": "https://gs.ctrip.com/html5/you/sight/jianping2132/5413.html",
+     "lang": "zh"
+    },
+    {
+     "title": "Chengde Mountain Resort - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chengde_Mountain_Resort",
+     "lang": "en"
+    },
+    {
+     "title": "承德避暑山庄及其周围寺庙 - 维基百科",
+     "url": "https://zh.wikipedia.org/wiki/承德避暑山庄及其周围寺庙",
+     "lang": "zh"
+    },
+    {
+     "title": "Ruqin Travel: Chengde tickets",
+     "url": "https://ruqintravel.com/china-destination-guides/chengde-attraction-tickets/",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://gs.ctrip.com/html5/you/sight/jianping2132/5413.html",
+    "title": "携程: 避暑山庄"
+   }
+  },
+  {
+   "id": "tianjin-five-avenues",
+   "en": "Five Great Avenues, Tianjin",
+   "he": "חמש השדרות בטיינג׳ין",
+   "local": "五大道",
+   "ll": [
+    39.1095,
+    117.1967
+   ],
+   "address": "天津市和平区重庆道一带",
+   "art": "city",
+   "cats": [
+    "city",
+    "history"
+   ],
+   "rank": 5,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "Quiet streets of old European villas",
+   "desc": "A district of tree-lined streets with hundreds of houses from the early 20th century, in British, French, Italian and other styles. Rich Chinese officials and former royals lived here. Walk, cycle or take a horse carriage, and stop for coffee.",
+   "do": [
+    {
+     "t": "Start at Minyuan",
+     "x": "The old Minyuan stadium square is a good place to begin, with cafes around the lawn."
+    },
+    {
+     "t": "Ride a shared bike",
+     "x": "The streets are flat, so cycle slowly and read the signs on the houses."
+    }
+   ],
+   "eat": [],
+   "story": "After 1860 foreign powers took land in Tianjin as concessions, places run under their own rules. Nine countries had one. This area was part of the British concession, and later many people who had lost power in Beijing moved here for safety.",
+   "best": "A spring day when the crab apple trees bloom, or a mild autumn afternoon.",
+   "tip": "Most villas are private or offices, so look from the street.",
+   "skip": null,
+   "getThere": "Take metro line 1 to Xiaobailou (小白楼) and walk about 10 minutes.",
+   "hours": "Streets always open",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free; carriage rides cost extra",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Five Great Avenues - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Five_Great_Avenues",
+     "lang": "en"
+    },
+    {
+     "title": "五大道 - 维基百科",
+     "url": "https://zh.wikipedia.org/wiki/五大道",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Five_Great_Avenues",
+    "title": "Five Great Avenues - Wikipedia"
+   }
+  },
+  {
+   "id": "greatwall-gubei-town",
+   "en": "Gubei Water Town",
+   "he": "עיירת המים גובי",
+   "local": "古北水镇",
+   "ll": [
+    40.6489,
+    117.267
+   ],
+   "address": "北京市密云区古北口镇司马台村",
+   "art": "night",
+   "cats": [
+    "village",
+    "night",
+    "spring"
+   ],
+   "rank": 6,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 120,
+   "short": "A new canal town with lanterns below the Wall",
+   "desc": "A resort village built to look like an old water town, with canals, stone lanes, hotels and hot springs. It is not historic, but it is beautiful at night, with the Wall lit on the ridge above. It is a comfortable place for one night.",
+   "do": [
+    {
+     "t": "Lantern walk",
+     "x": "Walk the canals after dark, when the houses and bridges light up."
+    },
+    {
+     "t": "Hot spring soak",
+     "x": "Rest your legs in the resort baths after the Wall. Ask about the separate price."
+    },
+    {
+     "t": "Climb to the church",
+     "x": "The small hilltop church gives a view over the roofs and water."
+    }
+   ],
+   "eat": [],
+   "story": "Gubeikou, the old pass beside it, was one of the main gates between Beijing and the lands to the north. Armies and traders passed here for centuries. The water town itself is recent, and it opened to visitors in the 2010s.",
+   "best": "Arrive in the afternoon on a weekday and stay the night.",
+   "tip": "Hotels fill early. Book with your passport and check that the hotel is inside the gate if you want to stay late.",
+   "skip": "Skip it on a rushed day trip, because the night is the point.",
+   "getThere": "Direct buses run from Dongzhimen (东直门) in Beijing, about two hours. Book online.",
+   "hours": "About 9:00-22:30, to 23:00 on Friday and Saturday",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥120; hot springs and the Wall cost extra",
+   "time": "One night",
+   "warn": "It is extremely crowded on national holidays.",
+   "why": null,
+   "sources": [
+    {
+     "title": "古北水镇 tickets and hours",
+     "url": "https://m.wtown.com/phone/ticket/index.html",
+     "lang": "zh"
+    },
+    {
+     "title": "Simatai - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Simatai",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://m.wtown.com/phone/ticket/index.html",
+    "title": "古北水镇 tickets and hours"
+   }
+  },
+  {
+   "id": "greatwall-simatai",
+   "en": "Simatai Great Wall",
+   "he": "החומה הגדולה בסימאטאי",
+   "local": "司马台长城",
+   "ll": [
+    40.6587,
+    117.2844
+   ],
+   "address": "北京市密云区古北口镇司马台村",
+   "art": "wall",
+   "cats": [
+    "history",
+    "mountain",
+    "night"
+   ],
+   "rank": 7,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 40,
+   "short": "A steep wall that you can see lit at night",
+   "desc": "Simatai climbs a sharp mountain ridge above Gubei Water Town. The open part is short but dramatic, with steep steps and narrow places. It is known for night visits with lights along the Wall, something you rarely find near Beijing.",
+   "do": [
+    {
+     "t": "Night on the Wall",
+     "x": "Take the evening slot, go up by cable car and walk among the lit towers."
+    },
+    {
+     "t": "Watch the sunset",
+     "x": "Come up before dark to see the ridge both in daylight and lit."
+    }
+   ],
+   "eat": [],
+   "story": "Like its neighbour Jinshanling, this section was strengthened in the Ming dynasty. In places it is only one wall wide, built right on the edge of the rock. The highest tower is called Wangjing, which means looking toward the capital.",
+   "best": "A dry, clear evening in spring or autumn.",
+   "tip": "Book the night visit at least a day ahead. Guests of hotels inside the water town pay less. Check the weather the same day.",
+   "skip": "Do not go past the barriers to closed towers.",
+   "getThere": "Go from Gubei Water Town (古北水镇); you enter the Wall area through it.",
+   "hours": "Night: 18:30-21:40 from May to October, about 17:30-20:10 from November to April",
+   "closed": null,
+   "closedDays": [],
+   "price": "Day about ¥40; night package ¥280 with town ticket and cable car",
+   "time": "2 to 3 hours",
+   "warn": "Steps are very steep and narrow. Hold the rail, especially at night.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Simatai - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Simatai",
+     "lang": "en"
+    },
+    {
+     "title": "司马台长城 - 维基百科",
+     "url": "https://zh.wikipedia.org/wiki/司马台长城",
+     "lang": "zh"
+    },
+    {
+     "title": "TravelChinaGuide: Simatai at night",
+     "url": "https://www.travelchinaguide.com/simatai-great-wall-at-night.htm",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://en.wikipedia.org/wiki/Simatai",
+    "title": "Simatai - Wikipedia"
+   }
+  },
+  {
+   "id": "tianjin-italian-quarter",
+   "en": "Italian Quarter and Tianjin Eye",
+   "he": "הרובע האיטלקי ועין טיינג׳ין",
+   "local": "意式风情区·天津之眼",
+   "ll": [
+    39.135,
+    117.1939
+   ],
+   "address": "天津市河北区民族路一带",
+   "art": "city",
+   "cats": [
+    "city",
+    "night",
+    "food"
+   ],
+   "rank": 8,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "Italian streets, river walks and a giant wheel",
+   "desc": "Squares, arches and red roofs from the time Italy ran this corner of Tianjin, now full of restaurants and bars. From here follow the Hai River north to the Tianjin Eye, a big wheel built on a bridge. It is prettiest in the evening.",
+   "do": [
+    {
+     "t": "Marco Polo Square",
+     "x": "Start at the column in the square and wander the side streets around it."
+    },
+    {
+     "t": "Ride the Eye",
+     "x": "One turn takes about half an hour, with the river and city below."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Fried rice cake",
+     "local": "耳朵眼炸糕",
+     "x": "Erduoyan (耳朵眼) makes a crisp fried cake of sticky rice with sweet bean paste, an old Tianjin snack."
+    }
+   ],
+   "story": "Italy received this land in 1901 and ran it for more than 40 years. It was the only Italian concession in Asia. The wheel is much newer: it opened in 2008 and turns above the traffic on Yongle Bridge.",
+   "best": "Late afternoon into the night, in spring or autumn.",
+   "tip": "Restaurants on the main square charge more, so look one street back.",
+   "skip": "Skip the wheel if the queue is long or the air is hazy.",
+   "getThere": "From Tianjin station (天津站) walk about 15 minutes. For the wheel, take a short taxi north.",
+   "hours": "Streets always open; wheel about 9:30-21:30",
+   "closed": "The wheel usually stops for checks on Mondays",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
+   "price": "Streets free; wheel about ¥70 to ¥100",
+   "time": "3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Italian concession of Tianjin - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Italian_concession_of_Tianjin",
+     "lang": "en"
+    },
+    {
+     "title": "Tianjin Eye - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tianjin_Eye",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Italian_concession_of_Tianjin",
+    "title": "Italian concession of Tianjin - Wikipedia"
+   }
+  },
+  {
+   "id": "tianjin-binhai-library",
+   "en": "Tianjin Binhai Library",
+   "he": "ספריית בינהאי בטיינג׳ין",
+   "local": "天津滨海新区图书馆",
+   "ll": [
+    39.0121,
+    117.6914
+   ],
+   "address": "天津市滨海新区旭升路347号",
+   "art": "museum",
+   "cats": [
+    "city",
+    "museum"
+   ],
+   "rank": 9,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": true,
+   "short": "A library that looks like a giant white eye",
+   "desc": "A very modern library where white shelves curve from floor to ceiling around a round hall shaped like an eye. People come to see the space and take photos. It is far from the old city, so go if you love modern buildings.",
+   "do": [
+    {
+     "t": "The central hall",
+     "x": "Walk up the white steps around the sphere and look at it from different levels."
+    },
+    {
+     "t": "Read a while",
+     "x": "Sit quietly in a reading corner and watch the visitors."
+    }
+   ],
+   "eat": [],
+   "story": "The Dutch office MVRDV designed it with local architects, and it opened in 2017. Photos travelled around the world. Many visitors then noticed that the books on the highest shelves are printed pictures, because those shelves cannot be reached.",
+   "best": "A weekday morning. Weekends bring long queues.",
+   "tip": "Carry your passport and check whether you must book that week.",
+   "skip": "Skip it on a one-day visit, unless modern design is your main interest.",
+   "getThere": "Take metro line 9 from the city to the Binhai area, then a taxi. Allow about 1.5 hours.",
+   "hours": "About 10:00-18:00",
+   "closed": "Mondays",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "Free",
+   "time": "1 hour, plus travel",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Tianjin Binhai Library - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tianjin_Binhai_Library",
+     "lang": "en"
+    },
+    {
+     "title": "Tianjin - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tianjin",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Tianjin_Binhai_Library",
+    "title": "Tianjin Binhai Library - Wikipedia"
+   }
+  },
+  {
+   "id": "tianjin-ancient-culture-street",
+   "en": "Ancient Culture Street, Tianjin",
+   "he": "רחוב התרבות העתיקה בטיינג׳ין",
+   "local": "古文化街",
+   "ll": [
+    39.143,
+    117.186
+   ],
+   "address": "天津市南开区古文化街",
+   "art": "village",
+   "cats": [
+    "village",
+    "shopping",
+    "temple"
+   ],
+   "rank": 10,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "Craft shops and a temple of the sea goddess",
+   "desc": "A walking street in old Chinese style, with shops selling painted clay figures, New Year pictures, kites and snacks. In the middle stands the temple of Mazu, who protects sailors. The buildings are restored, but the crafts and the temple are real local traditions.",
+   "do": [
+    {
+     "t": "Clay Figure Zhang",
+     "x": "Look at the Niren Zhang (泥人张) figures, small and lively portraits in painted clay."
+    },
+    {
+     "t": "Tianhou Temple",
+     "x": "Step into the sea goddess temple and see how sailors' families still pray."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Fried dough twists",
+     "local": "十八街麻花",
+     "x": "Buy a small bag of Shibajie (十八街) twists to take on the train."
+    }
+   ],
+   "story": "The temple was first built in the Yuan dynasty, when grain ships from the south arrived here on the way to Beijing. Sailors prayed to Mazu for a safe voyage. The city grew around the port, and people say the temple came before the city.",
+   "best": "A weekday late morning. Spring Festival and the goddess's birthday are very busy.",
+   "tip": "Real hand-made clay figures are expensive, so compare before you buy.",
+   "skip": null,
+   "getThere": "Take metro line 2 to Dongnanjiao (东南角), then walk about 10 minutes.",
+   "hours": "Shops about 9:00-18:00",
+   "closed": "The temple may close on Mondays",
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Guwenhua Jie - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Guwenhua_Jie",
+     "lang": "en"
+    },
+    {
+     "title": "Tianjin - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tianjin",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Guwenhua_Jie",
+    "title": "Guwenhua Jie - Wikipedia"
+   }
+  },
+  {
+   "id": "chengde-putuo-temple",
+   "en": "Putuo Zongcheng Temple (Little Potala)",
+   "he": "מקדש פוטואו זונגצ׳נג (פוטאלה הקטנה)",
+   "local": "普陀宗乘之庙",
+   "ll": [
+    41.0125,
+    117.9278
+   ],
+   "address": "河北省承德市双桥区狮子沟路",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "history"
+   ],
+   "rank": 11,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 80,
+   "short": "A red Tibetan-style palace on a hillside",
+   "desc": "This temple was built to echo the Potala Palace in Lhasa. You climb through gates and white blocks up to a tall red terrace with golden roofs inside. It is the largest of the outer temples around the Mountain Resort and the most impressive one.",
+   "do": [
+    {
+     "t": "Climb the red terrace",
+     "x": "Go up the stairs to the inner hall with its golden roof and look back at the city."
+    },
+    {
+     "t": "Stone tablet hall",
+     "x": "Near the entrance, look for the huge tablets written in several languages."
+    }
+   ],
+   "eat": [],
+   "story": "The Qianlong emperor had it built between 1767 and 1771, for his own birthday and his mother's. It was meant to welcome Mongol and Tibetan leaders and show that the empire respected their faith. Soon after it opened, the Torghut Mongols arrived after a long journey home.",
+   "best": "A weekday morning, before tour groups.",
+   "tip": "It is on the north side of town, so take a taxi between temples.",
+   "skip": null,
+   "getThere": "Take a taxi or DiDi from the Mountain Resort, a short ride north.",
+   "hours": "About 8:00-17:00, from 8:30 in winter",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥80 from April to October, ¥60 in winter",
+   "time": "2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "携程: 普陀宗乘之庙",
+     "url": "https://gs.ctrip.com/html5/you/sight/135/5355.html",
+     "lang": "zh"
+    },
+    {
+     "title": "Putuo Zongcheng Temple - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Putuo_Zongcheng_Temple",
+     "lang": "en"
+    },
+    {
+     "title": "普陀宗乘之庙 - 维基百科",
+     "url": "https://zh.wikipedia.org/wiki/普陀宗乘之庙",
+     "lang": "zh"
+    },
+    {
+     "title": "Ruqin Travel: Chengde tickets",
+     "url": "https://ruqintravel.com/china-destination-guides/chengde-attraction-tickets/",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://gs.ctrip.com/html5/you/sight/135/5355.html",
+    "title": "携程: 普陀宗乘之庙"
+   }
+  },
+  {
+   "id": "chengde-puning-temple",
+   "en": "Puning Temple",
+   "he": "מקדש פונינג",
+   "local": "普宁寺",
+   "ll": [
+    41.014,
+    117.9455
+   ],
+   "address": "河北省承德市双桥区普宁寺路",
+   "art": "palace",
+   "cats": [
+    "temple"
+   ],
+   "rank": 12,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 80,
+   "short": "A giant wooden statue with many arms",
+   "desc": "A working Tibetan Buddhist temple with a Chinese front and a Tibetan back. Its tall main hall holds a huge wooden Guanyin (the goddess of mercy) with many arms. Monks pray here, and it feels alive, unlike some of the other temples.",
+   "do": [
+    {
+     "t": "Face the great Guanyin",
+     "x": "Enter the Mahayana hall and look up. The statue is more than 20 metres tall."
+    },
+    {
+     "t": "Walk the back terraces",
+     "x": "Climb behind the hall among small towers that show a Buddhist picture of the world."
+    }
+   ],
+   "eat": [],
+   "story": "The Qianlong emperor began the temple in 1755, after a military victory over the Dzungar Mongols in the west. He modelled its back part on Samye, the first monastery of Tibet. The name means universal peace.",
+   "best": "A weekday morning, when monks may be chanting.",
+   "tip": "Do not photograph inside the great hall, and walk around statues clockwise.",
+   "skip": null,
+   "getThere": "Take a taxi or DiDi from the Mountain Resort or the Putuo temple.",
+   "hours": "About 8:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥80",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "携程: 普宁寺",
+     "url": "https://gs.ctrip.com/html5/you/sight/135/5353.html",
+     "lang": "zh"
+    },
+    {
+     "title": "Puning Temple (Hebei) - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Puning_Temple_(Hebei)",
+     "lang": "en"
+    },
+    {
+     "title": "Chengde - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chengde",
+     "lang": "en"
+    },
+    {
+     "title": "Ruqin Travel: Chengde tickets",
+     "url": "https://ruqintravel.com/china-destination-guides/chengde-attraction-tickets/",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://gs.ctrip.com/html5/you/sight/135/5353.html",
+    "title": "携程: 普宁寺"
+   }
+  },
+  {
+   "id": "chengde-hammer-rock",
+   "en": "Hammer Rock (Qingchui Peak)",
+   "he": "סלע הפטיש (פסגת צ׳ינגצ׳וי)",
+   "local": "磬锤峰",
+   "ll": [
+    40.9971,
+    117.972
+   ],
+   "address": "河北省承德市双桥区磬锤峰国家森林公园",
+   "art": "mountain",
+   "cats": [
+    "mountain"
+   ],
+   "rank": 13,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 50,
+   "short": "A strange rock pillar with a view over Chengde",
+   "desc": "A single tall rock stands on a ridge east of the city, thicker at the top than at the bottom. A walk or a chairlift takes you near it, with wide views of the temples and hills. It is a light outing after a day of halls.",
+   "do": [
+    {
+     "t": "Ride and walk",
+     "x": "Take the chairlift up and walk the last part to the foot of the rock."
+    },
+    {
+     "t": "Sunset view",
+     "x": "Look west over Chengde late in the day, and check when the last ride goes down."
+    }
+   ],
+   "eat": [],
+   "story": "People call it the hammer because it looks like a wooden club standing on its handle. It was made by wind and water wearing away softer rock over a very long time. It appears in views from the Mountain Resort, and emperors wrote about it.",
+   "best": "A clear afternoon in late spring or autumn.",
+   "tip": "Wear walking shoes and keep some water, because there are steps.",
+   "skip": "Skip it in haze or if you have only one day in Chengde.",
+   "getThere": "Take a taxi from the centre of Chengde to the park gate.",
+   "hours": "About 8:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥50, chairlift extra",
+   "time": "2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Chengde - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chengde",
+     "lang": "en"
+    },
+    {
+     "title": "承德避暑山庄及其周围寺庙 - 维基百科",
+     "url": "https://zh.wikipedia.org/wiki/承德避暑山庄及其周围寺庙",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Chengde",
+    "title": "Chengde - Wikipedia"
+   }
+  },
+  {
+   "id": "yesanpo-bailixia",
+   "en": "Yesanpo and Baili Gorge",
+   "he": "ייסאנפו וקניון באילי",
+   "local": "野三坡·百里峡",
+   "ll": [
+    39.6822,
+    115.3874
+   ],
+   "address": "河北省保定市涞水县野三坡百里峡景区",
+   "art": "mountain",
+   "cats": [
+    "water",
+    "mountain",
+    "fun"
+   ],
+   "rank": 14,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 115,
+   "short": "A narrow green gorge and river fun near Beijing",
+   "desc": "Baili Gorge is a deep limestone crack with a shaded path between high walls and some steep stairs. Around it, in the Juma River valley, there is rafting, glass walkways and simple village guesthouses. Chinese families love it, so expect noise on summer weekends.",
+   "do": [
+    {
+     "t": "Walk the gorge",
+     "x": "Follow the boardwalks for three or four hours, mostly flat until the long stair climb."
+    },
+    {
+     "t": "Raft the river",
+     "x": "In summer, join a short rafting or bamboo raft trip and ask about the life vest."
+    }
+   ],
+   "eat": [],
+   "story": "The Juma River cuts through the Taihang Mountains here. Water slowly opened the limestone into long narrow passages. The name Baili means a hundred li (about fifty kilometres), a poetic way to say that the gorge feels very long.",
+   "best": "A weekday from May to October, a few days after rain.",
+   "tip": "Stay one night if you can. Check harness and insurance before any high activity.",
+   "skip": "Skip the bungee and glass extras if the operator looks careless.",
+   "getThere": "Tour buses and coaches leave from Beijing, about 2 to 3 hours. Slow trains stop at Yesanpo (野三坡), so check the current timetable.",
+   "hours": "About 8:00-17:00; water activities mainly in summer",
+   "closed": null,
+   "closedDays": [],
+   "price": "Gorge about ¥115; activities extra",
+   "time": "1 to 2 days",
+   "warn": "After heavy rain the gorge and rafting can close suddenly.",
+   "why": null,
+   "sources": [
+    {
+     "title": "野三坡 - 维基百科",
+     "url": "https://zh.wikipedia.org/wiki/野三坡",
+     "lang": "zh"
+    },
+    {
+     "title": "TravelChinaGuide: Yesanpo Scenic Area",
+     "url": "https://travelchinaguide.com/cityguides/hebei/baoding/yesanpo.htm",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://zh.wikipedia.org/wiki/野三坡",
+    "title": "野三坡 - 维基百科"
+   }
+  }
+ ]
+}

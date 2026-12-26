@@ -1,0 +1,1747 @@
+{
+ "id": "guilin",
+ "en": "Guilin and Yangshuo",
+ "he": "גווילין ויאנגשואו",
+ "local": "桂林·阳朔",
+ "pin": [
+  25.1,
+  110.3
+ ],
+ "tagline": "Sharp green hills, slow rivers and rice terraces",
+ "intro": "This is the China of old paintings: hundreds of steep green hills beside quiet rivers. Guilin is the gate, Yangshuo is the easy base for bikes and rafts, and the mountains in the north have rice terraces and wooden villages. Give it four to six days.",
+ "climate": [
+  [
+   11.7,
+   71,
+   68.9
+  ],
+  [
+   14.2,
+   73,
+   83.9
+  ],
+  [
+   17.5,
+   78,
+   153
+  ],
+  [
+   23.7,
+   78,
+   226.7
+  ],
+  [
+   27.9,
+   78,
+   321.1
+  ],
+  [
+   30.5,
+   81,
+   448.7
+  ],
+  [
+   32.8,
+   77,
+   266.3
+  ],
+  [
+   33.2,
+   75,
+   147.6
+  ],
+  [
+   30.8,
+   70,
+   80.9
+  ],
+  [
+   26.3,
+   66,
+   54.9
+  ],
+  [
+   20.8,
+   67,
+   81.9
+  ],
+  [
+   14.9,
+   65,
+   54.1
+  ]
+ ],
+ "station": {
+  "name": "Guilin, 1991-2020",
+  "url": "https://en.wikipedia.org/wiki/Guilin"
+ },
+ "weather": "October and November are best, then April. May and June are very wet. Summer is hot and sticky. Winter is cool and grey but quiet.",
+ "getThere": [
+  {
+   "from": "Seoul",
+   "how": "Look for a direct flight to Guilin Liangjiang airport (KWL). If there is none on your date, fly to Guangzhou and take the fast train. The airport bus to the city takes about an hour and costs about ¥20."
+  },
+  {
+   "from": "Guangzhou",
+   "how": "Take the fast train from Guangzhou South (广州南) to Guilin North (桂林北) or Yangshuo station (阳朔). It takes about 2.5 to 3 hours. Bring your passport."
+  },
+  {
+   "from": "Guiyang",
+   "how": "The fast train from Guiyang North (贵阳北) to Guilin takes about 2 hours. Check if your train stops at Guilin, Guilin North (桂林北) or Guilin West."
+  }
+ ],
+ "getAround": "In Guilin use city buses, Didi (a taxi app) or a shared bike. Buses to Yangshuo take about 1.5 hours and cost about ¥20 to ¥40. Yangshuo railway station is really in Xingping, far from Yangshuo town. In the countryside rent an electric bike.",
+ "stay": [
+  {
+   "area": "Guilin, near the lakes",
+   "why": "You can walk to the night lights, the food streets and Elephant Trunk Hill."
+  },
+  {
+   "area": "Yangshuo, near West Street or by the Yulong River",
+   "why": "Stay near West Street for food and people. Stay by the river for quiet and fields."
+  },
+  {
+   "area": "Xingping old town",
+   "why": "It is calmer than Yangshuo and good for a sunrise over the river."
+  }
+ ],
+ "food": [
+  {
+   "name": "Guilin rice noodles",
+   "local": "桂林米粉",
+   "text": "The everyday breakfast: round rice noodles with a dark sauce, crispy pork and pickles. A bowl costs about ¥6 to ¥12."
+  },
+  {
+   "name": "Beer fish",
+   "local": "啤酒鱼",
+   "text": "River fish cooked with beer, tomatoes and chilli. It is a Yangshuo dish. Ask the price before you order, because it is sold by weight."
+  },
+  {
+   "name": "Stuffed river snails",
+   "local": "田螺酿",
+   "text": "Snail shells filled with minced pork and herbs. People suck out the filling."
+  },
+  {
+   "name": "Taro with pork",
+   "local": "荔浦芋扣肉",
+   "text": "Slices of soft pork belly and sweet taro, steamed together. It is rich, so share it."
+  },
+  {
+   "name": "Bamboo tube rice",
+   "local": "竹筒饭",
+   "text": "Rice cooked inside bamboo over fire. You find it in the terrace villages."
+  },
+  {
+   "name": "Oil tea",
+   "local": "油茶",
+   "text": "A salty, strong tea soup made by pounding leaves in a pan, served with puffed rice and peanuts. Gongcheng is famous for it."
+  }
+ ],
+ "routes": [
+  {
+   "id": "guilin-city-two-days",
+   "title": "Guilin city in two easy days",
+   "summary": "The city sights, the night lights and the big cave, all by bus or on foot.",
+   "months": [
+    4,
+    9,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Hill, palace and lights",
+     "text": "Start early at Elephant Trunk Hill. Walk north to the old princes' palace and climb the peak there. After dinner take the night boat on the lakes.",
+     "stops": [
+      "guilin-elephant-trunk-hill",
+      "guilin-jingjiang-palace",
+      "guilin-two-rivers-night-cruise"
+     ]
+    },
+    {
+     "title": "Cave morning",
+     "text": "Take a bus or taxi to Reed Flute Cave when it opens. Come back for rice noodles, then ride to Yangshuo in the afternoon, so that you wake up among the hills.",
+     "stops": [
+      "guilin-reed-flute-cave",
+      "yangshuo-west-street"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guilin-li-river-yangshuo",
+   "title": "Li River and Yangshuo in three days",
+   "summary": "The classic: the river, the old town at Xingping, a raft and a bike day.",
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Down the Li River",
+     "text": "Take the boat or a raft section on the Li River and sleep in Xingping. In the late afternoon walk the old lanes and see the view printed on the ¥20 note.",
+     "stops": [
+      "guilin-li-river",
+      "yangshuo-xingping-town"
+     ]
+    },
+    {
+     "title": "Sunrise and evening",
+     "text": "Leave before dawn for Xianggong Hill. Return for breakfast, move to Yangshuo, sleep a little, and spend the evening on West Street.",
+     "stops": [
+      "yangshuo-xianggong-hill",
+      "yangshuo-west-street"
+     ]
+    },
+    {
+     "title": "Raft and bike",
+     "text": "Float on the quiet Yulong River in the morning. Then rent an electric bike, ride the Ten Mile Gallery road and climb Moon Hill before it closes.",
+     "stops": [
+      "yangshuo-yulong-river",
+      "yangshuo-ten-mile-gallery",
+      "yangshuo-moon-hill"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guilin-terraces-hot-springs",
+   "title": "Rice terraces and a hot bath",
+   "summary": "Two nights in the northern mountains with village walks and a soak.",
+   "months": [
+    5,
+    9,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Dazhai terraces",
+     "text": "Take the early bus from Guilin to Dazhai. Carry a small bag up to a village guesthouse, walk to the viewpoints and watch the sunset from your window.",
+     "stops": [
+      "guilin-longji-dazhai"
+     ]
+    },
+    {
+     "title": "Over to Ping'an",
+     "text": "Hire a car for the short drive to Ping'an, or walk if you are fit and the weather is dry. Sleep there and see both sets of viewpoints.",
+     "stops": [
+      "guilin-longji-pingan"
+     ]
+    },
+    {
+     "title": "Soak and return",
+     "text": "Go on by hired van to Longsheng hot springs, about an hour. Sit in the outdoor pools in the forest, then take the bus back to Guilin.",
+     "stops": [
+      "guilin-longsheng-hot-springs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guilin-east-old-towns",
+   "title": "Temples, persimmons and a lantern town",
+   "summary": "Two days east of Guilin by fast train, far from the river crowds.",
+   "months": [
+    10,
+    11,
+    12,
+    4
+   ],
+   "days": [
+    {
+     "title": "Gongcheng",
+     "text": "Ride the fast train to Gongcheng, about 30 to 40 minutes. See the two old temples, drink oil tea, and visit the persimmon village if it is autumn.",
+     "stops": [
+      "guilin-gongcheng-temples"
+     ]
+    },
+    {
+     "title": "Huangyao after dark",
+     "text": "Take the train to Hezhou and then a bus or taxi to Huangyao. Sleep inside the old town and walk under the lanterns on a Friday or Saturday.",
+     "stops": [
+      "guilin-huangyao-town"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guilin-north-dong-canal",
+   "title": "North: canal and Dong villages",
+   "summary": "An old canal on the way, then two days among wooden bridges.",
+   "months": [
+    4,
+    5,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "The old canal",
+     "text": "Take the train to Xing'an North and a bus or taxi to the Lingqu Canal. Walk along the old stone dam, then return to Guilin for the night.",
+     "stops": [
+      "guilin-lingqu-canal"
+     ]
+    },
+    {
+     "title": "Chengyang villages",
+     "text": "Ride to Sanjiang South station, then go on to Chengyang. Cross the famous bridge, walk between the villages and sleep in a wooden guesthouse.",
+     "stops": [
+      "guilin-chengyang-bridge"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikivoyage: Guilin",
+   "url": "https://en.wikivoyage.org/wiki/Guilin"
+  },
+  {
+   "title": "Wikivoyage: Yangshuo",
+   "url": "https://en.wikivoyage.org/wiki/Yangshuo"
+  },
+  {
+   "title": "Wikipedia: Guilin (climate)",
+   "url": "https://en.wikipedia.org/wiki/Guilin"
+  },
+  {
+   "title": "TravelChinaGuide: Guilin",
+   "url": "https://www.travelchinaguide.com/cityguides/guilin.htm"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Trip.com: Top things to do in Guilin",
+   "url": "https://uk.trip.com/toplist/tripbest/guilin-best-things-to-do-100001417462"
+  },
+  {
+   "title": "TravelChinaGuide: Top 10 things to do in Guilin and Yangshuo",
+   "url": "https://www.travelchinaguide.com/package/guilin/top-10-things-to-do.htm"
+  }
+ ],
+ "c": "cn",
+ "area": "south-china",
+ "months": [
+  {
+   "adj": 0,
+   "text": "Cool, grey and damp. Few people and low prices, but the views are often dull."
+  },
+  {
+   "adj": 0,
+   "text": "Still cool and often grey. Spring Festival week is busy, so book early."
+  },
+  {
+   "adj": 0,
+   "text": "Mild and green, with mist and much rain. The hills look soft and dreamy."
+  },
+  {
+   "adj": 0,
+   "text": "Warm and very green. Carry a raincoat, because showers are common."
+  },
+  {
+   "adj": 1,
+   "text": "The rice terraces fill with water like mirrors. Much rain. The 1-5 May holiday is crowded."
+  },
+  {
+   "adj": 0,
+   "text": "The wettest month. Rivers can flood and rafts stop, so keep plans open."
+  },
+  {
+   "adj": 0,
+   "text": "Hot and humid with storms. Go out early and rest at midday."
+  },
+  {
+   "adj": 0,
+   "text": "Very hot, with summer holiday crowds. Not the best time to cycle."
+  },
+  {
+   "adj": 0,
+   "text": "Still hot but drier. The terraces start to turn yellow late in the month."
+  },
+  {
+   "adj": 0,
+   "text": "The best month: clear, dry and golden terraces. Avoid the crowded week of 1-7 October."
+  },
+  {
+   "adj": 0,
+   "text": "Clear and mild, very good for bikes and rafts. Persimmons turn Gongcheng orange."
+  },
+  {
+   "adj": 0,
+   "text": "Cool and fairly dry, with few tourists. Good for hot springs."
+  }
+ ],
+ "places": [
+  {
+   "id": "guilin-li-river",
+   "en": "Li River, Yangdi to Xingping",
+   "he": "נהר לי, מיאנגדי לשינגפינג",
+   "local": "漓江",
+   "ll": [
+    24.98,
+    110.46
+   ],
+   "address": "广西壮族自治区桂林市阳朔县杨堤乡至兴坪镇",
+   "art": "lake",
+   "cats": [
+    "water",
+    "mountain"
+   ],
+   "rank": 1,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 118,
+   "short": "The famous river among steep green hills",
+   "desc": "This is the view most people come to China's south for. The river winds between tall, thin hills and bamboo. You can take a big cruise boat from near Guilin to Yangshuo, or a small raft on the best part, near Xingping. Everyone should see it once.",
+   "do": [
+    {
+     "t": "Cruise to Yangshuo",
+     "x": "The big boat takes about 4 to 5 hours and leaves in the morning. It costs about ¥210 to ¥380."
+    },
+    {
+     "t": "Short raft ride",
+     "x": "The motor rafts between Yangdi and Xingping take 1 to 1.5 hours and cost about ¥118."
+    },
+    {
+     "t": "Walk the bank",
+     "x": "A path of about 20 km follows the river and is quiet. Walk only part of it if you are alone."
+    }
+   ],
+   "eat": [],
+   "story": "The hills were once the floor of an old sea. Rain slowly ate the soft limestone and left these towers. The Chinese liked one bend so much that they printed it on the ¥20 note. Today people line up there holding a note to match the picture.",
+   "best": "October and November have the clearest air. Go in the morning or late afternoon.",
+   "tip": "Bring your passport, because it is checked for boat tickets and boarding. Arrive 30 minutes early.",
+   "skip": "Skip the river just after heavy rain, when it turns brown.",
+   "getThere": "Cruises leave from Mopanshan pier (磨盘山码头) or Zhujiang pier (竹江码头), by shuttle or taxi from Guilin. For rafts, go to Yangdi (杨堤) or Xingping (兴坪).",
+   "hours": "Boats leave about 9:00-10:00",
+   "closed": "Stops in floods",
+   "closedDays": [],
+   "price": "Raft about ¥118, cruise about ¥210 to ¥380",
+   "time": "Half a day",
+   "warn": "Boats and rafts stop in heavy rain or high water. Check the day before.",
+   "why": "Autumn is clear and dry, spring is very green. Summer rain makes the water muddy.",
+   "sources": [
+    {
+     "title": "TravelChinaGuide: Li River",
+     "url": "https://www.travelchinaguide.com/attraction/guangxi/guilin/li_river.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Wikivoyage: Yangshuo",
+     "url": "https://en.wikivoyage.org/wiki/Yangshuo",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.travelchinaguide.com/attraction/guangxi/guilin/li_river.htm",
+    "title": "TravelChinaGuide: Li River"
+   }
+  },
+  {
+   "id": "guilin-elephant-trunk-hill",
+   "en": "Elephant Trunk Hill",
+   "he": "גבעת חדק הפיל",
+   "local": "象鼻山",
+   "ll": [
+    25.2705,
+    110.2922
+   ],
+   "address": "广西壮族自治区桂林市象山区民主路",
+   "art": "mountain",
+   "cats": [
+    "mountain",
+    "water",
+    "garden"
+   ],
+   "rank": 2,
+   "fame": 5,
+   "fit": 3,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "A rock arch shaped like a drinking elephant",
+   "desc": "This hill is the symbol of Guilin. A round arch in the rock makes it look like an elephant with its trunk in the river. The park around it is small and easy. It is a good first stop, but do not expect a wild place.",
+   "do": [
+    {
+     "t": "See the arch",
+     "x": "Walk inside the park to the riverside, where the elephant shape is clear."
+    },
+    {
+     "t": "Look from across",
+     "x": "Zizhou Park (訾洲公园) on the other bank gives the postcard view, best near sunset."
+    }
+   ],
+   "eat": [],
+   "story": "A local story says that an elephant came down from the sky to help an emperor, got tired and stayed to farm with the people. The angry emperor stabbed it with a sword while it drank, and it turned to stone. The little tower on top is said to be the sword handle.",
+   "best": "Go right after opening or before dinner, on a dry day.",
+   "tip": "Entry is free. You may need to book ahead with your passport, so ask your hotel before you go.",
+   "skip": "Skip anyone near the gate who offers a cheap tour.",
+   "getThere": "It is in central Guilin, at the south end of the riverside road. Walk along Binjiang Road (滨江路) or take a short taxi.",
+   "hours": "7:00-21:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "TravelChinaGuide: Elephant Trunk Hill",
+     "url": "https://www.travelchinaguide.com/attraction/guangxi/guilin/elephant.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Wikipedia: Elephant Trunk Hill",
+     "url": "https://en.wikipedia.org/wiki/Elephant_Trunk_Hill",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.travelchinaguide.com/attraction/guangxi/guilin/elephant.htm",
+    "title": "TravelChinaGuide: Elephant Trunk Hill"
+   }
+  },
+  {
+   "id": "yangshuo-yulong-river",
+   "en": "Yulong River bamboo rafting",
+   "he": "שיט ברפסודת במבוק בנהר יולונג",
+   "local": "遇龙河竹筏",
+   "ll": [
+    24.79,
+    110.445
+   ],
+   "address": "广西壮族自治区桂林市阳朔县遇龙河景区",
+   "art": "lake",
+   "cats": [
+    "water",
+    "fun"
+   ],
+   "rank": 3,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 200,
+   "short": "A slow raft pushed with a pole",
+   "desc": "A boatman pushes your two-seat bamboo raft along a small, clear river with hills all around. There is no motor, so it is quiet. You float over low weirs with a small splash. Many people like it more than the Li River.",
+   "do": [
+    {
+     "t": "Choose a section",
+     "x": "There are several piers, such as Jinlong Bridge and Shuiedi. A shorter section is enough for most people."
+    },
+    {
+     "t": "Cycle back",
+     "x": "Ride home on the country lanes along the river and stop in the small villages."
+    }
+   ],
+   "eat": [],
+   "story": "The name means the river where one meets a dragon. Farmers once used these simple rafts to carry goods and to fish. Old stone bridges still cross the water, and some of them were built in the Ming dynasty.",
+   "best": "Go in the morning on a dry day, before the queues grow.",
+   "tip": "The price is per raft with two seats. Ask your guesthouse to book, and check that there is a life jacket.",
+   "skip": "Skip it in the holiday weeks if you hate waiting.",
+   "getThere": "From Yangshuo town it is 10 to 30 minutes by electric bike or taxi. Tell the driver which pier (码头) is on your ticket.",
+   "hours": "Daytime, stops in heavy rain",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥160 to ¥320 a raft",
+   "time": "1 to 2 hours",
+   "warn": "If you are alone you may pay for the whole raft.",
+   "why": "Spring and autumn are mild and green. Heavy summer rain can stop the rafts.",
+   "sources": [
+    {
+     "title": "TravelChinaGuide: Yulong River",
+     "url": "https://www.travelchinaguide.com/attraction/guangxi/yangshuo/yulong-river.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Wikipedia: Yulong River",
+     "url": "https://en.wikipedia.org/wiki/Yulong_River",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.travelchinaguide.com/attraction/guangxi/yangshuo/yulong-river.htm",
+    "title": "TravelChinaGuide: Yulong River"
+   }
+  },
+  {
+   "id": "yangshuo-ten-mile-gallery",
+   "en": "Ten Mile Gallery bike ride",
+   "he": "רכיבה בגלריית עשרת המילין",
+   "local": "十里画廊",
+   "ll": [
+    24.745,
+    110.485
+   ],
+   "address": "广西壮族自治区桂林市阳朔县十里画廊",
+   "art": "mountain",
+   "cats": [
+    "mountain",
+    "fun",
+    "garden"
+   ],
+   "rank": 4,
+   "fame": 4,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "Easy cycling past peaks and fields",
+   "desc": "This country road south of Yangshuo passes one hill shape after another, with fields between them. It is flat and simple to follow. Rent a bike or an electric bike and stop when you like. The road is free, and the sights along it charge separately.",
+   "do": [
+    {
+     "t": "Rent wheels",
+     "x": "Shops near West Street rent bikes for about ¥20 to ¥50 a day, with a deposit of ¥100 to ¥200."
+    },
+    {
+     "t": "Turn into the lanes",
+     "x": "Small roads lead towards the Yulong River, where there are fewer cars."
+    }
+   ],
+   "eat": [],
+   "story": "Chinese visitors often compare a beautiful landscape to a painting. This road got its name because the hills seem to pass like pictures in a long gallery. One of the stops is a very old banyan tree that appears in a famous film about the folk singer Liu Sanjie.",
+   "best": "Ride in the morning or late afternoon, when the light is soft.",
+   "tip": "Take a photo of your passport and leave a cash deposit, not the passport itself.",
+   "skip": "Skip most of the ticketed parks along the road. The view from the bike is the point.",
+   "getThere": "Ride south from West Street (西街). A sightseeing bus also runs from Fengming transport centre for about ¥10.",
+   "hours": "Always open",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free road, bikes ¥20 to ¥50",
+   "time": "Half a day",
+   "warn": "Buses, buggies and scooters share the road, so ride carefully and not after dark.",
+   "why": "Mild, dry months are best for cycling. Summer heat is hard on a bike.",
+   "sources": [
+    {
+     "title": "TravelChinaGuide: Ten Mile Gallery",
+     "url": "https://www.travelchinaguide.com/attraction/guangxi/yangshuo/ten-mile-gallery.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Wikivoyage: Yangshuo",
+     "url": "https://en.wikivoyage.org/wiki/Yangshuo",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.travelchinaguide.com/attraction/guangxi/yangshuo/ten-mile-gallery.htm",
+    "title": "TravelChinaGuide: Ten Mile Gallery"
+   }
+  },
+  {
+   "id": "yangshuo-west-street",
+   "en": "West Street, Yangshuo",
+   "he": "West Street, יאנגשואו",
+   "local": "西街",
+   "ll": [
+    24.7765,
+    110.4935
+   ],
+   "address": "广西壮族自治区桂林市阳朔县西街",
+   "art": "village",
+   "cats": [
+    "village",
+    "night",
+    "food"
+   ],
+   "rank": 5,
+   "fame": 5,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "Stone street of food, shops and bars",
+   "desc": "The old stone street in the middle of Yangshuo is full from late afternoon until night. There are food stalls, cafes, shops and loud bars, with hills behind the roofs. It was one of the first places in China where foreign backpackers met.",
+   "do": [
+    {
+     "t": "Eat beer fish",
+     "x": "Try it in a side street, where it is often cheaper. Ask the weight and price first."
+    },
+    {
+     "t": "River show",
+     "x": "Impression Liu Sanjie is a large night show on the water. Seats cost from about ¥198."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Beer fish",
+     "local": "啤酒鱼",
+     "x": "The town's best known dish, made with river fish and tomatoes."
+    }
+   ],
+   "story": "In the 1980s, travellers with backpacks came here for cheap rooms and banana pancakes. Locals learned English and opened cafes, and people called it the foreigners' street. Today most visitors are Chinese tourists.",
+   "best": "Early evening is lively but still easy to walk.",
+   "tip": "Sleep one or two streets away if you want quiet. Do not follow touts into bars.",
+   "skip": "Skip it if you want a calm village. Go to Xingping instead.",
+   "getThere": "It is in the middle of Yangshuo. From the bus station walk north or take bus 802 or 806 to Xijie (西街).",
+   "hours": "Busiest from dinner time",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "TravelChinaGuide: West Street",
+     "url": "https://www.travelchinaguide.com/attraction/guangxi/yangshuo/west_street.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Wikivoyage: Yangshuo",
+     "url": "https://en.wikivoyage.org/wiki/Yangshuo",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.travelchinaguide.com/attraction/guangxi/yangshuo/west_street.htm",
+    "title": "TravelChinaGuide: West Street"
+   }
+  },
+  {
+   "id": "guilin-reed-flute-cave",
+   "en": "Reed Flute Cave",
+   "he": "מערת חליל הקנה",
+   "local": "芦笛岩",
+   "ll": [
+    25.3044,
+    110.2756
+   ],
+   "address": "广西壮族自治区桂林市秀峰区芦笛路",
+   "art": "spring",
+   "cats": [
+    "water"
+   ],
+   "rank": 6,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 90,
+   "short": "A big limestone cave lit in many colours",
+   "desc": "An easy walking path goes through a large cave full of stone columns and shapes. Strong coloured lights make it look like a stage. It is a good plan for a rainy or very hot day. If you dislike bright show caves, you can miss it.",
+   "do": [
+    {
+     "t": "Walk the loop",
+     "x": "Follow the path through the halls. Look for the pool that reflects the rock like a mirror."
+    },
+    {
+     "t": "Old ink writing",
+     "x": "Some walls carry writing left by visitors more than 1,000 years ago."
+    }
+   ],
+   "eat": [],
+   "story": "The cave is named after the reeds that grew outside, which people cut to make flutes. Visitors wrote on its walls in the Tang dynasty. Later locals used it as a hiding place, and it opened to the public again in the 1960s.",
+   "best": "Use it on a wet or hot day. Come at opening to avoid tour groups.",
+   "tip": "The floor is wet in places, so wear shoes with grip.",
+   "skip": "Skip the souvenir stalls at the exit.",
+   "getThere": "It is northwest of the centre. Take a taxi, or ask for the tourist bus from Guilin North station (桂林北站).",
+   "hours": "About 8:00-17:30, longer in summer",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥90",
+   "time": "About 1.5 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "TravelChinaGuide: Reed Flute Cave",
+     "url": "https://www.travelchinaguide.com/attraction/guangxi/guilin/flute.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Wikipedia: Reed Flute Cave",
+     "url": "https://en.wikipedia.org/wiki/Reed_Flute_Cave",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.travelchinaguide.com/attraction/guangxi/guilin/flute.htm",
+    "title": "TravelChinaGuide: Reed Flute Cave"
+   }
+  },
+  {
+   "id": "guilin-longji-dazhai",
+   "en": "Longji terraces: Jinkeng Dazhai",
+   "he": "טרסות לונגג׳י: ג׳ינקנג דאג׳אי",
+   "local": "龙脊梯田·金坑大寨",
+   "ll": [
+    25.812,
+    110.15
+   ],
+   "address": "广西壮族自治区桂林市龙胜各族自治县大寨村",
+   "art": "mountain",
+   "cats": [
+    "garden",
+    "village",
+    "mountain"
+   ],
+   "rank": 7,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 80,
+   "short": "The wide, high bowl of rice terraces",
+   "desc": "Rice terraces cover whole mountainsides above the wooden houses of the Red Yao people. This is the larger and more dramatic of the two main areas. You walk between three viewpoints, or take a cable car up. Sleep here for the sunrise.",
+   "do": [
+    {
+     "t": "Three viewpoints",
+     "x": "Golden Buddha Peak and West Hill Music are the best known. The cable car costs about ¥100 return."
+    },
+    {
+     "t": "Walk between villages",
+     "x": "Stone paths go through the fields. Wear good shoes and start early."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Bamboo tube rice",
+     "local": "竹筒饭",
+     "x": "Guesthouses cook it over the fire. Order it ahead."
+    }
+   ],
+   "story": "Farmers began to cut these steps into the slopes hundreds of years ago, because there was no flat land. Water runs from the top field down to the bottom one. Red Yao women are known for very long hair, which by custom they rarely cut.",
+   "best": "May and June for water mirrors, late September and October for gold rice.",
+   "tip": "Leave your big bag in Guilin. The walk up to the guesthouses is all stairs.",
+   "skip": "Skip it from December to March if you only have one chance, because the fields are bare.",
+   "getThere": "Direct tourist buses leave Guilin Qintan station (琴潭汽车站) in high season, about 2.5 to 3 hours, about ¥50 to ¥60.",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥80, cable car about ¥100",
+   "time": "1 or 2 days",
+   "warn": "Paths are slippery after rain. Do not walk far alone near dark.",
+   "why": "The fields hold water in late spring and turn gold in early autumn.",
+   "sources": [
+    {
+     "title": "TravelChinaGuide: Longji Rice Terraces",
+     "url": "https://www.travelchinaguide.com/longji-rice-terraces-longsheng.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Ctrip: 龙脊梯田",
+     "url": "https://gs.ctrip.com/html5/you/sight/970/14892.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.travelchinaguide.com/longji-rice-terraces-longsheng.htm",
+    "title": "TravelChinaGuide: Longji Rice Terraces"
+   }
+  },
+  {
+   "id": "guilin-longji-pingan",
+   "en": "Longji terraces: Ping'an village",
+   "he": "טרסות לונגג׳י: הכפר פינג-אן",
+   "local": "龙脊梯田·平安壮寨",
+   "ll": [
+    25.759,
+    110.118
+   ],
+   "address": "广西壮族自治区桂林市龙胜各族自治县平安村",
+   "art": "village",
+   "cats": [
+    "village",
+    "garden",
+    "mountain"
+   ],
+   "rank": 8,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 80,
+   "short": "A Zhuang village with easy terrace views",
+   "desc": "Ping'an is the easier side of the terraces. It is a village of the Zhuang people, with wooden houses on stilts and two viewpoints close by. It has more rooms and cafes than Dazhai. Choose it if you have one day or weak knees.",
+   "do": [
+    {
+     "t": "Seven stars view",
+     "x": "Small mounds in the fields look like stars around a moon."
+    },
+    {
+     "t": "Nine dragons view",
+     "x": "Long ridges run down to the river like dragons. Go there for sunset."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Bamboo tube rice",
+     "local": "竹筒饭",
+     "x": "A common dish in the village, often with local chicken."
+    }
+   ],
+   "story": "The name Longji means the dragon's back, because the main ridge and its terraces look like scales and a spine. The people here built their houses of fir wood, with animals and tools below and the family above.",
+   "best": "May, June and early October, at sunrise or sunset.",
+   "tip": "From the car park it is about 30 minutes uphill. Porters offer to carry bags for a fee, so agree the price first.",
+   "skip": "Skip the costume photo stalls if you do not want to be asked again and again.",
+   "getThere": "Take the tourist bus from Guilin to Ping'an (平安), or a bus to Longsheng and then the scenic area shuttle.",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥80, same ticket as Dazhai",
+   "time": "Half a day or one night",
+   "warn": null,
+   "why": "Water in late spring and gold rice in autumn make the fields special.",
+   "sources": [
+    {
+     "title": "TravelChinaGuide: Longji Rice Terraces",
+     "url": "https://www.travelchinaguide.com/longji-rice-terraces-longsheng.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Wikipedia: Longsheng County",
+     "url": "https://en.wikipedia.org/wiki/Longsheng_Various_Nationalities_Autonomous_County",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.travelchinaguide.com/longji-rice-terraces-longsheng.htm",
+    "title": "TravelChinaGuide: Longji Rice Terraces"
+   }
+  },
+  {
+   "id": "yangshuo-xingping-town",
+   "en": "Xingping old town and the ¥20 view",
+   "he": "העיר העתיקה שינגפינג ונוף שטר ה-¥20",
+   "local": "兴坪古镇",
+   "ll": [
+    24.9185,
+    110.518
+   ],
+   "address": "广西壮族自治区桂林市阳朔县兴坪镇",
+   "art": "village",
+   "cats": [
+    "village",
+    "water",
+    "mountain"
+   ],
+   "rank": 9,
+   "fame": 4,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "Quiet river town with the banknote view",
+   "desc": "A small old town on a bend of the Li River, calmer than Yangshuo. It has stone lanes, a wharf and the hills printed on the ¥20 note. Stay one night, and you get the river after the day visitors have gone.",
+   "do": [
+    {
+     "t": "Find the banknote view",
+     "x": "Walk to the wharf with a ¥20 note and match the hills."
+    },
+    {
+     "t": "Climb Laozhai Hill",
+     "x": "It is free, with over 1,000 steep steps and a wide view. The top has no rail, so go only when dry."
+    }
+   ],
+   "eat": [],
+   "story": "Xingping has been a river market for about a thousand years, and boats were its only real road. An old stage for opera still stands in town. A visit by an American president in the 1990s made its fishermen and lanes known abroad.",
+   "best": "Come in the late afternoon and stay until morning.",
+   "tip": "The station called Yangshuo is here, about 6 to 10 km from the old town. A shuttle or taxi costs about ¥10 to ¥20.",
+   "skip": "Skip Laozhai Hill if you are afraid of heights.",
+   "getThere": "Buses from Yangshuo to Xingping (兴坪) take about 40 minutes and cost about ¥10 to ¥15.",
+   "hours": "Always open",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "Half a day or one night",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "TravelChinaGuide: Xingping Town",
+     "url": "https://www.travelchinaguide.com/attraction/guangxi/guilin/li_river/xingping.htm",
+     "lang": "en"
+    },
+    {
+     "title": "TravelChinaGuide: Laozhai Mountain",
+     "url": "https://www.travelchinaguide.com/attraction/guangxi/yangshuo/laozhai-mountain.htm",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.travelchinaguide.com/attraction/guangxi/guilin/li_river/xingping.htm",
+    "title": "TravelChinaGuide: Xingping Town"
+   }
+  },
+  {
+   "id": "yangshuo-moon-hill",
+   "en": "Moon Hill",
+   "he": "גבעת הירח",
+   "local": "月亮山",
+   "ll": [
+    24.714,
+    110.479
+   ],
+   "address": "广西壮族自治区桂林市阳朔县高田镇月亮山",
+   "art": "mountain",
+   "cats": [
+    "mountain",
+    "fun"
+   ],
+   "rank": 10,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 26,
+   "short": "A short climb to a round hole in rock",
+   "desc": "A hill with a big round opening that looks like the moon. Stone stairs take you up to the arch in less than half an hour. From there you see many peaks and fields. Good climbers come here too, to climb the rock of the arch.",
+   "do": [
+    {
+     "t": "Climb to the arch",
+     "x": "Take water and go slowly. The steps are steep and hot in summer."
+    },
+    {
+     "t": "Try rock climbing",
+     "x": "Guides in Yangshuo take beginners climbing for about ¥300 to ¥600 a day."
+    }
+   ],
+   "eat": [],
+   "story": "As you walk or ride along the road below, the opening seems to change from a thin crescent to a full circle. Yangshuo became China's best known area for rock climbing, and the arch above has some of its famous hard routes.",
+   "best": "A clear, cool morning is best.",
+   "tip": "Combine it with the Ten Mile Gallery ride, because it is on the same road.",
+   "skip": "Skip it in rain, because the stairs get slippery.",
+   "getThere": "It is about 8 km south of town. Ride there, take a taxi, or use the Ten Mile Gallery sightseeing bus to Yueliangshan (月亮山).",
+   "hours": "About 8:00-17:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥26",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "TravelChinaGuide: Moon Hill",
+     "url": "https://www.travelchinaguide.com/attraction/guangxi/yangshuo/moonhill.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Wikivoyage: Yangshuo",
+     "url": "https://en.wikivoyage.org/wiki/Yangshuo",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.travelchinaguide.com/attraction/guangxi/yangshuo/moonhill.htm",
+    "title": "TravelChinaGuide: Moon Hill"
+   }
+  },
+  {
+   "id": "guilin-two-rivers-night-cruise",
+   "en": "Two Rivers and Four Lakes by night",
+   "he": "שני נהרות וארבעה אגמים בלילה",
+   "local": "两江四湖",
+   "ll": [
+    25.275,
+    110.2912
+   ],
+   "address": "广西壮族自治区桂林市秀峰区杉湖一带",
+   "art": "night",
+   "cats": [
+    "night",
+    "water",
+    "city"
+   ],
+   "rank": 11,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 185,
+   "short": "Lit bridges and two pagodas from a boat",
+   "desc": "A ring of canals and lakes goes around the old centre. At night the bridges, trees and two tall pagodas are lit in bright colours. You can take the boat for about 90 minutes, or simply walk around the two southern lakes for free.",
+   "do": [
+    {
+     "t": "Take the night boat",
+     "x": "Buy the ticket the same afternoon. It costs about ¥185 to ¥210."
+    },
+    {
+     "t": "Walk the free loop",
+     "x": "Go from the old South Gate around Rong and Shan lakes to see the Sun and Moon pagodas."
+    }
+   ],
+   "eat": [],
+   "story": "In the Song dynasty these waters were the moat that protected the city walls. Later the city grew and parts were cut off from each other. Guilin joined them again and built many new bridges, so boats can now go around the centre.",
+   "best": "Come at dusk, when the sky is still blue and the lights are on.",
+   "tip": "The sun pagoda is gold and the moon pagoda is silver. The best photo is from the north side of the lake.",
+   "skip": "If the price feels high, skip the boat and walk. You see the pagodas just as well.",
+   "getThere": "The lakes are in the city centre. Walk from Zhengyang pedestrian street (正阳步行街).",
+   "hours": "Boats run in the evening",
+   "closed": null,
+   "closedDays": [],
+   "price": "Boat about ¥185 to ¥210, walking free",
+   "time": "90 minutes",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "TravelChinaGuide: Two Rivers and Four Lakes",
+     "url": "https://www.travelchinaguide.com/attraction/guangxi/guilin/two-rivers-four-lakes.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Wikivoyage: Guilin",
+     "url": "https://en.wikivoyage.org/wiki/Guilin",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.travelchinaguide.com/attraction/guangxi/guilin/two-rivers-four-lakes.htm",
+    "title": "TravelChinaGuide: Two Rivers and Four Lakes"
+   }
+  },
+  {
+   "id": "guilin-jingjiang-palace",
+   "en": "Jingjiang Palace and Solitary Beauty Peak",
+   "he": "ארמון ג׳ינגג׳יאנג ופסגת היופי הבודד",
+   "local": "靖江王府·独秀峰",
+   "ll": [
+    25.2826,
+    110.2935
+   ],
+   "address": "广西壮族自治区桂林市秀峰区王城1号",
+   "art": "palace",
+   "cats": [
+    "palace",
+    "history",
+    "mountain"
+   ],
+   "rank": 12,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 100,
+   "short": "A walled princes' palace with a steep peak",
+   "desc": "Princes of the Ming dynasty lived behind these walls in the middle of Guilin. Today there are halls, an old exam hall and a university campus. In the middle stands a single sharp rock. Climb its 306 steps for a view over the whole city.",
+   "do": [
+    {
+     "t": "Climb the peak",
+     "x": "The stairs are short but steep. Hold the rail and go slowly."
+    },
+    {
+     "t": "Exam hall",
+     "x": "See how young men sat for the exams that could make them officials."
+    }
+   ],
+   "eat": [],
+   "story": "The palace was built in the 14th century for a relative of the first Ming emperor, earlier than the Forbidden City in Beijing. A line that all Chinese know, that Guilin's scenery is the best under heaven, is linked to words carved on this peak.",
+   "best": "A clear morning in autumn gives the longest view.",
+   "tip": "Ask at the gate when the free guided tour in your language starts, or bring a translation app.",
+   "skip": "Skip it if you do not like stairs or history. The free hills and lakes are enough then.",
+   "getThere": "Walk north from Zhengyang pedestrian street (正阳步行街) to the south gate of the palace.",
+   "hours": "About 8:00-17:50",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥100",
+   "time": "2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "TravelChinaGuide: Solitary Beauty Peak",
+     "url": "https://www.travelchinaguide.com/attraction/guangxi/guilin/solitary.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Wikipedia: Jingjiang Princes' Palace",
+     "url": "https://en.wikipedia.org/wiki/Jingjiang_Princes%27_City",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.travelchinaguide.com/attraction/guangxi/guilin/solitary.htm",
+    "title": "TravelChinaGuide: Solitary Beauty Peak"
+   }
+  },
+  {
+   "id": "yangshuo-xianggong-hill",
+   "en": "Xianggong Hill viewpoint",
+   "he": "תצפית גבעת שיאנגגונג",
+   "local": "相公山",
+   "ll": [
+    24.943,
+    110.487
+   ],
+   "address": "广西壮族自治区桂林市阳朔县葡萄镇相公山",
+   "art": "mountain",
+   "cats": [
+    "mountain",
+    "water"
+   ],
+   "rank": 13,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 60,
+   "short": "Sunrise over a big bend of the river",
+   "desc": "A short, easy climb brings you to a platform high above an S-shaped bend of the Li River. At sunrise, mist sometimes lies between the hills. Photographers love it. You need an early start and a car or shuttle.",
+   "do": [
+    {
+     "t": "Watch the sunrise",
+     "x": "Arrive before first light to get a place at the front."
+    }
+   ],
+   "eat": [],
+   "story": "The name means something like the hill of the young lord. For a long time it was just a village slope. Photographers found that the river makes a perfect curve from here, and their pictures made it famous.",
+   "best": "Sunrise on a morning after rain in spring or autumn.",
+   "tip": "Ask your guesthouse for a shared early car. A round trip from Yangshuo by car costs about ¥300.",
+   "skip": "Skip it on a foggy or rainy morning when you cannot see the river.",
+   "getThere": "It is across the river from Xingping. Go by hired car or shared shuttle from Xingping (兴坪) or Yangshuo.",
+   "hours": "About 6:00-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥60",
+   "time": "2 to 3 hours with the ride",
+   "warn": "You leave in the dark, so use a driver your guesthouse knows.",
+   "why": "Spring and autumn mornings often bring mist and clear light.",
+   "sources": [
+    {
+     "title": "TravelChinaGuide: Xianggong Mountain",
+     "url": "https://www.travelchinaguide.com/attraction/guangxi/yangshuo/xianggong-mountain.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Trip.com: Xianggong Mountain day tour",
+     "url": "https://us.trip.com/things-to-do/detail/65182277/",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.travelchinaguide.com/attraction/guangxi/yangshuo/xianggong-mountain.htm",
+    "title": "TravelChinaGuide: Xianggong Mountain"
+   }
+  },
+  {
+   "id": "guilin-huangyao-town",
+   "en": "Huangyao ancient town",
+   "he": "העיר העתיקה חואנגיאו",
+   "local": "黄姚古镇",
+   "ll": [
+    24.2509,
+    111.1962
+   ],
+   "address": "广西壮族自治区贺州市昭平县黄姚镇",
+   "art": "village",
+   "cats": [
+    "village",
+    "night",
+    "history"
+   ],
+   "rank": 14,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 88,
+   "short": "Stone lanes, old trees and red lanterns",
+   "desc": "A very old town hidden in a bowl of hills, with stone lanes, small bridges and huge banyan trees. By day there are groups. In the evening the lanterns come on and it feels calm. Sleep one night inside.",
+   "do": [
+    {
+     "t": "Walk at night",
+     "x": "On Friday and Saturday the town is open late, so you get the lanterns."
+    },
+    {
+     "t": "Bridges at dawn",
+     "x": "Go to Dailong Bridge early, when the water is still."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Fermented black beans",
+     "local": "黄姚豆豉",
+     "x": "The town's best known product, salty and used in cooking."
+    }
+   ],
+   "story": "The town began in the Song dynasty and most of its old houses date from the Ming and Qing times. When the Japanese army came in the 1940s, many writers and activists fled from Guilin and lived here for a while.",
+   "best": "A Friday or Saturday in October, November or April.",
+   "tip": "Since September 2026 it closes at 18:00 from Sunday to Thursday, and at 22:00 on Friday and Saturday. Check again before you go.",
+   "skip": "Skip it as a day trip from Yangshuo, because the ride is long.",
+   "getThere": "Take the fast train to Hezhou (贺州), then a tourist bus or taxi to Huangyao (黄姚), about one hour.",
+   "hours": "7:30-18:00, Friday and Saturday to 22:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥88",
+   "time": "One night",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Sohu: 黄姚古镇营业时间公告",
+     "url": "https://www.sohu.com/a/1069364366_121123828",
+     "lang": "zh"
+    },
+    {
+     "title": "Wikipedia: 黄姚镇",
+     "url": "https://zh.wikipedia.org/wiki/黄姚镇",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.sohu.com/a/1069364366_121123828",
+    "title": "Sohu: 黄姚古镇营业时间公告"
+   }
+  },
+  {
+   "id": "guilin-chengyang-bridge",
+   "en": "Chengyang bridge and Dong villages",
+   "he": "גשר צ׳נגיאנג וכפרי הדונג",
+   "local": "程阳八寨",
+   "ll": [
+    25.9005,
+    109.6381
+   ],
+   "address": "广西壮族自治区柳州市三江侗族自治县林溪镇程阳八寨",
+   "art": "village",
+   "cats": [
+    "village",
+    "history"
+   ],
+   "rank": 15,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 80,
+   "short": "A wooden bridge built without nails",
+   "desc": "Eight villages of the Dong people sit beside a small river. Their famous covered bridge has five towers with roofs and is held together by wood joints only. Walk between the villages, see the drum towers and hear Dong singing.",
+   "do": [
+    {
+     "t": "Cross the bridge",
+     "x": "Sit on the benches inside, where villagers rest and chat."
+    },
+    {
+     "t": "Drum tower show",
+     "x": "Dong dancers and singers perform in Ma'an village. Ask the time at the gate."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Oil tea",
+     "local": "油茶",
+     "x": "A salty tea soup that families here offer to guests."
+    }
+   ],
+   "story": "Villagers built the bridge together, giving wood, money and work. It took about twelve years and was finished in 1924. Floods damaged it in the 1980s, and people pulled the old timber out of the river and rebuilt it.",
+   "best": "Early morning or evening, when day groups are gone.",
+   "tip": "Sleep in the village and bring some cash for small fees.",
+   "skip": "Skip paid photos at the drum towers if you only want to watch.",
+   "getThere": "Take the fast train to Sanjiang South (三江南), then a bus or taxi to Chengyang (程阳), about 40 minutes.",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥80",
+   "time": "One day or one night",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: 程阳永济桥",
+     "url": "https://zh.wikipedia.org/wiki/程陽永濟橋",
+     "lang": "zh"
+    },
+    {
+     "title": "Ctrip: 程阳八寨",
+     "url": "https://gs.ctrip.com/html5/you/sight/975/131755.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://zh.wikipedia.org/wiki/程陽永濟橋",
+    "title": "Wikipedia: 程阳永济桥"
+   }
+  },
+  {
+   "id": "guilin-lingqu-canal",
+   "en": "Lingqu Canal",
+   "he": "תעלת לינגצ׳ו",
+   "local": "灵渠",
+   "ll": [
+    25.5989,
+    110.6897
+   ],
+   "address": "广西壮族自治区桂林市兴安县灵渠景区",
+   "art": "lake",
+   "cats": [
+    "history",
+    "water"
+   ],
+   "rank": 16,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 45,
+   "short": "A canal more than two thousand years old",
+   "desc": "This canal joins two river systems and still carries water. A stone point shaped like a plough splits the river in two. It is a calm park with old bridges and banks. Come if you like history and clever engineering.",
+   "do": [
+    {
+     "t": "Walk the dam",
+     "x": "Follow the low stone banks to the point where the water divides."
+    },
+    {
+     "t": "Short boat ride",
+     "x": "Boat routes are sold with the entry ticket for about ¥95 to ¥115."
+    }
+   ],
+   "eat": [],
+   "story": "The first emperor of China ordered it in 214 BC, to send food to his army in the south. About seven parts of the water go north and three go south to the Li River. It is not a UNESCO World Heritage site, although some texts say so.",
+   "best": "A dry day in spring or autumn.",
+   "tip": "Wear shoes with grip, because the stones by the water are slippery.",
+   "skip": "Skip it if you only want big scenery.",
+   "getThere": "Take the train to Xing'an North (兴安北), then bus 701 or 702 or a short taxi to Lingqu (灵渠).",
+   "hours": "About 9:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥45",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: Lingqu",
+     "url": "https://en.wikipedia.org/wiki/Lingqu",
+     "lang": "en"
+    },
+    {
+     "title": "TravelChinaGuide: Lingqu Canal",
+     "url": "https://www.travelchinaguide.com/attraction/guangxi/guilin/lingqu-canal.htm",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://en.wikipedia.org/wiki/Lingqu",
+    "title": "Wikipedia: Lingqu"
+   }
+  },
+  {
+   "id": "guilin-longsheng-hot-springs",
+   "en": "Longsheng Hot Springs",
+   "he": "המעיינות החמים של לונגשנג",
+   "local": "龙胜温泉",
+   "ll": [
+    25.897,
+    110.055
+   ],
+   "address": "广西壮族自治区桂林市龙胜各族自治县江底乡温泉景区",
+   "art": "spring",
+   "cats": [
+    "spring",
+    "garden"
+   ],
+   "rank": 17,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 100,
+   "short": "Warm outdoor pools in a forest valley",
+   "desc": "Hot water from the ground fills open pools beside a mountain stream. It is a resort with hotels, not a wild spring. It is very pleasant for tired legs after the rice terraces, mostly in the cool months.",
+   "do": [
+    {
+     "t": "Soak in the pools",
+     "x": "Bring a swimsuit and sandals. Change pools when you feel too warm."
+    },
+    {
+     "t": "Stay the night",
+     "x": "Hotel rooms often include the pools, from about ¥400."
+    }
+   ],
+   "eat": [],
+   "story": "People here call it the best spring of South China. The water comes up warm from deep under the mountains, in a county where Zhuang, Yao, Dong and Miao people live side by side.",
+   "best": "A cool evening from November to March.",
+   "tip": "Buses thin out after about 17:00, so arrive early or stay over.",
+   "skip": "Skip it in summer, when hot water is no fun.",
+   "getThere": "Take a bus from Guilin Qintan station to Longsheng (龙胜), then the local bus to the hot springs (温泉), about 3 hours in all.",
+   "hours": "From about 7:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥100",
+   "time": "Half a day or one night",
+   "warn": "The road up the valley is narrow and can be bad after heavy rain.",
+   "why": "Cold months make the warm pools a real pleasure.",
+   "sources": [
+    {
+     "title": "Ctrip: 龙胜温泉",
+     "url": "https://gs.ctrip.com/html5/you/sight/1445120.html",
+     "lang": "zh"
+    },
+    {
+     "title": "Ctrip: 龙胜温泉度假中心酒店",
+     "url": "https://m.ctrip.com/html5/hotel/hoteldetail/437421.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://gs.ctrip.com/html5/you/sight/1445120.html",
+    "title": "Ctrip: 龙胜温泉"
+   }
+  },
+  {
+   "id": "guilin-gongcheng-temples",
+   "en": "Gongcheng temples and persimmon village",
+   "he": "מקדשי גונגצ׳נג וכפר האפרסמונים",
+   "local": "恭城文庙·武庙",
+   "ll": [
+    24.8342,
+    110.8217
+   ],
+   "address": "广西壮族自治区桂林市恭城瑶族自治县西山南麓",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "history",
+    "village"
+   ],
+   "rank": 18,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 40,
+   "short": "Two old temples, oil tea and orange orchards",
+   "desc": "This quiet county town has a large Confucius temple and, beside it, a temple for the warrior Guan Yu with an old opera stage. In autumn the village of Hongyan, outside town, is full of orange persimmons. It is an easy day by train.",
+   "do": [
+    {
+     "t": "Visit both temples",
+     "x": "A combined ticket covers the temples and small museums for about ¥40."
+    },
+    {
+     "t": "Hongyan village",
+     "x": "Walk up to the viewpoint over the orchards. The village itself is free."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Gongcheng oil tea",
+     "local": "恭城油茶",
+     "x": "Pounded tea soup with puffed rice and peanuts. The first sip tastes bitter."
+    }
+   ],
+   "story": "The Confucius temple was first built in 1410, and students came here to pray before the official exams. The temple of Guan Yu next door was built in 1603. It is unusual to see the scholar and the warrior side by side on one hill.",
+   "best": "November, when the persimmons are red. Choose a weekday.",
+   "tip": "The temples may close early or on Mondays in some seasons, so check before you go.",
+   "skip": "Skip the orchard village outside autumn.",
+   "getThere": "Take the fast train to Gongcheng station (恭城), about 30 to 40 minutes from Guilin, then a taxi to town.",
+   "hours": "Daytime, usually to about 17:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥40",
+   "time": "One day",
+   "warn": null,
+   "why": "Persimmons colour the villages from late October to December.",
+   "sources": [
+    {
+     "title": "Wikipedia: 恭城武庙",
+     "url": "https://zh.wikipedia.org/wiki/恭城武庙",
+     "lang": "zh"
+    },
+    {
+     "title": "桂林国旅: 恭城柿子游玩攻略",
+     "url": "https://www.citsguilin.com/article/gonglue/gong-cheng-shi-zi.htm",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://zh.wikipedia.org/wiki/恭城武庙",
+    "title": "Wikipedia: 恭城武庙"
+   }
+  }
+ ]
+}

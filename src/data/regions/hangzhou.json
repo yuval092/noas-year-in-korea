@@ -1,0 +1,1424 @@
+{
+ "id": "hangzhou",
+ "en": "Hangzhou and the hills",
+ "he": "חאנגג׳ואו וההרים שסביבה",
+ "local": "杭州·莫干山·千岛湖",
+ "pin": [
+  30.25,
+  120.15
+ ],
+ "tagline": "A famous lake, green tea hills and bamboo mountains",
+ "intro": "Hangzhou is a big modern city with a famous lake in the middle of it. Tea villages and temples are a short ride away. It feels calmer and greener than Shanghai, which is under an hour away by train. Give the city two or three days, and then add bamboo hills or a lake full of islands.",
+ "climate": [
+  [
+   8.6,
+   74,
+   93.3
+  ],
+  [
+   11.1,
+   73,
+   89.9
+  ],
+  [
+   15.9,
+   72,
+   135.7
+  ],
+  [
+   22.1,
+   70,
+   116.8
+  ],
+  [
+   26.9,
+   71,
+   126.8
+  ],
+  [
+   29.2,
+   79,
+   258.2
+  ],
+  [
+   34,
+   73,
+   167.5
+  ],
+  [
+   33.4,
+   75,
+   176.8
+  ],
+  [
+   28.7,
+   76,
+   113.3
+  ],
+  [
+   23.6,
+   73,
+   74.1
+  ],
+  [
+   17.7,
+   75,
+   75.2
+  ],
+  [
+   11.3,
+   72,
+   64.2
+  ]
+ ],
+ "station": {
+  "name": "Hangzhou, 1991-2020",
+  "url": "https://en.wikipedia.org/wiki/Hangzhou"
+ },
+ "weather": "Spring and autumn are lovely. June is very wet, July and August are very hot, and winter is cold and damp.",
+ "getThere": [
+  {
+   "from": "Seoul",
+   "how": "There are direct flights from Incheon to Hangzhou airport (HGH), about 2 hours. From the airport take the metro into town. Check flight days when you book."
+  },
+  {
+   "from": "Shanghai",
+   "how": "Take the fast train from Shanghai Hongqiao (上海虹桥) to Hangzhou East (杭州东). It takes about 45 to 60 minutes and costs about ¥73."
+  },
+  {
+   "from": "Beijing",
+   "how": "Direct fast trains run to Hangzhou East (杭州东) in about 4.5 to 6 hours. Flying is also possible."
+  },
+  {
+   "from": "Huangshan",
+   "how": "The fast train from Huangshan North (黄山北) to Hangzhou East (杭州东) takes about 1.5 to 2 hours. Some trains stop at Qiandao Lake on the way."
+  }
+ ],
+ "getAround": "Use the metro and shared bikes. Buses go to Lingyin and the tea villages, and they are slow on weekends. Hangzhou has several big train stations, so check the name on your ticket: East (杭州东), the old city station (杭州) or West (杭州西).",
+ "stay": [
+  {
+   "area": "Hubin, near Longxiangqiao metro",
+   "why": "You are a few minutes from the lake and can walk there at dawn. It costs more than other areas."
+  },
+  {
+   "area": "Around Hefang Street",
+   "why": "Old lanes, snacks and many hostels, within walking distance of the lake. It is busy in the evening."
+  },
+  {
+   "area": "Wulin Square",
+   "why": "Good metro links, malls and a night market. It is practical if you do not need a lake view."
+  }
+ ],
+ "food": [
+  {
+   "name": "Dongpo pork",
+   "local": "东坡肉",
+   "text": "Pork belly cooked slowly in rice wine and soy sauce until it is very soft. It is sweet and rich."
+  },
+  {
+   "name": "Longjing shrimp",
+   "local": "龙井虾仁",
+   "text": "Small river shrimp fried lightly with leaves of Longjing (Dragon Well) green tea. The taste is mild and fresh."
+  },
+  {
+   "name": "West Lake vinegar fish",
+   "local": "西湖醋鱼",
+   "text": "A whole fish in a sweet and sour vinegar sauce. Many visitors find it strange, so share it."
+  },
+  {
+   "name": "Pian er chuan noodles",
+   "local": "片儿川",
+   "text": "Noodle soup with pork slices, bamboo shoots and pickled greens. It is a cheap breakfast or lunch."
+  },
+  {
+   "name": "Dingsheng cake",
+   "local": "定胜糕",
+   "text": "A small steamed rice cake with a sweet filling. Eat it warm from a street stall."
+  },
+  {
+   "name": "Lotus root starch dessert",
+   "local": "西湖藕粉",
+   "text": "A thick, clear and sweet bowl made from lotus root powder. Tea houses by the lake serve it."
+  }
+ ],
+ "routes": [
+  {
+   "id": "hangzhou-lake-and-tea",
+   "title": "Two days of lake, temple and tea",
+   "summary": "The classic first visit: the lake on day one, and the temple and tea hills on day two.",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Around West Lake",
+     "text": "Start early at the Broken Bridge and walk or cycle the causeways. Rest in a tea house, climb Leifeng Pagoda before sunset, and end with snacks on Hefang Street.",
+     "stops": [
+      "hangzhou-west-lake",
+      "hangzhou-leifeng-pagoda",
+      "hangzhou-hefang-street"
+     ]
+    },
+    {
+     "title": "Lingyin and the tea hills",
+     "text": "Book Lingyin for the morning slot and arrive when it opens. After lunch, take a bus to Longjing village and walk down the Nine Creeks path in the afternoon.",
+     "stops": [
+      "hangzhou-lingyin",
+      "hangzhou-longjing",
+      "hangzhou-nine-creeks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hangzhou-old-culture",
+   "title": "A day of canal and ancient city",
+   "summary": "A day away from the lake crowds: a 5,000-year-old city and then the Grand Canal at dusk.",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Liangzhu and Gongchen Bridge",
+     "text": "Spend the morning at the Liangzhu ruins with the park shuttle. Then ride the metro back to the canal, walk the old streets and stay until the bridge lights up.",
+     "stops": [
+      "hangzhou-liangzhu",
+      "hangzhou-grand-canal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hangzhou-moganshan-break",
+   "title": "Two quiet days in the Moganshan bamboo hills",
+   "summary": "A rest from cities: old villas, bamboo paths and one night in a guesthouse.",
+   "months": [
+    5,
+    9,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Up to the villas",
+     "text": "Take the morning train to Deqing and a taxi up the mountain. Walk to the Sword Pool and past the old villas, then sleep at your guesthouse.",
+     "stops": [
+      "hangzhou-moganshan"
+     ]
+    },
+    {
+     "title": "Bamboo villages",
+     "text": "Have a slow breakfast, then walk or cycle the lanes at the foot of the mountain. Stop for coffee in Yucun village before you go back to the station.",
+     "stops": [
+      "hangzhou-moganshan-villages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hangzhou-qiandao-islands",
+   "title": "Two days on Qiandao Lake",
+   "summary": "Island boats on one day and an easy bike ride on the shore on the other.",
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Boat to the islands",
+     "text": "Come by early train, take the shuttle or a taxi to the pier and join the island boat. Climb to the Meifeng viewpoint and eat fish head soup in town.",
+     "stops": [
+      "hangzhou-qiandao-cruise"
+     ]
+    },
+    {
+     "title": "Cycle the shore",
+     "text": "Rent an electric bike in town and ride part of the lakeside greenway. Turn back when you like, and take an afternoon train to Hangzhou or Huangshan.",
+     "stops": [
+      "hangzhou-qiandao-greenway"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Hangzhou - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hangzhou"
+  },
+  {
+   "title": "杭州灵隐飞来峰景区预约游览须知",
+   "url": "https://hznews.hangzhou.com.cn/chengshi/content/2025-11/19/content_9126895.htm"
+  },
+  {
+   "title": "Korean Air: Seoul to Hangzhou flights",
+   "url": "https://www.koreanair.com/flights/en-kr/flights-from-seoul-to-hangzhou"
+  },
+  {
+   "title": "Hangzhou museums guide",
+   "url": "https://chinafortravelers.com/guides/hangzhou-museums/"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Trip.com: Liangzhu Ancient City Ruins",
+   "url": "https://au.trip.com/moments/poi-archaeological-ruins-of-liangzhu-city-65183916"
+  },
+  {
+   "title": "China Discovery: Hangzhou museums",
+   "url": "https://chinadiscovery.com/zhejiang/hangzhou/museums.html"
+  }
+ ],
+ "c": "cn",
+ "area": "shanghai-area",
+ "months": [
+  {
+   "adj": 0,
+   "text": "Cold, grey and quiet. The lake in mist can be lovely, and rooms are cheap."
+  },
+  {
+   "adj": 0,
+   "text": "Still cold, with plum blossom. Chinese New Year is on 6 February 2027, so book trains early."
+  },
+  {
+   "adj": 0,
+   "text": "Cool and often rainy. Blossom opens around the lake, and tea picking starts late in the month."
+  },
+  {
+   "adj": 0,
+   "text": "The best month: mild, green and full of fresh tea. The Qingming holiday around 5 April is crowded."
+  },
+  {
+   "adj": 0,
+   "text": "Warm and very green. Avoid the holiday of 1-5 May, when the lake is packed."
+  },
+  {
+   "adj": 0,
+   "text": "The plum rains start in the middle of the month. It is wet and sticky."
+  },
+  {
+   "adj": 0,
+   "text": "Very hot and humid. The hills and lakes outside the city are easier than the streets."
+  },
+  {
+   "adj": 0,
+   "text": "Hot, wet and sometimes hit by typhoons. Go out early and rest at midday."
+  },
+  {
+   "adj": 0,
+   "text": "Still hot at first. Sweet osmanthus flowers open late in the month, and the river tide is big."
+  },
+  {
+   "adj": 0,
+   "text": "Clear and comfortable. Come after the holiday of 1-7 October."
+  },
+  {
+   "adj": 0,
+   "text": "Cool, dry enough and colourful. One of the best months for photos and walks."
+  },
+  {
+   "adj": 0,
+   "text": "Cold but calm. A good time for museums and tea houses."
+  }
+ ],
+ "places": [
+  {
+   "id": "hangzhou-west-lake",
+   "en": "West Lake",
+   "he": "האגם המערבי",
+   "local": "西湖",
+   "ll": [
+    30.2615,
+    120.1474
+   ],
+   "address": "浙江省杭州市西湖区西湖风景名胜区",
+   "art": "lake",
+   "cats": [
+    "water",
+    "garden"
+   ],
+   "rank": 1,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "The famous lake with old causeways and willows",
+   "desc": "A large lake with hills on three sides and the city on the fourth. You walk or cycle the causeways (raised paths across the water), take a boat and stop at gardens and pavilions. It is free and always open. It suits everyone, from slow walkers to long cyclists.",
+   "do": [
+    {
+     "t": "Walk the Su Causeway",
+     "x": "Start at the Broken Bridge, then continue to the Su Causeway (苏堤) with its small arched bridges."
+    },
+    {
+     "t": "Take a boat",
+     "x": "A ferry to the island of Three Pools costs about ¥55. A small rowing boat is slower and quieter."
+    },
+    {
+     "t": "See the quiet west side",
+     "x": "Maojiabu (茅家埠), near the Yanggong Causeway, has reeds, water and far fewer people. It is lovely at dusk."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Lotus root starch dessert",
+     "local": "西湖藕粉",
+     "x": "A warm, sweet bowl that tea houses by the lake serve. Good for a rest."
+    }
+   ],
+   "story": "The poet Su Shi was the governor here around 1090. The lake was full of weeds and mud, so he had it dug out. The workers piled the mud into a long causeway across the water. People still call it the Su Causeway, and they also named a pork dish after him.",
+   "best": "At dawn on a weekday, in spring or autumn.",
+   "tip": "The full loop is about 15 kilometres. Use a shared bike and stop where you like.",
+   "skip": "Skip the Broken Bridge on weekends and holidays, when you can hardly move.",
+   "getThere": "Take metro line 1 to Longxiangqiao (龙翔桥) and walk a few minutes west to the water.",
+   "hours": "Open all day and night",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free; boats cost extra",
+   "time": "Half a day to a full day",
+   "warn": "Do not follow strangers who invite you for tea near the lake. It can end with a huge bill.",
+   "why": null,
+   "sources": [
+    {
+     "title": "West Lake - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/West_Lake",
+     "lang": "en"
+    },
+    {
+     "title": "Hangzhou - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hangzhou",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/West_Lake",
+    "title": "West Lake - Wikipedia"
+   }
+  },
+  {
+   "id": "hangzhou-lingyin",
+   "en": "Lingyin Temple and Feilai Peak",
+   "he": "מקדש לינגיין ופסגת פיילאי",
+   "local": "灵隐寺·飞来峰",
+   "ll": [
+    30.2424,
+    120.0971
+   ],
+   "address": "浙江省杭州市西湖区灵隐路法云弄1号",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "history"
+   ],
+   "rank": 2,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "A great Buddhist temple and cliffs full of carvings",
+   "desc": "This is one of the best known Buddhist temples in China, in a green valley west of the lake. First you walk past hundreds of old figures carved into the rocks of Feilai Peak. Then you climb through large temple halls where people pray. Come for art, calm and history.",
+   "do": [
+    {
+     "t": "Look at the rock carvings",
+     "x": "Follow the stream and look into the small caves. Find the big laughing Buddha in the cliff."
+    },
+    {
+     "t": "Visit the temple halls",
+     "x": "Go up hall by hall. The great hall holds a very large wooden Buddha statue."
+    },
+    {
+     "t": "Continue to Yongfu Temple",
+     "x": "It is uphill, much quieter and part of the same free area."
+    }
+   ],
+   "eat": [],
+   "story": "The story says that an Indian monk called Huili came here in the year 326. He saw the hill and said it looked like a peak from India that had flown here. So the hill got the name Feilai, which means flew here, and he founded a temple beside it.",
+   "best": "Book the first slot and come on a weekday morning.",
+   "tip": "Book at least a day ahead, up to 7 days, in the official mini program in Alipay or WeChat. Use your passport.",
+   "skip": null,
+   "getThere": "Take a taxi or bus to the Lingyin (灵隐) stop, then walk to the gate. Traffic is slow on weekends.",
+   "hours": "7:30-17:30, last entry 17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free with a booking",
+   "time": "2 to 4 hours",
+   "warn": "Without a booking you may not get in. Same day booking is not accepted.",
+   "why": null,
+   "sources": [
+    {
+     "title": "杭州灵隐飞来峰景区预约游览须知",
+     "url": "https://hznews.hangzhou.com.cn/chengshi/content/2025-11/19/content_9126895.htm",
+     "lang": "zh"
+    },
+    {
+     "title": "灵隐飞来峰景区预约措施“一问一答”",
+     "url": "https://hznews.hangzhou.com.cn/chengshi/content/2025-11/20/content_9127932.htm",
+     "lang": "zh"
+    },
+    {
+     "title": "Lingyin Temple - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lingyin_Temple",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://hznews.hangzhou.com.cn/chengshi/content/2025-11/19/content_9126895.htm",
+    "title": "杭州灵隐飞来峰景区预约游览须知"
+   }
+  },
+  {
+   "id": "hangzhou-hefang-street",
+   "en": "Hefang Street and the old town",
+   "he": "רחוב חפאנג והעיר העתיקה",
+   "local": "河坊街·南宋御街",
+   "ll": [
+    30.242,
+    120.167
+   ],
+   "address": "浙江省杭州市上城区河坊街",
+   "art": "village",
+   "cats": [
+    "village",
+    "food",
+    "shopping"
+   ],
+   "rank": 3,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "Old style lanes with snacks and small shops",
+   "desc": "A walking street in old style buildings, much of it rebuilt for visitors. You eat snacks, look at small shops and continue to the Southern Song Imperial Street. It is lively and easy in the evening. Expect crowds and souvenirs, not a quiet old village.",
+   "do": [
+    {
+     "t": "Visit the old medicine hall",
+     "x": "Huqingyu Tang (胡庆余堂) is a beautiful old wooden pharmacy that is now a museum of Chinese medicine."
+    },
+    {
+     "t": "Walk the side lanes",
+     "x": "Turn off the main street into Wuliu Lane (五柳巷), where people still live."
+    },
+    {
+     "t": "Climb Wushan hill",
+     "x": "A short climb leads to the City God Pavilion, with a view of the lake and the old city."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Dingsheng cake",
+     "local": "定胜糕",
+     "x": "A small warm rice cake with sweet filling, sold from street stalls."
+    },
+    {
+     "name": "Scallion wrapped cake",
+     "local": "葱包桧",
+     "x": "Fried dough and spring onion pressed flat in a thin wrap, a cheap local snack."
+    }
+   ],
+   "story": "In 1874 the rich merchant Hu Xueyan opened his medicine shop near this street. He hung a sign inside for his own staff with two words meaning do not cheat. The sign faces the workers, not the customers, and it is still there.",
+   "best": "Late afternoon into the evening, on a weekday.",
+   "tip": "Eat a little at several stalls, and check the price before you order.",
+   "skip": "Skip the tea and silk shops that push hard to sell.",
+   "getThere": "Take metro line 1 to Ding'an Road (定安路) and walk about 10 minutes.",
+   "hours": "The street is always open; shops usually close in the evening",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "杭州胡庆余堂中药博物馆 - 携程攻略",
+     "url": "https://gs.ctrip.com/html5/you/sight/hangzhou14/4079.html",
+     "lang": "zh"
+    },
+    {
+     "title": "胡庆余堂中药博物馆 - 杭州网",
+     "url": "https://hznews.hangzhou.com.cn/wenti/content/2023-12/31/content_8668090.htm",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://gs.ctrip.com/html5/you/sight/hangzhou14/4079.html",
+    "title": "杭州胡庆余堂中药博物馆 - 携程攻略"
+   }
+  },
+  {
+   "id": "hangzhou-leifeng-pagoda",
+   "en": "Leifeng Pagoda",
+   "he": "פגודת לייפנג",
+   "local": "雷峰塔",
+   "ll": [
+    30.2339,
+    120.145
+   ],
+   "address": "浙江省杭州市西湖区南山路15号",
+   "art": "palace",
+   "cats": [
+    "history",
+    "city"
+   ],
+   "rank": 4,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 40,
+   "short": "A tower with the classic view over the lake",
+   "desc": "A tall pagoda (a Buddhist tower) on a small hill on the south shore. The building is new, from 2002, and there is a lift. Underneath you see the bricks of the old tower. People come for the view over the lake, above all before sunset.",
+   "do": [
+    {
+     "t": "Watch the sunset",
+     "x": "Go up to the top floor and look at the causeways, the hills and the city."
+    },
+    {
+     "t": "See the old base",
+     "x": "On the lowest level, the ruins of the first tower are kept behind glass."
+    }
+   ],
+   "eat": [],
+   "story": "A king built the first tower here in the 10th century. Later it lost its wooden parts in a fire, and people stole bricks because they thought the bricks brought luck. In 1924 it fell down. In a famous Chinese legend, a white snake woman is locked under this tower.",
+   "best": "About an hour before sunset.",
+   "tip": "Check the closing time. It is earlier from November to the middle of March.",
+   "skip": "Skip it if you prefer free views. Baoshi Hill on the north shore costs nothing.",
+   "getThere": "It is on Nanshan Road (南山路) on the south shore. Walk, cycle or take a taxi from the lake.",
+   "hours": "8:00-19:00 from 16 March to 31 October, 8:00-17:30 in winter",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥40",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "雷峰塔 - 携程",
+     "url": "https://you.ctrip.com/sight/hangzhou14/2033.html",
+     "lang": "zh"
+    },
+    {
+     "title": "Leifeng Pagoda - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Leifeng_Pagoda",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://you.ctrip.com/sight/hangzhou14/2033.html",
+    "title": "雷峰塔 - 携程"
+   }
+  },
+  {
+   "id": "hangzhou-longjing",
+   "en": "Longjing Tea Village",
+   "he": "כפר התה לונגג׳ינג",
+   "local": "龙井村",
+   "ll": [
+    30.2219,
+    120.0981
+   ],
+   "address": "浙江省杭州市西湖区龙井村",
+   "art": "village",
+   "cats": [
+    "village",
+    "garden",
+    "cafe"
+   ],
+   "rank": 5,
+   "fame": 4,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "Green tea hills where the famous tea grows",
+   "desc": "A village in the hills behind the lake, with rows of tea bushes all around. This is the home of Longjing (Dragon Well) green tea. You walk between the fields, watch people roast leaves in hot pans and drink tea on a terrace. It is best in spring.",
+   "do": [
+    {
+     "t": "Pick and roast tea",
+     "x": "In March and April some farms let you pick and roast leaves. Half a day costs about ¥100 to ¥300."
+    },
+    {
+     "t": "Drink tea on a terrace",
+     "x": "Choose your own place, ask the price first and sit as long as you like."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Longjing shrimp",
+     "local": "龙井虾仁",
+     "x": "River shrimp cooked with fresh tea leaves, served in farm restaurants in the village."
+    }
+   ],
+   "story": "The Qianlong emperor visited these hills in the 18th century. The story says he picked tea here and then gave special honour to 18 bushes at the foot of Lion Peak. Those bushes are still shown to visitors, and their tea became famous all over China.",
+   "best": "A weekday morning from late March to the end of April.",
+   "tip": "Early spring tea is expensive. Buy a small amount, and only after you taste it.",
+   "skip": "Skip anyone who offers free tea and takes you to a sales room.",
+   "getThere": "Take a taxi or a city bus to Longjing Village (龙井村). From here you can walk down to Nine Creeks.",
+   "hours": "The village is always open",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free to enter; you pay for tea",
+   "time": "Half a day",
+   "warn": null,
+   "why": "Tea is picked from late March through April, and you can watch and join in.",
+   "sources": [
+    {
+     "title": "Longjing tea - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Longjing_tea",
+     "lang": "en"
+    },
+    {
+     "title": "Longjing Village travel guide - Trip.com",
+     "url": "https://ae.trip.com/moments/poi-longjing-tea-culture-village-56805049",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Longjing_tea",
+    "title": "Longjing tea - Wikipedia"
+   }
+  },
+  {
+   "id": "hangzhou-xixi",
+   "en": "Xixi National Wetland Park",
+   "he": "פארק ביצות שישי",
+   "local": "西溪国家湿地公园",
+   "ll": [
+    30.2706,
+    120.0625
+   ],
+   "address": "浙江省杭州市西湖区天目山路518号",
+   "art": "lake",
+   "cats": [
+    "water",
+    "garden"
+   ],
+   "rank": 6,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 80,
+   "short": "Quiet channels, reeds and boats inside the city",
+   "desc": "A big wetland (land full of water) on the west side of the city. Narrow channels run between reeds, ponds, old fishing houses and persimmon trees. You mix walking with boat rides. It is greener and calmer than West Lake, and it suits a slow half day.",
+   "do": [
+    {
+     "t": "Ride a rowing boat",
+     "x": "A boat rowed by hand goes through the narrow channels for about ¥100 an hour."
+    },
+    {
+     "t": "Walk the old paths",
+     "x": "Follow the banks past bridges, temples and fishing villages."
+    }
+   ],
+   "eat": [],
+   "story": "The story says that the Song emperor Gaozong passed here in the 12th century and thought about building his capital in this place. In the end he chose the land by West Lake. People have farmed and fished here for thousands of years, and in 2005 it became a national wetland park.",
+   "best": "A spring morning, or November when the reeds turn white.",
+   "tip": "The park is very large. Choose one gate and one boat route before you go.",
+   "skip": null,
+   "getThere": "Take metro line 3 to the Xixi Wetland area, then walk or take a short taxi to your gate.",
+   "hours": "Usually daytime only; check before you go",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥80, boats extra",
+   "time": "4 to 5 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Xixi National Wetland Park - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Xixi_National_Wetland_Park",
+     "lang": "en"
+    },
+    {
+     "title": "西溪湿地电瓶船赏芦专线 - 杭州网",
+     "url": "https://hznews.hangzhou.com.cn/chengshi/content/2025-11/15/content_9124161.htm",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Xixi_National_Wetland_Park",
+    "title": "Xixi National Wetland Park - Wikipedia"
+   }
+  },
+  {
+   "id": "hangzhou-grand-canal",
+   "en": "Grand Canal and Gongchen Bridge",
+   "he": "התעלה הגדולה וגשר גונגצ׳ן",
+   "local": "京杭大运河·拱宸桥",
+   "ll": [
+    30.3205,
+    120.1344
+   ],
+   "address": "浙江省杭州市拱墅区桥弄街拱宸桥",
+   "art": "city",
+   "cats": [
+    "village",
+    "history",
+    "museum"
+   ],
+   "rank": 7,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "short": "An old stone bridge and living canal streets",
+   "desc": "The Grand Canal is a man-made waterway that once linked Hangzhou to Beijing. Here you cross a high stone bridge, walk old streets on both banks and visit small craft museums. Local people use the area every day. It is a good choice when the lake is full.",
+   "do": [
+    {
+     "t": "Visit the craft museums",
+     "x": "Old warehouses at Qiaoxi (桥西) now show fans, umbrellas, knives and scissors."
+    },
+    {
+     "t": "Take the water bus",
+     "x": "A public boat runs along the canal from Wulinmen (武林门) for about ¥3 to ¥5."
+    },
+    {
+     "t": "Stroll Xiaohe Street",
+     "x": "Low old houses by the water (小河直街), with cafes and residents."
+    }
+   ],
+   "eat": [],
+   "story": "The canal is the longest man-made waterway in the world, and boats carried rice north on it for centuries. The bridge you see was first built in 1631 and rebuilt in the 19th century. In 2014 the Grand Canal joined the UNESCO World Heritage list.",
+   "best": "From late afternoon until the bridge lights come on.",
+   "tip": "The museums usually close on Mondays, but the streets and the bridge stay open.",
+   "skip": null,
+   "getThere": "Take metro line 5 to Grand Canal (大运河) station, or a taxi to Gongchen Bridge (拱宸桥).",
+   "hours": "Streets always open; museums in the daytime",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "3 to 4 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Gongchen Bridge - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gongchen_Bridge",
+     "lang": "en"
+    },
+    {
+     "title": "Grand Canal Hangzhou guide",
+     "url": "https://chinafortravelers.com/guides/grand-canal-hangzhou/",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Gongchen_Bridge",
+    "title": "Gongchen Bridge - Wikipedia"
+   }
+  },
+  {
+   "id": "hangzhou-liangzhu",
+   "en": "Liangzhu Ancient City Ruins",
+   "he": "חורבות העיר העתיקה ליאנגג׳ו",
+   "local": "良渚古城遗址公园",
+   "ll": [
+    30.382,
+    119.9794
+   ],
+   "address": "浙江省杭州市余杭区瓶窑镇良渚古城遗址公园",
+   "art": "museum",
+   "cats": [
+    "history",
+    "museum"
+   ],
+   "rank": 8,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 60,
+   "short": "A city about 5,000 years old in green fields",
+   "desc": "An open park over one of the oldest cities found in China. There are no tall ruins: you see low walls, earth platforms, meadows and models. A shuttle cart takes you between the areas. Come if early history interests you, or if you want space and quiet.",
+   "do": [
+    {
+     "t": "Ride the park shuttle",
+     "x": "Get off at the palace area and the old wall, and walk a part of the way."
+    },
+    {
+     "t": "See the jade in the museum",
+     "x": "Liangzhu Museum (良渚博物院) is a separate site some distance away. It shows the famous jade objects."
+    }
+   ],
+   "eat": [],
+   "story": "A young local man, Shi Xingeng, dug up black pottery and stone tools here in 1936. It took many more years to understand that this was a whole city with walls and a system of dams. In 2019 it joined the UNESCO World Heritage list.",
+   "best": "A spring or autumn morning, when walking in the sun is easy.",
+   "tip": "Book a slot in the official WeChat mini program, and bring a hat because there is little shade.",
+   "skip": "Skip it if you expect great buildings or if it rains hard.",
+   "getThere": "Take metro line 2 to Liangzhu (良渚), then a taxi to the park (良渚古城遗址公园).",
+   "hours": "9:00-17:00, last entry 16:00",
+   "closed": "The museum is usually closed on Mondays",
+   "closedDays": [],
+   "price": "¥60",
+   "time": "Half a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Archaeological Ruins of Liangzhu City tickets",
+     "url": "https://www.eastchinatrip.com/zh-hant/china-attraction-tickets/hangzhou/archaeological-ruins-of-liangzhu-city-tickets/",
+     "lang": "en"
+    },
+    {
+     "title": "Liangzhu Ancient City Ruins - Trip.com",
+     "url": "https://au.trip.com/moments/poi-archaeological-ruins-of-liangzhu-city-65183916",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.eastchinatrip.com/zh-hant/china-attraction-tickets/hangzhou/archaeological-ruins-of-liangzhu-city-tickets/",
+    "title": "Archaeological Ruins of Liangzhu City tickets"
+   }
+  },
+  {
+   "id": "hangzhou-qiandao-cruise",
+   "en": "Qiandao Lake Island Cruise",
+   "he": "שיט בין האיים באגם צ׳יאנדאו",
+   "local": "千岛湖中心湖区",
+   "ll": [
+    29.606,
+    119.038
+   ],
+   "address": "浙江省杭州市淳安县千岛湖镇中心湖区旅游码头",
+   "art": "lake",
+   "cats": [
+    "water"
+   ],
+   "rank": 9,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 195,
+   "short": "A day on a boat among green islands",
+   "desc": "Qiandao means thousand islands. This is a huge clear lake made by a dam, dotted with forest islands. A boat takes you on a fixed route and stops at a few of them. The best part is the view from the top of Meifeng island. It is an easy, relaxed day.",
+   "do": [
+    {
+     "t": "Climb to Meifeng viewpoint",
+     "x": "Go up on foot or by cable car (extra fee) and see the islands spread below."
+    },
+    {
+     "t": "Choose the route well",
+     "x": "The central route is the usual one. The southeast area is quieter, with other islands."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Lake fish head soup",
+     "local": "千岛湖鱼头",
+     "x": "The local speciality, a big white soup for 3 or 4 people, about ¥150 to ¥400."
+    }
+   ],
+   "story": "In 1959 the government closed a dam on the Xin'an River, and the valley filled with water. Two old towns disappeared under the lake, and almost 300,000 people had to move. The hilltops stayed above the water and became the islands. Divers still visit the stone gates below.",
+   "best": "A clear weekday in April, May, September, October or November.",
+   "tip": "Start early. Qiandaohu station is about 35 minutes by road from the pier, and boats board until 14:40.",
+   "skip": "Skip it if you dislike tour groups and fixed schedules.",
+   "getThere": "Fast train from Hangzhou East (杭州东) to Qiandao Lake station (千岛湖站), about 1 hour, then a bus or taxi to the pier.",
+   "hours": "8:00-15:30; boats board 8:30-14:40",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥195 from March to November: ¥130 entry and about ¥65 for the boat",
+   "time": "A full day",
+   "warn": "Swimming is not allowed in most of the lake, because it is drinking water.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Qiandao Lake guide",
+     "url": "https://chinafortravelers.com/guides/qiandao-lake/",
+     "lang": "en"
+    },
+    {
+     "title": "Qiandao Lake - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Qiandao_Lake",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://chinafortravelers.com/guides/qiandao-lake/",
+    "title": "Qiandao Lake guide"
+   }
+  },
+  {
+   "id": "hangzhou-nine-creeks",
+   "en": "Nine Creeks Path",
+   "he": "שביל תשעת הנחלים",
+   "local": "九溪十八涧",
+   "ll": [
+    30.208,
+    120.1046
+   ],
+   "address": "浙江省杭州市西湖区九溪路",
+   "art": "garden",
+   "cats": [
+    "garden",
+    "water",
+    "mountain"
+   ],
+   "rank": 10,
+   "fame": 3,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "short": "A gentle walk by streams between tea hills",
+   "desc": "A soft, shady path that follows small streams through forest and tea fields. You step across flat stones in the water. The walk joins Longjing village to the Qiantang River side and takes a few hours. It is easy, and many city visitors miss it.",
+   "do": [
+    {
+     "t": "Walk downhill from Longjing",
+     "x": "Start at the tea village and follow the stream down. It is the easier direction."
+    },
+    {
+     "t": "Stop at a tea garden",
+     "x": "Have a cup of tea by the water before you continue."
+    }
+   ],
+   "eat": [],
+   "story": "A scholar named Yu Yue walked here in the 19th century and wrote a short poem. It repeats words to copy the sound and shape of the place: layer on layer of hills, curve after curve of road, drop after drop of spring water. Many Chinese visitors know these lines.",
+   "best": "A weekday morning, after some rain so the streams are full.",
+   "tip": "Wear shoes with grip, because the stepping stones are slippery.",
+   "skip": null,
+   "getThere": "Take a bus or taxi to Longjing Village (龙井村) and walk down, or start at the Nine Creeks (九溪) stop.",
+   "hours": "Open in daylight",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "A stroll along Nine Creeks - Four Seasons Hangzhou",
+     "url": "https://www.fourseasons.com/hangzhoucentre/experiences/local-experiences/a-stroll-along-nine-creeks/",
+     "lang": "en"
+    },
+    {
+     "title": "Nine Creeks in the Misty Forest - Trip.com",
+     "url": "https://www.trip.com/travel-guide/attraction/hangzhou/nine-creeks-in-the-misty-forest-75755",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.fourseasons.com/hangzhoucentre/experiences/local-experiences/a-stroll-along-nine-creeks/",
+    "title": "A stroll along Nine Creeks - Four Seasons Hangzhou"
+   }
+  },
+  {
+   "id": "hangzhou-moganshan",
+   "en": "Moganshan Mountain and Old Villas",
+   "he": "הר מוגאן והווילות הישנות",
+   "local": "莫干山",
+   "ll": [
+    30.6074,
+    119.8675
+   ],
+   "address": "浙江省湖州市德清县莫干山风景名胜区",
+   "art": "mountain",
+   "cats": [
+    "mountain",
+    "history",
+    "garden"
+   ],
+   "rank": 11,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 80,
+   "short": "Bamboo forest, cool air and villas from the 1920s",
+   "desc": "A small mountain covered in bamboo, with stone villas that foreigners and rich Chinese built as summer homes. You walk paths through the forest, see the Sword Pool waterfalls and look at the old houses. It is for rest and gentle walking, not for wild hiking.",
+   "do": [
+    {
+     "t": "Walk to the Sword Pool",
+     "x": "Steps lead down to the waterfalls of Jianchi (剑池), the best known spot."
+    },
+    {
+     "t": "Walk past the villas",
+     "x": "Some old houses are small museums, and several belong to famous people of the 1920s and 1930s."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Bamboo shoot and pork stew",
+     "local": "笋干烧肉",
+     "x": "A farm dish with dried bamboo shoots from the hills."
+    }
+   ],
+   "story": "The mountain is named after Gan Jiang and Mo Ye, a husband and wife in an old legend who made swords. The story says they forged two magic swords here for a king and cooled them in the pool. That is why one spot is called the Sword Pool.",
+   "best": "A weekday in May, September or October.",
+   "tip": "Book the guesthouse early and ask it to collect you from the station.",
+   "skip": null,
+   "getThere": "Fast train to Deqing (德清站), about 30 to 40 minutes from Hangzhou East, then about 30 minutes by taxi.",
+   "hours": "About 8:00-16:15",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥80; websites show different prices",
+   "time": "1 to 2 days",
+   "warn": "The last bus leaves early and taxis are few, so plan your way back.",
+   "why": "It is cooler than the city in summer and coloured in late autumn.",
+   "sources": [
+    {
+     "title": "Moganshan guide - ChinaTravel",
+     "url": "https://www.chinatravel.com/hangzhou/moganshan",
+     "lang": "en"
+    },
+    {
+     "title": "Mount Mogan - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mount_Mogan",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.chinatravel.com/hangzhou/moganshan",
+    "title": "Moganshan guide - ChinaTravel"
+   }
+  },
+  {
+   "id": "hangzhou-tidal-bore",
+   "en": "Qiantang Tidal Bore at Yanguan",
+   "he": "גל הגאות של נהר צ׳יאנטאנג ביאנגואן",
+   "local": "钱塘江大潮·盐官",
+   "ll": [
+    30.4047,
+    120.5475
+   ],
+   "address": "浙江省嘉兴市海宁市盐官镇观潮胜地公园",
+   "art": "lake",
+   "cats": [
+    "water"
+   ],
+   "rank": 12,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "short": "A wall of water that runs up the river",
+   "desc": "A tidal bore is a wave that the sea pushes up a river against its flow. This one is the most famous in the world. You wait on the bank at Yanguan, hear it first and then watch it pass. The show lasts only minutes, so check the timetable.",
+   "do": [
+    {
+     "t": "Watch from the tide park",
+     "x": "Arrive at least an hour early on a big tide day and stand behind the barriers."
+    },
+    {
+     "t": "Walk in Yanguan old town",
+     "x": "Old gates and halls next to the river fill the waiting time."
+    }
+   ],
+   "eat": [],
+   "story": "People have watched this wave for more than a thousand years. In the Song dynasty young men swam out to ride it and held flags above the water. Later the Qianlong emperor came to Yanguan several times, partly to check the sea walls that protect the farms.",
+   "best": "The days after the middle of the 8th lunar month, usually in September or October.",
+   "tip": "Check the official tide times for your date before you buy a train ticket.",
+   "skip": "Skip it outside the big tide days, when the wave is small.",
+   "getThere": "Take a train from Hangzhou to Haining, then a bus or taxi to Yanguan (盐官). It takes about 1 hour or more.",
+   "hours": "Follow the daily tide times",
+   "closed": null,
+   "closedDays": [],
+   "price": "Ticketed; check the price before you go",
+   "time": "Half a day",
+   "warn": "People have been swept away. Never go down to the water or past the barriers.",
+   "why": "The biggest tides of the year come around the autumn moon.",
+   "sources": [
+    {
+     "title": "Haining tidal bore visitor guide",
+     "url": "https://www.thechinajourney.com/haining-tidal-bore-visitor-guide/",
+     "lang": "en"
+    },
+    {
+     "title": "Qiantang River - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Qiantang_River",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.thechinajourney.com/haining-tidal-bore-visitor-guide/",
+    "title": "Haining tidal bore visitor guide"
+   }
+  },
+  {
+   "id": "hangzhou-moganshan-villages",
+   "en": "Moganshan Bamboo Villages",
+   "he": "כפרי הבמבוק של מוגאנשאן",
+   "local": "莫干山庾村",
+   "ll": [
+    30.6003,
+    119.8951
+   ],
+   "address": "浙江省湖州市德清县莫干山镇庾村",
+   "art": "village",
+   "cats": [
+    "village",
+    "cafe"
+   ],
+   "rank": 13,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "short": "Guesthouses, cafes and bamboo lanes below the mountain",
+   "desc": "The valleys under the mountain are full of guesthouses that people in China love for their design. You stay one or two nights, walk or cycle quiet lanes, drink coffee in Yucun village and eat farm food. Many travellers come here only to rest.",
+   "do": [
+    {
+     "t": "Cycle the valley roads",
+     "x": "Borrow a bike or an electric bike and ride between bamboo and tea fields."
+    },
+    {
+     "t": "Coffee in Yucun",
+     "x": "The old village centre has a small market of cafes and design shops."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Mountain chicken pot",
+     "local": "土鸡煲",
+     "x": "Local chicken cooked slowly in a clay pot, good to share."
+    },
+    {
+     "name": "Mogan yellow tea",
+     "local": "莫干黄芽",
+     "x": "A soft local tea that guesthouses often serve."
+    }
+   ],
+   "story": "In the 1930s a former government leader named Huang Fu moved to this mountain area. He tried to improve village life here with a school and new ways of farming. Many years later, design guesthouses brought young city people back to the same valleys.",
+   "best": "In the middle of the week, when rooms are cheaper.",
+   "tip": "Ask before you book if foreigners can stay there. Simple rooms start around ¥250.",
+   "skip": "Skip the weekend if you travel on a small budget.",
+   "getThere": "From Deqing station (德清站) take a taxi or your guesthouse transfer to Yucun (庾村), about 30 minutes.",
+   "hours": "The villages are always open",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free to visit; you pay for rooms and food",
+   "time": "1 to 2 days",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Moganshan guide - ChinaTravel",
+     "url": "https://www.chinatravel.com/hangzhou/moganshan",
+     "lang": "en"
+    },
+    {
+     "title": "庾村文化市集附近酒店 - Trip.com",
+     "url": "https://hk.trip.com/hotels/deqing-yu-village-cultural-market/hotels-c1367m20308050/",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.chinatravel.com/hangzhou/moganshan",
+    "title": "Moganshan guide - ChinaTravel"
+   }
+  },
+  {
+   "id": "hangzhou-qiandao-greenway",
+   "en": "Qiandao Lake Greenway Ride",
+   "he": "רכיבה בשביל הירוק של אגם צ׳יאנדאו",
+   "local": "千岛湖环湖绿道",
+   "ll": [
+    29.6045,
+    119.0473
+   ],
+   "address": "浙江省杭州市淳安县千岛湖镇千岛湖广场",
+   "art": "lake",
+   "cats": [
+    "water",
+    "fun"
+   ],
+   "rank": 14,
+   "fame": 2,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "short": "Cycle beside clear water and island views",
+   "desc": "A well built cycle path runs along parts of the lake shore near Qiandaohu town. You rent a bike and ride past bays, bridges and green hills, and you turn back when you want. It is the cheapest way to enjoy the lake, without tour groups.",
+   "do": [
+    {
+     "t": "Rent an electric bike",
+     "x": "The hills are steep in places, so electric help is worth it. A day usually costs about ¥20 to ¥60."
+    },
+    {
+     "t": "Ride one section",
+     "x": "Pick 10 to 20 kilometres instead of trying to circle the whole lake."
+    }
+   ],
+   "eat": [],
+   "story": "The lake water is known in China for being very clean. A large Chinese company, Nongfu Spring, takes water from here for its bottles, which you see in shops all over the country. Because of this, the lake is protected and swimming is limited.",
+   "best": "A dry morning in spring or autumn.",
+   "tip": "Check the battery and the return rules before you leave, and carry water.",
+   "skip": "Skip it in July and August, when the sun is very strong.",
+   "getThere": "From Qiandao Lake station (千岛湖站) go by bus or taxi to Qiandaohu town (千岛湖镇), about 35 minutes.",
+   "hours": "Ride in daylight",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free path; bike rental about ¥20 to ¥60 a day",
+   "time": "3 to 5 hours",
+   "warn": "The road has sharp bends, so slow down on the hills.",
+   "why": null,
+   "sources": [
+    {
+     "title": "A journey of discovery - China Daily",
+     "url": "https://www.chinadaily.com.cn/a/202311/14/WS6552a981a31090682a5edf3d_3.html",
+     "lang": "en"
+    },
+    {
+     "title": "Thousand Island Lake round-the-island cycling - Trip.com",
+     "url": "https://ca.trip.com/travel-guide/attraction/chun-an/thousand-island-lake-round-the-island-cycling-30803112/",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.chinadaily.com.cn/a/202311/14/WS6552a981a31090682a5edf3d_3.html",
+    "title": "A journey of discovery - China Daily"
+   }
+  }
+ ]
+}

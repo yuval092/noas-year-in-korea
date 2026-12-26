@@ -1,0 +1,1451 @@
+{
+ "id": "jiuzhaigou",
+ "en": "Jiuzhaigou and north Sichuan",
+ "he": "ג׳יוג׳איגואו וצפון סצ׳ואן",
+ "local": "九寨沟·川北",
+ "pin": [
+  32.65,
+  103.6
+ ],
+ "tagline": "Coloured lakes, snowy peaks and Tibetan grassland",
+ "intro": "This is the mountain side of Sichuan, with some of the most colourful lakes in China, snowy peaks, grassland and old towns. Much of it lies above 3,000 metres. Start from Chengdu, pick one or two directions, and give each enough days. Weather and season matter a lot.",
+ "climate": [
+  [
+   6.9,
+   51,
+   6.8
+  ],
+  [
+   9.2,
+   53,
+   13.2
+  ],
+  [
+   12,
+   58,
+   34.3
+  ],
+  [
+   15.4,
+   62,
+   68
+  ],
+  [
+   18.1,
+   66,
+   119.4
+  ],
+  [
+   20.2,
+   71,
+   119
+  ],
+  [
+   22.7,
+   72,
+   98.6
+  ],
+  [
+   22.6,
+   71,
+   83.7
+  ],
+  [
+   19.5,
+   73,
+   104.5
+  ],
+  [
+   14.5,
+   71,
+   77.9
+  ],
+  [
+   11.2,
+   61,
+   14.4
+  ],
+  [
+   8.1,
+   53,
+   3.9
+  ]
+ ],
+ "station": {
+  "name": "Songpan (2,881 m), 1991-2020",
+  "url": "https://en.wikipedia.org/wiki/Songpan_County"
+ },
+ "weather": "Much cooler than Chengdu and higher up. Days are mild in summer, nights cold all year. Summer brings rain, autumn is clear, and winter is freezing.",
+ "getThere": [
+  {
+   "from": "Seoul",
+   "how": "Fly to Chengdu first, then continue by train or coach. Do not plan on flying to Jiuzhaigou: its airport stopped passenger flights from October 2026, with no date to restart."
+  },
+  {
+   "from": "Chengdu",
+   "how": "Fast trains from 成都东 reach 黄龙九寨 station in about 2 hours, for roughly ¥140 to ¥180. An official shuttle to the Jiuzhaigou gate takes about 2 hours more."
+  },
+  {
+   "from": "Chengdu coaches",
+   "how": "For Mount Siguniang and Li County take a coach from 茶店子 (Chadianzi) station, about 4 hours."
+  }
+ ],
+ "getAround": "Parks have their own buses. Between places use trains, official shuttles, coaches or a shared car with a driver. Roads are slow and weather can close them, so leave spare time. Carry your passport for every ticket.",
+ "stay": [
+  {
+   "area": "Zhangzha, at the Jiuzhaigou gate",
+   "why": "You can enter early. Many hotels and hostels. Check that yours accepts foreigners."
+  },
+  {
+   "area": "Songpan old town",
+   "why": "Cheaper, with real town life, and a gentle first night at altitude before Huanglong."
+  },
+  {
+   "area": "Siguniangshan town",
+   "why": "The base for all three valleys, with hostels and guides. It is at 3,200 metres."
+  }
+ ],
+ "food": [
+  {
+   "name": "Yak hotpot",
+   "local": "牦牛火锅",
+   "text": "Slices of yak and mushrooms in a steaming pot, the warm dinner of the highlands."
+  },
+  {
+   "name": "Butter tea",
+   "local": "酥油茶",
+   "text": "Salty tea with yak butter. It warms and fills you."
+  },
+  {
+   "name": "Tsampa",
+   "local": "糌粑",
+   "text": "Roasted barley flour mixed by hand with tea, a basic Tibetan food."
+  },
+  {
+   "name": "Yak yogurt",
+   "local": "牦牛酸奶",
+   "text": "Thick and sour, best with a spoon of sugar."
+  },
+  {
+   "name": "Zhang Fei beef",
+   "local": "张飞牛肉",
+   "text": "Cured beef from Langzhong, easy to carry."
+  }
+ ],
+ "routes": [
+  {
+   "id": "jiuzhaigou-classic-lakes",
+   "title": "Three days: Jiuzhaigou and Huanglong",
+   "summary": "The classic trip from Chengdu by fast train, lower park first.",
+   "months": [
+    6,
+    9,
+    10
+   ],
+   "days": [
+    {
+     "title": "North to the gate",
+     "text": "Take a morning train to Huanglong-Jiuzhai station and the official shuttle to Zhangzha. Settle in, eat a Tibetan dinner and go to the show only if you still have energy.",
+     "stops": [
+      "jiuzhaigou-zhangzha-tibetan-evening"
+     ]
+    },
+    {
+     "title": "A full day of lakes",
+     "text": "Enter at opening. Ride up the Rize valley to Five Flower Lake and walk down past the falls. Finish at Nuorilang and the Shuzheng lakes on the way out.",
+     "stops": [
+      "jiuzhaigou-five-flower-lake",
+      "jiuzhaigou-nuorilang-shuzheng"
+     ]
+    },
+    {
+     "title": "Golden pools and home",
+     "text": "Take the shuttle to Huanglong, ride the cable car up and walk down past the pools. Continue to the station and return to Chengdu in the evening.",
+     "stops": [
+      "jiuzhaigou-huanglong"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jiuzhaigou-siguniang-weekend",
+   "title": "Three days: pandas and Four Girls Mountain",
+   "summary": "See forest pandas on the way, then two valleys under snowy peaks.",
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "days": [
+    {
+     "title": "Pandas on the road",
+     "text": "Leave Chengdu early with a shared car or panda bus. Stop at Wolong for the morning feeding, then continue over the pass to Siguniangshan town and rest.",
+     "stops": [
+      "jiuzhaigou-wolong-panda-base"
+     ]
+    },
+    {
+     "title": "The easy valley",
+     "text": "Take the park bus to the far end of Shuangqiao and hop off at the boardwalks on the way back. Eat yak hotpot in town.",
+     "stops": [
+      "jiuzhaigou-siguniang-shuangqiao"
+     ]
+    },
+    {
+     "title": "Walk and return",
+     "text": "Hike a short stretch of Changping valley toward Yaomei Peak in the early morning. Turn back by midday and take an afternoon ride to Chengdu.",
+     "stops": [
+      "jiuzhaigou-siguniang-changping"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jiuzhaigou-autumn-ice",
+   "title": "Two days: red leaves and high ice",
+   "summary": "An autumn pair with a driver: Bipenggou and Dagu Glacier.",
+   "months": [
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "The red valley",
+     "text": "Leave Chengdu early for Bipenggou and spend the day between lakes and coloured trees. Sleep near the hot springs or continue toward Heishui.",
+     "stops": [
+      "jiuzhaigou-bipenggou"
+     ]
+    },
+    {
+     "title": "Up to the glacier",
+     "text": "Ride the park bus and cable car to Dagu in the morning while the sky is clear. Go down when you are tired and return to Chengdu via Maoxian by train.",
+     "stops": [
+      "jiuzhaigou-dagu-glacier"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jiuzhaigou-summer-grassland",
+   "title": "Four days: Songpan and the grassland",
+   "summary": "A summer loop with an old town, river sunset and flower wetland.",
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "days": [
+    {
+     "title": "The frontier town",
+     "text": "Take the train to Songpan and give your body an easy afternoon. Walk the wall and old streets, buy dried yak meat and sleep in town.",
+     "stops": [
+      "jiuzhaigou-songpan-old-town"
+     ]
+    },
+    {
+     "title": "To the river bend",
+     "text": "Share a car north across the grassland to Tangke. Arrive by afternoon, climb the hill and stay until the sun sets behind the river.",
+     "stops": [
+      "jiuzhaigou-zoige-yellow-river-bend"
+     ]
+    },
+    {
+     "title": "Flower Lake",
+     "text": "Drive to Flower Lake in the morning, walk the boardwalks and watch for cranes. Continue to Ruoergai town for the night.",
+     "stops": [
+      "jiuzhaigou-zoige-flower-lake"
+     ]
+    },
+    {
+     "title": "Back through Huanglong",
+     "text": "Start early and drive back south. Stop at Huanglong if the road is clear and you feel strong, then take the train to Chengdu.",
+     "stops": [
+      "jiuzhaigou-huanglong"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jiuzhaigou-old-road",
+   "title": "Three days on the old road to Shu",
+   "summary": "Low altitude, history and food, all by fast train. Good when mountains are cold.",
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "The cliff gate",
+     "text": "Take a fast train to Jianmenguan. Walk the gorge to the gate tower, try a cliff path if booked, and eat the tofu feast before sleeping nearby.",
+     "stops": [
+      "jiuzhaigou-jianmen-pass"
+     ]
+    },
+    {
+     "title": "Into Langzhong",
+     "text": "Travel to Langzhong in the morning. Climb the tower, visit the general's temple and stay for the lantern-lit lanes by the river.",
+     "stops": [
+      "jiuzhaigou-langzhong-old-city"
+     ]
+    },
+    {
+     "title": "A slow morning",
+     "text": "See the exam hall before the groups arrive, taste vinegar and cold noodles, then take the afternoon train back to Chengdu.",
+     "stops": [
+      "jiuzhaigou-langzhong-old-city"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Songpan County - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Songpan_County"
+  },
+  {
+   "title": "九黄机场即将暂时停航 - 光明网",
+   "url": "https://m.gmw.cn/2026-10/15/content_1304575607.htm"
+  },
+  {
+   "title": "四川多个景区调整入园时间 - 光明网",
+   "url": "https://m.gmw.cn/2026-11/20/content_1304587847.htm"
+  },
+  {
+   "title": "Jiuzhaigou - Trip.com guide",
+   "url": "https://www.trip.com/guide/attraction/jiuzhaigou.html"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Trip.com: best things to do in Aba Prefecture",
+   "url": "https://uk.trip.com/toplist/tripbest/aba-prefecture-best-things-to-do-100001412090"
+  },
+  {
+   "title": "Songpan - TravelChinaGuide",
+   "url": "https://www.travelchinaguide.com/cityguides/sichuan/songpan.htm"
+  }
+ ],
+ "c": "cn",
+ "area": "sichuan",
+ "months": [
+  {
+   "adj": 0,
+   "text": "Freezing nights and snow. Some parks are quiet and cheaper, but roads can be icy."
+  },
+  {
+   "adj": 0,
+   "text": "Still deep winter at altitude. Trains are full around the Spring Festival."
+  },
+  {
+   "adj": -1,
+   "text": "Cold and bare. Snow remains high up and Huanglong's pools are often dry."
+  },
+  {
+   "adj": 0,
+   "text": "Slow spring. Lower valleys turn green, high places are still cold."
+  },
+  {
+   "adj": 0,
+   "text": "Green, fresh and fairly quiet after the 1-5 May holiday."
+  },
+  {
+   "adj": 0,
+   "text": "Flowers on the grassland and full lakes. A very good month."
+  },
+  {
+   "adj": 0,
+   "text": "Best for grassland. Rain can cause landslides, so keep a spare day."
+  },
+  {
+   "adj": 0,
+   "text": "Cool escape from the lowland heat, busy with Chinese families."
+  },
+  {
+   "adj": 0,
+   "text": "Excellent. Autumn colour starts late in the month."
+  },
+  {
+   "adj": 0,
+   "text": "Peak autumn colour and clear air. Avoid the 1-7 October holiday."
+  },
+  {
+   "adj": -1,
+   "text": "Cold and dry. Early November is still pretty, then winter hours begin."
+  },
+  {
+   "adj": 0,
+   "text": "Winter. Low ticket prices and empty paths, with ice."
+  }
+ ],
+ "places": [
+  {
+   "id": "jiuzhaigou-five-flower-lake",
+   "en": "Jiuzhaigou: Five Flower Lake and Rize Valley",
+   "he": "ג׳יוג׳איגואו: אגם חמשת הפרחים ועמק ריזה",
+   "local": "九寨沟·五花海",
+   "ll": [
+    33.16,
+    103.877
+   ],
+   "address": "四川省阿坝州九寨沟县漳扎镇九寨沟景区日则沟",
+   "art": "lake",
+   "cats": [
+    "water",
+    "mountain"
+   ],
+   "rank": 1,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 190,
+   "short": "Clear blue-green lakes with old logs under the water",
+   "desc": "The most famous part of Jiuzhaigou, a mountain valley with coloured lakes. Five Flower Lake is so clear that you see fallen trees lying on the bottom, between patches of turquoise, green and yellow. A park bus brings you up, and boardwalks link the lakes.",
+   "do": [
+    {
+     "t": "See the lake from above",
+     "x": "Go to the road viewpoint first, because the colours and shapes are clearest from a height."
+    },
+    {
+     "t": "Walk down to Pearl Shoal Falls",
+     "x": "Follow the boardwalk to 珍珠滩, where water spreads thinly over rock and then drops in a wide curtain."
+    }
+   ],
+   "eat": [],
+   "story": "The valley's name means the valley of nine villages, after the Tibetan settlements inside it. The bright colours come from very clear water rich in minerals, which coats the bottom and any fallen trunk. That is why old logs stay visible for many years instead of rotting quickly.",
+   "best": "Late September and October for autumn colour. Enter at opening time.",
+   "tip": "Book the ticket and park bus online with your passport. Bring the same passport, because staff check it by hand.",
+   "skip": "Skip the first week of October, when lines for the bus are very long.",
+   "getThere": "Stay in 漳扎镇 (Zhangzha) by the park gate. Inside, ride the park bus up the Rize valley (日则沟) and get off at 五花海.",
+   "hours": "About 7:30-18:00 in high season, last entry around 14:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥190 entry and ¥90 bus, about ¥80 and ¥80 from 16 November to March",
+   "time": "A full day with the other valleys",
+   "warn": "No tickets are sold at the gate. Autumn days can sell out, so book ahead.",
+   "why": "October colours around the clear lakes are the best of the year.",
+   "sources": [
+    {
+     "title": "Jiuzhaigou - Trip.com guide",
+     "url": "https://www.trip.com/guide/attraction/jiuzhaigou.html",
+     "lang": "en"
+    },
+    {
+     "title": "Jiuzhaigou - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jiuzhaigou",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.trip.com/guide/attraction/jiuzhaigou.html",
+    "title": "Jiuzhaigou - Trip.com guide"
+   }
+  },
+  {
+   "id": "jiuzhaigou-nuorilang-shuzheng",
+   "en": "Jiuzhaigou: Nuorilang Falls and Shuzheng Lakes",
+   "he": "ג׳יוג׳איגואו: מפלי נואורילאנג ואגמי שוג׳נג",
+   "local": "九寨沟·诺日朗瀑布·树正群海",
+   "ll": [
+    33.178,
+    103.906
+   ],
+   "address": "四川省阿坝州九寨沟县漳扎镇九寨沟景区树正沟",
+   "art": "spring",
+   "cats": [
+    "water"
+   ],
+   "rank": 2,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "short": "A very wide waterfall and a staircase of small lakes",
+   "desc": "The lower part of Jiuzhaigou. Nuorilang Falls spreads across a wide rock edge among the trees. Below it the Shuzheng lakes step down one after another, with water running through bushes and over small dams. It is easy walking and lovely on the way out.",
+   "do": [
+    {
+     "t": "Stand under the falls",
+     "x": "The viewing deck lets you see the full width. Morning and late afternoon light are softest."
+    },
+    {
+     "t": "Walk the Shuzheng boardwalk",
+     "x": "Walk downhill past the lakes and small waterfalls instead of riding the bus for this part."
+    }
+   ],
+   "eat": [],
+   "story": "In August 2017 a strong earthquake hit the area and damaged the rock edge of Nuorilang Falls. The park closed, and repair work followed. It opened again in stages. Today you can see the falls flowing, and the valley is a reminder of how much these mountains still move.",
+   "best": "Summer for the fullest water, autumn for colour.",
+   "tip": "See the higher Rize valley in the morning and leave this part for the afternoon.",
+   "skip": null,
+   "getThere": "Ride the park bus from the gate. Nuorilang (诺日朗) is the main change point where the valleys meet.",
+   "hours": "Same as the park, about 7:30-18:00 in high season",
+   "closed": null,
+   "closedDays": [],
+   "price": "Included in the Jiuzhaigou ticket",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Jiuzhaigou - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jiuzhaigou",
+     "lang": "en"
+    },
+    {
+     "title": "Jiuzhaigou - Trip.com guide",
+     "url": "https://www.trip.com/guide/attraction/jiuzhaigou.html",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Jiuzhaigou",
+    "title": "Jiuzhaigou - Wikipedia"
+   }
+  },
+  {
+   "id": "jiuzhaigou-huanglong",
+   "en": "Huanglong Scenic Area",
+   "he": "שמורת הואנגלונג",
+   "local": "黄龙景区",
+   "ll": [
+    32.7477,
+    103.8322
+   ],
+   "address": "四川省阿坝州松潘县黄龙乡",
+   "art": "lake",
+   "cats": [
+    "water",
+    "mountain"
+   ],
+   "rank": 3,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 170,
+   "short": "Golden steps of small turquoise pools high in the mountains",
+   "desc": "A long mountain valley where mineral water has built hundreds of shallow pools in steps, gold at the edges and turquoise inside. The top pools are above 3,500 metres. A cable car saves most of the climb, then boardwalks take you up and down.",
+   "do": [
+    {
+     "t": "Reach the Five Colour Pools",
+     "x": "Take the cable car up and walk the level path to the top pools (五彩池)."
+    },
+    {
+     "t": "Walk down the valley",
+     "x": "Come down past the long golden slope of thin running water and the old temple."
+    }
+   ],
+   "eat": [],
+   "story": "The name means yellow dragon, because the long golden ribbon of rock looks like a dragon lying down the valley. A local legend says a yellow dragon helped the hero Yu the Great control floods, and the temple in the valley honours it.",
+   "best": "June, September and October. In winter pools can be dry or frozen.",
+   "tip": "Walk slowly and drink water. Bring warm and rain layers, even in summer.",
+   "skip": "Skip it if you have heart or breathing problems, or feel sick from altitude.",
+   "getThere": "Take the train to 黄龙九寨站 (Huanglong-Jiuzhai) or 松潘 (Songpan), then the official park shuttle, about 40 to 60 minutes.",
+   "hours": "Winter hours from 21 November start at 9:00, earlier in summer",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥170, ¥60 from 16 December to May, cable car up ¥80",
+   "time": "Half a day",
+   "warn": "The altitude is 3,000 to 3,600 metres. Go down if you feel dizzy or have a bad headache.",
+   "why": "The pools are fullest and brightest in early summer and autumn.",
+   "sources": [
+    {
+     "title": "四川多个景区调整入园时间 - 光明网",
+     "url": "https://m.gmw.cn/2026-11/20/content_1304587847.htm",
+     "lang": "zh"
+    },
+    {
+     "title": "黄龙淡季票价 - 新浪财经",
+     "url": "https://finance.sina.cn/2025-12-24/detail-inhcwnvp9948030.d.html?wm=3049_0015",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://m.gmw.cn/2026-11/20/content_1304587847.htm",
+    "title": "四川多个景区调整入园时间 - 光明网"
+   }
+  },
+  {
+   "id": "jiuzhaigou-siguniang-shuangqiao",
+   "en": "Mount Siguniang: Shuangqiao Valley",
+   "he": "הר סיגוניאנג: עמק שואנגצ׳יאו",
+   "local": "四姑娘山双桥沟",
+   "ll": [
+    31.01,
+    102.81
+   ],
+   "address": "四川省阿坝州小金县四姑娘山镇双桥沟",
+   "art": "mountain",
+   "cats": [
+    "mountain",
+    "water"
+   ],
+   "rank": 4,
+   "fame": 4,
+   "fit": 5,
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 80,
+   "short": "Ride a bus between sharp snowy peaks and meadows",
+   "desc": "Siguniang means Four Girls, a group of high snowy peaks. Shuangqiao is the easiest of its three valleys. A park bus drives far up it and stops at boardwalks, meadows, dead trees standing in water and views of rocky summits. You need little fitness.",
+   "do": [
+    {
+     "t": "Hop off along the way",
+     "x": "Go to the far end first, then stop at the boardwalks on the way back down."
+    },
+    {
+     "t": "Walk among the sea buckthorn",
+     "x": "Old twisted shrubs and dead trunks in shallow water make the best photos."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Yak hotpot",
+     "local": "牦牛火锅",
+     "x": "A warm dinner in the base town after a cold day."
+    }
+   ],
+   "story": "A local story says four sisters fought a monster to protect the valley and then turned into the four mountains. The youngest, Yaomei Peak, is the highest at about 6,250 metres. Climbers think of it as one of China's serious challenges.",
+   "best": "Late September and October for golden trees, or June for flowers.",
+   "tip": "Sleep one night in the town first so your body gets used to the height.",
+   "skip": "The main four peaks are not visible from this valley. For them, choose Changping.",
+   "getThere": "Take a coach from 茶店子 (Chadianzi) station in Chengdu to 四姑娘山镇, about 4 hours, then go to the valley entrance.",
+   "hours": "From 1 December to 31 March entry is 8:30-15:00, earlier in summer",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥80 plus ¥70 bus from April to November, ¥50 entry in winter",
+   "time": "4 to 6 hours",
+   "warn": "The town is at 3,200 metres and the bus climbs higher. Winter roads can need snow chains.",
+   "why": "Autumn gold and early summer flowers are the two best windows.",
+   "sources": [
+    {
+     "title": "Mount Siguniang guide - China for Travelers",
+     "url": "https://chinafortravelers.com/guides/mount-siguniang/",
+     "lang": "en"
+    },
+    {
+     "title": "四川多个景区调整入园时间 - 光明网",
+     "url": "https://m.gmw.cn/2026-11/20/content_1304587847.htm",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://chinafortravelers.com/guides/mount-siguniang/",
+    "title": "Mount Siguniang guide - China for Travelers"
+   }
+  },
+  {
+   "id": "jiuzhaigou-wolong-panda-base",
+   "en": "Wolong Shenshuping Panda Base",
+   "he": "מרכז הפנדות שנשופינג בוולונג",
+   "local": "卧龙中华大熊猫苑神树坪基地",
+   "ll": [
+    31.0277,
+    103.1821
+   ],
+   "address": "四川省阿坝州汶川县耿达镇神树坪",
+   "art": "garden",
+   "cats": [
+    "fun"
+   ],
+   "rank": 5,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 85,
+   "short": "Pandas in a misty mountain forest, with fewer people",
+   "desc": "A panda centre set on a forested slope in the mountains where wild pandas still live. Enclosures are large and green, and it is much calmer than the famous base in Chengdu. It is on the road to Mount Siguniang, so you can stop on the way.",
+   "do": [
+    {
+     "t": "Watch the morning feeding",
+     "x": "Go in at opening. Pandas eat and move most between 9:00 and 11:00."
+    },
+    {
+     "t": "Walk up the hillside",
+     "x": "The paths climb between yards and trees. Wear shoes with grip."
+    }
+   ],
+   "eat": [],
+   "story": "Wolong was one of China's first reserves made to protect pandas. The great earthquake of May 2008 badly damaged the old breeding base, and the animals had to be moved. Shenshuping was later built as its new home on safer ground.",
+   "best": "April to June or September and October, in the morning.",
+   "tip": "Bring snacks and a rain jacket. There is little food around.",
+   "skip": "If you will not pass this way, the Chengdu base is easier.",
+   "getThere": "From Chengdu book a day bus to 神树坪, about 3 hours, or stop on the way to 四姑娘山 with a driver.",
+   "hours": "9:00-17:00, last entry 16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥85",
+   "time": "3 hours",
+   "warn": "Rain can cause rockfalls on mountain roads. Check conditions before you go.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Wolong - TravelChinaGuide",
+     "url": "https://travelchinaguide.com/attraction/sichuan/chengdu/wolong.htm",
+     "lang": "en"
+    },
+    {
+     "title": "卧龙神树坪基地 - 川观新闻",
+     "url": "https://cbgc.scol.com.cn/news/7772302",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://travelchinaguide.com/attraction/sichuan/chengdu/wolong.htm",
+    "title": "Wolong - TravelChinaGuide"
+   }
+  },
+  {
+   "id": "jiuzhaigou-songpan-old-town",
+   "en": "Songpan Ancient Town",
+   "he": "העיר העתיקה של סונגפאן",
+   "local": "松潘古城",
+   "ll": [
+    32.6436,
+    103.599
+   ],
+   "address": "四川省阿坝州松潘县进安镇",
+   "art": "village",
+   "cats": [
+    "village",
+    "history"
+   ],
+   "rank": 6,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "An old walled frontier town on the way north",
+   "desc": "A working mountain town with city gates, long walls and old streets where Tibetan, Qiang, Han and Hui people live. There are markets, yak products and tea houses. It is a handy first night before Huanglong and Jiuzhaigou, and cheaper than the park towns.",
+   "do": [
+    {
+     "t": "Climb the city wall",
+     "x": "Walk a stretch of wall by one of the gates for views of the roofs and hills."
+    },
+    {
+     "t": "Walk the main street",
+     "x": "Old covered bridge, stalls of dried yak meat and crafts, and daily life."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Dried yak meat",
+     "local": "牦牛肉干",
+     "x": "A common local snack, good for a long train or bus day."
+    }
+   ],
+   "story": "This was Songzhou, a border fortress. In 638 the army of the Tibetan king Songtsen Gampo fought the Tang dynasty here. Soon after, in 641, the Tang princess Wencheng travelled to Tibet to marry him. A statue of the couple stands by the town gate.",
+   "best": "May, June, September and October, in the late afternoon.",
+   "tip": "The train station is about 6 kilometres away. A local bus meets the trains.",
+   "skip": "Do not expect untouched old buildings. Much has been rebuilt.",
+   "getThere": "Take a fast train from 成都东 to 松潘 (Songpan), from about 90 minutes, then a bus or taxi into town.",
+   "hours": "Streets open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, a small fee may apply on the wall",
+   "time": "Half a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Songpan - TravelChinaGuide",
+     "url": "https://www.travelchinaguide.com/cityguides/sichuan/songpan.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Songpan Ancient Town - China Highlights",
+     "url": "https://www.chinahighlights.com/jiuzhaigou/attraction/songpan-ancient-town.htm",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.travelchinaguide.com/cityguides/sichuan/songpan.htm",
+    "title": "Songpan - TravelChinaGuide"
+   }
+  },
+  {
+   "id": "jiuzhaigou-siguniang-changping",
+   "en": "Mount Siguniang: Changping Valley",
+   "he": "הר סיגוניאנג: עמק צ׳אנגפינג",
+   "local": "四姑娘山长坪沟",
+   "ll": [
+    31.015,
+    102.855
+   ],
+   "address": "四川省阿坝州小金县四姑娘山镇长坪沟",
+   "art": "mountain",
+   "cats": [
+    "mountain"
+   ],
+   "rank": 7,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 70,
+   "short": "A forest hike with the highest peak ahead of you",
+   "desc": "The walking valley of Siguniang. A short bus takes you to a lama temple, then a path runs through forest and along a stream with views of Yaomei Peak. You choose how far to go. It is for people who like to hike, with fewer crowds.",
+   "do": [
+    {
+     "t": "Hike toward Muluozi",
+     "x": "The meadow of 木骡子 is about 14 kilometres one way. Turn back when you are half way through your day."
+    },
+    {
+     "t": "Hire a horse",
+     "x": "Local horsemen offer rides for part of the way. Agree on the price first."
+    }
+   ],
+   "eat": [],
+   "story": "Yaomei means youngest sister. The peak rises like a sharp pyramid, and for a long time climbers saw it as extremely difficult. This valley is one of the traditional ways toward it, and local horse teams still carry loads for expeditions.",
+   "best": "A clear morning in June, late September or October.",
+   "tip": "Carry water, food, a rain jacket and offline maps. Tell your hostel when you plan to return.",
+   "skip": "Do not go far alone in bad weather. Choose Shuangqiao instead.",
+   "getThere": "From 四姑娘山镇 walk or take a short taxi to the 长坪沟 entrance, then the park bus.",
+   "hours": "From 1 December to 31 March entry is 8:30-14:30, earlier in summer",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥70 plus ¥20 bus from April to November, ¥50 entry in winter",
+   "time": "6 to 8 hours",
+   "warn": "You walk above 3,000 metres. Acclimatise for a night and turn back if you feel unwell.",
+   "why": "Clearest peaks come in autumn, green valleys and flowers in June.",
+   "sources": [
+    {
+     "title": "Mount Siguniang guide - China for Travelers",
+     "url": "https://chinafortravelers.com/guides/mount-siguniang/",
+     "lang": "en"
+    },
+    {
+     "title": "四川多个景区调整入园时间 - 光明网",
+     "url": "https://m.gmw.cn/2026-11/20/content_1304587847.htm",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://chinafortravelers.com/guides/mount-siguniang/",
+    "title": "Mount Siguniang guide - China for Travelers"
+   }
+  },
+  {
+   "id": "jiuzhaigou-bipenggou",
+   "en": "Bipenggou Valley",
+   "he": "עמק ביפנגגואו",
+   "local": "毕棚沟",
+   "ll": [
+    31.3978,
+    103.2021
+   ],
+   "address": "四川省阿坝州理县朴头镇毕棚沟景区",
+   "art": "lake",
+   "cats": [
+    "water",
+    "mountain",
+    "garden"
+   ],
+   "rank": 8,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    10,
+    11,
+    12,
+    1
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 140,
+   "short": "Red autumn leaves, lakes and snow near Chengdu",
+   "desc": "A mountain valley with small lakes, waterfalls and snow peaks behind them. In autumn the leaves turn red and yellow, and in winter it is white. A park bus carries you up, and electric carts go further. Chinese visitors love it as a short escape.",
+   "do": [
+    {
+     "t": "Walk between the upper lakes",
+     "x": "Stroll the boardwalks around Longwang and Panyang lakes (龙王海, 磐羊湖)."
+    },
+    {
+     "t": "Soak at Guergou",
+     "x": "The hot springs at 古尔沟 are nearby and good for a night after the walk."
+    }
+   ],
+   "eat": [],
+   "story": "The valley was shaped by glaciers, which left the rounded floor and the chain of lakes. It belongs to Li County, home to many Qiang people, known for stone villages and tall watchtowers. Taoping village on the road is a famous example.",
+   "best": "Mid-October for red leaves, or a clear winter day for snow.",
+   "tip": "Go on a weekday in autumn. Last tickets are sold in the afternoon, so arrive early.",
+   "skip": "If you are already going to Jiuzhaigou in autumn, you can drop this one.",
+   "getThere": "Direct tourist shuttles leave Chengdu from 新南门 (Xinnanmen), about 4 hours. Or take a coach from 茶店子 to 理县 and a taxi.",
+   "hours": "About 8:00-18:00, last entry around 15:00 in winter",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥70 entry plus ¥70 bus, electric carts extra",
+   "time": "A full day",
+   "warn": "The upper valley is above 3,000 metres and the paths can be icy.",
+   "why": "Red leaves in autumn and snow in winter are its two seasons.",
+   "sources": [
+    {
+     "title": "Bipenggou from Chengdu - Trip.com",
+     "url": "https://www.trip.com/guide/activity/bipenggou-from-chengdu.html",
+     "lang": "en"
+    },
+    {
+     "title": "Aba top attractions - Trip.com",
+     "url": "https://uk.trip.com/toplist/tripbest/aba-prefecture-best-things-to-do-100001412090",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.trip.com/guide/activity/bipenggou-from-chengdu.html",
+    "title": "Bipenggou from Chengdu - Trip.com"
+   }
+  },
+  {
+   "id": "jiuzhaigou-langzhong-old-city",
+   "en": "Langzhong Ancient City",
+   "he": "העיר העתיקה לאנגג׳ונג",
+   "local": "阆中古城",
+   "ll": [
+    31.5777,
+    105.9748
+   ],
+   "address": "四川省南充市阆中市古城区",
+   "art": "village",
+   "cats": [
+    "village",
+    "history",
+    "food"
+   ],
+   "rank": 9,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "Grey-tiled lanes on a river bend, with vinegar and beef",
+   "desc": "A large old town wrapped by the Jialing River. You wander a grid of wooden houses and courtyards, climb a tower and visit a temple for a famous general. People still live here. Stay one night, when the lanterns come on and day visitors leave.",
+   "do": [
+    {
+     "t": "Climb Huaguang Tower",
+     "x": "From 华光楼 you see the tiled roofs, the river and the hills around the town."
+    },
+    {
+     "t": "Visit Zhang Fei Temple",
+     "x": "The temple and tomb of a warrior from the Three Kingdoms stories."
+    },
+    {
+     "t": "See the exam hall",
+     "x": "Rows of tiny cells show how men sat for the government exams."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Zhang Fei beef",
+     "local": "张飞牛肉",
+     "x": "Cured beef with a dark outside and red inside, sold all over town."
+    },
+    {
+     "name": "Langzhong vinegar",
+     "local": "保宁醋",
+     "x": "A well known dark vinegar. You can smell it in the shops."
+    },
+    {
+     "name": "Northern Sichuan jelly noodles",
+     "local": "川北凉粉",
+     "x": "Cold starch jelly strips in chilli sauce."
+    }
+   ],
+   "story": "Zhang Fei, sworn brother of Liu Bei, governed this area for about seven years and was killed here by his own officers. He is buried in the town. Much later, in the early Qing dynasty, Langzhong served for a time as the seat of the province.",
+   "best": "Spring or autumn, evening and early morning.",
+   "tip": "Sleep in a courtyard guesthouse, after checking that it takes foreign passports.",
+   "skip": "Skip the full combined ticket if one temple and one tower are enough for you.",
+   "getThere": "Take a fast train from 成都东 to 阆中 (Langzhong), about 2 to 3 hours, then a bus or short taxi to the old city.",
+   "hours": "Lanes open all day, sights about 8:00-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Town free, combined ticket for sights about ¥110",
+   "time": "A day and a night",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Langzhong Ancient City - China Discovery",
+     "url": "https://chinadiscovery.com/sichuan-tours/langzhong-ancient-city.html",
+     "lang": "en"
+    },
+    {
+     "title": "阆中汉桓侯祠 - 携程",
+     "url": "https://gs.ctrip.com/html5/you/sight/Langzhong831/109791.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://chinadiscovery.com/sichuan-tours/langzhong-ancient-city.html",
+    "title": "Langzhong Ancient City - China Discovery"
+   }
+  },
+  {
+   "id": "jiuzhaigou-dagu-glacier",
+   "en": "Dagu Glacier",
+   "he": "קרחון דאגו",
+   "local": "达古冰川",
+   "ll": [
+    32.1976,
+    102.8516
+   ],
+   "address": "四川省阿坝州黑水县达古冰川景区",
+   "art": "mountain",
+   "cats": [
+    "mountain"
+   ],
+   "rank": 10,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 120,
+   "short": "A cable car up to snow at 4,860 metres",
+   "desc": "One of the few places where you reach a glacier without climbing. A park bus goes up a forest valley, then a very high cable car takes about 15 minutes to a snow viewing platform. There is a small coffee house at the top. In October the valley turns gold and red.",
+   "do": [
+    {
+     "t": "Ride to the top",
+     "x": "Walk slowly on the platform and look over the snowfields and peaks."
+    },
+    {
+     "t": "Have a coffee at altitude",
+     "x": "The coffee house calls itself one of the highest in the world, and offers oxygen."
+    }
+   ],
+   "eat": [],
+   "story": "China has most of its glaciers far to the west, in very remote places. Dagu is unusual because it lies relatively far south and can be visited by cable car. Like glaciers around the world, it is shrinking as the climate warms.",
+   "best": "October for colour in the valley and snow above, on a clear morning.",
+   "tip": "Book with your passport in the Aba travel mini program, up to 7 days ahead.",
+   "skip": "Skip it if the top is in cloud, or if you already feel unwell from altitude.",
+   "getThere": "Take a train from 成都东 to 茂县 (Maoxian), about 90 minutes, then a booked shuttle of about 2 hours.",
+   "hours": "Daytime only, go up in the morning",
+   "closed": null,
+   "closedDays": [],
+   "price": "Cable car ¥120 to March 2027, ¥100 April to September, plus entry and bus",
+   "time": "A day, with one night nearby",
+   "warn": "The top is at 4,860 metres. Do not run, and go down at once if you feel dizzy.",
+   "why": "Autumn forest colour and fresh snow meet in October and November.",
+   "sources": [
+    {
+     "title": "达古冰川索道优惠 - 川观新闻",
+     "url": "https://cbgc.scol.com.cn/news/7978904",
+     "lang": "zh"
+    },
+    {
+     "title": "Aba top attractions - Trip.com",
+     "url": "https://uk.trip.com/toplist/tripbest/aba-prefecture-best-things-to-do-100001412090",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://cbgc.scol.com.cn/news/7978904",
+    "title": "达古冰川索道优惠 - 川观新闻"
+   }
+  },
+  {
+   "id": "jiuzhaigou-zhangzha-tibetan-evening",
+   "en": "Zhangzha Tibetan evening and show",
+   "he": "ערב טיבטי ומופע בג׳אנגג׳ה",
+   "local": "漳扎镇·九寨千古情",
+   "ll": [
+    33.29,
+    103.918
+   ],
+   "address": "四川省阿坝州九寨沟县漳扎镇",
+   "art": "village",
+   "cats": [
+    "workshop",
+    "village"
+   ],
+   "rank": 11,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 280,
+   "short": "Songs, dance and yak food outside the park gate",
+   "desc": "Zhangzha is the small town where most visitors sleep. In the evening you can watch a large stage show with Tibetan and Qiang singing and dancing, or eat a simple Tibetan meal. The show is a polished tourist production, not village life, so know that before you pay.",
+   "do": [
+    {
+     "t": "Watch the Songcheng show",
+     "x": "It is called 九寨千古情. Big sets, costumes and lights, in about an hour."
+    },
+    {
+     "t": "Try Tibetan food",
+     "x": "Order yak meat and butter tea in one of the small restaurants. The tea is salty."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Yak meat",
+     "local": "牦牛肉",
+     "x": "Lean and rich, often served in a hotpot or dried."
+    },
+    {
+     "name": "Butter tea",
+     "local": "酥油茶",
+     "x": "Tea churned with yak butter and salt. It warms you at altitude."
+    }
+   ],
+   "story": "Tibetan families have lived in these valleys for centuries, herding and farming. Since the park opened to tourism, many of them have moved into hotel, food and guiding work. The town around the gate grew mostly to serve visitors.",
+   "best": "The evening before or after your park day, in the main season.",
+   "tip": "Ask your hotel if the show runs tonight. Off season it may not.",
+   "skip": "Skip the show if staged performances bore you or your budget is tight.",
+   "getThere": "Walk or take a short taxi inside 漳扎镇 (Zhangzha), near the park entrance.",
+   "hours": "Evening shows, times change by season",
+   "closed": null,
+   "closedDays": [],
+   "price": "Show about ¥280",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Jiuzhaigou - Trip.com guide",
+     "url": "https://www.trip.com/guide/attraction/jiuzhaigou.html",
+     "lang": "en"
+    },
+    {
+     "title": "Jiuzhaigou - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jiuzhaigou",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.trip.com/guide/attraction/jiuzhaigou.html",
+    "title": "Jiuzhaigou - Trip.com guide"
+   }
+  },
+  {
+   "id": "jiuzhaigou-jianmen-pass",
+   "en": "Jianmen Pass",
+   "he": "מעבר ג׳יינמן",
+   "local": "剑门关",
+   "ll": [
+    32.21,
+    105.56
+   ],
+   "address": "四川省广元市剑阁县剑门关镇",
+   "art": "mountain",
+   "cats": [
+    "history",
+    "mountain"
+   ],
+   "rank": 12,
+   "fame": 2,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 105,
+   "short": "A gate between huge cliffs, with daring paths",
+   "desc": "A narrow break in a wall of cliffs that guarded the old road into Sichuan. You see a rebuilt gate tower, wooden walkways on the rock and a glass viewing deck. There is an easy gorge walk, a cable car, and steep cliff routes for the brave.",
+   "do": [
+    {
+     "t": "Walk to the gate tower",
+     "x": "Follow the gorge from the south gate. It takes 2 to 3 hours with stops."
+    },
+    {
+     "t": "Try the cliff path",
+     "x": "The Monkey path (猿猱道) uses a safety harness. Book the day before, from 17:00."
+    },
+    {
+     "t": "Recite a poem for entry",
+     "x": "People who recite Li Bai's Hard Road to Shu in Chinese, without mistakes, enter free."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Jianmen tofu feast",
+     "local": "剑门豆腐宴",
+     "x": "The town is known for tofu cooked in many ways."
+    }
+   ],
+   "story": "The poet Li Bai wrote that one man holding this pass could stop ten thousand. In the year 263 the general Jiang Wei really did hold a large Wei army here. The attackers finally got into Sichuan by a different mountain route.",
+   "best": "April, May, September or October, on a dry day.",
+   "tip": "Book on the official 剑门关旅游区 WeChat account or Ctrip, with your passport.",
+   "skip": "Skip the cliff paths if heights scare you. The gorge walk is enough.",
+   "getThere": "Take a fast train to 剑门关 (Jianmenguan) station, about 2 hours from Chengdu, then bus 7 or a taxi.",
+   "hours": "About 7:00-18:00, tickets until 16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥105, cable car and harness extra",
+   "time": "3 to 5 hours",
+   "warn": "Keep a safety clip attached at all times on the cliff path. It can close in rain.",
+   "why": null,
+   "sources": [
+    {
+     "title": "剑门关门票与预约 - 川观新闻",
+     "url": "https://cbgc.scol.com.cn/news/8010895",
+     "lang": "zh"
+    },
+    {
+     "title": "先背《蜀道难》,再闯剑门关 - 新华网",
+     "url": "https://www.news.cn/local/20261002/fcc16e03d0a54db8a1a9a3293ecbe483/c.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://cbgc.scol.com.cn/news/8010895",
+    "title": "剑门关门票与预约 - 川观新闻"
+   }
+  },
+  {
+   "id": "jiuzhaigou-zoige-yellow-river-bend",
+   "en": "First Bend of the Yellow River",
+   "he": "העיקול הראשון של הנהר הצהוב",
+   "local": "黄河九曲第一湾",
+   "ll": [
+    33.43,
+    102.47
+   ],
+   "address": "四川省阿坝州若尔盖县唐克镇",
+   "art": "lake",
+   "cats": [
+    "water"
+   ],
+   "rank": 13,
+   "fame": 2,
+   "fit": 4,
+   "months": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 65,
+   "short": "Sunset over a winding river on endless grassland",
+   "desc": "Here the young Yellow River loops across flat grassland in wide shining curves. You climb a hill beside a Tibetan monastery, by stairs or by escalator, and watch the sun go down. The place is far from everything, so it suits a multi-day trip.",
+   "do": [
+    {
+     "t": "Climb for sunset",
+     "x": "Go up well before sunset to find a spot on the viewing platforms."
+    },
+    {
+     "t": "Visit Suoke Monastery",
+     "x": "A Tibetan monastery at the foot of the hill (索克藏寺). Walk quietly."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Yak yogurt",
+     "local": "牦牛酸奶",
+     "x": "Thick and sour, usually eaten with sugar."
+    }
+   ],
+   "story": "The Yellow River is often called the mother river of China. It starts on the Tibetan plateau and here makes its first great turn, near where Sichuan, Qinghai and Gansu meet. At this point the water is often clear, not yet yellow.",
+   "best": "June to September, at sunset.",
+   "tip": "Sleep in Tangke village. There is no regular bus, so share a car.",
+   "skip": "With only a few days in the region, choose Jiuzhaigou and Huanglong.",
+   "getThere": "Take the train to 黄龙九寨 or 松潘, then a coach or shared car to 若尔盖 and on to 唐克. It takes most of a day.",
+   "hours": "About 7:00-19:30 in summer",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥65, escalator about ¥60 extra",
+   "time": "2 to 3 hours",
+   "warn": "At about 3,500 metres nights are cold, even in July.",
+   "why": "Green grass and late sunsets make summer the time.",
+   "sources": [
+    {
+     "title": "Zoige Grassland - China Discovery",
+     "url": "https://chinadiscovery.com/sichuan/aba/zoige-grassland.html",
+     "lang": "en"
+    },
+    {
+     "title": "Aba top attractions - Trip.com",
+     "url": "https://uk.trip.com/toplist/tripbest/aba-prefecture-best-things-to-do-100001412090",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://chinadiscovery.com/sichuan/aba/zoige-grassland.html",
+    "title": "Zoige Grassland - China Discovery"
+   }
+  },
+  {
+   "id": "jiuzhaigou-zoige-flower-lake",
+   "en": "Zoige Flower Lake",
+   "he": "אגם הפרחים בזואוגה",
+   "local": "若尔盖花湖",
+   "ll": [
+    33.917,
+    102.82
+   ],
+   "address": "四川省阿坝州若尔盖县花湖生态旅游区",
+   "art": "lake",
+   "cats": [
+    "water",
+    "garden"
+   ],
+   "rank": 14,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 75,
+   "short": "Boardwalks over a high wetland full of birds",
+   "desc": "A shallow lake in one of China's big high wetlands. Long boardwalks cross grass and water under a huge sky. In summer small flowers cover the edges and many water birds nest here, sometimes including rare cranes. It is peaceful and very open.",
+   "do": [
+    {
+     "t": "Walk the boardwalk",
+     "x": "Take the park shuttle in, then walk the long wooden path over the water."
+    },
+    {
+     "t": "Look for birds",
+     "x": "Bring small binoculars. Black-necked cranes live on this plateau."
+    }
+   ],
+   "eat": [],
+   "story": "These wetlands are known for the Long March. In 1935 the Red Army crossed this swampy plateau, and many soldiers died from cold, hunger and the soft ground. Today the area is protected as a home for birds and as a great water store.",
+   "best": "Late June and July for flowers, in the morning.",
+   "tip": "Wear sunscreen and a windproof layer. The sun is strong and the wind is cold.",
+   "skip": "Outside summer the grass is brown and it is hardly worth the long drive.",
+   "getThere": "From 若尔盖 county town share a hired car, about 1 hour. There is no regular bus.",
+   "hours": "Daytime, check the times on arrival in the area",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥75, shuttle about ¥30",
+   "time": "2 to 3 hours",
+   "warn": "At about 3,450 metres move slowly. Summer storms come fast.",
+   "why": "Flowers and nesting birds are here only in summer.",
+   "sources": [
+    {
+     "title": "Zoige Grassland - China Discovery",
+     "url": "https://chinadiscovery.com/sichuan/aba/zoige-grassland.html",
+     "lang": "en"
+    },
+    {
+     "title": "若尔盖花湖生态旅游区 - 携程",
+     "url": "https://gs.ctrip.com/html5/you/sight/Lanzhou231/136686.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://chinadiscovery.com/sichuan/aba/zoige-grassland.html",
+    "title": "Zoige Grassland - China Discovery"
+   }
+  }
+ ]
+}

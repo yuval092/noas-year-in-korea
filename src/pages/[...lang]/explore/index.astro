@@ -1,9 +1,9 @@
 ---
 import Base from '../../../layouts/Base.astro';import Icon from '../../../components/Icon.astro';import Art from '../../../components/Art.astro';import Row from '../../../components/Row.astro';import Months from '../../../components/Months.astro';import {ctx} from '../../../i18n/page.mjs';import {both} from '../../../i18n/index.mjs';
 export const getStaticPaths=both;const {T,to,countries,regions,places}=ctx(Astro);
-const A={kr:'palace',jp:'spring',tw:'night'};const L={kr:T('Your home for the year'),jp:T('For a week or two'),tw:T('Warm in winter, a short flight')};
+const A={kr:'palace',jp:'spring',tw:'night',cn:'wall'};const L={kr:T('Your home for the year'),jp:T('For a week or two'),tw:T('Warm in winter, a short flight'),cn:T('Huge, and every region is a world of its own')};
 ---
-<Base title={T('Explore')} tab="explore" desc={T('Korea, Japan and Taiwan, region by region.')}><header class="top"><h1>{T('Explore')}</h1></header>
+<Base title={T('Explore')} tab="explore" desc={T('Korea, Japan, Taiwan and China, region by region.')}><header class="top"><h1>{T('Explore')}</h1></header>
 <a class="find" href={to('/search/')}><Icon n="magnifying-glass"/>{T('Search places, food and questions')}</a>
 {Object.keys(countries).map(c=>{const n=regions.filter(r=>r.c===c).length;return <a class:list={['cn',c]} href={countries[c].url}><span class="d"><Art n={A[c]}/></span><span class="b"><h2>{countries[c].name} <small lang={countries[c].lang} dir="ltr">{countries[c].local}</small></h2><span class="s">{L[c]}. {T('{r} regions, {p} places',{r:n,p:places.filter(p=>p.c===c).length})}</span></span><Icon n="caret-right-bold" c="ch flip"/></a>})}
 <div class="list" style="margin-top:14px"><Row href="/long/" icon="suitcase-rolling" t={T('Long trips')} s={T('From ten days to six weeks, through many regions')}/><Row href="/calendar/" icon="calendar-dots" t={T('Calendar')} s={T('Festivals, holidays and seasons, day by day')}/><Row href="/living/" icon="house" t={T('Living in Korea')} s={T('Visa, first month, health, food, friends')}/></div></Base>

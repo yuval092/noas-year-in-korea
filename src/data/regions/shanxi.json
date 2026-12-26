@@ -1,0 +1,1529 @@
+{
+ "id": "shanxi",
+ "en": "Pingyao and Shanxi",
+ "he": "פינגיאו ושאנשי",
+ "local": "山西",
+ "pin": [
+  38.6,
+  112.6
+ ],
+ "tagline": "Old temples, Buddhist caves and a walled city, all linked by train",
+ "intro": "Shanxi is where China's old buildings are still standing. You see Buddha caves, a temple on a cliff, a complete walled city and rich merchant homes. It feels dry, northern and calm, with great noodles. Go from north to south by fast train, from Datong to Pingyao.",
+ "climate": [
+  [
+   2.3,
+   51,
+   3.2
+  ],
+  [
+   6.7,
+   47,
+   4.7
+  ],
+  [
+   13.3,
+   44,
+   10.1
+  ],
+  [
+   20.7,
+   45,
+   22.1
+  ],
+  [
+   26.3,
+   46,
+   30.6
+  ],
+  [
+   29.5,
+   57,
+   47.9
+  ],
+  [
+   30.3,
+   69,
+   104.3
+  ],
+  [
+   28.6,
+   73,
+   102.5
+  ],
+  [
+   24.2,
+   71,
+   59.8
+  ],
+  [
+   18.1,
+   66,
+   29.6
+  ],
+  [
+   10.1,
+   59,
+   13.1
+  ],
+  [
+   3.5,
+   52,
+   2.6
+  ]
+ ],
+ "station": {
+  "name": "Taiyuan, 1991-2020",
+  "url": "https://en.wikipedia.org/wiki/Taiyuan"
+ },
+ "weather": "April, May, September and October are best. Winter is freezing and dry. These numbers are for Taiyuan, and Datong and Wutaishan are clearly colder.",
+ "getThere": [
+  {
+   "from": "Seoul",
+   "how": "Flights from Korea to Taiyuan change often, so check them first. The easy way is to fly to Beijing and continue by fast train."
+  },
+  {
+   "from": "Beijing",
+   "how": "Take the fast train from Beijing North (北京北) or Qinghe (清河) to Datong South (大同南), about 1 hour 40 minutes. It costs roughly ¥140 to ¥170."
+  },
+  {
+   "from": "Xi'an",
+   "how": "Fast trains go from Xi'an North (西安北) toward Pingyao Ancient City station (平遥古城) and Taiyuan South (太原南). Allow about 2.5 to 3.5 hours."
+  }
+ ],
+ "getAround": "Fast trains join Datong, Taiyuan and Pingyao, and no ride is much over 2 hours. Check the station name, because Taiyuan South (太原南) is not Taiyuan station. Use DiDi (a taxi app) or a shared day tour for the far temples. Bring your passport for every train.",
+ "stay": [
+  {
+   "area": "Datong old city",
+   "why": "You can walk to the temples and the wall in the evening. Ask before booking if the hotel takes foreigners."
+  },
+  {
+   "area": "Inside Pingyao's walls",
+   "why": "Sleep in a courtyard guesthouse. The town is quiet and beautiful early and late, after the day groups leave."
+  },
+  {
+   "area": "Liuxiang and Zhonglou Street, Taiyuan",
+   "why": "It has food, shops and easy transport. It is a good base for one or two nights between trains."
+  }
+ ],
+ "food": [
+  {
+   "name": "Knife-cut noodles",
+   "local": "刀削面",
+   "text": "The cook shaves thick noodles from a block of dough into boiling water. Try them in Datong, with meat or tomato and egg."
+  },
+  {
+   "name": "Aged vinegar",
+   "local": "老陈醋",
+   "text": "Dark, strong vinegar that people here put on almost everything. It is also the classic thing to bring home."
+  },
+  {
+   "name": "Pingyao beef",
+   "local": "平遥牛肉",
+   "text": "Salted and slowly cooked beef, served cold in thin slices. Vacuum packs are sold all over Pingyao."
+  },
+  {
+   "name": "Oat noodle rolls",
+   "local": "栲栳栳",
+   "text": "Small tubes of oat dough, steamed standing up like a honeycomb. You dip them in a sauce."
+  },
+  {
+   "name": "Datong shaomai",
+   "local": "大同烧麦",
+   "text": "Open-topped dumplings with thin skin, usually filled with lamb. People eat them for breakfast with a hot soup."
+  },
+  {
+   "name": "Mutton breakfast soup",
+   "local": "头脑",
+   "text": "A Taiyuan soup with mutton, yam and lotus root, eaten very early with rice wine. The taste is unusual."
+  }
+ ],
+ "routes": [
+  {
+   "id": "shanxi-buildings-axis",
+   "title": "Great old buildings by train, north to south",
+   "summary": "Four days from Datong to Pingyao by fast train. You see caves, a cliff temple, a garden temple and a walled city.",
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "days": [
+    {
+     "title": "Caves and old Datong",
+     "text": "Start at the Yungang caves when they open, and stay until lunch. In the afternoon go back to the old city for Huayan Temple and a walk at dusk.",
+     "stops": [
+      "datong-yungang",
+      "datong-huayan-old-town"
+     ]
+    },
+    {
+     "title": "The cliff temple and the pagoda",
+     "text": "Book the climb ahead and take a shared day tour or a car with a driver. See the Hanging Temple first, then the wooden pagoda on the way back to Datong.",
+     "stops": [
+      "datong-hanging-temple",
+      "datong-yingxian-pagoda"
+     ]
+    },
+    {
+     "title": "Taiyuan in one day",
+     "text": "Take a morning train to Taiyuan South. See the museum, then go to Jinci for the afternoon. Skip this day on a Monday, when the museum is closed.",
+     "stops": [
+      "taiyuan-shanxi-museum",
+      "taiyuan-jinci"
+     ]
+    },
+    {
+     "title": "Into the walled city",
+     "text": "Ride about half an hour to Pingyao. Leave your bag at a courtyard guesthouse, walk the lanes, visit the old bank and stay for the night lights.",
+     "stops": [
+      "pingyao-old-town",
+      "pingyao-rishengchang"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shanxi-pingyao-courtyards",
+   "title": "Pingyao and a merchant mansion",
+   "summary": "Two days about money and family: the city of the first banks and the huge home of a rich clan.",
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "days": [
+    {
+     "title": "Banks, courts and clay figures",
+     "text": "Walk the old town early, then visit the bank and the county office with one pass. In the afternoon take a taxi to Shuanglin Temple.",
+     "stops": [
+      "pingyao-rishengchang",
+      "pingyao-county-office",
+      "pingyao-shuanglin"
+     ]
+    },
+    {
+     "title": "The Wang family mansion",
+     "text": "Take a short fast train to Lingshi East and a taxi to the mansion. Give it the whole morning, then eat in the old town below.",
+     "stops": [
+      "jinzhong-wang"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shanxi-wutai-two-days",
+   "title": "Two days on the Buddhist mountain",
+   "summary": "A slow visit to Wutaishan: the busy monasteries first, then one of China's oldest wooden halls.",
+   "months": [
+    5,
+    6,
+    9
+   ],
+   "days": [
+    {
+     "title": "Monasteries of Taihuai",
+     "text": "Walk between the white pagoda and the big monasteries in the valley. Later climb the steps to Dailuoding for the view, and eat a vegetarian meal.",
+     "stops": [
+      "wutai-taihuai"
+     ]
+    },
+    {
+     "title": "The old Tang hall",
+     "text": "Arrange a car the evening before and drive out to Foguang Temple. It is quiet there. Then continue toward your train or bus to Taiyuan.",
+     "stops": [
+      "wutai-foguang"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shanxi-taiyuan-day",
+   "title": "A day out from Taiyuan",
+   "summary": "One day in the hills and gardens on the edge of the city, with a taxi to save time.",
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "days": [
+    {
+     "title": "Jinci and Tianlong Mountain",
+     "text": "Go to Jinci when it opens, then take a taxi up to the cave temples of Tianlong Mountain. Return to the city for noodles on Food Street.",
+     "stops": [
+      "taiyuan-jinci",
+      "taiyuan-tianlongshan"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Shanxi",
+   "url": "https://en.wikipedia.org/wiki/Shanxi"
+  },
+  {
+   "title": "Wikipedia: Taiyuan climate",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan"
+  },
+  {
+   "title": "凤凰网: 山西多景区调整开放时间 (October 2026)",
+   "url": "https://i.ifeng.com/c/8x3WB9CqvhC"
+  },
+  {
+   "title": "China Highlights: Wutai Mountain",
+   "url": "https://www.chinahighlights.com/datong/attraction/wutai-mountain.htm"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Trip.com: Best things to do in Shanxi",
+   "url": "https://www.trip.com/toplist/tripbest/shanxi-best-things-to-do-10071000569111"
+  },
+  {
+   "title": "Tripadvisor: Wutai Shan",
+   "url": "https://www.tripadvisor.com/--d321163.html"
+  }
+ ],
+ "c": "cn",
+ "area": "north-china",
+ "months": [
+  {
+   "adj": 0,
+   "text": "Very cold and dry, with few visitors. Snow on the grey roofs is beautiful, but some services close."
+  },
+  {
+   "adj": 0,
+   "text": "Still very cold. Spring Festival brings lanterns and parades, and also crowded trains and closed small shops."
+  },
+  {
+   "adj": 0,
+   "text": "Quiet and clear, with cold mornings. Beds are cheap, but Wutaishan can still have snow."
+  },
+  {
+   "adj": 0,
+   "text": "A very good start to the season, mild and dry. The first April weekend has holiday crowds."
+  },
+  {
+   "adj": 0,
+   "text": "One of the best months, warm and green. Avoid 1-5 May, and bring a jacket for the nights."
+  },
+  {
+   "adj": 0,
+   "text": "Warm days, and green meadows on Wutaishan. The basin cities start to feel hot at noon."
+  },
+  {
+   "adj": 0,
+   "text": "Hot in the cities and the rainiest time. Go up to Wutaishan, where it is much cooler."
+  },
+  {
+   "adj": 0,
+   "text": "Warm with summer showers. It is school holiday time, so book trains and beds early."
+  },
+  {
+   "adj": 0,
+   "text": "Clear, dry and comfortable. Pingyao usually holds its photo festival, so rooms there fill fast."
+  },
+  {
+   "adj": 0,
+   "text": "Lovely dry light and autumn colour. Stay away from 1-7 October, when every famous place is packed."
+  },
+  {
+   "adj": 0,
+   "text": "Getting cold, quiet and cheap. Some mountain guesthouses and buses start to close."
+  },
+  {
+   "adj": 0,
+   "text": "Freezing but often sunny, with almost no tourists. Good only if you like real winter."
+  }
+ ],
+ "places": [
+  {
+   "id": "pingyao-old-town",
+   "en": "Pingyao Old Town and City Wall",
+   "he": "העיר העתיקה והחומה של פינגיאו",
+   "local": "平遥古城",
+   "ll": [
+    37.2038,
+    112.179
+   ],
+   "address": "山西省晋中市平遥县平遥古城",
+   "art": "village",
+   "cats": [
+    "village",
+    "history"
+   ],
+   "rank": 1,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "A whole walled city of grey courtyard houses",
+   "desc": "Pingyao kept its Ming wall, its old streets and thousands of courtyard houses, and people still live in them. Walking the streets is free. Sleep inside the walls, walk the side lanes early and see the lanterns at night. The main streets are busy and full of shops.",
+   "do": [
+    {
+     "t": "Walk on the wall",
+     "x": "The wall is about 6.4 km around, with watchtowers and a view over the grey roofs. You need the pass."
+    },
+    {
+     "t": "Get lost in side lanes",
+     "x": "One street off South Street (南大街) it is calm, with old doors, cats and neighbours."
+    },
+    {
+     "t": "Night at the Market Tower",
+     "x": "After 21:00 the day groups are gone and the lit tower makes a lovely walk."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Pingyao beef",
+     "local": "平遥牛肉",
+     "x": "Cold sliced beef, the town's most famous food. Prices are higher on the main streets."
+    },
+    {
+     "name": "Wantuo (buckwheat cake in a bowl)",
+     "local": "碗托",
+     "x": "A smooth cold cake made in a bowl, cut up with vinegar and chili."
+    }
+   ],
+   "story": "In the 19th century this small town was a money capital of China. Its merchants opened draft banks, so silver could move across the empire on paper. Later the business collapsed, and the town was too poor to rebuild. That is partly why so much survived.",
+   "best": "Weekdays in April, May, September or October, before 9:00 or after 21:00.",
+   "tip": "Ask your guesthouse if they can meet you at the gate with a small electric cart.",
+   "skip": "Skip restaurants on South Street and eat one lane away.",
+   "getThere": "Take a fast train to Pingyao Ancient City station (平遥古城), about 30 minutes from Taiyuan South. A taxi to the gate takes 10 to 15 minutes.",
+   "hours": "The streets are always open",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free to walk, ¥125 for the 3-day pass with the wall and sights",
+   "time": "1 to 2 days",
+   "warn": "On 1-5 May and 1-7 October the town is packed, so book trains and beds weeks ahead.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: Pingyao",
+     "url": "https://en.wikipedia.org/wiki/Pingyao",
+     "lang": "en"
+    },
+    {
+     "title": "Into Travel China: Pingyao ticket guide",
+     "url": "https://intotravelchina.com/en/articles/1759040354805807371.html",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://en.wikipedia.org/wiki/Pingyao",
+    "title": "Wikipedia: Pingyao"
+   }
+  },
+  {
+   "id": "datong-yungang",
+   "en": "Yungang Grottoes",
+   "he": "מערות יונגאנג",
+   "local": "云冈石窟",
+   "ll": [
+    40.1105,
+    113.1259
+   ],
+   "address": "山西省大同市云冈区云冈镇",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "history"
+   ],
+   "rank": 2,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 120,
+   "short": "Giant Buddhas carved into a cliff 1,500 years ago",
+   "desc": "Thousands of Buddha figures, from tiny to huge, are cut into a sandstone cliff near Datong. You walk from cave to cave and look up at painted walls and ceilings. It is the best reason to come to northern Shanxi, even if you do not usually like temples.",
+   "do": [
+    {
+     "t": "Caves 5 and 6",
+     "x": "See a seated Buddha about 17 metres high, and a carved pillar that tells the life of the Buddha."
+    },
+    {
+     "t": "The open-air Buddha",
+     "x": "Cave 20 lost its front wall long ago, so the big figure now sits in the daylight."
+    },
+    {
+     "t": "Visit the museum first",
+     "x": "It explains who carved the caves, and then the faces and clothes on the statues make more sense."
+    }
+   ],
+   "eat": [],
+   "story": "In the 5th century Datong was the capital of the Northern Wei, rulers who came from the steppe. They made Buddhism their own and ordered huge caves. Some faces and robes look Central Asian or even Greek, because the style travelled east along the trade roads.",
+   "best": "Come at opening time or after 15:00 in April to June or September, when groups are fewer.",
+   "tip": "Bring your passport, and give the visit half a day. Some caves close in turns for repair.",
+   "skip": "Skip the shops at the entrance and save your energy for the caves.",
+   "getThere": "The caves are 16 km west of the centre. Take a tourist bus or bus 3 toward Yungang Grottoes (云冈石窟), about 45 minutes, or a taxi for about ¥60.",
+   "hours": "8:30-16:30 from 8 October 2026. Summer hours are usually longer, so check.",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥120, plus ¥15 for the electric cart",
+   "time": "3 to 4 hours",
+   "warn": "On 1-5 May and 1-7 October entry is limited and must be booked ahead.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: Yungang Grottoes",
+     "url": "https://en.wikipedia.org/wiki/Yungang_Grottoes",
+     "lang": "en"
+    },
+    {
+     "title": "凤凰网: 山西多景区调整开放时间",
+     "url": "https://i.ifeng.com/c/8x3WB9CqvhC",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://en.wikipedia.org/wiki/Yungang_Grottoes",
+    "title": "Wikipedia: Yungang Grottoes"
+   }
+  },
+  {
+   "id": "datong-hanging-temple",
+   "en": "Hanging Temple (Xuankong Temple)",
+   "he": "המקדש התלוי",
+   "local": "悬空寺",
+   "ll": [
+    39.6658,
+    113.705
+   ],
+   "address": "山西省大同市浑源县恒山脚下",
+   "art": "palace",
+   "cats": [
+    "temple"
+   ],
+   "rank": 3,
+   "fame": 5,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 115,
+   "short": "A wooden temple stuck high on a bare cliff",
+   "desc": "Small wooden halls hang on a steep rock wall, held up by beams set into the stone. You climb narrow stairs and walkways from hall to hall. Come if you like strange architecture. Skip the climb if heights or tight queues frighten you.",
+   "do": [
+    {
+     "t": "Look from below first",
+     "x": "The view from the ground shows how little seems to hold the temple, and it is the best photo."
+    },
+    {
+     "t": "Climb the walkways",
+     "x": "With a climbing ticket you walk through the halls, which hold statues of Buddhist, Daoist and Confucian figures."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Hunyuan bean jelly",
+     "local": "浑源凉粉",
+     "x": "A cold, spicy snack from the county around the temple, good on a warm day."
+    }
+   ],
+   "story": "The temple is about 1,500 years old and sits under an overhang, which protects it from rain and from much of the sun. Three teachings share it: Buddhism, Daoism and the ideas of Confucius. In one hall their three founders sit side by side.",
+   "best": "Come on a weekday morning in May, June or September.",
+   "tip": "Climbing tickets are limited to 2,475 a day. Online booking opens up to 7 days ahead, and the rest is sold on the spot.",
+   "skip": "Do not buy from resellers who ask double the price.",
+   "getThere": "It is in Hunyuan county, about 65 km from Datong. Take a shared day tour or a taxi, about ¥300 to ¥400 for a round trip. Buses to Hunyuan (浑源) are slow.",
+   "hours": "8:00-17:00 from 8 October 2026, ticket sales until 16:30",
+   "closed": "It can close in strong wind, rain or snow",
+   "closedDays": [],
+   "price": "About ¥115: ¥15 to enter and ¥100 to climb",
+   "time": "About 1.5 hours",
+   "warn": "Do not climb roadside walls for a photo. There are falling rocks and fast cars.",
+   "why": null,
+   "sources": [
+    {
+     "title": "光明网: 悬空寺登临限流",
+     "url": "https://m.gmw.cn/2026-03/18/content_1304381353.htm",
+     "lang": "zh"
+    },
+    {
+     "title": "光明网: 悬空寺景区调查",
+     "url": "https://m.gmw.cn/2026-05/05/content_1304444071.htm",
+     "lang": "zh"
+    },
+    {
+     "title": "Wikipedia: Hanging Temple",
+     "url": "https://en.wikipedia.org/wiki/Hanging_Temple",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://m.gmw.cn/2026-03/18/content_1304381353.htm",
+    "title": "光明网: 悬空寺登临限流"
+   }
+  },
+  {
+   "id": "wutai-taihuai",
+   "en": "Wutaishan Monasteries in Taihuai",
+   "he": "המנזרים של הר ווּטאי בטאיחוואי",
+   "local": "五台山・台怀镇",
+   "ll": [
+    39.0095,
+    113.5891
+   ],
+   "address": "山西省忻州市五台县台怀镇",
+   "art": "mountain",
+   "cats": [
+    "temple",
+    "mountain"
+   ],
+   "rank": 4,
+   "fame": 5,
+   "fit": 4,
+   "months": [
+    5,
+    6,
+    9
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 135,
+   "short": "A high valley full of working Buddhist monasteries",
+   "desc": "Taihuai is a small town in a mountain valley, surrounded by dozens of temples. Monks chant, pilgrims bow on the ground and prayer flags move in the wind. You walk between the big white stupa and the old monasteries. Come if you want to see living religion.",
+   "do": [
+    {
+     "t": "Tayuan and Xiantong temples",
+     "x": "See the white stupa, the symbol of the mountain, and next to it a hall made of bronze."
+    },
+    {
+     "t": "Climb to Dailuoding",
+     "x": "There are 1,080 stone steps, with a view over the whole valley. A cable car is the easy way."
+    },
+    {
+     "t": "Eat a monastery meal",
+     "x": "Some monasteries serve simple vegetarian food to visitors for about ¥10 to ¥30."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Vegetarian temple food",
+     "local": "素斋",
+     "x": "Simple, filling and part of the visit. Eat what you take."
+    },
+    {
+     "name": "Mountain mushrooms",
+     "local": "台蘑",
+     "x": "The local mushroom, sold dried in the market and cooked in restaurants."
+    }
+   ],
+   "story": "Buddhists believe that Manjushri, the figure of wisdom, lives on this mountain. For centuries Chinese, Tibetan and Mongolian pilgrims have walked here, so two styles of monastery stand side by side. Qing emperors came too, and gave one temple a yellow imperial roof.",
+   "best": "Late May, early June or September, on a weekday morning.",
+   "tip": "Cover shoulders and knees, walk clockwise around stupas and ask before photographing monks. Take some cash.",
+   "skip": "Skip it on big holidays and the main lunar pilgrimage dates, unless you want the crowds.",
+   "getThere": "From Taiyuan take a direct coach, about 3.5 hours. Or go to Wutaishan station (五台山站), then 1 hour 15 minutes by bus or taxi to Taihuai.",
+   "hours": "The valley is open all day, temples usually by daylight",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥135 from April to October, less in winter, plus small temple tickets of about ¥10",
+   "time": "1 to 2 days",
+   "warn": "The valley is at about 1,700 metres. It is cold at night, and snow is possible even in May.",
+   "why": "May to September is best; in the other months it is freezing and many services close.",
+   "sources": [
+    {
+     "title": "China Highlights: Wutai Mountain",
+     "url": "https://www.chinahighlights.com/datong/attraction/wutai-mountain.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Wikipedia: Mount Wutai",
+     "url": "https://en.wikipedia.org/wiki/Mount_Wutai",
+     "lang": "en"
+    },
+    {
+     "title": "五台山门票价格 - 游乐途",
+     "url": "https://youletour.com/xinzhou/wu-tai-shan/goupiao",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.chinahighlights.com/datong/attraction/wutai-mountain.htm",
+    "title": "China Highlights: Wutai Mountain"
+   }
+  },
+  {
+   "id": "pingyao-rishengchang",
+   "en": "Rishengchang, China's First Draft Bank",
+   "he": "ריששנגצ׳אנג, הבנק הראשון להעברות בסין",
+   "local": "日昇昌票号",
+   "ll": [
+    37.2028,
+    112.1765
+   ],
+   "address": "山西省晋中市平遥县西大街",
+   "art": "museum",
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "rank": 5,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 125,
+   "short": "The courtyard where China's remittance banks began",
+   "desc": "This is a narrow set of courtyards on West Street with counting rooms, old account books and bedrooms for the clerks. You see how money was sent far away without carrying silver. It is short and clear, and more interesting than it sounds.",
+   "do": [
+    {
+     "t": "Learn the secret codes",
+     "x": "Look for the displays on how a paper draft was protected from fakes with marks and code words."
+    },
+    {
+     "t": "Add Xietongqing's vault",
+     "x": "Another bank nearby, 协同庆, lets you walk down into an underground silver vault."
+    }
+   ],
+   "eat": [],
+   "story": "Rishengchang started as a dye shop. Around 1823 its owners saw that merchants feared robbers on the road, and offered paper drafts instead. A customer paid in one city and collected in another. The idea spread fast, and other banks in Pingyao and nearby towns copied it.",
+   "best": "Right at opening, before the tour groups fill the small rooms.",
+   "tip": "Signs are mostly Chinese and short English, so use a translation app.",
+   "skip": null,
+   "getThere": "It is on West Street (西大街) inside the walls, a few minutes on foot from the Market Tower.",
+   "hours": "Usually until 17:30, or 18:30 in summer",
+   "closed": null,
+   "closedDays": [],
+   "price": "Included in the ¥125 town pass, valid 72 hours",
+   "time": "45 minutes to 1 hour",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: Rishengchang",
+     "url": "https://en.wikipedia.org/wiki/Rishengchang",
+     "lang": "en"
+    },
+    {
+     "title": "Into Travel China: Pingyao ticket guide",
+     "url": "https://intotravelchina.com/en/articles/1759040354805807371.html",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://en.wikipedia.org/wiki/Rishengchang",
+    "title": "Wikipedia: Rishengchang"
+   }
+  },
+  {
+   "id": "datong-yingxian-pagoda",
+   "en": "Yingxian Wooden Pagoda",
+   "he": "פגודת העץ של יינגשיאן",
+   "local": "应县木塔",
+   "ll": [
+    39.5653,
+    113.1819
+   ],
+   "address": "山西省朔州市应县金城镇",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "history"
+   ],
+   "rank": 6,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 50,
+   "short": "A huge pagoda of wood, standing since 1056",
+   "desc": "This 67 metre tower is built of wood, with layers of brackets instead of simple beams and nails. You see it from outside and look into the ground floor, where a large Buddha sits. It suits people who love old buildings, and it is calm.",
+   "do": [
+    {
+     "t": "Study the wooden brackets",
+     "x": "Walk around the tower slowly and see how small wooden blocks stack up to carry each roof."
+    },
+    {
+     "t": "Try the digital tour",
+     "x": "A new space beside the tower shows the inside on screens, without any headset."
+    }
+   ],
+   "eat": [],
+   "story": "The pagoda was built in 1056, under the Liao dynasty. It has lived through earthquakes and wars, but today it leans, and experts are still arguing about how to repair it. That is why visitors have not been allowed upstairs for more than ten years.",
+   "best": "Come in the late afternoon in spring or autumn, when the light warms the wood.",
+   "tip": "Join it with the Hanging Temple in one long day.",
+   "skip": "If you only want to climb a tower, this trip is not for you.",
+   "getThere": "It is in Ying county (应县), south of Datong. A car with a driver or a day tour is easiest, and the buses are slow.",
+   "hours": "8:00-17:30 from 9 October 2026, last entry 17:15",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥50 to ¥60",
+   "time": "About 1 hour",
+   "warn": "You cannot go up the pagoda.",
+   "why": null,
+   "sources": [
+    {
+     "title": "新华网: 云端登古塔",
+     "url": "https://www.news.cn/20260611/1e116cf9907e434f977fbe0a53fb8d36/c.html",
+     "lang": "zh"
+    },
+    {
+     "title": "Wikipedia: Pagoda of Fogong Temple",
+     "url": "https://en.wikipedia.org/wiki/Pagoda_of_Fogong_Temple",
+     "lang": "en"
+    },
+    {
+     "title": "凤凰网: 山西多景区调整开放时间",
+     "url": "https://i.ifeng.com/c/8x3WB9CqvhC",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.news.cn/20260611/1e116cf9907e434f977fbe0a53fb8d36/c.html",
+    "title": "新华网: 云端登古塔"
+   }
+  },
+  {
+   "id": "datong-huayan-old-town",
+   "en": "Huayan Temple and Datong Old City",
+   "he": "מקדש הואה-ין והעיר העתיקה של דאטונג",
+   "local": "华严寺・大同古城",
+   "ll": [
+    40.0918,
+    113.2895
+   ],
+   "address": "山西省大同市平城区下寺坡街",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "city"
+   ],
+   "rank": 7,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": null,
+   "short": "A thousand-year-old temple inside a rebuilt walled city",
+   "desc": "Datong's old city was largely rebuilt, but the temples inside are the real thing. Huayan has a vast main hall and very graceful statues from the Liao dynasty. Walk from there to the Nine Dragon Screen and Shanhua Temple, then finish on the wall at dusk.",
+   "do": [
+    {
+     "t": "Find the smiling Bodhisattva",
+     "x": "In the old library hall, one statue presses her palms together and smiles with her teeth showing."
+    },
+    {
+     "t": "See Shanhua Temple",
+     "x": "A calm group of old wooden halls, often almost empty. It costs about ¥50."
+    },
+    {
+     "t": "Walk the city wall",
+     "x": "The loop is about 7.2 km long. Rent a bike for about ¥40 if you want the whole way."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Knife-cut noodles",
+     "local": "刀削面",
+     "x": "Datong is proud of them. A bowl is cheap and filling."
+    },
+    {
+     "name": "Datong shaomai",
+     "local": "大同烧麦",
+     "x": "Thin open dumplings, usually with lamb."
+    }
+   ],
+   "story": "The Liao rulers came from the north east and worshipped the rising sun. That is why Huayan's main halls face east, and not south as most Chinese temples do. The city was their western capital, and later a Ming army town that guarded the Great Wall frontier.",
+   "best": "Come after lunch and stay until the lights come on, in spring or autumn.",
+   "tip": "Mornings are cold even in May, so wear layers.",
+   "skip": "Skip the new shop streets if you are short of time.",
+   "getThere": "From Datong South station (大同南站) take a taxi or a bus to the old city (大同古城). Inside, you walk.",
+   "hours": "Huayan Temple 8:30-17:30 from 8 October 2026",
+   "closed": null,
+   "closedDays": [],
+   "price": "Huayan Temple about ¥50 to ¥65, the streets are free",
+   "time": "Half a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: Huayan Temple (Datong)",
+     "url": "https://en.wikipedia.org/wiki/Huayan_Temple_(Datong)",
+     "lang": "en"
+    },
+    {
+     "title": "凤凰网: 山西多景区调整开放时间",
+     "url": "https://i.ifeng.com/c/8x3WB9CqvhC",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://en.wikipedia.org/wiki/Huayan_Temple_(Datong)",
+    "title": "Wikipedia: Huayan Temple (Datong)"
+   }
+  },
+  {
+   "id": "jinzhong-qiao",
+   "en": "Qiao Family Compound",
+   "he": "אחוזת משפחת צ׳יאו",
+   "local": "乔家大院",
+   "ll": [
+    37.4061,
+    112.4296
+   ],
+   "address": "山西省晋中市祁县东观镇乔家堡村",
+   "art": "village",
+   "cats": [
+    "history",
+    "museum"
+   ],
+   "rank": 8,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 115,
+   "short": "The famous mansion from film and television",
+   "desc": "This merchant house has six large courtyards with red lanterns, furnished rooms and family objects. Many Chinese visitors know it from a television series. It is pretty and easy to reach, but crowded and commercial. If you have only one day, choose the Wang compound.",
+   "do": [
+    {
+     "t": "Look into the rooms",
+     "x": "Furniture, clothes and business papers show how a banking family lived."
+    },
+    {
+     "t": "See the big mirror ball",
+     "x": "An old glass ball in one room shows the whole space, and it is one of the treasures here."
+    }
+   ],
+   "eat": [],
+   "story": "The Qiao family started with a trader who moved goods on the northern routes. His descendants owned shops and draft banks across China. The director Zhang Yimou used this house for his 1991 film Raise the Red Lantern, about a young wife locked in a rich home.",
+   "best": "At opening on a weekday, outside Chinese holidays.",
+   "tip": "Audio guides are mostly in Chinese, so read about the family before you go.",
+   "skip": "Skip the souvenir street outside.",
+   "getThere": "Take a fast train to Qixian East station (祁县东站), about 25 minutes from Taiyuan South, then a taxi for about 20 minutes.",
+   "hours": "8:30-17:30 from 8 October 2026, last entry 17:00. Summer hours can be longer.",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥115",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: Qiao Family Compound",
+     "url": "https://en.wikipedia.org/wiki/Qiao_Family_Compound",
+     "lang": "en"
+    },
+    {
+     "title": "凤凰网: 山西多景区调整开放时间",
+     "url": "https://i.ifeng.com/c/8x3WB9CqvhC",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://en.wikipedia.org/wiki/Qiao_Family_Compound",
+    "title": "Wikipedia: Qiao Family Compound"
+   }
+  },
+  {
+   "id": "taiyuan-jinci",
+   "en": "Jinci Temple",
+   "he": "מקדש ג׳ינסי",
+   "local": "晋祠",
+   "ll": [
+    37.708,
+    112.4353
+   ],
+   "address": "山西省太原市晋源区晋祠镇",
+   "art": "garden",
+   "cats": [
+    "temple",
+    "garden"
+   ],
+   "rank": 9,
+   "fame": 4,
+   "fit": 5,
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 80,
+   "short": "Old halls, springs and ancient trees in a garden",
+   "desc": "Jinci is a garden full of temples and water at the edge of Taiyuan. The main hall from the Song dynasty holds life-size clay women, each with her own face. Around it you find a cross-shaped bridge and very old cypress trees. It is the best thing in the city.",
+   "do": [
+    {
+     "t": "Meet the court ladies",
+     "x": "In the Hall of the Holy Mother, compare the faces: some are tired, some are proud, one seems sad."
+    },
+    {
+     "t": "Cross the Flying Bridge",
+     "x": "The stone bridge over a fish pond has four arms, a very rare design in China."
+    },
+    {
+     "t": "Find the Never-Aging Spring",
+     "x": "The spring feeds the channels, and you can follow the clear water through the gardens."
+    }
+   ],
+   "eat": [],
+   "story": "The first shrine here honoured Tang Shuyu, the founder of the old state of Jin, whose name Shanxi still uses as its short form. Later, in the Song period, a great hall was built for his mother. So a memorial for a prince became a garden of many shrines.",
+   "best": "A weekday morning in spring or autumn.",
+   "tip": "The museum entrance is separate from the free park around it, so follow signs for the museum (晋祠博物馆).",
+   "skip": null,
+   "getThere": "It is 25 km south west of the centre. A taxi takes about 40 to 50 minutes. A bus is cheaper and slower.",
+   "hours": "8:30-17:30 from 8 to 31 October 2026, last entry 17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥80",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: Jinci",
+     "url": "https://en.wikipedia.org/wiki/Jinci",
+     "lang": "en"
+    },
+    {
+     "title": "凤凰网: 太原及周边景区公告",
+     "url": "https://i.ifeng.com/c/8x3WB9CqvhC",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://en.wikipedia.org/wiki/Jinci",
+    "title": "Wikipedia: Jinci"
+   }
+  },
+  {
+   "id": "pingyao-shuanglin",
+   "en": "Shuanglin Temple",
+   "he": "מקדש שואנגלין",
+   "local": "双林寺",
+   "ll": [
+    37.1709,
+    112.1251
+   ],
+   "address": "山西省晋中市平遥县中都乡桥头村",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "museum"
+   ],
+   "rank": 10,
+   "fame": 3,
+   "fit": 5,
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 33,
+   "short": "Two thousand painted clay figures full of life",
+   "desc": "This quiet temple outside Pingyao is filled with painted clay statues, from fierce guards to gentle figures with real faces. You go hall by hall and look close. It is often the best art of the whole trip, and there are far fewer people than in town.",
+   "do": [
+    {
+     "t": "The Thousand Buddha Hall",
+     "x": "Look for the guardian Weituo, who twists his body as if he is about to move."
+    },
+    {
+     "t": "The Bodhisattva Hall",
+     "x": "A figure with many arms sits among hundreds of small statues set on the walls."
+    }
+   ],
+   "eat": [],
+   "story": "The temple is very old, and most of the figures you see were made between the Song and Ming periods. Craftsmen built them from clay over wood, then painted them. Some have glass eyes that seem to follow you. The wire screens are there to protect them.",
+   "best": "A sunny morning, when more light enters the dark halls.",
+   "tip": "It has its own ticket and is not part of the town pass. Do not use flash.",
+   "skip": null,
+   "getThere": "It is 6 km from the old town. Take a DiDi or taxi for about ¥30 to ¥60 each way, or rent a bike.",
+   "hours": "About 8:00-18:00 in summer, shorter in winter",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥33",
+   "time": "1 to 1.5 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: Shuanglin Temple",
+     "url": "https://en.wikipedia.org/wiki/Shuanglin_Temple",
+     "lang": "en"
+    },
+    {
+     "title": "去哪儿: 平遥古城门票",
+     "url": "https://touch.piao.qunar.com/touch/detail_3289429100.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://en.wikipedia.org/wiki/Shuanglin_Temple",
+    "title": "Wikipedia: Shuanglin Temple"
+   }
+  },
+  {
+   "id": "jinzhong-wang",
+   "en": "Wang Family Compound",
+   "he": "אחוזת משפחת וואנג",
+   "local": "王家大院",
+   "ll": [
+    36.8961,
+    111.8678
+   ],
+   "address": "山西省晋中市灵石县静升镇",
+   "art": "village",
+   "cats": [
+    "history",
+    "village"
+   ],
+   "rank": 11,
+   "fame": 3,
+   "fit": 5,
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 55,
+   "short": "A fortress home of courtyards on a hillside",
+   "desc": "One rich family built this walled group of more than a hundred courtyards. You walk up and down stairs, through gates and gardens, and find carvings on almost every corner. It is the best of the merchant mansions, and calmer than the famous Qiao compound.",
+   "do": [
+    {
+     "t": "Hunt for carvings",
+     "x": "Stone, brick and wood carvings hide wishes for luck, study and many children."
+    },
+    {
+     "t": "Walk the walls",
+     "x": "From the top of the walls you see how the courtyards climb the hill in rows."
+    },
+    {
+     "t": "Wander Jingsheng town",
+     "x": "The old town below the gate is free and has simple places to eat."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Taigu cake",
+     "local": "太谷饼",
+     "x": "A dry, sweet round biscuit from this part of Shanxi, easy to carry."
+    }
+   ],
+   "story": "The Wang family began as farmers and small traders, and one ancestor is said to have sold tofu. Over several hundred years they grew rich and sent sons into government. Their house became a small fortress village. The family's fortune faded in the late Qing period.",
+   "best": "A weekday morning in April, May, September or October.",
+   "tip": "Wear flat shoes, because there are many steps and high door sills.",
+   "skip": null,
+   "getThere": "Take a fast train to Lingshi East station (灵石东站), about 15 minutes from Pingyao. Then a bus or taxi takes about 15 minutes.",
+   "hours": "About 8:00-18:30 April to November, 8:00-17:10 in winter",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥55, check at the gate",
+   "time": "4 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: Wang Family Compound",
+     "url": "https://en.wikipedia.org/wiki/Wang_Family_Compound",
+     "lang": "en"
+    },
+    {
+     "title": "大河票务: 王家大院",
+     "url": "https://www.dahepiao.com/lvyounews1/20251223540322.html",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Wang_Family_Compound",
+    "title": "Wikipedia: Wang Family Compound"
+   }
+  },
+  {
+   "id": "pingyao-county-office",
+   "en": "Pingyao County Government Office",
+   "he": "לשכת המחוז העתיקה של פינגיאו",
+   "local": "平遥县衙",
+   "ll": [
+    37.2013,
+    112.1764
+   ],
+   "address": "山西省晋中市平遥县衙门街",
+   "art": "palace",
+   "cats": [
+    "history",
+    "museum"
+   ],
+   "rank": 12,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 125,
+   "short": "An old courthouse with halls, offices and a jail",
+   "desc": "The county head worked, judged and lived in this long row of courtyards. You walk through the court hall, the offices, the family rooms and the prison. It is good for understanding how the old state worked, and it fits well on a rainy or slow afternoon.",
+   "do": [
+    {
+     "t": "See a court show",
+     "x": "At some hours actors play an old trial in the main hall. It is in Chinese, so ask for the times."
+    },
+    {
+     "t": "Visit the old prison",
+     "x": "Small cells and punishment tools show the hard side of justice. Skip it if that upsets you."
+    }
+   ],
+   "eat": [],
+   "story": "In imperial China one official ran a whole county: taxes, roads, schools and crimes. He could not serve in his home province, so that family and friends could not press him. The buildings show this order, with public halls in front and private rooms behind.",
+   "best": "In the afternoon, after the wall and the bank.",
+   "tip": "Buy the pass only if you want several indoor sights.",
+   "skip": null,
+   "getThere": "It is on Yamen Street (衙门街) inside the walls, a short walk from South Street.",
+   "hours": "Usually until 17:30, or 18:30 in summer",
+   "closed": null,
+   "closedDays": [],
+   "price": "Included in the ¥125 town pass",
+   "time": "About 1.5 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Into Travel China: Pingyao ticket guide",
+     "url": "https://intotravelchina.com/en/articles/1759040354805807371.html",
+     "lang": "en"
+    },
+    {
+     "title": "TravelChinaGuide: Ancient City of Pingyao",
+     "url": "https://www.travelchinaguide.com/attraction/shanxi/pingyao/index.htm",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://intotravelchina.com/en/articles/1759040354805807371.html",
+    "title": "Into Travel China: Pingyao ticket guide"
+   }
+  },
+  {
+   "id": "taiyuan-shanxi-museum",
+   "en": "Shanxi Museum",
+   "he": "מוזיאון שאנשי",
+   "local": "山西博物院",
+   "ll": [
+    37.8649,
+    112.525
+   ],
+   "address": "山西省太原市万柏林区滨河西路北段13号",
+   "art": "museum",
+   "cats": [
+    "museum"
+   ],
+   "rank": 13,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "Bronzes, Buddhas and merchant history, free of charge",
+   "desc": "A large modern museum by the Fen River that tells the story of Shanxi. You see very old bronze vessels, stone Buddhas, building models and papers from the merchants. It helps you understand everything else in the province, and it is a good plan for heat, cold or rain.",
+   "do": [
+    {
+     "t": "Find the bird vessel",
+     "x": "The bronze bird-shaped wine vessel from the Jin state is the museum's star."
+    },
+    {
+     "t": "Buddhas and buildings",
+     "x": "These halls prepare your eyes for Yungang and the old temples."
+    }
+   ],
+   "eat": [],
+   "story": "Around three thousand years ago the lords of Jin buried their dead with bronzes in a cemetery in the south of the province. Some pieces were stolen and sold, and later bought back. The bird vessel was found there, and it has become a symbol of the museum.",
+   "best": "Any time of year, from Tuesday to Sunday, early in the day.",
+   "tip": "Book about 3 days ahead on the museum's WeChat account. Bring your passport and ask at the desk if booking fails.",
+   "skip": null,
+   "getThere": "It is on the west bank of the Fen River. Take a taxi to Shanxi Museum (山西博物院), about 20 minutes from Taiyuan station.",
+   "hours": "Usually 9:00-17:00, longer in summer and on some holidays",
+   "closed": "Usually Mondays",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "Free",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "光明网: 山西博物院五一安排",
+     "url": "https://m.gmw.cn/2026-05/01/content_1304440230.htm",
+     "lang": "zh"
+    },
+    {
+     "title": "光明网: 山西博物院延时开放",
+     "url": "https://m.gmw.cn/2026-08/07/content_1304544668.htm",
+     "lang": "zh"
+    },
+    {
+     "title": "Wikipedia: Shanxi Museum",
+     "url": "https://en.wikipedia.org/wiki/Shanxi_Museum",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://m.gmw.cn/2026-05/01/content_1304440230.htm",
+    "title": "光明网: 山西博物院五一安排"
+   }
+  },
+  {
+   "id": "wutai-foguang",
+   "en": "Foguang Temple",
+   "he": "מקדש פוגואנג",
+   "local": "佛光寺",
+   "ll": [
+    38.869,
+    113.3873
+   ],
+   "address": "山西省忻州市五台县豆村镇佛光村",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "history"
+   ],
+   "rank": 14,
+   "fame": 2,
+   "fit": 4,
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": null,
+   "short": "A wooden hall from 857, quiet and far out",
+   "desc": "Outside the busy valley, this small temple keeps a wooden hall from the Tang dynasty, with statues from the same time. There are few visitors and nothing to buy. It is for you if old buildings move you. It is not worth it if you want a big show.",
+   "do": [
+    {
+     "t": "The East Great Hall",
+     "x": "Climb the steps and look at the deep roof, the huge wooden brackets and the Tang statues inside."
+    },
+    {
+     "t": "Walk the courtyard",
+     "x": "Old pine trees, a stone pillar and an older side hall make a slow and peaceful visit."
+    }
+   ],
+   "eat": [],
+   "story": "In the early 20th century some foreign experts said China had no wooden buildings left from the Tang dynasty. In 1937 the architects Liang Sicheng and Lin Huiyin travelled here by mule, following an old cave painting. They found a date written under a beam: the year 857.",
+   "best": "A dry morning from May to October.",
+   "tip": "Arrange the car the day before and ask if the main hall is open.",
+   "skip": null,
+   "getThere": "It is in Doucun (豆村), about 30 km from Taihuai. You need a taxi or a driver, about ¥300 to ¥500 for a day with other temples.",
+   "hours": "Usually daytime, about 8:00-17:00, check locally",
+   "closed": null,
+   "closedDays": [],
+   "price": "A small fee, about ¥10 to ¥30",
+   "time": "About 1 hour, plus the drive",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: Foguang Temple",
+     "url": "https://en.wikipedia.org/wiki/Foguang_Temple",
+     "lang": "en"
+    },
+    {
+     "title": "Wikipedia: Mount Wutai",
+     "url": "https://en.wikipedia.org/wiki/Mount_Wutai",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://en.wikipedia.org/wiki/Foguang_Temple",
+    "title": "Wikipedia: Foguang Temple"
+   }
+  },
+  {
+   "id": "taiyuan-tianlongshan",
+   "en": "Tianlong Mountain Grottoes",
+   "he": "מערות הר טיאנלונג",
+   "local": "天龙山石窟",
+   "ll": [
+    37.7354,
+    112.3778
+   ],
+   "address": "山西省太原市晋源区天龙山",
+   "art": "mountain",
+   "cats": [
+    "temple",
+    "mountain"
+   ],
+   "rank": 15,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 50,
+   "short": "Small cave temples on a wooded mountain",
+   "desc": "High above Taiyuan, small caves cut into the rock hold what is left of fine Buddhist carving. Many heads were stolen long ago, and you can still see the empty places. Forest paths make it a pleasant half day. Go after Jinci, not instead of it.",
+   "do": [
+    {
+     "t": "Visit the caves",
+     "x": "Climb the path past the caves and notice the soft, natural folds of the stone robes."
+    },
+    {
+     "t": "Walk in the forest",
+     "x": "Ridge paths above the site give quiet walking and views toward the city."
+    }
+   ],
+   "eat": [],
+   "story": "The caves were carved from the Northern Qi to the Tang period. In the 1920s dealers cut off many heads and sold them to collectors abroad. In recent years researchers have rebuilt the caves digitally, and one Buddha head returned to China in 2020.",
+   "best": "A clear day in May, September or October.",
+   "tip": "Ask your taxi to wait, because it is hard to find a ride down.",
+   "skip": null,
+   "getThere": "It is about 40 km from the centre. Take a taxi to Tianlong Mountain (天龙山). A day with Jinci costs about ¥150 to ¥300.",
+   "hours": "8:30-17:30 from 8 to 31 October 2026, last entry 16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ¥50",
+   "time": "Half a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Wikipedia: Tianlongshan Grottoes",
+     "url": "https://en.wikipedia.org/wiki/Tianlongshan_Grottoes",
+     "lang": "en"
+    },
+    {
+     "title": "凤凰网: 山西多景区调整开放时间",
+     "url": "https://i.ifeng.com/c/8x3WB9CqvhC",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://en.wikipedia.org/wiki/Tianlongshan_Grottoes",
+    "title": "Wikipedia: Tianlongshan Grottoes"
+   }
+  }
+ ]
+}
