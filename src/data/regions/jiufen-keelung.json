@@ -1,172 +1,306 @@
 {
  "id": "jiufen-keelung",
- "vibe": "כפרי זהב ופחם בהרים, נמל שאוכלים בו עד הבוקר, סלעים מוזרים מול הים ומנהרות רכבת ישנות.",
- "intro": [
-  "זו הפינה הצפון-מזרחית של טאיוואן, וכולה ביציאות יום מטאיפיי. בהרים יושבים ג'יופן וג'ינגואשה, שחיו מזהב, ולידן עמק פינגשי עם רכבת קטנה שנבנתה בשביל פחם. על החוף יש את קילונג, עיר נמל רטובה וטעימה, את הסלעים של יה-ליו, את הפסלים שמעל ג'ינשאן ואת פולונג עם קופסאות האוכל שלה.",
-  "לא הייתי מנסה לדחוס. כל אשכול הוא יום שלם משלו: מכרות, רכבת, קילונג, החוף הצפוני, פולונג. בחרי לפי מזג האוויר. בקילונג יורד הרבה גשם, דווקא בסתיו ובחורף, אז תשאירי לעצמך חלופה מקורה.",
-  "בסופי שבוע המקומות המפורסמים נסתמים. ימי שלישי עד חמישי נוחים יותר, כי בשני חלק מהמוזיאונים והדוכנים סגורים."
+ "c": "tw",
+ "area": "north-taiwan",
+ "en": "Jiufen, Keelung and Pingxi",
+ "local": "九份・基隆・平溪",
+ "he": "ג'יופן, קילונג ופינגשי",
+ "pin": [
+  25.14,
+  121.85
  ],
- "forYou": {
-  "score": 5,
-  "why": "שווקים, כפרים והיסטוריה בהליכות קצרות ובתחבורה ציבורית. פחות נוח בגשם חזק ובקיץ, ובסופי שבוע ג'יופן ושיפן צפופים."
- },
- "climate": {
-  "station": "Keelung",
-  "url": "https://en.wikipedia.org/wiki/Keelung",
-  "months": [
-   [
-    18.4,
-    78.5,
-    327.8
-   ],
-   [
-    19.1,
-    79.5,
-    349.8
-   ],
-   [
-    21,
-    79,
-    274.4
-   ],
-   [
-    24.7,
-    77.4,
-    211
-   ],
-   [
-    28,
-    77.4,
-    284.1
-   ],
-   [
-    31.2,
-    76.9,
-    290.4
-   ],
-   [
-    33.3,
-    71.9,
-    119.5
-   ],
-   [
-    32.5,
-    73.6,
-    211.4
-   ],
-   [
-    29.8,
-    75.3,
-    390.1
-   ],
-   [
-    26.1,
-    75.6,
-    377.6
-   ],
-   [
-    23.6,
-    77.1,
-    396.9
-   ],
-   [
-    20.1,
-    76.6,
-    356.6
-   ]
+ "tagline": "Gold and coal villages, a food port and odd sea rocks near Taipei",
+ "intro": "Taiwan's northeast corner, all doable as day trips from Taipei: former gold and coal villages, a little railway, rainy, delicious Keelung and wind-carved coast. Don't cram. Each cluster is a full day. Tuesday to Thursday is easiest.",
+ "weather": "April is the comfortable compromise. September to February is very rainy, especially Keelung. July and August are drier but humid. Carry an umbrella year round.",
+ "climate": [
+  [
+   18.4,
+   78.5,
+   327.8
   ],
-  "note": "אפריל הוא הפשרה הנוחה: נעים ופחות גשום. מספטמבר עד פברואר גשום מאוד, ביולי-אוגוסט יחסית יבש אבל חם ולח. מטרייה טובה בכל חודש."
+  [
+   19.1,
+   79.5,
+   349.8
+  ],
+  [
+   21,
+   79,
+   274.4
+  ],
+  [
+   24.7,
+   77.4,
+   211
+  ],
+  [
+   28,
+   77.4,
+   284.1
+  ],
+  [
+   31.2,
+   76.9,
+   290.4
+  ],
+  [
+   33.3,
+   71.9,
+   119.5
+  ],
+  [
+   32.5,
+   73.6,
+   211.4
+  ],
+  [
+   29.8,
+   75.3,
+   390.1
+  ],
+  [
+   26.1,
+   75.6,
+   377.6
+  ],
+  [
+   23.6,
+   77.1,
+   396.9
+  ],
+  [
+   20.1,
+   76.6,
+   356.6
+  ]
+ ],
+ "station": {
+  "name": "Keelung",
+  "url": "https://en.wikipedia.org/wiki/Keelung"
  },
- "gettingThere": [
+ "getThere": [
   {
-   "from": "סיאול",
-   "how": "טיסה מאינצ'ון לנמל התעופה טאויואן, או מגימפו לסונגשאן שבתוך טאיפיי. משם ממשיכים במטרו או ברכבת."
+   "from": "Seoul",
+   "how": "Fly Incheon to Taoyuan airport, or Gimpo to Songshan inside Taipei. Carry on by metro or train."
   },
   {
-   "from": "טאיפיי",
-   "how": "לקילונג, לרוויפאנג ולפולונג ברכבת, לג'יופן באוטובוס 965, ליה-ליו ולג'ינשאן באוטובוס 1815, לשידינג באוטובוס 666."
+   "from": "Taipei",
+   "how": "Train to Keelung, Ruifang and Fulong. Bus 965 to Jiufen, 1815 to Yehliu and Jinshan, 666 to Shiding."
   }
  ],
- "gettingAround": "רוויפאנג (瑞芳) היא צומת לקו פינגשי ולאוטובוסים לג'יופן ולשוויננדונג. מקילונג יוצאים אוטובוסים עירוניים לג'נגבין, להפינג ולמוזיאון הים. בחוף הצפוני נוסעים בקו 862 בין קילונג, ג'ינשאן וטמסוי.",
+ "getAround": "Ruifang (瑞芳) is the hub for the Pingxi line and buses to Jiufen and Shuinandong. City buses from Keelung reach Zhengbin, Heping Island and the marine museum. Bus 862 links Keelung, Jinshan and Tamsui on the north coast.",
  "stay": [
   {
-   "area": "סביב תחנת טאיפיי המרכזית",
-   "why": "הבסיס הנוח ביותר: רכבות לקילונג, לרוויפאנג ולפולונג ואוטובוס 1815. חוזרים בערב לאזור מואר ופעיל."
+   "area": "Around Taipei Main Station",
+   "why": "The easiest base: trains to Keelung, Ruifang and Fulong, bus 1815, and a lit, busy area at night."
   },
   {
-   "area": "קילונג, ליד התחנה",
-   "why": "ללילה אחד אם את רוצה את שוק הלילה ואת מכירת הדגים בלי לדאוג לרכבת אחרונה. בחרי מקום עם קבלה פתוחה בלילה."
+   "area": "Near Keelung station",
+   "why": "One night for the night market and fish auction without chasing a last train. Choose night-time reception."
   },
   {
-   "area": "ג'יופן",
-   "why": "לילה בכפר נותן את הסמטאות אחרי שהקבוצות יורדות. יש מדרגות, אז בלי מזוודה גדולה."
+   "area": "Jiufen",
+   "why": "You get the lanes after the groups leave. There are steps, so bring no big suitcase."
   }
  ],
  "food": [
   {
-   "he": "כדורי טארו",
+   "name": "Taro balls",
    "local": "芋圓",
-   "text": "קינוח לעיס של ג'יופן. אפשר לקבל אותו חם, וזה נעים ביום קריר."
+   "text": "Jiufen's chewy dessert. Have it hot on a cool day."
   },
   {
-   "he": "טמפורה של קילונג",
+   "name": "Keelung tempura",
    "local": "天婦羅",
-   "text": "משחת דג מטוגנת במקום, בשוק מיאוקואו ובשוק רן-אאי."
+   "text": "Fish paste fried on the spot, at Miaokou and Ren'ai markets."
   },
   {
-   "he": "מרק בצק אורז",
+   "name": "Rice sheet soup",
    "local": "鼎邊趖",
-   "text": "רצועות שנאפות על דופן הווק ונכנסות למרק. מנה של קילונג."
+   "text": "A Keelung dish: rice batter cooked on the wok wall, then dropped into soup."
   },
   {
-   "he": "קרח מוקצף",
+   "name": "Bubble ice",
    "local": "泡泡冰",
-   "text": "קרח קרמי מוקצף ביד, בטעם בוטנים או טארו, בקצה שוק מיאוקואו."
+   "text": "Creamy hand-whipped ice in peanut or taro, at the edge of Miaokou market."
   },
   {
-   "he": "ברווז ג'ינשאן",
+   "name": "Jinshan duck",
    "local": "金包里鴨肉",
-   "text": "ברווז חתוך מול המקדש, בשירות עצמי. לוקחים, משלמים ומחפשים כיסא."
+   "text": "Chopped duck in front of the temple. Take it, pay and find a chair."
   },
   {
-   "he": "קופסת אוכל של פולונג",
+   "name": "Fulong lunch box",
    "local": "福隆便當",
-   "text": "אורז עם כמה תוספות, נמכרת בחנויות מול תחנת פולונג. אוכלים חם."
+   "text": "Rice with several toppings from shops opposite Fulong station. Eat it hot."
   },
   {
-   "he": "טופו של שידינג",
+   "name": "Shiding tofu",
    "local": "石碇豆腐",
-   "text": "המאכל של כפר הנחל. מזמינים פשוט ומוסיפים אטריות חוט מקומיות."
+   "text": "The stream village's dish. Order it plain, with local thread noodles."
   }
  ],
- "meet": [],
  "places": [
   {
+   "id": "wanli-yehliu",
+   "en": "Yehliu Geopark",
+   "local": "野柳地質公園",
+   "he": "הפארק הגאולוגי יה-ליו",
+   "ll": [
+    25.20567,
+    121.69041
+   ],
+   "cat": "photo",
+   "art": "garden",
+   "address": "新北市萬里區野柳里港東路",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 120,
+   "fame": 5,
+   "fit": 4,
+   "rank": 1,
+   "short": "Mushroom rocks on a flat sea headland",
+   "desc": "A tongue of rock in the sea with mushroom-shaped pillars and the famous Queen's Head. The walk is flat, and the crowds are large. If you hate crowds and already plan Heping Island in Keelung, you can skip it, though the Queen is only here.",
+   "do": [
+    {
+     "t": "The first zone",
+     "x": "Dense mushroom rocks and candle-shaped stones by the entrance."
+    },
+    {
+     "t": "Queen's Head",
+     "x": "Midway, 女王頭. If the queue is long, photograph it from the side."
+    },
+    {
+     "t": "Fairy's Shoe",
+     "x": "Find 仙女鞋 and the tofu-like rock slabs, then stroll the fishing village on the way out."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Wanli crab",
+     "local": "萬里蟹",
+     "x": "At nearby Guihou harbour (龜吼漁港), September to November. Steamed is best."
+    }
+   ],
+   "story": "Sea, wind and movements of the earth's crust carved sandstone layers 10 to 25 million years old. Spaniards who ran aground and were robbed here called it Diablos, the devils' cape. The usual explanation is that Chinese residents shortened the word into Yehliu.",
+   "best": "Near the 8:00 opening, before the tour buses, in spring or autumn.",
+   "tip": "Bring a hat, water and a windbreaker, as there is no shade. Eat lunch in Jinshan on the way back, not at the park gate.",
+   "skip": "Standing in the long queue for a photo with the Queen.",
+   "getThere": "Kuo-Kuang bus 1815 from Taipei Main Station, about 90 minutes, then a short walk to the entrance.",
+   "hours": "8:00-17:00, until 18:00 in summer",
+   "closed": null,
+   "closedDays": [],
+   "price": "NT$120",
+   "time": "90 minutes",
+   "warn": "In northeast wind and downpours the rocks are slippery. Better to postpone.",
+   "sources": [
+    {
+     "title": "時間票價 - 野柳地質公園官網",
+     "url": "https://www.ylgeopark.org.tw/VisitInformationView/TicketPrice",
+     "lang": "zh"
+    },
+    {
+     "title": "野柳地質公園攻略",
+     "url": "https://www.guideyoutravel.com/post/%E5%8F%B0%E5%8C%97%E6%99%AF%E9%BB%9E-%E9%87%8E%E6%9F%B3%E5%9C%B0%E8%B3%AA%E5%85%AC%E5%9C%92%E6%94%BB%E7%95%A5-%E5%A5%B3%E7%8E%8B%E9%A0%AD-%E4%BA%A4%E9%80%9A-%E9%96%80%E7%A5%A8-%E5%BF%85%E7%9C%8B%E5%A5%87%E5%B2%A9",
+     "lang": "zh"
+    },
+    {
+     "title": "野柳風景特定區 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E9%87%8E%E6%9F%B3%E9%A2%A8%E6%99%AF%E7%89%B9%E5%AE%9A%E5%8D%80",
+     "lang": "zh"
+    },
+    {
+     "title": "龜吼漁港 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%BE%9C%E5%90%BC%E6%BC%81%E6%B8%AF",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://www.ylgeopark.org.tw/VisitInformationView/TicketPrice",
+    "title": "時間票價 - 野柳地質公園官網"
+   }
+  },
+  {
    "id": "taipei-jiufen",
-   "name": {
-    "he": "ג'יופן",
-    "local": "九份老街",
-    "en": "Jiufen Old Street"
-   },
-   "summary": "כפר על צלע הר מעל הים, עם סמטאות אוכל, בתי תה וקולנוע עץ ישן. יפה, אבל צפוף אם מגיעים בשעה הלא נכונה.",
-   "body": [
-    "הכפר בנוי במדרגות על צלע ההר, ובכל פתח בין הבתים רואים ים. הבעיה היא הסמטה הראשית: היא צרה, וכשמגיעות קבוצות אי אפשר לעצור בה.",
-    "הייתי באה ביום חול, אוכלת בהתחלה ואז בורחת לרחובות הצדדיים. ==בית תה עם חלון לים== מצדיק את הנסיעה יותר מהדוכנים. שם יושבים ומחכים שיידלקו הפנסים.",
-    "ביום גשם, ויש כאן הרבה כאלה, מוותרים על התצפיות ונשארים בבית התה ובקולנוע הישן. המדרגות חלקות, אז תנעלי סוליה עם אחיזה. את הטיפוס להר קילונג, 40 עד 50 דקות בלי תאורה, הייתי משאירה לאחרות.",
-    "מי שמעדיפה רכבת על אוטובוס 965 יורדת ברוויפאנג וממשיכה באוטובוס או במונית, בערך עשר דקות. זה נוח אם כבר יש לך כרטיס לקו פינגשי."
-   ],
-   "tip": "אוטובוס 965 יוצא מבאנצ'יאו ועובר בטאיפיי. היציאה הראשונה ב-6:00 בימי חול וב-7:00 בסופי שבוע, **והחזרה האחרונה ב-21:00**.",
-   "category": "village",
-   "tags": [
-    "בית תה",
-    "נוף",
-    "אוכל רחוב"
-   ],
-   "coords": [
+   "en": "Jiufen Old Street",
+   "local": "九份老街",
+   "he": "ג'יופן",
+   "ll": [
     25.10947,
     121.84535
    ],
+   "cat": "village",
+   "art": "food",
    "address": "新北市瑞芳區基山街",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 5,
+   "fit": 4,
+   "rank": 2,
+   "short": "Hillside lanes, teahouses and sea views",
+   "desc": "A village stepped into a mountainside above the sea, with food lanes, teahouses and an old wooden cinema. A teahouse with a sea window justifies the trip more than the stalls. The main lane is narrow and jams when tour groups arrive, so come on a weekday.",
+   "do": [
+    {
+     "t": "Jishan Street",
+     "x": "Start at the bus stop, enter 基山街 and eat as you walk to the sea lookout."
+    },
+    {
+     "t": "Shuqi Road steps",
+     "x": "A lane of teahouses with over 300 steps, 豎崎路. Go down slowly and pick a seat."
+    },
+    {
+     "t": "Shengping Theatre",
+     "x": "The miners' cinema since the thirties. Weekdays 9:30-17:00, weekends until 18:00."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Taro balls",
+     "local": "芋圓",
+     "x": "Chewy dessert, hot or cold, sold along 基山街."
+    },
+    {
+     "name": "Stuffed dumpling",
+     "local": "肉圓",
+     "x": "Meat in a jelly-like wrapper, from main street stalls."
+    },
+    {
+     "name": "Herb rice cake",
+     "local": "草仔粿",
+     "x": "A filled green rice cake, good for the road."
+    }
+   ],
+   "story": "People once boiled camphor here from forest trees. Gold was found in 1893 and the village grew so rich that the best goods were said to go to Jiufen before Taipei. The mines closed in 1971. The 1989 film A City of Sadness, shot here, brought people back.",
+   "best": "Monday to Thursday, late afternoon until stalls close around 19:00. Friday and weekends stay open to 22:00 and are packed.",
+   "tip": "Bus 965 runs from Banqiao through Taipei. First departure 6:00 weekdays, 7:00 weekends. The last one back is 21:00.",
+   "skip": "The souvenir shops at the start of the lane. The same things repeat all the way.",
+   "getThere": "Bus 965 (台灣好行) from Taipei, NT$90. Or train to Ruifang (瑞芳), then about 10 minutes by bus or taxi.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free entry, bus 965 NT$90",
+   "time": "half a day",
+   "warn": "Steps get slippery in rain, so wear shoes with grip.",
    "sources": [
     {
      "title": "5 Day Taipei Itinerary",
@@ -179,10 +313,25 @@
      "lang": "zh"
     }
    ],
-   "checked": "2026-12-26",
-   "fit": 4,
-   "fitWhy": "אוכל ונוף בהליכה קצרה. צריך לתזמן כדי לא להידחס.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://travel.yam.com/article/135427",
+    "title": "台灣好行九份金瓜石線景點推薦"
+   }
+  },
+  {
+   "id": "taipei-shifen",
+   "en": "Shifen Old Street and Waterfall",
+   "local": "十分老街・十分瀑布",
+   "he": "שיפן: פנסים ומפל",
+   "ll": [
+    25.04109,
+    121.77525
+   ],
+   "cat": "village",
+   "art": "lake",
+   "address": "新北市平溪區十分里十分街51號",
    "months": [
     1,
     2,
@@ -192,78 +341,41 @@
     11,
     12
    ],
-   "access": "אוטובוס 965 (台灣好行) מטאיפיי, NT$90, או רכבת לרוויפאנג (瑞芳) ומשם אוטובוס או מונית בערך 10 דקות.",
-   "price": "כניסה חופשית, אוטובוס 965 ב-NT$90",
-   "priceAmount": 0,
-   "duration": "חצי יום",
-   "story": "כאן בישלו קמפור מעצי היער. כל עשרה תנורים נחשבו 'מנה' אחת, ותשעים התנורים של המקום היו תשע מנות, בסינית ג'יופן. ב-1893 נמצא זהב והכפר התעשר, עד שאמרו שהסחורה הטובה הולכת לג'יופן והסוג ב' לטאיפיי. המכרות נסגרו ב-1971 והמקום דעך. הסרט 'עיר של עצב' מ-1989, שצולם כאן, החזיר אליו אנשים.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 120,
+   "fame": 5,
+   "fit": 4,
+   "rank": 3,
+   "short": "Sky lanterns, a railway street, a wide waterfall",
+   "desc": "Trains run down the middle of an old street where people release paper lanterns. It is completely touristy and still fun, especially with someone to share a lantern. The waterfall, about 20 metres wide and a short walk away, is worth more, and best after rain.",
    "do": [
     {
-     "t": "סמטת ג'ישאן",
-     "x": "מתחילים בתחנת האוטובוס ונכנסים ל-基山街. אוכלים תוך כדי הליכה וממשיכים עד תצפית הים."
+     "t": "Street and tracks",
+     "x": "Walk straight out of the station. When a train approaches, everyone steps aside."
     },
     {
-     "t": "מדרגות שוצ'י",
-     "x": "פונים ל-豎崎路, רחוב של יותר מ-300 מדרגות עם בתי תה. יורדים בו לאט ובוחרים מקום לשבת."
+     "t": "Release a lantern",
+     "x": "Agree the price first. Pick colours, write wishes on four sides, and the seller photographs it."
     },
     {
-     "t": "קולנוע שנגפינג",
-     "x": "במפגש עם 輕便路 עומד 昇平戲院, בית קולנוע ותיאטרון ששירת את הכורים מאז שנות השלושים. ימי חול 9:30-17:00, סופי שבוע עד 18:00."
-    },
-    {
-     "t": "סמטאות הקיצור",
-     "x": "ה-鑽厝巷 הן מעברים צרים בין הבתים, שחוסכים את הצפיפות של הרחוב הראשי."
+     "t": "Walk to the falls",
+     "x": "About 1 km, past a suspension bridge and the small Spectacles Falls (眼鏡洞)."
     }
    ],
-   "eat": [
-    {
-     "he": "כדורי טארו",
-     "local": "芋圓",
-     "x": "קינוח לעיס, חם או קר. נמכר לאורך 基山街."
-    },
-    {
-     "he": "כיסון ממולא",
-     "local": "肉圓",
-     "x": "מעטפת ג'לטינית עם בשר, בדוכנים ברחוב הראשי."
-    },
-    {
-     "he": "עוגת עשבים",
-     "local": "草仔粿",
-     "x": "עוגת אורז ירוקה במילוי, טובה לדרך."
-    }
-   ],
-   "best": "יום שני עד חמישי, מאחר אחר הצהריים עד שהדוכנים נסגרים בסביבות 19:00. בשישי ובסופי שבוע פתוח עד 22:00 והצפיפות גדולה.",
-   "skip": "את חנויות המזכרות בתחילת הסמטה. אותם דברים חוזרים לאורך כל הדרך.",
-   "shot": "ממדרגות 豎崎路 כלפי מעלה, כשהפנסים האדומים דולקים ועוד יש קצת אור בשמיים.",
-   "fame": 5,
-   "touristy": 5,
-   "crowd": "תיירים מיפן, מקוריאה ומכל העולם לצד טאיוואנים בסופי שבוע. בסמטה הראשית זה אומר ללכת בקצב של התור."
-  },
-  {
-   "id": "taipei-shifen",
-   "name": {
-    "he": "שיפן: פנסים ומפל",
-    "local": "十分老街・十分瀑布",
-    "en": "Shifen Old Street and Waterfall"
-   },
-   "summary": "רחוב ישן שהרכבת עוברת באמצעו, פנסי נייר שעולים לשמיים ומפל רחב של כ-20 מטר, רבע שעה ברגל מהתחנה.",
-   "body": [
-    "זו התמונה שכולם מכירים: פנס נייר, מסילה, ורכבת שעוברת בין החנויות. זה תיירותי לגמרי, וזה עדיין כיף, בעיקר כשיש עם מי לחלוק פנס.",
-    "בעיניי המפל שווה יותר. הוא רחב כמו וילון, בימים של שמש עומדת מעליו קשת, ואחרי גשם הוא במיטבו, גם אם השביל רטוב. הולכים אליו ברגל מהתחנה בקצב רגוע.",
-    "אם לא בא לך פנס, תדלגי: תעמדי חמש דקות ליד המסילה, תחכי לרכבת ותמשיכי. את מחיר הפנס סוגרים עם המוכר לפני שמתחילים לכתוב. הפנסים נופלים בסוף בהרים, ויש מי שמוותרת מטעמי סביבה. בפסטיבל הפנסים, אחרי ראש השנה הסיני, זה יום אחר לגמרי, עם קהל עצום והסדרי תנועה מיוחדים."
-   ],
-   "tip": "לפני שאת יוצאת למפל, תצלמי את לוח הזמנים בתחנה. הרכבות בקו לא תכופות, ופספוס אחד עולה בהמתנה ארוכה.",
-   "category": "village",
-   "tags": [
-    "פנסים",
-    "מפל",
-    "רכבת"
-   ],
-   "coords": [
-    25.04109,
-    121.77525
-   ],
-   "address": "新北市平溪區十分里十分街51號",
+   "eat": [],
+   "story": "The railway was not built for tourists. The Pingxi line fully opened in 1921 to carry coal from the mines, and houses grew right beside it. Shifen means ten shares, after ten families who settled together. In Japanese times the falls were named Thunder Falls.",
+   "best": "A weekday before noon: falls first, lanterns after. Falls park closing hours change by season, so don't arrive after 16:00.",
+   "tip": "Photograph the station timetable before walking to the falls. Trains are infrequent. Lanterns end up in the hills, so some people skip them.",
+   "skip": "Walking to the falls along the tracks or through the tunnel. It is dangerous and there is a path.",
+   "getThere": "Train from Taipei to Ruifang (瑞芳), then the Pingxi line to Shifen (十分). The falls are about 1 km on foot.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Line day pass NT$120",
+   "time": "3 hours, or a day with the rest of the line",
+   "warn": "Step on the tracks only where allowed, and get off at once when a train approaches.",
    "sources": [
     {
      "title": "十分瀑布公園 - 新北市觀光旅遊網",
@@ -291,10 +403,25 @@
      "lang": "zh"
     }
    ],
-   "checked": "2026-12-26",
-   "fit": 4,
-   "fitWhy": "כפרים קטנים לאורך רכבת, עם מעט הליכה.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://newtaipei.travel/zh-tw/attractions/detail/109612",
+    "title": "十分瀑布公園 - 新北市觀光旅遊網"
+   }
+  },
+  {
+   "id": "taipei-houtong",
+   "en": "Houtong Cat Village",
+   "local": "猴硐貓村",
+   "he": "הוטונג, כפר החתולים",
+   "ll": [
+    25.08702,
+    121.82722
+   ],
+   "cat": "animals",
+   "art": "village",
+   "address": "新北市瑞芳區猴硐路158號",
    "months": [
     1,
     2,
@@ -304,160 +431,114 @@
     11,
     12
    ],
-   "access": "רכבת מטאיפיי לרוויפאנג (瑞芳), ומשם קו פינגשי לתחנת שיפן (十分). למפל כקילומטר ברגל.",
-   "price": "כרטיס יומי לקו NT$120",
-   "priceAmount": 120,
-   "duration": "שלוש שעות, או יום עם שאר הקו",
-   "story": "המסילה לא נבנתה בשביל תיירים. קו פינגשי נפתח במלואו ב-1921 כדי להוריד פחם מהמכרות שלאורכו, והבתים צמחו ממש לצדו. השם שיפן אומר עשרה חלקים, על שם עשר משפחות שהתיישבו כאן יחד. המפל קיבל ביפנית את השם 'מפל הרעם', שנתן לו המושל הכללי של התקופה.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 80,
+   "fame": 4,
+   "fit": 4,
+   "rank": 4,
+   "short": "Old mining village full of cats",
+   "desc": "A small station made famous by its cats: they sit on benches, fences and cafe doorsteps. If you like animals it is an easy stop, and 90 minutes is enough before Shifen. Allergic to cats? Visit only the mining park or stay on the train.",
    "do": [
     {
-     "t": "הרחוב והמסילה",
-     "x": "יוצאים מהתחנה ישר אל הרחוב. כשהרכבת מתקרבת כולם זזים הצידה."
+     "t": "Cat bridge",
+     "x": "Cross 猴硐貓橋 over the tracks to the village side."
     },
     {
-     "t": "פנס",
-     "x": "בחנויות שלצד המסילה בוחרים צבעים, כותבים משאלה בארבעה צדדים והמוכרים מצלמים את השחרור."
+     "t": "Mining park",
+     "x": "At 猴硐坑礦業休閒園區, 158 Houtong Street, ride a coal cart to a tunnel. 9:00-18:00."
     },
     {
-     "t": "הדרך למפל",
-     "x": "כקילומטר ברגל, עם גשר תלוי ומפל 'המשקפיים' (眼鏡洞) בדרך."
-    },
-    {
-     "t": "תצפיות המפל",
-     "x": "יש כמה מרפסות בגבהים שונים. יורדים במדרגות עד הקרובה, ואז עולים בצד השני."
+     "t": "Cafe with a cat",
+     "x": "Sit in a small cafe until your train. A cat that wants petting will come."
     }
    ],
-   "best": "לפני הצהריים באמצע השבוע, למפל ואז לפנסים. שעות הסגירה של פארק המפל משתנות לפי העונה, אז לא להגיע אחרי 16:00.",
-   "skip": "ללכת למפל לאורך המסילה או המנהרה. זה מסוכן, יש שביל.",
-   "shot": "המפל ממרפסת הצפייה הקדמית, בשעות השמש כדי לתפוס את הקשת.",
-   "fame": 5,
-   "touristy": 5,
-   "crowd": "תיירים זרים בקבוצות וזוגות טאיוואנים. ליד המסילה צפוף, בדרך למפל זה מתדלל.",
-   "safety": "עולים על המסילה רק איפה שמותר בשטח, ויורדים מיד כשרכבת מתקרבת."
-  },
-  {
-   "id": "wanli-yehliu",
-   "name": {
-    "he": "הפארק הגאולוגי יה-ליו",
-    "local": "野柳地質公園",
-    "en": "Yehliu Geopark"
-   },
-   "checked": "2026-12-26",
-   "summary": "לשון סלע בים עם עמודי אבן בצורת פטריות, וראש המלכה המפורסם. שעה וחצי של הליכה שטוחה.",
-   "body": [
-    "פטריות אבן, נרות סלע, לוחות סדוקים כמו טופו: זה אחד הנופים המצולמים בטאיוואן, ומגיעים אליו בהמוניהם. ההליכה שטוחה, ושעה וחצי עד שעתיים מספיקות.",
-    "אם התור לראש המלכה (女王頭) ארוך, אל תעמדי בו. יש סביבו עשרות פטריות אבן שנראות טוב לא פחות, ואת המלכה אפשר לצלם מהצד.",
-    "אין צל, ובקיץ זה תנור. ביום של רוח צפון-מזרחית ומטחי גשם הסלעים חלקים ואין בזה הנאה, אז עדיף לדחות. תביאי כובע, מים ומשהו נגד רוח.",
-    "אם כבר תכננת את פארק האי הפינג בקילונג ואת שונאת קהל, אפשר לוותר על יה-ליו בלב שקט. התמונה המוכרת של המלכה נמצאת רק כאן."
-   ],
-   "story": "הים, הרוח ותנועות הקרום פיסלו כאן שכבות אבן חול בנות 10 עד 25 מיליון שנה. ספרדים שהפליגו בין קילונג לטמסוי עלו כאן על שרטון ונשדדו, וקראו למקום 'כף השדים', Diablos. התושבים הסינים קיצרו את המילה, וכך, לפי ההסבר המקובל, נולד השם יה-ליו.",
-   "do": [
-    {
-     "t": "האזור הראשון",
-     "x": "ליד הכניסה: פטריות אבן צפופות ונרות סלע. כאן מתחילים להסתכל על המרקם."
-    },
-    {
-     "t": "ראש המלכה",
-     "x": "באמצע הדרך עומדת 女王頭. מחליטים לפי אורך התור."
-    },
-    {
-     "t": "נעל הפיה",
-     "x": "מחפשים את 仙女鞋 ואת לוחות ה'טופו' על משטח הגלים."
-    },
-    {
-     "t": "חזרה דרך הנמל",
-     "x": "אחרי היציאה מטיילים בכפר הדייגים של יה-ליו לפני האוטובוס."
-    }
-   ],
-   "best": "סמוך לפתיחה ב-8:00, לפני אוטובוסי הטיולים. באביב ובסתיו.",
-   "skip": "לעמוד ארוכות בתור לתמונה עם המלכה.",
-   "shot": "פטריות האבן בקדמת התמונה והים מאחור, באור נמוך של בוקר.",
-   "tip": "קווי ה-1815 ממשיכים לג'ינשאן. תאכלי שם צהריים בדרך חזרה ולא ליד שער הפארק.",
-   "category": "photo",
-   "tags": [
-    "סלעים",
-    "ים",
-    "טבע",
-    "צילום"
-   ],
-   "coords": [
-    25.20567,
-    121.69041
-   ],
-   "address": "新北市萬里區野柳里港東路",
+   "eat": [],
+   "story": "Before the cats this was a coal village. Miners worked this mountain for years, then the industry shut and the village emptied. The cats, and cat lovers who came to care for and photograph them, gave it a new life. The railway under the bridge was built for coal.",
+   "best": "A dry weekday morning. In rain the cats usually hide, and weekend trains are crowded.",
+   "tip": "Buy the NT$80 day pass in Ruifang for unlimited hops between Badouzi and Jingtong. Check the next train as soon as you get off.",
+   "skip": "Feeding cats from your own bag, unless local signs say it is allowed.",
+   "getThere": "Train from Taipei to Ruifang (瑞芳), then the Pingxi line to Houtong (猴硐).",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Line day pass NT$80",
+   "time": "1 to 2 hours",
+   "warn": "Don't pick up a cat that hasn't come to you.",
    "sources": [
     {
-     "title": "時間票價 - 野柳地質公園官網",
-     "url": "https://www.ylgeopark.org.tw/VisitInformationView/TicketPrice",
-     "lang": "zh"
+     "title": "5 Day Taipei Itinerary",
+     "url": "https://taiwanderers.com/5-day-taipei-itinerary/",
+     "lang": "en"
     },
     {
-     "title": "野柳地質公園攻略",
-     "url": "https://www.guideyoutravel.com/post/%E5%8F%B0%E5%8C%97%E6%99%AF%E9%BB%9E-%E9%87%8E%E6%9F%B3%E5%9C%B0%E8%B3%AA%E5%85%AC%E5%9C%92%E6%94%BB%E7%95%A5-%E5%A5%B3%E7%8E%8B%E9%A0%AD-%E4%BA%A4%E9%80%9A-%E9%96%80%E7%A5%A8-%E5%BF%85%E7%9C%8B%E5%A5%87%E5%B2%A9",
-     "lang": "zh"
-    },
-    {
-     "title": "野柳風景特定區 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E9%87%8E%E6%9F%B3%E9%A2%A8%E6%99%AF%E7%89%B9%E5%AE%9A%E5%8D%80",
-     "lang": "zh"
-    },
-    {
-     "title": "龜吼漁港 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E9%BE%9C%E5%90%BC%E6%BC%81%E6%B8%AF",
+     "title": "平溪線景點一日遊",
+     "url": "https://gofunit.com/%e5%b9%b3%e6%ba%aa%e7%b7%9a%e6%99%af%e9%bb%9e%e4%b8%80%e6%97%a5%e9%81%8a/",
      "lang": "zh"
     }
    ],
-   "fit": 4,
-   "fitWhy": "נוף יוצא דופן בהליכה שטוחה, אבל עם קהל ובלי צל.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11
-   ],
-   "access": "אוטובוס 1815 של Kuo-Kuang מתחנת טאיפיי המרכזית, כשעה וחצי, ואז הליכה קצרה לכניסה.",
-   "price": "NT$120",
-   "priceAmount": 120,
-   "hours": "8:00-17:00, בקיץ עד 18:00",
-   "duration": "שעה וחצי",
-   "fame": 5,
-   "touristy": 5,
-   "crowd": "קבוצות תיירים מהרבה מדינות ומשפחות טאיוואניות. באמצע היום השבילים מלאים.",
-   "eat": [
-    {
-     "he": "סרטן ואנלי",
-     "local": "萬里蟹",
-     "x": "בנמל הדייגים גוויהו (龜吼漁港) הסמוך, מספטמבר עד נובמבר. מאודה זה הכי פשוט וטוב."
-    }
-   ]
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "taipei-keelung-miaokou",
-   "name": {
-    "he": "שוק הלילה של מקדש קילונג",
-    "local": "基隆廟口夜市",
-    "en": "Keelung Miaokou Night Market"
-   },
-   "summary": "שוק אוכל ותיק בעיר הנמל קילונג, עם דוכנים ממוספרים. טיול ערב טעים מחוץ לטאיפיי.",
-   "body": [
-    "זה הדבר הראשון שטאיוואנים אומרים כשאומרים קילונג. השוק יושב סביב מקדש, הדוכנים ממוספרים, ורוב מה ששווה טעימה נמצא ברחוב רנסאן (仁三路) ובפינות שלו. המספרים עושים את החיים קלים למי שלא קוראת סינית.",
-    "חלק מהדוכנים עובדים כבר מהבוקר המאוחר, ובערב נדלקים הפנסים הצהובים והרחוב מתמלא. בסופי שבוע מחלקים מספרים בתור, אז עדיף יום חול.",
-    "הייתי מגיעה רעבה ומזמינה מנה קטנה בכל עצירה. גם דוכנים בלי תור יכולים להיות טובים מאוד. בחורף של קילונג קר ולח, אז מתחילים במרק חם. אם את חוזרת לטאיפיי באותו ערב, תבדקי קודם את שעת הרכבת האחרונה. אפשר להקדים לזה אחר צהריים בנמל ג'נגבין."
-   ],
-   "tip": "בימי חמישי דוכן המרק המוכר סגור. אם בא לך 鼎邊趖, תבחרי יום אחר.",
-   "category": "food",
-   "tags": [
-    "שוק לילה",
-    "נמל",
-    "מרק"
-   ],
-   "coords": [
+   "en": "Keelung Miaokou Night Market",
+   "local": "基隆廟口夜市",
+   "he": "שוק הלילה של מקדש קילונג",
+   "ll": [
     25.12807,
     121.74309
    ],
+   "cat": "food",
+   "art": "night",
    "address": "基隆市仁愛區仁三路",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12,
+    5,
+    9
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 5,
+   "short": "Numbered food stalls around a temple",
+   "desc": "The first thing Taiwanese mention when you say Keelung. The stalls are numbered, which helps if you don't read Chinese, and most of the good ones are on Rensan Road (仁三路). Arrive hungry and order something small at each stop. Stalls without queues can be great too.",
+   "do": [
+    {
+     "t": "Tempura at stall 16",
+     "x": "Wang Ji's 天婦羅, fish paste fried on the spot, until 20:50."
+    },
+    {
+     "t": "Wu family soup",
+     "x": "鼎邊趖: rice batter cooked on the wok wall, then into soup."
+    },
+    {
+     "t": "Ice to finish",
+     "x": "遠東 at Rensan 5 does 泡泡冰 in peanut or taro, until 23:00."
+    }
+   ],
+   "eat": [],
+   "story": "Keelung is a port that changed hands. The Spanish built a fort in 1626, the Dutch followed, and the Japanese made it the main gateway to the island. Food sellers gathered around the temple for dock workers and worshippers. Miaokou means temple entrance.",
+   "best": "Before 19:00 on a weeknight. Weekend queues are much longer. In cold damp winter, start with hot soup.",
+   "tip": "The well-known 鼎邊趖 soup stall is closed on Thursdays. Check the last train back to Taipei before you start eating.",
+   "skip": "A full meal at the first stall. You will run out of room before the good things.",
+   "getThere": "Train from Taipei to Keelung (基隆). The market on Rensan Road is under 1 km from the station.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": null,
+   "warn": null,
    "sources": [
     {
      "title": "基隆廟口夜市必吃美食",
@@ -475,1268 +556,22 @@
      "lang": "zh"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "יום אוכל זול מחוץ לעיר.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12,
-    5,
-    9
-   ],
-   "access": "רכבת מטאיפיי לתחנת קילונג (基隆). השוק ברחוב רנסאן, פחות מקילומטר מהתחנה ברגל.",
-   "story": "קילונג היא נמל שעבר ידיים: ספרדים בנו כאן מבצר ב-1626, אחריהם באו ההולנדים, ואחר כך היפנים הפכו אותה לשער הראשי לאי. סביב המקדש התאספו מוכרי אוכל לפועלי הנמל ולמתפללים, והשוק נשאר צמוד למקדש. מכאן גם שמו: מיאוקואו פירושו 'פתח המקדש'.",
-   "do": [
-    {
-     "t": "טמפורה בדוכן 16",
-     "x": "天婦羅 של 王記, משחת דג שמטגנים במקום. עד 20:50."
-    },
-    {
-     "t": "מרק 鼎邊趖",
-     "x": "רצועות בצק אורז שנאפות על דופן הווק ונכנסות למרק, בדוכן של משפחת וו."
-    },
-    {
-     "t": "כריך בדוכן 58",
-     "x": "營養三明治, לחמנייה מטוגנת וממולאת. בסופי שבוע לוקחים מספר."
-    },
-    {
-     "t": "קרח בקצה",
-     "x": "בחנות 遠東 ברנסאן 5 לוקחים 泡泡冰 בטעם בוטנים או טארו. פתוח עד 23:00."
-    }
-   ],
-   "best": "לפני 19:00, בערב שאינו בסוף שבוע. בסופי שבוע התורים ארוכים בהרבה.",
-   "skip": "לשבת על ארוחה מלאה בדוכן הראשון. הבטן נגמרת לפני הדברים הטובים.",
-   "shot": "שורת הפנסים הצהובים מעל רחוב רנסאן, מתחילת הרחוב, אחרי רדת החשכה.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "הרבה טאיוואנים מטאיפיי ומקומיים, ופחות זרים מאשר בג'יופן. בסופי שבוע צפוף."
-  },
-  {
-   "id": "taipei-houtong",
-   "name": {
-    "he": "הוטונג, כפר החתולים",
-    "local": "猴硐貓村",
-    "en": "Houtong Cat Village"
-   },
-   "summary": "כפר כרייה קטן על קו הרכבת, מלא חתולים, עם בתי קפה וגשר חתולים. עצירה קלה בדרך לשיפן.",
-   "body": [
-    "תחנת רכבת קטנה שהתפרסמה בזכות החתולים: יורדים ורואים אותם על ספסלים, על גדרות ובפתחי בתי הקפה. אם את אוהבת חיות, קל לאהוב את העצירה הזאת.",
-    "שעה וחצי מספיקה, ואז ממשיכים לשיפן. **כרטיס יומי ב-NT$80** מאפשר לעלות ולרדת בלי הגבלה בין באדוזה (八斗子) לג'ינגטונג (菁桐). כשיורדים, תסתכלי מיד על שעת הרכבת הבאה, כי זה קו שלוחה.",
-    "בגשם החתולים בדרך כלל מסתתרים, ואז עדיף להקדיש את הזמן לפארק הכרייה או להמשיך לקילונג לאכול. אל תרימי חתול שלא ניגש אלייך מעצמו. יש כאן קפה וחטיפים, וארוחה של ממש תחכה לקילונג. אלרגית לחתולים? תרדי רק לפארק הכרייה, או תישארי ברכבת."
-   ],
-   "tip": "מתחילים מרוויפאנג וקונים שם את הכרטיס היומי. הקו הזה הוא שלוחה, ורוויפאנג היא החיבור שלו לשאר הרכבות.",
-   "category": "animals",
-   "tags": [
-    "חתולים",
-    "רכבת",
-    "כרייה",
-    "בתי קפה"
-   ],
-   "coords": [
-    25.08702,
-    121.82722
-   ],
-   "address": "新北市瑞芳區猴硐路158號",
-   "sources": [
-    {
-     "title": "5 Day Taipei Itinerary",
-     "url": "https://taiwanderers.com/5-day-taipei-itinerary/",
-     "lang": "en"
-    },
-    {
-     "title": "平溪線景點一日遊",
-     "url": "https://gofunit.com/%e5%b9%b3%e6%ba%aa%e7%b7%9a%e6%99%af%e9%bb%9e%e4%b8%80%e6%97%a5%e9%81%8a/",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "חיות, כפר קטן והליכה קצרה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת מטאיפיי לרוויפאנג (瑞芳), ומשם קו פינגשי לתחנת הוטונג (猴硐).",
-   "price": "כרטיס יומי לקו NT$80",
-   "priceAmount": 80,
-   "duration": "שעה עד שעתיים",
-   "hidden": false,
-   "story": "לפני החתולים היה כאן כפר פחם. הכורים עבדו בהר הזה במשך שנים, ואז התעשייה נסגרה והכפר התרוקן. החתולים, וחובבי חתולים שבאו לטפל בהם ולצלם אותם, נתנו לו חיים חדשים. כשאת עומדת על הגשר, המסילה שמתחתייך נבנתה בשביל פחם. הקו עדיין עובר בלב הכפר ומחבר אותו לעמק.",
-   "do": [
-    {
-     "t": "גשר החתולים",
-     "x": "עוברים בגשר 猴硐貓橋 שמעל המסילה אל צד הכפר."
-    },
-    {
-     "t": "פארק הכרייה",
-     "x": "ב-猴硐坑礦業休閒園區, ברחוב הוטונג 158, נוסעים בקרונית פחם אל מנהרה. פתוח 9:00-18:00."
-    },
-    {
-     "t": "קפה עם חתול",
-     "x": "יושבים באחד מבתי הקפה הקטנים ומחכים לרכבת. מי שרוצה ליטוף מגיע לבד."
-    }
-   ],
-   "best": "בוקר של יום חול, כשאין גשם. בסופי שבוע הרכבות בקו עמוסות.",
-   "skip": "להביא אוכל לחתולים מהשקית שלך. תני להם רק אם יש הנחיה מקומית שמותר.",
-   "shot": "חתול על המעקה עם המסילה מאחור, בגובה העיניים שלו.",
-   "fame": 4,
-   "touristy": 4,
-   "crowd": "צעירים טאיוואנים, משפחות ותיירים מהאזור שעושים את קו פינגשי. רובם עוצרים לזמן קצר."
-  },
-  {
-   "id": "taipei-jinguashi",
-   "name": {
-    "he": "ג'ינגואשה ומוזיאון הזהב",
-    "local": "金瓜石・黃金博物館",
-    "en": "Jinguashi Gold Museum"
-   },
-   "summary": "עיירת כרייה לשעבר ליד ג'יופן, עם מוזיאון זהב ושביל קצר לנוף ים. חלופה רגועה לסמטאות הדחוסות.",
-   "body": [
-    "רוב מי שמגיעה לג'יופן לא ממשיכה כמה תחנות, וחבל. ג'ינגואשה היא עיירת כרייה שנשארה שקטה, עם מוזיאון ושבילים קצרים מעל הים, ומקום לעמוד ולהסתכל.",
-    "הייתי מתחילה כאן בבוקר ורק אחר כך יורדת לג'יופן. ככה את רואה את המוזיאון לפני שהוא מתמלא ומגיעה לסמטאות רעבה. המוזיאון פרוש בין כמה בניינים, אז ביום רטוב צריך מטרייה, אבל את רוב הזמן מעבירים בפנים.",
-    "כשיבש, מדרגות ראש ההר הקטן הן כל הטיפוס שצריך. המסלול להר 'הקומקום בלי ידית' (無耳茶壺山) כבר דורש הליכה של ממש על חצץ, ואני הייתי מדלגת. אם נשאר כוח, תרדי אל שוויננדונג שעל החוף."
-   ],
-   "tip": "תרדי בתחנת 金瓜石(黃金博物館) של אוטובוס 965. זו אותה נסיעה שעוברת בג'יופן, אז שני המקומות נכנסים ליום אחד.",
-   "category": "history",
-   "tags": [
-    "כרייה",
-    "מוזיאון",
-    "נוף"
-   ],
-   "coords": [
-    25.10738,
-    121.85771
-   ],
-   "address": "新北市瑞芳區金光路8號",
-   "sources": [
-    {
-     "title": "台灣好行九份金瓜石線景點推薦",
-     "url": "https://travel.yam.com/article/135427",
-     "lang": "zh"
-    },
-    {
-     "title": "金瓜石怎麼玩",
-     "url": "https://uptogo.com.tw/旅遊/金瓜石怎麼玩？/",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "היסטוריה ונוף בקצב רגוע.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "access": "אוטובוס 965 (台灣好行) מאזור תחנת המטרו Ximen או מבאנצ'יאו, ישירות לתחנת 金瓜石 ליד המוזיאון.",
-   "hours": "ימי חול 9:30-17:00, סופי שבוע 9:30-18:00",
-   "rain": true,
-   "hidden": false,
-   "closed": "מוזיאון הזהב: יום שני הראשון בחודש",
-   "story": "ב-1892 נמצא זהב בג'יופן, ושנה אחר כך גם בגוף העפרה של ג'ינגואשה. שלא כמו אצל השכנה, שבה חילקו את העבודה לקבלנים, כאן בעלי המכרה ניהלו אותו בעצמם. מתחילת המאה ה-20 התגלתה גם נחושת, והאזור נעשה מהמכרות הידועים של מזרח אסיה. במלחמת העולם השנייה עבדו כאן בכפייה שבויי מלחמה.",
-   "do": [
-    {
-     "t": "מטיל הזהב",
-     "x": "בקומה השנייה של בניין הזהב במוזיאון (黃金博物館) מחכה מטיל של 220 קילוגרם, ומותר לגעת בו."
-    },
-    {
-     "t": "שביל ראש ההר",
-     "x": "報時山步道: כ-166 מטר של מדרגות, בערך 5 דקות, ונוף לכל הכיוונים."
-    },
-    {
-     "t": "להמשיך לג'יופן",
-     "x": "אותו קו 965 עוצר בג'יופן, אז יורדים אליה אחרי הצהריים."
-    }
-   ],
-   "best": "ביום חול עם פתיחת המוזיאון ב-9:30. בסופי שבוע האוטובוסים מג'יופן מלאים.",
-   "skip": "את מסלול הר הקומקום אם ירד גשם: חצץ ומדרגות רטובות.",
-   "shot": "מראש שביל 報時山 אל הים וההרים, ביום בהיר.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "משפחות טאיוואניות ומטיילים שהמשיכו מג'יופן. הרבה פחות צפוף ממנה."
-  },
-  {
-   "id": "pingxi-jingtong",
-   "name": {
-    "he": "ג'ינגטונג ופינגשי",
-    "local": "菁桐・平溪老街",
-    "en": "Jingtong and Pingxi"
-   },
-   "checked": "2026-12-25",
-   "summary": "סוף קו הרכבת: תחנת עץ מ-1929, מבנים מתקופת הפחם ורחוב ישן בפינגשי, בלי הדוחק של שיפן.",
-   "body": [
-    "אם שיפן מרגישה לך כמו פס ייצור של פנסים, תישארי ברכבת. ג'ינגטונג, הכפר שבו המסילה נגמרת, ופינגשי שלפניה, עם רחוב ישן ונקניקייה צלויה, הן הגרסה הרגועה של אותו עמק.",
-    "==תחנת העץ של ג'ינגטונג== היא הסיבה להגיע עד הסוף: מבנה נמוך וכהה, עם חותמת מזכרת למחברת, ומסביבו כפר שעדיין נראה כמו מקום שגרים בו.",
-    "רכבת דיזל קטנה זוחלת לשם בין גשרים, נחל ויער, והנסיעה היא חלק מהעניין. ביום גשם ההרים נעלמים בענן, שזה יפה מהרציף ופחות נעים ברגל. אל תשאירי את ג'ינגטונג לערב, כשהחנויות סגורות והמוזיאון נעול."
-   ],
-   "story": "התחנה נפתחה ב-1 באוקטובר 1929 בשם 'ג'ינגטונג של הבור', כלומר של המכרה. קו הרכבת כולו נבנה כדי להוציא את הפחם מהעמק, והנוסעים היו תוספת. ב-1962 קוצר השם, וב-2003 הוכרז בניין התחנה כאתר לשימור. היום עוברים בה כמה מאות נוסעים ביום.",
-   "do": [
-    {
-     "t": "בניין התחנה",
-     "x": "מצלמים מהרציף ומהרחוב, ומטביעים את חותמת הרכבת."
-    },
-    {
-     "t": "מוזיאון הפנסים",
-     "x": "מוזיאון קטן ליד הרחוב הישן. סגור בימי רביעי."
-    },
-    {
-     "t": "גלילי עוף",
-     "x": "בחנות 楊家雞捲 קונים 雞捲 מטוגן לדרך. פתוחה 9:15-17:15."
-    },
-    {
-     "t": "עצירה בפינגשי",
-     "x": "בדרך חזרה יורדים בפינגשי, מטיילים ברחוב הישן מתחת למסילה ואוכלים נקניקייה."
-    }
-   ],
-   "eat": [
-    {
-     "he": "נקניקייה צלויה",
-     "local": "香腸",
-     "x": "ברחוב הישן של פינגשי, על שיפוד."
-    },
-    {
-     "he": "גליל עוף",
-     "local": "雞捲",
-     "x": "אצל 楊家雞捲 בג'ינגטונג."
-    }
-   ],
-   "best": "יום חול אחר הצהריים, אחרי שהקבוצות ירדו בשיפן. לא ברביעי אם חשוב לך המוזיאון.",
-   "skip": "לנסוע לכאן בפסטיבל הפנסים בלי לבדוק את הסדרי הרכבות. ב-2027 התאריכים הם 20 ו-27 בפברואר.",
-   "shot": "התחנה מהצד של המסילה, כשרכבת הדיזל הקטנה עומדת ברציף.",
-   "tip": "כדאי לעשות את הקו מהסוף להתחלה: קודם ג'ינגטונג, אחר כך פינגשי, ושיפן בדרך חזרה.",
-   "category": "village",
-   "tags": [
-    "רכבת",
-    "פחם",
-    "תחנת עץ",
-    "שקט"
-   ],
-   "coords": [
-    25.02398,
-    121.72387
-   ],
-   "address": "新北市平溪區菁桐里菁桐車站",
-   "sources": [
-    {
-     "title": "菁桐車站 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E8%8F%81%E6%A1%90%E8%BB%8A%E7%AB%99",
-     "lang": "zh"
-    },
-    {
-     "title": "平溪線景點一日遊",
-     "url": "https://gofunit.com/%e5%b9%b3%e6%ba%aa%e7%b7%9a%e6%99%af%e9%bb%9e%e4%b8%80%e6%97%a5%e9%81%8a/",
-     "lang": "zh"
-    },
-    {
-     "title": "平溪天燈節 2027",
-     "url": "https://dannypingu.com/2026/11/27/pingxi-sky-lantern-festival/",
-     "lang": "zh"
-    }
-   ],
-   "fit": 5,
-   "fitWhy": "כפר קטן, היסטוריה ואוכל, כמעט בלי הליכה.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11,
-    12,
-    1,
-    2
-   ],
-   "access": "רכבת לרוויפאנג (瑞芳) ומשם קו פינגשי עד התחנה האחרונה, ג'ינגטונג. הכרטיס היומי לקו NT$80.",
-   "duration": "שעה עד שעתיים",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "משפחות וזוגות טאיוואנים וחובבי רכבות. פחות זרים מבשיפן."
-  },
-  {
-   "id": "keelung-zhengbin",
-   "name": {
-    "he": "הבתים הצבעוניים בנמל ג'נגבין",
-    "local": "正濱漁港彩色屋",
-    "en": "Zhengbin Port Color Houses"
-   },
-   "checked": "2026-12-25",
-   "summary": "שורת בתים צבועים על נמל דייגים פעיל בקילונג, עם סירות גדולות, קפה ומוסך ספינות ישן ממול.",
-   "body": [
-    "ג'נגבין הוא נמל עובד שקיבל שכבת צבע. הבתים משתקפים במים, ומולם קשורות ספינות דיג גדולות עם חבלים, פנסים וריח של ים. לתמונה מספיקות עשר דקות, ולכן הייתי באה בשביל קפה מול המים וסיבוב בין הסירות.",
-    "זה לא מקום ליום שלם. תשלבי אותו עם פארק האי הפינג שמעבר לגשר ועם אוכל בשוק של קילונג בערב. הצבעים בולטים גם בשמיים אפורים, ובגשם חזק יושבים מאחורי חלון ומסתכלים על הדייגים.",
-    "אנשים עובדים כאן עם חבלים, קרח ומנועים, וחלק מהרציף תפוס בציוד. תני להם מקום ותשאלי לפני שאת מצלמת מישהו מקרוב. מי שמצפה לרחוב שלם של חנויות תמצא שורה קצרה אחת."
-   ],
-   "story": "היפנים השלימו כאן ב-1934 את מה שהיה אז נמל הדיג הגדול בצפון טאיוואן, עם שוק מכירות, תחנת קשר ובתים לדייגים. האי שממול מגן עליו מרוח הצפון-מזרח, ולכן עגנו כאן ספינות כבר בימי הספרדים וההולנדים. השם ג'נגבין מחבר בין שם המחוז לשם השכונה היפנית.",
-   "do": [
-    {
-     "t": "הגדה המרכזית",
-     "x": "עומדים מול שורת הבתים, בצד השני של המים, ואז חוצים אליהם."
-    },
-    {
-     "t": "בין הספינות",
-     "x": "הולכים לאורך הרציף. רוב הסירות יוצאות לים לחודש עד שלושה חודשים."
-    },
-    {
-     "t": "קפה",
-     "x": "יושבים בבית קפה על המים כשמתחיל לטפטף."
-    },
-    {
-     "t": "להמשיך לאי",
-     "x": "חוצים בגשר הפינג אל האי, בנוי במקורו ב-1934."
-    }
-   ],
-   "best": "בבוקר, כשהמים שקטים והבתים משתקפים בהם.",
-   "skip": "לטפס או להיכנס למבנים נטושים באזור בשביל תמונה.",
-   "shot": "מהגדה שממול, נמוך קרוב למים, עם ההשתקפות.",
-   "tip": "האוטובוסים בכיוון יוצאים מתחנת התחבורה של קילונג, מהרציפים בצד רחוב ג'ונגשאן (中山一路), ולא מתוך תחנת הרכבת.",
-   "category": "photo",
-   "tags": [
-    "נמל",
-    "צבעים",
-    "בתי קפה",
-    "צילום"
-   ],
-   "coords": [
-    25.15251,
-    121.769
-   ],
-   "address": "基隆市中正區正濱路",
-   "sources": [
-    {
-     "title": "正濱漁港 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E6%AD%A3%E6%BF%B1%E6%BC%81%E6%B8%AF",
-     "lang": "zh"
-    },
-    {
-     "title": "正濱漁港交通攻略",
-     "url": "https://www.walkingisland.shop/post/zhengbin-harbor-transport",
-     "lang": "zh"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "צילום, קפה ונמל אמיתי, קצר וקל.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "מקילונג אוטובוס 103 או 104 לתחנת 中正路正濱路口, כשתי דקות הליכה. גם קו T99 עוצר בנמל.",
-   "duration": "שעה",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "צעירים טאיוואנים עם מצלמות ומקומיים. בסופי שבוע יש תור לזווית הטובה."
-  },
-  {
-   "id": "keelung-badouzi",
-   "name": {
-    "he": "תחנת באדוזה ומוזיאון הים",
-    "local": "八斗子車站・國立海洋科技博物館",
-    "en": "Badouzi Station and Marine Museum"
-   },
-   "checked": "2026-12-25",
-   "summary": "רציף רכבת ממש מול הים, ומוזיאון ימי גדול בתוך תחנת כוח ישנה. יום טוב כשיורד גשם.",
-   "body": [
-    "באדוזה היא רציף פתוח אחד, ומולו רק ים. אנשים נוסעים אליה בשביל הנוף מהרכבת, מצלמים וחוזרים, וזה נחמד לרבע שעה.",
-    "עיקר העניין נמצא תחנה אחת לפני, במוזיאון הלאומי למדע וטכנולוגיה של הים: אולמות על ספנות, דיג ומעמקים. בניין נפרד, מרכז הים החכם ליד פארק צ'אוג'ינג, דורש כרטיס משלו, והייתי קונה אותו רק אם את אוהבת תצוגות דיגיטליות.",
-    "ביום יבש הולכים אחר כך חצי שעה בפארק צ'אוג'ינג (潮境公園). זה לא אקווריום: הדגש על מדע, ספינות ודיג, והרבה מההסברים מכוונים למשפחות. בסופי שבוע ההסעה הפנימית לא עוצרת בכל מקום, אז תשאלי בכניסה. כפתרון ליום רטוב הוא עושה את העבודה."
-   ],
-   "story": "לב המוזיאון הוא תחנת כוח תרמית מהתקופה היפנית, שהייתה בזמנה הגדולה בטאיוואן. אחרי שנסגרה הפכו את השלד שלה לאולמות תצוגה, והמוזיאון נפתח בשלבים מ-2012. תחנת באדוזה עצמה נסגרה ב-1989 ועמדה ריקה עשרות שנים, עד שנפתחה שוב בסוף 2016. היום הרציף המחודש פונה אל הים.",
-   "do": [
-    {
-     "t": "הרציף מול הים",
-     "x": "יורדים בבאדוזה, מצלמים, ובודקים מתי הרכבת הבאה."
-    },
-    {
-     "t": "אולמות המוזיאון",
-     "x": "מתחילים באולם סביבת הים ואולם המעמקים, בבניין תחנת הכוח."
-    },
-    {
-     "t": "פארק צ'אוג'ינג",
-     "x": "מטיילים על הדשא מעל הים, ליד נמל באדוזה."
-    },
-    {
-     "t": "אופניים על מסילה",
-     "x": "מי שרוצה: 'רייל בייק' על מסילה ישנה של 1.3 קילומטר לכיוון שאון-או."
-    }
-   ],
-   "best": "יום גשם באמצע השבוע. בחופשות ובסופי שבוע מלא משפחות.",
-   "skip": "לקנות את שני הכרטיסים מראש בלי לדעת כמה זמן יש לך. המבנים נפרדים.",
-   "shot": "מהרציף של באדוזה, כשהרכבת הקטנה נכנסת והים מאחוריה.",
-   "tip": "כרטיס היום של קו פינגשי מתחיל בבאדוזה, כך שאפשר להתחיל כאן בבוקר ולהמשיך להוטונג ולשיפן.",
-   "category": "art",
-   "tags": [
-    "מוזיאון",
-    "ים",
-    "רכבת",
-    "גשם"
-   ],
-   "coords": [
-    25.14075,
-    121.79697
-   ],
-   "address": "基隆市中正區北寧路367號",
-   "sources": [
-    {
-     "title": "基隆海科館攻略",
-     "url": "https://zoebitalk.com/keelung-nmmst/",
-     "lang": "zh"
-    },
-    {
-     "title": "八斗子車站 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E5%85%AB%E6%96%97%E5%AD%90%E8%BB%8A%E7%AB%99",
-     "lang": "zh"
-    },
-    {
-     "title": "國立海洋科技博物館 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%AB%8B%E6%B5%B7%E6%B4%8B%E7%A7%91%E6%8A%80%E5%8D%9A%E7%89%A9%E9%A4%A8",
-     "lang": "zh"
-    }
-   ],
-   "fit": 3,
-   "fitWhy": "פתרון טוב לגשם, אם ים ומוזיאונים מעניינים אותך.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "קו שאון-או מרוויפאנג לתחנת 海科館 או 八斗子. מקילונג אוטובוס 103.",
-   "price": "בניין ראשי NT$200, המרכז החכם NT$300",
-   "priceAmount": 200,
-   "hours": "ימי חול 9:00-17:00, סופי שבוע עד 18:00",
-   "closed": "בדרך כלל ימי שני",
-   "duration": "שעתיים-שלוש",
-   "rain": true,
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "משפחות טאיוואניות עם ילדים. מעט מאוד תיירים זרים."
-  },
-  {
-   "id": "jinshan-old-street",
-   "name": {
-    "he": "הרחוב הישן של ג'ינשאן וברווז המקדש",
-    "local": "金山老街・金包里鴨肉",
-    "en": "Jinshan Old Street"
-   },
-   "checked": "2026-12-25",
-   "summary": "רחוב של עיירת חוף עם מקדש, ודוכן ברווז שבו לוקחים מגשים לבד ומחפשים כיסא.",
-   "body": [
-    "באים לכאן בשביל דבר אחד: ברווז חתוך טרי מול מקדש גואנג-אן (廣安宮), עם צלחת אטריות מוקפצות, בשולחנות משותפים וברעש.",
-    "זה שירות עצמי. לוקחים את המנות, נושאים לשולחן ומוצאים מקום. מסתכלים שנייה מה השכנים עשו ועושים אותו דבר. לבד זה קל, כי לאף אחד לא אכפת.",
-    "אחרי האוכל מטיילים ברחוב וטועמים בטטות ומאפים. שעה וחצי מספיקה, וזה משתלב היטב עם יה-ליו שעל אותו קו אוטובוס. אל תצפי לרחוב משומר כמו בג'יופן: זו עיירה שחיה, עם קטנועים וחנויות רגילות. אם את לא אוכלת ברווז, אפשר להישאר על האוטובוס."
-   ],
-   "story": "השם הישן של המקום הוא ג'ינבאולי (金包里), ועד היום הוא מופיע על השלטים. מקדש 廣安宮 בחלק המערבי של הרחוב מוקדש לאל הפטרון של אנשי ג'אנגג'ואו שבפוג'יין, זכר לכך שרבים מהמתיישבים כאן הגיעו משם. הדוכנים שלפניו הם הלב של הרחוב. גם היום מתאספים שם מתפללים ואוכלים באותה רחבה.",
-   "do": [
-    {
-     "t": "ברווז מול המקדש",
-     "x": "ליד 廣安宮 לוקחים מגש, בוחרים ברווז ואטריות, ומתיישבים."
-    },
-    {
-     "t": "המקדש",
-     "x": "נכנסים ל-廣安宮 שבקצה המערבי, אחרי שאכלת."
-    },
-    {
-     "t": "נשנוש",
-     "x": "מטיילים ברחוב 金包里街 וטועמים 芋粿 ובטטות מקורמלות."
-    },
-    {
-     "t": "מאפה לדרך",
-     "x": "ב-獅子林 קונים גלילי ביצה."
-    }
-   ],
-   "eat": [
-    {
-     "he": "ברווז",
-     "local": "鴨肉",
-     "x": "מול 廣安宮, בשירות עצמי."
-    },
-    {
-     "he": "עוגת טארו",
-     "local": "芋粿",
-     "x": "בדוכני הרחוב."
-    },
-    {
-     "he": "בטטה מקורמלת",
-     "local": "拔絲地瓜",
-     "x": "לאורך הרחוב, לקינוח."
-    }
-   ],
-   "best": "צהריים של יום חול. בסופי שבוע קשה למצוא שולחן.",
-   "skip": "להגיע במיוחד מטאיפיי רק בשביל זה. שווה כשמשלבים עם יה-ליו.",
-   "shot": "דוכן הברווז עם המקדש ברקע.",
-   "tip": "אוטובוס 716 של קו הטיולים מטמסוי עוצר ליד הרחוב, אבל מנובמבר עד אפריל הוא נוסע רק בסופי שבוע ובחגים.",
-   "category": "food",
-   "tags": [
-    "ברווז",
-    "מקדש",
-    "עיירה",
-    "צהריים"
-   ],
-   "coords": [
-    25.222,
-    121.63837
-   ],
-   "address": "新北市金山區金包里街",
-   "sources": [
-    {
-     "title": "金山老街交通攻略",
-     "url": "https://www.linego.me/news/7327",
-     "lang": "zh"
-    },
-    {
-     "title": "金山老街 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%B1%B1%E8%80%81%E8%A1%97",
-     "lang": "zh"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "אוכל של מקומיים בעיירה, בלי מאמץ.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "אוטובוס 1815 מתחנת טאיפיי המרכזית לתחנת 金山區公所 (כ-NT$118-145), או 862 מקילונג ומטמסוי.",
-   "duration": "שעה וחצי",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "משפחות ורוכבים טאיוואנים, בעיקר בסופי שבוע."
-  },
-  {
-   "id": "keelung-kanzaiding",
-   "name": {
-    "he": "שוק הדגים בלילה ושוק רן-אאי",
-    "local": "崁仔頂魚市・仁愛市場",
-    "en": "Kanzaiding Fish Market and Ren'ai Market"
-   },
-   "checked": "2026-12-25",
-   "summary": "מכירה פומבית של דגים ברחוב אחרי חצות, ובצהריים קומה שלמה של דוכני אוכל מקומיים.",
-   "body": [
-    "אחרי חצות הרחובות 孝一路 ו-孝二路 מתמלאים בארגזי קרח, והמתווכים צועקים מחירים לפי ג'ין טאיוואני, 600 גרם. אף אחד לא מציג כאן לתיירים.",
-    "בצהריים עולים לקומה השנייה של שוק רן-אאי (仁愛市場), כמה דקות משם: אטריות מוקפצות, כיסונים, קציצות דגים, סושי טרי וקפה בדלפקים קטנים של מקומיים. ==זו ארוחת הצהריים שהייתי בוחרת בקילונג==.",
-    "בזמן המכירה תעמדי בצד ואל תניפי יד, שלא תיחשב להצעת מחיר. אם אין לך איפה לישון בקילונג, תוותרי על הדגים. ואם צריך לבחור רק ביקור אחד, הצהריים הם הנוחים יותר. חלק מהדלפקים נסגרים כבר בשתיים או שלוש, אז אל תגיעי בסוף היום."
-   ],
-   "story": "השם 崁仔頂 כבר מופיע ברשימת השכונות של קילונג מתחילת המאה ה-20, בתקופה היפנית. הדגים שנוחתים בנמלים של העיר ומחוצה לה עוברים כאן דרך 'צועקים', אנשי ביניים שמוכרים ארגז אחרי ארגז בקצב מהיר, בין הדייג לבין בעלי דוכנים ומסעדות. לכן השוק חי דווקא כשהעיר ישנה.",
-   "do": [
-    {
-     "t": "לראות מכירה",
-     "x": "עומדים ליד אחד הדוכנים ברחוב 孝一路 אחרי 2:00 ומקשיבים למחיר עולה."
-    },
-    {
-     "t": "מרק עור דג",
-     "x": "בדוכן לילה בלי שם ליד 忠三路4之1号, מתחת לקשתות: 魚皮湯 ואטריות קארי."
-    },
-    {
-     "t": "קומה שנייה",
-     "x": "ביום נכנסים לשוק רן-אאי מאחת הפינות ועולים במדרגות. עושים סיבוב לפני שמזמינים."
-    },
-    {
-     "t": "טמפורה במדרגות",
-     "x": "ב-兩全天婦羅, ליד גרם המדרגות, 9:00-18:00. סגור בימי שני."
-    }
-   ],
-   "eat": [
-    {
-     "he": "אטריות מוקפצות",
-     "local": "炒麵",
-     "x": "אצל 阿嬌炒麵, דוכן B22 בקומה 2: טלה NT$90, מרק צדפות NT$60. סגור בימי שלישי."
-    },
-    {
-     "he": "כיסונים",
-     "local": "三鮮水餃",
-     "x": "אצל 林家, דוכן A29: NT$8 ליחידה, מ-8 יחידות. סגור בימי שני."
-    },
-    {
-     "he": "מרק עור דג",
-     "local": "魚皮湯",
-     "x": "בדוכן הלילה ליד 忠三路, עם צדפות ובצל ירוק."
-    }
-   ],
-   "best": "שוק הדגים מ-2:00 לפנות בוקר, לא ביום שני. לאוכל: שלישי עד שישי בצהריים, כי בשני הרבה דוכנים סגורים.",
-   "skip": "לבוא לשוק רן-אאי ביום שני. חלק גדול מהדלפקים הטובים סגור.",
-   "shot": "ארגזי הדגים והמנורות מעליהם, מהמדרכה, בלי להיכנס בין הסוחרים.",
-   "safety": "בלילה הרצפה רטובה ועגלות עוברות מהר. לבד, תישארי ברחובות המוארים של השוק ותסגרי מראש איפה ישנים.",
-   "tip": "אם את ישנה בקילונג, שוק הלילה של מיאוקואו, הדגים ומרק לפנות בוקר נמצאים כולם במרחק הליכה.",
-   "category": "food",
-   "tags": [
-    "דגים",
-    "ערב",
-    "שוק מקורה",
-    "מקומיים"
-   ],
-   "coords": [
-    25.12911,
-    121.74078
-   ],
-   "address": "基隆市仁愛區孝一路",
-   "sources": [
-    {
-     "title": "基隆崁仔頂魚市場",
-     "url": "https://ekangwoman.com/kanzaiding/",
-     "lang": "zh"
-    },
-    {
-     "title": "基隆仁愛市場美食",
-     "url": "https://www.kkday.com/zh-tw/blog/185202/asia-taiwan-keelung-renai-market",
-     "lang": "zh"
-    }
-   ],
-   "fit": 5,
-   "fitWhy": "שוק אמיתי של מקומיים, אוכל זול וכמעט בלי תיירים זרים.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת לקילונג (基隆), ומשם הליכה קצרה אל 愛三路 לשוק רן-אאי ואל 孝一路 לשוק הדגים. בלילה אין רכבות, אז ישנים בעיר.",
-   "hours": "שוק הדגים 1:00-7:00. דוכני הצהריים, כל אחד לפי שעותיו",
-   "closed": "שוק הדגים: ימי שני",
-   "duration": "שעה-שעתיים",
-   "rain": true,
-   "hidden": true,
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "סוחרים, טבחים ומקומיים. בסופי שבוע מגיעים גם טאיוואנים סקרנים מטאיפיי."
-  },
-  {
-   "id": "keelung-heping",
-   "name": {
-    "he": "פארק האי הֶפִּינְג",
-    "local": "和平島公園",
-    "en": "Heping Island Park"
-   },
-   "checked": "2026-12-25",
-   "summary": "אי קטן צמוד לקילונג, עם משטחי סלע סדוקים, פטריות אבן וים פתוח, ופחות קהל מביה-ליו.",
-   "body": [
-    "סלעים מוזרים בלי אוטובוסי תיירים: האי מחובר לקילונג בגשר, ובקצהו פארק חוף עם משטח גלים שהסדקים מחלקים לריבועים, כמו קוביות טופו.",
-    "זה קטן יותר מיה-ליו ואין בו כוכבת כמו ראש המלכה, אבל יש מקום. הולכים בשבילים ויושבים מול הגלים. בשפל רואים הרבה יותר, כי בגאות חלק גדול מהמשטח נעלם.",
-    "**הכניסה NT$120**. משלבים עם ג'נגבין שמעבר לגשר. בחורף הרוח חזקה והגלים גבוהים, ואז עדיף לוותר. ממבצר הספרדים לא נשאר מה לראות, ובמקומו עומדת מספנה. מי שרוצה שעה של ים, רוח וסלעים אחרי שוק צפוף תקבל בדיוק את זה."
-   ],
-   "story": "כאן התחילה ההיסטוריה האירופית של צפון טאיוואן: ב-1626 בנו הספרדים מבצר על האי, שבו חיו אז ילידים בני הבאסאי. חיו כאן אחר כך גם דייגים מאוקינאווה. ב-1947, בדיכוי של אירועי 28 בפברואר, נהרגו באי תושבים רבים, ביניהם כשלושים מהם. יש היום אנדרטה לדייגים מריוקיו.",
-   "do": [
-    {
-     "t": "משטח הריבועים",
-     "x": "בשפל יורדים אל משטח הסלע ('אלף מחצלות') ומסתכלים על הסדקים."
-    },
-    {
-     "t": "פטריות האבן",
-     "x": "מחפשים את הסלעים דמויי הפטרייה לאורך החוף."
-    },
-    {
-     "t": "באר הדרקון",
-     "x": "ליד הגשר ובשכונה נמצאת 龍目井 מ-1626, שהתושבים עדיין משתמשים בה."
-    },
-    {
-     "t": "מקדש טיאנהו",
-     "x": "מקדש קטן של אלת הים בשכונת האי."
-    }
-   ],
-   "best": "יום חול בהיר, סביב השפל.",
-   "skip": "לבוא ביום של גלים גבוהים. אזורים בחוף עלולים להיסגר, ואין טעם.",
-   "shot": "ריבועי הסלע בקדמה והים מאחור, כשהשמש נמוכה.",
-   "tip": "לפני שיוצאים, בודקים טבלת גאות. ההבדל בין שפל לגאות כאן גדול.",
-   "category": "photo",
-   "tags": [
-    "סלעים",
-    "ים",
-    "היסטוריה",
-    "שקט"
-   ],
-   "coords": [
-    25.16029,
-    121.76951
-   ],
-   "address": "基隆市中正區和平島",
-   "sources": [
-    {
-     "title": "和平島 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E5%92%8C%E5%B9%B3%E5%B3%B6",
-     "lang": "zh"
-    },
-    {
-     "title": "正濱漁港與和平島交通",
-     "url": "https://www.walkingisland.shop/post/zhengbin-harbor-transport",
-     "lang": "zh"
-    },
-    {
-     "title": "和平島地質公園攻略：門票、開放時間",
-     "url": "https://zoebitalk.com/keelung-heping-island-park/",
-     "lang": "zh"
-    }
-   ],
-   "fit": 3,
-   "fitWhy": "נוף ים בהליכה קלה, בלי הרבה מה לעשות מעבר לזה.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10
-   ],
-   "access": "מתחנת התחבורה של קילונג אוטובוס 101 לכיוון האי, או קו T99. מג'נגבין חוצים את הגשר.",
-   "hours": "מאי-אוקטובר 8:00-19:00, נובמבר-אפריל 8:00-18:00. כניסה אחרונה שעה לפני הסגירה",
-   "duration": "שעה וחצי",
-   "hidden": true,
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "משפחות מקילונג ומטאיפיי. מעט זרים.",
-   "price": "NT$120",
-   "priceAmount": 120
-  },
-  {
-   "id": "jinguashi-shuinandong",
-   "name": {
-    "he": "שוויננדונג: 13 הקומות והים הדו-צבעי",
-    "local": "水湳洞十三層遺址・陰陽海",
-    "en": "Shuinandong Smelter Ruins and Yin-Yang Sea"
-   },
-   "checked": "2026-12-25",
-   "summary": "חורבה ענקית של מפעל עפרות על צלע ההר, ומתחתיה מפרץ שהמים בו צהובים וכחולים.",
-   "body": [
-    "מתחת לג'ינגואשה, על כביש החוף, עומד שלד בטון בקומות מדורגות שנראה כמו עיר שהתרוקנה, ומולו מפרץ שבו כתם צהוב-חלודה מתמזג בכחול. זה הדבר הכי דרמטי באזור, ומעט אנשים יורדים אליו.",
-    "**אי אפשר להיכנס למפעל**: הוא מגודר ויש בו זיהום מתכות. מסתכלים מרחוק, מהתצפית ליד חניון שוויננדונג, או מביתן צ'אנגרן (長仁亭), כשלוש קומות של מדרגות, אם את רוצה פחות אנשים.",
-    "אין קופה, שער או שעות, ואפשר לעצור לעשר דקות או לשבת שעה. תבדקי את שעת האוטובוס הבא לפני שאת עולה לביתן, כי הקווים כאן לא תכופים. בחורף הרוח והגשם נכנסים למפרץ בכל הכוח, ובערפל לא רואים את הצבעים."
-   ],
-   "story": "ב-1933 נבנה כאן מפעל להפרדת עפרות הנחושת והזהב, שירד עם ההר ב-18 מפלסים, אף שקוראים לו '13 הקומות'. העפרה ירדה אליו ברכבל מהמכרות שלמעלה. החברה נסגרה ב-1987 והמבנה נשאר ריק. צבע הים לא בא מהמפעל בלבד: מים עשירים בברזל יורדים מההר, מתחמצנים ומצהיבים.",
-   "do": [
-    {
-     "t": "תצפית החניון",
-     "x": "יורדים בתחנת 水湳洞 ומצלמים את המפעל מול ההר."
-    },
-    {
-     "t": "ביתן צ'אנגרן",
-     "x": "עולים לתצפית בשכונת 長仁 לזווית גבוהה ושקטה."
-    },
-    {
-     "t": "הים הדו-צבעי",
-     "x": "מסתכלים מהתצפיות אל מפרץ ליאנדונג ומחפשים את קו המפגש בין הצבעים."
-    },
-    {
-     "t": "מפל הזהב",
-     "x": "בדרך חזרה לג'ינגואשה, המפל הכתום (黃金瀑布) שמזין את הצבע."
-    }
-   ],
-   "best": "יום בהיר באביב או בסתיו, אחר הצהריים. אחרי ימים גשומים צבעי הים משתנים בעוצמתם.",
-   "skip": "לחפש פרצה בגדר. זה אסור ומזוהם.",
-   "shot": "מביתן צ'אנגרן, עם המפעל משמאל והים הצהוב-כחול מתחת.",
-   "tip": "פעם האירו את החורבה בערבים, 18:00-21:00, במסגרת פרויקט שתוכנן עד 2023. לא כדאי לתכנן ערב סביב התאורה.",
-   "category": "history",
-   "tags": [
-    "חורבה",
-    "מכרות",
-    "ים",
-    "תעשייה"
-   ],
-   "coords": [
-    25.12033,
-    121.86375
-   ],
-   "address": "新北市瑞芳區濂洞里",
-   "sources": [
-    {
-     "title": "水湳洞十三層遺址",
-     "url": "https://bobbytravel.tw/13-levels-ruins/",
-     "lang": "zh"
-    },
-    {
-     "title": "水湳洞選煉廠遺址 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E6%B9%B3%E6%B4%9E%E9%81%B8%E7%85%89%E5%BB%A0%E9%81%BA%E5%9D%80",
-     "lang": "zh"
-    },
-    {
-     "title": "水湳洞 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E6%B9%B3%E6%B4%9E",
-     "lang": "zh"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "היסטוריה תעשייתית ונוף חזק, מעט הליכה.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "אוטובוס 856 מתחנת הרכבת רוויפאנג, או 826, לתחנת 水湳洞.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "duration": "שעה",
-   "hidden": true,
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "צלמים וטאיוואנים בטיול כביש. מעט זרים."
-  },
-  {
-   "id": "shiding-old-street",
-   "name": {
-    "he": "שידינג, רחוב הטופו על הנחל",
-    "local": "石碇老街",
-    "en": "Shiding Old Street"
-   },
-   "category": "village",
-   "coords": [
-    24.99074,
-    121.66075
-   ],
-   "address": "新北市石碇區石碇東街",
-   "summary": "כפר נחל קטן בהרי התה, עם בתים על כלונסאות, רחוב מקורה וטופו. שעה מטאיפיי ומרגיש רחוק בהרבה.",
-   "body": [
-    "שידינג היא מה שקורה לעיירה כשהדרך הראשית עוברת למקום אחר. נשארו שני רחובות קצרים, מזרחי ומערבי, נחל באמצע, ובתים שעומדים מעליו על עמודים.",
-    "הייתי באה לכאן ביום שג'יופן נשמעת לך כמו עונש. אוכלים טופו, שואלים על תה פאוג'ונג (包種茶) שגדל בסביבה, והולכים לאט לאורך המים. אין כאן רשימה של אטרקציות, וזה העניין: כאן הייתי יושבת שעה ולא עושה כלום.",
-    "מי שרוצה שוק גדול או חנויות תתאכזב. בגשם קטע מהרחוב המזרחי מקורה, אבל האבנים ליד הנחל חלקות.",
-    "איך הייתי עושה את זה: מגיעה לקראת אחת עשרה, מטיילת קודם ברחוב המזרחי, אוכלת, ורק אז חוצה למערבי. את התה משאירה לסוף, כשהרגליים כבר רוצות כיסא."
-   ],
-   "tip": "בדרך חזרה, אותו אוטובוס עובר באזור ג'ינגמיי, כך שאפשר לסיים את היום בשוק הלילה של השכונה.",
-   "tags": [
-    "טופו",
-    "תה",
-    "נחל",
-    "שקט"
-   ],
-   "story": "פעם עברה כאן הדרך מטאיפיי אל יילאן, וסוחרים ופועלים עצרו לישון ולאכול. תה ופחם פרנסו את המקום, וחנויות כמו נפחייה ובית טופו ותיק עדיין נזכרות בשם. יש אומרים שזה הרובע עם הכי הרבה מקדשים בטאיוואן, בערך מאה, מפוזרים בין ההרים.",
-   "do": [
-    {
-     "t": "הרחוב המזרחי",
-     "x": "מחפשים את הקטע שבו הבתים סוגרים מעל הראש והרחוב נהפך למסדרון."
-    },
-    {
-     "t": "בתי הכלונסאות",
-     "x": "עוברים לצד השני של הנחל ומסתכלים איך הבתים נשענים על עמודים."
-    },
-    {
-     "t": "הנפחייה",
-     "x": "הנפחייה הוותיקה נמצאת ברשימת החנויות המקומיות. אם היא עובדת, עומדים בפתח."
-    },
-    {
-     "t": "כוס תה",
-     "x": "מתיישבים בבית תה ומבקשים פאוג'ונג מקומי, תה ירוק-צהוב ופרחוני."
-    }
-   ],
-   "eat": [
-    {
-     "he": "טופו של שידינג",
-     "local": "石碇豆腐",
-     "x": "המאכל של המקום. מזמינים אותו פשוט, כדי לטעום את הסויה."
-    },
-    {
-     "he": "אטריות חוט ידניות",
-     "local": "手工麵線",
-     "x": "אטריות דקות של משפחה מקומית. יש להן מסורת של מתיחה ביד."
-    }
-   ],
-   "best": "בצהריים, באמצע השבוע. בסופי שבוע מגיעות משפחות מטאיפיי והרחוב הצר מתמלא.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "בעיקר טאיוואנים מהעיר שבאים לאכול טופו, ומעט מאוד זרים.",
-   "fit": 4,
-   "fitWhy": "כפר קטן, אוכל פשוט וקצב איטי, כמעט בלי הליכה.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "access": "אוטובוס 666 מאזור תחנת המטרו Jingmei, בערך שעה.",
-   "duration": "שעתיים-שלוש",
-   "hidden": true,
-   "sources": [
-    {
-     "title": "石碇商圈 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E7%A2%87%E5%95%86%E5%9C%88",
-     "lang": "zh"
-    },
-    {
-     "title": "書透茶香 - 遊記",
-     "url": "https://vocus.cc/article/63c8d3a3fd89780001332e26",
-     "lang": "zh"
-    }
-   ],
-   "effort": "easy",
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "fulong-caoling-tunnel",
-   "name": {
-    "he": "פולונג: המנהרה הישנה וקופסת האוכל",
-    "local": "福隆・舊草嶺隧道",
-    "en": "Fulong and the Old Caoling Tunnel"
-   },
-   "category": "food",
-   "coords": [
-    25.01599,
-    121.94488
-   ],
-   "address": "新北市貢寮區福隆車站",
-   "summary": "תחנת רכבת שמוכרים ליד הפתח שלה קופסאות אוכל חמות, ומנהרת רכבת בת יותר משני קילומטרים שאפשר לעבור בה.",
-   "body": [
-    "טאיוואנים נוסעים לפולונג בשביל שני דברים, ואחד מהם הוא ארוחת צהריים בקופסה. ==קופסת האוכל של פולונג== (福隆便當) נמכרת בכמה חנויות מול היציאה מהתחנה: אורז, ומעליו כמה סוגי תוספות, אוכלים כשזה עוד חם.",
-    "הדבר השני הוא המנהרה. שוכרים אופניים ליד התחנה ורוכבים בתוכה, בקור ובאור עמום, עד הצד של יילאן. זו רכיבה שטוחה, לא ספורט. מי שלא רוכבת יכולה ללכת בה ברגל, אבל **רק בימי חול**.",
-    "יש כאן גם חוף, אבל הייתי באה מחוץ לקיץ, כשהעיירה שקטה והקופסה היא כל התוכנית.",
-    "הסדר שנוח: רכבת בבוקר, קופסה, מנהרה, ושוב רכבת לפני הערב. אפשר גם להפוך ולאכול אחרי, אבל בצהריים התור בחנויות ארוך יותר. ביום גשם חזק תוותרי, כי הדרך מהתחנה אל המנהרה פתוחה לשמיים."
-   ],
-   "tip": "את האופניים שוכרים בחנויות ליד התחנה או בדרך למנהרה. הדרך מתחילה בכביש הקטן שלצד התחנה.",
-   "tags": [
-    "קופסת אוכל",
-    "רכבת",
-    "אופניים",
-    "מנהרה"
-   ],
-   "story": "המנהרה נחפרה בין 1921 ל-1924 כדי לחבר את קו יילאן, ובזמנה הייתה מנהרת הרכבת הארוכה בטאיוואן. בחפירה התפרצה מלריה, ואחד המפקחים היפנים מת מקדחת לפני שראה רכבת עוברת. ב-1985 נפתחה מנהרה חדשה והישנה ננטשה, עד שב-2008 חזרה לחיים כשביל אופניים.",
-   "do": [
-    {
-     "t": "קופסה מהתחנה",
-     "x": "משווים רגע בין החנויות שמול היציאה וקונים קופסה אחת. אוכלים לפני הרכיבה או אחריה."
-    },
-    {
-     "t": "שער הכניסה",
-     "x": "מעל הפתח הצפוני חקוק 制天險, בערך ״להכניע את המכשול״, בכתב של מנהל הרכבות היפני."
-    },
-    {
-     "t": "בתוך המנהרה",
-     "x": "2,167 מטר של קשתות לבנים. לוקחים שכבה דקה, בפנים קריר ולח."
-    },
-    {
-     "t": "היציאה הדרומית",
-     "x": "בצד השני כתוב 白雲飛處, ״המקום שבו עפים עננים לבנים״, ושם הים נפתח."
-    }
-   ],
-   "eat": [
-    {
-     "he": "קופסת אוכל של פולונג",
-     "local": "福隆便當",
-     "x": "בחנויות מול תחנת הרכבת. נחשבת אחת מקופסאות הרכבת המוכרות בטאיוואן."
-    }
-   ],
-   "best": "יום חול בבוקר, באביב או בסתיו. אז מותר גם ללכת ברגל והמנהרה שקטה.",
-   "skip": "לרכוב עד הסוף ואז את כל לולאת 32 הקילומטרים של החוף. המנהרה הלוך ושוב מספיקה.",
-   "shot": "בפתח המנהרה, מבחוץ פנימה, כשקשתות הלבנים מתכנסות לנקודה.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "משפחות ורוכבים טאיוואנים, בעיקר בסופי שבוע ובקיץ.",
-   "fit": 4,
-   "fitWhy": "אוכל של רכבת, היסטוריה ומנהרה קרירה. צריך לאהוב נסיעה ארוכה.",
-   "months": [
-    3,
-    4,
-    5,
-    9,
-    10,
-    11
-   ],
-   "access": "רכבת רגילה (區間車) בקו יילאן לתחנת פולונג (福隆), מטאיפיי או מרוויפאנג. המנהרה מתחילה בדרך קטנה ליד התחנה.",
-   "hours": "אוקטובר-מאי 8:30-17:00, יוני-ספטמבר 8:30-17:30",
-   "duration": "חצי יום",
-   "sources": [
-    {
-     "title": "舊草嶺隧道 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E8%88%8A%E8%8D%89%E5%B6%BA%E9%9A%A7%E9%81%93",
-     "lang": "zh"
-    },
-    {
-     "title": "舊草嶺隧道自行車道 - 輕旅行",
-     "url": "https://travel.yam.com/article/132843",
-     "lang": "zh"
-    },
-    {
-     "title": "福隆車站 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E9%9A%86%E8%BB%8A%E7%AB%99",
-     "lang": "zh"
-    }
-   ],
-   "effort": "easy",
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "keelung-baimiweng",
-   "name": {
-    "he": "מבצר באימי-וונג מעל הנמל",
-    "local": "白米甕砲台",
-    "en": "Baimiweng Fort"
-   },
-   "category": "history",
-   "coords": [
-    25.15535,
-    121.743
-   ],
-   "address": "基隆市中山區太白莊",
-   "summary": "סוללת תותחים יפנית מעל פתח הנמל של קילונג: בטון ישן, דשא, ומבט על הים והאוניות. חינם.",
-   "body": [
-    "המבצר הזה הוא המקום שבו מבינים למה כולם רצו את קילונג. עומדים בין ארבע עמדות תותח עגולות, ולמטה נפתח הנמל אל הים.",
-    "אין כאן הרבה הסברים ואין קהל, רק שרידים משוקמים, שביל וספסלים. ==השקיעה== היא הסיבה שהמקומיים עולים. הייתי מביאה משהו מהשוק ואוכלת כאן.",
-    "הדרך בעלייה והאוטובוס לא נוח, אז עולים במונית ויורדים ברגל אם מתחשק. ביום של גשם ורוח תדלגי: אין איפה להסתתר ורואים מעט.",
-    "זה משתלב טוב בסוף יום בקילונג: צהריים בשוק רן-אאי, אחר הצהריים למבצר, ובערב חזרה למטה לשוק מיאוקואו. למי שאוהבת היסטוריה צבאית יש כאן יותר ממה שנראה, ולמי שלא, זה בעיקר ספסל עם נוף מצוין."
-   ],
-   "tip": "בקרבת מקום נמצא מגדלור קילונג, ומאז השיקום שבילים מקשרים את המבצר לנקודות נוספות בגבעה.",
-   "tags": [
-    "מבצר",
-    "נוף",
-    "שקיעה",
-    "חינם"
-   ],
-   "story": "היפנים בנו כאן ב-1900 עד 1902 מבצר חדש, כשהתכוננו למלחמה מול רוסיה, והציבו ארבעה תותחים לטווח של כמעט תשעה קילומטרים. זה היה המבצר הראשון במערך של קילונג שקיבל תותחים. אחרי 1945 ישב בו צבא טאיוואן עד שנות החמישים, והשיקום המלא הושלם רק ב-2021.",
-   "do": [
-    {
-     "t": "עמדות התותח",
-     "x": "ארבע עמדות בשורה. נכנסים לאחת ורואים את הגומחות שבהן אחסנו פגזים."
-    },
-    {
-     "t": "מחסני התחמושת",
-     "x": "שני חדרים מקומרים עם קירות עבים מאוד. בפנים קריר."
-    },
-    {
-     "t": "התצפית",
-     "x": "בגבעה המערבית שוחזרה עמדת תצפית משוריינת, שממנה כיוונו את האש."
-    },
-    {
-     "t": "מבט לנמל",
-     "x": "מחפשים מולך את אי הפינג ואת האוניות שנכנסות."
-    }
-   ],
-   "best": "אחר צהריים של יום בהיר, לקראת שקיעה.",
-   "shot": "מאחורי עמדת תותח, כשהקשת שלה ממסגרת את הים.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "זוגות וצלמים מקילונג. ביום חול אפשר להיות כמעט לבד.",
-   "fit": 3,
-   "fitWhy": "היסטוריה ונוף בלי קהל, אבל צריך מונית ואין מה לאכול למעלה.",
-   "months": [
-    3,
-    4,
-    5,
-    9,
-    10,
-    11
-   ],
-   "access": "מתחנת קילונג (基隆) במונית קצרה. האוטובוסים בכיוון לא נוחים ומשאירים קטע בעלייה.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "פתוח כל היום",
-   "duration": "שעה",
-   "hidden": true,
-   "safety": "אחרי רדת החשכה הדרך ריקה, אז כדאי לתאם מונית חזרה מראש.",
-   "sources": [
-    {
-     "title": "白米甕砲台 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E7%B1%B3%E7%94%95%E7%A0%B2%E5%8F%B0",
-     "lang": "zh"
-    },
-    {
-     "title": "基隆景點攻略",
-     "url": "https://www.tripool.app/articles/keelung-attractions",
-     "lang": "zh"
-    }
-   ],
-   "effort": "easy",
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "shimen-fuguei-cape",
-   "name": {
-    "he": "כף פוגוויי ונמל הסרטנים פוג'י",
-    "local": "富貴角燈塔・富基漁港",
-    "en": "Cape Fugui and Fuji Fishing Port"
-   },
-   "category": "food",
-   "coords": [
-    25.29835,
-    121.53759
-   ],
-   "address": "新北市石門區富貴角",
-   "summary": "הקצה הצפוני ביותר של האי, מגדלור בפסים שחור-לבן, ולידו נמל שקונים בו סרטנים ומבשלים אותם ליד.",
-   "body": [
-    "זה יום של רוח ואוכל. הולכים אל המגדלור בפסים, עומדים בנקודה הצפונית של טאיוואן, ומגלים שהסלעים כאן שטוחים וחדים כאילו ליטשו אותם. זה בדיוק מה שקרה, הרוח.",
-    "אחר כך פוג'י (富基漁港): אולם דגים שקונים בו ==סרטנים== לפי משקל, ובדוכן הסמוך מבשלים אותם תמורת תשלום. לאדם אחד זה הרבה סרטן, אז עדיף לבוא בזוג או לבקש אחד קטן. תשאלי מחיר לפני ששוקלים.",
-    "בחורף הרוח כאן חזקה מאוד ויש הרבה ערפל. מי שלא אוהבת פירות ים תמצא כאן מגדלור ותו לא.",
-    "הייתי הולכת קודם למגדלור, כדי להגיע לאולם הדגים רעבה ופרועה מהרוח. זה יום ארוך בגלל האוטובוס, אז אל תוסיפי לו עוד יעד מלבד עצירה אחת בג'ינשאן בדרך."
-   ],
-   "tip": "בימי ערפל של סתיו וחורף אפשר לשמוע את צופר המגדלור, צליל ארוך פעם בחצי דקה.",
-   "tags": [
-    "מגדלור",
-    "סרטנים",
-    "חוף",
-    "רוח"
-   ],
-   "story": "המגדלור נבנה ב-1896 וב-1897, השני בטאיוואן בתקופה היפנית, בגלל כבל תת-ימי שחיבר את האי ליפן. את כל החומרים הביאו מיפן, ואת הפסים צבעו כדי שייראה בערפל. הוא נפגע בהפצצות, שימש אחר כך בסיס מכ\"ם סגור, ונפתח לקהל רק ב-2015. את שם הכף נתנו ככל הנראה ההולנדים: Hoek, כף.",
-   "do": [
-    {
-     "t": "השביל למגדלור",
-     "x": "הולכים בנחת אל הקצה. זה שביל קצר ושטוח לאורך החוף."
-    },
-    {
-     "t": "אבני הרוח",
-     "x": "מסתכלים על הסלעים הכהים עם הפאות החדות, לבה ישנה שהרוח שייפה."
-    },
-    {
-     "t": "אולם הדגים",
-     "x": "בפוג'י עושים סיבוב בין הבריכות לפני שבוחרים, ושואלים כמה עולה גם הבישול."
-    },
-    {
-     "t": "מבט למערב",
-     "x": "מהנמל רואים את מפרץ באישה ואת החול שלו."
-    }
-   ],
-   "eat": [
-    {
-     "he": "סרטן פרחים",
-     "local": "花蟹",
-     "x": "המוכר של פוג'י. קונים באולם ומבשלים בדוכן הסמוך. בסתיו הוא בשיאו."
-    },
-    {
-     "he": "סרטן שלוש נקודות",
-     "local": "三點蟹",
-     "x": "קטן וזול יותר, טוב למנה של אחת."
-    }
-   ],
-   "best": "ספטמבר עד נובמבר, יום חול בצהריים. אז עונת הסרטנים ומזג האוויר עדיין נוח.",
-   "skip": "להגיע בשביל המגדלור בלבד ביום ערפל. מעט מאוד רואים.",
-   "shot": "המגדלור מהשביל שלמרגלותיו, כשהגלים בקדמה.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "משפחות טאיוואניות שבאות לאכול פירות ים, בעיקר בסופי שבוע.",
-   "fit": 3,
-   "fitWhy": "אוכל ים במקור ונוף חזק, אבל רחוק ומשתלם יותר בחברה.",
-   "months": [
-    3,
-    4,
-    5,
-    9,
-    10,
-    11
-   ],
-   "access": "אוטובוס 862 בין טמסוי, ג'ינשאן וקילונג, וירידה באזור פוג'י. משם הליכה למגדלור.",
-   "duration": "שלוש שעות",
-   "sources": [
-    {
-     "title": "富貴角燈塔 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E5%AF%8C%E8%B2%B4%E8%A7%92%E7%87%88%E5%A1%94",
-     "lang": "zh"
-    },
-    {
-     "title": "富基漁港 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E5%AF%8C%E5%9F%BA%E6%BC%81%E6%B8%AF",
-     "lang": "zh"
-    },
-    {
-     "title": "萬里金山石門路線",
-     "url": "https://www.funtime.com.tw/blog/funtime/wanli-chinshan-shimen-route",
-     "lang": "zh"
-    }
-   ],
-   "effort": "easy",
-   "checked": "2026-12-25"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "jinshan-juming-museum",
-   "name": {
-    "he": "מוזיאון ג'ו מינג",
-    "local": "朱銘美術館",
-    "en": "Juming Museum"
-   },
-   "category": "art",
-   "coords": [
+   "en": "Juming Museum",
+   "local": "朱銘美術館",
+   "he": "מוזיאון ג'ו מינג",
+   "ll": [
     25.24422,
     121.61122
    ],
+   "cat": "art",
+   "art": "museum",
    "address": "新北市金山區西勢湖2號",
-   "summary": "גן פסלים ענק על צלע הר מעל ג'ינשאן: דמויות טאי צ'י מאבן וברונזה, חיילי פלדה, והים ברקע.",
-   "body": [
-    "אם מוזיאונים סגורים מעייפים אותך, זה ההפך: רוב האמנות בחוץ, על דשא, ואפשר להקיף אותה. **כ-8 הקטרים** פתוחים לסיור, אז יש איפה להתפזר.",
-    "==סדרת הטאי צ'י== היא מה שעשה את ג'ו מינג מפורסם: גושים ענקיים שנראים חתוכים בגרזן, ובכל זאת תפוסים באמצע תנועה. לידה עומדות דמויות מנירוסטה מסדרת ״העולם האנושי״, ביניהן חיילים, שמשקפות אותך בחזרה.",
-    "זה יום שמש. בגשם נשארים עם האולמות הפנימיים, וזה חבל על מחיר הכניסה. יש עליות, כי האתר בנוי על מדרון, אבל בקצב איטי זה קל.",
-    "תביאי מים וכובע, כי הצל מוגבל. שעתיים מספיקות למי שעוברת בקצב, ושלוש למי שאוהבת לשבת על הדשא מול פסל אחד ולהבין אם הוא דוחף או נופל."
-   ],
-   "tip": "בג'ינשאן, בבית הקברות ג'ינבאושאן, קבורה הזמרת טרזה טנג (鄧麗君), ושם משמיעים את שיריה. מעריצות יכולות להקדיש לזה עוד שעה.",
-   "tags": [
-    "פסלים",
-    "גן",
-    "אמנות",
-    "נוף"
-   ],
-   "story": "ג'ו מינג התחיל כשוליה של מגלף במקדשים, ורק אחר כך למד פיסול אמנותי. את המקום הוא קנה כדי לאחסן את העבודות הגדולות שלו, שהלכו והתרבו, ומשם נולד הרעיון לפתוח אותו לקהל. התכנון והבנייה נמשכו 12 שנים, והמוזיאון נפתח ב-1999. היום זה מוזיאון הפסלים הפתוח הגדול בטאיוואן.",
-   "do": [
-    {
-     "t": "מרכז השירות",
-     "x": "לוקחים מפה. השטח הפתוח גדול וקל לפספס חלקים."
-    },
-    {
-     "t": "כיכר הטאי צ'י",
-     "x": "מתחילים כאן. עומדים מתחת לקשת של שתי דמויות נשענות זו על זו."
-    },
-    {
-     "t": "כיכר האדם",
-     "x": "דמויות הנירוסטה והחיילים. מחפשים את ההשתקפות שלך בהם."
-    },
-    {
-     "t": "אולם המוזיאון",
-     "x": "בפנים יש גם עבודות של אמנים אחרים, ביניהם פיקאסו, מירו ווורהול."
-    },
-    {
-     "t": "מבט לים",
-     "x": "מהחלק הגבוה רואים את ג'ינשאן והחוף."
-    }
-   ],
-   "best": "בוקר בהיר, מהפתיחה ב-10:00.",
-   "skip": "ביום של גשם חזק. כמעט הכול בחוץ.",
-   "shot": "מתחת לקשת הטאי צ'י, מלמטה למעלה, עם שמיים בלבד ברקע.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "משפחות טאיוואניות, סטודנטים לאמנות ומעט זרים. השטח גדול ולא מרגיש צפוף.",
-   "fit": 4,
-   "fitWhy": "אמנות בחוץ עם נוף. טוב ביום יפה, פחות ביום חם מאוד.",
    "months": [
     3,
     4,
@@ -1745,12 +580,45 @@
     11,
     12
    ],
-   "access": "אוטובוס 1815, 862 או 716 לתחנת 金山區公所, ומשם הסעה חינם של המוזיאון מול מרכז התרבות והקשישים הסמוך.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 350,
+   "fame": 3,
+   "fit": 4,
+   "rank": 6,
+   "short": "Huge hillside sculpture park facing the sea",
+   "desc": "Most of the art is outdoors on about 8 hectares of grass, so you can walk around it. Ju Ming is famous for the Taichi series: giant blocks that look axe-cut yet caught mid-movement. There are stainless steel figures too. The slopes are easy at a slow pace.",
+   "do": [
+    {
+     "t": "Taichi Square",
+     "x": "Start here, under the arch of two figures leaning on each other."
+    },
+    {
+     "t": "Living World figures",
+     "x": "Steel people and soldiers that reflect you back."
+    },
+    {
+     "t": "Indoor hall",
+     "x": "Work by other artists too, including Picasso, Miro and Warhol."
+    }
+   ],
+   "eat": [],
+   "story": "Ju Ming started as an apprentice to a temple woodcarver and only later studied art sculpture. He bought this land to store his growing collection of large works, and the idea of opening it to the public followed. Planning and building took 12 years, and it opened in 1999.",
+   "best": "A clear morning from the 10:00 opening.",
+   "tip": "Bring water and a hat, as shade is limited. Fans of singer Teresa Teng (鄧麗君) can add an hour at her Jinshan grave.",
+   "skip": "A day of heavy rain. Almost everything is outside.",
+   "getThere": "Bus 1815, 862 or 716 to 金山區公所, then the museum's free shuttle opposite the neighbouring cultural and seniors' centre.",
+   "hours": "10:00-17:00, last entry 16:00",
+   "closed": "Mondays",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
    "price": "NT$350",
-   "priceAmount": 350,
-   "hours": "10:00-17:00, כניסה אחרונה 16:00",
-   "closed": "ימי שני",
-   "duration": "שעתיים-שלוש",
+   "time": "2 to 3 hours",
+   "warn": null,
    "sources": [
     {
      "title": "朱銘美術館 - Wikipedia",
@@ -1768,62 +636,607 @@
      "lang": "zh"
     }
    ],
-   "effort": "easy",
-   "checked": "2026-12-25"
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-jinguashi",
+   "en": "Jinguashi Gold Museum",
+   "local": "金瓜石・黃金博物館",
+   "he": "ג'ינגואשה ומוזיאון הזהב",
+   "ll": [
+    25.10738,
+    121.85771
+   ],
+   "cat": "history",
+   "art": "museum",
+   "address": "新北市瑞芳區金光路8號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 7,
+   "short": "Quiet mining town with a gold museum",
+   "desc": "A former mining town a few bus stops past Jiufen, with a museum and short paths above the sea. Most people never continue here, which makes it a calm alternative to the crowded lanes. The museum spreads over several buildings, but you spend most of the time indoors.",
+   "do": [
+    {
+     "t": "Touch the gold",
+     "x": "A 220 kg gold bar on the second floor of the Gold Building at 黃金博物館."
+    },
+    {
+     "t": "Hilltop path",
+     "x": "報時山步道: about 166 metres of steps, 5 minutes, and views all round."
+    },
+    {
+     "t": "Carry on downhill",
+     "x": "The same 965 bus stops at Jiufen, so visit it in the afternoon."
+    }
+   ],
+   "eat": [],
+   "story": "Gold turned up in Jiufen in 1892 and in the Jinguashi ore body a year later. Unlike next door, where work was split among contractors, the owners here ran the mine themselves. Copper followed in the 20th century. Prisoners of war were forced to work here in the Second World War.",
+   "best": "A weekday at the 9:30 opening. At weekends the buses from Jiufen are full.",
+   "tip": "Get off at 金瓜石(黃金博物館) on bus 965. Start here in the morning and reach Jiufen hungry.",
+   "skip": "The Teapot Mountain trail (無耳茶壺山), especially in rain: it is a real hike on gravel and wet steps.",
+   "getThere": "Bus 965 (台灣好行) from near Ximen metro or Banqiao, straight to the 金瓜石 stop by the museum.",
+   "hours": "Weekdays 9:30-17:00, weekends 9:30-18:00",
+   "closed": "Gold Museum: first Monday of the month",
+   "closedDays": [
+    {
+     "d": 1,
+     "n": [
+      1
+     ],
+     "part": true
+    }
+   ],
+   "price": null,
+   "time": null,
+   "warn": null,
+   "sources": [
+    {
+     "title": "台灣好行九份金瓜石線景點推薦",
+     "url": "https://travel.yam.com/article/135427",
+     "lang": "zh"
+    },
+    {
+     "title": "金瓜石怎麼玩",
+     "url": "https://uptogo.com.tw/旅遊/金瓜石怎麼玩？/",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "pingxi-jingtong",
+   "en": "Jingtong and Pingxi",
+   "local": "菁桐・平溪老街",
+   "he": "ג'ינגטונג ופינגשי",
+   "ll": [
+    25.02398,
+    121.72387
+   ],
+   "cat": "village",
+   "art": "village",
+   "address": "新北市平溪區菁桐里菁桐車站",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 5,
+   "rank": 8,
+   "short": "End of the line, without Shifen's crush",
+   "desc": "If Shifen feels like a lantern production line, stay on the train. Jingtong, where the track ends, and Pingxi just before it are the calm version of the same valley. A small diesel train crawls past bridges, a stream and forest. Jingtong's dark wooden station is the reason to come.",
+   "do": [
+    {
+     "t": "The wooden station",
+     "x": "Photograph it from platform and street, then stamp your notebook."
+    },
+    {
+     "t": "Lantern museum",
+     "x": "A small museum near the old street. Closed on Wednesdays."
+    },
+    {
+     "t": "Stop in Pingxi",
+     "x": "On the way back, walk the old street under the tracks."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Grilled sausage",
+     "local": "香腸",
+     "x": "On a stick, on Pingxi old street."
+    },
+    {
+     "name": "Chicken roll",
+     "local": "雞捲",
+     "x": "Fried, from 楊家雞捲 in Jingtong, 9:15-17:15."
+    }
+   ],
+   "story": "The station opened on 1 October 1929 as Jingtong of the pit, meaning the mine. The whole line was built to get coal out of the valley, and passengers were an extra. The name was shortened in 1962, and the building was listed for preservation in 2003.",
+   "best": "A weekday afternoon, after the groups get off at Shifen. Not Wednesday if the museum matters.",
+   "tip": "Do the line backwards: Jingtong first, then Pingxi, and Shifen on the way back. Don't leave Jingtong for the evening.",
+   "skip": "Coming during the lantern festival without checking train arrangements. In 2027 the dates are 20 and 27 February.",
+   "getThere": "Train to Ruifang (瑞芳), then the Pingxi line to the last station, Jingtong. Line day pass NT$80.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [
+    {
+     "d": 3,
+     "part": true
+    }
+   ],
+   "price": null,
+   "time": "1 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "菁桐車站 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E8%8F%81%E6%A1%90%E8%BB%8A%E7%AB%99",
+     "lang": "zh"
+    },
+    {
+     "title": "平溪線景點一日遊",
+     "url": "https://gofunit.com/%e5%b9%b3%e6%ba%aa%e7%b7%9a%e6%99%af%e9%bb%9e%e4%b8%80%e6%97%a5%e9%81%8a/",
+     "lang": "zh"
+    },
+    {
+     "title": "平溪天燈節 2027",
+     "url": "https://dannypingu.com/2026/11/27/pingxi-sky-lantern-festival/",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "keelung-zhengbin",
+   "en": "Zhengbin Port Color Houses",
+   "local": "正濱漁港彩色屋",
+   "he": "הבתים הצבעוניים בנמל ג'נגבין",
+   "ll": [
+    25.15251,
+    121.769
+   ],
+   "cat": "photo",
+   "art": "food",
+   "address": "基隆市中正區正濱路",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 9,
+   "short": "Painted houses on a working fishing harbour",
+   "desc": "A real harbour with a coat of paint: a short row of coloured houses reflected in the water, facing large fishing boats. The photo takes ten minutes, so come for a coffee by the water and a wander among the boats. Don't expect a whole street of shops.",
+   "do": [
+    {
+     "t": "View from across",
+     "x": "Stand on the far side of the water, then cross to the houses."
+    },
+    {
+     "t": "Among the boats",
+     "x": "Walk the quay. Most boats go to sea for one to three months."
+    },
+    {
+     "t": "Cross to Heping",
+     "x": "Take the bridge, first built in 1934, to the island park."
+    }
+   ],
+   "eat": [],
+   "story": "In 1934 the Japanese finished what was then the biggest fishing port in northern Taiwan, with an auction market, a radio station and fishermen's houses. The island opposite shields it from the northeast wind, so ships were already anchoring here in Spanish and Dutch times.",
+   "best": "Morning, when the water is calm and reflects the houses. The colours still stand out under grey skies.",
+   "tip": "Buses leave from Keelung's bus terminal, on the Zhongshan Road side (中山一路), not from inside the train station.",
+   "skip": "Climbing into abandoned buildings nearby for a photo.",
+   "getThere": "Bus 103 or 104 from Keelung to 中正路正濱路口, then two minutes on foot. T99 also stops at the harbour.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": "People work here with ropes, ice and engines. Give them room and ask before close-up photos.",
+   "sources": [
+    {
+     "title": "正濱漁港 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E6%AD%A3%E6%BF%B1%E6%BC%81%E6%B8%AF",
+     "lang": "zh"
+    },
+    {
+     "title": "正濱漁港交通攻略",
+     "url": "https://www.walkingisland.shop/post/zhengbin-harbor-transport",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "keelung-badouzi",
+   "en": "Badouzi Station and Marine Museum",
+   "local": "八斗子車站・國立海洋科技博物館",
+   "he": "תחנת באדוזה ומוזיאון הים",
+   "ll": [
+    25.14075,
+    121.79697
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "基隆市中正區北寧路367號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 200,
+   "fame": 3,
+   "fit": 3,
+   "rank": 10,
+   "short": "Seaside platform and a marine museum",
+   "desc": "Badouzi is one open platform facing nothing but sea, good for a quarter of an hour. The real substance is one stop earlier: the National Museum of Marine Science and Technology, with halls on shipping, fishing and the deep, inside an old power station. A good rainy day.",
+   "do": [
+    {
+     "t": "Platform by the sea",
+     "x": "Get off at Badouzi, look, and check when the next train comes."
+    },
+    {
+     "t": "Museum halls",
+     "x": "Start with the marine environment and deep sea halls in the main building."
+    },
+    {
+     "t": "Chaojing Park",
+     "x": "On a dry day, walk the lawns above the sea at 潮境公園."
+    }
+   ],
+   "eat": [],
+   "story": "The heart of the museum is a thermal power station from the Japanese period, the largest in Taiwan in its day. After it closed, its shell was turned into the museum. It is not an aquarium: the focus is science, ships and fishing.",
+   "best": "A rainy weekday. Holidays and weekends fill with families.",
+   "tip": "The Pingxi line day pass starts at Badouzi, so you can begin here and carry on to Houtong and Shifen.",
+   "skip": "Buying a second ticket for the Smart Ocean building near Chaojing unless you love digital displays and have time.",
+   "getThere": "Shen'ao line from Ruifang to Haikeguan (海科館) or Badouzi (八斗子). From Keelung, bus 103.",
+   "hours": "Weekdays 9:00-17:00, weekends until 18:00",
+   "closed": "Usually Mondays",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "Main building NT$200, Smart Ocean centre NT$300",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "基隆海科館攻略",
+     "url": "https://zoebitalk.com/keelung-nmmst/",
+     "lang": "zh"
+    },
+    {
+     "title": "八斗子車站 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E5%85%AB%E6%96%97%E5%AD%90%E8%BB%8A%E7%AB%99",
+     "lang": "zh"
+    },
+    {
+     "title": "國立海洋科技博物館 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%AB%8B%E6%B5%B7%E6%B4%8B%E7%A7%91%E6%8A%80%E5%8D%9A%E7%89%A9%E9%A4%A8",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "jinshan-old-street",
+   "en": "Jinshan Old Street",
+   "local": "金山老街・金包里鴨肉",
+   "he": "הרחוב הישן של ג'ינשאן וברווז המקדש",
+   "ll": [
+    25.222,
+    121.63837
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "新北市金山區金包里街",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 11,
+   "short": "Self-serve duck lunch facing a temple",
+   "desc": "You come for one thing: freshly chopped duck opposite Guang'an Temple, with fried noodles, at shared noisy tables. You carry your own dishes and find a seat, which is easy alone. This is a living town with scooters and ordinary shops, not a preserved street like Jiufen.",
+   "do": [
+    {
+     "t": "Duck by the temple",
+     "x": "Take a tray at 廣安宮, choose duck and noodles, then find a seat."
+    },
+    {
+     "t": "See the temple",
+     "x": "Step into 廣安宮 at the western end after eating."
+    },
+    {
+     "t": "Snack along",
+     "x": "Walk 金包里街, and pick up egg rolls at 獅子林."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Duck",
+     "local": "鴨肉",
+     "x": "Self-serve, in front of 廣安宮."
+    },
+    {
+     "name": "Taro cake",
+     "local": "芋粿",
+     "x": "From the street stalls."
+    },
+    {
+     "name": "Candied sweet potato",
+     "local": "拔絲地瓜",
+     "x": "Along the street, for dessert."
+    }
+   ],
+   "story": "The town's old name, Jinbaoli (金包里), still appears on signs. Guang'an Temple honours the patron god of people from Zhangzhou in Fujian, a reminder that many settlers came from there. Worshippers and diners still share the square in front of it.",
+   "best": "Weekday lunchtime. Weekend tables are hard to find.",
+   "tip": "Tourist bus 716 from Tamsui stops nearby, but from November to April it runs only weekends and holidays.",
+   "skip": "A special trip from Taipei just for this. Pair it with Yehliu. No duck for you? Stay on the bus.",
+   "getThere": "Bus 1815 from Taipei Main Station to 金山區公所, about NT$118-145, or 862 from Keelung or Tamsui.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "90 minutes",
+   "warn": null,
+   "sources": [
+    {
+     "title": "金山老街交通攻略",
+     "url": "https://www.linego.me/news/7327",
+     "lang": "zh"
+    },
+    {
+     "title": "金山老街 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%B1%B1%E8%80%81%E8%A1%97",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "fulong-caoling-tunnel",
+   "en": "Fulong and the Old Caoling Tunnel",
+   "local": "福隆・舊草嶺隧道",
+   "he": "פולונג: המנהרה הישנה וקופסת האוכל",
+   "ll": [
+    25.01599,
+    121.94488
+   ],
+   "cat": "food",
+   "art": "mountain",
+   "address": "新北市貢寮區福隆車站",
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 12,
+   "short": "Lunch boxes and a cycle through a tunnel",
+   "desc": "Taiwanese go to Fulong for two things: the hot lunch box sold opposite the station, and a brick railway tunnel over 2 km long. Rent a bike and ride through the cool, dim light to the Yilan side. It is flat and easy. Walking is allowed only on weekdays.",
+   "do": [
+    {
+     "t": "The north gate",
+     "x": "Above it is carved 制天險, roughly to subdue the obstacle, in a Japanese railway chief's hand."
+    },
+    {
+     "t": "Inside",
+     "x": "2,167 metres of brick arches. Bring a thin layer, as it is cool and damp."
+    },
+    {
+     "t": "South exit",
+     "x": "The sign reads 白雲飛處, where white clouds fly, and the sea opens up."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Fulong lunch box",
+     "local": "福隆便當",
+     "x": "Rice and toppings from shops opposite the station, eaten hot."
+    }
+   ],
+   "story": "The tunnel was dug from 1921 to 1924 to link the Yilan line, and was then Taiwan's longest rail tunnel. Malaria broke out during the work, and a Japanese supervisor died before seeing a train pass. Abandoned in 1985 for a new tunnel, it reopened in 2008 for bikes.",
+   "best": "A weekday morning in spring or autumn. Outside summer the town is quiet and walking is allowed.",
+   "tip": "Rent bikes by the station or on the way to the tunnel. Lunch queues are longer at noon, so consider eating after the ride.",
+   "skip": "The whole 32 km coast loop. There and back through the tunnel is enough.",
+   "getThere": "Local train (區間車) on the Yilan line to Fulong (福隆), from Taipei or Ruifang. The tunnel road starts beside the station.",
+   "hours": "October to May 8:30-17:00, June to September 8:30-17:30",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "half a day",
+   "warn": "Skip it in heavy rain, as the way from station to tunnel is open to the sky.",
+   "sources": [
+    {
+     "title": "舊草嶺隧道 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%88%8A%E8%8D%89%E5%B6%BA%E9%9A%A7%E9%81%93",
+     "lang": "zh"
+    },
+    {
+     "title": "舊草嶺隧道自行車道 - 輕旅行",
+     "url": "https://travel.yam.com/article/132843",
+     "lang": "zh"
+    },
+    {
+     "title": "福隆車站 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E9%9A%86%E8%BB%8A%E7%AB%99",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "shimen-fuguei-cape",
+   "en": "Cape Fugui and Fuji Fishing Port",
+   "local": "富貴角燈塔・富基漁港",
+   "he": "כף פוגוויי ונמל הסרטנים פוג'י",
+   "ll": [
+    25.29835,
+    121.53759
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "新北市石門區富貴角",
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 13,
+   "short": "Northern tip lighthouse and a crab lunch",
+   "desc": "A day of wind and food. Walk to the black and white striped lighthouse at Taiwan's northernmost point, where the wind has polished the rocks flat and sharp. Then buy crab by weight at Fuji harbour and pay the stall next door to cook it. Without seafood, there is only the lighthouse.",
+   "do": [
+    {
+     "t": "Lighthouse path",
+     "x": "A short, flat walk along the shore to the tip."
+    },
+    {
+     "t": "Wind-cut stones",
+     "x": "Look at the dark, sharp-faced rocks, old lava shaped by wind."
+    },
+    {
+     "t": "Fish hall",
+     "x": "Walk round the tanks first, and ask the price including cooking before anything is weighed."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Flower crab",
+     "local": "花蟹",
+     "x": "The Fuji favourite, at its peak in autumn."
+    },
+    {
+     "name": "Three-spot crab",
+     "local": "三點蟹",
+     "x": "Smaller and cheaper, good for one person."
+    }
+   ],
+   "story": "The lighthouse was built in 1896 and 1897, the second in Japanese-era Taiwan, because of an undersea cable linking the island to Japan. All materials came from Japan, and the stripes show up in fog. It opened to the public only in 2015. The Dutch probably named the cape.",
+   "best": "September to November, a weekday at midday: crab season and still comfortable weather.",
+   "tip": "One person gets a lot of crab, so bring company or ask for a small one. In fog you may hear the foghorn every half minute.",
+   "skip": "Coming for the lighthouse alone on a foggy day. You will see very little.",
+   "getThere": "Bus 862 between Tamsui, Jinshan and Keelung. Get off around Fuji and walk to the lighthouse.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "3 hours",
+   "warn": "Winter wind is very strong, with plenty of fog.",
+   "sources": [
+    {
+     "title": "富貴角燈塔 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%AF%8C%E8%B2%B4%E8%A7%92%E7%87%88%E5%A1%94",
+     "lang": "zh"
+    },
+    {
+     "title": "富基漁港 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%AF%8C%E5%9F%BA%E6%BC%81%E6%B8%AF",
+     "lang": "zh"
+    },
+    {
+     "title": "萬里金山石門路線",
+     "url": "https://www.funtime.com.tw/blog/funtime/wanli-chinshan-shimen-route",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "sandiaoling-eco-tunnel",
-   "name": {
-    "he": "מנהרת סאנדיאולינג",
-    "local": "三貂嶺生態友善隧道",
-    "en": "Sandiaoling Eco-friendly Tunnel"
-   },
-   "category": "photo",
-   "coords": [
+   "en": "Sandiaoling Eco-friendly Tunnel",
+   "local": "三貂嶺生態友善隧道",
+   "he": "מנהרת סאנדיאולינג",
+   "ll": [
     25.05885,
     121.85198
    ],
+   "cat": "photo",
+   "art": "mountain",
    "address": "新北市雙溪區牡丹車站",
-   "summary": "מנהרת רכבת ישנה שהוסבה לשביל על מוטות פלדה, עם מים שמשקפים את הקשת ועטלפים בתקרה. חינם, בהרשמה.",
-   "body": [
-    "המהנדסים לא ריצפו את המנהרה מחדש. הם הניחו מעליה שביל של ==מוטות ברזל==, ומתחתיו נשארו המים, שמשקפים את האור והקשת. זה נראה כמו עיגול שלם.",
-    "בפנים חשוך, לח וקריר, ויש עטלפים, ובגללם התאורה עדינה. **ההרשמה באינטרנט חובה**, ואין כניסה למי שמגיעה בלי.",
-    "אפשר ברגל או באופניים. ברגל זה ארוך יותר ממה שנדמה, אז אם ההליכה מעייפת אותך, תלכי חלק ותחזרי. המרווחים בין המוטות רחבים: טלפון שנופל, נשאר שם.",
-    "אחרי המנהרה אפשר להמשיך ברכבת להוטונג ולחתולים שלה, על אותו קו. ככה יוצא יום שלם בלי לחזור על עקבותייך. ביום גשום מאוד תוותרי על ההליכה מהתחנה."
-   ],
-   "tip": "ההרשמה נפתחת בצהריים, 14 ימים לפני תאריך הביקור. מראים קוד QR בכניסה ומגיעים בתוך שעתיים מתחילת המשבצת.",
-   "tags": [
-    "מנהרה",
-    "אופניים",
-    "עטלפים",
-    "בהרשמה"
-   ],
-   "story": "המנהרה הראשונה כאן נפתחה ב-1922, כשקו יילאן חצה את הרי סאנדיאולינג אל ואדי שוואנגשי. ב-1985 עברה הרכבת למנהרה כפולה חדשה והישנה נשכחה. ביולי 2022, בדיוק מאה שנה אחרי, היא נפתחה כשביל, בתכנון שמנסה להפריע כמה שפחות למה שהתנחל בה בינתיים.",
-   "do": [
-    {
-     "t": "להתחיל במודאן",
-     "x": "יורדים בתחנת מודאן (牡丹) והולכים כקילומטר אל הכניסה. זה הצד הקצר."
-    },
-    {
-     "t": "הקשת במים",
-     "x": "בתחילת המנהרה עוצרים ומחפשים את ההשתקפות שסוגרת עיגול."
-    },
-    {
-     "t": "להקשיב",
-     "x": "שקט לרגע: טפטוף, הדים ולפעמים עטלפים."
-    },
-    {
-     "t": "תחנת המנוחה",
-     "x": "הסיורים המודרכים יוצאים ב-9:00 וב-14:00 מתחנת המנוחה 牡丹, אם נרשמים אליהם מראש."
-    }
-   ],
-   "best": "ביום בהיר באמצע השבוע. אחרי גשם יש יותר מים והשתקפות טובה יותר.",
-   "shot": "בתוך הפתח, נמוך, כשהאור מבחוץ והמים מכפילים את הקשת.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "טאיוואנים שנרשמו מראש, משפחות ורוכבים. המשבצות מגבילות את הצפיפות.",
-   "fit": 3,
-   "fitWhy": "מקום מיוחד ופוטוגני, אבל דורש הרשמה והליכה.",
    "months": [
     3,
     4,
@@ -1832,14 +1245,44 @@
     11,
     12
    ],
-   "access": "רכבת לתחנת מודאן (牡丹), כקילומטר ברגל. מתחנת סאנדיאולינג (三貂嶺) זה כ-2.3 קילומטר.",
-   "price": "חינם, בהרשמה מראש",
-   "priceAmount": 0,
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 3,
+   "fit": 3,
+   "rank": 14,
+   "short": "Old rail tunnel with water under your feet",
+   "desc": "Engineers laid a path of iron bars over the old tunnel floor, leaving water below that reflects the arch into a full circle. It is dark, damp and cool, with bats, so lighting is gentle. You must register online. Go on foot or by bike.",
+   "do": [
+    {
+     "t": "Start at Mudan",
+     "x": "Get off at Mudan (牡丹) and walk about 1 km to the entrance."
+    },
+    {
+     "t": "Circle reflection",
+     "x": "Stop near the start and find the arch completed in the water."
+    },
+    {
+     "t": "Guided tour",
+     "x": "Book ahead. Tours leave the 牡丹 rest station at 9:00 and 14:00."
+    }
+   ],
+   "eat": [],
+   "story": "The first tunnel here opened to trains in 1922. In 2022, exactly a century later, it opened again as a path, designed to disturb as little as possible whatever had moved in meanwhile. That is why the water stayed and the lights are soft.",
+   "best": "A clear weekday. After rain there is more water and a better reflection.",
+   "tip": "Registration opens at noon 14 days ahead. Show the QR code and arrive within two hours of your slot's start.",
+   "skip": null,
+   "getThere": "Train to Mudan (牡丹), then about 1 km on foot. From Sandiaoling (三貂嶺) station it is about 2.3 km.",
    "hours": "8:30-16:30",
-   "closed": "ימי שני",
-   "duration": "שעתיים",
-   "effort": "medium",
-   "hidden": true,
+   "closed": "Mondays",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "Free, with advance booking",
+   "time": "2 hours",
+   "warn": "Gaps between bars are wide: a dropped phone stays there. The walk is longer than it looks.",
    "sources": [
     {
      "title": "三貂嶺隧道 - Wikipedia",
@@ -1852,14 +1295,413 @@
      "lang": "zh"
     }
    ],
-   "checked": "2026-12-25"
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "keelung-baimiweng",
+   "en": "Baimiweng Fort",
+   "local": "白米甕砲台",
+   "he": "מבצר באימי-וונג מעל הנמל",
+   "ll": [
+    25.15535,
+    121.743
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "基隆市中山區太白莊",
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
+   "fit": 3,
+   "rank": 15,
+   "short": "Old gun battery above the harbour mouth",
+   "desc": "Stand among four round gun positions with the harbour opening to the sea below, and you see why everyone wanted Keelung. There are few explanations and no crowds, just restored remains, a path and benches. Locals climb up for the sunset. Not for a wet, windy day.",
+   "do": [
+    {
+     "t": "Gun positions",
+     "x": "Step into one and see the niches where shells were stored."
+    },
+    {
+     "t": "Ammunition stores",
+     "x": "Two vaulted rooms with very thick walls, cool inside."
+    },
+    {
+     "t": "Harbour view",
+     "x": "From the western hill's restored lookout, find Heping Island and arriving ships."
+    }
+   ],
+   "eat": [],
+   "story": "The Japanese built a new fort here from 1900 to 1902 while preparing for war with Russia, with four guns reaching almost 9 km. It was the first in Keelung's defences to get guns. Taiwan's army held it after 1945 into the fifties. Full restoration finished in 2021.",
+   "best": "A clear afternoon, towards sunset.",
+   "tip": "Take a taxi up and walk down if you like. Paths now link the fort to other hill spots near Keelung lighthouse.",
+   "skip": null,
+   "getThere": "A short taxi from Keelung (基隆) station. Buses are awkward and leave you an uphill stretch.",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 hour",
+   "warn": "The road is empty after dark, so arrange a taxi back beforehand.",
+   "sources": [
+    {
+     "title": "白米甕砲台 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E7%B1%B3%E7%94%95%E7%A0%B2%E5%8F%B0",
+     "lang": "zh"
+    },
+    {
+     "title": "基隆景點攻略",
+     "url": "https://www.tripool.app/articles/keelung-attractions",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "shiding-old-street",
+   "en": "Shiding Old Street",
+   "local": "石碇老街",
+   "he": "שידינג, רחוב הטופו על הנחל",
+   "ll": [
+    24.99074,
+    121.66075
+   ],
+   "cat": "village",
+   "art": "food",
+   "address": "新北市石碇區石碇東街",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 16,
+   "short": "Stilt houses on a stream in tea hills",
+   "desc": "Two short lanes, a stream between them and houses standing over it on stilts, about an hour from Taipei. Come on a day when Jiufen sounds like a punishment. There is no list of sights, and that is the point. If you want a big market or shops, you will be disappointed.",
+   "do": [
+    {
+     "t": "East street",
+     "x": "Find the stretch where houses close overhead and the lane becomes a corridor."
+    },
+    {
+     "t": "Stilt houses",
+     "x": "Cross the stream and see how the houses lean on their posts."
+    },
+    {
+     "t": "A cup of tea",
+     "x": "Sit in a teahouse and ask for local Pouchong (包種茶), floral and yellow-green."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Shiding tofu",
+     "local": "石碇豆腐",
+     "x": "The local dish. Order it plain to taste the soy."
+    },
+    {
+     "name": "Handmade thread noodles",
+     "local": "手工麵線",
+     "x": "Fine noodles hand-pulled by a local family."
+    }
+   ],
+   "story": "The road from Taipei to Yilan once passed through here, and traders and labourers stopped to sleep and eat. Tea and coal paid the bills, and an old smithy and tofu shop are still known by name. Some say the district has Taiwan's most temples, about a hundred.",
+   "best": "Noon on a weekday. Taipei families fill the narrow lane at weekends.",
+   "tip": "The bus back passes Jingmei, so you can end the day at its night market.",
+   "skip": null,
+   "getThere": "Bus 666 from near Jingmei metro station, about an hour.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 to 3 hours",
+   "warn": "Stones near the stream are slippery in rain.",
+   "sources": [
+    {
+     "title": "石碇商圈 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E7%A2%87%E5%95%86%E5%9C%88",
+     "lang": "zh"
+    },
+    {
+     "title": "書透茶香 - 遊記",
+     "url": "https://vocus.cc/article/63c8d3a3fd89780001332e26",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "keelung-kanzaiding",
+   "en": "Kanzaiding Fish Market and Ren'ai Market",
+   "local": "崁仔頂魚市・仁愛市場",
+   "he": "שוק הדגים בלילה ושוק רן-אאי",
+   "ll": [
+    25.12911,
+    121.74078
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "基隆市仁愛區孝一路",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 5,
+   "rank": 17,
+   "short": "Midnight fish auction and lunch counters",
+   "desc": "After midnight, 孝一路 and 孝二路 fill with ice crates as middlemen shout prices. None of it is staged for tourists. At lunch, the second floor of Ren'ai Market has small counters run for locals: noodles, dumplings, fish balls, fresh sushi and coffee. Lunch is the easier visit.",
+   "do": [
+    {
+     "t": "Watch an auction",
+     "x": "Stand by a stall on 孝一路 after 2:00. Don't raise your hand."
+    },
+    {
+     "t": "Lunch upstairs",
+     "x": "Climb to Ren'ai Market's second floor and walk a full loop before ordering."
+    },
+    {
+     "t": "Stairside tempura",
+     "x": "兩全天婦羅 by the stairs, 9:00-18:00, closed Mondays."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Fried noodles",
+     "local": "炒麵",
+     "x": "阿嬌炒麵, stall B22: lamb NT$90, oyster soup NT$60. Closed Tuesdays."
+    },
+    {
+     "name": "Dumplings",
+     "local": "三鮮水餃",
+     "x": "林家, stall A29: NT$8 each, minimum 8. Closed Mondays."
+    },
+    {
+     "name": "Fish skin soup",
+     "local": "魚皮湯",
+     "x": "Night stall near 忠三路4之1号, with oysters and spring onion."
+    }
+   ],
+   "story": "The name 崁仔頂 already appears among Keelung's neighbourhoods in the early 20th century, under Japan. Fish landed in and beyond the city pass through callers, middlemen who sell crate after crate at speed to stallholders and restaurants. So the market lives while the city sleeps.",
+   "best": "Fish market from 2:00, not Mondays. Food: Tuesday to Friday lunch. Some counters close by 2 or 3 pm.",
+   "tip": "Sleep in Keelung if you want the auction, as there are no night trains. The night market and soup are within walking distance.",
+   "skip": "Ren'ai Market on a Monday. Many of the good counters are shut.",
+   "getThere": "Train to Keelung (基隆), then a short walk to 愛三路 for Ren'ai Market and 孝一路 for the fish.",
+   "hours": "Fish market 1:00-7:00. Lunch stalls keep their own hours",
+   "closed": "Fish market: Mondays",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": null,
+   "time": "1 to 2 hours",
+   "warn": "Wet floors and fast carts at night. Alone, stay on the lit market streets and book your bed beforehand.",
+   "sources": [
+    {
+     "title": "基隆崁仔頂魚市場",
+     "url": "https://ekangwoman.com/kanzaiding/",
+     "lang": "zh"
+    },
+    {
+     "title": "基隆仁愛市場美食",
+     "url": "https://www.kkday.com/zh-tw/blog/185202/asia-taiwan-keelung-renai-market",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "keelung-heping",
+   "en": "Heping Island Park",
+   "local": "和平島公園",
+   "he": "פארק האי הֶפִּינְג",
+   "ll": [
+    25.16029,
+    121.76951
+   ],
+   "cat": "photo",
+   "art": "sea",
+   "address": "基隆市中正區和平島",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 120,
+   "fame": 2,
+   "fit": 3,
+   "rank": 18,
+   "short": "Cracked sea rocks, fewer people than Yehliu",
+   "desc": "A small island joined to Keelung by bridge, with a coastal park of mushroom rocks and a wave platform cracked into squares like tofu cubes. It is smaller than Yehliu and has no star like the Queen's Head, but you get room to sit facing the waves.",
+   "do": [
+    {
+     "t": "The square slabs",
+     "x": "At low tide, go down to the rock platform and look at the cracks."
+    },
+    {
+     "t": "Mushroom rocks",
+     "x": "Follow the shore looking for them."
+    },
+    {
+     "t": "Dragon well",
+     "x": "Near the bridge, 龍目井 from 1626, still used by residents."
+    }
+   ],
+   "eat": [],
+   "story": "European history in northern Taiwan began here: in 1626 the Spanish built a fort on the island, then home to the indigenous Basay. Okinawan fishermen lived here later. In the 1947 crackdown after the 28 February Incident many residents were killed, among them about thirty fishermen from Okinawa.",
+   "best": "A clear weekday around low tide.",
+   "tip": "Check a tide table before you go. High tide covers much of the platform.",
+   "skip": "High-wave days, when parts of the shore may close, and the Spanish fort: a shipyard stands there now.",
+   "getThere": "Bus 101 or T99 from Keelung's bus terminal. From Zhengbin, walk across the bridge.",
+   "hours": "May to October 8:00-19:00, November to April 8:00-18:00. Last entry one hour before closing",
+   "closed": null,
+   "closedDays": [],
+   "price": "NT$120",
+   "time": "90 minutes",
+   "warn": "Winter wind is strong and waves are high, so better to give it up then.",
+   "sources": [
+    {
+     "title": "和平島 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E5%92%8C%E5%B9%B3%E5%B3%B6",
+     "lang": "zh"
+    },
+    {
+     "title": "正濱漁港與和平島交通",
+     "url": "https://www.walkingisland.shop/post/zhengbin-harbor-transport",
+     "lang": "zh"
+    },
+    {
+     "title": "和平島地質公園攻略：門票、開放時間",
+     "url": "https://zoebitalk.com/keelung-heping-island-park/",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "jinguashi-shuinandong",
+   "en": "Shuinandong Smelter Ruins and Yin-Yang Sea",
+   "local": "水湳洞十三層遺址・陰陽海",
+   "he": "שוויננדונג: 13 הקומות והים הדו-צבעי",
+   "ll": [
+    25.12033,
+    121.86375
+   ],
+   "cat": "history",
+   "art": "sea",
+   "address": "新北市瑞芳區濂洞里",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
+   "fit": 4,
+   "rank": 19,
+   "short": "Giant smelter ruin above a two-colour sea",
+   "desc": "A stepped concrete skeleton like an emptied city climbs the hillside, facing a bay where a rusty yellow patch bleeds into blue. It is the most dramatic sight around and few people stop. You can only look from outside: the plant is fenced and contaminated with metals.",
+   "do": [
+    {
+     "t": "Car park lookout",
+     "x": "Get off at 水湳洞 and take in the plant against the mountain."
+    },
+    {
+     "t": "Changren Pavilion",
+     "x": "Climb about three flights to 長仁亭 for a higher, quieter angle."
+    },
+    {
+     "t": "Golden Waterfall",
+     "x": "On the way back to Jinguashi, see the orange 黃金瀑布 that feeds the colour."
+    }
+   ],
+   "eat": [],
+   "story": "A plant for separating copper and gold ore was built here in 1933, stepping down the hill over 18 levels, though people call it the 13 Levels. Ore arrived by cableway from the mines. The company closed in 1987. Iron-rich mountain water helps turn the sea yellow.",
+   "best": "A clear afternoon in spring or autumn. After rainy days the sea colours change in strength.",
+   "tip": "Check the next bus time before climbing to the pavilion. Buses are infrequent. In winter fog you won't see the colours.",
+   "skip": "Looking for a gap in the fence. It is forbidden and polluted.",
+   "getThere": "Bus 856 from Ruifang station, or 826, to 水湳洞.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 hour",
+   "warn": "The ruin is off limits because of metal pollution.",
+   "sources": [
+    {
+     "title": "水湳洞十三層遺址",
+     "url": "https://bobbytravel.tw/13-levels-ruins/",
+     "lang": "zh"
+    },
+    {
+     "title": "水湳洞選煉廠遺址 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E6%B9%B3%E6%B4%9E%E9%81%B8%E7%85%89%E5%BB%A0%E9%81%BA%E5%9D%80",
+     "lang": "zh"
+    },
+    {
+     "title": "水湳洞 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E6%B9%B3%E6%B4%9E",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   }
  ],
  "routes": [
   {
    "id": "jiufen-mining-day",
-   "title": "יום זהב: ג'ינגואשה, הים וג'יופן",
-   "summary": "מוזיאון הזהב, מבט על 13 הקומות וארוחת ערב בסמטאות. ביום חול.",
+   "title": "A gold day",
+   "summary": "Gold Museum, the 13 Levels and dinner in Jiufen. Go on a weekday.",
    "months": [
     3,
     4,
@@ -1869,89 +1711,20 @@
    ],
    "days": [
     {
-     "title": "מהמכרה לבית התה",
-     "main": "taipei-jinguashi",
-     "also": [
+     "title": "Mine to teahouse",
+     "text": "Gold Museum in the morning, then bus down to Shuinandong for an hour and up to Jiufen for food and tea. All within a few kilometres. Not on the first Monday of the month, when the museum is closed.",
+     "stops": [
+      "taipei-jinguashi",
       "jinguashi-shuinandong",
       "taipei-jiufen"
-     ],
-     "text": "בבוקר מוזיאון הזהב. יורדים באוטובוס לשוויננדונג לשעה, ועולים לג'יופן לאוכל ולתה. הכול בטווח של כמה קילומטר. לא ביום שני הראשון בחודש, כשהמוזיאון סגור."
-    }
-   ]
-  },
-  {
-   "id": "jiufen-two-days",
-   "title": "יומיים: רכבת וקילונג",
-   "summary": "יום על קו פינגשי ויום בנמל של קילונג עם אוכל בין לבין.",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "days": [
-    {
-     "title": "פנסים, מפל ותחנת עץ",
-     "main": "taipei-shifen",
-     "also": [
-      "taipei-houtong",
-      "pingxi-jingtong"
-     ],
-     "text": "כרטיס יומי מרוויפאנג. עוצרים בהוטונג, ממשיכים לשיפן למפל ולפנסים, ומסיימים בג'ינגטונג. תצלמי את לוח הרכבות בבוקר."
-    },
-    {
-     "title": "נמל, שוק ושוק לילה",
-     "main": "keelung-kanzaiding",
-     "also": [
-      "keelung-zhengbin",
-      "taipei-keelung-miaokou"
-     ],
-     "text": "צהריים בקומה השנייה של שוק רן-אאי, אוטובוס לג'נגבין לקפה, וחזרה למרכז לשוק מיאוקואו. לא ביום שני."
-    }
-   ]
-  },
-  {
-   "id": "jiufen-three-days",
-   "title": "שלושה ימים: חוף, פסלים וזהב",
-   "summary": "סלעים וברווז, גן פסלים ויום כרייה. באמצע השבוע, לא בשני.",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11
-   ],
-   "days": [
-    {
-     "title": "סלעים וברווז",
-     "main": "wanli-yehliu",
-     "also": [
-      "jinshan-old-street"
-     ],
-     "text": "1815 ליה-ליו בפתיחה, ואחריו אותו קו לג'ינשאן לצהריים. חוזרים לטאיפיי אחר הצהריים."
-    },
-    {
-     "title": "פסלים מעל הים",
-     "main": "jinshan-juming-museum",
-     "also": [],
-     "text": "1815 לג'ינשאן, ומשם ההסעה החינם של המוזיאון. נכנסים בפתיחה ב-10:00 ומקדישים את כל הבוקר. לא ביום שני."
-    },
-    {
-     "title": "זהב ותה",
-     "main": "taipei-jinguashi",
-     "also": [
-      "taipei-jiufen"
-     ],
-     "text": "965 לג'ינגואשה ואחר כך ג'יופן. נשארים עד שהפנסים נדלקים ותופסים אוטובוס לפני האחרון."
+     ]
     }
    ]
   },
   {
    "id": "jiufen-rain-day",
-   "title": "יום גשם: ים בפנים ושוק מקורה",
-   "summary": "מוזיאון הים בבוקר ואוכל בקומת הדוכנים של קילונג. מתאים לימים שלישי עד ראשון.",
+   "title": "Rainy day under cover",
+   "summary": "Marine museum in the morning, Keelung market counters after. Tuesday to Sunday.",
    "months": [
     1,
     2,
@@ -1962,19 +1735,19 @@
    ],
    "days": [
     {
-     "title": "מקורה מקצה לקצה",
-     "main": "keelung-badouzi",
-     "also": [
+     "title": "Indoors end to end",
+     "text": "Take the train or bus 103 to the marine museum for two hours, then a bus back to central Keelung for a late lunch at Ren'ai Market. Some stalls close after 3 pm, so don't linger.",
+     "stops": [
+      "keelung-badouzi",
       "keelung-kanzaiding"
-     ],
-     "text": "רכבת או אוטובוס 103 למוזיאון הים, שעתיים בפנים, ואוטובוס חזרה למרכז קילונג לצהריים מאוחרים בשוק רן-אאי. חלק מהדוכנים נסגרים אחרי 15:00, אז לא להתעכב."
+     ]
     }
    ]
   },
   {
    "id": "jiufen-tunnels",
-   "title": "יום של מנהרה וקופסת אוכל",
-   "summary": "רכבת לפולונג, ארוחה ליד התחנה ומנהרה ישנה. ביום חול.",
+   "title": "Tunnel and lunch box day",
+   "summary": "Train to Fulong, lunch by the station and an old tunnel. Weekday.",
    "months": [
     3,
     4,
@@ -1984,10 +1757,81 @@
    ],
    "days": [
     {
-     "title": "פולונג",
-     "main": "fulong-caoling-tunnel",
-     "also": [],
-     "text": "רכבת בבוקר לפולונג, קופסת אוכל מול התחנה, ואחר כך אופניים או הליכה אל המנהרה וחזרה. אחר הצהריים רכבת לטאיפיי."
+     "title": "Fulong",
+     "text": "Take a morning train to Fulong, buy a lunch box opposite the station, then cycle or walk into the tunnel and back. Return to Taipei by train in the afternoon.",
+     "stops": [
+      "fulong-caoling-tunnel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jiufen-two-days",
+   "title": "Two days: railway and Keelung",
+   "summary": "A day on the Pingxi line and a day eating around Keelung harbour.",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Lanterns, falls, wooden station",
+     "text": "Buy the day pass in Ruifang. Stop at Houtong, continue to Shifen for the falls and lanterns, and finish at Jingtong. Photograph the train timetable in the morning.",
+     "stops": [
+      "taipei-shifen",
+      "taipei-houtong",
+      "pingxi-jingtong"
+     ]
+    },
+    {
+     "title": "Harbour and two markets",
+     "text": "Lunch upstairs at Ren'ai Market, bus to Zhengbin for coffee, then back to the centre for Miaokou night market. Not on a Monday.",
+     "stops": [
+      "keelung-kanzaiding",
+      "keelung-zhengbin",
+      "taipei-keelung-miaokou"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jiufen-three-days",
+   "title": "Three days: coast, sculpture, gold",
+   "summary": "Rocks and duck, a sculpture park and a mining day. Midweek, not Monday.",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Rocks and duck",
+     "text": "Bus 1815 to Yehliu for opening time, then the same line to Jinshan for lunch. Back to Taipei in the afternoon.",
+     "stops": [
+      "wanli-yehliu",
+      "jinshan-old-street"
+     ]
+    },
+    {
+     "title": "Sculpture above the sea",
+     "text": "Bus 1815 to Jinshan, then the museum's free shuttle. Enter at the 10:00 opening and give it the whole morning. Not on Monday.",
+     "stops": [
+      "jinshan-juming-museum"
+     ]
+    },
+    {
+     "title": "Gold and tea",
+     "text": "Bus 965 to Jinguashi, then Jiufen. Stay until the lanterns come on and catch a bus before the last one.",
+     "stops": [
+      "taipei-jinguashi",
+      "taipei-jiufen"
+     ]
     }
    ]
   }

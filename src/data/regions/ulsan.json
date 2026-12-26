@@ -1,574 +1,177 @@
 {
  "id": "ulsan",
- "vibe": "עיר תעשייה עם נהר ירוק וים סלעי, ולידה מקדש גדול, שווקים ומיריאנג השקטה",
- "intro": [
-  "אולסאן ידועה לקוריאנים בעיקר בזכות מכוניות, מספנות ובתי זיקוק, ולכן רוב המטיילים הזרים מדלגים. בתוך זה יש נהר שניקו והפך לגן ענק, חוף עם סלעי גרניט, נמל לווייתנים לשעבר וסלעים חרותים שנכנסו ב-2025 לרשימת אונסק\"ו.",
-  "מסביב יש שלושה עולמות נוספים. ביאנגסאן נמצא מקדש טונגדו, באונאנג שוק ימים ובשר על גחלים, ומיריאנג היא עיר קטנה על נהר שאפשר לטייל בה ברגל. המרחקים גדולים, אז בוחרים צד אחד לכל יום: ים, הרים או מיריאנג.",
-  "הייתי באה באביב או בסתיו, עם יומיים או שלושה: יום אחד לצד הים והנמל, יום למקדש ולאונאנג, ואם יש עוד יום, רכבת למיריאנג. אוכלים כאן טוב ולא יקר כשנשארים בשווקים."
+ "c": "kr",
+ "area": "southeast-korea",
+ "en": "Ulsan and Miryang",
+ "local": "울산·양산·밀양",
+ "he": "אולסאן ומיריאנג",
+ "pin": [
+  35.54,
+  129.25
  ],
- "forYou": {
-  "score": 3,
-  "why": "טוב בשביל שווקים, מקדש גדול והיסטוריה לא שחוקה. פחות נוח בלי רכב: המקומות מפוזרים ותשלמי על מוניות. חיי לילה וקניות הם לא הסיבה לבוא."
- },
- "climate": {
-  "station": "אולסאן",
-  "url": "https://en.wikipedia.org/wiki/Ulsan",
-  "months": [
-   [
-    7.4,
-    48.5,
-    38.6
-   ],
-   [
-    9.6,
-    50.5,
-    39.9
-   ],
-   [
-    13.7,
-    56.1,
-    68.4
-   ],
-   [
-    19.3,
-    59.1,
-    96.9
-   ],
-   [
-    23.7,
-    64.6,
-    107.4
-   ],
-   [
-    26.1,
-    73.5,
-    155.5
-   ],
-   [
-    29.2,
-    78.6,
-    234.1
-   ],
-   [
-    30,
-    77.7,
-    234.1
-   ],
-   [
-    26,
-    75.8,
-    170.3
-   ],
-   [
-    21.8,
-    67.1,
-    74.8
-   ],
-   [
-    15.9,
-    60,
-    44.2
-   ],
-   [
-    9.6,
-    50.9,
-    28.4
-   ]
+ "tagline": "An industrial city with a green river, granite coast and temple country",
+ "intro": "Most foreign travellers skip Ulsan because it is known for cars and shipyards. Inside it are a huge river garden, a granite coast and UNESCO rock carvings, with a great temple and quiet Miryang nearby. Give it two or three days.",
+ "weather": "April, May, October and November are easiest. July and August are very humid and rainy. Winter is dry and mild compared with Seoul.",
+ "climate": [
+  [
+   7.4,
+   48.5,
+   38.6
   ],
-  "note": "אפריל, מאי, אוקטובר ונובמבר הכי נוחים. יולי ואוגוסט לחים וגשומים מאוד. החורף יבש ומתון יחסית לסיאול."
+  [
+   9.6,
+   50.5,
+   39.9
+  ],
+  [
+   13.7,
+   56.1,
+   68.4
+  ],
+  [
+   19.3,
+   59.1,
+   96.9
+  ],
+  [
+   23.7,
+   64.6,
+   107.4
+  ],
+  [
+   26.1,
+   73.5,
+   155.5
+  ],
+  [
+   29.2,
+   78.6,
+   234.1
+  ],
+  [
+   30,
+   77.7,
+   234.1
+  ],
+  [
+   26,
+   75.8,
+   170.3
+  ],
+  [
+   21.8,
+   67.1,
+   74.8
+  ],
+  [
+   15.9,
+   60,
+   44.2
+  ],
+  [
+   9.6,
+   50.9,
+   28.4
+  ]
+ ],
+ "station": {
+  "name": "אולסאן",
+  "url": "https://en.wikipedia.org/wiki/Ulsan"
  },
- "gettingThere": [
+ "getThere": [
   {
-   "from": "סיאול",
-   "how": "ברכבת KTX אל תחנת אולסאן (울산역), שנמצאת במערב, ליד אונאנג ולא במרכז העיר. למיריאנג יש רכבות אל תחנת מיריאנג (밀양역)."
+   "from": "Seoul",
+   "how": "KTX to Ulsan station (울산역), which is out west near Eonyang, not in the city centre. For Miryang, take a train to Miryang station (밀양역)."
   },
   {
-   "from": "בוסאן",
-   "how": "לאולסאן ברכבת קו דונגהה עד תחנת טאהוואגנג. לטונגדו באוטובוס מתחנת נופו-דונג לסינפיונג."
+   "from": "Busan",
+   "how": "For Ulsan, take the Donghae Line to Taehwagang station. For Tongdosa, take a bus from Nopo-dong terminal to Sinpyeong."
   }
  ],
- "gettingAround": "אין סאבוויי עירוני שמכסה את המקומות כאן. אוטובוסים מגיעים לרובם אבל לאט, אז מתקינים אפליקציית מפות קוריאנית ומוניות. תחנת ה-KTX רחוקה ממרכז העיר ומהים. ברכבת קו דונגהה נוח להגיע לדרום המחוז.",
+ "getAround": "No city subway covers these places. Buses reach most of them, slowly, so check routes on the map and use taxis. The KTX station is far from the centre and the sea. The Donghae Line train is handy for the south.",
  "stay": [
   {
-   "area": "מרכז אולסאן, רובע ג'ונג",
-   "why": "קרוב לשוק המרכזי ולגן, ויש תנועה בערב. בחרי חדר על רחוב ראשי ומואר."
+   "area": "Central Ulsan, Jung-gu",
+   "why": "Close to the central market and the garden, with some evening life. Choose a room on a lit main street."
   },
   {
-   "area": "סביב תחנת מיריאנג או העיר הישנה",
-   "why": "לילה אחד למי שרוצה את הביתן בערב. ההיצע קטן, אז מזמינים מראש, או חוזרים ברכבת."
+   "area": "Miryang station or old town",
+   "why": "One night if you want the pavilion in the evening. Few places, so book ahead, or take the train back."
   }
  ],
  "food": [
   {
-   "he": "בולגוגי אונאנג",
+   "name": "Eonyang bulgogi",
    "local": "언양불고기",
-   "text": "בקר דק על גחלים, הסגנון של העיירה אונאנג. שואלים בכניסה אם מגישים מנה לאדם אחד."
+   "text": "Thin beef grilled over charcoal, Eonyang town style. Ask at the door whether they serve a single portion."
   },
   {
-   "he": "מרק חזיר עם אורז",
+   "name": "Pork and rice soup",
    "local": "돼지국밥",
-   "text": "המנה של הדרום-מזרח. במיריאנג אוכלים אותה בשוק אריראנג."
+   "text": "The dish of the southeast. In Miryang, eat it at Arirang Market."
   },
   {
-   "he": "גומג'אנגו",
+   "name": "Gomjangeo (hagfish)",
    "local": "곰장어",
-   "text": "דג דמוי צלופח על הגריל, בסמטה שלמה בתוך השוק המרכזי של אולסאן."
+   "text": "An eel-like fish off the grill, with a whole alley of it inside Ulsan Central Market."
   }
  ],
- "meet": [],
  "places": [
   {
-   "id": "ulsan-taehwagang",
-   "name": {
-    "he": "הגן הלאומי של נהר טאהווה",
-    "local": "태화강 국가정원",
-    "en": "Taehwagang National Garden"
-   },
-   "summary": "גן ענק על גדות הנהר באמצע אולסאן, עם חורשת במבוק ארוכה שמוארת בלילה. חינם ופתוח תמיד.",
-   "body": [
-    "זה המקום שהייתי מתחילה ממנו את אולסאן. **הכניסה חינם והגן פתוח כל היממה**, אז אפשר לבוא גם בלי תוכנית. החלק שבגללו באים הוא חורשת הבמבוק, שיפניאווה (십리대숲) בקוריאנית, שביל שטוח של בערך 4 קילומטרים. את לא חייבת את כולו. נכנסים, הולכים כמה שנעים ויוצאים בחזרה אל הפרחים.",
-    "השטח מתחלק לשני צדי הנהר, והחלק של טאהווה, ברובע ג'ונג, הוא זה עם הבמבוק והשכבה הגדולה של הגנים. יש בו גם גן של המעצב ההולנדי פיט אאודולף, שנפתח ב-2022 ומשתנה מעונה לעונה.",
-    "==תגיעי לקראת שקיעה ותישארי לתאורה בבמבוק==. ביולי ובאוגוסט הייתי באה רק בערב.",
-    "מה שעושה אותו שונה מפארק עירוני רגיל הוא הגודל: יש בו גנים לפי נושאים, כמו צמחי מים, עונות השנה והיביסקוס, שהוא הפרח הלאומי. לא צריך לראות את הכול. תבחרי צד אחד של הנהר ותישארי בו. לאוכל ולקפה יוצאים אל רחובות רובע ג'ונג שמסביב, אז כדאי לאכול לפני או אחרי ולא לתכנן יום שלם בין הערוגות. ב-2028 אמורה להתקיים כאן תערוכת גינון בינלאומית."
-   ],
-   "story": "בשנות השישים אולסאן הפכה לעיר תעשייה, והנהר שלה נחנק. ב-1996 המים היו מזוהמים כל כך שלא התאימו אפילו למפעלים, ואנשים קראו לו נהר המוות. את חורשת הבמבוק תכננו לפנות כי היא כביכול הגבירה שיטפונות, ואחר כך ייעדו חלק מהגדה לבנייה. תושבים וארגוני סביבה נלחמו, בין השאר במגבית שבה כל אחד 'קנה' פיסת קרקע קטנה. ב-2019 המקום הוכרז כגן הלאומי השני של קוריאה. כשאת הולכת בין הגזעים, את הולכת בתוך קרב שהתושבים ניצחו.",
-   "do": [
-    {
-     "t": "שביל הבמבוק",
-     "x": "מתחילים בצד טאהווה והולכים אל תוך הגזעים. יש שם פינה למנוחה שנקראת 'אמבטיית במבוק'."
-    },
-    {
-     "t": "גן אאודולף",
-     "x": "מחפשים את 후스·아우돌프 울산정원. בסתיו העשבים והפרחים היבשים יפים יותר ממה שנשמע."
-    },
-    {
-     "t": "שביל האורות",
-     "x": "בשביל הגלקסיה (은하수길) הולכים בין גזעים מוארים, כמו מתחת לשמיים של כוכבים."
-    },
-    {
-     "t": "גשר התצפית",
-     "x": "מטאהוורו (태화루) יש מרפסת זכוכית מעל הנהר, בערך חצי שעה הליכה מהבמבוק."
-    }
-   ],
-   "best": "שעה לפני השקיעה ביום חול באביב או בסתיו. בחורף מגיעים לנהר להקות ענק של עורבים, ובקיץ אנפות.",
-   "crowd": "בעיקר תושבי אולסאן שיוצאים להליכה, ומטיילים קוריאנים בעונות הפרחים. כמעט לא תשמעי שפות זרות.",
-   "fame": 4,
-   "touristy": 2,
-   "shot": "בתוך הבמבוק, מצלמה נמוכה ומכוונת למעלה. בערב, השביל המואר עם אנשים כצלליות.",
-   "category": "village",
-   "tags": [
-    "גן",
-    "במבוק",
-    "חינם",
-    "ערב"
-   ],
-   "coords": [
-    35.54971,
-    129.29969
-   ],
-   "address": "울산광역시 중구 태화동 667",
-   "sources": [
-    {
-     "title": "태화강 국가정원 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/태화강_국가정원",
-     "lang": "ko"
-    },
-    {
-     "title": "태화강 십리대숲, 아던트뉴스",
-     "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22293",
-     "lang": "ko"
-    }
-   ],
-   "fit": 5,
-   "fitWhy": "הליכה שטוחה ויפה, חינם, ובערב גם לא חם.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "מתחנת טאהוואגנג או מתחנת אולסאן של ה-KTX נוסעים במונית או באוטובוס עירוני אל 태화강국가정원.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "פתוח כל היממה",
-   "checked": "2026-12-26",
-   "tip": "האורות בבמבוק כבים ב-23:00, ומתחילים רק אחרי השקיעה. בחורף זה מוקדם, ואז אפשר לראות גם את להקות העורבים שחוזרות ללון וגם את התאורה באותו ביקור."
-  },
-  {
-   "id": "ulsan-daewangam",
-   "name": {
-    "he": "פארק דאוואנגאם",
-    "local": "대왕암공원",
-    "en": "Daewangam Park"
-   },
-   "summary": "יער אורנים שנגמר בסלעי גרניט ענקיים בים, עם גשר תלוי של 303 מטר. הכול בחינם.",
-   "body": [
-    "אם יש לך בוקר אחד ליד הים בסביבה, תני אותו לכאן. הולכים בין אורנים, עוברים ליד המגדלור הישן ומגיעים לסלעים שמחוברים ליבשה בגשרים. ההליכה קלה, ואפשר לקצר אותה בכל רגע.",
-    "ליד הפארק יש גשר תלוי צר, ברוחב מטר וחצי. **הגשר פתוח 9:00-18:00, כניסה אחרונה 17:40**, והוא בחינם. מי שלא אוהבת גשרים שזזים תוותר בלי להפסיד את העיקר, כי הסלעים הם הסיבה לבוא.",
-    "אחרי הפארק יש המשך למי שנשאר בה כוח: ==שביל חוף של בערך 40 דקות מחוף איל-סאן עד האיון סלדו==, עם שתי תצפיות בדרך. זה הצד השקט יותר, ושם הייתי מסיימת.",
-    "הסלעים כאן גדולים, מחוספסים, והים מכה בהם מכל הצדדים. על חלקם מותר ללכת רק בגשרים ובשבילים, ומשם רואים גם את המספנות הענקיות של העיר באופק, ניגוד שאין בחופים אחרים. לידם משתרע חוף איל-סאן, רצועת חול בצורת סהר בתוך העיר, שאפשר לרדת אליה בסוף הפארק לקפה. בלי הגשר והשביל לסלדו, שעה וחצי מספיקות."
-   ],
-   "story": "לפי האגדה, אחרי שהמלך מונמו משילה נקבר בים מול קיונגג'ו כדי להגן על המדינה כדרקון, גם המלכה שלו הפכה לדרקון ונכנסה לסלע הזה. מכאן השם, 'סלע המלך הגדול'. ב-1906, בעקבות מלחמת רוסיה ויפן, היפנים הציבו כאן את מגדלור אולגי. האורנים סביבו גדלו והסתירו את האור, ולכן ב-1987 נבנה מגדלור חדש במרחק 50 מטר, והישן נשאר לעמוד.",
-   "do": [
-    {
-     "t": "שביל האורנים",
-     "x": "מהכניסה הולכים דרך יער האורנים אל קצה הכף."
-    },
-    {
-     "t": "המגדלורים",
-     "x": "מחפשים את שני המגדלורים זה ליד זה, הישן והנמוך מ-1906 והחדש."
-    },
-    {
-     "t": "הגשר אל הסלע",
-     "x": "עולים על גשר ההולכי רגל אל הסלע עצמו. לא מטפסים מחוץ לשביל."
-    },
-    {
-     "t": "לכיוון סלדו",
-     "x": "מסלול 'סלעי האגדה' אורך כחצי שעה, ושביל החוף אל 슬도 עוד בערך 40 דקות."
-    }
-   ],
-   "best": "בוקר של יום חול, כשהשמש עולה מהים והסלעים מוארים מלפנים. בסופי שבוע יש תור לגשר התלוי.",
-   "crowd": "משפחות וזוגות קוריאנים, הרבה מהעיר עצמה. ליד הגשר התלוי צפוף, ובשביל לסלדו מתדלדל.",
-   "fame": 4,
-   "touristy": 3,
-   "skip": "אל תבואי בשביל הגשר בערב: אחרי 18:00 אי אפשר לעלות עליו, רואים רק את התאורה.",
-   "shot": "מהסלעים שמצד הגשר, כך שהקשת שלו והים נכנסים יחד. האור הכי טוב בבוקר.",
-   "category": "photo",
-   "tags": [
-    "ים",
-    "סלעים",
-    "גשר",
-    "חינם"
-   ],
-   "coords": [
-    35.49236,
-    129.44018
-   ],
-   "address": "울산광역시 동구 일산동 대왕암공원",
-   "sources": [
-    {
-     "title": "대왕암공원 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/대왕암공원",
-     "lang": "ko"
-    },
-    {
-     "title": "대왕암공원 출렁다리, 겨울 해안 산책",
-     "url": "https://thetravelnews.co.kr/2026/12/ulsan-daewangam-suspension-bridge-winter-coast/",
-     "lang": "ko"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "חוף דרמטי בהליכה קצרה, בלי להיות יום של בטן-גב.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "אוטובוס 1411 מתחנת טאהוואגנג, או 111 ו-114 מאזורים אחרים בעיר, עד תחנת 대왕암공원.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "duration": "שעה וחצי עד שלוש",
-   "checked": "2026-12-25",
-   "tip": "לפני שמתכננים את היום סביב הגשר תבדקי את התאריך: ביום שלישי השני בחודש הוא סגור, ובחגים יכולים להיות שינויים. הפארק עצמו נשאר פתוח."
-  },
-  {
-   "id": "ulsan-ganjeolgot",
-   "name": {
-    "he": "כף גאנג'ולגוט",
-    "local": "간절곶",
-    "en": "Ganjeolgot Cape"
-   },
-   "summary": "כף עם מגדלור לבן ותיבת דואר ענקית, מהמקומות הראשונים ביבשת קוריאה שרואים בהם את הזריחה.",
-   "body": [
-    "זה מקום של זריחה, ובשאר היום הוא נחמד ולא יותר. יש מדשאה פתוחה, חוף סלעי, מגדלור לבן, פסלים ותיבת הדואר שכולם מצטלמים לידה. ההליכה כאן שטוחה וקצרה, ושעה מספיקה.",
-    "הקוריאנים מתגאים בזה שהשמש עולה כאן **דקה לפני הומיגוט שבפוהאנג וחמש דקות לפני ג'ונגדונגג'ין**. בליל 31 בדצמבר מתקיים כאן פסטיבל זריחה, ואנשים באים בהמוניהם לראות את השמש הראשונה של השנה. אם בא לך לראות איך קוריאה פותחת שנה, קחי בחשבון לילה קר מאוד ועומס בדרכים. אם את רוצה שקט, בואי ביום חול רגיל.",
-    "לא הייתי בונה על זה יום שלם, ובאוגוסט הייתי מוותרת: אין הרבה צל.",
-    "כדאי לתכנן את ההגעה יותר מאשר את הביקור. הכף נמצא בקצה הדרומי של מחוז אולג'ו, רחוק ממרכז העיר ומתחנת ה-KTX, ואוטובוסים אליו איטיים. לכן זה מקום שמתאים למי שכבר נמצאת בצד הזה, למשל אחרי כפר הכדים או המצודה היפנית. אפשר להגיע גם מבוסאן, שקרובה יחסית. בלילה של ראש השנה לוחות הזמנים והדרכים משתנים, אז בודקים את הודעות העירייה."
-   ],
-   "story": "השם בא מהמראה מהים: הכף הבולט נראה לדייגים כמו מוט במבוק ארוך, מהסוג שמורידים איתו פירות מעצים (간짓대). הפרסום הגדול הגיע לקראת שנת 2000, כשהוכרז שכאן תעלה ראשונה שמש המילניום על חצי האי. מאז נוספו מצבה לאלף החדש ופארק פסלים. את תיבת הדואר הענקית, הגדולה בקוריאה, בגובה 5 מטר, הציבו ב-2006: כותבים גלויה עם משאלה ומשלשלים.",
-   "do": [
-    {
-     "t": "תיבת הדואר",
-     "x": "כותבים גלויה (소망우체통) ושולחים. אפשר גם לעצמך."
-    },
-    {
-     "t": "המגדלור",
-     "x": "עולים אל המגדלור הלבן על הגבעה. לידו מוצג ראש המגדלור הישן, שהורד לקרקע."
-    },
-    {
-     "t": "החוף הסלעי",
-     "x": "הולכים לאורך המים מתחת לאורנים המעוקלים שלפני המגדלור."
-    }
-   ],
-   "best": "זריחה ביום חול בסתיו או בחורף, כשהאוויר צלול. ב-1 בינואר צפוף מאוד.",
-   "crowd": "קוריאנים, בעיקר משפחות וזוגות עם רכב. בראש השנה זה המון.",
-   "fame": 4,
-   "touristy": 3,
-   "skip": "אם לא תהיי כאן בזריחה ואת לא אוהבת לנסוע בשביל נוף אחד, דאוואנגאם נותן יותר.",
-   "shot": "התיבה הגדולה מול הים, מלמטה, או המגדלור כצללית לפני שהשמש יוצאת.",
-   "category": "photo",
-   "tags": [
-    "זריחה",
-    "ים",
-    "מגדלור"
-   ],
-   "coords": [
-    35.35944,
-    129.36048
-   ],
-   "address": "울산광역시 울주군 서생면 대송리 간절곶",
-   "sources": [
-    {
-     "title": "간절곶 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/간절곶",
-     "lang": "ko"
-    },
-    {
-     "title": "Ganjeolgot - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Ganjeolgot",
-     "lang": "en"
-    }
-   ],
-   "fit": 3,
-   "fitWhy": "יפה בזריחה, אבל דורש מאמץ להגיע בשביל שעה אחת.",
-   "effort": "easy",
-   "months": [
-    1,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "ברכבת קו דונגהה לתחנת סוסנג (서생역) או נאמצ'אנג (남창역), ומשם במונית. בזריחה מזמינים מונית מראש, גם לחזור.",
-   "duration": "שעה",
-   "checked": "2026-12-25",
-   "tip": "תקני בול וגלויה לפני שאת מגיעה לתיבה אם את רוצה לשלוח לישראל, ותשאלי בדואר כמה עולה. אל תסמכי על כך שיהיה איפה לקנות במקום."
-  },
-  {
-   "id": "ulsan-bangudae",
-   "name": {
-    "he": "ציורי הסלע של בנגודה",
-    "local": "반구천의 암각화",
-    "en": "Bangudae Petroglyphs"
-   },
-   "summary": "לווייתנים, נמרים וציידים שנחרתו בסלע לפני אלפי שנים. אתר מורשת עולמית מ-2025, עם מוזיאון לידו.",
-   "body": [
-    "תדעי מראש: את החריטות רואים מרחוק, מעבר למים, והן עדינות מאוד. מי שמצפה לציור צבעוני תתאכזב. לכן **מתחילים במוזיאון (암각화박물관)**, לומדים את הדמויות מקרוב, ורק אחר כך הולכים לסלע. אז פתאום יודעים איפה לחפש.",
-    "==תביאי טלפון עם זום טוב או משקפת==. זה ההבדל בין לראות אבן לבין לראות לווייתן.",
-    "התחבורה השתפרה: מאפריל 2026 פועל אוטובוס היסעים חינם בלולאה, מרביעי עד ראשון, שמונה סבבים ביום והראשון ב-9:50. הוא עובר בחניון של בנגודה, במוזיאון, במוזיאון דאגוק ובכניסה לחריטות של צ'ונג'ון-רי. התדירות עשויה להשתנות לפי העונה, ושלטים בתחנות מציגים את לוח הזמנים. לרשימת אונסק\"ו נכנסו שני אתרים יחד, וכדאי לראות את שניהם.",
-    "הסביבה עצמה שקטה: נחל, מצוקים ועצים, וההליכה בין הנקודות קלה. הביקור מצליח כשמקדישים לו חצי יום ולא ממהרים, כי ההמתנה להיסעים לוקחת זמן. אין טעם לבוא אחרי שמחשיך. אם מגיעים במונית, תסכמי מראש איך חוזרים, כי קשה למצוא מונית פנויה מחוץ לעיר. ולאוכל מביאים משהו קטן מאונאנג, שנמצאת בדרך."
-   ],
-   "story": "ב-25 בדצמבר 1971 חוקרים שבדקו חריטות אחרות בנחל שמעו מתושב מקומי שראה ציור של נמר על מצוק במורד הזרם. הם עלו על סירה ומצאו את הסלע. רואים בו בערך 300 דמויות, ובהן לווייתנים מכמה מינים, אחד עם גור על הגב, וסירות עם ציידים. זה מהתיעוד המוקדם המוכר בעולם של ציד לווייתנים. הבעיה: שש שנים לפני הגילוי הושלם סכר, ומאז הסלע שוקע במים בחלק מהשנים. הוויכוח איך להציל אותו נמשך עשרות שנים.",
-   "do": [
-    {
-     "t": "מוזיאון תחילה",
-     "x": "במוזיאון בצורת לווייתן יש העתקים של הסלעים. בוחרים שלוש דמויות שרוצים למצוא."
-    },
-    {
-     "t": "אל נקודת התצפית",
-     "x": "הולכים או נוסעים בהיסעים אל 반구대 암각화 ומחפשים בזום את הלווייתנים בצד השמאלי של הסלע."
-    },
-    {
-     "t": "צ'ונג'ון-רי",
-     "x": "בסלע השני (천전리) יש מעגלים ומעוינים, ולמטה כתובות מתקופת שילה ושיירת רוכבים. כאן עומדים קרוב יותר."
-    }
-   ],
-   "best": "יום חול מרביעי עד שישי, אחר הצהריים, כשהשמש מגיעה אל הסלע. אחרי גשמי הקיץ ייתכן שהמים יכסו חלק ממנו.",
-   "crowd": "קוריאנים, משפחות וחובבי היסטוריה. מאז ההכרזה של אונסק\"ו מגיעים הרבה יותר, בעיקר בסופי שבוע.",
-   "fame": 4,
-   "touristy": 2,
-   "skip": "אל תלכי ישר לסלע בלי המוזיאון, ואל תקבעי את זה ליום שני או שלישי, כשאוטובוס ההיסעים לא פועל.",
-   "category": "history",
-   "tags": [
-    "אונסק\"ו",
-    "פרהיסטוריה",
-    "לווייתנים",
-    "מוזיאון"
-   ],
-   "coords": [
-    35.60388,
-    129.1778
-   ],
-   "address": "울산광역시 울주군 언양읍 대곡리 반구대 암각화",
-   "sources": [
-    {
-     "title": "반구천의 암각화 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/반구천의_암각화",
-     "lang": "ko"
-    },
-    {
-     "title": "반구천의 암각화 무료 셔틀버스, 울산매일",
-     "url": "https://www.iusm.co.kr/news/articleView.html?idxno=1062123",
-     "lang": "ko"
-    },
-    {
-     "title": "Bangudae Petroglyphs",
-     "url": "https://en.wikipedia.org/wiki/Bangudae_Petroglyphs",
-     "lang": "en"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "היסטוריה נדירה, אם את מוכנה להסתכל בסבלנות.",
-   "effort": "medium",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11
-   ],
-   "access": "מתחנת אולסאן (KTX) או מאונאנג במונית עד מוזיאון ציורי הסלע, ומשם בהיסעים בימים רביעי עד ראשון.",
-   "duration": "חצי יום",
-   "checked": "2026-12-25",
-   "tip": "צלמי את לוח הזמנים של ההיסעים בתחנה הראשונה, ותכנני לפיו כמה זמן להישאר בכל עצירה."
-  },
-  {
-   "id": "ulsan-jangsaengpo",
-   "name": {
-    "he": "כפר הלווייתנים ג'אנגסנגפו",
-    "local": "장생포 고래문화마을",
-    "en": "Jangsaengpo Whale Culture Village"
-   },
-   "summary": "נמל ציד הלווייתנים לשעבר: מוזיאון לווייתנים ושחזור של הכפר מהימים הגדולים. טוב ליום גשום.",
-   "body": [
-    "זה מקום עם סיפור לא נוח, וזה מה שמעניין בו. העיר התפרנסה מהרג לווייתנים, והיום היא בונה את הזהות שלה סביבם. יש כאן מוזיאון, שחזור של רחובות הכפר הישן, ולידם ספינת מלחמה ישנה ומתקן תצוגה של חיים ימיים.",
-    "**כרטיסים למוזיאון נמכרים עד 17:30**. אם יום שני הוא חג, הוא פתוח בו ונסגר למחרת. זה זול, ואפשר להעביר שם שעה בנחת כשיורד גשם.",
-    "בכפר המשוחזר מסתובבים בין בתים וחנויות כמו פעם, וזה מקום טוב לתמונות. על מתקן התצוגה עם בעלי החיים הייתי מוותרת, אם חשוב לך איך מחזיקים בעלי חיים ימיים.",
-    "האזור עצמו הוא נמל קטן שמוקף תעשייה כבדה, ובלי השחזורים היה קשה לדמיין איך נראה כאן פעם. כדאי לקרוא את השלטים ולא רק להצטלם: הם מסבירים איך כפר שלם התארגן סביב בעל חיים אחד, מהספן ועד מי שפירק את הבשר. הציורים של בנגודה, מהצד השני של אולסאן, מראים שהקשר של האזור עם לווייתנים ישן באלפי שנים, ומי שרואה את שניהם מקבלת סיפור שלם."
-   ],
-   "story": "ציד הלווייתנים המסחרי כאן התחיל ב-1899 בידי חברה רוסית, ואחרי מלחמת רוסיה ויפן עבר ליפנים. ב-1945 כמאתיים עובדים קוריאנים קיבלו שתי ספינות עץ במקום משכורות ופיצויים שלא שולמו להם, והקימו חברה משלהם. בסוף שנות השבעים גרו בנמל כעשרת אלפים איש ועגנו בו כעשרים ספינות ציד. ב-1986 נכנס איסור הציד המסחרי, ורוב התושבים עזבו.",
-   "do": [
-    {
-     "t": "המוזיאון",
-     "x": "מתחילים ב-장생포고래박물관, עם כלי הציד והשלדים."
-    },
-    {
-     "t": "הכפר הישן",
-     "x": "ממשיכים אל 고래문화마을 ומסתובבים בסמטאות המשוחזרות."
-    },
-    {
-     "t": "הרציף",
-     "x": "יורדים אל המים ורואים את הנמל שממנו יצאו הספינות, מול מפעלי התעשייה."
-    }
-   ],
-   "best": "יום גשום או קר בין שלישי לשישי. בסופי שבוע מלא בילדים.",
-   "crowd": "משפחות קוריאניות עם ילדים, וקבוצות בתי ספר.",
-   "fame": 3,
-   "touristy": 3,
-   "skip": "מסעדות בשר הלווייתן שבסביבה. זה יקר ושנוי מאוד במחלוקת.",
-   "category": "art",
-   "tags": [
-    "מוזיאון",
-    "לווייתנים",
-    "היסטוריה",
-    "גשם"
-   ],
-   "coords": [
-    35.50278,
-    129.38073
-   ],
-   "address": "울산광역시 남구 장생포동 장생포고래박물관",
-   "sources": [
-    {
-     "title": "장생포 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/장생포",
-     "lang": "ko"
-    },
-    {
-     "title": "울산 장생포 고래박물관 가이드",
-     "url": "https://outdoor.utrip.kr/p/%EC%9A%B8%EC%82%B0-%EA%B3%A0%EB%9E%98%EB%B0%95%EB%AC%BC%EA%B4%80-%EC%8B%A4%EB%82%B4-%EC%97%AC%ED%96%89-%EC%99%84%EB%B2%BD-%EA%B0%80%EC%9D%B4%EB%93%9C",
-     "lang": "ko"
-    }
-   ],
-   "fit": 3,
-   "fitWhy": "זול ומקורה, מעניין בזכות ההיסטוריה של הנמל.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת טאהוואגנג או ממרכז העיר במונית קצרה עד 장생포고래박물관.",
-   "price": "₩2,000 למוזיאון",
-   "priceAmount": 2000,
-   "hours": "9:30-18:00",
-   "closed": "ימי שני",
-   "duration": "שעתיים",
-   "rain": true,
-   "checked": "2026-12-25",
-   "tip": "המוזיאון ושאר המתקנים בסביבה מוכרים כרטיסים נפרדים. תשלמי רק על מה שמעניין אותך, ואל תקני חבילה לפני שראית את המחירים בקופה."
-  },
-  {
    "id": "ulsan-tongdosa",
-   "name": {
-    "he": "מקדש טונגדו",
-    "local": "통도사",
-    "en": "Tongdosa Temple"
-   },
-   "summary": "אחד משלושת המקדשים הגדולים של קוריאה, ובו שרידים של הבודהה. שביל אורנים בדרך, והכניסה חינם.",
-   "body": [
-    "זה המקדש שהייתי מתעדפת באזור. מגיעים אליו בהליכה של בערך קילומטר וחצי ביער אורנים לאורך הנחל, שביל שנקרא מופונג-האנסונג (무풍한송로), וזה חלק מהעניין. **הכניסה חינם מאז מאי 2023, ושעות הביקור 8:30-17:30**. רק מי שבאה ברכב משלמת על חניה.",
-    "המקדש גדול ובנוי לאורך ציר, אז הולכים מהשער פנימה ורואים אותו נפתח בשלבים. ==באולם הראשי אין פסל של בודהה==. החלון האחורי פונה אל במת האבן שבה שמורים השרידים, והיא מושא התפילה.",
-    "סביב המקדש פזורים מקדשי משנה קטנים (암자). הם דורשים זמן ועלייה, אז ביום אחד תסתפקי במקדש הראשי ובשביל.",
-    "שימי לב לגגות ולצבעים: הרבה מהמבנים ישנים, והצבע עליהם דהה ולא חודש בבוהק, וזה מה שנותן למקום משקל. זה מקדש פעיל עם נזירים שלומדים בו, אז מדברים בשקט, לא מצלמים בתוך האולמות ולא חוסמים מתפללים. ליד השער יש מסעדות ובתי קפה בכפר, ושם אוכלים אחרי הביקור. בסתיו שביל האורנים והגבעות סביב מתמלאים צבע."
-   ],
-   "story": "הנזיר ג'אג'אנג ייסד את המקום ב-646, אחרי שחזר מסין של שושלת טאנג עם שרידים וגלימה שמיוחסים לבודהה. לכן זה 'מקדש הבודהה' מבין שלושת אוצרות הבודהיזם הקוריאני, לצד האינסה (הכתבים) וסונגגוואנגסה (הנזירים). לפי האגדה היו כאן בבריכה תשעה דרקונים. ג'אג'אנג גירש שמונה, והתשיעי, שהתעוור מהחום, ביקש להישאר ולשמור על המקדש. ב-2018 אונסק\"ו הכניסה את המקום לרשימה עם עוד מקדשי הרים.",
-   "do": [
-    {
-     "t": "שביל האורנים",
-     "x": "נכנסים ברגל מהשער החיצוני (산문) והולכים לאורך הנחל."
-    },
-    {
-     "t": "האולם הראשי",
-     "x": "ב-대웅전 חולצים נעליים, ומביטים מהחלון האחורי אל 금강계단."
-    },
-    {
-     "t": "בריכת הדרקון",
-     "x": "מחפשים את הבריכה הקטנה 구룡지 ליד האולם, זכר לדרקון שנשאר."
-    },
-    {
-     "t": "המוזיאון",
-     "x": "במוזיאון האוצרות (성보박물관) שבכניסה מוצגת אמנות בודהיסטית מאוספי המקדש."
-    }
-   ],
-   "best": "בפתיחה, לפני שהשביל מתמלא. סופי שבוע באביב ובסתיו עמוסים, ובעיקר סביב יום הולדתו של בודהה.",
-   "crowd": "בעיקר קוריאנים: מתפללים, מטיילים וקבוצות מבוגרים. מעט זרים.",
-   "fame": 5,
-   "touristy": 3,
-   "shot": "בשביל האורנים, כשאין אנשים, או גגות המקדש עם רכס יונגצ'וק מאחור.",
-   "category": "history",
-   "tags": [
-    "מקדש",
-    "אונסק\"ו",
-    "יער",
-    "חינם"
-   ],
-   "coords": [
+   "en": "Tongdosa Temple",
+   "local": "통도사",
+   "he": "מקדש טונגדו",
+   "ll": [
     35.48786,
     129.06429
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "경상남도 양산시 하북면 통도사",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 5,
+   "fit": 5,
+   "rank": 1,
+   "short": "Great temple holding relics of the Buddha",
+   "desc": "One of Korea's three great temples and the one to prioritise here. A walk of about 1.5 kilometres through pines along a stream leads in. Old buildings with faded paint give it weight. Monks study here, so speak quietly and take no photos inside halls.",
+   "do": [
+    {
+     "t": "Pine path",
+     "x": "Walk in from the outer gate (산문) along the stream."
+    },
+    {
+     "t": "Main hall",
+     "x": "No Buddha statue inside 대웅전. The back window faces the relic platform (금강계단), which is what people pray to."
+    },
+    {
+     "t": "Treasure museum",
+     "x": "Buddhist art from the temple's own collections, near the entrance."
+    }
+   ],
+   "eat": [],
+   "story": "The monk Jajang founded it in 646, returning from Tang China with relics and a robe attributed to the Buddha. Legend says nine dragons lived in a pond here. He drove out eight, and the ninth, blinded by heat, stayed to guard the temple. UNESCO listed it in 2018.",
+   "best": "At opening, before the path fills. Spring and autumn weekends are busy, especially around Buddha's Birthday.",
+   "tip": "By taxi, get out at the outer gate, not the upper car park, or you will miss the pine path without noticing.",
+   "skip": null,
+   "getThere": "From Busan's Nopo-dong terminal, bus to Sinpyeong (통도사 신평), then walk. From Ulsan, taxi from the KTX station.",
+   "hours": "8:30-17:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "2 to 3 hours",
+   "warn": null,
    "sources": [
     {
      "title": "통도사 - 위키백과",
@@ -586,9 +189,176 @@
      "lang": "en"
     }
    ],
-   "fit": 5,
-   "fitWhy": "היסטוריה עמוקה והליכה שטוחה ביער, בלי לשלם.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://thetravelnews.co.kr/2026/11/yangsan-tongdosa-autumn-mupunghansong-trail-geumganggyedan/",
+    "title": "양산 통도사 무풍한송길"
+   }
+  },
+  {
+   "id": "ulsan-daewangam",
+   "en": "Daewangam Park",
+   "local": "대왕암공원",
+   "he": "פארק דאוואנגאם",
+   "ll": [
+    35.49236,
+    129.44018
+   ],
+   "cat": "photo",
+   "art": "garden",
+   "address": "울산광역시 동구 일산동 대왕암공원",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 4,
+   "fit": 4,
+   "rank": 2,
+   "short": "Pine forest ending in granite sea rocks",
+   "desc": "If you have one morning by the sea here, spend it in this park. An easy walk goes through pines, past an old lighthouse, to giant rocks linked by footbridges, with shipyards on the horizon. A separate 303-metre suspension bridge is optional. You lose little by skipping it.",
+   "do": [
+    {
+     "t": "Pines to the point",
+     "x": "Walk from the entrance through the forest, past the 1906 lighthouse and its newer neighbour."
+    },
+    {
+     "t": "Cross to the rock",
+     "x": "Take the footbridge onto the great rock itself. Stay on the path."
+    },
+    {
+     "t": "Carry on to Seuldo",
+     "x": "A coast trail of about 40 minutes from Ilsan Beach to Seuldo (슬도), the quieter side."
+    }
+   ],
+   "eat": [],
+   "story": "Legend says that after King Munmu of Silla was buried at sea to guard the country as a dragon, his queen became a dragon too and entered this rock. The name means Rock of the Great King. Japan put up the first lighthouse here in 1906.",
+   "best": "A weekday morning, when the sun rises out of the sea and lights the rocks. Weekends bring a queue for the suspension bridge.",
+   "tip": "The suspension bridge closes on the second Tuesday of each month and may change on holidays. It opens 9:00-18:00, last entry 17:40.",
+   "skip": "Coming for the bridge in the evening. After 18:00 you cannot get on it and only see the lights.",
+   "getThere": "Bus 1411 from Taehwagang station, or 111 or 114 from other parts of the city, to 대왕암공원.",
+   "hours": null,
+   "closed": "Suspension bridge: second Tuesday of the month",
+   "closedDays": [
+    {
+     "d": 2,
+     "n": [
+      2
+     ],
+     "part": true
+    }
+   ],
+   "price": "Free",
+   "time": "1.5 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "대왕암공원 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/대왕암공원",
+     "lang": "ko"
+    },
+    {
+     "title": "대왕암공원 출렁다리, 겨울 해안 산책",
+     "url": "https://thetravelnews.co.kr/2026/12/ulsan-daewangam-suspension-bridge-winter-coast/",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "ulsan-ganjeolgot",
+   "en": "Ganjeolgot Cape",
+   "local": "간절곶",
+   "he": "כף גאנג'ולגוט",
+   "ll": [
+    35.35944,
+    129.36048
+   ],
+   "cat": "photo",
+   "art": "sea",
+   "address": "울산광역시 울주군 서생면 대송리 간절곶",
+   "months": [
+    1,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 3,
+   "short": "Early sunrise cape with a giant postbox",
+   "desc": "A sunrise spot that is pleasant and no more the rest of the day: open lawn, rocky shore, white lighthouse, sculptures and a giant postbox. The walking is flat and short. Skip it in August, when there is little shade, and do not build a whole day around it.",
+   "do": [
+    {
+     "t": "Mail a postcard",
+     "x": "The wishing postbox (소망우체통) takes real cards. You can even send one to yourself."
+    },
+    {
+     "t": "Visit the lighthouse",
+     "x": "Climb to the white lighthouse on the hill. The old lamp head is displayed beside it."
+    },
+    {
+     "t": "Walk the rocky shore",
+     "x": "Follow the water under the bent pines in front of the lighthouse."
+    }
+   ],
+   "eat": [],
+   "story": "Fishermen thought the cape looked like a long bamboo pole for knocking fruit off trees, which gave it its name. It became famous around 2000, as the first place on the peninsula to see the millennium sunrise. The 5-metre postbox, Korea's largest, arrived in 2006.",
+   "best": "A clear weekday sunrise in autumn or winter. A minute earlier than Homigot in Pohang. 1 January is packed, with a festival overnight from 31 December.",
+   "tip": "To write to Israel, buy the postcard and stamp before you come and ask the post office the price. Do not count on buying them on site.",
+   "skip": "If you will not be here at sunrise and dislike travelling for one view, Daewangam gives you more.",
+   "getThere": "Donghae Line to Seosaeng (서생역) or Namchang (남창역), then a taxi. For sunrise, book it ahead both ways.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "간절곶 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/간절곶",
+     "lang": "ko"
+    },
+    {
+     "title": "Ganjeolgot - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ganjeolgot",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "ulsan-yeongnamnu",
+   "en": "Yeongnamnu Pavilion",
+   "local": "영남루",
+   "he": "ביתן יונגנאם",
+   "ll": [
+    35.4916,
+    128.75509
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "경상남도 밀양시 내일동 영남루",
    "months": [
     3,
     4,
@@ -598,66 +368,349 @@
     10,
     11
    ],
-   "access": "מבוסאן, מהתחנה המרכזית נופו-דונג, באוטובוס לסינפיונג (통도사 신평), ומשם ברגל אל השער. מאולסאן הכי פשוט במונית מתחנת ה-KTX.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "8:30-17:30",
-   "duration": "שעתיים עד שלוש",
-   "checked": "2026-12-26",
-   "tip": "אם את מגיעה במונית, תבקשי לרדת בשער החיצוני (산문) ולא בחניה העליונה. אחרת תדלגי בלי לשים לב על שביל האורנים, שהוא החלק היפה בדרך."
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 4,
+   "short": "Great wooden pavilion on a cliff over Miryang",
+   "desc": "The first thing to do in Miryang. This large pavilion, a national treasure since 2023, has a small wing on each side and sits high above the river. Stand between the columns, feel the wind and watch the water. The visit is short and quiet.",
+   "do": [
+    {
+     "t": "Climb up",
+     "x": "Cross from side to side and compare the river view with the town view."
+    },
+    {
+     "t": "Look under the roof",
+     "x": "Calligraphy boards written by scholars cover the inside."
+    },
+    {
+     "t": "View from across",
+     "x": "Go down to the river and see it from the far bank, where the site makes sense."
+    }
+   ],
+   "eat": [],
+   "story": "A temple once stood here. In 1365 the magistrate built a pavilion named after it, used for honoured guests and banquets. It burned in 1582 and again by accident in 1842. Today's building dates from 1844. It counts among Korea's three great pavilions.",
+   "best": "Late afternoon, when the light is on the water.",
+   "tip": "Arrive about an hour before sunset: go up in daylight, then cross to the far bank and wait for the lights.",
+   "skip": null,
+   "getThere": "Train to Miryang station (밀양역), then a bus or short taxi to the 영남루 stop.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "45 minutes",
+   "warn": null,
+   "sources": [
+    {
+     "title": "영남루 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/영남루",
+     "lang": "ko"
+    },
+    {
+     "title": "밀양 관아지, 영남루와 아리랑시장",
+     "url": "https://thetravelnews.co.kr/2026/12/miryang-gwana-historic-downtown-travel/",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "ulsan-taehwagang",
+   "en": "Taehwagang National Garden",
+   "local": "태화강 국가정원",
+   "he": "הגן הלאומי של נהר טאהווה",
+   "ll": [
+    35.54971,
+    129.29969
+   ],
+   "cat": "village",
+   "art": "garden",
+   "address": "울산광역시 중구 태화동 667",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 4,
+   "fit": 5,
+   "rank": 5,
+   "short": "Riverside garden with a lit bamboo forest",
+   "desc": "A huge garden on both banks of the river in the middle of Ulsan, and a good place to start. The draw is a flat bamboo path of about 4 kilometres, which you can cut short. The Taehwa side in Jung-gu has the bamboo and most of the gardens.",
+   "do": [
+    {
+     "t": "Walk the bamboo forest",
+     "x": "Simnidaebat on the Taehwa side. The Milky Way path is lit between the trunks, like walking under stars."
+    },
+    {
+     "t": "See the Oudolf garden",
+     "x": "Designed by Piet Oudolf. In autumn the grasses and dried flowers are lovelier than they sound."
+    },
+    {
+     "t": "Stand over the river",
+     "x": "Taehwaru pavilion has a glass-floored balcony, about half an hour's walk from the bamboo."
+    }
+   ],
+   "eat": [],
+   "story": "In the industrial sixties the river was choked. By 1996 it was called the river of death, and the bamboo grove was marked for clearing. Residents and green groups fought back, partly by each \"buying\" a tiny plot. In 2019 this became Korea's second national garden.",
+   "best": "An hour before sunset on a weekday in spring or autumn. Winter brings huge flocks of crows, summer brings herons. In July and August, evenings only.",
+   "tip": "Bamboo lights come on after sunset and go off at 23:00. Eat before or after in the streets of Jung-gu.",
+   "skip": null,
+   "getThere": "Taxi or city bus from Taehwagang station or KTX Ulsan station to 태화강국가정원.",
+   "hours": "Open 24 hours",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": null,
+   "warn": null,
+   "sources": [
+    {
+     "title": "태화강 국가정원 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/태화강_국가정원",
+     "lang": "ko"
+    },
+    {
+     "title": "태화강 십리대숲, 아던트뉴스",
+     "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22293",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.vegannews.co.kr/news/article.html?no=427946",
+    "title": "울산 십리대숲 은하수길, 일몰부터 밤 11시까지"
+   }
+  },
+  {
+   "id": "ulsan-bangudae",
+   "en": "Bangudae Petroglyphs",
+   "local": "반구천의 암각화",
+   "he": "ציורי הסלע של בנגודה",
+   "ll": [
+    35.60388,
+    129.1778
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "울산광역시 울주군 언양읍 대곡리 반구대 암각화",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 6,
+   "short": "Ancient rock carvings of whales and hunters",
+   "desc": "A UNESCO site since 2025, set by a quiet stream. You see the faint carvings from across the water, so do not expect colourful art. Visit the petroglyph museum (암각화박물관) first to learn the figures, and bring binoculars or a phone with good zoom.",
+   "do": [
+    {
+     "t": "Start at the museum",
+     "x": "The whale-shaped building has replicas of the rocks. Pick three figures to hunt for."
+    },
+    {
+     "t": "Find the whales",
+     "x": "At the Bangudae viewpoint (반구대 암각화), zoom in on the left side of the rock."
+    },
+    {
+     "t": "See Cheonjeon-ri too",
+     "x": "The second rock has circles, diamonds and Silla inscriptions, and you stand much closer."
+    }
+   ],
+   "eat": [],
+   "story": "In December 1971 researchers heard from a local man about a tiger picture on a cliff downstream, took a boat and found some 300 figures, including several whale species and hunters in boats. A dam finished six years earlier leaves the rock under water for part of some years.",
+   "best": "Wednesday to Friday in the afternoon, when the sun reaches the rock. Summer rains may cover part of it.",
+   "tip": "A free loop shuttle runs Wednesday to Sunday since April 2026, first at 9:50. Photograph the timetable at your first stop and plan around it.",
+   "skip": "Going straight to the rock without the museum, or coming on Monday or Tuesday, when the shuttle does not run.",
+   "getThere": "Taxi from KTX Ulsan station or Eonyang to the petroglyph museum, then the shuttle. Agree your way back in advance.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "Half a day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "반구천의 암각화 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/반구천의_암각화",
+     "lang": "ko"
+    },
+    {
+     "title": "반구천의 암각화 무료 셔틀버스, 울산매일",
+     "url": "https://www.iusm.co.kr/news/articleView.html?idxno=1062123",
+     "lang": "ko"
+    },
+    {
+     "title": "Bangudae Petroglyphs",
+     "url": "https://en.wikipedia.org/wiki/Bangudae_Petroglyphs",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "ulsan-jangsaengpo",
+   "en": "Jangsaengpo Whale Culture Village",
+   "local": "장생포 고래문화마을",
+   "he": "כפר הלווייתנים ג'אנגסנגפו",
+   "ll": [
+    35.50278,
+    129.38073
+   ],
+   "cat": "art",
+   "art": "garden",
+   "address": "울산광역시 남구 장생포동 장생포고래박물관",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 2000,
+   "fame": 3,
+   "fit": 3,
+   "rank": 7,
+   "short": "Old whaling port with museum and rebuilt village",
+   "desc": "A town that lived by killing whales now builds its identity around them, and that uneasy story is what makes it interesting. There is a whale museum, rebuilt old streets and a port ringed by heavy industry. Good for a rainy day. Skip the marine animal display if captivity bothers you.",
+   "do": [
+    {
+     "t": "Whale museum",
+     "x": "Start at 장생포고래박물관, with hunting tools and skeletons."
+    },
+    {
+     "t": "Old village lanes",
+     "x": "Wander the recreated 고래문화마을 and read the signs on how everyone lived from whales."
+    },
+    {
+     "t": "Down to the quay",
+     "x": "See the harbour the ships left from, facing the factories."
+    }
+   ],
+   "eat": [],
+   "story": "A Russian company began commercial whaling here in 1899, then the Japanese took over. In 1945 some 200 Korean workers got two wooden boats in place of unpaid wages and started their own company. By the late seventies about 10,000 people lived here. The 1986 ban emptied it.",
+   "best": "A rainy or cold day from Tuesday to Friday. Weekends are full of children.",
+   "tip": "Museum and other attractions sell separate tickets, museum ones until 17:30. Pay only for what interests you.",
+   "skip": "The whale meat restaurants nearby. Expensive and very controversial.",
+   "getThere": "A short taxi from Taehwagang station or the city centre to 장생포고래박물관.",
+   "hours": "9:30-18:00",
+   "closed": "Mondays (if Monday is a holiday, closed the next day)",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "₩2,000 for the museum",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "장생포 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/장생포",
+     "lang": "ko"
+    },
+    {
+     "title": "울산 장생포 고래박물관 가이드",
+     "url": "https://outdoor.utrip.kr/p/%EC%9A%B8%EC%82%B0-%EA%B3%A0%EB%9E%98%EB%B0%95%EB%AC%BC%EA%B4%80-%EC%8B%A4%EB%82%B4-%EC%97%AC%ED%96%89-%EC%99%84%EB%B2%BD-%EA%B0%80%EC%9D%B4%EB%93%9C",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "ulsan-eonyang",
-   "name": {
-    "he": "שוק אונאנג",
-    "local": "언양알프스시장",
-    "en": "Eonyang Alps Market"
-   },
-   "summary": "שוק ימים מקורה בעיירה עם חומה עתיקה, ביתו של בולגוגי אונאנג. יום השוק בתאריכים שנגמרים ב-2 וב-7.",
-   "body": [
-    "**ימי השוק הגדול הם 2, 7, 12, 17, 22 ו-27 בחודש**, ואז הייתי באה. בימים אחרים יש חנויות, אבל בלי הרעש של הדוכנים. השוק מקורה, אז גשם לא מבטל אותו.",
-    "העיירה מזוהה עם בולגוגי משלה: בולגוגי אונאנג ובולגוגי גוואנגיאנג הם שני הסגנונות שקוריאנים מזכירים. בסגנון הזה מדובר בבקר דק שנצלה על האש, בלי הרוטב המרקי שאולי הכרת בסיאול. מסעדות בשר קוריאניות מגישות בדרך כלל לפי מנות, ולסועדת לבד כדאי לשאול בכניסה אם מגישים מנה אחת (1인분 돼요?).",
-    "אחרי האוכל, ==חומת העיירה הישנה== שווה הליכה קצרה. היא לא מרשימה כמו סוון, והיא ריקה, וזה היתרון.",
-    "מי שאוהבת שווקים תמצא כאן משהו שונה משוקי סיאול: פחות אוכל שנעשה בשביל מצלמה ויותר מצרכים, ירקות, סחורה יבשה וכלים לבית. זה שוק בגודל בינוני, ושעה אחת מספיקה לעבור את כולו. מה שעל הדוכנים משתנה עם העונה, אז ביקור באביב וביקור בסתיו נראים אחרת. ואם את ממשיכה לציורי הסלע, אונאנג היא בסיס נוח לצאת ממנו במונית."
+   "en": "Eonyang Alps Market",
+   "local": "언양알프스시장",
+   "he": "שוק אונאנג",
+   "ll": [
+    35.564,
+    129.12482
    ],
-   "story": "אונאנג ישבה על צומת הדרכים בין קיונגג'ו, אולסאן, מיריאנג ויאנגסאן, ולכן הוקפה בחומה. בהתחלה היא הייתה מעפר, וב-1500 ראש המחוז הרחיב ובנה אותה מאבן, בצורת ריבוע על קרקע מישורית, דבר נדיר. השוק נפתח ב-1915, וכינו אותו פעם 'שוק שבע העיירות' כי הסחורה הגיעה מהסביבה. את הצורה של היום קיבל כשפרשו גג פח על עמודים מעל שדה גרגיר נחלים.",
+   "cat": "food",
+   "art": "food",
+   "address": "울산광역시 울주군 언양읍 언양알프스시장",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 8,
+   "short": "Covered five-day market and famous grilled beef",
+   "desc": "A mid-sized covered market in the town that gave its name to a style of bulgogi: thin beef over fire, without the brothy sauce. Stalls sell more groceries and household goods than camera food. An old town wall, plain and empty, is worth a short walk after eating.",
    "do": [
     {
-     "t": "סיבוב בשוק",
-     "x": "עוברים בין הדוכנים מתחת לגג ורואים מה הכפריים הביאו ביום השוק."
+     "t": "Loop the market",
+     "x": "Browse under the roof and see what villagers brought in."
     },
     {
-     "t": "ארוחת בשר",
-     "x": "יושבים במסעדת בולגוגי. שואלים מחיר למנה לפני שמתיישבים."
+     "t": "Sit down for beef",
+     "x": "Ask the price per portion, and whether one is possible: 1인분 돼요?"
     },
     {
-     "t": "החומה",
-     "x": "הולכים אל 언양읍성 ועוקבים אחרי הקטעים ששרדו."
+     "t": "Follow the wall",
+     "x": "Head to 언양읍성 and trace the surviving stretches."
     }
    ],
    "eat": [
     {
-     "he": "בולגוגי אונאנג",
+     "name": "Eonyang bulgogi",
      "local": "언양불고기",
-     "x": "בקר פרוס דק וצלוי על גחלים. זה הסגנון שעל שם העיירה."
+     "x": "Thinly sliced beef grilled over charcoal, the town's own style."
     }
    ],
-   "best": "צהריים ביום שוק. אחר הצהריים הדוכנים מתחילים להתקפל.",
-   "crowd": "תושבים מבוגרים וקונים מהסביבה, ובסופי שבוע גם קוריאנים שבאו לאכול בשר.",
-   "fame": 3,
-   "touristy": 2,
-   "category": "food",
-   "tags": [
-    "שוק",
-    "בולגוגי",
-    "יום שוק",
-    "חומה"
-   ],
-   "coords": [
-    35.564,
-    129.12482
-   ],
-   "address": "울산광역시 울주군 언양읍 언양알프스시장",
+   "story": "Eonyang sat where roads from Gyeongju, Ulsan, Miryang and Yangsan met, so it was walled. The earth wall was rebuilt larger in stone in 1500, a rare square on flat ground. The market opened in 1915 and was once called the seven-town market.",
+   "best": "Lunchtime on a market day. Stalls start packing up in the afternoon.",
+   "tip": "Big market days are the 2nd, 7th, 12th, 17th, 22nd and 27th. On other days, come for the beef rather than the market.",
+   "skip": null,
+   "getThere": "Short taxi or bus from KTX Ulsan station to 언양알프스시장.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "언양알프스시장, 대한민국 구석구석",
@@ -675,472 +728,66 @@
      "lang": "ko"
     }
    ],
-   "fit": 4,
-   "fitWhy": "שוק ימים אמיתי ואוכל שבאים בשבילו.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת אולסאן של ה-KTX, שנמצאת לא רחוק, במונית קצרה או באוטובוס אל 언양알프스시장.",
-   "rain": true,
-   "duration": "שעתיים",
-   "checked": "2026-12-25",
-   "tip": "תבדקי את התאריך לפני שאת יוצאת. אם הוא לא נגמר ב-2 או ב-7, בואי בשביל הבשר ולא בשביל השוק."
-  },
-  {
-   "id": "ulsan-onggi-village",
-   "name": {
-    "he": "כפר כדי החרס וגוסאן",
-    "local": "외고산 옹기마을",
-    "en": "Oegosan Onggi Village"
-   },
-   "summary": "כפר שבו עדיין מכינים אונגי, הכדים הגדולים לקימצ'י ולרטבים. מוזיאון בחינם וסדנאות.",
-   "body": [
-    "אם את אוהבת אוכל קוריאני, כאן רואים את הכלי שמאחוריו. הכדים החומים הגדולים שעומדים בחצרות, לדוענג'אנג, לגוצ'וג'אנג ולקימצ'י, נקראים אונגי (옹기), וכאן הם בכל פינה.",
-    "**מוזיאון האונגי בחינם**, ויש בו הסבר על הכדים ועל הדרך שבה בונים אותם. יש גם מרכז סדנאות שבו מעצבים חרס ושורפים בכבשן. אם זה מעניין אותך, תתקשרי או תבדקי באתר הכפר לפני שאת באה, כדי לדעת מתי פתוח ליחידים.",
-    "זה כפר שקט ולא פארק. ביום חול ייתכן שחלק מבתי המלאכה יהיו סגורים, ועדיין ==שורות הכדים== מצדיקות את הביקור. משלבים אותו עם גאנג'ולגוט, שנמצא באותו צד של המחוז.",
-    "הכפר נוח לביקור חופשי: אין כרטיס כניסה לכפר, אין מסלול חובה ואין לחץ. אפשר להסתובב, להציץ לחצרות מהשביל ולראות כדים בכל שלב, כאלה שעוד מתייבשים ועד שרופים. כדי להבין את הגודל תעמדי ליד אחד הכדים הגדולים: הוא נבנה ביד, שכבה אחרי שכבה, וצריך לייבש אותו לאט לפני הכבשן. אחרי זה תסתכלי אחרת על כל כד שתראי בחצר בסיאול או בג'ונג'ו."
-   ],
-   "story": "אחרי מלחמת קוריאה התקבצו כאן קדרים מכל המדינה, והכפר הפך לריכוז האונגי הגדול בקוריאה. בשנות השישים והשבעים ייצאו מכאן כדים גם לחו\"ל. האונגי שורד בזכות החומר: הדופן נושמת, וזה עוזר לתסיסה. ב-2010 נערך כאן אקספו עולמי לתרבות האונגי, ואף הוקמה לכבודו תחנת רכבת זמנית ליד הכפר.",
-   "do": [
-    {
-     "t": "המוזיאון",
-     "x": "מתחילים ב-울산옹기박물관 ולומדים איך בונים כד גדול."
-    },
-    {
-     "t": "בין החצרות",
-     "x": "מסתובבים בסמטאות, בין ערמות הכדים והכבשנים. מבקשים רשות לפני שמצלמים אומן."
-    },
-    {
-     "t": "סדנה",
-     "x": "במרכז 옹기아카데미 אפשר ליצור כלי ולשרוף אותו."
-    }
-   ],
-   "best": "יום חול באביב או בסתיו.",
-   "crowd": "משפחות קוריאניות וקבוצות ילדים בסדנאות. ביום חול כמעט ריק.",
-   "fame": 2,
-   "touristy": 2,
-   "shot": "שורות כדים בשמש נמוכה של אחר הצהריים, מזווית נמוכה.",
-   "category": "workshop",
-   "tags": [
-    "קרמיקה",
-    "כפר",
-    "מוזיאון",
-    "חינם"
-   ],
-   "coords": [
-    35.43499,
-    129.27958
-   ],
-   "address": "울산광역시 울주군 온양읍 외고산3길 36",
-   "sources": [
-    {
-     "title": "외고산 옹기마을 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/외고산_옹기마을",
-     "lang": "ko"
-    },
-    {
-     "title": "울산 외고산 옹기마을 여행",
-     "url": "https://thetravelnews.co.kr/2026/08/ulsan-oegosan-onggi-village-travel-guide/",
-     "lang": "ko"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "מלאכה שקשורה ישר לאוכל, ושקט.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "ברכבת קו דונגהה לתחנת נאמצ'אנג (남창역) ומשם במונית קצרה אל 외고산옹기마을.",
-   "price": "המוזיאון חינם",
-   "priceAmount": 0,
-   "hours": "המוזיאון 9:00-18:00",
-   "closed": "ימי שני, 1 בינואר, סולאל וצ'וסוק",
-   "hidden": true,
-   "rain": true,
-   "duration": "שעתיים",
-   "checked": "2026-12-25",
-   "tip": "בתי המלאכה הם מקומות עבודה ובתים פרטיים. נכנסים רק למקום עם שלט או אחרי ששאלת, במשפט כמו 구경해도 돼요? (מותר להסתכל?)."
-  },
-  {
-   "id": "ulsan-seosaengpo",
-   "name": {
-    "he": "המצודה היפנית בסוסנגפו",
-    "local": "서생포왜성",
-    "en": "Seosaengpo Japanese Castle"
-   },
-   "summary": "חומות אבן שבנו הפולשים היפנים ב-1593, על גבעה מעל שפך נהר. כמעט אף תייר זר לא מגיע.",
-   "body": [
-    "זו מצודה יפנית על אדמה קוריאנית, ורואים את זה: קירות אבן משופעים, אחרת לגמרי מחומות קוריאניות. אין כאן ארמון משוחזר ואין דוכנים, רק אבנים, עצים ומבט על הנמל.",
-    "העלייה היא אל גבעה בגובה 133 מטר. זה לא טיול קשה, אבל זו עלייה של ממש, אז **לא ביום חם**, ועדיף בנעליים עם אחיזה אחרי גשם. אם אין לך כוח, החלקים התחתונים של החומה נותנים מושג.",
-    "הייתי מחברת את המקום עם גאנג'ולגוט הסמוך. ==תעקבי בעיניים אחרי קו החומה מלמטה עד הפסגה==, כי רק כך מבינים כמה גדול היה המבצר. באים בשביל ההיסטוריה והשקט.",
-    "המקום מעניין במיוחד אם כבר ביקרת בארמונות ובמצודות קוריאניות, כי אז ההבדל קופץ לעין. היפנים בנו שכבות של קירות שמגינים זה על זה, עם מעברים צרים ביניהם, וחיברו את ראש הגבעה לקרקע שמתחתיה כדי לשמור על הגישה לים. אין כאן חדרי תצוגה, אז קראי את הסיפור לפני שאת עולה. ביקור של שעה מספיק."
-   ],
-   "story": "הגנרל קאטו קיומסה בנה את המבצר ב-1593, באמצע מלחמת אימג'ין. מבין כשלושים המצודות היפניות שנותרו בחופי קוריאה זו הגדולה ביותר ומהשמורות. בזמן שיחות ההפוגה נכנס לכאן הנזיר סאמיונג ונשא ונתן עם קאטו פנים אל פנים. אחרי שהיפנים עזבו, הקוריאנים פשוט עברו להשתמש במקום כבסיס חיל הים שלהם, עד 1895. את סאמיונג תפגשי שוב במקדש פיוצ'ונג במיריאנג.",
-   "do": [
-    {
-     "t": "מלמטה למעלה",
-     "x": "מתחילים בתחתית ועולים לאורך קו החומה אל ראש הגבעה."
-    },
-    {
-     "t": "זווית הקיר",
-     "x": "מסתכלים על פינות החומה: השיפוע היפני בולט מקרוב."
-    },
-    {
-     "t": "התצפית",
-     "x": "מלמעלה רואים את שפך נהר הוויה, הסיבה שבנו דווקא כאן."
-    }
-   ],
-   "best": "אחר צהריים של יום חול באביב או בסתיו. כמעט תמיד שקט.",
-   "crowd": "שכנים שיוצאים להליכה וחובבי היסטוריה.",
-   "fame": 2,
-   "touristy": 1,
-   "safety": "הגבעה שקטה ולרוב ריקה: עלי באור יום.",
-   "category": "history",
-   "tags": [
-    "מבצר",
-    "זיכרון",
-    "שקט"
-   ],
-   "coords": [
-    35.38662,
-    129.33806
-   ],
-   "address": "울산광역시 울주군 서생면 서생리 서생포왜성",
-   "sources": [
-    {
-     "title": "서생포왜성 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/서생포왜성",
-     "lang": "ko"
-    },
-    {
-     "title": "Japanese castles in Korea",
-     "url": "https://en.wikipedia.org/wiki/Japanese_castles_in_Korea",
-     "lang": "en"
-    }
-   ],
-   "fit": 3,
-   "fitWhy": "היסטוריה מסקרנת ושקט, עם עלייה.",
-   "effort": "medium",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11
-   ],
-   "access": "ברכבת קו דונגהה לתחנת סוסנג (서생역) או נאמצ'אנג (남창역), ומשם במונית אל 서생포왜성.",
-   "hidden": true,
-   "duration": "שעה",
-   "checked": "2026-12-25",
-   "tip": "ודאי שאפליקציית המוניות שלך עובדת לפני העלייה. לחזרה עדיף להזמין מונית מאשר לחכות בצד הדרך."
-  },
-  {
-   "id": "ulsan-jungang-market",
-   "name": {
-    "he": "השוק המרכזי של אולסאן",
-    "local": "울산중앙전통시장",
-    "en": "Ulsan Central Market"
-   },
-   "summary": "השוק המסורתי הגדול בעיר, עם דוכני אוכל וסמטה שלמה של צלופחים על האש.",
-   "body": [
-    "זה שוק של עיר עובדת, לא אתר. יש פירות, ירקות, דגים, בגדים, צמחי מרפא והרבה מסעדות זעירות ודוכנים, והמחירים מכוונים לתושבים.",
-    "מה שמייחד אותו הוא ==סמטת הגומג'אנגו== (곰장어 골목), שורה של מקומות שבהם צולים דג דמוי צלופח. המרקם לעיס, בדרך כלל ברוטב חריף או עם מלח, ואוכלים בעלי חסה. **בקשי את הגודל הקטן ביותר** (제일 작은 거 주세요), כדי לא לקבל מנה לשולחן שלם.",
-    "אם צלופח לא בשבילך, תאכלי בדוכנים: אוכל קטן וזול, והרבה פעמים אפשר להצביע. אחרי זה הנהר והגן לא רחוקים, ומשלבים אותם לערב אחד.",
-    "זה גם מקום טוב לראות מה אנשים קונים לבית: קימצ'י, רטבים, דגים מיובשים ובאנצ'אן ארוזים. אם יש לך מטבח, קחי באנצ'אן לכמה ימים. אם לא נוח לך להתיישב מול גריל, תתחילי בדוכן שאוכלים בו בעמידה. מילה בקוריאנית פותחת הרבה, אפילו רק 맛있어요 (טעים). אל תצפי לשילוט באנגלית. שלטי המחיר הכתובים ביד הם שיעור קוריאנית קטן, ושווה לנסות לקרוא אותם."
-   ],
-   "story": "השוק התחיל ב-1922 בשם שוק אוקגיו, ולאורך כמעט מאה שנה היה מרכז הקניות של אולסאן, עוד לפני שהעיר הפכה לבירת תעשייה של מספנות ומכוניות. ב-1962 הוכרזה אולסאן אזור תעשייה מיוחד, מפעלים קמו סביבה והאוכלוסייה זינקה. השוק נשאר באותו לב ישן של העיר, ברובע ג'ונג, בזמן שסביבו צמחה מטרופולין של פועלים שהגיעו מכל המדינה.",
-   "do": [
-    {
-     "t": "סיבוב ראשון",
-     "x": "עוברים את כל השוק לפני שקונים, כדי לראות איפה יש תור."
-    },
-    {
-     "t": "סמטת הצלופח",
-     "x": "בוחרים מקום עם גריל פעיל ותושבים בפנים."
-    },
-    {
-     "t": "קינוח בדוכן",
-     "x": "קונים משהו מתוק לדרך ויוצאים לכיוון הנהר."
-    }
-   ],
-   "eat": [
-    {
-     "he": "גומג'אנגו על האש",
-     "local": "곰장어",
-     "x": "בסמטה הייעודית בתוך השוק. מזמינים חריף (양념) או במלח (소금)."
-    }
-   ],
-   "best": "לקראת ערב, כשהגרילים בסמטה עובדים.",
-   "crowd": "תושבים, אנשים אחרי עבודה ומעט מבקרים.",
-   "fame": 2,
-   "touristy": 1,
-   "category": "food",
-   "tags": [
-    "שוק",
-    "אוכל רחוב",
-    "צלופח"
-   ],
-   "coords": [
-    35.55473,
-    129.32486
-   ],
-   "address": "울산광역시 중구 울산중앙전통시장",
-   "sources": [
-    {
-     "title": "울산중앙시장 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/울산중앙시장",
-     "lang": "ko"
-    },
-    {
-     "title": "Ulsan Central Market",
-     "url": "https://en.wikipedia.org/wiki/Ulsan_Central_Market",
-     "lang": "en"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "אוכל מקומי וזול, בלי הצגה לתיירים.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "באוטובוס עירוני או במונית אל שוק 중앙전통시장 ברובע ג'ונג.",
-   "hidden": true,
-   "duration": "שעה עד שעתיים",
-   "checked": "2026-12-25",
-   "tip": "אפליקציית תרגום עם מצלמה עוזרת לקרוא את התפריטים שעל הקיר, שם כתובים לרוב גם גדלי המנה והמחירים."
-  },
-  {
-   "id": "ulsan-yeongnamnu",
-   "name": {
-    "he": "ביתן יונגנאם",
-    "local": "영남루",
-    "en": "Yeongnamnu Pavilion"
-   },
-   "summary": "ביתן עץ גדול על צוק מעל הנהר במיריאנג, אחד משלושת המפורסמים בקוריאה ואוצר לאומי.",
-   "body": [
-    "זה הדבר הראשון לעשות במיריאנג. הביתן יושב גבוה מעל נהר מיריאנג, וההנאה היא פשוטה: לעמוד בין העמודים, להרגיש את הרוח ולהסתכל על המים. משני צדיו צמודים שני אגפים קטנים, וזה מה שנותן לו צורה מיוחדת.",
-    "**מ-2023 הוא מוגדר אוצר לאומי**. תסתכלי למעלה על שלטי העץ הקליגרפיים, שמכסים את הפנים.",
-    "==אחרי הביקור תרדי אל הנהר, ובערב תסתכלי על הביתן מהגדה שממול==. משם רואים למה בנו אותו בנקודה הזאת. הביקור עצמו קצר, אז מחברים אותו לשוק ולמשרד המושל שנמצאים בהליכה.",
-    "כדאי לדעת שמיריאנג היא גם העיר של אחד משירי האריראנג המוכרים בקוריאה, ומי ששומעת אותו פעם אחת לפני הביקור תזהה את הקצב המהיר והשמח שלו. סביב הביתן יש רחבה ומבנים נוספים על הגבעה, ושם אפשר לשבת בצל. זה לא מקום של דוכנים או מופעים ביום רגיל, ולכן הוא עובד כהפסקה שקטה בין ארוחה לרכבת. לקפה מחפשים בית קפה עם חלון אל הנהר."
-   ],
-   "story": "במקום היה מקדש, וב-1365 ראש העיר קים ג'ו בנה ביתן וקרא לו על שם המקדש. הוא שימש לארח אורחים חשובים ולמשתאות. הוא נשרף במלחמה ב-1582, נבנה מחדש, ונשרף שוב ב-1842 בתאונה. המבנה שאת רואה הוא מ-1844, של ראש המחוז אי אין-ג'ה. הוא נמנה עם ביתן צ'וקסוק בג'ינג'ו ועם ביתן בפיונגיאנג כשלושת הגדולים של קוריאה.",
-   "do": [
-    {
-     "t": "עולים לביתן",
-     "x": "מהכניסה עולים במדרגות. למעלה עוברים מצד לצד, ומשווים את הנוף אל הנהר עם הנוף אל העיר."
-    },
-    {
-     "t": "השלטים",
-     "x": "מחפשים את לוחות הקליגרפיה מתחת לגג, שנכתבו בידי אנשי רוח."
-    },
-    {
-     "t": "מבט מהנהר",
-     "x": "יורדים אל הגדה ועוברים לצד השני לצילום."
-    }
-   ],
-   "best": "אחר צהריים מאוחר, כשהאור על המים.",
-   "crowd": "תושבים שיושבים לנוח ומטיילים קוריאנים. רוב השנה רגוע, ובפסטיבל אריראנג של העיר עמוס.",
-   "fame": 4,
-   "touristy": 2,
-   "shot": "מהגדה שמעבר לנהר אחרי רדת החשכה, עם ההשתקפות.",
-   "category": "history",
-   "tags": [
-    "ביתן",
-    "נהר",
-    "אוצר לאומי"
-   ],
-   "coords": [
-    35.4916,
-    128.75509
-   ],
-   "address": "경상남도 밀양시 내일동 영남루",
-   "sources": [
-    {
-     "title": "영남루 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/영남루",
-     "lang": "ko"
-    },
-    {
-     "title": "밀양 관아지, 영남루와 아리랑시장",
-     "url": "https://thetravelnews.co.kr/2026/12/miryang-gwana-historic-downtown-travel/",
-     "lang": "ko"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "היסטוריה ונוף בלי מאמץ, ליד אוכל.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "ברכבת לתחנת מיריאנג (밀양역), ומשם באוטובוס או במונית קצרה אל תחנת 영남루.",
-   "duration": "45 דקות",
-   "checked": "2026-12-25",
-   "tip": "תגיעי כשעה לפני השקיעה: קודם עולים ורואים את הנהר באור יום, ואז יורדים לגדה ממול ומחכים שהביתן יואר."
-  },
-  {
-   "id": "ulsan-miryang-gwana",
-   "name": {
-    "he": "משרד המושל ושוק אריראנג",
-    "local": "밀양 관아지와 아리랑시장",
-    "en": "Miryang Gwana and Arirang Market"
-   },
-   "summary": "לשכת ראש המחוז המשוחזרת, בחינם, וצמוד אליה שוק עם מרק החזיר של מיריאנג.",
-   "body": [
-    "שני דברים קטנים שביחד עושים צהריים טובים. **הכניסה למשרד חינם, 9:00-18:00, כל השנה**. עולים כמה מדרגות אבן אל השער, ומסתובבים בחצרות שבהן ניהלו את המחוז. חצי שעה מספיקה.",
-    "משם הולכים לשוק אריראנג, שנמצא בין המשרד לביתן יונגנאם. כאן אוכלים ==דוואג'י-גוקבאפ== (돼지국밥), מרק חזיר עם אורז, מנה שלכל עיר בדרום-מזרח יש עליה דעה. מקבלים קערה רותחת ומתבלים לבד: עירית, שרימפס כבושים, פלפל. זה זול, משביע, ונוח לסועדת אחת.",
-    "הסדר המתאים: משרד, שוק, ואז הביתן והנהר.",
-    "המשרד עצמו צנוע, בלי ריהוט מפואר ובלי תורים, ומי שמצפה לארמון תתאכזב. הוא כן עוזר להבין איך נראה השלטון מחוץ לבירה: לא מלך, אלא פקיד שנשלח לכמה שנים וניהל עיר שלמה מחצר אחת. אחרי ארמונות סיאול זו זווית אחרת. בשוק חוץ מהמרק יש גם דוכנים רגילים של עיר קטנה, והמחירים בהתאם. מי שלא אוכלת חזיר תמצא כאן פחות."
-   ],
-   "story": "כל ראש מחוז בתקופת ג'וסון ישב במתחם כזה, ודן בו במסים ובסכסוכים. כאן המבנים נשרפו כולם בפלישה היפנית ב-1592. ראש המחוז עבד זמנית בסוכת קש ליד ביתן יונגנאם, עד שב-1611 נבנה המתחם מחדש. ב-1927 העירייה עברה למקום אחר, והאתר שימש למשרדים. ב-2010 שוחזרו המבנים.",
-   "do": [
-    {
-     "t": "אולם המושל",
-     "x": "ב-근민헌, שמשמעו קרוב אל העם, ישב ראש המחוז ודן בענייני התושבים."
-    },
-    {
-     "t": "החצרות",
-     "x": "מסתובבים בין הבניינים ומחפשים את חדר הספרים של בני משפחתו."
-    },
-    {
-     "t": "צהריים בשוק",
-     "x": "עוברים לשוק ומחפשים קערות מהבילות ותושבים."
-    }
-   ],
-   "eat": [
-    {
-     "he": "מרק חזיר עם אורז",
-     "local": "돼지국밥",
-     "x": "בשוק אריראנג ובסביבתו. טועמים קודם את הציר, ורק אז מוסיפים תיבול."
-    }
-   ],
-   "best": "לקראת הצהריים, כדי לגמור בביתן אחר הצהריים.",
-   "crowd": "תושבים. מבקרים מגיעים בדרך כלל אל הביתן ומדלגים על המשרד.",
-   "fame": 2,
-   "touristy": 1,
-   "category": "food",
-   "tags": [
-    "שוק",
-    "גוקבאפ",
-    "היסטוריה",
-    "חינם"
-   ],
-   "coords": [
-    35.49369,
-    128.75423
-   ],
-   "address": "경상남도 밀양시 중앙로 348",
-   "sources": [
-    {
-     "title": "밀양 관아지, 영남루와 아리랑시장",
-     "url": "https://thetravelnews.co.kr/2026/12/miryang-gwana-historic-downtown-travel/",
-     "lang": "ko"
-    },
-    {
-     "title": "밀양 관아지 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/밀양_관아지",
-     "lang": "ko"
-    }
-   ],
-   "fit": 5,
-   "fitWhy": "אוכל, היסטוריה ושקט במרחק כמה מאות מטרים.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת מיריאנג באוטובוס או במונית קצרה אל 영남루, ומשם ברגל.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "9:00-18:00",
-   "hidden": true,
-   "duration": "שעה וחצי",
-   "checked": "2026-12-25",
-   "tip": "כשמגישים את הגוקבאפ הוא לרוב לא מתובל עד הסוף. תוסיפי מעט שרימפס כבושים (새우젓) בכל פעם ותטעמי, כי הם מלוחים מאוד."
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "ulsan-miryang-cablecar",
-   "name": {
-    "he": "רכבל עמק הקרח",
-    "local": "영남알프스 얼음골케이블카",
-    "en": "Eoreumgol Ice Valley Cable Car"
-   },
-   "summary": "עשר דקות ברכבל אל 1,020 מטר ב'אלפים של יונגנאם', ומשם שביל עץ קצר לתצפית. בלי טיפוס.",
-   "body": [
-    "זו הדרך שלך לראות את ההרים הגדולים של האזור בלי טיול. הרכבל עולה 1.8 קילומטר, ולמעלה הולכים בערך 250 מטר על שביל עץ עד תצפית נוקסאנדה (녹산대). הייתי נשארת למעלה 40 דקות עד שעה וחוזרת.",
-    "**כרטיס מבוגרת הלוך וחזור ₩17,000, בלי הזמנה מראש ובלי כרטיס לכיוון אחד**. בדצמבר עד פברואר עולים בין 8:30 ל-16:00, והירידה האחרונה 16:50. סגור בסולאל ובצ'וסוק, וברוח חזקה הוא עוצר.",
-    "זה היום היקר באזור, כי גם הדרך מהעיר ארוכה. ==לכי רק ביום צלול==. בערפל לא תראי כלום. בחורף השביל והמדרגות עלולים לקפוא.",
-    "למעלה הנוף פתוח אל רכסים בשרשרת, ובתחתית העמק רואים את מטעי התפוחים שהאזור מוכר בהם. הטמפרטורה נמוכה בהרבה מזו שבעיר, והרוח על שביל העץ חזקה, אז מביאים שכבה גם כשנעים למטה. בתחנה העליונה מחכים הרבה מטיילים עם מקלות שממשיכים לשעות של הליכה, ואת לא חייבת להצטרף. מי שחוששת מגבהים תדע שהקרון עולה תלול."
-   ],
-   "story": "למטה נמצא 'עמק הקרח' שנתן לרכבל את שמו: בין סלעי המדרון נוצר קרח באביב ובקיץ, ושיאו בסוף יולי ותחילת אוגוסט, ובחורף יוצא משם דווקא אוויר פושר. ההסבר המקובל קשור לאוויר שעובר בחללים בין הסלעים, אבל זה עדיין לא סגור מדעית. האתר מוגן כאוצר טבע מאז 1970. ההרים סביב קיבלו את הכינוי 'אלפים' בגלל תשע פסגות מעל אלף מטר.",
-   "do": [
-    {
-     "t": "עלייה",
-     "x": "קונים כרטיס בתחנה התחתונה ועולים. תשאלי בקופה מתי הירידה האחרונה באותו יום."
-    },
-    {
-     "t": "שביל השמיים",
-     "x": "הולכים על שביל העץ אל 녹산대, בערך עשר דקות."
-    },
-    {
-     "t": "ירידה",
-     "x": "חוזרים לתחנה העליונה עם זמן לפני הרכבל האחרון."
-    }
-   ],
-   "best": "בוקר צלול בסתיו, כשעשב הפמפס מלבין בהרים, או בוקר חורף קר עם כפור על העצים. סופי שבוע באוקטובר עמוסים.",
-   "crowd": "מטיילים קוריאנים, הרבה מבוגרים בציוד הרים מלא שממשיכים לפסגות.",
-   "fame": 3,
-   "touristy": 3,
-   "skip": "את הפסגות שמעבר לתצפית. זה כבר שעה ויותר לכל כיוון.",
-   "category": "photo",
-   "tags": [
-    "רכבל",
-    "הרים",
-    "תצפית"
-   ],
-   "coords": [
+   "en": "Eoreumgol Ice Valley Cable Car",
+   "local": "영남알프스 얼음골케이블카",
+   "he": "רכבל עמק הקרח",
+   "ll": [
     35.56875,
     128.99232
    ],
+   "cat": "photo",
+   "art": "mountain",
    "address": "경상남도 밀양시 산내면 얼음골로 241",
+   "months": [
+    1,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 17000,
+   "fame": 3,
+   "fit": 3,
+   "rank": 9,
+   "short": "Ten minutes up to a mountain viewpoint",
+   "desc": "The way to see the region's big mountains without hiking. The cable car climbs steeply to 1,020 metres, then a boardwalk of about 250 metres leads to Noksandae viewpoint. It is much colder and windier up top. Stay 40 to 60 minutes. It is the priciest day here.",
+   "do": [
+    {
+     "t": "Ride up",
+     "x": "Ask at the ticket office what time the last car goes down that day."
+    },
+    {
+     "t": "Walk the sky trail",
+     "x": "About ten minutes on the boardwalk to Noksandae (녹산대)."
+    },
+    {
+     "t": "Take in the ridges",
+     "x": "Chains of peaks, with the area's apple orchards down in the valley."
+    }
+   ],
+   "eat": [],
+   "story": "The name comes from the Ice Valley below, where ice forms among the rocks in spring and summer, peaking around late July, while mildish air comes out in winter. Air moving through gaps in the rock is the usual explanation, though science has not settled it.",
+   "best": "A clear autumn morning when the pampas grass turns white, or a frosty winter one. October weekends are crowded.",
+   "tip": "Phone that morning (055-359-3000) to check it is running before paying for a long taxi. Strong wind stops it, and winter steps can ice over.",
+   "skip": "The peaks beyond the viewpoint, an hour or more each way. And the whole trip in fog.",
+   "getThere": "A long taxi from Miryang station to 얼음골케이블카. Arrange your pick-up with the driver.",
+   "hours": "December to February: up 8:30-16:00, last descent 16:50",
+   "closed": "Seollal, Chuseok and in strong wind",
+   "closedDays": [],
+   "price": "₩17,000 return, no one-way tickets",
+   "time": "Half a day",
+   "warn": null,
    "sources": [
     {
      "title": "밀양 얼음골케이블카, 운행시간과 요금",
@@ -1153,70 +800,64 @@
      "lang": "ko"
     }
    ],
-   "fit": 3,
-   "fitWhy": "נוף גבוה בלי טיפוס, אבל יקר ורחוק בלי רכב.",
-   "effort": "easy",
-   "months": [
-    1,
-    4,
-    5,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת מיריאנג נסיעה ארוכה במונית עד 얼음골케이블카. כדאי לסכם עם הנהג גם על איסוף לחזור.",
-   "price": "₩17,000 הלוך וחזור",
-   "priceAmount": 17000,
-   "hours": "בדצמבר עד פברואר: עלייה 8:30-16:00",
-   "duration": "חצי יום",
-   "checked": "2026-12-25",
-   "tip": "התקשרי בבוקר (055-359-3000) וודאי שהרכבל פועל, לפני שאת משלמת על מונית ארוכה."
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "ulsan-pyochungsa",
-   "name": {
-    "he": "מקדש פיוצ'ונג",
-    "local": "표충사",
-    "en": "Pyochungsa Temple"
-   },
-   "summary": "מקדש למרגלות ההר במיריאנג שמנציח נזיר לוחם, ויש בו גם בית ספר קונפוציאני. דבר נדיר.",
-   "body": [
-    "אם ראית כבר כמה מקדשים ואת רוצה אחד עם זווית אחרת, זה הוא. בתוך מתחם בודהיסטי עומד סוואון, מוסד קונפוציאני להנצחה וללימוד, וזה המקרה היחיד המוכר כזה במקדש בקוריאה.",
-    "המקדש יושב מתחת להר ג'איאק, והאווירה שקטה. ==במוזיאון של המקדש שמור מבער קטורת מ-1177== עם עיטורי כסף דקים, אוצר לאומי, והעתיק מסוגו ששרד.",
-    "את המקדש לא הייתי מצרפת לרכבל באותו יום, אלא אם את לוקחת מונית לכל היום. כביקור נפרד הוא בוקר רגוע.",
-    "החצר הרחבה וההר שמאחור נותנים תחושה פתוחה יותר מאשר במקדשים צפופים בעיר, ואפשר לשבת בצד ופשוט להקשיב. בקוריאה של ג'וסון המדינה העדיפה את הקונפוציאניזם ודחקה את הבודהיזם, ולכן מוסד כזה בתוך מקדש מפתיע כל כך. הנזיר שלחם למען המדינה זכה לכבוד משני העולמות. מכאן יוצאים גם מסלולים ארוכים אל ההר, אבל בשביל המקדש אין צורך בהם."
-   ],
-   "story": "לפי המסורת הנזיר וונהיו ייסד כאן ב-654 מקדש בשם ג'ונגנימסה. השם של היום, 'מקדש הנאמנות המובהקת', מכבד את סאמיונג, נזיר שהוביל צבא נזירים נגד הפלישה היפנית. אחרי המלחמה, ב-1604, נשלח ליפן כשליח, וב-1605 חזר עם כשלושת אלפים קוריאנים שנלקחו בשבי. זה הפרט שהייתי זוכרת כשעומדים מול דיוקנו.",
-   "do": [
-    {
-     "t": "אולם הדיוקנאות",
-     "x": "מחפשים את שלושת הדיוקנאות: סאמיונג באמצע, מורו ממזרח."
-    },
-    {
-     "t": "הסוואון",
-     "x": "עוברים אל 표충서원 ומשווים את הסגנון הקונפוציאני הצנוע לאולמות המקדש הצבעוניים."
-    },
-    {
-     "t": "המוזיאון",
-     "x": "שואלים על 호국박물관 ועל מבער הקטורת."
-    }
-   ],
-   "best": "באמצע השבוע המקדש שקט. בסתיו, כשהעלים מתחלפים, מגיעים יותר.",
-   "crowd": "קוריאנים: מתפללים ומטיילים שיוצאים מכאן להר.",
-   "fame": 3,
-   "touristy": 2,
-   "category": "history",
-   "tags": [
-    "מקדש",
-    "נזיר לוחם",
-    "הרים"
-   ],
-   "coords": [
+   "en": "Pyochungsa Temple",
+   "local": "표충사",
+   "he": "מקדש פיוצ'ונג",
+   "ll": [
     35.53285,
     128.95943
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "경상남도 밀양시 단장면 표충사",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 10,
+   "short": "Mountain temple honouring a warrior monk",
+   "desc": "For when you have seen several temples and want a different angle. Inside this Buddhist compound stands a Confucian memorial academy, the only known case in a Korean temple. The wide courtyard under Mount Jaeyak is calm and open. Treat it as a relaxed morning of its own.",
+   "do": [
+    {
+     "t": "Portrait hall",
+     "x": "Find the three portraits, with Samyeong in the middle and his teacher to the east."
+    },
+    {
+     "t": "Confucian academy",
+     "x": "Compare the plain 표충서원 with the colourful temple halls."
+    },
+    {
+     "t": "Temple museum",
+     "x": "Ask for 호국박물관 and its silver-inlaid incense burner of 1177, a national treasure."
+    }
+   ],
+   "eat": [],
+   "story": "Tradition says the monk Wonhyo founded a temple here in 654. Its present name honours Samyeong, who led an army of monks against the Japanese invasion. Sent to Japan as envoy in 1604, he came back in 1605 with about 3,000 Koreans who had been taken captive.",
+   "best": "Midweek for quiet. Autumn colour brings more people.",
+   "tip": "Ask your taxi to wait or set a pick-up time. If returning by bus, check the last departure as soon as you get off.",
+   "skip": null,
+   "getThere": "Long bus or taxi ride from Miryang to 표충사. Check the outward and return times on the map.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
    "sources": [
     {
      "title": "천황산 표충사 일원 - 위키백과",
@@ -1229,225 +870,62 @@
      "lang": "en"
     }
    ],
-   "fit": 3,
-   "fitWhy": "סיפור טוב ושקט, אבל הדרך ארוכה.",
-   "effort": "easy",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "ממיריאנג באוטובוס או במונית אל 표충사. הנסיעה ארוכה, אז בדקי ב-Naver Map את שעות ההלוך והחזור.",
-   "hidden": true,
-   "duration": "שעה וחצי",
-   "checked": "2026-12-25",
-   "tip": "תבקשי מנהג המונית להמתין, או תקבעי איתו שעה לאיסוף. אם חוזרים באוטובוס, תבדקי בתחנה את שעת הנסיעה האחרונה כבר כשאת יורדת."
-  },
-  {
-   "id": "ulsan-museum-park",
-   "name": {
-    "he": "מוזיאון אולסאן והפארק הגדול",
-    "local": "울산박물관 · 울산대공원",
-    "en": "Ulsan Museum and Grand Park"
-   },
-   "summary": "מוזיאון עירוני בחינם בתוך פארק גדול: מציורי הסלע ועד המפעלים. תשובה טובה ליום חם או גשום.",
-   "body": [
-    "אם את רוצה להבין את אולסאן לפני שאת מתרוצצת בה, זו שעה טובה. **הכניסה למוזיאון חינם**, והתערוכה הקבועה בנויה משני חלקים: אולם היסטוריה, מהפרהיסטוריה של ציורי הסלע ועד העת החדשה, ואולם תעשייה, על איך עיירה הפכה לבירת המכוניות, המספנות והזיקוק של קוריאה.",
-    "אולם התעשייה נפתח מחדש ב-2025 אחרי שיפוץ מלא, והוא החלק שלא תמצאי במוזיאון אחר. גם מי שלא מתעניינת במפעלים תבין אחריו למה הנהר היה פעם שחור ולמה העיר כל כך גאה בגן שלה.",
-    "בחוץ משתרע **הפארק הגדול**, פתוח בחינם מוקדם בבוקר ועד הלילה. יש בו גם גן חיות קטן וחממת פרפרים, בתשלום סמלי. לא צריך לכסות אותו, הוא ענק. יושבים, הולכים קצת וזהו."
-   ],
-   "tip": "בכניסה למוזיאון יש העתק של ציורי הסלע עם הקרנה. אם את מתכננת לנסוע לבנגודה, תסתכלי עליו טוב קודם.",
-   "category": "art",
-   "tags": [
-    "מוזיאון",
-    "חינם",
-    "פארק",
-    "גשם"
-   ],
-   "coords": [
-    35.52727,
-    129.30871
-   ],
-   "address": "울산광역시 남구 두왕로 277",
-   "sources": [
-    {
-     "title": "유가크루: 울산 박물관과 대공원",
-     "url": "https://www.yugacrew.com/crewletter/kids-ulsan-recommendation",
-     "lang": "ko"
-    },
-    {
-     "title": "울산박물관 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B8%EC%82%B0%EB%B0%95%EB%AC%BC%EA%B4%80",
-     "lang": "ko"
-    }
-   ],
-   "fit": 3,
-   "fitWhy": "היסטוריה ברורה, מקורה ובחינם, בלי הליכה מאומצת.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "אוטובוס או מונית ממרכז העיר אל תחנת 울산박물관·울산대공원동문 בשער המזרחי.",
-   "price": "המוזיאון והפארק חינם",
-   "priceAmount": 0,
-   "hours": "המוזיאון: 9:00-18:00. הפארק: 5:00-23:00",
-   "closed": "המוזיאון: ימי שני ו-1 בינואר",
-   "duration": "שעתיים",
-   "rain": true,
-   "story": "ב-1962 הממשלה הכריזה על אזור תעשייה באולסאן, ותוך כמה עשורים עיירת חוף הפכה לעיר של יותר ממיליון תושבים. המוזיאון נפתח ב-2011, בין השאר כדי לשמור את מה שנחשף בחפירות בזמן שהעיר נבנתה: קברים, עגילי ירקן, ושרידים של התכת ברזל משלפני אלפיים שנה. רבים מהחפצים בו הם תרומות של תושבים.",
-   "do": [
-    {
-     "t": "אולם ההיסטוריה",
-     "x": "מתחילים מציורי הסלע ומתקדמים לפי הסדר."
-    },
-    {
-     "t": "אולם התעשייה",
-     "x": "התצוגה המחודשת על המפעלים, הנמל והאנשים שעבדו בהם."
-    },
-    {
-     "t": "לצאת לפארק",
-     "x": "מהמוזיאון אל השער המזרחי ומשם שביל קצר בין העצים, עם ספסל בסוף."
-    }
-   ],
-   "best": "באמצע השבוע, ולא ביום שני. בסופי שבוע יש הרבה משפחות.",
-   "skip": "את מוזיאון הילדים, שמיועד לילדים ולמשפחותיהם בלבד.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "משפחות מאולסאן, תלמידים והולכי רגל בפארק. זרים כמעט אין.",
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "ulsan-taehwa-market",
-   "name": {
-    "he": "שוק טאהווה",
-    "local": "태화종합시장",
-    "en": "Taehwa Market"
-   },
-   "summary": "שוק שכונתי על נהר טאהווה שמתרחב לרחובות בימים שמסתיימים ב-5 וב-0. דוכנים, נשנושים, והגן ממש ליד.",
-   "body": [
-    "זה השוק שהייתי מצמידה לגן של נהר טאהווה. הרחובות שלו מסודרים ברשת, חנויות ודוכנים, ומוכרים בעיקר תוצרת חקלאית ודגים. ביום רגיל פתוחים כאן כמה עשרות חנויות ודוכנים, וזה שקט.",
-    "**ביום שוק זה מקום אחר.** האזור כולו הופך לשוק, עם מוכרים שמגיעים מבחוץ וריח של גריל. ימי השוק הם תאריכים שמסתיימים ב-5 וב-0, כלומר כל חמישה ימים. כדאי לסדר את הביקור בגן סביב אחד מהם.",
-    "בשביל לאכול בדרך: ==טוקגאלבי צלוי== (떡갈비), קציצה שטוחה של בשר קצוץ ומתובל, ועוגיות בצורת חרצית ממולאות שעועית אדומה. אפשר לאכול תוך כדי הליכה ולקחת את השאר לספסל מול הנהר."
-   ],
-   "tip": "ביום שוק החניה נגמרת, אז עדיף להגיע באוטובוס או ברגל.",
-   "category": "food",
-   "tags": [
-    "שוק ימים",
-    "נשנושים",
-    "נהר",
-    "מקומיים"
-   ],
-   "coords": [
-    35.55477,
-    129.30788
-   ],
-   "address": "울산광역시 중구 화진4길 20 일대",
-   "sources": [
-    {
-     "title": "라이트원: 태화종합시장 오일장",
-     "url": "https://lightone.kr/%ED%8A%B9%EC%84%B1%ED%99%94%EC%8B%9C%EC%9E%A5%EC%9C%BC%EB%A1%9C-%EC%A0%8A%EC%96%B4%EC%A7%80%EA%B3%A0-%EC%9E%88%EB%8A%94-%ED%83%9C%ED%99%94%EC%A2%85%ED%95%A9%EC%8B%9C%EC%9E%A5-%EC%98%A4%EC%9D%BC/",
-     "lang": "ko"
-    },
-    {
-     "title": "태화종합시장 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/%ED%83%9C%ED%99%94%EC%A2%85%ED%95%A9%EC%8B%9C%EC%9E%A5",
-     "lang": "ko"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "שוק ימים זול של תושבים, צמוד לטיול קל.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "אוטובוס עירוני אל תחנת טאהוורו (태화루) או תחנת השוק. מהגן הלאומי אפשר להגיע ברגל לאורך הנהר.",
-   "duration": "שעה",
-   "hidden": true,
-   "story": "השוק יושב ליד טאהוורו, הביתן שמעל הנהר, ברובע הישן של העיר. בעשורים שבהם אולסאן התמלאה בפועלים והנהר הזדהם, שווקים כאלה האכילו את השכונות. ב-2023 הוא נבחר לתוכנית ממשלתית לפיתוח שווקים, כשוק תרבות ותיירות, עם תוכניות לחבר אותו לגן הלאומי שליד.",
-   "do": [
-    {
-     "t": "לבדוק תאריך",
-     "x": "5, 10, 15, 20, 25 או 30 בחודש."
-    },
-    {
-     "t": "לעבור את הרשת",
-     "x": "הולכים רחוב אחר רחוב ומסתכלים מה העונה הביאה."
-    },
-    {
-     "t": "לאכול בעמידה",
-     "x": "עוצרים בדוכן עם עשן ותור, וממשיכים אל הנהר."
-    }
-   ],
-   "eat": [
-    {
-     "he": "טוקגאלבי",
-     "local": "떡갈비",
-     "x": "צלוי על האש בדוכני השוק."
-    },
-    {
-     "he": "עוגיות חרצית",
-     "local": "국화빵",
-     "x": "חמות, ממולאות שעועית אדומה."
-    },
-    {
-     "he": "רגל חזיר",
-     "local": "족발",
-     "x": "פופולרית במיוחד ביום שוק."
-    }
-   ],
-   "best": "בוקר עד צהריים של יום שוק.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "תושבי רובע ג'ונג והסביבה, ובעונות הפריחה גם קוריאנים שבאו לגן.",
-   "checked": "2026-12-25"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "ulsan-miryang-wiyangji",
-   "name": {
-    "he": "בריכת ויאנגג'י",
-    "local": "밀양 위양지",
-    "en": "Wiyangji Pond"
-   },
-   "summary": "בריכת השקיה עתיקה עם איונים, ביתן קטן ועצים לבנים שמשתקפים במים. שביל שטוח של חצי שעה, בחינם.",
-   "body": [
-    "מחוץ למיריאנג יש בריכה שנחפרה להשקות שדות, והיום באים אליה בשביל ההשתקפות. במים חמישה איונים, שפעם הגיעו אליהם רק בסירה והיום יש גשרים. על אחד מהם עומד **וואנג'ג'ונג** (완재정), ביתן קטן ששימש כסט בדרמה Moon Lovers.",
-    "הזמן שלה הוא אביב: ==בסוף אפריל ותחילת מאי== פורחים כאן עצי איפאפ (이팝나무), שמכוסים פרחים לבנים דקים כמו גרגירי אורז, ומכאן שמם. זה נמשך בערך שבועיים. בשאר השנה זו בריכה שקטה ונעימה, ולא הייתי נוסעת אליה במיוחד.",
-    "ההקפה שטוחה ואורכת בערך חצי שעה. אין כאן דוכנים ואין כרטיס. כאן הייתי יושבת שעה על ספסל ולא עושה כלום."
-   ],
-   "tip": "לבדוק את מצב הפריחה לפני הנסיעה (055-359-5641, מחלקת התרבות של העירייה). היא זזה משנה לשנה.",
-   "category": "village",
-   "tags": [
-    "פריחה",
-    "השתקפות",
-    "שקט",
-    "חינם"
-   ],
-   "coords": [
+   "en": "Wiyangji Pond",
+   "local": "밀양 위양지",
+   "he": "בריכת ויאנגג'י",
+   "ll": [
     35.54631,
     128.71588
    ],
+   "cat": "village",
+   "art": "lake",
    "address": "경상남도 밀양시 부북면 위양로 273-36",
+   "months": [
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 3,
+   "fit": 3,
+   "rank": 11,
+   "short": "Old reservoir with white spring blossom reflections",
+   "desc": "A pond dug to water fields, with five islets, footbridges and a small pavilion that featured in the drama Moon Lovers. A flat loop takes about half an hour. In late April and early May it is lovely. Otherwise it is quiet and pleasant, not worth a special trip.",
+   "do": [
+    {
+     "t": "Loop the pond",
+     "x": "Stop at each gap in the trees. There are no stalls and no ticket."
+    },
+    {
+     "t": "Cross to Wanjaejeong",
+     "x": "Take the bridge to the pavilion on its islet."
+    },
+    {
+     "t": "Wait for still water",
+     "x": "Without wind, look for the pavilion and trees reflected."
+    }
+   ],
+   "eat": [],
+   "story": "Tradition says farmers stored water here as far back as Silla times. A large reservoir built nearby later ended its farming role, leaving the beauty. The island pavilion was put up in 1900 by descendants of the Andong Gwon family, in memory of the ancestor who settled here.",
+   "best": "Early on a still weekday in late April or early May, when fringe trees (이팝나무) bloom for about two weeks.",
+   "tip": "Blossom timing shifts each year. Check before you go with the city culture department (055-359-5641).",
+   "skip": "The peak bloom weekend, if you can come midweek.",
+   "getThere": "Taxi from Miryang station to 위양지. Arrange your pick-up with the driver.",
+   "hours": "Open 24 hours",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 hour",
+   "warn": null,
    "sources": [
     {
      "title": "여행을 말하다: 밀양 위양지",
@@ -1460,50 +938,490 @@
      "lang": "ko"
     }
    ],
-   "fit": 3,
-   "fitWhy": "פינה כפרית ושקטה, שווה במיוחד בשבועיים של הפריחה.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "ulsan-seosaengpo",
+   "en": "Seosaengpo Japanese Castle",
+   "local": "서생포왜성",
+   "he": "המצודה היפנית בסוסנגפו",
+   "ll": [
+    35.38662,
+    129.33806
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "울산광역시 울주군 서생면 서생리 서생포왜성",
    "months": [
+    3,
     4,
     5,
     10,
     11
    ],
-   "access": "מתחנת מיריאנג במונית אל 위양지. כדאי לסכם עם הנהג על איסוף לחזור.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "פתוח כל היממה",
-   "duration": "שעה",
-   "hidden": true,
-   "story": "לפי המסורת החקלאים כאן אגרו מים כבר בתקופת שילה, ושם הבריכה אז היה יאנגיאנגג'י. כשנבנה מאגר גדול בסביבה היא איבדה את תפקידה בחקלאות, ונשארה יפה. את הביתן שעל האי הקימו ב-1900 צאצאים של משפחת קוון מאנדונג, לזכר אבי המשפחה שהתיישב כאן.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 3,
+   "rank": 12,
+   "short": "Japanese invaders' stone walls on a quiet hill",
+   "desc": "A Japanese fortress on Korean soil, with sloping stone walls quite unlike Korean ones. No restored palace or stalls, just stones, trees and a harbour view. The 133-metre hill is a real climb, so avoid hot days and wear grippy shoes after rain.",
    "do": [
     {
-     "t": "להקיף את הבריכה",
-     "x": "שביל מעגלי של כחצי שעה. עוצרים בכל פתח בין העצים."
+     "t": "Climb the wall line",
+     "x": "Start low and follow the walls to the top to grasp how big it was."
     },
     {
-     "t": "לעבור אל הביתן",
-     "x": "חוצים בגשר אל האי של וואנג'ג'ונג."
+     "t": "Study the corners",
+     "x": "Up close, the Japanese slope of the walls stands out."
     },
     {
-     "t": "לחכות למים שקטים",
-     "x": "כשאין רוח, מחפשים את ההשתקפות של הביתן והעצים."
+     "t": "Look over the estuary",
+     "x": "The Hoeya River mouth below is why they built here."
     }
    ],
-   "best": "בוקר מוקדם ביום חול בלי רוח. בסופי שבוע של הפריחה יש עומס.",
-   "skip": "את סוף השבוע של שיא הפריחה, אם אפשר לבוא באמצע השבוע.",
-   "shot": "מהגדה שמול הביתן, מוקדם בבוקר, כשהמים חלקים.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "צלמים ומשפחות קוריאניות, בעיקר באביב. זרים מעטים.",
-   "checked": "2026-12-25"
+   "eat": [],
+   "story": "General Kato Kiyomasa built it in 1593, during the Imjin War. It is the largest of about thirty surviving Japanese forts on Korea's coast. The monk Samyeong came in during a truce to negotiate with Kato face to face. Korea's navy later used it until 1895.",
+   "best": "A weekday afternoon in spring or autumn. It is almost always quiet.",
+   "tip": "Check your taxi app works before climbing, and book a ride back rather than waiting at the roadside. Read the history first, as nothing is exhibited.",
+   "skip": null,
+   "getThere": "Donghae Line to Seosaeng (서생역) or Namchang (남창역), then a taxi to 서생포왜성.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": "The hill is quiet and usually empty, so go up in daylight.",
+   "sources": [
+    {
+     "title": "서생포왜성 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/서생포왜성",
+     "lang": "ko"
+    },
+    {
+     "title": "Japanese castles in Korea",
+     "url": "https://en.wikipedia.org/wiki/Japanese_castles_in_Korea",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "ulsan-museum-park",
+   "en": "Ulsan Museum and Grand Park",
+   "local": "울산박물관 · 울산대공원",
+   "he": "מוזיאון אולסאן והפארק הגדול",
+   "ll": [
+    35.52727,
+    129.30871
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "울산광역시 남구 두왕로 277",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
+   "fit": 3,
+   "rank": 13,
+   "short": "Free city history museum inside a huge park",
+   "desc": "A good hour for understanding Ulsan, and an answer to a hot or rainy day. The free museum has a history hall, from the rock carvings onwards, and an industry hall, renovated in 2025, on how a town became Korea's capital of cars, ships and oil refining.",
+   "do": [
+    {
+     "t": "History hall",
+     "x": "Start with the rock carvings and move forward in order."
+    },
+    {
+     "t": "Industry hall",
+     "x": "Factories, the port and the people who worked there."
+    },
+    {
+     "t": "Step into the park",
+     "x": "Take the short tree path from the east gate. There is a bench at the end."
+    }
+   ],
+   "eat": [],
+   "story": "The government declared an industrial zone in 1962, and within a few decades a coastal town had over a million people. The museum opened in 2011, partly to keep what digs uncovered as the city grew: graves, jade earrings and traces of iron smelting over 2,000 years old.",
+   "best": "Midweek, but not Monday. Weekends draw many families.",
+   "tip": "A replica of the rock carvings with projections greets you inside. Study it well if you plan to go to Bangudae.",
+   "skip": "The children's museum, which is only for children and their families.",
+   "getThere": "Bus or taxi from the centre to the 울산박물관·울산대공원동문 stop at the east gate.",
+   "hours": "Museum 9:00-18:00, park 5:00-23:00",
+   "closed": "Museum: Mondays and 1 January",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
+   "price": "Museum and park free",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "유가크루: 울산 박물관과 대공원",
+     "url": "https://www.yugacrew.com/crewletter/kids-ulsan-recommendation",
+     "lang": "ko"
+    },
+    {
+     "title": "울산박물관 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B8%EC%82%B0%EB%B0%95%EB%AC%BC%EA%B4%80",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "ulsan-taehwa-market",
+   "en": "Taehwa Market",
+   "local": "태화종합시장",
+   "he": "שוק טאהווה",
+   "ll": [
+    35.55477,
+    129.30788
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "울산광역시 중구 화진4길 20 일대",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 14,
+   "short": "Neighbourhood market that swells every five days",
+   "desc": "Pair this with the river garden. A grid of streets sells mostly farm produce and fish, and on an ordinary day it is quiet. On market days it becomes another place, with outside sellers, grill smoke and snacks you can carry to a riverside bench.",
+   "do": [
+    {
+     "t": "Check the date",
+     "x": "Market days end in 5 or 0: the 5th, 10th, 15th and so on."
+    },
+    {
+     "t": "Walk the grid",
+     "x": "Go street by street and see what the season brought."
+    },
+    {
+     "t": "Eat on your feet",
+     "x": "Stop at a smoky stall with a queue, then carry on to the river."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Tteokgalbi",
+     "local": "떡갈비",
+     "x": "A flat patty of seasoned minced meat, grilled at the stalls."
+    },
+    {
+     "name": "Chrysanthemum cakes",
+     "local": "국화빵",
+     "x": "Warm flower-shaped cakes filled with red bean."
+    },
+    {
+     "name": "Jokbal (pig's trotter)",
+     "local": "족발",
+     "x": "Especially popular on market day."
+    }
+   ],
+   "story": "The market sits near Taehwaru, the pavilion above the river, in the old part of town. While Ulsan filled with workers and the river turned foul, markets like this fed the neighbourhoods. In 2023 it joined a government programme as a culture and tourism market.",
+   "best": "Morning to midday on a market day.",
+   "tip": "Parking runs out on market days, so come by bus or on foot.",
+   "skip": null,
+   "getThere": "City bus to Taehwaru (태화루) or the market stop, or walk along the river from the national garden.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "라이트원: 태화종합시장 오일장",
+     "url": "https://lightone.kr/%ED%8A%B9%EC%84%B1%ED%99%94%EC%8B%9C%EC%9E%A5%EC%9C%BC%EB%A1%9C-%EC%A0%8A%EC%96%B4%EC%A7%80%EA%B3%A0-%EC%9E%88%EB%8A%94-%ED%83%9C%ED%99%94%EC%A2%85%ED%95%A9%EC%8B%9C%EC%9E%A5-%EC%98%A4%EC%9D%BC/",
+     "lang": "ko"
+    },
+    {
+     "title": "태화종합시장 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/%ED%83%9C%ED%99%94%EC%A2%85%ED%95%A9%EC%8B%9C%EC%9E%A5",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "ulsan-onggi-village",
+   "en": "Oegosan Onggi Village",
+   "local": "외고산 옹기마을",
+   "he": "כפר כדי החרס וגוסאן",
+   "ll": [
+    35.43499,
+    129.27958
+   ],
+   "cat": "workshop",
+   "art": "museum",
+   "address": "울산광역시 울주군 온양읍 외고산3길 36",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
+   "fit": 4,
+   "rank": 15,
+   "short": "Potters still making Korea's big fermentation jars",
+   "desc": "If you love Korean food, come to see the vessel behind it. Onggi (옹기), the big brown jars for soybean paste, chilli paste and kimchi, are everywhere. It is a quiet working village with no village ticket or set route, and some workshops may be shut on weekdays.",
+   "do": [
+    {
+     "t": "Onggi museum",
+     "x": "Start at 울산옹기박물관 to learn how a large jar is built by hand."
+    },
+    {
+     "t": "Wander the yards",
+     "x": "Walk among stacked jars and kilns. Ask before photographing a potter."
+    },
+    {
+     "t": "Try a workshop",
+     "x": "Shape and fire a piece at 옹기아카데미. Check first when individuals can join."
+    }
+   ],
+   "eat": [],
+   "story": "After the Korean War, potters from all over the country gathered here, and it became Korea's largest onggi centre, exporting jars in the sixties and seventies. The craft survives because the clay walls breathe, which helps fermentation. A world onggi expo was held here in 2010.",
+   "best": "A weekday in spring or autumn.",
+   "tip": "Workshops are also homes. Enter only where there is a sign, or ask first: 구경해도 돼요? (may I look?).",
+   "skip": null,
+   "getThere": "Donghae Line to Namchang station (남창역), then a short taxi to 외고산옹기마을. Pairs well with Ganjeolgot.",
+   "hours": "Museum 9:00-18:00",
+   "closed": "Museum: Mondays, 1 January, Seollal and Chuseok",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
+   "price": "Museum free",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "외고산 옹기마을 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/외고산_옹기마을",
+     "lang": "ko"
+    },
+    {
+     "title": "울산 외고산 옹기마을 여행",
+     "url": "https://thetravelnews.co.kr/2026/08/ulsan-oegosan-onggi-village-travel-guide/",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "ulsan-jungang-market",
+   "en": "Ulsan Central Market",
+   "local": "울산중앙전통시장",
+   "he": "השוק המרכזי של אולסאן",
+   "ll": [
+    35.55473,
+    129.32486
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "울산광역시 중구 울산중앙전통시장",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 16,
+   "short": "Working city market with a hagfish grill alley",
+   "desc": "A market for locals, not a sight: produce, fish, clothes, herbs and tiny eateries at local prices. Its speciality is an alley grilling gomjangeo, a chewy eel-like fish. If that is not for you, eat cheaply at the stalls, where pointing usually works.",
+   "do": [
+    {
+     "t": "Do one full lap",
+     "x": "Walk it all before buying and see where the queues are."
+    },
+    {
+     "t": "Try the hagfish alley",
+     "x": "Pick a place with a busy grill. Ask for the smallest size: 제일 작은 거 주세요."
+    },
+    {
+     "t": "Stock up on banchan",
+     "x": "If you have a kitchen, buy a few days of packed side dishes."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Grilled gomjangeo",
+     "local": "곰장어",
+     "x": "Order it spicy (양념) or salted (소금), and wrap it in lettuce."
+    }
+   ],
+   "story": "It opened in 1922 as Okgyo Market and was Ulsan's shopping heart for almost a century. After 1962, when the city became a special industrial zone, workers poured in from across the country, and the market stayed put at the old centre in Jung-gu.",
+   "best": "Towards evening, when the grills in the alley are going.",
+   "tip": "A camera translation app helps with wall menus, which usually list portion sizes and prices. Do not expect English signs.",
+   "skip": null,
+   "getThere": "City bus or taxi to 중앙전통시장 in Jung-gu. The river garden is not far.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "울산중앙시장 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/울산중앙시장",
+     "lang": "ko"
+    },
+    {
+     "title": "Ulsan Central Market",
+     "url": "https://en.wikipedia.org/wiki/Ulsan_Central_Market",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "ulsan-miryang-gwana",
+   "en": "Miryang Gwana and Arirang Market",
+   "local": "밀양 관아지와 아리랑시장",
+   "he": "משרד המושל ושוק אריראנג",
+   "ll": [
+    35.49369,
+    128.75423
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "경상남도 밀양시 중앙로 348",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
+   "fit": 5,
+   "rank": 17,
+   "short": "Magistrate's office next to a soup market",
+   "desc": "Two small things that make a good lunchtime: the restored county office, free, and Arirang Market beside it. The office is modest, but it shows how one official sent from the capital ran a whole town from a courtyard. If you do not eat pork, there is less for you.",
+   "do": [
+    {
+     "t": "The magistrate's hall",
+     "x": "In Geunminheon, meaning close to the people, the magistrate heard residents' affairs."
+    },
+    {
+     "t": "Roam the courtyards",
+     "x": "Half an hour is enough. Look for the family's book room."
+    },
+    {
+     "t": "Lunch at the market",
+     "x": "Follow the steaming bowls and the locals."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Pork and rice soup",
+     "local": "돼지국밥",
+     "x": "Hot, filling and fine for one. Season it yourself with chives and pepper."
+    }
+   ],
+   "story": "Joseon magistrates settled taxes and disputes in compounds like this. The buildings here all burned in the Japanese invasion of 1592, and the magistrate worked from a straw hut until the rebuild of 1611. The offices moved out in 1927, and restoration came in 2010.",
+   "best": "Towards lunch, so you can finish at the pavilion in the afternoon.",
+   "tip": "Add the salted shrimp (새우젓) to your soup a little at a time and taste, because it is very salty.",
+   "skip": null,
+   "getThere": "Bus or short taxi from Miryang station to 영남루, then walk.",
+   "hours": "9:00-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "밀양 관아지, 영남루와 아리랑시장",
+     "url": "https://thetravelnews.co.kr/2026/12/miryang-gwana-historic-downtown-travel/",
+     "lang": "ko"
+    },
+    {
+     "title": "밀양 관아지 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/밀양_관아지",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   }
  ],
  "routes": [
   {
    "id": "ulsan-1day-sea",
-   "title": "יום אחד: סלעים, לווייתנים ובמבוק",
-   "summary": "ים בבוקר, נמל בצהריים וגן בערב. שלוש נקודות בעיר, במוניות קצרות.",
+   "title": "One day: rocks, whales and bamboo",
+   "summary": "Sea in the morning, port at midday, garden in the evening, linked by short taxis.",
    "months": [
     3,
     4,
@@ -1515,20 +1433,20 @@
    ],
    "days": [
     {
-     "title": "מהים אל הנהר",
-     "main": "ulsan-daewangam",
-     "also": [
+     "title": "From sea to river",
+     "text": "Not on a Monday. Spend the morning at Daewangam, then take a short taxi to the Jangsaengpo whale museum. Towards sunset, move on to Taehwagang National Garden and stay for the bamboo lights.",
+     "stops": [
+      "ulsan-daewangam",
       "ulsan-jangsaengpo",
       "ulsan-taehwagang"
-     ],
-     "text": "לא ביום שני. בוקר בדאוואנגאם, ואז מונית של כמה קילומטרים לג'אנגסנגפו למוזיאון. לקראת שקיעה ממשיכים לגן של נהר טאהווה ונשארים לאורות בבמבוק."
+     ]
     }
    ]
   },
   {
    "id": "ulsan-1day-miryang",
-   "title": "יום אחד במיריאנג",
-   "summary": "משרד המושל, מרק בשוק וביתן מעל הנהר, ובאביב גם בריכה מוקפת פריחה.",
+   "title": "One day in Miryang",
+   "summary": "Magistrate's office, market soup and a riverside pavilion, plus a blossom pond in spring.",
    "months": [
     1,
     2,
@@ -1543,50 +1461,20 @@
    ],
    "days": [
     {
-     "title": "העיר הישנה",
-     "main": "ulsan-yeongnamnu",
-     "also": [
+     "title": "The old town",
+     "text": "Come by train. In late April, start with a morning taxi to Wiyangji Pond, otherwise skip it. Then the magistrate's office, soup at Arirang Market and Yeongnamnu. Towards evening, go down to the river and wait for the lights.",
+     "stops": [
+      "ulsan-yeongnamnu",
       "ulsan-miryang-gwana",
       "ulsan-miryang-wiyangji"
-     ],
-     "text": "מגיעים ברכבת. בסוף אפריל מתחילים במונית לבריכת ויאנגג'י בבוקר, בשאר השנה מדלגים. משם למשרד המושל, מרק בשוק אריראנג והביתן. לקראת ערב יורדים לנהר ומחכים לתאורה."
-    }
-   ]
-  },
-  {
-   "id": "ulsan-2days-west",
-   "title": "יומיים: מקדש, שוק וסלעים חרותים",
-   "summary": "המערב של אולסאן ויאנגסאן. כדאי לכוון את היום הראשון ליום שוק.",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11
-   ],
-   "days": [
-    {
-     "title": "טונגדו ואונאנג",
-     "main": "ulsan-tongdosa",
-     "also": [
-      "ulsan-eonyang"
-     ],
-     "text": "בוקר בשביל האורנים ובמקדש, ואחר כך נסיעה של כעשרה קילומטרים לאונאנג לבולגוגי ולחומה. יום שוק הוא בתאריך שנגמר ב-2 או ב-7."
-    },
-    {
-     "title": "ציורי הסלע",
-     "main": "ulsan-bangudae",
-     "also": [
-      "ulsan-jungang-market"
-     ],
-     "text": "באחד הימים שבין רביעי לראשון, כשאוטובוס ההיסעים פועל: מוזיאון, בנגודה וצ'ונג'ון-רי. אחר הצהריים חוזרים העירה לאכול בשוק המרכזי."
+     ]
     }
    ]
   },
   {
    "id": "ulsan-rain",
-   "title": "יום גשום או קר",
-   "summary": "שני מוזיאונים ושוק אוכל, עם מעט זמן בחוץ.",
+   "title": "A rainy or cold day",
+   "summary": "Two museums and a food market, with little time outdoors.",
    "months": [
     1,
     2,
@@ -1597,13 +1485,43 @@
    ],
    "days": [
     {
-     "title": "מתחת לגג",
-     "main": "ulsan-jangsaengpo",
-     "also": [
+     "title": "Under a roof",
+     "text": "Not on a Monday. Start at Ulsan Museum, taxi to the whale museum, and see the rebuilt village if the rain eases. Finish with a late meal at the Central Market and its hagfish alley.",
+     "stops": [
+      "ulsan-jangsaengpo",
       "ulsan-museum-park",
       "ulsan-jungang-market"
-     ],
-     "text": "לא ביום שני. בבוקר מוזיאון אולסאן, אחר כך מונית למוזיאון הלווייתנים, ואם הגשם נחלש גם הכפר המשוחזר. משם לשוק המרכזי לארוחה מאוחרת ולסמטת הצלופח."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ulsan-2days-west",
+   "title": "Two days: temple, market, rock carvings",
+   "summary": "Western Ulsan and Yangsan. Try to time the first day to a market day.",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Tongdosa and Eonyang",
+     "text": "Spend the morning on the pine path and at Tongdosa, then travel about 10 kilometres to Eonyang for bulgogi and the town wall. Market days are dates ending in 2 or 7.",
+     "stops": [
+      "ulsan-tongdosa",
+      "ulsan-eonyang"
+     ]
+    },
+    {
+     "title": "Rock carvings",
+     "text": "Go on a Wednesday to Sunday, when the shuttle runs: museum, Bangudae and Cheonjeon-ri. In the afternoon, head back into the city to eat at Ulsan Central Market.",
+     "stops": [
+      "ulsan-bangudae",
+      "ulsan-jungang-market"
+     ]
     }
    ]
   }

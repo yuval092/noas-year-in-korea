@@ -1,148 +1,1607 @@
 {
  "id": "sanin",
- "vibe": "מקדשים של מיתולוגיה, טירה אמיתית, שקיעה על אגם ועיירות שהאוטובוס מגיע אליהן לאט",
- "intro": [
-  "סאנין היא הצד של יפן שפונה לים יפן, מול קוריאה. אין כאן שינקנסן, הרכבות קצרות, ורוב התיירים הזרים ממשיכים להירושימה או לקיוטו. מה שמקבלים בתמורה: את המקום שבו קורים המיתוסים היפניים, טירה מקורית, גן מהמפורסמים ביפן, ועיירות שחיות את החיים שלהן.",
-  "הדרך הנוחה: שלושה לילות במצואה, ומשם יום לאיזומו, יום לאדאצ'י ולסאקאימינאטו. את אומורי, צואנו והאגי במערב ואת טוטורי במזרח מוסיפים רק אם יש עוד ימים. המרחקים גדולים מכפי שנראה במפה, ואוטובוס שמחמיצים יכול לעלות בשעה.",
-  "מסיאול זה גם קרוב: טיסה ליונאגו, כשעה וחצי. זה הופך את סאנין לאפשרות טובה לכמה ימים, בלי לעבור דרך טוקיו או אוסקה."
+ "c": "jp",
+ "area": "west-japan",
+ "en": "San’in: Matsue and Izumo",
+ "local": "松江・出雲・鳥取",
+ "he": "סאנין: מצואה ואיזומו",
+ "pin": [
+  35.4,
+  132.9
  ],
- "forYou": {
-  "score": 4,
-  "why": "הרבה היסטוריה, כפרים, אמנות ושקט, וקל להגיע מקוריאה בטיסה ליונאגו. פחות לחיי לילה, קיי-פופ וקניות גדולות. בלי רכב צריך לתכנן לפי לוחות זמנים."
- },
- "climate": {
-  "station": "מצואה",
-  "url": "https://en.wikipedia.org/wiki/Matsue",
-  "months": [
-   [
-    8.3,
-    76,
-    153.3
-   ],
-   [
-    9.4,
-    74,
-    118.4
-   ],
-   [
-    13.1,
-    72,
-    134
-   ],
-   [
-    18.5,
-    70,
-    113
-   ],
-   [
-    23.2,
-    71,
-    130.3
-   ],
-   [
-    26.2,
-    78,
-    173
-   ],
-   [
-    29.8,
-    80,
-    234.1
-   ],
-   [
-    31.6,
-    77,
-    129.6
-   ],
-   [
-    27.1,
-    79,
-    204.1
-   ],
-   [
-    22,
-    76,
-    126.1
-   ],
-   [
-    16.5,
-    76,
-    121.6
-   ],
-   [
-    10.9,
-    76,
-    154.5
-   ]
+ "tagline": "Myth shrines, an original castle, lake sunsets and slow buses",
+ "intro": "The Sea of Japan side facing Korea, without Shinkansen and with few foreign visitors. You get the land of Japan's myths, an original castle and a famous garden. From Seoul, a flight to Yonago takes about 90 minutes.",
+ "weather": "April, May, October and November are easiest. June to September is humid, July very wet, winter cold and grey. Pack an umbrella all year.",
+ "climate": [
+  [
+   8.3,
+   76,
+   153.3
   ],
-  "note": "אפריל, מאי, אוקטובר ונובמבר הכי נוחים. יוני עד ספטמבר לחים ויולי גשום מאוד. החורף קר, אפור ורטוב, אז מטרייה בכל עונה."
+  [
+   9.4,
+   74,
+   118.4
+  ],
+  [
+   13.1,
+   72,
+   134
+  ],
+  [
+   18.5,
+   70,
+   113
+  ],
+  [
+   23.2,
+   71,
+   130.3
+  ],
+  [
+   26.2,
+   78,
+   173
+  ],
+  [
+   29.8,
+   80,
+   234.1
+  ],
+  [
+   31.6,
+   77,
+   129.6
+  ],
+  [
+   27.1,
+   79,
+   204.1
+  ],
+  [
+   22,
+   76,
+   126.1
+  ],
+  [
+   16.5,
+   76,
+   121.6
+  ],
+  [
+   10.9,
+   76,
+   154.5
+  ]
+ ],
+ "station": {
+  "name": "מצואה",
+  "url": "https://en.wikipedia.org/wiki/Matsue"
  },
- "gettingThere": [
+ "getThere": [
   {
-   "from": "סיאול",
-   "how": "טיסת Air Seoul מאינצ'ון ליונאגו, 13:20-14:50. יומית מ-26.12.2026 עד 27.3.2027. לפני כן חמש בשבוע (לא שלישי ושבת), ואת לוח הקיץ של 2027 בודקים בהזמנה. חזרה ב-15:50."
+   "from": "Seoul",
+   "how": "Air Seoul, Incheon to Yonago, 13:20-14:50, daily 26 December 2026 to 27 March 2027; return 15:50. Before that, not Tuesday or Saturday. Check summer 2027 times."
   },
   {
-   "from": "שדה התעופה יונאגו",
-   "how": "רכבת למצואה, בערך שעה ורבע עם החלפה. מונית כחצי שעה, יקרה יותר. לסאקאימינאטו ולעיר יונאגו יש קו רכבת מהשדה."
+   "from": "Yonago Airport",
+   "how": "Train to Matsue, about 75 minutes with a change, or a pricier taxi of about half an hour. A rail line serves Sakaiminato and Yonago city."
   },
   {
-   "from": "טוקיו",
-   "how": "טיסה מהאנדה לאיזומו, כשעה ועשרים, או לשדה התעופה האגי-איוואמי, כשעה וחצי, אם מתחילים במערב."
+   "from": "Tokyo",
+   "how": "Fly from Haneda to Izumo, about 80 minutes, or to Hagi-Iwami Airport, about 90 minutes, if you start in the west."
   },
   {
-   "from": "ציר השינקנסן (שין-ימאגוצ'י)",
-   "how": "למערב האזור: רכבת קו ימאגוצ'י לצואנו, או אוטובוס Super Hagi להאגי, 50 עד 70 דקות."
+   "from": "Shinkansen line (Shin-Yamaguchi)",
+   "how": "For the western part, take the JR Yamaguchi Line to Tsuwano, or the Super Hagi bus to Hagi, 50 to 70 minutes."
   }
  ],
- "gettingAround": "רכבת קו סאנין לאורך החוף מחברת את טוטורי, קוראיושי, יאסוגי, מצואה, איזומו ואודאשי. לאיזומו טאישה רכבת פרטית. במצואה אוטובוס טיולים Lake Line, ¥250 לנסיעה. בכפרים אוטובוסים מעטים: מצלמים את לוח הזמנים חזרה ברגע שיורדים.",
+ "getAround": "The JR Sanin Line runs along the coast. A private railway serves Izumo Taisha. Matsue has the Lake Line bus, ¥250 a ride. Village buses are few, so photograph the return timetable as soon as you arrive.",
  "stay": [
   {
-   "area": "מצואה, ליד התחנה",
-   "why": "הבסיס הטוב ביותר: מלונות עסקים, אוכל בהליכה, אוטובוסים לכל כיוון והאגם קרוב. נוח גם למי שלבד, חוזרים ברחובות מוארים."
+   "area": "Matsue, near the station",
+   "why": "Best base: business hotels, food on foot, buses everywhere and the lake close. Good solo, with lit streets home."
   },
   {
-   "area": "יונאגו, ליד התחנה",
-   "why": "נוח בלילה הראשון או האחרון בגלל הטיסה, ולקו הרכבת לסאקאימינאטו."
+   "area": "Yonago, near the station",
+   "why": "Handy for your first or last night because of the flight, and for the Sakaiminato line."
   },
   {
-   "area": "צואנו או האגי",
-   "why": "ללילה אחד במערב. בערב שקט מאוד והאוטובוסים נגמרים מוקדם, אז מזמינים מראש וקונים ארוחה לפני."
+   "area": "Tsuwano or Hagi",
+   "why": "One night in the west. Evenings are very quiet and buses stop early, so book ahead and buy dinner first."
   }
  ],
  "food": [
   {
-   "he": "סובה איזומו",
+   "name": "Izumo soba",
    "local": "出雲そば",
-   "text": "סובה כהה מכוסמת טחונה עם הקליפה. וריגו: שלוש קערות זו על זו, שופכים רוטב ובצל ירוק ישר פנימה. נולדה כקופסת אוכל לפיקניק."
+   "text": "Dark soba milled with the husk. Warigo is three stacked bowls with sauce poured in; it began as a picnic box."
   },
   {
-   "he": "צדפות שיג'ימי",
+   "name": "Shijimi clam soup",
    "local": "しじみ汁",
-   "text": "צדפות קטנות מאגם שינג'י, במרק מיסו. מזמינים לצד ארוחת בוקר או ארוחה קבועה במצואה."
+   "text": "Small Lake Shinji clams in miso soup. Order it with breakfast or a set meal in Matsue."
   },
   {
-   "he": "נודוגורו",
+   "name": "Nodoguro",
    "local": "のどぐろ",
-   "text": "דג שמן ויקר של ים יפן. כדי לטעום בלי לשלם הון: שיפוד או סושי בודד."
+   "text": "A rich, costly Sea of Japan fish. To taste it cheaply, get one skewer or piece of sushi."
   },
   {
-   "he": "גנג'ימאקי",
+   "name": "Genjimaki",
    "local": "源氏巻",
-   "text": "עוגה דקה מגולגלת סביב משחת שעועית מצואנו. מתנה קלה לסחוב."
+   "text": "Tsuwano's thin cake rolled round bean paste. A light present to carry."
   },
   {
-   "he": "תפוז קיץ",
+   "name": "Summer orange",
    "local": "夏みかん",
-   "text": "ההדר של האגי, במתוקים ובגלידה רכה."
+   "text": "Hagi's citrus, in sweets and soft serve."
   }
  ],
- "meet": [],
+ "places": [
+  {
+   "id": "sanin-izumo-taisha",
+   "en": "Izumo Taisha",
+   "local": "出雲大社",
+   "he": "איזומו טאישה",
+   "ll": [
+    35.40194,
+    132.68544
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "島根県出雲市大社町杵築東",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 5,
+   "fit": 5,
+   "rank": 1,
+   "short": "Great shrine of ties between people",
+   "desc": "One of Japan's most important shrines, dedicated to the god of en, ties between people: not only romance but friends, work and whoever you meet on the way. It is the reason people come to San'in, with a court among hills and a street of soba shops.",
+   "do": [
+    {
+     "t": "The approach",
+     "x": "Enter from the lower gate and walk down the avenue to the court. It is part of the visit."
+    },
+    {
+     "t": "Around the main hall",
+     "x": "Pray at the inner gate, then circle the fence to the small Susanoo shrine behind."
+    },
+    {
+     "t": "Kagura-den",
+     "x": "West of the court hangs the giant straw rope, about 13 metres and 5 tonnes. Many people miss it."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Izumo soba",
+     "local": "出雲そば",
+     "x": "Order warigo: three stacked bowls, with sauce poured straight in. Try Shinmon-dori."
+    },
+    {
+     "name": "Grilled nodoguro",
+     "local": "のどぐろ",
+     "x": "A rich, delicate fish that is pricey here, sold at stalls on the approach."
+    }
+   ],
+   "story": "In the myth, Okuninushi handed rule of the land to heaven's descendants and asked in return for a house with thick pillars reaching the sky. Today's 24-metre hall dates from 1744. In 2000, diggers found a giant pillar of three trunks bound together.",
+   "best": "A weekday morning, 6:00 to 8:00 being emptiest. Weekends and the autumn gathering of the gods are far busier.",
+   "tip": "Street food shops open only near 10:00, so arrive around 9:30 if staying elsewhere. The area behind the main hall shuts at 16:30.",
+   "skip": null,
+   "getThere": "Ichibata private railway from Izumoshi to Izumo Taisha-mae, about an hour with one change, then a short walk.",
+   "hours": "Grounds 6:00-19:00. Behind the main hall closes 16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free. Treasure hall ¥300",
+   "time": "1.5 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "出雲大社｜出雲観光ガイド【出雲観光協会公式ホームページ】",
+     "url": "https://izumo-kankou.gr.jp/676",
+     "lang": "ja"
+    },
+    {
+     "title": "出雲大社 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE",
+     "lang": "ja"
+    },
+    {
+     "title": "出雲大社の参拝時間",
+     "url": "https://tabi.torisetsu-shimane.com/izumotaisya-sanpaijikan/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://izumo-kankou.gr.jp/676",
+    "title": "出雲大社｜出雲観光ガイド【出雲観光協会公式ホームページ】"
+   }
+  },
+  {
+   "id": "sanin-tottori-dunes",
+   "en": "Tottori Sand Dunes and Sand Museum",
+   "local": "鳥取砂丘・砂の美術館",
+   "he": "דיונות טוטורי ומוזיאון החול",
+   "ll": [
+    35.5425,
+    134.23028
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "鳥取県鳥取市福部町湯山",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 800,
+   "fame": 5,
+   "fit": 3,
+   "rank": 2,
+   "short": "Sea-facing sand ridge and giant sand sculptures",
+   "desc": "A high sand ridge above the sea, which is not a desert, and a museum beside it where giant sculptures of sand and water are rebuilt each year. It is a full day from Matsue or a night in Tottori. With only three days in San'in, skip it.",
+   "do": [
+    {
+     "t": "Sand Museum",
+     "x": "Start indoors when hot or windy. The Silk Road show runs 23 April 2027 to 3 January 2028."
+    },
+    {
+     "t": "Horse's back",
+     "x": "The main ridge, about an hour there and back: soft sand, uphill, no shade."
+    },
+    {
+     "t": "Wind ripples",
+     "x": "Step a little off the path and look for the lines the wind draws."
+    }
+   ],
+   "eat": [],
+   "story": "The sand came down from the mountains by river and was thrown back ashore by sea and wind. It was long seen as a nuisance: after the war a mayor called the treeless dunes Tottori's shame and forests were planted. Today volunteers pull weeds to keep them bare.",
+   "best": "Morning or before sunset. Summer midday sand is very hot, with nowhere to hide.",
+   "tip": "Wear closed shoes, as open ones fill with sand. The museum is usually shut between exhibitions, so do not count on it from January to April.",
+   "skip": "The camel photo at the entrance. The dunes look better without it.",
+   "getThere": "Local bus from Tottori Station, about 21 minutes, to 砂の美術館. A Loop Kirin Shishi bus runs weekends and holidays.",
+   "hours": "Museum 9:00-18:00, last entry 17:30, open during exhibitions",
+   "closed": null,
+   "closedDays": [],
+   "price": "Museum ¥800. Dunes free",
+   "time": "3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "鳥取砂丘 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E7%A0%82%E4%B8%98",
+     "lang": "ja"
+    },
+    {
+     "title": "鳥取砂丘の砂の美術館",
+     "url": "https://tabi.torisetsu-shimane.com/tottori-sand-museum/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "sanin-hagi-shokasonjuku",
+   "en": "Shokasonjuku",
+   "local": "松下村塾",
+   "he": "שוקה סונג'וקו: בית הספר הקטן",
+   "ll": [
+    34.41217,
+    131.41734
+   ],
+   "cat": "history",
+   "art": "village",
+   "address": "山口県萩市椿東",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 4,
+   "fit": 3,
+   "rank": 3,
+   "short": "Tiny schoolhouse that shaped modern Japan",
+   "desc": "Without the story it is a small wooden hut inside Shoin Shrine. With it, this is one of the key places in Japanese history: Yoshida Shoin briefly taught revolutionaries, generals and the first prime minister here. If 19th-century history leaves you cold, twenty minutes is enough.",
+   "do": [
+    {
+     "t": "The schoolroom",
+     "x": "Look from outside at the two rooms: the original eight mats and the extension students built."
+    },
+    {
+     "t": "The names",
+     "x": "Find the students on the signs, including Ito Hirobumi."
+    },
+    {
+     "t": "Shoin Shrine",
+     "x": "Walk on to the main hall, dedicated to the teacher as a god of learning."
+    }
+   ],
+   "eat": [],
+   "story": "The domain's official school took only samurai, and not the lowest ranks. This one took everyone. Shoin had tried to sneak aboard an American ship to see the West and was jailed. Arrested again in 1858, he was executed the next year at 29.",
+   "best": "Morning, before the groups. Open all year.",
+   "tip": "Both the shrine grounds and the view of the hut are free. People stand before it quietly, so do the same.",
+   "skip": null,
+   "getThere": "Maaru loop bus from Higashi-Hagi station or the castle town, ¥100.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "45 minutes",
+   "warn": null,
+   "sources": [
+    {
+     "title": "松下村塾 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E4%B8%8B%E6%9D%91%E5%A1%BE",
+     "lang": "ja"
+    },
+    {
+     "title": "萩観光モデルコース【1泊2日】",
+     "url": "https://travel.ava-intel.com/feature/domestic/yamaguchi/hagi-1n2d-model-course/",
+     "lang": "ja"
+    },
+    {
+     "title": "吉田松陰 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E6%9D%BE%E9%99%B0",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "sanin-yasugi-adachi",
+   "en": "Adachi Museum of Art",
+   "local": "足立美術館",
+   "he": "מוזיאון אדאצ'י והגן שלו",
+   "ll": [
+    35.38003,
+    133.19414
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "島根県安来市古川町320",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 2500,
+   "fame": 4,
+   "fit": 4,
+   "rank": 4,
+   "short": "A garden you view like a painting",
+   "desc": "You do not walk this huge Japanese garden. You look from inside, where window frames turn each angle into a picture, with hills behind. Beside it is a large collection of modern Japanese painting. Entry is expensive but worth it if art and gardens speak to you.",
+   "do": [
+    {
+     "t": "The gardens",
+     "x": "Move slowly between windows. Each opening was built for a different angle."
+    },
+    {
+     "t": "Taikan's paintings",
+     "x": "About 120 works by Yokoyama Taikan, a major 20th-century painter, rotating by season."
+    },
+    {
+     "t": "Rosanjin hall",
+     "x": "Ceramics and calligraphy by an artist who was also a famous chef."
+    }
+   ],
+   "eat": [],
+   "story": "Adachi Zenko was born here, started with nothing, made a fortune in business and opened the museum in 1970, aged 71. He chose stones and pines across Japan himself and called the garden a painting in its own right. In 1979 he won a whole private collection.",
+   "best": "Right at the 9:00 opening on a weekday. Tour buses arrive in the middle of the day.",
+   "tip": "Take a return shuttle number at the entrance desk as soon as you arrive. New wing closures in 2027 include 10-11 March and 26-29 October.",
+   "skip": "The whole museum if painting does not interest you.",
+   "getThere": "Train to Yasugi (安来), then a free 25-seat shuttle, about 20 minutes. It leaves 8:50-16:25, returning until 17:10.",
+   "hours": "9:00-17:30, to 17:00 October-March, open all year",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥2,500, students ¥2,000",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "足立美術館 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+     "lang": "ja"
+    },
+    {
+     "title": "足立美術館の入館料と行き方",
+     "url": "https://trip-jp.com/ja/articles/adachi-museum-of-art/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "sanin-sakaiminato-mizuki",
+   "en": "Mizuki Shigeru Road",
+   "local": "水木しげるロード",
+   "he": "רחוב היוקאי בסאקאימינאטו",
+   "ll": [
+    35.54638,
+    133.23124
+   ],
+   "cat": "games",
+   "art": "city",
+   "address": "鳥取県境港市本町5番地",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 5,
+   "short": "Street of yokai statues in a port",
+   "desc": "About 800 metres of pavement with over a hundred small statues of yokai, the creatures from the manga GeGeGe no Kitaro, plus shops and a museum about their creator. It is unashamedly commercial and fun even if you have never read manga. Eat fish afterwards.",
+   "do": [
+    {
+     "t": "Count the yokai",
+     "x": "Start at Sakaiminato Station and treat the statues and signs as a treasure hunt."
+    },
+    {
+     "t": "Shrine and postbox",
+     "x": "Stop at the little yokai shrine and look for the yokai postbox."
+    },
+    {
+     "t": "Mizuki museum",
+     "x": "At the end of the street, on his life, the war and the creatures."
+    }
+   ],
+   "eat": [],
+   "story": "Mizuki Shigeru grew up here, hearing about ghosts and monsters from an old household helper he called Nononba. In the Second World War he lost his left arm in New Guinea and learned to draw with one hand. The street opened in 1993 with 23 statues to revive a shopping street.",
+   "best": "A weekday morning. School holidays fill the street with families.",
+   "tip": "Walk out on one side and back on the other so you miss nothing. Being near the airport, it suits your first or last day.",
+   "skip": null,
+   "getThere": "Sakai Line from Yonago to Sakaiminato. The line also stops at Yonago Airport.",
+   "hours": "Museum 9:30-17:00, last entry 16:30, daily",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "水木しげるロード - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%9C%A8%E3%81%97%E3%81%92%E3%82%8B%E3%83%AD%E3%83%BC%E3%83%89",
+     "lang": "ja"
+    },
+    {
+     "title": "水木しげる - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%9C%A8%E3%81%97%E3%81%92%E3%82%8B",
+     "lang": "ja"
+    },
+    {
+     "title": "水木しげる記念館 公式",
+     "url": "https://mizuki.sakaiminato.net/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "sanin-tsuwano",
+   "en": "Tsuwano",
+   "local": "津和野",
+   "he": "צואנו: תעלות, קרפיונים ושערים אדומים",
+   "ll": [
+    34.46683,
+    131.77297
+   ],
+   "cat": "village",
+   "art": "village",
+   "address": "島根県鹿足郡津和野町後田",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 800,
+   "fame": 4,
+   "fit": 5,
+   "rank": 6,
+   "short": "Carp canals, shrine gates and hand-baked sweets",
+   "desc": "A small castle town in a narrow valley with reddish roofs. On Tonomachi street, white and black walls line canals full of carp you can feed. There is also an illustrator's museum and a mountain Inari shrine. For a short walk, skip the castle ruins.",
+   "do": [
+    {
+     "t": "Anno museum",
+     "x": "Gentle landscapes and lettering by children's book illustrator Anno Mitsumasa, a minute from the station."
+    },
+    {
+     "t": "Feed the carp",
+     "x": "Walk Tonomachi and buy fish food at a nearby shop."
+    },
+    {
+     "t": "Taikodani Inari",
+     "x": "Climb through about a thousand gates, roughly half an hour from the station."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Genjimaki",
+     "local": "源氏巻",
+     "x": "Thin cake rolled round bean paste. Yamada Chikufudo, 7:30-18:00."
+    },
+    {
+     "name": "Soba and chestnut dishes",
+     "local": "ちしゃの木",
+     "x": "Farm restaurant; wholegrain soba until sold out. 11:00-18:00, closed Tuesday, Wednesday."
+    }
+   ],
+   "story": "Minor lords ruled from the hill castle, and novelist Mori Ogai grew up here. There is a hard chapter too: in 1868 Christians from Nagasaki were exiled here, and their treatment is considered among the cruellest, until protests by foreign diplomats ended it.",
+   "best": "Friday to Sunday, when museum, heritage centre and restaurant are all open.",
+   "tip": "Yamada Chikufudo bakes genjimaki by hand 13:00-15:00, first come first served with a reservation. The museum shuts Thursdays.",
+   "skip": "The castle walls if you want an easy day: chairlift plus 20 minutes' walk, with no winter weekday lift.",
+   "getThere": "JR Yamaguchi Line from Shin-Yamaguchi on the Shinkansen. There are also night buses from Osaka and a bus from Hiroshima.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    },
+    {
+     "d": 4,
+     "part": true
+    }
+   ],
+   "price": "Anno museum ¥800",
+   "time": "half to full day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "津和野町 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%92%8C%E9%87%8E%E7%94%BA",
+     "lang": "ja"
+    },
+    {
+     "title": "太皷谷稲成神社 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E7%9A%B7%E8%B0%B7%E7%A8%B2%E6%88%90%E7%A5%9E%E7%A4%BE",
+     "lang": "ja"
+    },
+    {
+     "title": "津和野の旅 - しまね観光ナビ",
+     "url": "https://www.kankou-shimane.com/pickup/74416.html",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "sanin-matsue-castle",
+   "en": "Matsue Castle and moat cruise",
+   "local": "松江城・堀川めぐり",
+   "he": "טירת מצואה ושייט בתעלות",
+   "ll": [
+    35.47514,
+    133.05076
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "島根県松江市殿町",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 3200,
+   "fame": 4,
+   "fit": 4,
+   "rank": 7,
+   "short": "Original black castle with a moat boat",
+   "desc": "Many Japanese castles are concrete copies. This one is not: the wooden keep dates from 1611 and is a National Treasure. Climb steep stairs to see Lake Shinji, then rest your legs on a low boat round the moat, about 3.7 km in 50 minutes.",
+   "do": [
+    {
+     "t": "The basement well",
+     "x": "At the keep's entrance, look for the well, which historians say survives only here."
+    },
+    {
+     "t": "The top floor",
+     "x": "An open gallery to the winds, with a view of the lake."
+    },
+    {
+     "t": "Moat boat",
+     "x": "Board at one of three landings to see stone walls and samurai houses from water level."
+    }
+   ],
+   "eat": [],
+   "story": "The Horio clan built it after receiving the region following the battle of Sekigahara. When castles were abolished in the 19th century, the other buildings were sold cheaply and dismantled. The keep was offered at ¥180, and a rich farmer and a former samurai raised the sum to save it.",
+   "best": "Morning, at the 8:30 opening. Spring and autumn afternoons have nice light, but winter boats finish at 16:00.",
+   "tip": "Climb first, then take the boat. Check the castle website before a 2027 visit: multi-year roof and wall repairs and a price rise are expected.",
+   "skip": "The keep if stairs are a problem, or the boat on a rainy day, when the keep is the better choice.",
+   "getThere": "City bus or Lake Line sightseeing bus from Matsue Station, about ten minutes. A Lake Line day pass is ¥700.",
+   "hours": "Castle 8:30-18:00 (to 17:00 October-March). Boats 9:00-17:00 (to 16:00 October-February)",
+   "closed": null,
+   "closedDays": [],
+   "price": "Keep ¥1,200, boat day ticket ¥2,000",
+   "time": "3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "松江城 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%B1%9F%E5%9F%8E",
+     "lang": "ja"
+    },
+    {
+     "title": "松江を車なしで観光",
+     "url": "https://travel.ava-intel.com/feature/domestic/shimane/matsue-nocar/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "sanin-iwami-omori",
+   "en": "Omori and Iwami Ginzan",
+   "local": "石見銀山 大森町",
+   "he": "אומורי ומכרה הכסף איוואמי",
+   "ll": [
+    35.1149,
+    132.45004
+   ],
+   "cat": "village",
+   "art": "village",
+   "address": "島根県大田市大森町",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 600,
+   "fame": 4,
+   "fit": 5,
+   "rank": 8,
+   "short": "Silver mining village still lived in",
+   "desc": "A quiet street about a kilometre long in a green valley that once supplied silver to half the world. People still live in the merchant and samurai houses, with a school and post office. Expect no dramatic mine: the point is how town, forest and mine fit together.",
+   "do": [
+    {
+     "t": "Kumagai House",
+     "x": "A rich merchant family's home near the middle of town, ¥600."
+    },
+    {
+     "t": "The crying dragon",
+     "x": "At Kigami Shrine, clap under the ceiling dragon and hear it cry. Free."
+    },
+    {
+     "t": "Up the valley",
+     "x": "Follow the stream towards Ryugenji mine tunnel, entering only if it has reopened."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Daikan soba",
+     "local": "代官そば",
+     "x": "At Omori restaurant, ¥1,680 with tempura and mountain vegetables. 11:00-15:00, not Wednesdays."
+    },
+    {
+     "name": "German pastries",
+     "local": "ベッカライ・コンディトライ・ヒダカ",
+     "x": "Bakery cafe with its own jams. 10:00-16:00, closed Monday to Wednesday."
+    }
+   ],
+   "story": "In the 16th century a new method using lead to separate silver sent output soaring. Japan is estimated to have produced about a third of the world's silver then, much of it from these hills. It became a World Heritage Site in 2007, partly because miners preserved the forest.",
+   "best": "Thursday to Sunday, from the morning. After 16:00 the bakery and then the houses close.",
+   "tip": "Ryugenji tunnel is closed from 6 December 2026 after a landslide, so check before going. Photograph the return bus times on arrival.",
+   "skip": null,
+   "getThere": "Train to Odashi (大田市), about 40 minutes from Izumoshi, then a bus of about 26 minutes to Omori, stop 大森代官所跡.",
+   "hours": "Kumagai House 9:30-17:00",
+   "closed": "Kumagai House Tuesdays",
+   "closedDays": [
+    {
+     "d": 2,
+     "part": true
+    },
+    {
+     "d": 3,
+     "part": true
+    }
+   ],
+   "price": "Kumagai House ¥600",
+   "time": "half to full day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "石見銀山 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E8%A6%8B%E9%8A%80%E5%B1%B1",
+     "lang": "ja"
+    },
+    {
+     "title": "世界遺産・大森を歩く",
+     "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/004918.html",
+     "lang": "ja"
+    },
+    {
+     "title": "NHK: 龍源寺間歩の公開中止",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261207de87839",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "sanin-matsue-hearn",
+   "en": "Lafcadio Hearn Memorial Museum",
+   "local": "小泉八雲記念館",
+   "he": "מוזיאון לפקדיו הרן",
+   "ll": [
+    35.47925,
+    133.04914
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "島根県松江市奥谷町322",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 600,
+   "fame": 3,
+   "fit": 4,
+   "rank": 9,
+   "short": "Ghost story writer's small museum and house",
+   "desc": "A small museum about Lafcadio Hearn, who wrote Japanese ghost stories in English as his wife Setsu told them to him. It shows manuscripts and their belongings, beside the house where he lived. The NHK morning drama Bakebake, shown in 2025 and 2026, was inspired by the couple.",
+   "do": [
+    {
+     "t": "Manuscripts and objects",
+     "x": "Start with the display on his life, including Setsu's things."
+    },
+    {
+     "t": "Story corner",
+     "x": "Sit and listen to Kwaidan readings by a local actor, in Japanese."
+    },
+    {
+     "t": "The old house",
+     "x": "Next door. Look at the garden he wrote about."
+    }
+   ],
+   "eat": [],
+   "story": "Born in Greece and raised in Ireland, Hearn worked as a journalist in America and came to Japan to write articles. Instead he cancelled his contract and became a teacher. In 1896 he took citizenship as Koizumi Yakumo, and spent 14 years explaining Japan and the West to each other.",
+   "best": "Midday on a hot or rainy day. It is open all year apart from a few maintenance days.",
+   "tip": "Read one story first, such as the faceless Mujina, and bring English texts on your phone. Allow twenty minutes to stroll Shiomi Nawate.",
+   "skip": null,
+   "getThere": "Lake Line from Matsue Station to 小泉八雲記念館前, about ten minutes. A few minutes' walk from the castle.",
+   "hours": "9:00-18:00, until 17:00 October-March",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥600",
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "小泉八雲記念館 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B3%89%E5%85%AB%E9%9B%B2%E8%A8%98%E5%BF%B5%E9%A4%A8",
+     "lang": "ja"
+    },
+    {
+     "title": "小泉八雲 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B3%89%E5%85%AB%E9%9B%B2",
+     "lang": "ja"
+    },
+    {
+     "title": "松江を車なしで観光",
+     "url": "https://travel.ava-intel.com/feature/domestic/shimane/matsue-nocar/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "sanin-hagi-castle-town",
+   "en": "Hagi castle town",
+   "local": "萩城下町",
+   "he": "האגי: עיר הטירה הישנה",
+   "ll": [
+    34.41305,
+    131.39346
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "山口県萩市呉服町",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 870,
+   "fame": 3,
+   "fit": 4,
+   "rank": 10,
+   "short": "Samurai streets almost unchanged for centuries",
+   "desc": "A grid of samurai and merchant streets you could follow with a 200-year-old map: long white walls, summer oranges peeking over, and the open Kikuya merchant house. Of the castle only stones, moat and trees remain. Hagi is far from Matsue; pair it with Tsuwano.",
+   "do": [
+    {
+     "t": "Kikuya Yokocho",
+     "x": "Start in the white lane and visit the Kikuya House."
+    },
+    {
+     "t": "Shizuki Park",
+     "x": "Head west to the moat and castle foundations."
+    },
+    {
+     "t": "Tokoji temple",
+     "x": "The Mori family temple, with about 500 stone lanterns among trees. ¥300 and fewer people."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Summer orange sweets",
+     "local": "夏みかん",
+     "x": "The town's fruit, in candy and soft serve."
+    },
+    {
+     "name": "Amadai fish",
+     "local": "甘鯛",
+     "x": "A local catch. Try Hagi Seamart market, weekdays 9:30-18:00."
+    }
+   ],
+   "story": "The Mori clan, lords of Choshu, lost the battle of Sekigahara in 1600 and large lands with it, and were pushed to this corner of the coast. The grudge lasted centuries, and young people from this small town helped lead the overthrow of the shogunate in 1868.",
+   "best": "Morning. In season, Friday to Sunday coaches arrive for an hour or two and vanish.",
+   "tip": "Maaru costs ¥100 a ride or ¥500 a day, about every 45 minutes, last at 17:30, so eat near your lodging. Hagi Museum (¥520) suits rain.",
+   "skip": "Hunting for a castle tower. You will be disappointed.",
+   "getThere": "Super Hagi bus from Shin-Yamaguchi to Higashi-Hagi station, 50 to 70 minutes, then the Maaru loop bus.",
+   "hours": "Kikuya House 8:30-17:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Kikuya House ¥650, castle park ¥220",
+   "time": "half a day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "萩城城下町 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%9F%8E%E5%9F%8E%E4%B8%8B%E7%94%BA",
+     "lang": "ja"
+    },
+    {
+     "title": "萩観光モデルコース【1泊2日】",
+     "url": "https://travel.ava-intel.com/feature/domestic/yamaguchi/hagi-1n2d-model-course/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "sanin-kurayoshi",
+   "en": "Kurayoshi white-walled storehouses",
+   "local": "倉吉白壁土蔵群",
+   "he": "קוראיושי: מחסנים לבנים על תעלה",
+   "ll": [
+    35.43209,
+    133.82503
+   ],
+   "cat": "shop",
+   "art": "village",
+   "address": "鳥取県倉吉市新町",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 11,
+   "short": "White storehouses, stone footbridges and craft shops",
+   "desc": "A stream lined with white walls, charred boards, red roofs and a little stone bridge to each storehouse. About a hundred old buildings remain, some now numbered Akagawara shops with local goods, craft workshops, a sake brewery and soba. Good for a small present.",
+   "do": [
+    {
+     "t": "Along the stream",
+     "x": "Walk by the water and look at the little bridges."
+    },
+    {
+     "t": "Akagawara shops",
+     "x": "Visit the old soy building, the Hakota doll and wooden sandal workshop, and the brewery."
+    },
+    {
+     "t": "The bank building",
+     "x": "Look for the Western-style bank from 1908."
+    }
+   ],
+   "eat": [],
+   "story": "A castle once stood on the hill with a town below. In 1615 domains were limited to one castle and this one was demolished. The town did not fade: it turned to trade, and merchants built thick plastered storehouses to protect their goods.",
+   "best": "Late morning, when shops are open. Late afternoon the street empties and photographs well.",
+   "tip": "Shop numbers do not follow the street, so get a map at number 10, the information centre. It works fine in drizzle.",
+   "skip": "Giving it a whole day. It is a two-hour stop between Tottori and Matsue.",
+   "getThere": "From Kurayoshi Station, stop 2, a city-route bus of about 12 minutes to 赤瓦・白壁土蔵. Frequent most of the day.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "打吹玉川 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%89%93%E5%90%B9%E7%8E%89%E5%B7%9D",
+     "lang": "ja"
+    },
+    {
+     "title": "倉吉市 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%80%89%E5%90%89%E5%B8%82",
+     "lang": "ja"
+    },
+    {
+     "title": "倉吉観光情報: バスアクセス",
+     "url": "https://www.kurayoshi-kankou.jp/bus_access/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "sanin-matsue-art-sunset",
+   "en": "Lake Shinji and Shimane Art Museum",
+   "local": "宍道湖・島根県立美術館",
+   "he": "שקיעה על אגם שינג'י ומוזיאון שימאנה",
+   "ll": [
+    35.4592,
+    133.0506
+   ],
+   "cat": "photo",
+   "art": "lake",
+   "address": "島根県松江市袖師町1-5",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 400,
+   "fame": 3,
+   "fit": 4,
+   "rank": 12,
+   "short": "Glass-walled museum facing the lake sunset",
+   "desc": "Lake Shinji's sunset is the symbol of Matsue, and this art museum was built for it, with an all-glass west front and a roof deck. From March to September it closes 30 minutes after sunset. The collection focuses on water-related paintings and prints.",
+   "do": [
+    {
+     "t": "Permanent collection",
+     "x": "See it first, while there is still light. An hour is enough."
+    },
+    {
+     "t": "The glass wall",
+     "x": "Benches in the west lobby face the lake, handy when hot, cold or drizzly."
+    },
+    {
+     "t": "Lakeshore",
+     "x": "Walk the lawn towards the viewpoint for Yomegashima, a small tree-covered islet."
+    }
+   ],
+   "eat": [],
+   "story": "Lake Shinji is brackish, about a tenth as salty as the sea, which is why it is full of the small shijimi clams that go into local soup. The museum opened in 1999, designed by Kiyonori Kikutake with a wavy metal roof following the shore.",
+   "best": "An hour before sunset, any day but Tuesday. In summer it is also the only bearable hour outside.",
+   "tip": "Check sunset time in the morning and arrive an hour early.",
+   "skip": "The ticket if you only want the sunset: sitting by the lake is free. Cloud means no sunset.",
+   "getThere": "About 15 minutes' walk west from Matsue Station, or the Lake Line bus.",
+   "hours": "10:00 to 30 minutes after sunset (March-September), 10:00-18:30 (October-February)",
+   "closed": "Tuesdays, and 28 December to 1 January",
+   "closedDays": [
+    {
+     "d": 2
+    }
+   ],
+   "price": "Permanent collection ¥400",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "島根県立美術館 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E6%A0%B9%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+     "lang": "ja"
+    },
+    {
+     "title": "宍道湖 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%8D%E9%81%93%E6%B9%96",
+     "lang": "ja"
+    },
+    {
+     "title": "松江を車なしで観光",
+     "url": "https://travel.ava-intel.com/feature/domestic/shimane/matsue-nocar/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "sanin-yaegaki-kamosu",
+   "en": "Yaegaki and Kamosu Shrines",
+   "local": "八重垣神社・神魂神社",
+   "he": "יאאגאקי וקאמוסו: בריכת הניחוש",
+   "ll": [
+    35.42903,
+    133.07369
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "島根県松江市佐草町",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 300,
+   "fame": 3,
+   "fit": 5,
+   "rank": 13,
+   "short": "Love fortune pond and an ancient hall",
+   "desc": "Yaegaki Shrine honours a couple from myth and has a pond that hints when a bond will come. Nearby Kamosu Shrine is far quieter, with uneven stone steps, tall trees and a plain National Treasure hall, the oldest in Izumo style.",
+   "do": [
+    {
+     "t": "Mirror Pond",
+     "x": "Float fortune paper with a coin on Kagami Pond. Quick sinking means soon; drifting far, from afar."
+    },
+    {
+     "t": "Yaegaki hall",
+     "x": "Old wall paintings on wood are shown near the entrance."
+    },
+    {
+     "t": "Kamosu",
+     "x": "Climb the stone steps to the old hall and see the Izumo style up close."
+    }
+   ],
+   "eat": [],
+   "story": "In legend, Susanoo killed the eight-headed serpent, having first hidden Kushinada here, who used the pond as a mirror. The poem he wrote about an eightfold fence for their home is considered Japan's first poem. Kamosu's hall was rebuilt in 1583 after lightning.",
+   "best": "Early in the day. Weekends bring a small queue at the pond.",
+   "tip": "Use a ¥10 or ¥100 coin, as ¥1 is too light. The paper can take many minutes to sink, so not right before your bus.",
+   "skip": "Rushing back to the bus after the pond without seeing Kamosu.",
+   "getThere": "City bus from Matsue Station stop 5 to 八重垣神社, about 20 minutes.",
+   "hours": "Yaegaki 9:00-16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Fortune paper ¥100, painting hall ¥200",
+   "time": "3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "八重垣神社 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E9%87%8D%E5%9E%A3%E7%A5%9E%E7%A4%BE",
+     "lang": "ja"
+    },
+    {
+     "title": "神魂神社 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E9%AD%82%E7%A5%9E%E7%A4%BE",
+     "lang": "ja"
+    },
+    {
+     "title": "八重垣神社の参拝ガイド - トリセツシマネ",
+     "url": "https://tabi.torisetsu-shimane.com/yaegakijinja/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "izumo-hinomisaki",
+   "en": "Hinomisaki",
+   "local": "日御碕神社・出雲日御碕灯台",
+   "he": "כף הינומיסאקי: מקדש אדום ומגדלור",
+   "ll": [
+    35.42956,
+    132.62931
+   ],
+   "cat": "photo",
+   "art": "sea",
+   "address": "島根県出雲市大社町日御碕",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 300,
+   "fame": 3,
+   "fit": 4,
+   "rank": 14,
+   "short": "Vermilion shrine and white lighthouse on cliffs",
+   "desc": "A bright orange-red carved shrine among pines, then a white lighthouse on black cliffs, 45 minutes by bus from Izumo. The shrine has a lower compound for Amaterasu and an upper one for her brother Susanoo, with 12 protected buildings. It suits the end of a day.",
+   "do": [
+    {
+     "t": "Lower shrine",
+     "x": "Enter the gate and look for the carvings, including the three monkeys."
+    },
+    {
+     "t": "Upper shrine",
+     "x": "Climb a few steps to Susanoo's hall and look over the roofs."
+    },
+    {
+     "t": "Lighthouse",
+     "x": "Decide at the bottom whether to climb the narrow spiral stairs. The path already has views."
+    }
+   ],
+   "eat": [],
+   "story": "The shrine is seen as a mirror of Ise: Ise guards the day of the land of the rising sun, and Hinomisaki was told by tradition to guard the night. Shogun Tokugawa Iemitsu ordered today's buildings, finished in 1644 after ten years, in the Nikko style.",
+   "best": "Towards sunset, while there is still a bus back. Weekdays are quieter.",
+   "tip": "Check the last bus before you go. See Izumo Taisha in the morning first. Winter wind here is strong and cold.",
+   "skip": null,
+   "getThere": "Bus from JR Izumoshi towards 日御碕, about 45 minutes, then about 10 minutes' walk to the lighthouse.",
+   "hours": "Lighthouse 9:30-16:30, until 17:00 on weekends March-September",
+   "closed": null,
+   "closedDays": [],
+   "price": "Lighthouse ¥300, shrine free",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "るるぶ: 出雲日御碕灯台",
+     "url": "https://rurubu.jp/andmore/spot/80033304",
+     "lang": "ja"
+    },
+    {
+     "title": "日御碕神社 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%BE%A1%E7%A2%95%E7%A5%9E%E7%A4%BE",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "sanin-old-taisha-station",
+   "en": "Former Taisha Station",
+   "local": "旧大社駅",
+   "he": "תחנת טאישה הישנה",
+   "ll": [
+    35.38671,
+    132.69025
+   ],
+   "cat": "photo",
+   "art": "train",
+   "address": "島根県出雲市大社町北荒木",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 3,
+   "rank": 15,
+   "short": "Wooden 1924 station styled like a shrine",
+   "desc": "A temple-like railway station with no trains: a tall wooden hall, old ticket booths, signs and long platforms left as they were. Restored from 2021 to 2025, it reopened on 15 April 2026. Allow half an hour after the shrine, when your feet want something quiet.",
+   "do": [
+    {
+     "t": "Passenger hall",
+     "x": "Look up at the ceiling and the wooden ticket counter."
+    },
+    {
+     "t": "Group gate",
+     "x": "A separate entrance built for pilgrims arriving together."
+    },
+    {
+     "t": "Platforms and locomotive",
+     "x": "Walk out the back along the platform to the steam engine from 1942."
+    }
+   ],
+   "eat": [],
+   "story": "The railway reached the shrine town in 1912, and this second station building followed in 1924. For years people credited a famous Tokyo architect, until a wooden board in the attic revealed a young railway engineer, Niwa Mitsuo. The line closed in 1990.",
+   "best": "Afternoon, after the shrine, when the light is low on the wood.",
+   "tip": null,
+   "skip": "More than a look from the forecourt if trains and retro photography are not your thing.",
+   "getThere": "About ten minutes on foot from Izumo Taisha-mae station, or a quarter of an hour from the shrine.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "half an hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "大社駅 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%A4%BE%E9%A7%85",
+     "lang": "ja"
+    },
+    {
+     "title": "大社線 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%A4%BE%E7%B7%9A",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "sanin-yunotsu-onsen",
+   "en": "Yunotsu",
+   "local": "温泉津温泉",
+   "he": "יונוצו: נמל של כסף ומעיינות",
+   "ll": [
+    35.09653,
+    132.34997
+   ],
+   "cat": "village",
+   "art": "village",
+   "address": "島根県大田市温泉津町温泉津",
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 3,
+   "rank": 16,
+   "short": "Silent hot spring lane by the harbour",
+   "desc": "One narrow street of wooden inns and temples between harbour and hills, where the mine's silver was once loaded onto ships. The whole quarter is protected and very quiet. If you need activity you will be bored; if you need calm, stay the night.",
+   "do": [
+    {
+     "t": "Station to harbour",
+     "x": "About a quarter of an hour on foot along the water."
+    },
+    {
+     "t": "Main street",
+     "x": "Wooden houses, small shops and old fronts. Look up at the roofs."
+    },
+    {
+     "t": "The baths",
+     "x": "Motoyu or Yakushiyu. Motoyu water is about 50°C; women bathe separately, without swimsuits."
+    }
+   ],
+   "eat": [],
+   "story": "Legend says the spring is 1,300 years old. Once the Iwami mine opened, rulers fought over this port as much as the mountains, and in the Edo period the shogun ran it directly. An 1872 earthquake opened a second spring, so Yakushiyu is also called the quake bath.",
+   "best": "Late afternoon, when the inns light up. Autumn and winter steam does the rest.",
+   "tip": "Come by daylight and check the return train before you start walking. Trains on this coast are infrequent.",
+   "skip": null,
+   "getThere": "JR Sanin Line to Yunotsu (温泉津), then 15 minutes on foot or about 8 by town bus.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "温泉津温泉 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B8%A9%E6%B3%89%E6%B4%A5%E6%B8%A9%E6%B3%89",
+     "lang": "ja"
+    },
+    {
+     "title": "世界遺産・大森を歩く",
+     "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/004918.html",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "tottori-mingei",
+   "en": "Tottori Folk Crafts Museum",
+   "local": "鳥取民藝美術館",
+   "he": "מוזיאון המינגיי של טוטורי",
+   "ll": [
+    35.49614,
+    134.22714
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "鳥取県鳥取市栄町651",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 500,
+   "fame": 2,
+   "fit": 4,
+   "rank": 17,
+   "short": "Everyday crafts museum with shop and restaurant",
+   "desc": "Mingei is the idea that a bowl made for daily use by an unknown craftsperson is as beautiful as an artist's work. Here are thousands of old and new pieces, including Joseon Korean ceramics and Tottori furniture. Next door, Takumi is a craft shop and restaurant.",
+   "do": [
+    {
+     "t": "The collection",
+     "x": "Start with the Korean wares, then Yoshida's own designs."
+    },
+    {
+     "t": "Jizo hall",
+     "x": "A small annex with 154 figures once set on children's graves."
+    },
+    {
+     "t": "Takumi",
+     "x": "Lift pieces before buying, and eat local dishes served in the same kind of ware."
+    }
+   ],
+   "eat": [],
+   "story": "Yoshida Shoya was a Tottori doctor who caught the mingei bug. Beyond collecting, he designed new wares and persuaded local craftspeople to make them so they could earn a living. He opened the museum in 1949, then the shop and restaurant.",
+   "best": "Any day but Wednesday. A good hour before your train or after the dunes.",
+   "tip": "Susugi-nabe, a Tottori beef shabu-shabu, is the expensive pot, so check the price before sitting down.",
+   "skip": null,
+   "getThere": "5 minutes' walk from JR Tottori Station.",
+   "hours": "10:00-17:00",
+   "closed": "Wednesdays, or the next day if a holiday",
+   "closedDays": [
+    {
+     "d": 3
+    }
+   ],
+   "price": "¥500, students ¥300",
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "るるぶ: 鳥取民藝美術館",
+     "url": "https://rurubu.jp/andmore/spot/80032645",
+     "lang": "ja"
+    },
+    {
+     "title": "鳥取民藝美術館 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E6%B0%91%E8%97%9D%E7%BE%8E%E8%A1%93%E9%A4%A8",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "sanin-mihonoseki",
+   "en": "Mihonoseki",
+   "local": "美保関・美保神社",
+   "he": "מיהונוסקי: כפר דייגים ומקדש אביסו",
+   "ll": [
+    35.56231,
+    133.30605
+   ],
+   "cat": "village",
+   "art": "village",
+   "address": "島根県松江市美保関町美保関",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 18,
+   "short": "Fishing god's shrine at a peninsula's tip",
+   "desc": "A village with a small harbour, a lane of bluish paving stones and Miho Shrine, head of about 3,300 shrines to Ebisu, god of fishermen and business luck. In September 2026 the area became a national preservation district. It takes a whole day, so come if that appeals.",
+   "do": [
+    {
+     "t": "Miho Shrine",
+     "x": "Two joined halls under bark roofs. Ebisu also looks after musical instruments, hundreds donated."
+    },
+    {
+     "t": "Aoishi lane",
+     "x": "Walk the stones among old inns. They turn bluish when wet, so rain helps."
+    },
+    {
+     "t": "The harbour",
+     "x": "Finish on the pier facing the boats."
+    }
+   ],
+   "eat": [],
+   "story": "In the myth, Kotoshironushi, son of the Izumo god, was fishing here when heaven's messengers came to claim the land. He agreed and hid in a boat, a scene re-enacted in two boat rituals. Later this was an important port for iron and trading ships.",
+   "best": "A weekday when buses connect. Rituals on 3 December and 7 April draw crowds.",
+   "tip": "Check return times before setting out, as some runs skip weekends and holidays. Food is limited, so bring a snack.",
+   "skip": "Squeezing it after another sight. The buses will not cooperate.",
+   "getThere": "Matsue Station stop 2 to 美保関ターミナル (45 minutes, ¥850), then community bus (30 minutes, ¥200). Try the 9:40 or 10:40.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "3 hours in the village",
+   "warn": null,
+   "sources": [
+    {
+     "title": "美保神社 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E4%BF%9D%E7%A5%9E%E7%A4%BE",
+     "lang": "ja"
+    },
+    {
+     "title": "美保関町 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E4%BF%9D%E9%96%A2%E7%94%BA",
+     "lang": "ja"
+    },
+    {
+     "title": "美保関観光協会: バス時刻表 2026",
+     "url": "https://www.mihonoseki-kankou.jp/webtool/wp-content/uploads/0e30c94b25f5d753029266b4f866c678.pdf",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  }
+ ],
  "routes": [
   {
    "id": "sanin-izumo-day",
-   "title": "יום איזומו",
-   "summary": "המקדש הגדול, סובה, ותחנת רכבת ישנה. יום אחד בקצב רגוע.",
+   "title": "A day in Izumo",
+   "summary": "Great shrine, soba and an old station.",
    "months": [
     1,
     2,
@@ -157,19 +1616,19 @@
    ],
    "days": [
     {
-     "title": "מקדש, סובה, תחנה",
-     "main": "sanin-izumo-taisha",
-     "also": [
+     "title": "Shrine, soba, station",
+     "text": "Take the train from Matsue to Izumoshi, then the Ichibata line. Reach the shrine at 9:30, see the court and Kagura-den, have warigo soba, then walk to the old station.",
+     "stops": [
+      "sanin-izumo-taisha",
       "sanin-old-taisha-station"
-     ],
-     "text": "רכבת ממצואה לאיזומושי ואז איצ'יבאטה. מגיעים למקדש ב-9:30, מקיפים את החצר ואת קאגורה-דן, ובצהריים וריגו ברחוב הכניסה. אחר כך כרבע שעה ברגל לתחנה הישנה, וחוזרים עם אור."
+     ]
     }
    ]
   },
   {
    "id": "sanin-rainy",
-   "title": "מצואה ביום גשם",
-   "summary": "אגדות רוחות, ציור ושקיעה מאחורי זכוכית, כמעט בלי להירטב.",
+   "title": "Rainy day in Matsue",
+   "summary": "Ghost tales, art and a sunset behind glass.",
    "months": [
     1,
     2,
@@ -186,19 +1645,19 @@
    ],
    "days": [
     {
-     "title": "הרן והמוזיאון",
-     "main": "sanin-matsue-hearn",
-     "also": [
+     "title": "Hearn and the art museum",
+     "text": "Visit the Hearn museum in the morning, ride the Lake Line back for a long lunch with shijimi soup, then the Shimane Art Museum. If skies clear, go to the lakeshore. Avoid Tuesday.",
+     "stops": [
+      "sanin-matsue-hearn",
       "sanin-matsue-art-sunset"
-     ],
-     "text": "בבוקר מוזיאון הרן. ב-Lake Line חזרה למרכז, ארוחה ארוכה עם מרק שיג'ימי, ואחר הצהריים מוזיאון שימאנה. אם השמיים נפתחים, יוצאים לשפת האגם. לא ביום שלישי."
+     ]
     }
    ]
   },
   {
    "id": "sanin-two-days",
-   "title": "יומיים במצואה",
-   "summary": "טירה ושקיעה ביום אחד, בריכת הניחוש והגן של אדאצ'י ביום השני.",
+   "title": "Two days in Matsue",
+   "summary": "Castle and sunset, then pond and garden.",
    "months": [
     3,
     4,
@@ -210,28 +1669,28 @@
    ],
    "days": [
     {
-     "title": "טירה, תעלה ושקיעה",
-     "main": "sanin-matsue-castle",
-     "also": [
+     "title": "Castle, moat, sunset",
+     "text": "Be at the castle at 8:30, then take the boat. Get off near the Hearn museum, have lunch, and towards evening head about two kilometres south to the art museum. Not Tuesday.",
+     "stops": [
+      "sanin-matsue-castle",
       "sanin-matsue-hearn",
       "sanin-matsue-art-sunset"
-     ],
-     "text": "בטירה ב-8:30, אחר כך סירה. יורדים ליד הרן, צהריים, ולקראת ערב מוזיאון האמנות ושפת האגם, כשני קילומטרים דרומה. לא ביום שלישי."
+     ]
     },
     {
-     "title": "אדאצ'י ושקט",
-     "main": "sanin-yasugi-adachi",
-     "also": [
+     "title": "Adachi and quiet",
+     "text": "Train to Yasugi and shuttle to Adachi in the morning. Return to Matsue and take the stop 5 bus to Yaegaki. If tired, leave Kamosu for another time.",
+     "stops": [
+      "sanin-yasugi-adachi",
       "sanin-yaegaki-kamosu"
-     ],
-     "text": "רכבת ליאסוגי ושאטל לאדאצ'י בבוקר. חוזרים למצואה ולוקחים אוטובוס מרציף 5 ליאאגאקי. אם התעייפת, מוותרים על קאמוסו ומשאירים אותו לפעם אחרת."
+     ]
     }
    ]
   },
   {
    "id": "sanin-west",
-   "title": "שלושה ימים במערב",
-   "summary": "מכרה הכסף, צואנו והאגי. הרבה נסיעות, מעט אנשים.",
+   "title": "Three days in the west",
+   "summary": "Silver mine, Tsuwano and Hagi. Few people.",
    "months": [
     3,
     4,
@@ -241,26 +1700,27 @@
    ],
    "days": [
     {
-     "title": "אומורי ויונוצו",
-     "main": "sanin-iwami-omori",
-     "also": [
+     "title": "Omori and Yunotsu",
+     "text": "Start Thursday, Friday or Saturday. Train to Odashi and bus to Omori, walk up the valley, then return and ride to Yunotsu for the night. Check whether the mine tunnel has reopened.",
+     "stops": [
+      "sanin-iwami-omori",
       "sanin-yunotsu-onsen"
-     ],
-     "text": "מתחילים בחמישי, שישי או שבת. רכבת לאודאשי, אוטובוס לאומורי, צהריים והליכה במעלה העמק. מנהרת המכרה סגורה מדצמבר 2026, אז בודקים אם נפתחה. אחר הצהריים חוזרים לאודאשי ונוסעים ברכבת ליונוצו, ולנים שם או בסביבה."
+     ]
     },
     {
-     "title": "צואנו",
-     "main": "sanin-tsuwano",
-     "also": [],
-     "text": "יום של רכבות מערבה דרך מסודה. מגיעים, מוזיאון אנו ליד התחנה, תעלות וקרפיונים, ומנהרת השערים אם יש כוח. לא ביום חמישי, כשהמוזיאון סגור."
+     "title": "Tsuwano",
+     "text": "Travel west by train via Masuda. See the Anno museum by the station, the carp canals and, if you have energy, the shrine gates. Avoid Thursday, when the museum is closed.",
+     "stops": [
+      "sanin-tsuwano"
+     ]
     },
     {
-     "title": "האגי",
-     "main": "sanin-hagi-castle-town",
-     "also": [
+     "title": "Hagi",
+     "text": "Reach Hagi by bus or train and use the Maaru loop bus. Walk the samurai streets in the morning and visit Shoin's school in the afternoon. Leave for Shin-Yamaguchi before evening.",
+     "stops": [
+      "sanin-hagi-castle-town",
       "sanin-hagi-shokasonjuku"
-     ],
-     "text": "אוטובוס או רכבת להאגי, ובעיר אוטובוס Maaru. רחובות הסמוראים בבוקר, בית הספר של שואין אחר הצהריים. לצאת לשין-ימאגוצ'י עוד לפני ערב."
+     ]
     }
    ]
   }
@@ -290,1560 +1750,6 @@
    "title": "世界遺産・大森を歩く",
    "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/004918.html",
    "lang": "ja"
-  }
- ],
- "places": [
-  {
-   "id": "sanin-izumo-taisha",
-   "name": {
-    "he": "איזומו טאישה",
-    "local": "出雲大社",
-    "en": "Izumo Taisha"
-   },
-   "summary": "אחד המקדשים החשובים ביפן, של אל שאחראי על קשרים בין אנשים. חבל קש ענק, חצר בין הרים, ורחוב סובה בדרך.",
-   "body": [
-    "זה המקום שבשבילו אנשים מגיעים לסאנין. אומרים כאן אֶן (縁), קשר, והכוונה לא רק לזוגיות: גם חברים, עבודה, ומי שתפגשי בדרך.",
-    "הדבר שכולם מצלמים לא נמצא מול האולם הראשי. ==חבל הקש הענק תלוי באולם קאגורה-דן==, ממערב לחצר המרכזית, ומי שיוצאת ישר מהאולם הראשי לרחוב החנויות מפספסת אותו.",
-    "**השטח פתוח מ-6:00**, ובין 6:00 ל-8:00 הוא הכי ריק. חנויות האוכל ברחוב נפתחות רק לקראת 10:00, אז מי שלא ישנה בעיר תעדיף להגיע ב-9:30 ולסיים בצהריים מול קערת סובה.",
-    "בתקופת כינוס האלים יש טקסים והרבה יותר אנשים. לפי האמונה האלים מכל יפן מתכנסים כאן ומחליטים מי יפגוש את מי, ולכן בשאר הארץ זה 'חודש בלי אלים', ורק באיזומו 'חודש עם אלים'."
-   ],
-   "tip": "בסוף החצר, ממש מאחורי האולם הראשי, יש מקדש קטן לסוסאנו, אביו המיתולוגי של האל. החלק האחורי נסגר ב-16:30, אז אל תשאירי אותו לסוף היום.",
-   "category": "history",
-   "tags": [
-    "שינטו",
-    "קשרים",
-    "מיתולוגיה",
-    "אטריות"
-   ],
-   "coords": [
-    35.40194,
-    132.68544
-   ],
-   "address": "島根県出雲市大社町杵築東",
-   "story": "לפי המיתוס, האל אוקונינושי ויתר על השלטון בארץ לטובת צאצאי השמיים, ובתמורה ביקש בית עם עמודים עבים וגג שמגיע לרקיע. האולם שעומד היום נבנה ב-1744 וגובהו כ-24 מטר. מסורת אומרת שקודם היה גבוה פי שניים. בשנת 2000 חפרו בחצר ומצאו עמוד ענק עשוי שלושה גזעים קשורים יחד, כל אחד בעובי של יותר ממטר.",
-   "do": [
-    {
-     "t": "רחוב הכניסה",
-     "x": "נכנסים מהשער התחתון ויורדים בשדרה אל החצר. ההליכה הזאת היא חלק מהביקור, לא רק הדרך."
-    },
-    {
-     "t": "האולם הראשי מסביב",
-     "x": "מתפללים מול השער הפנימי, ואז מקיפים את הגדר. מאחור עומד המקדש הקטן של סוסאנו."
-    },
-    {
-     "t": "שורות החדרים הקטנים",
-     "x": "משני הצדדים מבנים ארוכים עם הרבה דלתות. אלה חדרי האירוח של האלים שמתכנסים כאן פעם בשנה."
-    },
-    {
-     "t": "קאגורה-דן",
-     "x": "מערבה מהחצר. חבל באורך כ-13 מטר ובמשקל כ-5 טון, שנקלע בעיירה השכנה אינאן."
-    }
-   ],
-   "best": "בבוקר של יום חול. בסופי שבוע ובתקופת כינוס האלים, לפי הלוח הירחי בסתיו, צפוף בהרבה.",
-   "crowd": "מתפללים יפנים מכל הארץ, הרבה נשים וזוגות, וקבוצות אוטובוסים בצהריים. זרים יש מעט.",
-   "fame": 5,
-   "touristy": 3,
-   "fit": 5,
-   "fitWhy": "היסטוריה, מיתולוגיה ואוכל במקום אחד, בהליכה קלה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת איזומושי ברכבת הפרטית איצ'יבאטה (一畑電車) לתחנת איזומו טאישה-מאה, בערך שעה עם החלפה בדרך, ומשם הליכה קצרה.",
-   "sources": [
-    {
-     "title": "出雲大社｜出雲観光ガイド【出雲観光協会公式ホームページ】",
-     "url": "https://izumo-kankou.gr.jp/676",
-     "lang": "ja"
-    },
-    {
-     "title": "出雲大社 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE",
-     "lang": "ja"
-    },
-    {
-     "title": "出雲大社の参拝時間",
-     "url": "https://tabi.torisetsu-shimane.com/izumotaisya-sanpaijikan/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-26",
-   "eat": [
-    {
-     "he": "סובה איזומו",
-     "local": "出雲そば",
-     "x": "ברחוב שמוביל למקדש (神門通り). מזמינים וריגו (割子): שלוש קערות עגולות זו על זו, שופכים רוטב ישר לתוך הקערה."
-    },
-    {
-     "he": "נודוגורו צלוי",
-     "local": "のどぐろ",
-     "x": "דג שמן ועדין שנחשב יקר באזור. יש דוכנים ברחוב הכניסה."
-    }
-   ],
-   "hours": "השטח 6:00-19:00. החלק שמאחורי האולם הראשי נסגר ב-16:30",
-   "price": "חינם. בית האוצרות ¥300",
-   "priceAmount": 0,
-   "duration": "שעה וחצי עד שלוש שעות"
-  },
-  {
-   "id": "sanin-old-taisha-station",
-   "name": {
-    "he": "תחנת טאישה הישנה",
-    "local": "旧大社駅",
-    "en": "Former Taisha Station"
-   },
-   "summary": "תחנת רכבת מעץ מ-1924 שנראית כמו מקדש, בלי רכבות. אחרי חמש שנות שיפוץ היא פתוחה שוב מאפריל 2026.",
-   "body": [
-    "פעם זו הייתה הדלת למקדש. רכבות מלאות בעולי רגל נעצרו כאן, ומי שנסעו בקבוצה גדולה קיבלו שער כניסה נפרד. הקו נסגר ב-1990, והמבנה נשאר עם השלטים והרציפים כמו שהיו.",
-    "מה שמעניין הוא העירוב: אולם גבוה מעץ, קופות ישנות וגג בסגנון של מקדש. **בין פברואר 2021 לדצמבר 2025 המבנה פורק ושופץ**, ולכן במדריכים ישנים כתוב שהוא סגור. הוא נפתח מחדש ב-15 באפריל 2026.",
-    "זו עצירה של חצי שעה. הכי נכון לשים אותה אחרי המקדש, כשהרגליים כבר רוצות משהו שקט. הרציפים ארוכים כי רכבות מיוחדות גדולות הגיעו לכאן עוד בשנות השמונים. אם את לא בקטע של רכבות או צילום רטרו, גם מבט מהרחבה שלפני הכניסה נותן את העיקר. אני הייתי עוצרת כאן רק בשביל דלפק הכרטיסים מעץ."
-   ],
-   "tip": "בחצר עומד קטר קיטור משנת 1942, שהוצג קודם בשטח המקדש והועבר לכאן. הוא עושה פריים טוב עם גג התחנה.",
-   "category": "photo",
-   "tags": [
-    "רכבת",
-    "אדריכלות",
-    "צילום",
-    "שקט"
-   ],
-   "coords": [
-    35.38671,
-    132.69025
-   ],
-   "address": "島根県出雲市大社町北荒木",
-   "story": "ב-1912 הגיעה הרכבת לעיירת המקדש, וב-1924 נבנה הבניין הזה, שני במספר, בצורה שמזכירה את איזומו טאישה. ב-1935 נסעה מכאן רכבת אקספרס לאוסקה בשמונה שעות ועשרים דקות, וזה נחשב אז מהיר מאוד. שנים חשבו שאדריכל מפורסם מטוקיו תכנן אותו, עד שמצאו בעליית הגג לוח עץ עם שם של טכנאי רכבות צעיר, ניווה מיצואו.",
-   "do": [
-    {
-     "t": "אולם הנוסעים",
-     "x": "מסתכלים למעלה על התקרה ועל דוכן הכרטיסים."
-    },
-    {
-     "t": "שער הקבוצות",
-     "x": "כניסה נפרדת שנבנתה לעולי רגל שהגיעו יחד."
-    },
-    {
-     "t": "הרציפים והקטר",
-     "x": "יוצאים מאחור, הולכים לאורך הרציף ומגיעים לקטר הקיטור."
-    }
-   ],
-   "best": "אחר הצהריים, אחרי המקדש, כשהאור נמוך על העץ.",
-   "crowd": "מטיילים יפנים וחובבי רכבות. רוב מי שבא למקדש לא מגיע עד כאן.",
-   "fame": 2,
-   "touristy": 2,
-   "fit": 3,
-   "fitWhy": "עצירה קצרה ויפה אם את אוהבת מבנים ישנים וצילום.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12,
-    1,
-    2
-   ],
-   "access": "כעשר דקות הליכה מתחנת איזומו טאישה-מאה. מאיזומו טאישה עצמו בערך רבע שעה ברגל.",
-   "sources": [
-    {
-     "title": "大社駅 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%A4%BE%E9%A7%85",
-     "lang": "ja"
-    },
-    {
-     "title": "大社線 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%A4%BE%E7%B7%9A",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "shot": "מהרחבה שלפני הכניסה, מעט מהצד, כך שרואים את שני אגפי הגג.",
-   "hidden": true,
-   "duration": "חצי שעה"
-  },
-  {
-   "id": "sanin-matsue-castle",
-   "name": {
-    "he": "טירת מצואה ושייט בתעלות",
-    "local": "松江城・堀川めぐり",
-    "en": "Matsue Castle and moat cruise"
-   },
-   "summary": "טירה שחורה מעץ, אחת המעטות שנשארו מקוריות, וסירה נמוכה שמקיפה אותה בתעלה. יום שלם של עיר טירה.",
-   "body": [
-    "ביפן הרבה טירות הן שחזור מבטון. זו לא: **המגדל מקורי, משנת 1611**, ומוגדר אוצר לאומי. בפנים מדרגות תלולות, קורות עץ, ובמרתף באר, שלפי ההיסטוריונים נשארה רק כאן. מלמעלה רואים את אגם שינג'י.",
-    "את התעלה עושים בסירה קטנה, כ-3.7 קילומטרים בערך ב-50 דקות. זה החלק שמתאים לרגליים עייפות, ורואים ממנו את חומות האבן ואת רחוב בתי הסמוראים מגובה המים. הסדר שעובד: קודם לטפס, כשיש כוח למדרגות, ואחר כך סירה.",
-    "העירייה מתכננת שיפוץ של כמה שנים לגג ולקירות, בלי לפרק את המגדל, וגם מחיר הכניסה צפוי לעלות. לפני שקובעים יום ב-2027, בודקים באתר הטירה מה פתוח.",
-    "אם רוצים רק אחד מהשניים: המגדל למי שאוהבת היסטוריה וביום גשום, הסירה למי שרוצה נוף בלי מדרגות."
-   ],
-   "tip": "כרטיס הסירה הוא יומי (¥2,000), אז אפשר לרדת בנקודה אחת, לבקר במוזיאון של לפקדיו הרן, ולעלות שוב.",
-   "category": "history",
-   "tags": [
-    "טירה",
-    "אוצר לאומי",
-    "שייט",
-    "עיר עתיקה"
-   ],
-   "coords": [
-    35.47514,
-    133.05076
-   ],
-   "address": "島根県松江市殿町",
-   "story": "הטירה נבנתה בידי משפחת הוריאו, שקיבלה את האזור אחרי קרב סקיגהארה. כשבוטלו הטירות במאה ה-19, כל המבנים כאן נמכרו בגרושים ופורקו, והמגדל עצמו הוצע ב-¥180. חקלאי עשיר וסמוראי לשעבר אספו את אותו סכום ושילמו לממשלה כדי שיישאר. ב-2012 נמצאו במקדש סמוך לוחות עץ עם תאריך הבנייה, והם שהביאו להכרה כאוצר לאומי ב-2015.",
-   "do": [
-    {
-     "t": "חומות ושער",
-     "x": "עולים בנחת מהכניסה הראשית אל החצר העליונה."
-    },
-    {
-     "t": "המרתף",
-     "x": "בכניסה למגדל, מחפשים את הבאר."
-    },
-    {
-     "t": "הקומה העליונה",
-     "x": "מרפסת פנימית פתוחה לרוחות, עם מבט לאגם."
-    },
-    {
-     "t": "סירת התעלה",
-     "x": "יורדים לאחת משלוש תחנות העלייה ועושים סיבוב."
-    }
-   ],
-   "best": "בבוקר, בפתיחה ב-8:30. בסתיו ובאביב האור יפה גם אחר הצהריים, אבל הסירות מסיימות ב-16:00 בחורף.",
-   "crowd": "משפחות ומטיילים יפנים, עם מעט זרים. לא צפוף כמו הטירות הגדולות.",
-   "fame": 4,
-   "touristy": 3,
-   "fit": 4,
-   "fitWhy": "טירה אמיתית ושייט רגוע. המדרגות בפנים תלולות.",
-   "effort": "medium",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12,
-    1,
-    2
-   ],
-   "access": "מתחנת מצואה אוטובוס עירוני או אוטובוס הטיולים Lake Line, כעשר דקות. כרטיס יומי ל-Lake Line עולה ¥700.",
-   "sources": [
-    {
-     "title": "松江城 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%B1%9F%E5%9F%8E",
-     "lang": "ja"
-    },
-    {
-     "title": "松江を車なしで観光",
-     "url": "https://travel.ava-intel.com/feature/domestic/shimane/matsue-nocar/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "shot": "מהסירה, כשהתעלה מתעקלת ליד חומות האבן.",
-   "price": "מגדל ¥1,200, כרטיס סירה יומי ¥2,000",
-   "priceAmount": 3200,
-   "hours": "טירה 8:30-18:00 (אוקטובר-מרץ עד 17:00). סירות 9:00-17:00 (אוקטובר-פברואר עד 16:00)",
-   "duration": "שלוש שעות"
-  },
-  {
-   "id": "sanin-matsue-hearn",
-   "name": {
-    "he": "מוזיאון לפקדיו הרן",
-    "local": "小泉八雲記念館",
-    "en": "Lafcadio Hearn Memorial Museum"
-   },
-   "summary": "הסופר היווני-אירי שאסף סיפורי רוחות יפניים, ואשתו שסיפרה לו אותם. מוזיאון קטן ליד ביתם.",
-   "body": [
-    "לפקדיו הרן הגיע ליפן ב-1890, בן 40, ולימד אנגלית במצואה. הוא נשא את סץ, בת העיר, שאהבה סיפורי אימה וסיפרה לו אותם, והוא כתב אותם באנגלית. ב-2025 ו-2026 שודרה ב-NHK סדרת בוקר בשם Bakebake בהשראת הזוג.",
-    "המוזיאון קטן: כתבי יד, חפצים שלו ושל סץ, ופינה שבה שומעים סיפורים מהקובץ Kwaidan בקולו של שחקן יליד העיר. הקריאה ביפנית, אז כדאי להביא את הסיפורים באנגלית בטלפון. ממש ליד נמצא הבית שבו גר.",
-    "אם את לא מכירה אותו בכלל, תקראי לפני כן סיפור קצר אחד, למשל על מוג'ינה, האיש בלי הפנים. זה משנה את כל הביקור."
-   ],
-   "tip": "המוזיאון נמצא ברחוב שיומי נאוואטה (塩見縄手). תשאירי עשרים דקות ללכת לאורכו, בין חומות, עצי אורן והתעלה.",
-   "category": "art",
-   "tags": [
-    "ספרות",
-    "אגדה",
-    "סדרות",
-    "גשם"
-   ],
-   "coords": [
-    35.47925,
-    133.04914
-   ],
-   "address": "島根県松江市奥谷町322",
-   "story": "הרן נולד ביוון, גדל באירלנד, עבד כעיתונאי באמריקה, ובא ליפן לכתוב כתבות. במקום זה ביטל את החוזה עם העיתון ונהיה מורה. ב-1896 קיבל אזרחות ושינה את שמו לקואיזומי יאקומו. הוא חי כאן זמן קצר, עבר לקומאמוטו, לקובה ולטוקיו, ובמשך 14 שנים בלבד הפך ליפנים ולמערב את מי שמסביר אחד את השני.",
-   "do": [
-    {
-     "t": "כתבי היד והחפצים",
-     "x": "מתחילים בתצוגה על חייו, כולל החפצים של סץ."
-    },
-    {
-     "t": "פינת הסיפורים",
-     "x": "מתיישבים ומקשיבים לקריאה מתוך Kwaidan."
-    },
-    {
-     "t": "הבית הסמוך",
-     "x": "ממשיכים אל הבית הישן ומסתכלים על הגינה שעליה כתב."
-    }
-   ],
-   "best": "צהריים של יום חם או גשום. המוזיאון פתוח כל השנה, חוץ מכמה ימי תחזוקה.",
-   "crowd": "קוראים יפנים, ומאז הסדרה גם צופים שלה. שקט יחסית.",
-   "fame": 3,
-   "touristy": 2,
-   "fit": 4,
-   "fitWhy": "ספרות, אגדות וסדרה, במקום קטן תחת גג.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "ב-Lake Line מתחנת מצואה לתחנת 小泉八雲記念館前, כעשר דקות. מהטירה כמה דקות הליכה.",
-   "sources": [
-    {
-     "title": "小泉八雲記念館 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B3%89%E5%85%AB%E9%9B%B2%E8%A8%98%E5%BF%B5%E9%A4%A8",
-     "lang": "ja"
-    },
-    {
-     "title": "小泉八雲 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B3%89%E5%85%AB%E9%9B%B2",
-     "lang": "ja"
-    },
-    {
-     "title": "松江を車なしで観光",
-     "url": "https://travel.ava-intel.com/feature/domestic/shimane/matsue-nocar/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "price": "¥600",
-   "priceAmount": 600,
-   "hours": "9:00-18:00, אוקטובר-מרץ עד 17:00",
-   "rain": true,
-   "duration": "שעה"
-  },
-  {
-   "id": "sanin-matsue-art-sunset",
-   "name": {
-    "he": "שקיעה על אגם שינג'י ומוזיאון שימאנה",
-    "local": "宍道湖・島根県立美術館",
-    "en": "Lake Shinji and Shimane Art Museum"
-   },
-   "summary": "מוזיאון עם קיר זכוכית מערבי מול האגם, שמזיז את שעת הסגירה לפי השקיעה. הסוף הטבעי של יום במצואה.",
-   "body": [
-    "שקיעה באגם שינג'י היא הסמל של מצואה, והמוזיאון נבנה בדיוק בשביל זה: החזית המערבית כולה זכוכית, ויש מרפסת תצפית על הגג. **ממרץ עד ספטמבר הוא נסגר 30 דקות אחרי השקיעה**.",
-    "האוסף מתמקד בציורים ובהדפסים שקשורים למים. אפשר לעבור בתצוגה הקבועה בשעה, ואז לצאת לדשא שעל שפת האגם ולחכות. מהחוף רואים את האי הקטן יומגאשימה (嫁ヶ島), נקודה כהה עם עצים מול השמש.",
-    "כשמעונן אין שקיעה, וביום כזה באים מוקדם ומתייחסים לזה כמוזיאון. אפשר גם לוותר על הכרטיס ולשבת בחוץ: השקיעה על שפת האגם לא עולה כסף. הכרטיס שווה בעיקר כשחם, קר או מטפטף, ואז רואים את האגם דרך הזכוכית מספסל נוח. זה מהמקומות שבהם לא לעשות כלום היא התוכנית, ואני בעד."
-   ],
-   "tip": "תבדקי בבוקר את שעת השקיעה ותגיעי שעה לפני. ככה יש זמן לתערוכה ועדיין תופסים מקום על שפת האגם.",
-   "category": "photo",
-   "tags": [
-    "שקיעה",
-    "אגם",
-    "מוזיאון",
-    "צילום"
-   ],
-   "coords": [
-    35.4592,
-    133.0506
-   ],
-   "address": "島根県松江市袖師町1-5",
-   "story": "אגם שינג'י הוא אגם של מים מליחים, כעשירית ממליחות הים, ולכן הוא מלא בצדפות קטנות מסוג שיג'ימי, שנכנסות כאן למרק. המוזיאון נפתח ב-1999 בתכנון האדריכל קיונורי קיקוטאקה, עם גג מתכת גלי שעוקב אחרי קו החוף. ב-2021 נסגר לחיזוק נגד רעידות אדמה ונפתח שוב ב-2022.",
-   "do": [
-    {
-     "t": "התערוכה הקבועה",
-     "x": "מתחילים בפנים, כשעוד אור."
-    },
-    {
-     "t": "קיר הזכוכית",
-     "x": "בלובי המערבי, עם ספסלים מול האגם."
-    },
-    {
-     "t": "שפת האגם",
-     "x": "יוצאים לדשא והולכים לכיוון נקודת התצפית על יומגאשימה."
-    }
-   ],
-   "best": "שעה לפני השקיעה, בכל יום חוץ משלישי. בקיץ זו גם השעה הנסבלת היחידה בחוץ.",
-   "crowd": "תושבים שבאים לשבת על שפת האגם, זוגות ומטיילים עם מצלמות.",
-   "fame": 3,
-   "touristy": 2,
-   "fit": 4,
-   "fitWhy": "אמנות, שקיעה ומעט מאוד הליכה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "כרבע שעה הליכה מתחנת מצואה מערבה, או באוטובוס הטיולים Lake Line.",
-   "sources": [
-    {
-     "title": "島根県立美術館 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E6%A0%B9%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
-     "lang": "ja"
-    },
-    {
-     "title": "宍道湖 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%AE%8D%E9%81%93%E6%B9%96",
-     "lang": "ja"
-    },
-    {
-     "title": "松江を車なしで観光",
-     "url": "https://travel.ava-intel.com/feature/domestic/shimane/matsue-nocar/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "shot": "מהשביל שמדרום למוזיאון, כשהאי יומגאשימה בין המצלמה לשמש.",
-   "price": "תצוגה קבועה ¥400",
-   "priceAmount": 400,
-   "hours": "10:00 עד 30 דקות אחרי השקיעה (מרץ-ספטמבר), 10:00-18:30 (אוקטובר-פברואר)",
-   "closed": "ימי שלישי, 28 בדצמבר עד 1 בינואר",
-   "rain": true,
-   "duration": "שעתיים"
-  },
-  {
-   "id": "sanin-yasugi-adachi",
-   "name": {
-    "he": "מוזיאון אדאצ'י והגן שלו",
-    "local": "足立美術館",
-    "en": "Adachi Museum of Art"
-   },
-   "summary": "גן יפני ענק שמסתכלים עליו דרך חלונות, כאילו הוא ציור, ולצדו אוסף גדול של ציור יפני מודרני.",
-   "body": [
-    "כאן לא מטיילים בגן. מסתכלים עליו מבפנים, ומסגרות החלונות הופכות כל זווית לתמונה. ההרים שמאחור משתלבים בנוף, וצוות גננים מטפל בו כל יום.",
-    "**הכניסה ¥2,500**. זה יקר, ועדיין זה המקום באזור ששווה את זה אם אמנות וגנים מדברים אלייך. בלי עניין בציור, אפשר לדלג.",
-    "בפנים יש כ-120 עבודות של יוקויאמה טאיקאן, מהציירים החשובים של יפן במאה העשרים, ואולם שלם של קרמיקה וקליגרפיה של רוסנג'ין, שהיה גם שף מפורסם.",
-    "מגיעים בשאטל חינם מתחנת יאסוגי, בלי הזמנה, ויש בו 25 מקומות. לדרך חזרה לוקחים מספר בדלפק שבכניסה למוזיאון, ועושים את זה מיד כשנכנסים. אין יום סגירה שבועי, אז אפשר לשבץ אותו בשלישי, כשמוזיאון שימאנה סגור."
-   ],
-   "tip": "האגף החדש נסגר להחלפת תצוגה כמה ימים בשנה. ב-2027: 10-11 במרץ, 7-10 ו-21-22 ביוני, 26-29 באוקטובר, 18-19 בנובמבר.",
-   "category": "art",
-   "tags": [
-    "גן יפני",
-    "אמנות",
-    "קרמיקה",
-    "גשם"
-   ],
-   "coords": [
-    35.38003,
-    133.19414
-   ],
-   "address": "島根県安来市古川町320",
-   "story": "אדאצ'י זנקו נולד כאן, התחיל בלי כלום, עשה הון בעסקים ופתח את המוזיאון ב-1970 כשהיה בן 71. את האבנים ואת עצי האורן הוא בחר בעצמו ברחבי יפן, ואמר שהגן הוא ציור בפני עצמו. ב-1979 הצליח להשיג אוסף פרטי שלם עם שתיים מהעבודות הגדולות של טאיקאן, אחרי מאבק שהפך לסיפור מפורסם.",
-   "do": [
-    {
-     "t": "הגנים",
-     "x": "עוברים לאט בין החלונות. כל פתח נבנה לזווית אחרת."
-    },
-    {
-     "t": "האולם המרכזי",
-     "x": "ציורי טאיקאן וציירי התקופה. העבודות מתחלפות לפי עונה."
-    },
-    {
-     "t": "רוסנג'ין",
-     "x": "אולם נפרד של כלים וכתיבה. מי שאוהבת אוכל תבין למה."
-    },
-    {
-     "t": "האגף החדש",
-     "x": "ציור יפני של אמנים בני זמננו."
-    }
-   ],
-   "best": "בפתיחה ב-9:00 ביום חול. באמצע היום מגיעים אוטובוסים של קבוצות.",
-   "crowd": "קבוצות מאורגנות, מבוגרים יפנים וגם זרים. הגן מפורסם בחו\"ל, אז זה פחות מקומי משאר האזור.",
-   "fame": 4,
-   "touristy": 4,
-   "fit": 4,
-   "fitWhy": "אמנות וגן ברמה גבוהה, אבל יקר.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת לתחנת יאסוגי (安来) ומשם שאטל חינם, כ-20 דקות. יוצא מהתחנה בין 8:50 ל-16:25, חזרה עד 17:10.",
-   "sources": [
-    {
-     "title": "足立美術館 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
-     "lang": "ja"
-    },
-    {
-     "title": "足立美術館の入館料と行き方",
-     "url": "https://trip-jp.com/ja/articles/adachi-museum-of-art/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "price": "¥2,500, סטודנטים ¥2,000",
-   "priceAmount": 2500,
-   "hours": "9:00-17:30, אוקטובר-מרץ עד 17:00, כל ימות השנה",
-   "rain": true,
-   "duration": "שעתיים עד שלוש"
-  },
-  {
-   "id": "sanin-sakaiminato-mizuki",
-   "name": {
-    "he": "רחוב היוקאי בסאקאימינאטו",
-    "local": "水木しげるロード",
-    "en": "Mizuki Shigeru Road"
-   },
-   "summary": "רחוב שלם של פסלי רוחות ושדים יפניים, מוזיאון ליוצר שלהם, ועיר נמל קטנה מסביב.",
-   "body": [
-    "מהתחנה ועד המוזיאון נמתחים כ-800 מטרים של מדרכה עם יותר ממאה פסלים קטנים של יוקאי, היצורים מהמנגה GeGeGe no Kitaro. יש חנויות, מקדש קטן ליוקאי, תיבת דואר ליוקאי ואפילו רכבת מצוירת. זה מסחרי בלי להתבייש, וזה חלק מהכיף.",
-    "גם אם לא קראת מנגה בחייך, זה טיול קל ושטוח עם משחק חיפוש: כל פסל הוא יצור אחר עם שלט. בסוף הרחוב ==המוזיאון של מיזוקי שיגרו==, שמספר על האיש ולא רק על הדמויות.",
-    "שדה התעופה יונאגו קרוב, אז זה מתאים ליום הראשון או האחרון. העיר היא נמל דייגים, ואוכלים דגים אחרי המוזיאון, כשהרחוב כבר מאחורייך."
-   ],
-   "tip": "מתחילים מהתחנה והולכים בצד אחד, וחוזרים בצד השני. ככה לא מפספסים פסלים ולא צריך לזגזג בכביש.",
-   "category": "games",
-   "tags": [
-    "מנגה",
-    "יוקאי",
-    "נמל",
-    "כיף"
-   ],
-   "coords": [
-    35.54638,
-    133.23124
-   ],
-   "address": "鳥取県境港市本町5番地",
-   "story": "מיזוקי שיגרו גדל בעיר הזאת. זקנה שעזרה בבית, שקראו לה נונונבה, סיפרה לו על רוחות ומפלצות, והוא אמר שהיא קבעה את חייו. במלחמת העולם השנייה נשלח לגינאה החדשה, איבד את זרועו השמאלית, ולמד לצייר ביד אחת. הרחוב נפתח ב-1993 עם 23 פסלים בלבד, כדי להציל רחוב מסחרי שהתרוקן. כמה נגנבו ונשברו, והפרסום הביא את הקהל.",
-   "do": [
-    {
-     "t": "מהתחנה",
-     "x": "יוצאים מתחנת סאקאימינאטו ישר לרחוב ומתחילים לספור יוקאי."
-    },
-    {
-     "t": "המקדש ותיבת הדואר",
-     "x": "עוצרים במקדש היוקאי ומחפשים את תיבת הדואר."
-    },
-    {
-     "t": "המוזיאון",
-     "x": "בקצה הרחוב, על חייו, המלחמה והיצורים."
-    }
-   ],
-   "best": "בבוקר באמצע השבוע. בחופשות בית ספר הרחוב מלא משפחות.",
-   "crowd": "משפחות וחובבי אנימה יפנים, וגם מטיילים שנחתו ביונאגו מסיאול.",
-   "fame": 4,
-   "touristy": 4,
-   "fit": 4,
-   "fitWhy": "משחק חיפוש קל ושטוח, ויש מוזיאון לגשם.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת קו סאקאי (境線) מתחנת יונאגו לתחנת סאקאימינאטו. בקו יש גם תחנה בשדה התעופה יונאגו.",
-   "sources": [
-    {
-     "title": "水木しげるロード - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%9C%A8%E3%81%97%E3%81%92%E3%82%8B%E3%83%AD%E3%83%BC%E3%83%89",
-     "lang": "ja"
-    },
-    {
-     "title": "水木しげる - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%9C%A8%E3%81%97%E3%81%92%E3%82%8B",
-     "lang": "ja"
-    },
-    {
-     "title": "水木しげる記念館 公式",
-     "url": "https://mizuki.sakaiminato.net/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "hours": "המוזיאון 9:30-17:00, כניסה אחרונה 16:30, כל יום",
-   "rain": true,
-   "duration": "שלוש שעות"
-  },
-  {
-   "id": "sanin-tottori-dunes",
-   "name": {
-    "he": "דיונות טוטורי ומוזיאון החול",
-    "local": "鳥取砂丘・砂の美術館",
-    "en": "Tottori Sand Dunes and Sand Museum"
-   },
-   "summary": "רכס חול גבוה מעל הים, ולידו מוזיאון של פסלי חול ענקיים שמוחקים ובונים מחדש בכל שנה.",
-   "body": [
-    "הדיונות הן הדבר שכל יפני מקשר לטוטורי. זה לא מדבר, אבל רכס החול המרכזי, 'גב הסוס', מתנשא עשרות מטרים מעל הים. **הלוך ושוב מהכניסה אליו לוקח כשעה**, בחול רך, בעלייה ובלי צל.",
-    "המוזיאון שליד הוא מה שהופך את הנסיעה למשתלמת: פסלים בגובה של כמה מטרים מחול ומים בלבד, בתוך אולם. התערוכה 'ספרד' רצה עד 3 בינואר 2027, והבאה, ==דרך המשי, מ-23 באפריל 2027 עד 3 בינואר 2028==. בין התערוכות המוזיאון סגור בדרך כלל, אז מינואר עד אפריל אל תבני עליו.",
-    "טוטורי נמצאת בקצה השני של האזור, וזה יום שלם ממצואה או לילה בעיר. עם שלושה ימים בלבד בסאנין, עדיף להישאר בצד של איזומו ולוותר."
-   ],
-   "tip": "בחול רך נעליים פתוחות מתמלאות ומכבידות. נעליים סגורות, או יחפה כשהחול לא לוהט ולא קפוא.",
-   "category": "art",
-   "tags": [
-    "דיונות",
-    "פסלי חול",
-    "ים",
-    "צילום"
-   ],
-   "coords": [
-    35.5425,
-    134.23028
-   ],
-   "address": "鳥取県鳥取市福部町湯山",
-   "story": "החול הגיע מההרים, נסחף בנהר והוחזר לחוף על ידי הים והרוח. במשך שנים זה נחשב מטרד: בתקופה שאחרי המלחמה ראש עיר קרא לדיונות 'הבושה של טוטורי' כי לא גדל שם עץ, ושתלו יערות כדי לעצור את החול. היום קורה ההפך, ומתנדבים עוקרים עשבים כדי שהדיונות לא יהפכו לכר דשא.",
-   "do": [
-    {
-     "t": "המוזיאון קודם",
-     "x": "בחום או ברוח מתחילים בפנים."
-    },
-    {
-     "t": "גב הסוס",
-     "x": "יורדים מהכניסה, חוצים את השקע ועולים לרכס. למעלה הים."
-    },
-    {
-     "t": "אדוות בחול",
-     "x": "מתרחקים מעט מהשביל ומחפשים את קווי הרוח."
-    }
-   ],
-   "best": "בבוקר או לפני השקיעה. בקיץ בצהריים החול חם מאוד ואין איפה להסתתר.",
-   "crowd": "משפחות ותלמידים יפנים, וגם מטיילים מחו\"ל. בכניסה חנויות, גמלים וסוסים לצילום.",
-   "fame": 5,
-   "touristy": 4,
-   "fit": 3,
-   "fitWhy": "מרשים, אבל רחוק ויש הליכה בחול.",
-   "effort": "medium",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת טוטורי אוטובוס קו, כ-21 דקות, לתחנת 砂の美術館. בסופי שבוע וחגים יש גם אוטובוס טיולים Loop Kirin Shishi.",
-   "sources": [
-    {
-     "title": "鳥取砂丘 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E7%A0%82%E4%B8%98",
-     "lang": "ja"
-    },
-    {
-     "title": "鳥取砂丘の砂の美術館",
-     "url": "https://tabi.torisetsu-shimane.com/tottori-sand-museum/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "skip": "צילום עם גמל בכניסה: זו אטרקציה לתיירים, והדיונות יפות יותר בלעדיו.",
-   "shot": "מלמטה, כשאנשים קטנים הולכים על קו הרכס מול השמים.",
-   "price": "המוזיאון ¥800. הדיונות חינם",
-   "priceAmount": 800,
-   "hours": "המוזיאון 9:00-18:00, כניסה אחרונה 17:30, פתוח בתקופת התערוכה",
-   "rain": true,
-   "duration": "שלוש שעות"
-  },
-  {
-   "id": "sanin-iwami-omori",
-   "name": {
-    "he": "אומורי ומכרה הכסף איוואמי",
-    "local": "石見銀山 大森町",
-    "en": "Omori and Iwami Ginzan"
-   },
-   "summary": "עיירה ארוכה ושקטה בעמק ירוק, שפעם סיפקה כסף לחצי עולם. אנשים עדיין גרים בבתים.",
-   "body": [
-    "אומורי היא רחוב של כקילומטר עם בתי סוחרים וסמוראים, גגות חרס אדמדמים ויער סגור מכל צד. זו לא תפאורה: אנשים גרים כאן, ויש בית ספר ודואר. בגלל זה היא עדיפה על עיירות משוחזרות.",
-    "**מנהרת המכרה ריוגנג'י (龍源寺間歩) סגורה מ-6 בדצמבר 2026**, אחרי מפולת בדרך אליה. לפני שנוסעים בשבילה, תבדקי שנפתחה. כשהיא פתוחה, עגלה חשמלית קטנה חוסכת חלק מההליכה במעלה העמק, לא בימי רביעי ולא במזג אוויר רע.",
-    "תכנני את היום לפי מה שסגור: בית קומגאי בשלישי, מסעדת אומורי ברביעי, והמאפייה הגרמנית משני עד רביעי. **מחמישי עד ראשון הם פתוחים**. את לוח האוטובוס חזרה מצלמים כשיורדים.",
-    "אל תצפי למכרה דרמטי. העניין הוא העמק עצמו, ואיך עיירה, יער ומכרה השתלבו זה בזה."
-   ],
-   "tip": "במקדש קיגאמי (城上神社), שתי דקות מהתחנה, מוחאים כף מתחת לדרקון שבתקרה ושומעים אותו 'בוכה'. הכניסה חינם.",
-   "category": "village",
-   "tags": [
-    "אונסק\"ו",
-    "עיירה",
-    "מכרה",
-    "מאפייה"
-   ],
-   "coords": [
-    35.1149,
-    132.45004
-   ],
-   "address": "島根県大田市大森町",
-   "story": "במאה ה-16 הביאו לכאן שיטה חדשה להפרדת כסף בעזרת עופרת, והתפוקה זינקה. לפי הערכות, יפן הפיקה אז כשליש מהכסף בעולם, וחלק גדול ממנו יצא מההרים האלה. מלחמות שלמות נערכו על העמק. ב-2007 הוכרז אתר מורשת עולמית, בין השאר כי הכורים שמרו על היער, אף שההיתוך דרש המון פחם.",
-   "do": [
-    {
-     "t": "מתחנת האוטובוס",
-     "x": "יורדים ב-大森代官所跡 ומתחילים ליד בניין המושל הישן."
-    },
-    {
-     "t": "בית קומגאי",
-     "x": "בית של משפחת סוחרים עשירה, ¥600."
-    },
-    {
-     "t": "הדרקון",
-     "x": "מקדש קיגאמי, מחיאת כף מתחת לתקרה."
-    },
-    {
-     "t": "במעלה העמק",
-     "x": "ממשיכים לאורך הנחל לכיוון מנהרת ריוגנג'י. נכנסים אליה רק אם היא כבר נפתחה מחדש."
-    }
-   ],
-   "best": "מחמישי עד ראשון, מהבוקר. אחרי 16:00 המאפייה, ואחריה הבתים, נסגרים ונשארים בעיקר התושבים.",
-   "crowd": "מטיילים יפנים בקצב איטי. מעט זרים, בלי דוכני מזכרות צפופים.",
-   "fame": 4,
-   "touristy": 2,
-   "fit": 5,
-   "fitWhy": "כפר, היסטוריה ואוכל, רחוק מהעומס.",
-   "effort": "medium",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "רכבת לתחנת אודאשי (大田市), כ-40 דקות מאיזומושי, ומשם אוטובוס כ-26 דקות לאומורי.",
-   "sources": [
-    {
-     "title": "石見銀山 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E8%A6%8B%E9%8A%80%E5%B1%B1",
-     "lang": "ja"
-    },
-    {
-     "title": "世界遺産・大森を歩く",
-     "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/004918.html",
-     "lang": "ja"
-    },
-    {
-     "title": "NHK: 龍源寺間歩の公開中止",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261207de87839",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "eat": [
-    {
-     "he": "סובה של המושל",
-     "local": "代官そば",
-     "x": "במסעדת お食事処おおもり, במבשלת סאקה ישנה. ¥1,680 עם טמפורה וירקות הרים. 11:00-15:00, לא ברביעי."
-    },
-    {
-     "he": "מאפים גרמניים",
-     "local": "ベッカライ・コンディトライ・ヒダカ",
-     "x": "מאפייה ובית קפה עם ריבות משלהם. 10:00-16:00, סגור שני עד רביעי."
-    }
-   ],
-   "hours": "בית קומגאי 9:30-17:00",
-   "price": "בית קומגאי ¥600",
-   "priceAmount": 600,
-   "duration": "חצי יום עד יום"
-  },
-  {
-   "id": "sanin-yunotsu-onsen",
-   "name": {
-    "he": "יונוצו: נמל של כסף ומעיינות",
-    "local": "温泉津温泉",
-    "en": "Yunotsu"
-   },
-   "summary": "רחוב אחד צר של בתי עץ בין הנמל להרים, שממנו יצא הכסף לים. עיירת מרחצאות בלי שום רעש.",
-   "body": [
-    "מכאן העמיסו את הכסף מהמכרה על ספינות. נשאר רחוב צר עם פונדקים מעץ, מקדשים, ריח של ים ומעט מאוד אנשים, וכל הרובע מוגן לשימור.",
-    "גם אם לא בא לך להתרחץ, שווה להבין איך זה עובד כאן. ב**מוטויו** (元湯) המים יוצאים בכ-50 מעלות, מלוחים וחומים מעט, והפונדק שממול, בית עץ בן שלוש קומות, עדיין שולח את האורחים לטבול שם. אם תיכנסי, זה מרחץ נפרד לנשים, בלי בגד ים, וחם מאוד.",
-    "אין כאן רשימת אתרים. הולכים מהתחנה אל הנמל, לאורך הרחוב, עולים כמה מדרגות למקדש וחוזרים. מי שצריכה פעילות תשתעמם, ומי שצריכה שקט תרצה להישאר לילה. בסתיו ובחורף האדים והאורות עושים את כל העבודה."
-   ],
-   "tip": "תגיעי ברכבת עם היום ותבדקי את שעת הרכבת חזרה לפני שמתחילים ללכת. הקו לאורך החוף לא תדיר.",
-   "category": "village",
-   "tags": [
-    "נמל",
-    "בתי עץ",
-    "מעיין",
-    "שקט"
-   ],
-   "coords": [
-    35.09653,
-    132.34997
-   ],
-   "address": "島根県大田市温泉津町温泉津",
-   "story": "לפי האגדה המעיין בן 1,300 שנה. כשנפתח מכרה איוואמי, שליטים נלחמו על הנמל הזה לא פחות מאשר על ההרים, ובתקופת אדו הוא עבר לניהול ישיר של השוגון. ב-1872 רעידת אדמה פתחה מעיין שני, ולכן למרחץ השני, יאקושי-יו, קוראים גם 'מרחץ הרעידה'. ב-1974 צולם כאן אחד מסרטי הסדרה הוותיקה Otoko wa tsurai yo.",
-   "do": [
-    {
-     "t": "מהתחנה לנמל",
-     "x": "כרבע שעה ברגל, לאורך המים."
-    },
-    {
-     "t": "הרחוב הראשי",
-     "x": "בתי עץ, חנויות קטנות וחזיתות ישנות. מביטים למעלה אל הגגות."
-    },
-    {
-     "t": "המרחצאות",
-     "x": "מוטויו או יאקושי-יו, זה מול זה בהמשך הרחוב."
-    }
-   ],
-   "best": "אחר הצהריים המאוחרים, כשהפונדקים מדליקים אורות.",
-   "crowd": "תושבים ומטיילים יפנים מבוגרים. כמעט בלי זרים.",
-   "fame": 2,
-   "touristy": 2,
-   "fit": 3,
-   "fitWhy": "שקט ויפה, אבל המרחצאות הם חלק גדול מהעניין.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    9,
-    10,
-    11,
-    12,
-    1,
-    2
-   ],
-   "access": "רכבת קו סאנין לתחנת יונוצו (温泉津), ומשם כרבע שעה ברגל או אוטובוס עירוני של כשמונה דקות.",
-   "sources": [
-    {
-     "title": "温泉津温泉 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%B8%A9%E6%B3%89%E6%B4%A5%E6%B8%A9%E6%B3%89",
-     "lang": "ja"
-    },
-    {
-     "title": "世界遺産・大森を歩く",
-     "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/004918.html",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "hidden": true,
-   "duration": "שלוש שעות"
-  },
-  {
-   "id": "sanin-tsuwano",
-   "name": {
-    "he": "צואנו: תעלות, קרפיונים ושערים אדומים",
-    "local": "津和野",
-    "en": "Tsuwano"
-   },
-   "summary": "עיר טירה קטנה בעמק: רחוב עם תעלות מלאות דגים, מקדש אינארי בהר, וממתק שאופים ביד.",
-   "body": [
-    "צואנו היא עמק צר עם גגות אדמדמים, ובמרכזו רחוב טונומאצ'י (殿町通り): קירות לבנים ושחורים ותעלות שבהן שוחים קרפיונים. קונים בחנות סמוכה אוכל לדגים ומאכילים.",
-    "ליד התחנה עומד ==מוזיאון אנו מיצומאסה==, מאייר ספרי ילדים יליד העיר, עם ציורים עדינים של נופים ואותיות. **הוא סגור בחמישי**. זה מקום טוב להתחיל בו או לברוח אליו כשחם.",
-    "מקדש האינארי טאיקודאני יושב על ההר, כחצי שעה מהתחנה. מהטירה נשארו רק חומות על רכס: רכבל כיסאות ואז 20 דקות הליכה, ובימי חול מדצמבר עד סוף פברואר הרכבל לא פועל. אם בא לך הליכה קצרה, תוותרי על הטירה ותשקיעי ברחוב, במוזיאון ובממתק. את אלה מחברים ברגל בלי מאמץ."
-   ],
-   "tip": "בחנות ימאדה צ'יקופוקודו אופים גנג'ימאקי ביד, בין 13:00 ל-15:00, לפי סדר הגעה ובהזמנה מראש.",
-   "category": "village",
-   "tags": [
-    "עיר טירה",
-    "קרפיונים",
-    "אינארי",
-    "ממתק"
-   ],
-   "coords": [
-    34.46683,
-    131.77297
-   ],
-   "address": "島根県鹿足郡津和野町後田",
-   "story": "כאן שלטו אדונים קטנים בטירה בהר, ובעיר גדל הסופר מורי אוגאי. יש גם פרק קשה: ב-1868 הוגלו לכאן נוצרים מנגסאקי, והיחס אליהם בצואנו נחשב מהאכזריים ביותר, עד שמחאות של דיפלומטים זרים הביאו להפסקה. מקדש האינארי הוקם ב-1773 בידי אדון העיר, בנקודה שנחשבה פתח למזל רע מול הטירה.",
-   "do": [
-    {
-     "t": "המוזיאון",
-     "x": "מתחילים אצל אנו מיצומאסה, דקה מהתחנה."
-    },
-    {
-     "t": "טונומאצ'י",
-     "x": "הולכים לאורך התעלה, מאכילים קרפיונים."
-    },
-    {
-     "t": "מרכז המורשת",
-     "x": "כניסה חינם, נותן הקשר. סגור בשני."
-    },
-    {
-     "t": "טאיקודאני",
-     "x": "עולים במנהרת השערים, כאלף במספר, אל המקדש."
-    }
-   ],
-   "best": "שישי עד ראשון: המוזיאון, מרכז המורשת והמסעדה פתוחים כולם. בשני סגור המרכז, בשלישי וברביעי המסעדה, ובחמישי המוזיאון.",
-   "crowd": "מטיילים יפנים ליום אחד, הרבה מהם בדרך להאגי. זרים מעט.",
-   "fame": 4,
-   "touristy": 3,
-   "fit": 5,
-   "fitWhy": "עיירה, מקדש ואוכל, והכול קרוב.",
-   "effort": "medium",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "רכבת קו ימאגוצ'י (山口線) לתחנת צואנו, מתחנת שין-ימאגוצ'י שעל קו השינקנסן. יש גם אוטובוסי לילה מאוסקה ואוטובוס מהירושימה.",
-   "sources": [
-    {
-     "title": "津和野町 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%92%8C%E9%87%8E%E7%94%BA",
-     "lang": "ja"
-    },
-    {
-     "title": "太皷谷稲成神社 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E7%9A%B7%E8%B0%B7%E7%A8%B2%E6%88%90%E7%A5%9E%E7%A4%BE",
-     "lang": "ja"
-    },
-    {
-     "title": "津和野の旅 - しまね観光ナビ",
-     "url": "https://www.kankou-shimane.com/pickup/74416.html",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "eat": [
-    {
-     "he": "גנג'ימאקי",
-     "local": "源氏巻",
-     "x": "עוגה דקה מגולגלת סביב משחת שעועית, הממתק של העיר. חנות ימאדה צ'יקופוקודו, 7:30-18:00."
-    },
-    {
-     "he": "סובה ומאכלי ערמונים",
-     "local": "ちしゃの木",
-     "x": "מסעדת משק, כמה דקות מהתחנה. סובה מכוסמת מלאה עד שנגמרת. 11:00-18:00, סגור שלישי ורביעי."
-    }
-   ],
-   "shot": "בטונומאצ'י, נמוך ליד התעלה, כשהדגים בחזית והקיר הלבן מאחור.",
-   "price": "מוזיאון אנו ¥800",
-   "priceAmount": 800,
-   "duration": "חצי יום עד יום"
-  },
-  {
-   "id": "sanin-hagi-castle-town",
-   "name": {
-    "he": "האגי: עיר הטירה הישנה",
-    "local": "萩城下町",
-    "en": "Hagi castle town"
-   },
-   "summary": "רשת רחובות של סמוראים וסוחרים שכמעט לא השתנתה, עם קירות לבנים, עצי הדר, וטירה שנשארו ממנה אבנים.",
-   "body": [
-    "בהאגי אפשר ללכת עם מפה מלפני מאתיים שנה. רחובות כמו קיקויה יוקוצ'ו שקטים ושטוחים, עם חומות ארוכות ותפוזי קיץ שמציצים מעליהן. בית קיקויה הוא בית סוחרים גדול שפתוח לביקור.",
-    "מהטירה נשארו בפארק שיזוקי יסודות אבן, חפיר ועצים. מי שמחכה למגדל תתאכזב.",
-    "העיר פרושה, אז משתמשים באוטובוס הטבעתי Maaru: **¥100 לנסיעה, ¥500 ליום**. יש מסלול מזרחי ומערבי, בערך כל 45 דקות, והאחרון ב-17:30, אז את ארוחת הערב קובעים קרוב ללינה.",
-    "האגי רחוקה ממצואה ושייכת למחוז ימאגוצ'י. הכי נוח לחבר אותה לצואנו ביומיים ולהגיע מצד שין-ימאגוצ'י. ההליכה ברחובות חינם, ומוזיאון האגי (¥520) הוא גיבוי טוב לגשם. הייתי הולכת לאורך החומות הלבנות בלי מפה."
-   ],
-   "tip": "טוקוג'י, מקדש המשפחה של אדוני האגי, מחזיק כ-500 פנסי אבן בין עצים. ¥300, ופחות אנשים מאשר ברחובות.",
-   "category": "history",
-   "tags": [
-    "סמוראים",
-    "עיר עתיקה",
-    "הדרים",
-    "הליכה"
-   ],
-   "coords": [
-    34.41305,
-    131.39346
-   ],
-   "address": "山口県萩市呉服町",
-   "story": "משפחת מורי שלטה כאן על נחלת צ'ושו. אחרי שהפסידה בקרב סקיגהארה ב-1600 ואיבדה שטחים גדולים, היא נדחקה לפינה הזאת על חוף ים יפן. הטינה הזאת נשמרה מאות שנים, וצעירים מהעיר הקטנה היו ממובילי ההפלה של השוגונות ב-1868. לכן כל כך הרבה ראשי ממשלה ושרים מהתקופה ההיא קשורים לכאן.",
-   "do": [
-    {
-     "t": "קיקויה יוקוצ'ו",
-     "x": "מתחילים בסמטה הלבנה ונכנסים לבית קיקויה."
-    },
-    {
-     "t": "הרחובות שמסביב",
-     "x": "הולכים בלי יעד, ומחפשים את ההדרים מעל החומות."
-    },
-    {
-     "t": "פארק שיזוקי",
-     "x": "מערבה אל החפיר ויסודות הטירה."
-    },
-    {
-     "t": "טוקוג'י",
-     "x": "באוטובוס הטבעתי, אל פנסי האבן."
-    }
-   ],
-   "best": "בבוקר. משישי עד ראשון בעונה מגיעים אוטובוסים לשעה-שעתיים ונעלמים.",
-   "crowd": "מטיילים יפנים, הרבה חובבי היסטוריה. זרים מעט.",
-   "fame": 3,
-   "touristy": 3,
-   "fit": 4,
-   "fitWhy": "היסטוריה ברחובות שטוחים, אבל רחוק.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת שין-ימאגוצ'י אוטובוס Super Hagi לתחנת היגאשי-האגי (東萩), 50 עד 70 דקות, ובעיר אוטובוס Maaru.",
-   "sources": [
-    {
-     "title": "萩城城下町 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%9F%8E%E5%9F%8E%E4%B8%8B%E7%94%BA",
-     "lang": "ja"
-    },
-    {
-     "title": "萩観光モデルコース【1泊2日】",
-     "url": "https://travel.ava-intel.com/feature/domestic/yamaguchi/hagi-1n2d-model-course/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "eat": [
-    {
-     "he": "מתוקים מתפוז קיץ",
-     "local": "夏みかん",
-     "x": "הפרי של העיר: ממתקים וגלידה רכה."
-    },
-    {
-     "he": "דג אמאדאי",
-     "local": "甘鯛",
-     "x": "מהדגים המקומיים. ב-Hagi Seamart, שוק ומסעדות, בחול 9:30-18:00."
-    }
-   ],
-   "price": "בית קיקויה ¥650, פארק הטירה ¥220",
-   "priceAmount": 870,
-   "hours": "בית קיקויה 8:30-17:30",
-   "duration": "חצי יום"
-  },
-  {
-   "id": "sanin-hagi-shokasonjuku",
-   "name": {
-    "he": "שוקה סונג'וקו: בית הספר הקטן",
-    "local": "松下村塾",
-    "en": "Shokasonjuku"
-   },
-   "summary": "צריף לימוד של כמה מחצלות, שממנו יצאו האנשים שבנו את יפן המודרנית. נמצא בתוך מקדש שואין.",
-   "body": [
-    "בלי הסיפור זה בית עץ קטן. עם הסיפור זה אחד המקומות החשובים בהיסטוריה של יפן. יושידה שואין לימד כאן זמן קצר בסוף שנות ה-50 של המאה ה-19, ותלמידיו הפכו למהפכנים, לגנרלים ולראש הממשלה הראשון.",
-    "מסתכלים עליו מבחוץ, דרך הפתחים. **גם שטח המקדש וגם המבט על הצריף בחינם**. ביפן מתייחסים אליו ברצינות, אז תראי אנשים עומדים מולו בשקט.",
-    "המקדש שמסביב מוקדש למורה עצמו, כאל של לימודים. אם מעניין אותך איך מדינה סגורה הפכה תוך דור לכוח מודרני, זה המקום להתחיל. אם היסטוריה של המאה ה-19 לא מדברת אלייך, עשרים דקות מספיקות."
-   ],
-   "tip": "תחפשי את ההבדל בין שני החדרים: החדר בן שמונה המחצלות המקורי, והתוספת שהתלמידים בנו יחד עם המורה כשנגמר המקום.",
-   "category": "history",
-   "tags": [
-    "מהפכה",
-    "בית ספר",
-    "מקדש",
-    "חינם"
-   ],
-   "coords": [
-    34.41217,
-    131.41734
-   ],
-   "address": "山口県萩市椿東",
-   "story": "בית הספר הרשמי של הנחלה קיבל רק בני סמוראים, וגם לא את הנמוכים שבהם. כאן קיבלו את כולם. שואין כבר ניסה לעלות בחשאי על ספינה אמריקאית כדי לראות את המערב, נכלא, ואחר כך לימד נערים בבית הזה. ב-1858 נאסר שוב, ושנה אחר כך הוצא להורג בגיל 29. תלמידיו המשיכו בלעדיו.",
-   "do": [
-    {
-     "t": "הצריף",
-     "x": "עומדים מול החזית ומביטים אל שני החדרים."
-    },
-    {
-     "t": "השלטים והשמות",
-     "x": "מחפשים את שמות התלמידים, ביניהם איטו הירובומי."
-    },
-    {
-     "t": "מקדש שואין",
-     "x": "עוברים אל האולם הראשי שמאחור."
-    }
-   ],
-   "best": "בבוקר, לפני הקבוצות. פתוח כל השנה.",
-   "crowd": "קבוצות יפניות, תלמידים ומתפללים לפני בחינות.",
-   "fame": 4,
-   "touristy": 3,
-   "fit": 3,
-   "fitWhy": "סיפור חזק במקום קטן מאוד.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "באוטובוס הטבעתי Maaru מתחנת היגאשי-האגי או מעיר הטירה, ¥100.",
-   "sources": [
-    {
-     "title": "松下村塾 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E4%B8%8B%E6%9D%91%E5%A1%BE",
-     "lang": "ja"
-    },
-    {
-     "title": "萩観光モデルコース【1泊2日】",
-     "url": "https://travel.ava-intel.com/feature/domestic/yamaguchi/hagi-1n2d-model-course/",
-     "lang": "ja"
-    },
-    {
-     "title": "吉田松陰 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E6%9D%BE%E9%99%B0",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "price": "חינם",
-   "priceAmount": 0,
-   "duration": "45 דקות"
-  },
-  {
-   "id": "sanin-kurayoshi",
-   "name": {
-    "he": "קוראיושי: מחסנים לבנים על תעלה",
-    "local": "倉吉白壁土蔵群",
-    "en": "Kurayoshi white-walled storehouses"
-   },
-   "summary": "רחוב של מחסני סאקה ורוטב סויה מאדמה וטיח, גשרוני אבן מעל נחל, וחנויות קטנות בפנים.",
-   "body": [
-    "נחל טאמאגאווה זורם לרגלי הר אוציבוקי, ולאורכו קירות לבנים, לוחות עץ שרופים וגגות אדומים. לכל מחסן גשר אבן קטן משלו. נשארו כאן כמאה מבנים מהמאה ה-19 ומתחילת המאה ה-20.",
-    "חלק מהמבנים הפכו לחנויות ממוספרות בשם אקאגאווארה (赤瓦): תוצרת מקומית בבית ששימש להתססת סויה, סדנה של בובות האקוטה וכפכפי עץ, ומבשלת סאקה. יש גם בית סובה. **זה המקום לקנות מתנה קטנה** בלי מלכודות תיירים.",
-    "זו עצירה של שעתיים בדרך בין טוטורי למצואה, שתיהן על קו סאנין. אל תבני עליה יום שלם. כשמטפטף זה עדיין עובד, כי רוב העניין בתוך המחסנים. שעתיים, משהו מתוק ביד ותעלה, לי זה מספיק."
-   ],
-   "tip": "מספרי האקאגאווארה לא מסודרים לפי הרחוב. מרכז המידע הוא מספר 10, ומשם לוקחים מפה.",
-   "category": "shop",
-   "tags": [
-    "מחסנים",
-    "תעלה",
-    "מלאכה",
-    "סאקה"
-   ],
-   "coords": [
-    35.43209,
-    133.82503
-   ],
-   "address": "鳥取県倉吉市新町",
-   "story": "בימי הביניים עמדה על ההר טירה, ומתחתיה צמחה עיירה. ב-1615 נאסר להחזיק יותר מטירה אחת בנחלה, וזו נהרסה. העיירה לא דעכה: היא הפכה לעיר מסחר, והסוחרים בנו מחסנים עבים מטיח כדי להגן על הסחורה. העושר הזה מסביר את הגשרים הפרטיים ואת בניין הבנק בסגנון מערבי מ-1908 שעדיין עומד.",
-   "do": [
-    {
-     "t": "לאורך התעלה",
-     "x": "הולכים ליד המים ומסתכלים על הגשרונים."
-    },
-    {
-     "t": "אקאגאווארה",
-     "x": "נכנסים למחסן הראשון, לסדנת הבובות ולמבשלה."
-    },
-    {
-     "t": "בניין הבנק",
-     "x": "מחפשים את הבניין המערבי מתחילת המאה."
-    }
-   ],
-   "best": "מאוחר בבוקר, כשהחנויות פתוחות. אחר הצהריים המאוחרים הרחוב מתרוקן ומצטלם יפה.",
-   "crowd": "מטיילים יפנים, משפחות וזוגות. רגוע.",
-   "fame": 3,
-   "touristy": 3,
-   "fit": 4,
-   "fitWhy": "קניות קטנות, ארכיטקטורה והליכה שטוחה.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת קוראיושי, רציף 2 בטרמינל האוטובוסים: קו שעובר בתוך העיר, כ-12 דקות, לתחנת 赤瓦・白壁土蔵. יוצאים לעיתים קרובות ברוב שעות היום.",
-   "sources": [
-    {
-     "title": "打吹玉川 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%89%93%E5%90%B9%E7%8E%89%E5%B7%9D",
-     "lang": "ja"
-    },
-    {
-     "title": "倉吉市 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%80%89%E5%90%89%E5%B8%82",
-     "lang": "ja"
-    },
-    {
-     "title": "倉吉観光情報: バスアクセス",
-     "url": "https://www.kurayoshi-kankou.jp/bus_access/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "shot": "מגשר אבן אחד אל השורה, עם המים והגגות האדומים.",
-   "hidden": true,
-   "duration": "שעתיים"
-  },
-  {
-   "id": "sanin-mihonoseki",
-   "name": {
-    "he": "מיהונוסקי: כפר דייגים ומקדש אביסו",
-    "local": "美保関・美保神社",
-    "en": "Mihonoseki"
-   },
-   "summary": "כפר בקצה חצי האי: מקדש של אל הדייגים, סמטה מרוצפת אבנים כחלחלות, ונמל קטן.",
-   "body": [
-    "מיהו ג'ינג'ה הוא המקדש הראשי של כ-3,300 מקדשי אביסו, האל המחייך עם חכה ודג, של דייגים ושל מזל בעסקים. הוא גם אל של כלי נגינה, ומאות כלים נתרמו לו לאורך השנים.",
-    "ליד המקדש עוברת **סמטת אאואישי** (青石畳通り), אבנים שמקבלות גוון כחלחל כשהן רטובות. זה אחד המקומות שגשם משפר. בספטמבר 2026 הוכרזו המקדש, הסמטה והנמל כאזור שימור לאומי.",
-    "זה יום שלם בשביל כפר קטן, ולכן הוא מתאים למי שאוהבת בדיוק את זה. אין הרבה מקומות אוכל, אז קחי משהו קטן ליתר ביטחון. אל תדחסי אותו אחרי מקום אחר, כי האוטובוסים לא ישתפו פעולה. **את שעות החזרה בודקים לפני שיוצאים**."
-   ],
-   "tip": "בשבעה בכל חודש מגישים במקדש מנחה מיוחדת. אם התאריך נופל לך, זה יום טוב לבוא.",
-   "category": "village",
-   "tags": [
-    "כפר דייגים",
-    "אביסו",
-    "אבנים",
-    "גשם"
-   ],
-   "coords": [
-    35.56231,
-    133.30605
-   ],
-   "address": "島根県松江市美保関町美保関",
-   "story": "לפי המיתוס, קוטושירונושי, בנו של אל איזומו, היה כאן בדייג כשהגיעו שליחי השמיים לדרוש את הארץ. הוא הסכים והסתתר בתוך סירה. את זה מציגים כאן בשני טקסי סירות, באפריל ובדצמבר. אחר כך היה זה נמל חשוב: יצא ממנו ברזל, וספינות הסחר של ים יפן חיכו בו לרוח.",
-   "do": [
-    {
-     "t": "המקדש",
-     "x": "שני אולמות מחוברים תחת גגות קליפת עץ."
-    },
-    {
-     "t": "הסמטה",
-     "x": "הולכים על אבני אאואישי בין פונדקים ישנים."
-    },
-    {
-     "t": "הנמל",
-     "x": "מסיימים על המזח, מול הסירות."
-    }
-   ],
-   "best": "ביום חול כשיש אוטובוסים שמסתדרים. ב-3 בדצמבר וב-7 באפריל הטקסים מביאים קהל.",
-   "crowd": "דייגים, תושבים ומתפללים. בסופי שבוע מטיילים מהסביבה.",
-   "fame": 2,
-   "touristy": 2,
-   "fit": 4,
-   "fitWhy": "כפר קטן אמיתי, אבל הגעה ארוכה.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת מצואה, רציף 2, אוטובוס ל-美保関ターミナル (כ-45 דקות, ¥850), ואז אוטובוס קהילתי (כ-30 דקות, ¥200). הנסיעות של 9:40 ו-10:40 נוחות. חלק מהנסיעות לא פועלות בסופי שבוע ובחגים.",
-   "sources": [
-    {
-     "title": "美保神社 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E4%BF%9D%E7%A5%9E%E7%A4%BE",
-     "lang": "ja"
-    },
-    {
-     "title": "美保関町 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E4%BF%9D%E9%96%A2%E7%94%BA",
-     "lang": "ja"
-    },
-    {
-     "title": "美保関観光協会: バス時刻表 2026",
-     "url": "https://www.mihonoseki-kankou.jp/webtool/wp-content/uploads/0e30c94b25f5d753029266b4f866c678.pdf",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "shot": "בסמטה אחרי גשם, נמוך, כשהאבנים מבריקות.",
-   "hidden": true,
-   "rain": true,
-   "duration": "שלוש שעות בכפר"
-  },
-  {
-   "id": "sanin-yaegaki-kamosu",
-   "name": {
-    "he": "יאאגאקי וקאמוסו: בריכת הניחוש",
-    "local": "八重垣神社・神魂神社",
-    "en": "Yaegaki and Kamosu Shrines"
-   },
-   "summary": "מקדש של זוג מהמיתולוגיה, עם בריכה שמספרת מתי יגיע קשר, ולידו האולם העתיק ביותר בסגנון איזומו.",
-   "body": [
-    "ביאאגאקי קונים בדלפק הקמעות דף נייר דק, מניחים עליו מטבע ומשיטים ב==בריכת המראה (鏡の池)== שבחורשה האחורית. על הנייר מופיעות מילים. שקע מהר: הקשר קרוב. שט רחוק: הוא יגיע ממרחק. **קחי מטבע של ¥10 או ¥100**, כי ¥1 קל מדי.",
-    "משם ממשיכים לקאמוסו (神魂神社), שהרבה פחות אנשים מגיעים אליו. מדרגות אבן לא ישרות, עצים גבוהים ואולם עץ פשוט שהוא אוצר לאומי. אחרי ההמון באיזומו טאישה, כאן רואים את אותו סגנון מקרוב ובשקט.",
-    "לפעמים הנייר שוקע רק אחרי הרבה דקות, אז אל תעשי את זה רגע לפני האוטובוס. כשמטפטף המדרגות של קאמוסו חלקות. אוכלים לפני או אחרי, במצואה. גם מי שלא מאמינה מניחה את המטבע על הנייר בלב קצת דופק."
-   ],
-   "tip": "מאחורי יאאגאקי, ליד הבריכה, עומדים שני ארזים ענקיים ועצי קמליה שגזעיהם התאחדו. תחפשי את הגזע המחובר.",
-   "category": "history",
-   "tags": [
-    "מיתולוגיה",
-    "ניחוש",
-    "אוצר לאומי",
-    "שקט"
-   ],
-   "coords": [
-    35.42903,
-    133.07369
-   ],
-   "address": "島根県松江市佐草町",
-   "story": "לפי האגדה, סוסאנו הרג את הנחש בעל שמונת הראשים, ולפני כן הסתיר כאן את קושינאדה, שהשתמשה בבריכה כמראה. השיר שכתב כשבנה להם בית עם 'שמונה גדרות' נחשב לשיר היפני הראשון, וממנו שם המקדש. האולם של קאמוסו נשרף בברק ונבנה מחדש ב-1583 לפי הצורה הקדומה.",
-   "do": [
-    {
-     "t": "האולם של יאאגאקי",
-     "x": "בכניסה. יש כאן ציורי קיר עתיקים על עץ."
-    },
-    {
-     "t": "בריכת המראה",
-     "x": "בחורשה מאחור, נייר ומטבע."
-    },
-    {
-     "t": "קאמוסו",
-     "x": "עולים במדרגות האבן אל האולם הישן."
-    }
-   ],
-   "best": "מוקדם ביום. בסופי שבוע יש תור קטן ליד הבריכה.",
-   "crowd": "ביאאגאקי בעיקר צעירות יפניות וזוגות. בקאמוסו כמעט ריק.",
-   "fame": 3,
-   "touristy": 2,
-   "fit": 5,
-   "fitWhy": "אגדה, משחק קטן ומקדש עתיק ושקט.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת מצואה, רציף 5, אוטובוס עירוני לתחנת 八重垣神社, כ-20 דקות.",
-   "sources": [
-    {
-     "title": "八重垣神社 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E9%87%8D%E5%9E%A3%E7%A5%9E%E7%A4%BE",
-     "lang": "ja"
-    },
-    {
-     "title": "神魂神社 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E9%AD%82%E7%A5%9E%E7%A4%BE",
-     "lang": "ja"
-    },
-    {
-     "title": "八重垣神社の参拝ガイド - トリセツシマネ",
-     "url": "https://tabi.torisetsu-shimane.com/yaegakijinja/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "skip": "למהר אחרי הבריכה חזרה לאוטובוס בלי לראות את קאמוסו.",
-   "hidden": true,
-   "duration": "שלוש שעות",
-   "hours": "יאאגאקי 9:00-16:30",
-   "price": "דף הניחוש ¥100, אולם ציורי הקיר ¥200",
-   "priceAmount": 300
-  },
-  {
-   "id": "tottori-mingei",
-   "name": {
-    "he": "מוזיאון המינגיי של טוטורי",
-    "local": "鳥取民藝美術館",
-    "en": "Tottori Folk Crafts Museum"
-   },
-   "summary": "אוסף קטן של כלים יומיומיים ליד תחנת טוטורי, עם חנות מלאכה ומסעדה שמגישה בכלים כאלה. שעה שקטה אחרי הדיונות.",
-   "body": [
-    "מִינְגֵיי הוא הרעיון שקערה שעשה בעל מלאכה אלמוני לשימוש יומי יפה לא פחות מיצירה של אמן. כאן יש כ-3,500 חפצים ישנים ו-1,500 חדשים: קרמיקה מקוריאה של ג'וסון, קערות תה, ורהיטים ונורות שעוצבו בטוטורי.",
-    "לצד המוזיאון **טאקומי**, חנות מלאכה ומסעדה. בחנות קונים כלים מהאזור, ובמסעדה אוכלים מנות מקומיות בתוך אותם כלים, כולל סוסוגי-נאבה, שאבו שאבו של בקר טוטורי. זה הסיר היקר בתפריט, אז מציצים במחיר לפני שמתיישבים.",
-    "זה לא מקום ליום שלם. זה מקום שמסביר למה צלחת אחת יכולה לעלות כל כך הרבה, ועושה חשק לקחת אחת קטנה הביתה. אני הייתי יוצאת משם עם קערה."
-   ],
-   "tip": "למוזיאון צמוד אולם קטן של פסלוני ג'יזו, 154 פסלים שהוצבו על קברי ילדים ונאספו כאן כשנשארו בלי מטפלים.",
-   "category": "art",
-   "tags": [
-    "קרמיקה",
-    "מלאכת יד",
-    "חנות"
-   ],
-   "coords": [
-    35.49614,
-    134.22714
-   ],
-   "address": "鳥取県鳥取市栄町651",
-   "story": "יושידה שוֹיָה היה רופא בטוטורי שנדבק בתנועת המינגיי. הוא לא הסתפק באיסוף: הוא עיצב כלים חדשים, ושכנע בעלי מלאכה מקומיים לייצר אותם, כדי שתהיה להם פרנסה. ב-1949 פתח את המקום, ואחר כך חנות ומסעדה, כך שאפשר לראות, לקנות ולאכול מאותו סגנון. הבניינים בצורת מחסני חומר רשומים כנכס תרבות.",
-   "do": [
-    {
-     "t": "האוסף",
-     "x": "מתחילים בקומה של הכלים הקוריאניים, ואז עוברים לעיצובים של יושידה."
-    },
-    {
-     "t": "אולם ג'יזו",
-     "x": "עוברים לאולם הקטן הצמוד ומסתכלים על הפסלים אחד אחד."
-    },
-    {
-     "t": "החנות",
-     "x": "בטאקומי מרימים כלים ביד לפני שקונים. המשקל הוא חלק מהעניין."
-    }
-   ],
-   "best": "בכל יום חוץ מרביעי. טוב לשעה לפני הרכבת.",
-   "crowd": "חובבי קרמיקה ומטיילים יפנים. בדרך כלל שקט.",
-   "fame": 2,
-   "touristy": 2,
-   "fit": 4,
-   "fitWhy": "אמנות ומלאכה שאפשר לגעת בה, חמש דקות מהתחנה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "5 דקות הליכה מתחנת JR טוטורי.",
-   "sources": [
-    {
-     "title": "るるぶ: 鳥取民藝美術館",
-     "url": "https://rurubu.jp/andmore/spot/80032645",
-     "lang": "ja"
-    },
-    {
-     "title": "鳥取民藝美術館 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E6%B0%91%E8%97%9D%E7%BE%8E%E8%A1%93%E9%A4%A8",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "price": "¥500, סטודנטים ¥300",
-   "priceAmount": 500,
-   "hours": "10:00-17:00",
-   "closed": "ימי רביעי (בחג, ביום שאחריו)",
-   "duration": "שעה",
-   "rain": true,
-   "hidden": true
-  },
-  {
-   "id": "izumo-hinomisaki",
-   "name": {
-    "he": "כף הינומיסאקי: מקדש אדום ומגדלור",
-    "local": "日御碕神社・出雲日御碕灯台",
-    "en": "Hinomisaki"
-   },
-   "summary": "מקדש אדום בוער בין אורנים, ומגדלור לבן על צוקים שחורים. 45 דקות אוטובוס מאיזומו, לסוף של יום.",
-   "body": [
-    "יורדים מהאוטובוס ליד מקדש בצבע כתום-אדום עם גילופים, שנראה כמו ניקו שהגיע לקצה העולם. הוא בנוי משני מתחמים, התחתון לאמאטראסו והעליון על מדרגה למעלה לסוסאנו, אחיה. **12 מבנים כאן מוגנים כנכס תרבות לאומי.**",
-    "משם ממשיכים אל המגדלור. העלייה לראשו היא מדרגות צרות ולולייניות, ולא חייבים: גם מהשביל שלמרגלותיו רואים את הים, הסלעים ובדצמבר את הגלים.",
-    "הסדר שהייתי הולכת בו: איזומו טאישה בבוקר, אוטובוס לכף אחרי הצהריים, מקדש, מגדלור, וחזרה עם האור האחרון. בחורף הרוח כאן חזקה וקרה, אז כובע שנשאר על הראש.",
-    "זה משתלב עם איזומו טאישה, אבל לא דוחסים אותו בסוף בלי לבדוק את האוטובוס האחרון. להישאר תקועה בכף זה רומנטי רק בסרט."
-   ],
-   "tip": "מגדלור בסופי שבוע של מרץ עד ספטמבר פתוח חצי שעה נוספת, עד 17:00.",
-   "category": "photo",
-   "tags": [
-    "מגדלור",
-    "שקיעה",
-    "חוף"
-   ],
-   "coords": [
-    35.42956,
-    132.62931
-   ],
-   "address": "島根県出雲市大社町日御碕",
-   "story": "המקדש נחשב לתמונת הראי של איסה: איסה שומר על היום של ארץ השמש העולה, והינומיסאקי קיבל לפי המסורת את הפקודה לשמור על הלילה. לכן האולם התחתון נקרא ארמון השמש השוקעת. את המבנים של היום הזמין השוגון טוקוגאווה איאמיצו, והם נבנו במשך עשר שנים, עד 1644, מיד אחרי שהושלם המקדש בניקו, ובאותו סגנון.",
-   "do": [
-    {
-     "t": "המקדש התחתון",
-     "x": "נכנסים בשער ומחפשים את הגילופים, כולל שלושת הקופים."
-    },
-    {
-     "t": "המקדש העליון",
-     "x": "עולים כמה מדרגות אל ההיכל של סוסאנו ומסתכלים על הגגות מלמעלה."
-    },
-    {
-     "t": "האי ליד החוף",
-     "x": "לפני שעוזבים, עוברים אל החוף שליד המקדש ומביטים באי פומישימה, מקומו המקורי של ההיכל."
-    },
-    {
-     "t": "המגדלור",
-     "x": "הולכים אליו ומחליטים למטה אם עולים."
-    }
-   ],
-   "best": "לקראת שקיעה, כל עוד יש אוטובוס חזרה. ימי חול שקטים יותר.",
-   "crowd": "מטיילים יפנים שממשיכים מאיזומו טאישה. בחורף מעטים.",
-   "fame": 3,
-   "touristy": 2,
-   "fit": 4,
-   "fitWhy": "מקדש, היסטוריה ונוף ים, בלי טיפוס אם לא רוצים.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "מתחנת JR איזומושי אוטובוס לכיוון 日御碕, כ-45 דקות, ומהתחנה כ-10 דקות הליכה למגדלור.",
-   "sources": [
-    {
-     "title": "るるぶ: 出雲日御碕灯台",
-     "url": "https://rurubu.jp/andmore/spot/80033304",
-     "lang": "ja"
-    },
-    {
-     "title": "日御碕神社 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%BE%A1%E7%A2%95%E7%A5%9E%E7%A4%BE",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "price": "המגדלור ¥300, המקדש חינם",
-   "priceAmount": 300,
-   "hours": "המגדלור 9:30-16:30, בסופי שבוע של מרץ-ספטמבר עד 17:00",
-   "duration": "שעתיים",
-   "hidden": true
   }
  ]
 }

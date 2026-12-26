@@ -1,5 +1,4 @@
 ---
-// The name of a place in its own language and in English. The Hebrew name always stands above it.
-const {l,e,c='kr'}=Astro.props;const L={kr:'ko',jp:'ja',tw:'zh-Hant'}[c];
+import {COUNTRIES} from '../data/areas.mjs';const {local,he,c}=Astro.props;
 ---
-<span class="n3"><bdi class="loc" lang={L}>{l}</bdi>{e&&<bdi lang="en" dir="ltr">{e}</bdi>}</span>
+<p class="nm"><span lang={COUNTRIES[c].lang}>{local}</span>{he&&<span lang="he" dir="rtl">{he}</span>}</p>

@@ -1,4 +1,4 @@
 ---
-import {art} from '../lib/art.mjs';const {id,k='peak',c='kr'}=Astro.props;
+import {ART} from '../lib/art.mjs';const {n}=Astro.props;
 ---
-<Fragment set:html={art(id,k,c)}/>
+<Fragment set:html={ART[n]}/>

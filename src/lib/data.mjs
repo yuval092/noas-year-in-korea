@@ -1,22 +1,19 @@
-import {REGIONS,COUNTRIES,CATS,CATACC} from '../data/regions.meta.mjs';import {level} from './weather.mjs';import {parse as yaml} from 'yaml';import {kindOf} from './kinds.mjs';import rates from '../data/rates.json';import {setRates} from './text.mjs';
-setRates(rates.perShekel);
-const files=import.meta.glob('../data/regions/*.json',{eager:true,import:'default'});
-const countries=import.meta.glob('../data/country.*.json',{eager:true,import:'default'});
-const md=import.meta.glob('../data/guides/*.md',{eager:true,query:'?raw',import:'default'});
-// Places whose hours and prices were checked one by one: {d: date, by: 'official'|'second'|'none', url, title}
-const factFile=import.meta.glob('../data/facts.json',{eager:true,import:'default'});const FACTS=Object.values(factFile)[0]||{};
-export const regions=REGIONS.map(m=>{const d=files[`../data/regions/${m.id}.json`];return d?{...d,...m,vibe:d.vibe,scores:d.climate.months.map(level),url:`/${m.country}/${m.id}/`}:null}).filter(Boolean);
+// Everything the pages know, joined once at build time.
+import {COUNTRIES,AREAS} from '../data/areas.mjs';import {level} from './weather.mjs';import {placeLevels,code} from './months.mjs';import {parse as yaml} from 'yaml';import rates from '../data/rates.json';
+const R=import.meta.glob('../data/regions/*.json',{eager:true,import:'default'});const CN=import.meta.glob('../data/country.*.json',{eager:true,import:'default'});const MD=import.meta.glob('../data/guides/*.md',{eager:true,query:'?raw',import:'default'});
+export {COUNTRIES};
+export const areas=AREAS.map(a=>({...a,url:`/explore/${a.id}/`}));export const area=id=>areas.find(a=>a.id===id);
+export const regions=areas.flatMap(a=>a.r.map(id=>R[`../data/regions/${id}.json`]).filter(Boolean)).map(r=>({...r,url:`/${r.c}/${r.id}/`,levels:r.climate.map(level)}));
 export const region=id=>regions.find(r=>r.id===id);
-export const places=regions.flatMap(r=>r.places.map(p=>({...p,region:r.id,country:r.country,k:kindOf({...p,country:r.country}),accent:CATACC[p.category],regionHe:r.he,url:`/${r.country}/${r.id}/${p.id}/`,fact:FACTS[p.id]})));
-const popFile=import.meta.glob('../data/pop.json',{eager:true,import:'default'});const POP=Object.values(popFile)[0]||{};
-for(const r of regions){const L=places.filter(p=>p.region===r.id).sort((a,b)=>(b.fame||b.fit)-(a.fame||a.fit)||(POP[b.id]||0)-(POP[a.id]||0));L.forEach((p,i)=>p.rank=i+1)}
-export const place=id=>places.find(p=>p.id===id);
-export const routes=regions.flatMap(r=>r.routes.map(t=>({...t,key:`${r.id}/${t.id}`,region:r.id,country:r.country,accent:r.accent,regionHe:r.he,url:`/routes/${r.id}/${t.id}/`})));
-export const country=id=>countries[`../data/country.${id}.json`];
-export const festivals=Object.keys(COUNTRIES).flatMap(c=>(country(c)?.festivals||[]).map(f=>({...f,country:c})));
-export const guides=Object.fromEntries(Object.entries(md).map(([k,v])=>{const id=k.split('/').pop().replace('.md','');const m=/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/.exec(v);return[id,{id,...yaml(m[1]),body:m[2],url:`/${id}/`}]}));
-export {COUNTRIES,CATS,REGIONS};
-export const TOUR=['','של מקומיים','בעיקר מקומיים','מעורב','תיירותי','תיירותי מאוד'];export const FAME=['','כמעט לא מוכר','מוכר באזור','מוכר למטיילים','מפורסם','אייקון'];
-export const byRank=(a,b)=>a.rank-b.rank;
-export const EFFORT={easy:'הליכה קלה',medium:'הליכה בינונית',hard:'הליכה מאומצת'};
-export const byFit=(a,b)=>b.fit-a.fit||(['food','history','village'].includes(b.category)-['food','history','village'].includes(a.category));
+const cost=p=>p.free?'Free':p.amount?`about ₪${Math.max(1,Math.round(p.amount/rates.perShekel[p.c]))}`:'';
+export const places=regions.flatMap(r=>r.places.map(p=>({...p,c:r.c,rg:r.id,region:r.en,url:`${r.url}${p.id}/`,levels:placeLevels(r.levels,p.months,p.rain)}))).map(p=>({...p,shekels:cost(p),mc:code(p.levels)}));
+const BY=new Map(places.map(p=>[p.id,p]));export const place=id=>BY.get(id);export const inRegion=id=>places.filter(p=>p.rg===id);
+export const routes=regions.flatMap(r=>r.routes.map(t=>({...t,key:`${r.id}/${t.id}`,rg:r.id,c:r.c,region:r.en,url:`/routes/${r.id}/${t.id}/`})));
+export const country=c=>CN[`../data/country.${c}.json`];
+export const festivals=Object.keys(COUNTRIES).flatMap(c=>(country(c)?.festivals||[]).map(f=>({...f,c})));
+export const GUIDES=[['Arriving',[['visa','ticket'],['first-month','suitcase-rolling']]],['Every day',[['eating','bowl-food'],['health','heartbeat'],['safety','shield-check'],['shopping-beauty','shopping-bag'],['learning-korean','graduation-cap'],['work','wallet']]],['People and fun',[['meeting-people','chats-circle'],['going-out','moon-stars'],['kpop-drama','microphone-stage']]],['From home',[['israeli-life','star-of-david']]]];
+export const guides=Object.fromEntries(Object.entries(MD).map(([k,v])=>{const id=k.split('/').pop().slice(0,-3);const m=/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/.exec(v);return[id,{id,...yaml(m[1]),body:m[2],url:`/${id}/`}]}));
+export const CAT={food:'food',night:'night',mountain:'nature',sea:'nature',garden:'nature',lake:'nature',spring:'nature'};
+export const pinClass=a=>({food:'food',night:'food',cafe:'food',mountain:'nature',sea:'nature',garden:'nature',lake:'nature'}[a]||'');
+export const pinIcon=a=>({palace:'bank-fill',village:'house-line-fill',food:'bowl-food-fill',night:'moon-stars-fill',mountain:'mountains-fill',sea:'waves-fill',garden:'flower-lotus-fill',museum:'palette-fill',cafe:'coffee-fill',spring:'drop-fill',city:'buildings-fill',lake:'waves-fill',train:'train-simple-fill'}[a]);
+export {rates};

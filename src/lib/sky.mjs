@@ -1,8 +1,7 @@
 // Live weather and air, from Open-Meteo. Cached for an hour; fails silently.
-const W=[[0,'בהיר','sun'],[2,'מעונן חלקית','cloud-sun'],[3,'מעונן','cloud'],[48,'ערפל','cloud-fog'],[57,'טפטוף','cloud-drizzle'],[67,'גשם','cloud-rain'],[77,'שלג','snowflake'],[82,'ממטרים','cloud-rain'],[86,'שלג','snowflake'],[99,'סופת רעמים','cloud-lightning']];
+const W=[[0,'clear'],[2,'partly cloudy'],[3,'cloudy'],[48,'foggy'],[57,'drizzle'],[67,'rain'],[77,'snow'],[82,'showers'],[86,'snow showers'],[99,'thunderstorms']];
 export const word=c=>W.find(x=>c<=x[0])||W.at(-1);
-export const air=p=>p==null?null:p<=15?['אוויר נקי','great']:p<=35?['אוויר סביר','ok']:p<=75?['אוויר לא טוב, כדאי מסכה','maybe']:['אוויר רע, עדיף בפנים','no'];
-export function advice(n){if(!n)return'';if(n.code>=95)return'סופת רעמים. יום למוזיאון או לבית קפה.';if(n.code>=71&&n.code<=77)return'שלג. ארמון או כפר ישן יפים במיוחד עכשיו, עם נעליים טובות.';if(n.rain>=60)return'גשם צפוי. שוק מקורה או מוזיאון.';if(n.feel>=31)return'חם ולח. בפנים בצהריים, בחוץ אחרי השקיעה.';if(n.feel<=-5)return'קר מאוד. מרק חם, והפסקות בפנים.';if(n.feel>=12&&n.feel<=26)return'מזג אוויר לצאת. עדיף משהו בחוץ.';return'אפשר לצאת, עם שכבה חמה.'}
+export const air=p=>p==null||p<=35?'':p<=75?'The air is poor today, a mask helps.':'The air is bad today, stay indoors if you can.';
 export async function sky([a,b],key){const K='sky:'+key;try{const o=JSON.parse(sessionStorage.getItem(K));if(o&&Date.now()-o.t<36e5)return o.v}catch{}
  const J=u=>fetch(u,{signal:AbortSignal.timeout?.(9000)}).then(r=>{if(!r.ok)throw 0;return r.json()});const q=`latitude=${a.toFixed(2)}&longitude=${b.toFixed(2)}`;
  const [w,q2]=await Promise.all([J(`https://api.open-meteo.com/v1/forecast?${q}&current=temperature_2m,apparent_temperature,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=5`),J(`https://air-quality-api.open-meteo.com/v1/air-quality?${q}&current=pm2_5`).catch(()=>null)]);

@@ -1,313 +1,194 @@
 {
  "id": "okinawa",
- "vibe": "ארמון אדום שחזר לחיים, שווקים של אחרי המלחמה, כפרי אבן וזיכרון של קרב",
- "intro": [
-  "אוקינאווה הייתה ממלכה בפני עצמה, ריוקיו, לפני שיפן לקחה אותה. זה מורגש באוכל, באריגים, בארכיטקטורה ובמוזיקה. אחר כך עברו עליה קרב נורא ב-1945 ושנים של שלטון אמריקאי, וגם את זה רואים ברחוב.",
-  "ובכנות, בלי רכב: בנאהה ובשורי קל, כי המונורייל והרגליים מספיקים. מחוץ לעיר האוטובוסים איטיים, ויום בצפון או בדרום הוא בעיקר נסיעה. לכן אזור אחד ביום, ולא יותר.",
-  "הבסיס ההגיוני הוא נאהה: משם יוצאים בבוקר, ובערב חוזרים לאכול בשוק או בסמטאות. החורף נעים לטיולים, והקיץ חם, לח ועם טייפונים. אישיגאקי ומיאקו הם עניין אחר לגמרי, בטיסה נפרדת, ויש להם עמוד משלהם."
+ "c": "jp",
+ "area": "west-japan",
+ "en": "Okinawa Main Island",
+ "local": "沖縄本島・那覇",
+ "he": "אוקינאווה: האי הראשי",
+ "pin": [
+  26.5,
+  127.9
  ],
- "forYou": {
-  "score": 4,
-  "why": "טירה, שווקים, כפרים, אריגה והיסטוריה שלא דומה ליפן ולקוריאה. פחות יתאים: בלי רכב הצפון והדרום איטיים, והקיץ קשה."
- },
- "climate": {
-  "station": "נאהה",
-  "url": "https://en.wikipedia.org/wiki/Naha",
-  "months": [
-   [
-    19.8,
-    66,
-    101.6
-   ],
-   [
-    20.2,
-    69,
-    114.5
-   ],
-   [
-    21.9,
-    71,
-    142.8
-   ],
-   [
-    24.3,
-    75,
-    161
-   ],
-   [
-    27,
-    78,
-    245.3
-   ],
-   [
-    29.8,
-    83,
-    284.4
-   ],
-   [
-    31.9,
-    78,
-    188.1
-   ],
-   [
-    31.8,
-    78,
-    240
-   ],
-   [
-    30.6,
-    75,
-    275.2
-   ],
-   [
-    28.1,
-    72,
-    179.2
-   ],
-   [
-    25,
-    69,
-    119.1
-   ],
-   [
-    21.5,
-    67,
-    110
-   ]
+ "tagline": "Old Ryukyu kingdom, postwar markets, stone villages and war memory",
+ "intro": "Okinawa was its own kingdom, Ryukyu, before Japan took it, then lived through a terrible 1945 battle and American rule. Without a car, Naha is easy but buses elsewhere are slow, so do one area a day, based in Naha.",
+ "weather": "November to March is most comfortable, about 20 to 25 degrees. May and June are very wet; June to September is hot, humid, with typhoon risk.",
+ "climate": [
+  [
+   19.8,
+   66,
+   101.6
   ],
-  "note": "נובמבר עד מרץ הכי נוחים, בסביבות 20 עד 25 מעלות. מאי ויוני גשומים מאוד, ומיוני עד ספטמבר חם ולח, עם סיכון לטייפונים."
+  [
+   20.2,
+   69,
+   114.5
+  ],
+  [
+   21.9,
+   71,
+   142.8
+  ],
+  [
+   24.3,
+   75,
+   161
+  ],
+  [
+   27,
+   78,
+   245.3
+  ],
+  [
+   29.8,
+   83,
+   284.4
+  ],
+  [
+   31.9,
+   78,
+   188.1
+  ],
+  [
+   31.8,
+   78,
+   240
+  ],
+  [
+   30.6,
+   75,
+   275.2
+  ],
+  [
+   28.1,
+   72,
+   179.2
+  ],
+  [
+   25,
+   69,
+   119.1
+  ],
+  [
+   21.5,
+   67,
+   110
+  ]
+ ],
+ "station": {
+  "name": "נאהה",
+  "url": "https://en.wikipedia.org/wiki/Naha"
  },
- "gettingThere": [
+ "getThere": [
   {
-   "from": "סיאול",
-   "how": "טיסה מאינצ'ון לשדה התעופה של נאהה. זה יעד עם טיסות בינלאומיות מדרום קוריאה."
+   "from": "Seoul",
+   "how": "Fly from Incheon to Naha Airport, which has international flights from South Korea."
   },
   {
-   "from": "טוקיו",
-   "how": "טיסה פנימית מהאנדה לנאהה. זה אחד הקווים העמוסים ביפן. אין רכבת."
+   "from": "Tokyo",
+   "how": "Domestic flight from Haneda to Naha, one of Japan's busiest routes. There is no train."
   }
  ],
- "gettingAround": "מונורייל יוי מחבר את שדה התעופה, מרכז נאהה, אומורומאצ'י ושורי. לשאר האי אוטובוסים, שרובם איטיים ולא תדירים: בדקי את שעת החזרה לפני שאת יוצאת. מונית קצרה חוסכת הרבה בקטעים האחרונים. לקודאקה ולזאמאמי מפליגים מהנמלים אזאמה וטומארי.",
+ "getAround": "The Yui monorail links the airport, central Naha, Omoromachi and Shuri. Elsewhere, slow and infrequent buses, so check the return first. Short taxis save much. Boats for Kudaka and Zamami.",
  "stay": [
   {
-   "area": "ליד תחנות מאקישי ואסאטו",
-   "why": "הכי נוח: מונורייל, שוק, אוכל בערב ורחוב מואר."
+   "area": "Near Makishi and Asato stations",
+   "why": "The handiest: monorail, market, evening food and a well-lit street."
   },
   {
-   "area": "ליד תחנת קנצ'ומאה",
-   "why": "קרוב לטרמינל האוטובוסים ולקווים לדרום ולצפון, ונוח ליציאה מוקדמת."
+   "area": "Near Kencho-mae station",
+   "why": "Close to the bus terminal and lines south and north, good for early starts."
   }
  ],
  "food": [
   {
-   "he": "סובה אוקינאווית",
+   "name": "Okinawa soba",
    "local": "沖縄そば",
-   "text": "אטריות חיטה בציר, עם חזיר. לא כוסמת, ולא דומה לסובה של טוקיו."
+   "text": "Wheat noodles in broth with pork. No buckwheat, and nothing like Tokyo soba."
   },
   {
-   "he": "גויה צ'אמפורו",
+   "name": "Goya champuru",
    "local": "ゴーヤーチャンプルー",
-   "text": "מוקפץ של מלון מר, טופו וביצה. מנה בסיסית כמעט בכל איזקאיה."
+   "text": "Stir-fried bitter melon, tofu and egg, on almost every izakaya menu."
   },
   {
-   "he": "ג'ימאמי טופו",
+   "name": "Jimami tofu",
    "local": "ジーマーミ豆腐",
-   "text": "טופו מבוטנים, רך ודביק. בשוק סקאאמאצ'י."
+   "text": "Soft, sticky peanut tofu. Try it at Sakaemachi Market."
   },
   {
-   "he": "טונה טרייה",
+   "name": "Fresh tuna",
    "local": "まぐろ",
-   "text": "בשוק טומארי איומאצ'י, בבוקר."
+   "text": "At Tomari Iyumachi market in the morning."
   },
   {
-   "he": "סאטה אנדגי",
+   "name": "Sata andagi",
    "local": "サーターアンダギー",
-   "text": "כדורי בצק מטוגנים ומתוקים, חטיף ליד כוס קפה."
+   "text": "Sweet fried dough balls, good with a coffee."
   },
   {
-   "he": "אווהאמורי",
+   "name": "Awamori",
    "local": "泡盛",
-   "text": "משקה אורז חזק של האיים. אם בא לך, במים או בקרח."
-  }
- ],
- "meet": [],
- "routes": [
-  {
-   "id": "okinawa-shuri-day",
-   "title": "ארמון ביום, שוק בלילה",
-   "summary": "שורי בבוקר, אבן ישנה בצהריים, ערב בסמטאות של תושבים.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "days": [
-    {
-     "title": "שורי וסקאאמאצ'י",
-     "main": "okinawa-shuri-castle",
-     "also": [
-      "okinawa-tamaudun",
-      "okinawa-shuri-kinjo",
-      "okinawa-sakaemachi"
-     ],
-     "text": "בטירה ב-8:30 עם משבצת שעה לאולם, משם לטאמאודון ולמדרכת האבן. אחרי מנוחה חוזרים במונורייל לאסאטו, לשוק סקאאמאצ'י. לא ביום ראשון, אז בנריה סגור."
-    }
-   ]
-  },
-  {
-   "id": "okinawa-rain",
-   "title": "יום של גשם בנאהה",
-   "summary": "דגים, מוזיאון ושוק מקורה, כמעט בלי להירטב.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "days": [
-    {
-     "title": "דגים, מוזיאון, שוק",
-     "main": "okinawa-museum",
-     "also": [
-      "okinawa-tomari",
-      "okinawa-makishi-market"
-     ],
-     "text": "בטומארי בסביבות 9:30, מונית קצרה למוזיאון באומורומאצ'י, ואחר הצהריים מונורייל למאקישי. לא ביום ראשון הרביעי בחודש."
-    }
-   ]
-  },
-  {
-   "id": "okinawa-two-days",
-   "title": "דרום ביום אחד, צפון ביום השני",
-   "summary": "שני ימי אוטובוס ארוכים: קדושה ומערה, ואז כרישי לווייתן וכפר.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    11,
-    12
-   ],
-   "days": [
-    {
-     "title": "נאנג'ו",
-     "main": "okinawa-sefa",
-     "also": [
-      "okinawa-world"
-     ],
-     "text": "יוצאים מוקדם לסייפה, קודם קונים כרטיס. אחר כך למערה. ביניהם כ-8 קילומטרים, ומונית חוסכת זמן רב. עד 5 בינואר 2027 בסייפה רואים רק את הכניסה."
-    },
-    {
-     "title": "מוטובו",
-     "main": "okinawa-churaumi",
-     "also": [
-      "okinawa-bise"
-     ],
-     "text": "אוטובוס 117 מוקדם, אקווריום עד אחרי הצהריים, ואז קילומטר וחצי צפונה לביסה. לבדוק את האוטובוס האחרון לפני שמתחילים."
-    }
-   ]
-  },
-  {
-   "id": "okinawa-three-days",
-   "title": "שלושה ימים: זיכרון, אי וקניות",
-   "summary": "דרום של מלחמה, אי קדוש קטן, ויום קליל של קפה וחנויות.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    11,
-    12
-   ],
-   "days": [
-    {
-     "title": "מאבוני",
-     "main": "okinawa-peace-park",
-     "also": [
-      "okinawa-himeyuri"
-     ],
-     "text": "אוטובוס דרך איטומאן לפארק השלום ולמוזיאון, ואם יש כוח גם מוזיאון הימיורי, כמה קילומטרים משם. בערב לא מתכננים שום דבר."
-    },
-    {
-     "title": "קודאקה",
-     "main": "okinawa-kudaka",
-     "also": [],
-     "text": "אוטובוס לנמל אזאמה, סירה, הליכה או אופניים באי, וחזרה אחר הצהריים. בודקים את שעת הסירה האחרונה לפני שיוצאים."
-    },
-    {
-     "title": "מינאטוגאווה וקומה",
-     "main": "okinawa-minatogawa",
-     "also": [
-      "okinawa-fukushuen",
-      "okinawa-kokusai"
-     ],
-     "text": "צהריים וקפה בין הבתים הלבנים, חזרה לנאהה לרחוב קוקוסאי, ובערב הגן המואר. לא ביום רביעי, אז הגן סגור."
-    }
-   ]
-  }
- ],
- "sources": [
-  {
-   "title": "首里城 - Wikipedia",
-   "url": "https://ja.wikipedia.org/wiki/%E9%A6%96%E9%87%8C%E5%9F%8E",
-   "lang": "ja"
-  },
-  {
-   "title": "Naha - Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Naha",
-   "lang": "en"
-  },
-  {
-   "title": "Naha Airport - Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Naha_Airport",
-   "lang": "en"
-  },
-  {
-   "title": "沖縄県立博物館・美術館",
-   "url": "https://okimu.jp/",
-   "lang": "ja"
+   "text": "The islands' strong rice spirit. If you fancy it, take it with water or ice."
   }
  ],
  "places": [
   {
    "id": "okinawa-shuri-castle",
-   "name": {
-    "he": "טירת שורי",
-    "local": "首里城",
-    "en": "Shuri Castle"
-   },
-   "summary": "ארמון מלכי ריוקיו, שהאולם הראשי שלו נשרף ב-2019 ונפתח מחדש בנובמבר 2026. עכשיו זה הדבר לראות באוקינאווה.",
-   "body": [
-    "זה לא עוד טירה יפנית. שורי הייתה הארמון של ממלכה נפרדת, עם שערים ואדום שמזכירים יותר את סין. **האולם הראשי המשוחזר נפתח לקהל ב-23 בנובמבר 2026**, אחרי שבע שנים, ולכן צפוי עניין גדול בתקופה הקרובה.",
-    "החלק שאת צריכה לסדר מראש הוא הכניסה לתוך האולם: היא לפי שעה, במשבצות של חצי שעה, בהזמנה באתר הכרטיסים הרשמי. אין על זה תוספת תשלום. כרטיסים ביום עצמו נמכרים רק אם נשאר מקום, אז אל תבני על זה.",
-    "השטח בגבעה, עם עליות ומדרגות בין שער לשער. זה לא טיול קשה, אבל בצהריים של קיץ הוא מתיש. שימי לב ששאר המבנים, כמו האולמות בצדדים, עדיין אמורים להיבנות מחדש בשנים הבאות, אז יהיו אזורים בעבודה.",
-    "את שער שוריי ואת שער האבן סונוהיאן רואים בחינם, אבל הפעם הייתי משלמת."
-   ],
-   "tip": "כרטיסי מרץ 2027 לאולם הראשי נפתחים ב-1 בינואר בחצות (שעון יפן), ובהמשך הם נפתחים ב-1 בחודש, חודשיים מראש, בשעה 13:00. שימי תזכורת.",
-   "category": "history",
-   "tags": [
-    "אתר חובה",
-    "ריוקיו",
-    "הזמנה מראש"
-   ],
-   "coords": [
+   "en": "Shuri Castle",
+   "local": "首里城",
+   "he": "טירת שורי",
+   "ll": [
     26.217,
     127.71937
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "沖縄県那覇市首里当蔵町",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 1000,
+   "fame": 5,
+   "fit": 5,
+   "rank": 1,
+   "short": "Ryukyu royal palace with a newly reopened hall",
+   "desc": "Not another Japanese castle: this was a separate kingdom's palace, with red buildings and gates that feel closer to China. The main hall, burnt in 2019, reopened on 23 November 2026, so expect big interest. Hill steps are tiring on summer middays.",
+   "do": [
+    {
+     "t": "Shureimon gate",
+     "x": "The symbol you see everywhere, on the way up from the station."
+    },
+    {
+     "t": "Courtyard and main hall",
+     "x": "Look at the facade from the striped courtyard, then enter at your booked time."
+    },
+    {
+     "t": "Agari-no-azana",
+     "x": "A paid-area lookout at the far edge with views over Naha."
+    }
+   ],
+   "eat": [],
+   "story": "The Sho dynasty ruled Ryukyu from here, trading with China, Japan and Southeast Asia. The castle burned several times, was wiped out in 1945, then held a university until the eighties. Rebuilt in 1992, the hall burned again before dawn on 31 October 2019.",
+   "best": "At the 8:30 opening on a weekday. Expect crowds at weekends and New Year.",
+   "tip": "Book a free hall slot on the official site. Slots for March 2027 open 1 January at midnight Japan time; later months two months ahead, on the 1st at 13:00.",
+   "skip": "Turning up without a time slot and hoping for a hall ticket.",
+   "getThere": "Yui monorail (ゆいレール) to Shuri Station, then an uphill walk to the gate.",
+   "hours": "Paid area 8:30-18:00, April to November until 19:00; last entry 30 minutes before",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥1,000 adult, including main hall",
+   "time": "2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "首里城公園 入場券のご案内",
@@ -330,10 +211,115 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-26",
-   "fit": 5,
-   "fitWhy": "ההיסטוריה הכי חשובה באי, בדיוק אחרי שנפתחה מחדש.",
-   "effort": "medium",
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://oki-park.jp/shurijo/ticket_guide/",
+    "title": "首里城公園 入場券のご案内"
+   }
+  },
+  {
+   "id": "okinawa-churaumi",
+   "en": "Okinawa Churaumi Aquarium",
+   "local": "沖縄美ら海水族館",
+   "he": "אקווריום צ'וראומי",
+   "ll": [
+    26.69437,
+    127.87804
+   ],
+   "cat": "animals",
+   "art": "garden",
+   "address": "沖縄県国頭郡本部町石川（海洋博公園内）",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 2180,
+   "fame": 5,
+   "fit": 4,
+   "rank": 2,
+   "short": "Whale sharks and mantas in one vast tank",
+   "desc": "Famous and good. The two-storey Kuroshio tank has whale sharks and mantas swimming above you, reached on a one-way descent from coral shallows to the deep. Over four hours of bus both ways without a car. If animals delight you, worth it.",
+   "do": [
+    {
+     "t": "Kuroshio Sea",
+     "x": "Sit and wait on floors 2 and 1; the sharks come round again."
+    },
+    {
+     "t": "The deep",
+     "x": "Deep-sea creatures in a dark hall at the end."
+    },
+    {
+     "t": "Outdoor pools",
+     "x": "Dolphins, turtles and manatees; you can leave and come back."
+    }
+   ],
+   "eat": [],
+   "story": "The aquarium sits in Ocean Expo Park on the Motobu peninsula. Its big tank was the world's largest until Georgia Aquarium opened in 2005. It was first in the world to keep whale sharks and mantas long term. Kuroshio is the warm current passing the region.",
+   "best": "At opening or after 15:00. Midday, holidays and Golden Week are crowded.",
+   "tip": "The cheaper Yanbaru Express (¥2,000) starts only at 10:10; bus 117 runs from 6:45. A night up north makes it easy.",
+   "skip": null,
+   "getThere": "Bus 117 from Naha Airport to 記念公園前, about 2 hours 15 minutes, ¥2,880, then 10 minutes on foot.",
+   "hours": "8:30-18:30, last entry 17:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥2,180 adult; bus about ¥2,000 to ¥2,880 each way",
+   "time": "a full day with travel",
+   "warn": null,
+   "sources": [
+    {
+     "title": "沖縄美ら海水族館 営業時間・休館日",
+     "url": "https://churaumi.okinawa/guide/hour/",
+     "lang": "ja"
+    },
+    {
+     "title": "美ら海水族館の料金と回り方",
+     "url": "https://eleschool-compass.com/taiken/daisuki/aquarium/churaumi.html",
+     "lang": "ja"
+    },
+    {
+     "title": "那覇空港から美ら海水族館へのバス",
+     "url": "https://okinawa-navi.jp/magazine/churaumi-airport-bus/",
+     "lang": "ja"
+    },
+    {
+     "title": "沖縄美ら海水族館 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B2%96%E7%B8%84%E7%BE%8E%E3%82%89%E6%B5%B7%E6%B0%B4%E6%97%8F%E9%A4%A8",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://churaumi.okinawa/guide/hour/",
+    "title": "沖縄美ら海水族館 営業時間・休館日"
+   }
+  },
+  {
+   "id": "okinawa-tamaudun",
+   "en": "Tamaudun Royal Mausoleum",
+   "local": "玉陵",
+   "he": "טאמאודון, קברי המלכים",
+   "ll": [
+    26.21831,
+    127.71475
+   ],
+   "cat": "history",
+   "art": "garden",
+   "address": "沖縄県那覇市首里金城町",
    "months": [
     1,
     2,
@@ -344,142 +330,208 @@
     11,
     12
    ],
-   "access": "מונורייל יוי (ゆいレール) לתחנת שורי, ומשם הליכה בעלייה עד השער.",
-   "story": "שושלת שו שלטה מכאן בממלכת ריוקיו, שסחרה עם סין, יפן ודרום-מזרח אסיה. הטירה נשרפה כמה פעמים, וב-1945 נמחקה בקרב על אוקינאווה. על ההריסות ישבה אחר כך אוניברסיטה, עד שנות השמונים. ב-1992 קם השחזור, וב-31 באוקטובר 2019, לפנות בוקר, אש כילתה את האולם שוב. האדום החדש הוא פיגמנט טבעי מאוקינאווה, בעקבות מחקר שנעשה מאז השחזור הקודם.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 5,
+   "rank": 3,
+   "short": "Stone palace tomb of the Ryukyu kings",
+   "desc": "Minutes from the castle, behind two stone walls, stands Okinawa's largest tomb of its kind: three gabled chambers, a courtyard strewn with coral fragments and stone lions above. Grey, quiet and built like a palace. Still a family grave, so speak softly and don't touch.",
    "do": [
     {
-     "t": "שער שוריי",
-     "x": "נכנסים דרכו בדרך מהתחנה. זה הסמל שמופיע בכל מקום."
+     "t": "Exhibit room",
+     "x": "Start here to learn the burial order and who lies where."
     },
     {
-     "t": "שער האבן סונוהיאן",
-     "x": "שער תפילה קטן משמאל לדרך, שבו המלכים ביקשו דרך בטוחה. הוא מוכר כמורשת עולמית."
+     "t": "Inscribed stone",
+     "x": "In the outer court, listing who may be buried here."
     },
     {
-     "t": "החצר והאולם הראשי",
-     "x": "עוצרים בחצר המפוספסת לראות את החזית, ונכנסים בשעה שהזמנת."
-    },
-    {
-     "t": "אגף אזאנה המזרחי",
-     "x": "נקודת תצפית בקצה השטח בתשלום, עם מבט על נאהה."
+     "t": "Inner court",
+     "x": "See the three chambers and find the lions."
     }
    ],
-   "best": "בפתיחה, ב-8:30, בימי חול. בסופי שבוע ובחגי ראש השנה צפוי עומס.",
-   "fame": 5,
-   "touristy": 5,
-   "crowd": "תיירים יפנים וזרים וקבוצות. בחודשים שאחרי הפתיחה מחדש גם הרבה תושבי אוקינאווה.",
-   "price": "¥1,000 למבוגרת, כולל האולם הראשי",
-   "priceAmount": 1000,
-   "hours": "האזור בתשלום 8:30-18:00, באפריל-נובמבר עד 19:00. כניסה אחרונה חצי שעה לפני",
-   "duration": "שעתיים",
-   "shot": "מהחצר, קצת באלכסון, כשגג הדרקונים והאדום בפריים. אור בוקר.",
-   "skip": "להגיע בלי משבצת שעה ולקוות שיהיה כרטיס לאולם."
-  },
-  {
-   "id": "okinawa-shuri-kinjo",
-   "name": {
-    "he": "מדרכת האבן של שורי קינג'ו",
-    "local": "首里金城町石畳道",
-    "en": "Shuri Kinjo Stone Path"
-   },
-   "summary": "קטע של דרך מלכותית ישנה, אבני גיר מבריקות בין חומות ובתי רעפים אדומים. כמה דקות מהטירה ושקט בהרבה.",
-   "body": [
-    "מי שיוצאת מהטירה ופונה לאוטובוס מפספסת את הקטע הכי אוקינאווי באזור. זה **קטע של 238 מטר** מדרך שירדה מהארמון אל הגשר בדרום העיר. רוב הדרך נהרסה במלחמה, והקטע הזה שוקם בשנות השמונים.",
-    "ההליכה היא בירידה, ויש קטעים תלולים עם מדרגות וחריצים נגד החלקה. אחרי גשם האבן חלקה מאוד, אז ביום כזה עדיף לוותר. בדרך יש בתים שאנשים גרים בהם, אז שקט ובלי להציץ לחצרות. בקיץ אין בירידה הרבה צל.",
-    "בצד הדרך נשאר חורש קטן של עצי אקאגי ענקיים, שריד ליער שכיסה פעם את שורי ונשרף ב-1945. זו עצירה של כמה דקות ששווה את הסטייה. אם הברכיים לא אוהבות ירידות, עושים רק את החלק העליון וחוזרים. בטירה הכול משוחזר ומסודר לקהל, וכאן יש דרך שאנשים עדיין משתמשים בה."
-   ],
-   "tip": "רדי מלמעלה למטה ולא להפך. בתחתית תמשיכי לכביש ותתפסי אוטובוס, במקום לטפס את הכול בחזרה.",
-   "category": "village",
-   "tags": [
-    "שקט",
-    "אבן ישנה",
-    "ליד הטירה"
-   ],
-   "coords": [
-    26.21601,
-    127.71522
-   ],
-   "address": "沖縄県那覇市首里金城町",
+   "eat": [],
+   "story": "King Sho Shin built it for his father in the early 16th century. Ryukyu custom was neither burial nor cremation: the body lay in the middle chamber, and years later family washed the bones and moved them to a stone urn. Kings and queens went east, others west.",
+   "best": "Morning, before or after the castle. Side light brings out the stone.",
+   "tip": "Look by the entrance for the easily missed memorial to high school students mobilised and killed in 1945.",
+   "skip": null,
+   "getThere": "Monorail to Shuri, about 15 minutes on foot; a few minutes from the castle.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "40 minutes",
+   "warn": null,
    "sources": [
-    {
-     "title": "首里金城町石畳道 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E9%A6%96%E9%87%8C%E9%87%91%E5%9F%8E%E7%94%BA%E7%9F%B3%E7%95%B3%E9%81%93",
-     "lang": "ja"
-    },
     {
      "title": "玉陵 - Wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E9%99%B5",
      "lang": "ja"
     },
     {
-     "title": "アカギ - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AB%E3%82%AE",
+     "title": "玉陵のアクセス - ウォーカープラス",
+     "url": "https://www.walkerplus.com/spot/ar1047s05246/price.html",
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "כפר בתוך העיר, בדיוק הטעם שלך, אבל יש ירידות.",
-   "effort": "medium",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "okinawa-nakijin",
+   "en": "Nakijin Castle Ruins",
+   "local": "今帰仁城跡",
+   "he": "טירת נאקיג'ין",
+   "ll": [
+    26.69078,
+    127.92978
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "沖縄県国頭郡今帰仁村今泊",
    "months": [
     1,
     2,
     3,
     4,
     11,
-    12,
-    10
+    12
    ],
-   "access": "מונורייל לתחנת שורי, כ-15 דקות ברגל. הכי נוח להגיע ישר מהטירה.",
-   "story": "הדרך נסללה סביב 1522, בימי המלך שו שין, כחלק מהדרך הרשמית מהארמון לגשר מדאנבאשי. אבני הגיר שחוקות ומבריקות, והחומות משני הצדדים נבנו בשיטה שמשלבת אבנים בזוויות. אותו מלך בנה לאביו את טאמאודון, קבר אבן גדול ליד הטירה, שבו הניחו את הגופה, ואחרי שנים רחצו את העצמות והעבירו אותן לכד.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 600,
+   "fame": 4,
+   "fit": 4,
+   "rank": 4,
+   "short": "Winding stone walls and late January cherries",
+   "desc": "Where Shuri is rebuilt, here you see the stone itself: limestone walls rising and falling along a northern ridge, no buildings, open sea above. One of Okinawa's largest fortress sites. There are uneven steps and little summer shade. Combining it with aquarium and Bise is too much.",
    "do": [
     {
-     "t": "מתחילים למעלה",
-     "x": "יורדים מהאזור של הטירה לכיוון דרום, לפי השלטים לאיששידאטאמי (石畳道)."
+     "t": "Cherry stairway",
+     "x": "Climb the central steps lined with sakura."
     },
     {
-     "t": "עצי האקאגי",
-     "x": "סוטים לחורש הקטן של העצים הגדולים, חלקם בני מאות שנים."
+     "t": "Upper bailey",
+     "x": "Follow the line of the walls and look out to sea."
     },
     {
-     "t": "טאמאודון בדרך",
-     "x": "אם לא ביקרת, הקבר המלכותי נמצא בדרך מהטירה ושייך גם הוא למורשת העולמית."
+     "t": "Village museum",
+     "x": "Same ticket: finds from China, Korea and Southeast Asia."
     }
    ],
-   "best": "בבוקר או לקראת השקיעה בחורף, כשהאור נמוך והקבוצות כבר הלכו.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "מטיילים יפנים, תושבים בסיבוב יומי ומעט זרים.",
-   "price": "בחינם",
-   "duration": "חצי שעה עד שעה",
-   "hidden": true,
-   "shot": "מלמטה למעלה, בעיקול שבו רואים גם חומה וגם גג אדום."
+   "eat": [],
+   "story": "In the 14th century Okinawa had three kingdoms. The northern one, Hokuzan, sat here and sent trade missions to China's emperor. King Sho Hashi, who united the island, took it in 1416. When Satsuma forces invaded from southern Japan in 1609, this was their first target.",
+   "best": "Late January and early February for blossom, though busier.",
+   "tip": "From central Nago, bus 66 is cheaper and faster than 65.",
+   "skip": null,
+   "getThere": "Bus 66 or 65 from Nago to 今帰仁城跡入口, then about 15 minutes on foot. A full day from Naha.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "¥600, village museum included",
+   "time": "an hour and a half",
+   "warn": null,
+   "sources": [
+    {
+     "title": "今帰仁城 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E5%B8%B0%E4%BB%81%E5%9F%8E",
+     "lang": "ja"
+    },
+    {
+     "title": "Nakijin Castle - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nakijin_Castle",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "okinawa-kokusai",
-   "name": {
-    "he": "רחוב קוקוסאי",
-    "local": "国際通り",
-    "en": "Kokusai-dori"
-   },
-   "summary": "הרחוב הראשי של נאהה, קילומטר ומשהו של חנויות ומסעדות. שווה כמעבר לשווקים, לא כיעד של יום.",
-   "body": [
-    "כולם שולחים לכאן, ואת צריכה לדעת מה זה: רחוב מזכרות. חולצות, חטיפים, פסלוני אריה (שיסה) ומסעדות עם תפריט לתיירים. הוא באורך **כ-1.6 קילומטרים**, מצומת המשרד המחוזי ועד אסאטו.",
-    "הדרך לעשות אותו טוב היא להשתמש בו כעמוד שדרה. נכנסים בקצה אחד, ובאמצע פונים לסמטה המקורה איצ'יבה הונדורי לכיוון השוק, ומשם לרחוב הקדרים. כך מקבלים את שלושתם בהליכה שטוחה ובקצב רגוע.",
-    "לקניות, המחירים והמוצרים חוזרים מחנות לחנות, אז אין סיבה לקנות בראשונה. בערב הוא מואר ועמוס, ומרגיש נוח להסתובב בו לבד. אם את מחפשת ארוחה טובה ולא יקרה, תתרחקי רחוב או שניים. יש לו גם ימים של מדרחוב, ואז נעים בו הרבה יותר, בלי אוטובוסים שעוברים לידך."
-   ],
-   "tip": "ביום ראשון הרביעי בחודש שוק מאקישי סגור, גם אם הרחוב עצמו מלא. אל תתכנני את שניהם לאותו יום.",
-   "category": "shop",
-   "tags": [
-    "קניות",
-    "ערב",
-    "מרכז"
-   ],
-   "coords": [
+   "en": "Kokusai-dori",
+   "local": "国際通り",
+   "he": "רחוב קוקוסאי",
+   "ll": [
     26.21521,
     127.6849
    ],
+   "cat": "shop",
+   "art": "food",
    "address": "沖縄県那覇市牧志",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 5,
+   "short": "Naha's main souvenir street",
+   "desc": "About 1.6 km of T-shirts, snacks, shisa lion figures and tourist menus. Use it as a spine, not a destination: walk in, turn into the covered Ichiba Hondori towards the market, then on to the pottery street. Lit, busy and comfortable alone at night.",
+   "do": [
+    {
+     "t": "Start at Kencho-mae",
+     "x": "Head east from the western end so the market is on your way."
+    },
+    {
+     "t": "Covered lane",
+     "x": "Turn into Ichiba Hondori and walk about 150 metres to Makishi Market."
+    },
+    {
+     "t": "End near Makishi",
+     "x": "Return to the street, go east and catch the monorail."
+    }
+   ],
+   "eat": [],
+   "story": "After the 1945 battle the Americans took old central Naha, and people rebuilt along this road. A cinema opened in 1948, the Ernie Pyle International Theatre, named for an American war correspondent, and the street took the word international, kokusai. Its speedy rise earned it the name Miracle Mile.",
+   "best": "Late afternoon, as heat drops and signs light up. Pedestrian days are much nicer.",
+   "tip": "Goods repeat shop to shop, so don't buy in the first. For a good cheap meal, go a street or two away.",
+   "skip": "Dinner at the first main-street restaurant with a show and an English sign.",
+   "getThere": "Monorail to Kencho-mae (west end) or Makishi (near the east end).",
+   "hours": null,
+   "closed": null,
+   "closedDays": [
+    {
+     "d": 0,
+     "n": [
+      4
+     ],
+     "m": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "part": true
+    }
+   ],
+   "price": null,
+   "time": "an hour",
+   "warn": null,
    "sources": [
     {
      "title": "国際通り - Wikipedia",
@@ -492,517 +544,65 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "נוח ומואר, אבל תיירותי מאוד.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מונורייל לתחנת קנצ'ומאה (בקצה המערבי) או מאקישי (ליד הקצה המזרחי).",
-   "story": "אחרי הקרב של 1945 לקחו האמריקאים את מרכז נאהה הישן, ואנשים התחילו לבנות מחדש לאורך הכביש הזה. ב-1948 נפתח כאן קולנוע בשם ארני פייל, על שם כתב מלחמה אמריקאי, שמו המלא היה 'התיאטרון הבינלאומי ארני פייל', ומהמילה 'בינלאומי' (קוקוסאי) קיבל הרחוב את שמו. על הקצב שבו קם מהאפר קוראים לו 'המייל של הנס'.",
-   "do": [
-    {
-     "t": "להתחיל ליד תחנת קנצ'ומאה",
-     "x": "מתחילים מהקצה המערבי ומתקדמים מזרחה, כך שהשוק נמצא בדרך."
-    },
-    {
-     "t": "לפנות לסמטה המקורה",
-     "x": "נכנסים לאיצ'יבה הונדורי (市場本通り), והולכים כ-150 מטר עד שוק מאקישי."
-    },
-    {
-     "t": "לסיים ליד מאקישי",
-     "x": "חוזרים לרחוב, ממשיכים מזרחה ותופסים שם את המונורייל."
-    }
-   ],
-   "best": "אחר הצהריים המאוחר, כשהחום יורד והשלטים נדלקים.",
-   "fame": 4,
-   "touristy": 5,
-   "crowd": "תיירים יפנים, טאיוואנים, קוריאנים ותלמידים בטיול שנתי. תושבים באים פחות.",
-   "duration": "שעה",
-   "skip": "ארוחת ערב במסעדה הראשונה עם מופע ושלט באנגלית ברחוב הראשי."
-  },
-  {
-   "id": "okinawa-makishi-market",
-   "name": {
-    "he": "שוק מאקישי הציבורי",
-    "local": "第一牧志公設市場",
-    "en": "Makishi Public Market"
-   },
-   "summary": "דגים צבעוניים וחזיר בקומה הראשונה, מסעדות שמבשלות לך את הקנייה בקומה השנייה. המטבח של נאהה תחת גג.",
-   "body": [
-    "הבניין חדש, נפתח במרץ 2023, אז אל תצפי לשוק מתקלף מהתמונות הישנות. בקומה הראשונה יש עשרות דוכנים של בשר, דגים, ירקות האי, חמוצים ועוגות דג.",
-    "הטריק המקומי הוא **מוצ'יאגה (持ち上げ)**: קונים דג או בשר למטה, ומעלים למסעדה בקומה השנייה שמבשלת אותו. משלמים פעמיים, על המצרך למטה ועל הבישול למעלה, והמחיר של הבישול תלוי בשיטה. לאחת שאוכלת לבד זה יכול לצאת יקר, כי דג שלם הוא הרבה. תשאלי מחיר לפני שאת אומרת כן, ואם זה לא מסתדר, פשוט תזמיני מהתפריט למעלה.",
-    "בואי לצהריים או מוקדם אחר הצהריים: הדוכנים למטה נסגרים לפי הקצב שלהם, והבישול של מה שקנית מפסיק לקבל הזמנות עוד לפני זה. לצילום מסודר בשוק צריך אישור מראש, ולדוכן שאת מצלמת כדאי לפנות עם חיוך ושאלה.",
-    "ראש השנה הירחי וחג האובון הישן זזים משנה לשנה, ולדוכנים יש גם ימי חופש משלהם. לכן אם השוק הוא עיקר היום, תבדקי באתר הרשמי את התאריך."
-   ],
-   "tip": "קני למטה משהו קטן, כמו קאמאבוקו או חתיכת חזיר האי, ותאכלי צהריים מהתפריט. ככה טועמים בלי לשלם על דג שלם.",
-   "category": "food",
-   "tags": [
-    "שוק",
-    "דגים",
-    "מוקה גשם"
-   ],
-   "coords": [
-    26.21455,
-    127.68829
-   ],
-   "address": "沖縄県那覇市松尾2丁目",
-   "sources": [
-    {
-     "title": "牧志公設市場 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E7%89%A7%E5%BF%97%E5%85%AC%E8%A8%AD%E5%B8%82%E5%A0%B4",
-     "lang": "ja"
-    },
-    {
-     "title": "第一牧志公設市場の歩き方",
-     "url": "https://naha-kokusai.churaneko.com/guide/kousetsu-ichiba-guide/",
-     "lang": "ja"
-    },
-    {
-     "title": "那覇市第一牧志公設市場",
-     "url": "https://www.makishi-public-market.jp/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "אוכל ושוק, תחת גג ובלי הליכה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מונורייל לתחנת מאקישי, ומשם כעשר דקות ברגל דרך הרחוב המקורה.",
-   "story": "השוק נולד מהשוק השחור שצמח אחרי המלחמה ליד תחנת האוטובוס קאינאן. דוכנים עלו אפילו מעל הנחל, וכל גשם גדול הציף אותם. ב-1950 העירייה שכרה שטח מהצבא האמריקאי והקימה שוק מסודר. הוא עבר מאז כמה גלגולים, והבניין הנוכחי הוא בן שלוש קומות עם כניסות משלושה רחובות.",
-   "do": [
-    {
-     "t": "סיבוב בקומה הראשונה",
-     "x": "לפני שקונים. מסתכלים על הדגים והחלקים של החזיר."
-    },
-    {
-     "t": "לשאול על מוצ'יאגה",
-     "x": "בדוכן עצמו: כמה הדג, ואיזו מסעדה למעלה."
-    },
-    {
-     "t": "לעלות לקומה 2",
-     "x": "מחכים לבישול או מזמינים מנה מהתפריט."
-    },
-    {
-     "t": "לצאת לסמטאות",
-     "x": "השוק ממשיך החוצה, ברחובות המקורים שסביבו."
-    }
-   ],
-   "best": "ביום חול בסביבות 11:30, לפני שהמסעדות למעלה מתמלאות.",
-   "fame": 4,
-   "touristy": 4,
-   "crowd": "תיירים רבים, ולצדם תושבים שקונים בשר ודגים. בקומה השנייה הרוב מבקרים.",
-   "closed": "יום ראשון הרביעי בחודש (לא בדצמבר), 1-3 בינואר, ראש השנה הירחי וחג האובון הישן",
-   "rain": true,
-   "duration": "שעה עד שעה וחצי",
-   "eat": [
-    {
-     "he": "חזיר שימה",
-     "local": "島豚",
-     "x": "חזיר מהאי, בדוכני הבשר בקומה הראשונה."
-    },
-    {
-     "he": "קאמאבוקו",
-     "local": "かまぼこ",
-     "x": "עוגת דג מטוגנת, אפשר לקנות אחת ולאכול בדרך."
-    }
-   ],
-   "skip": "להגיד כן למוצ'יאגה לפני ששמעת את שני המחירים."
-  },
-  {
-   "id": "okinawa-tsuboya",
-   "name": {
-    "he": "רחוב הקדרים צובויה",
-    "local": "壺屋やちむん通り",
-    "en": "Tsuboya Pottery Street"
-   },
-   "summary": "רחוב קצר של חנויות קרמיקה ומוזיאון קטן, כמה דקות מהשוק. אוקינאווה בקערה.",
-   "body": [
-    "צובויה היא השכונה שנתנה את השם לקרמיקה של אוקינאווה (יאצ'ימון, やちむん). עוברים אליה מקצה הרחובות המקורים של השוק, והרעש נחלש מיד.",
-    "יש שני סוגים עיקריים שכדאי להכיר לפני שנכנסים לחנות: אראיאצ'י, כלים גדולים ופשוטים בלי זיגוג, פעם לאווהאמורי ולמים, וג'ויאצ'י, הקערות והצלחות המזוגגות והמצוירות. **ספל או קערית קטנה** הם המזכרת הנכונה: זולה יחסית, שימושית ולא תופסת מקום במזוודה.",
-    "לא כל חנות מוכרת עבודה של הקדרים המקומיים, אז תשאלי מאיפה הכלי. המוזיאון לקרמיקה נמצא ברחוב עצמו וטוב להבין בו את ההבדלים לפני הקניות. אם את רוצה לראות תנורים בפעולה, זה כבר ביומיטן, בצפון, כי כאן כמעט הפסיקו להשתמש בתנורי העצים בגלל העשן בלב העיר.",
-    "שעה מספיקה, כולל המוזיאון, וזו תוספת קלה ליום השוק."
-   ],
-   "tip": "הסתכלי קודם בחנויות שבסמטאות הצדדיות ורק אז קני. הסגנונות שונים מאוד מחנות לחנות.",
-   "category": "art",
-   "tags": [
-    "קרמיקה",
-    "מזכרת",
-    "ליד השוק"
-   ],
-   "coords": [
-    26.21384,
-    127.69079
-   ],
-   "address": "沖縄県那覇市壺屋1丁目",
-   "sources": [
-    {
-     "title": "壺屋焼 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%A3%BA%E5%B1%8B%E7%84%BC",
-     "lang": "ja"
-    },
-    {
-     "title": "Tsuboya ware - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Tsuboya_ware",
-     "lang": "en"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "אמנות וקניות בקנה מידה קטן ושטוח.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    11,
-    12,
-    5,
-    10
-   ],
-   "access": "מונורייל לתחנת מאקישי, ומשם ברגל. מהשוק זו הליכה קצרה מזרחה.",
-   "story": "ב-1682 איחדה חצר המלוכה שלושה אזורי תנורים למקום אחד, כאן, ומאז זה היה מרכז הקדרות של ריוקיו. כלים מצובויה נשלחו עם אווהאמורי כמתנות לשוגון באדו. בתחילת המאה העשרים תנועת אמנות העם של יאנאגי מונייושי גילתה מחדש את הכלים, ואחרי 1945 ביקשו אנשים לחזור לכאן מוקדם, כי לא היו להם אפילו צלחות.",
-   "do": [
-    {
-     "t": "מוזיאון צובויה",
-     "x": "מתחילים בו, להבין אראיאצ'י מול ג'ויאצ'י."
-    },
-    {
-     "t": "הרחוב הראשי",
-     "x": "עוברים בין החנויות ומשווים צבעים וזיגוגים לפני שקונים."
-    },
-    {
-     "t": "סוטים לסמטאות",
-     "x": "חומות אבן ובתים ישנים, ושיסות על הגגות."
-    }
-   ],
-   "best": "בבוקר המאוחר, אחרי שהחנויות נפתחו ולפני ארוחת הצהריים בשוק.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "מטיילים יפנים וזרים שמחפשים כלים, הרבה פחות צפוף מקוקוסאי.",
-   "duration": "שעה",
-   "shot": "שיסה על גג רעפים בסמטה הצדדית, באור אחר צהריים."
-  },
-  {
-   "id": "okinawa-sakaemachi",
-   "name": {
-    "he": "שוק סקאאמאצ'י",
-    "local": "栄町市場",
-    "en": "Sakaemachi Market"
-   },
-   "summary": "שוק שכונתי ישן שביום מוכר ירקות ובערב נהיה סמטאות של ברים קטנים. שם אוכלים בנאהה כמו תושבים.",
-   "body": [
-    "זה המקום שהייתי בוחרת לערב. סבך סמטאות מקורות עם **כ-150 חנויות**, באווירה של שנות החמישים. ביום זה שוק רגוע של מזון ואוכל מוכן, ובערב נפתחים ברים וחנויות שתייה בעמידה.",
-    "גם כשבאים לבד, בר עמידה הוא דבר טוב: יושבים ליד הדלפק, מזמינים צלחת קטנה, ואנשים מדברים. בבר העמידה סקאאמאצ'י נישיגוצ'י שוטן (栄町西口商店) יש צלחת שמרכזת מטעמים של אוקינאווה, ב-¥1,300. ב==בנריה (べんりや) מזמינים גיוזה==, 8 יחידות ב-¥770. אל תבואי ביום ראשון בשביל זה, הוא סגור.",
-    "לבוא ב-17:00 ולא מאוחר מדי. הסמטאות צרות, ואם את לא רוצה להישאר בין שיכורים, חזרה למונורייל לפני אמצע הלילה מספיקה.",
-    "תצביעי על מה שהשכנים אוכלים, או תגידי שם של מנה. אם את רוצה להתחיל ברוגע, יש גם בית קפה קטן, COFFEE potohoto, עם קפה מ-¥250, פתוח מ-10:00 וסגור בראשון."
-   ],
-   "tip": "לכל מקום יום סגירה אחר, ולכן ערב באמצע השבוע, חמישי למשל, נותן יותר דלתות פתוחות.",
-   "category": "night",
-   "tags": [
-    "שוק לילה",
-    "מקומיים",
-    "ברים קטנים"
-   ],
-   "coords": [
-    26.21724,
-    127.69704
-   ],
-   "address": "沖縄県那覇市安里388",
-   "sources": [
-    {
-     "title": "栄町市場 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%A0%84%E7%94%BA%E5%B8%82%E5%A0%B4",
-     "lang": "ja"
-    },
-    {
-     "title": "栄町市場のお店 - まっぷる",
-     "url": "https://www.mapple.net/article/51445/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "שוק, אוכל ושתייה בדלפק, בקנה מידה קטן ושכונתי.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מונורייל לתחנת אסאטו, והשוק ממש לידה.",
-   "story": "השוק הוקם ב-1955 כחלק מתוכנית לבנות כאן אזור מסחרי חדש, בשנים שבהן נאהה עוד קמה מהמלחמה. הוא לא עבר שיפוץ גדול שהפך אותו לאטרקציה, ולכן נשארו בו גגות נמוכים, שלטים ישנים וחנויות משפחתיות ליד ברים חדשים. העיר סביב התחלפה, והשוק נשאר שוק של שכנים.",
-   "do": [
-    {
-     "t": "סיבוב ראשון בסמטאות",
-     "x": "לפני שמתיישבים, לראות איפה יש מקום בדלפק."
-    },
-    {
-     "t": "צלחת ראשונה",
-     "x": "בבר עמידה, עם משקה קל."
-    },
-    {
-     "t": "גיוזה",
-     "x": "בבנריה מזמינים מנה, מ-17:00 ולא ביום ראשון."
-    },
-    {
-     "t": "אווהאמורי",
-     "x": "אם בא לך, כוס קטנה במים. זה משקה חזק."
-    }
-   ],
-   "best": "מ-18:00 בערב באמצע השבוע. בשישי ובשבת צפוף יותר.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "תושבים אחרי העבודה, ומעט מטיילים שמכירים.",
-   "duration": "שעתיים",
-   "hidden": true,
-   "rain": true,
-   "eat": [
-    {
-     "he": "גיוזה",
-     "local": "餃子",
-     "x": "אצל べんり屋 玉玲瓏, 8 ב-¥770. פתוח 17:00-23:00, סגור בימי ראשון."
-    },
-    {
-     "he": "סובה אוקינאווית",
-     "local": "沖縄そば",
-     "x": "ב-栄町ボトルネック, ¥600. מ-18:00, סגור בימי שלישי."
-    },
-    {
-     "he": "ג'ימאמי טופו",
-     "local": "ジーマーミ豆腐",
-     "x": "טופו בוטנים רך, מתוק-מלוח, בדוכן かのう家."
-    }
-   ],
-   "safety": "סמטאות עם ברים. נעים בשעות הערב, ומאוחר בלילה חוזרים במונורייל או במונית."
-  },
-  {
-   "id": "okinawa-museum",
-   "name": {
-    "he": "המוזיאון המחוזי ומוזיאון האמנות",
-    "local": "沖縄県立博物館・美術館",
-    "en": "Okinawa Prefectural Museum and Art Museum"
-   },
-   "summary": "מוזיאון היסטוריה ומוזיאון אמנות בבניין אחד, בשכונה החדשה של נאהה. התשובה ליום של גשם או לחות.",
-   "body": [
-    "המקומיים קוראים לו אוקימיו (OkiMu). **בניין אחד, שני מוזיאונים**: חלק של היסטוריה, טבע ותרבות של האיים, וחלק של אמנות. נפתח ב-2007, והמבנה הלבן עם החלונות הקטנים נראה כמו חומת טירה.",
-    "אם יש לך כוח רק לאחד, קחי את ההיסטוריה. זה המקום להבין מה הייתה ממלכת ריוקיו, ולמה אוקינאווה לא מרגישה כמו קיושו. אחרי זה הטירה, השוק והמלחמה מתחברים לסיפור אחד. לכן כדאי לשבץ אותו ביום הראשון, או ביום הגשום הראשון.",
-    "אגף האמנות מציג אמנים מאוקינאווה ומחוצה לה, ומתחלפות בו תערוכות, אז בדקי מה מוצג לפני שאת קונה כרטיס נוסף. מסביב זו שכונת אומורומאצ'י, עם קניונים, כך שאפשר להישאר במזגן עד שהגשם עובר."
-   ],
-   "tip": "יש ימים שהמוזיאון פתוח עד 20:00, ואז הוא תוכנית טובה לערב גשום. השעות של אותו יום מופיעות בראש האתר שלו. באותה הזדמנות בדקי שזה לא יום סגירה.",
-   "category": "art",
-   "tags": [
-    "מוזיאון",
-    "מוקה גשם",
-    "ריוקיו"
-   ],
-   "coords": [
-    26.22716,
-    127.69372
-   ],
-   "address": "沖縄県那覇市おもろまち3丁目1番1号",
-   "sources": [
-    {
-     "title": "沖縄県立博物館・美術館",
-     "url": "https://okimu.jp/",
-     "lang": "ja"
-    },
-    {
-     "title": "沖縄県立博物館・美術館 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%B2%96%E7%B8%84%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8%E3%83%BB%E7%BE%8E%E8%A1%93%E9%A4%A8",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "הקשר להיסטוריה של האי, במזגן.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מונורייל לתחנת אומורומאצ'י, ומשם ברגל.",
-   "story": "המוזיאון הקודם ישב בשורי בבניין שהזדקן, והתוכנית להוסיף לו מוזיאון אמנות נתקעה שנים. אמנים באוקינאווה דרשו מוזיאון משלהם עוד משנות השישים, אבל התקציב הענק הוקפא כשהכלכלה היפנית קרסה. רק אחרי קיצוץ גדול נבנה הבניין המשותף, ונפתח ב-2007. לכן הבניין שאת עומדת מולו הוא גם ניצחון של אנשים שלא ויתרו על הרעיון.",
-   "do": [
-    {
-     "t": "אגף ההיסטוריה",
-     "x": "מתחילים כאן, והולכים לפי סדר הזמן עד המאה העשרים."
-    },
-    {
-     "t": "אגף האמנות",
-     "x": "אם התערוכה הנוכחית מעניינת אותך."
-    },
-    {
-     "t": "החנות",
-     "x": "מזכרות שקשורות לאוסף, לפני שיוצאים."
-    }
-   ],
-   "best": "בצהריים של יום חם או גשום.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "משפחות מקומיות, תלמידים ומטיילים שברחו מהגשם.",
-   "duration": "שעתיים",
-   "rain": true
-  },
-  {
-   "id": "okinawa-tomari",
-   "name": {
-    "he": "שוק הדגים טומארי איומאצ'י",
-    "local": "泊いゆまち",
-    "en": "Tomari Iyumachi Fish Market"
-   },
-   "summary": "שוק דגים בנמל, עם סוחרים שמוכרים את השלל של היום. ארוחת בוקר של טונה בזול יחסית לשוק התיירים.",
-   "body": [
-    "איומאצ'י זה בניב המקומי 'עיר הדגים'. בתוך נמל הדייגים טומארי יושבים **24 סוחרים** שמוכרים את מה שעלה באותו יום: דגים צבעוניים של המים החמים וגושים אדומים של טונה.",
-    "זה לא מקום יפה, וזה בסדר. רצפה רטובה, קופסאות קלקר ואנשים שקונים לבית. בשבילך, העניין הוא לקנות מגש סשימי או קערת אורז עם טונה ולאכול אותה. בחלק האחורי יש חדר פירוק עם קיר זכוכית, ואם תתזמני נכון תראי איך מפרקים טונה שלמה.",
-    "הפתיחה ב-6:00, ואחרי הצהריים המבחר מתדלדל, וחלק מהדוכנים נסגרים כשנגמר להם. לכן זו **תוכנית לבוקר**. אפשר לחבר אותו עם המוזיאון באומורומאצ'י, שנמצא לא רחוק.",
-    "אל תחשבי על זה כעל מסעדה. לא בטוח שיהיה לך כיסא נוח, ואנגלית לא תשמעי הרבה. מי שלא אוהבת ריח של דגים, שתדלג ותלך למאקישי."
-   ],
-   "tip": "בואי לפני 11:00. אחר כך המגשים הטובים כבר נמכרו, ואת נשארת עם מה שנשאר.",
-   "category": "food",
-   "tags": [
-    "דגים",
-    "בוקר",
-    "טונה"
-   ],
-   "coords": [
-    26.23007,
-    127.68025
-   ],
-   "address": "沖縄県那覇市港町1丁目1-18",
-   "sources": [
-    {
-     "title": "泊いゆまち",
-     "url": "https://www.tomariiyumachi.com/",
-     "lang": "ja"
-    },
-    {
-     "title": "泊漁港 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%B3%8A%E6%BC%81%E6%B8%AF",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "שוק אמיתי, אוכל טוב, בלי תפאורה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מהמרכז זו נסיעה קצרה במונית לנמל טומארי. אפשר גם ברגל מתחנות המונורייל שבאזור, אבל זו הליכה ארוכה יותר.",
-   "story": "הנמל של טומארי הוא נמל הדייגים של נאהה, ומכאן מגיע הדג אל שולחנות העיר. השוק מאפשר לאנשים פרטיים לקנות ישר מהסוחרים הסיטונאים, בלי לעבור דרך סופר או מסעדה. לכן תראי כאן גם טבחים וגם סבתות. אם תסתכלי על המחירים, תביני למה תושבים טורחים להגיע עד לנמל.",
-   "do": [
-    {
-     "t": "סיבוב בין הדוכנים",
-     "x": "להשוות מגשים ומחירים לפני שקונים."
-    },
-    {
-     "t": "חדר הפירוק",
-     "x": "מציצים דרך הזכוכית בסוף האולם."
-    },
-    {
-     "t": "לאכול",
-     "x": "מגש טרי עם רוטב סויה, במקום."
-    }
-   ],
-   "best": "בין 9:00 ל-11:00, כשהמבחר מלא.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "תושבים, טבחים ומטיילים שקוראים על אוכל.",
-   "hours": "6:00-18:00, חלק מהדוכנים נסגרים מוקדם יותר",
-   "duration": "שעה",
-   "hidden": true,
-   "rain": true,
-   "eat": [
-    {
-     "he": "טונה",
-     "local": "まぐろ",
-     "x": "מגש או קערה מאחד הדוכנים, לפי מה שעלה באותו יום."
-    }
-   ]
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "okinawa-sefa",
-   "name": {
-    "he": "סייפה אוטאקי",
-    "local": "斎場御嶽",
-    "en": "Sefa-utaki"
-   },
-   "summary": "המקום הקדוש ביותר בממלכת ריוקיו: יער וסלעי ענק, בלי שום מבנה. עד 5 בינואר 2027 רואים רק את הכניסה.",
-   "body": [
-    "אם את מצפה למקדש, אין כאן. אוטאקי הוא חורשה קדושה, ו**הקדושה היא בסלעים ובעצים**. בימים רגילים הולכים בשביל אבן ביער, בין משטחים עם מזבחות אבן נמוכים, עד למעבר בין שני סלעים עצומים שנשענים זה על זה.",
-    "**מ-2 בנובמבר 2026 עד 5 בינואר 2027 יש הגבלת כניסה:** מגיעים רק עד השער הפנימי הראשון (אוג'וגוצ'י), והכניסה חינם. אז בתקופה הזאת אל תיסעי במיוחד.",
-    "זה מקום שמתפללים בו עד היום. מבקשים להתלבש בצניעות ולא לקחת אבן או עלה. החלק הפנימי ביותר סגור תמיד. ההגעה מנאהה באוטובוס לוקחת זמן, לכן זה הדבר הגדול של היום."
-   ],
-   "tip": "בימים רגילים קונים כרטיס בקופה, כ-500 מטר לפני הכניסה, אז עוצרים בה קודם. אחרי גשם האבנים חלקות מאוד.",
-   "category": "history",
-   "tags": [
-    "אונסק\"ו",
-    "יער",
-    "שקט"
-   ],
-   "coords": [
+   "en": "Sefa-utaki",
+   "local": "斎場御嶽",
+   "he": "סייפה אוטאקי",
+   "ll": [
     26.17336,
     127.82741
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "沖縄県南城市知念",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 600,
+   "fame": 4,
+   "fit": 4,
+   "rank": 6,
+   "short": "Ryukyu's holiest forest, limited until January",
+   "desc": "No shrine building: a sacred grove where rocks and trees are the holy thing. Normally a forest stone path leads past low altars to a passage between two huge leaning rocks. It is still a place of prayer. Until 5 January 2027 you only reach the first inner gate.",
+   "do": [
+    {
+     "t": "Ujoguchi gate",
+     "x": "Commoners once stopped here."
+    },
+    {
+     "t": "Prayer spots",
+     "x": "Walk quietly in path order."
+    },
+    {
+     "t": "Two great rocks",
+     "x": "The triangular passage is the heart. Do not touch or enter closed areas."
+    }
+   ],
+   "eat": [],
+   "story": "Sefa means roughly the highest. By tradition the creator goddess Amamikiyo descended here. The kingdom's high priestess, Kikoe-ogimi, led the rites and was invested here. Men did not enter, and even the king had to arrange his sleeves like a woman's to pass the inner gate.",
+   "best": "A weekday morning.",
+   "tip": "Buy tickets first at the office about 500 metres before the entrance. Dress modestly and take no stone or leaf. Stones are slippery after rain.",
+   "skip": null,
+   "getThere": "Bus from Naha towards Nanjo to 斎場御嶽入口, then walk. Make it the day's main outing.",
+   "hours": "9:00-17:30 November to February, 9:00-18:00 March to October; tickets until 45 minutes before",
+   "closed": "Lunar calendar rest days; in 2027, 5-7 June and 29-31 October",
+   "closedDays": [],
+   "price": "¥600 adult; free during the limit until 5 January 2027",
+   "time": "an hour",
+   "warn": null,
    "sources": [
     {
      "title": "斎場御嶽 - Wikipedia",
@@ -1030,91 +630,22 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "היסטוריה ואווירה, בהליכה קצרה אבל חלקה.",
-   "effort": "medium",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    11,
-    12
-   ],
-   "access": "אוטובוס מנאהה לכיוון נאנג'ו, לתחנת סייפה אוטאקי איריגוצ'י (斎場御嶽入口), ומשם ברגל.",
-   "story": "סייפה פירושו בערך 'הגבוה ביותר'. לפי המסורת, אמאמיקיו, אלת הבריאה, ירדה כאן. את הטקסים ניהלה הכוהנת הגדולה של הממלכה, קיקוה אוגימי, שכאן גם הוכתרה. גברים לא נכנסו, ואפילו המלך היה צריך לסדר את שרוולי בגדו כמו אישה כדי לעבור את השער הפנימי.",
-   "do": [
-    {
-     "t": "קופת הכרטיסים",
-     "x": "עוצרים בה קודם, ומשם הולכים לכניסה."
-    },
-    {
-     "t": "שער אוג'וגוצ'י",
-     "x": "כאן נעצרו פעם האנשים הפשוטים."
-    },
-    {
-     "t": "פינות התפילה",
-     "x": "הולכים בשקט לפי סדר השביל."
-    },
-    {
-     "t": "שני הסלעים",
-     "x": "המעבר המשולש הוא הלב, כשאין הגבלה. לא נוגעים ולא נכנסים לאזור הסגור."
-    }
-   ],
-   "best": "בבוקר ביום חול.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "תושבים שמתפללים, מטיילים יפנים וקבוצות מאורגנות.",
-   "duration": "שעה",
-   "shot": "רק מחוץ לאזורי התפילה עצמם, ובלי להפריע למי שמתפלל.",
-   "price": "¥600 למבוגרת (חינם בזמן ההגבלה עד 5.1.2027)",
-   "priceAmount": 600,
-   "hours": "נובמבר-פברואר 9:00-17:30, מרץ-אוקטובר 9:00-18:00. כרטיסים עד 45 דקות לפני הסגירה",
-   "closed": "ימי מנוחה לפי הלוח הירחי. ב-2027: 5 עד 7 ביוני ו-29 עד 31 באוקטובר"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "okinawa-world",
-   "name": {
-    "he": "אוקינאווה וורלד ומערת גיוקוסן",
-    "local": "おきなわワールド・玉泉洞",
-    "en": "Okinawa World and Gyokusendo Cave"
-   },
-   "summary": "פארק תרבות עם מערת נטיפים ענקית מתחתיו ומופעי תיפוף. תיירותי, אבל המערה שווה.",
-   "body": [
-    "זה פארק מסחרי, עם כפר מלאכות, חנויות ומופעים. הסיבה לבוא היא **מערת גיוקוסן**, אחת ממערות הנטיפים הגדולות ביפן, שנמצאת כ-40 מטר מתחת לאדמה. יש בה גם מדרגות נעות, כך שלא צריך לטפס את כל הדרך בחזרה.",
-    "המקום מתאים ליום של גשם או שמש קשה, כי חלק גדול מהביקור מתחת לאדמה. בתוך המערה לח, אז אל תצפי להקלה מהלחות.",
-    "מחוץ למערה יש אייסה (エイサー), ריקוד תופים של אוקינאווה, וסדנאות מלאכה. תכנני שלוש שעות לפחות אם את רוצה מופע, סיבוב ומערה. אם הזמן קצר ושאר הדברים לא מושכים אותך, אפשר לוותר על כל הפארק ולהישאר עם סייפה והאנדרטאות. יש גם פינה לצילום עם נחשים, ואין שום חובה לעצור שם.",
-    "הכניסה משתנה לפי מה שכולל הכרטיס, אז תחליטי מראש אם את רוצה רק את המערה או גם את המופעים. ואם כבר הגעת לדרום האי, זה זוג טוב עם סייפה."
+   "id": "okinawa-american-village",
+   "en": "Mihama American Village",
+   "local": "美浜アメリカンビレッジ",
+   "he": "אמריקן וילג' במיהאמה",
+   "ll": [
+    26.31618,
+    127.75667
    ],
-   "tip": "תראי קודם את המופע ורק אז תרדי למערה, אבל קחי בחשבון שאחרי המופע הכניסה למערה מתמלאת לכמה דקות.",
-   "category": "games",
-   "tags": [
-    "מערה",
-    "מוקה גשם",
-    "מופע"
-   ],
-   "coords": [
-    26.13983,
-    127.74901
-   ],
-   "address": "沖縄県南城市玉城字前川",
-   "sources": [
-    {
-     "title": "おきなわワールド",
-     "url": "https://www.gyokusendo.co.jp/okinawaworld/",
-     "lang": "ja"
-    },
-    {
-     "title": "玉泉洞 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E6%B3%89%E6%B4%9E",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "כיף ונוח, אבל מסחרי ולא ממש זול.",
-   "effort": "easy",
+   "cat": "shop",
+   "art": "village",
+   "address": "沖縄県中頭郡北谷町美浜",
    "months": [
     1,
     2,
@@ -1129,56 +660,116 @@
     11,
     12
    ],
-   "access": "אוטובוס מנאהה לנאנג'ו, לתחנת גיוקוסנדו-מאה (玉泉洞前) שליד הכניסה.",
-   "story": "רשת המערות כאן נמשכת קילומטרים מתחת לדרום האי, לאורך נחל תת קרקעי. רק חלק ממנה פתוח לציבור. המערה נפתחה למבקרים ב-28 באפריל 1972, שבועות לפני שאוקינאווה חזרה משלטון אמריקאי ליפן, וב-1987 הוסיפו בה מדרגות נעות, שהוגדרו הראשונות בעולם בתוך מערה.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 7,
+   "short": "Colourful shopping town for sunset",
+   "desc": "About 200 shops, candy-coloured buildings, cinema, restaurants and music on land returned from a US base. Wholly planned: not for Ryukyu, but good for a light evening after days of history. The Ferris wheel in old photos came down in 2022.",
    "do": [
     {
-     "t": "המופע",
-     "x": "בודקים בכניסה את שעות האייסה ומתכננים סביבן."
+     "t": "Depot Island",
+     "x": "Start in the colourful lanes by daylight, with mostly local shops."
     },
     {
-     "t": "המערה",
-     "x": "הולכים במסלול המואר, בלי למהר."
+     "t": "Boardwalk",
+     "x": "Get onto the deck over the water before sunset."
     },
     {
-     "t": "כפר המלאכות",
-     "x": "בתים ישנים וסדנאות, לעבור בו בדרך החוצה."
+     "t": "Sunset Beach",
+     "x": "Carry on to the beach and wait for the sun."
     }
    ],
-   "best": "בבוקר ביום חול, לפני אוטובוסי הטיולים.",
-   "fame": 4,
-   "touristy": 4,
-   "crowd": "קבוצות מאורגנות, משפחות ותלמידים. אוטובוסים של טיולים.",
-   "duration": "3 שעות",
-   "rain": true,
-   "skip": "לעצור לצילום עם הנחש בדרך למערה."
+   "eat": [],
+   "story": "After the war more than half of Chatan town became US bases. In 1981 an airfield and firing range on the coast were returned, and the town reclaimed more land. Rather than hide the American presence, it made a style of it, opening Okinawa's first multiplex here in 1997.",
+   "best": "From an hour before sunset. Weekends are very crowded.",
+   "tip": "Use the Kuwae stop, 3 minutes' walk, and check the last bus before dinner.",
+   "skip": null,
+   "getThere": "Bus 20, 28 or 29 from Naha, or 120 from the airport, to 桑江.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free entry",
+   "time": "3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "美浜タウンリゾート・アメリカンビレッジ - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E6%B5%9C%E3%82%BF%E3%82%A6%E3%83%B3%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%E3%83%BB%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%83%B3%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8",
+     "lang": "ja"
+    },
+    {
+     "title": "Chatan, Okinawa - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chatan,_Okinawa",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "okinawa-himeyuri",
-   "name": {
-    "he": "מוזיאון השלום הימיורי",
-    "local": "ひめゆり平和祈念資料館",
-    "en": "Himeyuri Peace Museum"
-   },
-   "summary": "הסיפור של תלמידות שגויסו לטפל בפצועים בקרב על אוקינאווה. קשה, ברור, ומספר את האי מבפנים.",
-   "body": [
-    "זה המקום שהייתי בוחרת אם את רוצה להבין את אוקינאווה של היום. תלמידות ומורות משני בתי ספר לבנות נשלחו ב-1945 לשמש כוח עזר בבית חולים צבאי שעבד בתוך מערות. רובן היו צעירות מאוד.",
-    "בתוך המוזיאון יש שחזור בגודל אמיתי של מערת בית החולים, עדויות מצולמות של ניצולות, וחדר שקירותיו מכוסים בתמונות של מי שנהרגה, עם כמה שורות על כל אחת. ==את החדר הזה אל תעברי מהר==.",
-    "מחוץ למוזיאון עומד מגדל הימיורי, אנדרטה על פתח אחת המערות. הוא פתוח גם כשהמוזיאון סגור. כמה קילומטרים משם, בפארק השלום במאבוני, חקוקים על קירות אבן שחורים שמות של יותר מ-240 אלף הרוגים מכל הצדדים, כולל קוריאנים. זה יום כבד, אז אל תשימי אחריו שום דבר רועש.",
-    "כדאי לקרוא לפני כן שני דברים על הקרב, או לעבור קודם במוזיאון בנאהה, כדי שהמקומות והתאריכים יגידו לך משהו."
-   ],
-   "tip": "הגיעי לפחות שעה וחצי לפני הסגירה ב-17:25. הכניסה האחרונה ב-17:00, ואז אין זמן לקרוא.",
-   "category": "history",
-   "tags": [
-    "זיכרון",
-    "מוזיאון",
-    "איטומאן"
-   ],
-   "coords": [
+   "en": "Himeyuri Peace Museum",
+   "local": "ひめゆり平和祈念資料館",
+   "he": "מוזיאון השלום הימיורי",
+   "ll": [
     26.0965,
     127.69034
    ],
+   "cat": "history",
+   "art": "museum",
    "address": "沖縄県糸満市字伊原671-1",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 8,
+   "short": "Schoolgirls sent to nurse in battle caves",
+   "desc": "Girls and teachers from two schools were sent in 1945 to help a military hospital working inside caves. A life-size cave replica, filmed survivor testimony and a room of photos of the dead tell it. The place to understand today's Okinawa. Heavy.",
+   "do": [
+    {
+     "t": "Memorial tower",
+     "x": "At the mouth of a cave, open even when the museum is shut."
+    },
+    {
+     "t": "Museum in order",
+     "x": "School, hospital, then dispersal."
+    },
+    {
+     "t": "Photo room",
+     "x": "Go slowly and read several stories to the end."
+    }
+   ],
+   "eat": [],
+   "story": "The name joins the titles of the two schools' magazines. On 24 March 1945, 222 pupils and 18 teachers left for the hospital. In June, as the front collapsed, they were ordered to disperse into the shelling, and most who died did so after that order.",
+   "best": "A morning, not on a day when you are rushing.",
+   "tip": "Arrive at least 90 minutes before closing. Reading a little about the battle first, or visiting the Naha museum, helps.",
+   "skip": null,
+   "getThere": "Bus south from Naha via Itoman to ひめゆりの塔. There is a change, so leave early.",
+   "hours": "9:00-17:25, last entry 17:00",
+   "closed": "Open all year, except in typhoons",
+   "closedDays": [],
+   "price": null,
+   "time": "an hour and a half",
+   "warn": null,
    "sources": [
     {
      "title": "ひめゆり平和祈念資料館",
@@ -1196,10 +787,22 @@
      "lang": "en"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "היסטוריה חזקה, בלי הליכה. לא ליום שבא לך קליל.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "okinawa-makishi-market",
+   "en": "Makishi Public Market",
+   "local": "第一牧志公設市場",
+   "he": "שוק מאקישי הציבורי",
+   "ll": [
+    26.21455,
+    127.68829
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "沖縄県那覇市松尾2丁目",
    "months": [
     1,
     2,
@@ -1214,81 +817,478 @@
     11,
     12
    ],
-   "access": "אוטובוס מנאהה לדרום דרך איטומאן, לתחנת ימיורי נו טו (ひめゆりの塔). בדרך יש החלפה, אז צאי מוקדם.",
-   "story": "השם מחבר שמות של כתבי העת של שני בתי הספר. ב-24 במרץ 1945 יצאו 222 תלמידות ו-18 מורים ומורות לבית החולים. ביוני, כשהחזית קרסה, קיבלו פקודה להתפזר, לתוך ההפגזות. רוב ההרוגות מתו אחרי הפקודה הזאת. ב-19 ביוני הותקפה מערת הניתוחים השלישית, שמעליה עומדת היום האנדרטה.",
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 5,
+   "rank": 9,
+   "short": "Buy fish downstairs, have it cooked upstairs",
+   "desc": "Naha's kitchen under one roof, in a new building opened in March 2023. Dozens of stalls sell meat, fish, island vegetables and pickles. With mochiage you buy below and a second-floor restaurant cooks it, paying twice, which gets pricey alone.",
    "do": [
     {
-     "t": "האנדרטה",
-     "x": "עוצרים ליד פתח המערה."
+     "t": "Look first",
+     "x": "Tour the ground floor fish and pork cuts before buying."
     },
     {
-     "t": "המוזיאון",
-     "x": "לפי הסדר: בית הספר, בית החולים, ההתפזרות."
+     "t": "Ask both prices",
+     "x": "Ask the stall what the fish costs and which restaurant cooks it."
     },
     {
-     "t": "חדר התמונות",
-     "x": "קוראים כמה סיפורים עד הסוף."
-    },
-    {
-     "t": "קירות השמות",
-     "x": "אם נשאר כוח, בפארק השלום במאבוני."
+     "t": "Surrounding lanes",
+     "x": "The market carries on into the covered streets around."
     }
    ],
-   "best": "בבוקר, ולא ביום שבו את ממהרת.",
-   "fame": 4,
-   "touristy": 2,
-   "crowd": "תלמידים מכל יפן, משפחות ומטיילים. שקט.",
-   "hours": "9:00-17:25, כניסה אחרונה 17:00. פתוח כל השנה, חוץ מסגירות טייפון",
-   "duration": "שעה וחצי",
-   "rain": true
-  },
-  {
-   "id": "okinawa-yomitan",
-   "name": {
-    "he": "כפר הקדרים של יומיטן",
-    "local": "読谷村 やちむんの里",
-    "en": "Yachimun no Sato"
-   },
-   "summary": "סדנאות קדרות בין עצים, עם תנורי עץ משופעים ורעפים אדומים. קונים ישר ממי שיוצר.",
-   "body": [
-    "כשהעשן בנאהה נהיה בעיה, קדרים מצובויה עברו לכאן. התוצאה היא **כפר של סדנאות** עם חנויות קטנות, שבילים ביניהן ותנור נובוריגאמה (登り窯), תנור שעולה במדרגות על מדרון.",
-    "בניגוד לרחוב בנאהה, כאן רואים את העבודה: ערימות עצים, כלים מתייבשים בשמש, לפעמים מישהו ליד האובניים. לא נכנסים לאזורי העבודה בלי שמזמינים אותך.",
-    "בלי רכב זו הנקודה הקשה. מנאהה יש אוטובוסים ליומיטן, חלקם לטרמינל במרכז הכפר וחלקם לאורך כביש 58 בלי להיכנס אליו, ומשם עוד כברת דרך. **קחי בחשבון מונית קצרה** לקטע האחרון, או ותרי ותסתפקי בצובויה. אם את אוהבת כלים ואוהבת שקט, זה שווה את הטרחה. אם את רק רוצה מזכרת, לא.",
-    "תכנני את זה כחצי יום ביום שאין בו שום דבר אחר."
+   "eat": [
+    {
+     "name": "Island pork",
+     "local": "島豚",
+     "x": "Local pork at the ground floor meat stalls."
+    },
+    {
+     "name": "Kamaboko",
+     "local": "かまぼこ",
+     "x": "Fried fish cake; buy one and eat as you go."
+    }
    ],
-   "tip": "קני בסוף הסיבוב, וקחי רק מה שאת מוכנה לסחוב בידיים בשני אוטובוסים.",
-   "category": "village",
-   "tags": [
-    "קרמיקה",
-    "כפר",
-    "תנור עצים"
+   "story": "It grew from the black market that sprang up after the war near Kainan bus stop. Stalls even stood over the stream and flooded in every big rain. In 1950 the city leased land from the US army and built a proper market, and it has changed form several times since.",
+   "best": "A weekday around 11:30, before the upstairs restaurants fill.",
+   "tip": "Buy something small below and order lunch from the upstairs menu. Cooking orders stop before stalls close. Ask before photographing a stall.",
+   "skip": "Agreeing to mochiage before hearing both prices.",
+   "getThere": "Monorail to Makishi, then about 10 minutes' walk through the covered street.",
+   "hours": null,
+   "closed": "Fourth Sunday (except December), 1-3 January, lunar New Year and the old Obon festival",
+   "closedDays": [
+    {
+     "d": 0,
+     "n": [
+      4
+     ],
+     "m": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
    ],
-   "coords": [
-    26.4069,
-    127.75426
-   ],
-   "address": "沖縄県中頭郡読谷村",
+   "price": null,
+   "time": "1 to 1.5 hours",
+   "warn": null,
    "sources": [
     {
-     "title": "読谷村 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E8%AA%AD%E8%B0%B7%E6%9D%91",
+     "title": "牧志公設市場 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%89%A7%E5%BF%97%E5%85%AC%E8%A8%AD%E5%B8%82%E5%A0%B4",
      "lang": "ja"
     },
     {
-     "title": "壺屋焼 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%A3%BA%E5%B1%8B%E7%84%BC",
+     "title": "第一牧志公設市場の歩き方",
+     "url": "https://naha-kokusai.churaneko.com/guide/kousetsu-ichiba-guide/",
      "lang": "ja"
     },
     {
-     "title": "金城次郎 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%9F%8E%E6%AC%A1%E9%83%8E",
+     "title": "那覇市第一牧志公設市場",
+     "url": "https://www.makishi-public-market.jp/",
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "okinawa-world",
+   "en": "Okinawa World and Gyokusendo Cave",
+   "local": "おきなわワールド・玉泉洞",
+   "he": "אוקינאווה וורלד ומערת גיוקוסן",
+   "ll": [
+    26.13983,
+    127.74901
+   ],
+   "cat": "games",
+   "art": "mountain",
+   "address": "沖縄県南城市玉城字前川",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 10,
+   "short": "Big stalactite cave under a culture park",
+   "desc": "A commercial park with a craft village, shops and Eisa drum dancing. The reason to come is Gyokusendo, one of Japan's large stalactite caves, about 40 metres down, with escalators back up. Good in rain or harsh sun, though humid. Pairs well with Sefa-utaki.",
+   "do": [
+    {
+     "t": "Eisa show",
+     "x": "Check times at the entrance and plan around them."
+    },
+    {
+     "t": "The cave",
+     "x": "Follow the lit route without hurrying."
+    },
+    {
+     "t": "Craft village",
+     "x": "Old houses and workshops on the way out."
+    }
+   ],
+   "eat": [],
+   "story": "The cave system runs for kilometres under the island's south along an underground stream, only partly open. It opened to visitors on 28 April 1972, weeks before Okinawa returned from American rule to Japan. Escalators added in 1987 were billed as the first in the world inside a cave.",
+   "best": "A weekday morning, before tour buses.",
+   "tip": "See the show before the cave, though the entrance fills briefly afterwards. Decide whether your ticket needs the shows or only the cave.",
+   "skip": "The snake photo corner. Short of time and not keen? Skip the whole park.",
+   "getThere": "Bus from Naha towards Nanjo to 玉泉洞前, by the entrance.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "おきなわワールド",
+     "url": "https://www.gyokusendo.co.jp/okinawaworld/",
+     "lang": "ja"
+    },
+    {
+     "title": "玉泉洞 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E6%B3%89%E6%B4%9E",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "okinawa-peace-park",
+   "en": "Okinawa Peace Memorial Park",
+   "local": "沖縄県平和祈念公園",
+   "he": "פארק השלום במאבוני",
+   "ll": [
+    26.09522,
+    127.72579
+   ],
+   "cat": "history",
+   "art": "museum",
+   "address": "沖縄県糸満市摩文仁614-1",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 300,
+   "fame": 4,
    "fit": 4,
-   "fitWhy": "כפר ומלאכה, אבל ההגעה מסורבלת.",
-   "effort": "easy",
+   "rank": 11,
+   "short": "Black walls of names above the sea",
+   "desc": "Rows of black stone on the southern cliff name everyone killed in the battle and the war around it: Okinawans, Japanese, Americans, Koreans, Taiwanese, with no winners and losers. The museum beside them tells it through civilians. It is the wide view to Himeyuri's personal one.",
+   "do": [
+    {
+     "t": "Testimony room",
+     "x": "Give most of your museum time to survivors' written accounts."
+    },
+    {
+     "t": "Flame and walls",
+     "x": "From the flame plaza, find the Korean and Taiwanese sections."
+    },
+    {
+     "t": "Plaza edge",
+     "x": "Stand facing the sea before the bus."
+    }
+   ],
+   "eat": [],
+   "story": "In May 1945 the Japanese command retreated from Shuri to the south, crowding soldiers and civilians together. Organised resistance ended on 23 June when the commander killed himself at Mabuni. The walls were unveiled in 1995, and the central flame came from Aka island, Hiroshima and Nagasaki.",
+   "best": "A weekday morning. No shade between the walls on summer middays.",
+   "tip": "23 June is Okinawa Memorial Day with the official ceremony: a day for residents, not a normal visit.",
+   "skip": null,
+   "getThere": "Bus 89 from Naha terminal to Itoman (¥560), then bus 82 (¥460, about hourly) to the museum entrance stop.",
+   "hours": "Museum 9:00-17:00, exhibits until 16:30",
+   "closed": "Museum: 29 December to 3 January",
+   "closedDays": [],
+   "price": "Park free, museum ¥300",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "沖縄県平和祈念資料館 - museum.or.jp",
+     "url": "https://www.museum.or.jp/museum/7698",
+     "lang": "ja"
+    },
+    {
+     "title": "平和の礎 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%92%8C%E3%81%AE%E7%A4%8E",
+     "lang": "ja"
+    },
+    {
+     "title": "沖縄戦跡国定公園 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B2%96%E7%B8%84%E6%88%A6%E8%B7%A1%E5%9B%BD%E5%AE%9A%E5%85%AC%E5%9C%92",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "okinawa-zamami",
+   "en": "Zamami Island",
+   "local": "座間味島",
+   "he": "האי זאמאמי",
+   "ll": [
+    26.22664,
+    127.302
+   ],
+   "cat": "village",
+   "art": "sea",
+   "address": "沖縄県島尻郡座間味村座間味",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 12,
+   "short": "Clear sea 50 minutes from Naha",
+   "desc": "A beach day without flying: a small island with a quiet village, vivid water, lookouts, a village bus to Furuzamami and Ama beaches and no taxis. Snorkelling is the main thing, but views are great too. If the sea leaves you cold, skip it.",
+   "do": [
+    {
+     "t": "Note the boat",
+     "x": "Ask for the last sailing and photograph the board."
+    },
+    {
+     "t": "Takatsuki lookout",
+     "x": "The best known, 131 metres; walk up slowly."
+    },
+    {
+     "t": "Furuzamami beach",
+     "x": "Ride the bus and swim only where allowed."
+    }
+   ],
+   "eat": [],
+   "story": "In 1945 the Kerama islands were where the Americans first landed in the Battle of Okinawa. The surrounding sea became a national park in its own right in 2014. Before tourism people lived by bonito fishing, and Kerama dried fish was sought after.",
+   "best": "A weekday in spring or autumn, on the first boat.",
+   "tip": "Book boats ahead in season and bring food and drink. Winter seas often cancel sailings. Tokashiki is similar, so one island is enough.",
+   "skip": null,
+   "getThere": "From Tomari port in Naha: fast boat about 50 minutes, or cheaper ferry about 2 hours.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "a day",
+   "warn": "Currents: don't go into deep water alone.",
+   "sources": [
+    {
+     "title": "座間味島 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BA%A7%E9%96%93%E5%91%B3%E5%B3%B6",
+     "lang": "ja"
+    },
+    {
+     "title": "Zamami - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Zamami_(village)",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "okinawa-museum",
+   "en": "Okinawa Prefectural Museum and Art Museum",
+   "local": "沖縄県立博物館・美術館",
+   "he": "המוזיאון המחוזי ומוזיאון האמנות",
+   "ll": [
+    26.22716,
+    127.69372
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "沖縄県那覇市おもろまち3丁目1番1号",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 13,
+   "short": "History and art under one roof",
+   "desc": "Locals call it OkiMu: a white, castle-like building holding a history, nature and culture museum and an art museum. With energy for one, take history. It explains Ryukyu and why Okinawa does not feel like Kyushu, ideal for day one or a wet day.",
+   "do": [
+    {
+     "t": "History wing",
+     "x": "Follow the timeline through to the 20th century."
+    },
+    {
+     "t": "Art wing",
+     "x": "Okinawan and outside artists; check the current show before paying extra."
+    },
+    {
+     "t": "Shop",
+     "x": "Souvenirs tied to the collection."
+    }
+   ],
+   "eat": [],
+   "story": "The old museum in an ageing Shuri building had a plan for an added art museum that stalled for years. Artists campaigned from the sixties, but the huge budget froze when Japan's economy crashed. After deep cuts, the shared building opened in 2007.",
+   "best": "Midday on a hot or rainy day.",
+   "tip": "Some days it opens until 20:00. The day's hours are at the top of its website; check it is not a closing day.",
+   "skip": null,
+   "getThere": "Monorail to Omoromachi, then on foot.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "沖縄県立博物館・美術館",
+     "url": "https://okimu.jp/",
+     "lang": "ja"
+    },
+    {
+     "title": "沖縄県立博物館・美術館 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B2%96%E7%B8%84%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8%E3%83%BB%E7%BE%8E%E8%A1%93%E9%A4%A8",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "okinawa-shuri-kinjo",
+   "en": "Shuri Kinjo Stone Path",
+   "local": "首里金城町石畳道",
+   "he": "מדרכת האבן של שורי קינג'ו",
+   "ll": [
+    26.21601,
+    127.71522
+   ],
+   "cat": "village",
+   "art": "village",
+   "address": "沖縄県那覇市首里金城町",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12,
+    10
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 5,
+   "rank": 14,
+   "short": "Shiny old royal road near the castle",
+   "desc": "A 238 metre survivor of the road from the palace to the south of town: polished limestone between walls and red-tiled houses, much quieter than the castle and still in daily use. It descends steeply in places, with little summer shade. People live here, so keep quiet.",
+   "do": [
+    {
+     "t": "Walk downhill",
+     "x": "Follow signs for the Ishidatami stone path from the castle area southwards."
+    },
+    {
+     "t": "Giant akagi trees",
+     "x": "Step into the small grove, a remnant of the forest burnt in 1945."
+    },
+    {
+     "t": "Tamaudun",
+     "x": "See the royal tomb on the way from the castle."
+    }
+   ],
+   "eat": [],
+   "story": "The road was laid around 1522 under King Sho Shin as part of the official route from the palace to Madanbashi bridge. Its walls use a technique of fitting stones at angles. Most of the road was destroyed in the war, and this stretch was restored in the eighties.",
+   "best": "Morning or towards sunset in winter, with low light and no groups.",
+   "tip": "Walk top to bottom and catch a bus on the road below. Bad knees? Do just the top part.",
+   "skip": null,
+   "getThere": "Monorail to Shuri, about 15 minutes on foot. Easiest straight from the castle.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "30 minutes to an hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "首里金城町石畳道 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%A6%96%E9%87%8C%E9%87%91%E5%9F%8E%E7%94%BA%E7%9F%B3%E7%95%B3%E9%81%93",
+     "lang": "ja"
+    },
+    {
+     "title": "玉陵 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E9%99%B5",
+     "lang": "ja"
+    },
+    {
+     "title": "アカギ - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AB%E3%82%AE",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "okinawa-koza",
+   "en": "Koza",
+   "local": "コザ（沖縄市）",
+   "he": "קוזה, אוקינאווה סיטי",
+   "ll": [
+    26.33785,
+    127.79553
+   ],
+   "cat": "night",
+   "art": "night",
+   "address": "沖縄県沖縄市胡屋",
    "months": [
     1,
     2,
@@ -1299,54 +1299,40 @@
     5,
     10
    ],
-   "access": "אוטובוס מנאהה ליומיטן (קווים 28, 29 לטרמינל יומיטן), ומשם מונית קצרה.",
-   "story": "אזור צובויה בנאהה עבד עם תנורי עצים דורות, עד שהעשן התחיל להפריע לשכנים בעיר שגדלה. קדרים, ביניהם קינג'ו ג'ירו שהוכר אחר כך כאוצר לאומי חי, עברו ליומיטן. ביומיטן עצמה יש מסורת קדרות ישנה, מסביבות 1670, בכפר קינה. לכן הכפר הזה צעיר יותר ממה שהוא נראה, ואנשים עדיין עובדים בו.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 15,
+   "short": "Base town with live music and Eisa",
+   "desc": "Koza is the old name of Okinawa City, still used by residents. Signs are in Japanese and English, with clothes shops, bars and live music. Not pretty and often quiet by day, but it shows the American side in the street. Short on days? Skip.",
    "do": [
     {
-     "t": "התנור הגדול",
-     "x": "מתחילים בנובוריגאמה, להבין איך האש עולה."
+     "t": "Goya crossing",
+     "x": "Start where the main streets meet."
     },
     {
-     "t": "הסדנאות",
-     "x": "עוברים בין החנויות ומשווים."
+     "t": "Gate Street",
+     "x": "Walk Koza Gate Street towards Kadena base, without photographing guards."
     },
     {
-     "t": "כלי אחד",
-     "x": "בוחרים משהו קטן, ושואלים מי הקדר שעשה אותו."
+     "t": "Chuo Park Avenue",
+     "x": "Browse the shops on the side street."
     }
    ],
-   "best": "ביום חול בשעות הבוקר המאוחר.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "חובבי כלים מיפן, זוגות עם רכב ומעט זרים.",
-   "duration": "שעה וחצי",
-   "hidden": false
-  },
-  {
-   "id": "okinawa-koza",
-   "name": {
-    "he": "קוזה, אוקינאווה סיטי",
-    "local": "コザ（沖縄市）",
-    "en": "Koza"
-   },
-   "summary": "עיר שגדלה ליד בסיס אמריקאי: שלטים באנגלית, מוזיקה ותופי אייסה. אוקינאווה שלא בגלויות.",
-   "body": [
-    "קוזה היא השם הישן של אוקינאווה סיטי, והתושבים עדיין משתמשים בו. ברחוב השער (コザゲート通り), בין צומת גויה לשער בסיס קאדנה, ובשדרת צ'ואו פארק, השלטים ביפנית ובאנגלית, ויש חנויות בגדים, ברים ומקומות עם מוזיקה חיה.",
-    "זו לא עיר יפה, ושדרות שלמות שקטות ביום. מי שאוהבת היסטוריה של המאה העשרים תמצא כאן את **הצד של הכיבוש האמריקאי**, בלי מוזיאון ובלי הסבר, רק ברחוב. זו גם העיר שבה האייסה הכי חזקה באוקינאווה, ובקיץ נערך בה הפסטיבל הגדול של כל האי, בחום.",
-    "בערב האווירה תלויה ביום. אני הייתי באה אחר הצהריים, מסתובבת, אוכלת וחוזרת לפני הלילה. אם יש לך רק ימים מעטים בנאהה, דלגי."
-   ],
-   "tip": "הסתובבי ברחוב השער ובשדרת צ'ואו פארק באחר הצהריים המאוחר, ואת האוטובוס חזרה תבדקי לפני שאת מתיישבת.",
-   "category": "night",
-   "tags": [
-    "אוקינאווה אחרת",
-    "מוזיקה",
-    "היסטוריה"
-   ],
-   "coords": [
-    26.33785,
-    127.79553
-   ],
-   "address": "沖縄県沖縄市胡屋",
+   "eat": [],
+   "story": "A refugee camp rose here after the battle, and Americans heard the area name Goya and wrote Koza. In the Vietnam War years the base carried most of the economy. On 20 December 1970, after an American driver hit an Okinawan and years of anger, thousands burned dozens of American vehicles.",
+   "best": "Friday or Saturday afternoon and evening for music. Eisa is strongest here, with a hot summer festival.",
+   "tip": "Check the bus back before you sit down anywhere. Late afternoon is the time to wander.",
+   "skip": null,
+   "getThere": "City bus from Naha to Okinawa City, around Goya crossing (胡屋).",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "3 hours",
+   "warn": "Bar district by a military base. Don't wander alone there late at night.",
    "sources": [
     {
      "title": "沖縄市 - Wikipedia",
@@ -1364,10 +1350,22 @@
      "lang": "en"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "מעניינת, אבל רק אם יש לך יום פנוי.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "okinawa-tsuboya",
+   "en": "Tsuboya Pottery Street",
+   "local": "壺屋やちむん通り",
+   "he": "רחוב הקדרים צובויה",
+   "ll": [
+    26.21384,
+    127.69079
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "沖縄県那覇市壺屋1丁目",
    "months": [
     1,
     2,
@@ -1378,154 +1376,189 @@
     5,
     10
    ],
-   "access": "אוטובוס עירוני מנאהה לאוקינאווה סיטי, לאזור צומת גויה (胡屋).",
-   "story": "אחרי הקרב הוקם כאן מחנה פליטים, ואמריקאים שמעו את שם האזור גויה וכתבו קוזה. בשנות מלחמת וייטנאם רוב הכלכלה של העיר נשענה על הבסיס. בלילה של 20 בדצמבר 1970, אחרי תאונה שבה נהג אמריקאי פגע באוקינאווי, ועל רקע שנים של כעס, אלפי תושבים הציתו עשרות כלי רכב אמריקאיים.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 16,
+   "short": "Short lane of Okinawan pottery",
+   "desc": "The district that gave Okinawan pottery, yachimun, its home, a short quiet walk from the market. Know two types: large plain unglazed arayachi and glazed, painted joyachi. A mug or small bowl is the right souvenir. Not every shop sells local potters' work, so ask.",
    "do": [
     {
-     "t": "צומת גויה",
-     "x": "מתחילים בצומת, שממנו יוצאים הרחובות הראשיים."
+     "t": "Tsuboya museum",
+     "x": "Start here to learn the difference before shopping."
     },
     {
-     "t": "רחוב השער",
-     "x": "הולכים לכיוון שער הבסיס, בלי לצלם את השומרים."
+     "t": "Main street",
+     "x": "Compare colours and glazes before buying."
     },
     {
-     "t": "שדרת צ'ואו פארק",
-     "x": "ממשיכים לרחוב הצדדי עם החנויות."
+     "t": "Side lanes",
+     "x": "Stone walls, old houses and shisa on the roofs."
     }
    ],
-   "best": "אחר הצהריים והערב של שישי או שבת, כשיש מוזיקה.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "תושבים, אנשי בסיס ומשפחותיהם, ומעט תיירים.",
-   "duration": "3 שעות",
-   "hidden": true,
-   "safety": "אזור ברים ליד בסיס צבאי. בלילה מאוחר לא הייתי מסתובבת שם לבד.",
-   "shot": "השלטים הדו לשוניים ברחוב השער, לקראת ערב."
-  },
-  {
-   "id": "okinawa-churaumi",
-   "name": {
-    "he": "אקווריום צ'וראומי",
-    "local": "沖縄美ら海水族館",
-    "en": "Okinawa Churaumi Aquarium"
-   },
-   "summary": "מיכל ענק עם כרישי לווייתן ומנטות. יום ארוך בגלל הדרך, אבל זה האקווריום ששווה אותה.",
-   "body": [
-    "כן, זה מפורסם, וכן, זה טוב. המיכל המרכזי, **ים קורושיו**, משתרע על שתי קומות, עם כרישי לווייתן ודגי מנטה ששוחים מעלייך. הביקור בנוי כירידה: נכנסים בקומה 4 ויורדים מהאלמוגים הרדודים אל המעמקים, בדרך אחת.",
-    "האקווריום לבדו לוקח שעה וחצי עד שעתיים. מחוץ לו, בפארק, יש בריכות של דולפינים, צבי ים ופרות ים (מנאטים). אפשר לצאת ולחזור באותו יום.",
-    "בלי רכב תשקיעי בדרך **יותר מארבע שעות הלוך ושוב**. מנמל התעופה יש אוטובוס מהיר 117, ועוד שני שירותים, כל אחד לוקח בערך שעתיים ורבע. לכן צאי באוטובוס מוקדם, שלבי את בישה שליד, ואל תשימי שום דבר בערב. אם את יכולה, לילה בצפון הופך את זה ליום נעים.",
-    "ההוצאה כולה, כניסה ואוטובוסים, יוצאת בסביבות ¥6,000 עד ¥8,000. זה לא מעט. אם בעלי חיים משמחים אותך, זה הכסף במקום הנכון. אם לא, היום הזה יכול להיות שווקים וטירה."
-   ],
-   "tip": "הקו הזול, ימבארו אקספרס (¥2,000), יוצא רק מ-10:10. אם את רוצה להגיע מוקדם, קו 117 יוצא כבר מ-6:45.",
-   "category": "animals",
-   "tags": [
-    "חיות",
-    "יום שלם",
-    "מוקה גשם"
-   ],
-   "coords": [
-    26.69437,
-    127.87804
-   ],
-   "address": "沖縄県国頭郡本部町石川（海洋博公園内）",
+   "eat": [],
+   "story": "In 1682 the royal court merged three kiln areas here, making it the centre of Ryukyu pottery, and wares went with awamori as gifts to the shogun. Yanagi Muneyoshi's folk art movement rediscovered them in the early 20th century. After 1945 people hurried back, having no plates at all.",
+   "best": "Late morning, after shops open and before lunch at the market.",
+   "tip": "Look in the side lane shops before buying; styles differ a lot from shop to shop.",
+   "skip": null,
+   "getThere": "Monorail to Makishi, then on foot. A short walk east from the market.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "an hour",
+   "warn": null,
    "sources": [
     {
-     "title": "沖縄美ら海水族館 営業時間・休館日",
-     "url": "https://churaumi.okinawa/guide/hour/",
+     "title": "壺屋焼 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A3%BA%E5%B1%8B%E7%84%BC",
      "lang": "ja"
     },
     {
-     "title": "美ら海水族館の料金と回り方",
-     "url": "https://eleschool-compass.com/taiken/daisuki/aquarium/churaumi.html",
-     "lang": "ja"
-    },
-    {
-     "title": "那覇空港から美ら海水族館へのバス",
-     "url": "https://okinawa-navi.jp/magazine/churaumi-airport-bus/",
-     "lang": "ja"
-    },
-    {
-     "title": "沖縄美ら海水族館 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%B2%96%E7%B8%84%E7%BE%8E%E3%82%89%E6%B5%B7%E6%B0%B4%E6%97%8F%E9%A4%A8",
-     "lang": "ja"
+     "title": "Tsuboya ware - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tsuboya_ware",
+     "lang": "en"
     }
    ],
-   "checked": "2026-12-26",
-   "fit": 4,
-   "fitWhy": "חיות ונוף, אבל הדרך ארוכה ויקרה.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "okinawa-yomitan",
+   "en": "Yachimun no Sato",
+   "local": "読谷村 やちむんの里",
+   "he": "כפר הקדרים של יומיטן",
+   "ll": [
+    26.4069,
+    127.75426
+   ],
+   "cat": "village",
+   "art": "village",
+   "address": "沖縄県中頭郡読谷村",
    "months": [
     1,
     2,
     3,
     4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
     11,
-    12
+    12,
+    5,
+    10
    ],
-   "access": "מנמל התעופה נאהה: אוטובוס 117 לתחנת 記念公園前, כשעתיים ורבע, ¥2,880, ומשם כעשר דקות ברגל.",
-   "story": "האקווריום נמצא בפארק התערוכה הימית, על חצי האי מוטובו. המיכל הגדול היה בזמנו הגדול בעולם, עד שנפתח אקווריום ג'ורג'יה ב-2005. כאן הצליחו לראשונה בעולם לגדל לאורך זמן כרישי לווייתן ומנטות, וכריש הלווייתן הפך לסמל של המקום. קורושיו, שעל שמו נקרא המיכל, הוא הזרם החם שעובר באזור.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 17,
+   "short": "Potters' village with climbing wood kilns",
+   "desc": "Workshops, small shops and paths among trees, with woodpiles, drying pots and a stepped noborigama kiln. You buy straight from the makers. Getting there without a car is the hard part. Worth it if you love pottery and quiet; for a souvenir, stick to Tsuboya.",
    "do": [
     {
-     "t": "קומה 4 ו-3",
-     "x": "בריכות האלמוגים והדגים הטרופיים."
+     "t": "Climbing kiln",
+     "x": "Start here to see how the fire travels up."
     },
     {
-     "t": "ים קורושיו",
-     "x": "בקומה 2 ו-1. שבי ותחכי, הכרישים חוזרים."
+     "t": "Workshops",
+     "x": "Browse and compare the shops; don't enter work areas uninvited."
     },
     {
-     "t": "המעמקים",
-     "x": "בסוף המסלול, יצורים מהעומק באולם חשוך."
-    },
-    {
-     "t": "הבריכות בחוץ",
-     "x": "דולפינים וצבי ים, לפני האוטובוס."
+     "t": "One piece",
+     "x": "Pick something small and ask who made it."
     }
    ],
-   "best": "בפתיחה או אחרי 15:00. באמצע היום, בחופשות ובגולדן וויק צפוף.",
-   "fame": 5,
-   "touristy": 4,
-   "crowd": "משפחות ומטיילים מכל אסיה. מלא כמעט תמיד.",
-   "price": "¥2,180 למבוגרת, ועוד כ-¥2,000 עד ¥2,880 לאוטובוס לכל כיוון",
-   "priceAmount": 2180,
-   "hours": "8:30-18:30, כניסה אחרונה 17:30",
-   "duration": "חצי יום, ועם הדרך יום שלם",
-   "rain": true,
-   "shot": "מהשורות האחוריות מול המיכל הגדול, כשאנשים בצללית."
+   "eat": [],
+   "story": "Tsuboya in Naha fired with wood for generations until smoke bothered neighbours in the growing city. Potters, among them Kinjo Jiro, later named a Living National Treasure, moved to Yomitan, which had its own older tradition from around 1670 in Kina village.",
+   "best": "Late morning on a weekday.",
+   "tip": "Buy at the end of your loop, only what you can carry by hand on two buses. Plan half a day with nothing else.",
+   "skip": null,
+   "getThere": "Bus 28 or 29 from Naha to Yomitan terminal, then a short taxi.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "an hour and a half",
+   "warn": null,
+   "sources": [
+    {
+     "title": "読谷村 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%AA%AD%E8%B0%B7%E6%9D%91",
+     "lang": "ja"
+    },
+    {
+     "title": "壺屋焼 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A3%BA%E5%B1%8B%E7%84%BC",
+     "lang": "ja"
+    },
+    {
+     "title": "金城次郎 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%9F%8E%E6%AC%A1%E9%83%8E",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "okinawa-bise",
-   "name": {
-    "he": "שדרת עצי הפוקוגי בביסה",
-    "local": "備瀬のフクギ並木",
-    "en": "Bise Fukugi Tree Road"
-   },
-   "summary": "כפר שבו כל בית מוקף קיר ירוק של עצים. שבילי חול מוצלים, רבע שעה מהאקווריום.",
-   "body": [
-    "זה מה שהייתי עושה אחרי האקווריום. פוקוגי הוא עץ עם עלים עבים וצפופים, ובכפר ביסה שתלו אותו סביב כל חצר, כך שנוצרו **מנהרות ירוקות** של שבילים. הולכים בצל, בשקט, ובקצה יוצאים אל הים.",
-    "אין כאן כרטיס, שער או מסלול. מסתובבים. זה כפר שגרים בו, אז לא נכנסים לחצרות ולא מרימים קול. ההליכה שטוחה וקצרה, וחצי שעה עד שעה מספיקות.",
-    "כמעט כולם מגיעים לאקווריום ונוסעים, ולכן גם בימים עמוסים כאן הרבה יותר רגוע. מצד שני, זה לא אתר עם הסברים או חנויות בכל פינה. אם את צריכה אטרקציה, זה לא זה. אם את אוהבת כפרים ותמונות של אור בין עלים, כן.",
-    "כצמד עם האקווריום זה עובד מצוין: אחרי ההמון והחושך, שעה של אוויר ושקט."
-   ],
-   "tip": "בחורף השקיעה בקצה המערבי של הכפר יפה, אבל חשבי את שעת האוטובוס חזרה לפני שאת נשארת.",
-   "category": "village",
-   "tags": [
-    "כפר",
-    "צל",
-    "ליד האקווריום"
-   ],
-   "coords": [
+   "en": "Bise Fukugi Tree Road",
+   "local": "備瀬のフクギ並木",
+   "he": "שדרת עצי הפוקוגי בביסה",
+   "ll": [
     26.70281,
     127.88091
    ],
+   "cat": "village",
+   "art": "village",
    "address": "沖縄県国頭郡本部町備瀬",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12,
+    5,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 5,
+   "rank": 18,
+   "short": "Shady tree tunnels down to the sea",
+   "desc": "A village where every yard is ringed by dense fukugi trees, making green tunnels of sandy lanes that end at the sea. No ticket or route, flat and calm even on busy days. Perfect after the aquarium. No explanations or shops at every corner.",
+   "do": [
+    {
+     "t": "Main lane",
+     "x": "Enter from the park side and walk north."
+    },
+    {
+     "t": "Side lanes",
+     "x": "The trees are densest there."
+    },
+    {
+     "t": "The shore",
+     "x": "Come out on the west side and sit on the beach."
+    }
+   ],
+   "eat": [],
+   "story": "Typhoons come every year in Okinawa, so people planted living walls. Rows of fukugi block wind and salt and are said to stop fire jumping between houses. Leaves and bark once dyed cloth yellow, for instance in bingata.",
+   "best": "Afternoon, after the aquarium, when light slips through the trees.",
+   "tip": "Winter sunset at the western end is lovely, but check the last bus before staying. People live here, so keep quiet and stay out of yards.",
+   "skip": null,
+   "getThere": "Walk about 1.5 km north from the aquarium bus stop (記念公園前).",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "an hour",
+   "warn": null,
    "sources": [
     {
      "title": "フクギ - Wikipedia",
@@ -1538,144 +1571,22 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "כפר שקט, הליכה קלה, צילום.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    11,
-    12,
-    5,
-    10
-   ],
-   "access": "מתחנת האוטובוס של האקווריום (記念公園前) הולכים צפונה, בערך קילומטר וחצי.",
-   "story": "באוקינאווה הטייפונים הם עניין שנתי, ואנשים בנו קירות חיים. הפוקוגי נשתל בשורות צפופות כחומה נגד רוח ומלח, ולפי המקובל גם עוזר לעצור אש מלקפוץ לבית השכן. את העלים והקליפה השתמשו פעם לצביעת בדים בצהוב, למשל בטכניקת הבינגטה המקומית. היום זו אחת השדרות המוכרות מסוגה באוקינאווה.",
-   "do": [
-    {
-     "t": "נכנסים מצד הפארק",
-     "x": "מהצד של הפארק הולכים צפונה בשביל הראשי."
-    },
-    {
-     "t": "סוטים לשביל צדדי",
-     "x": "שם העצים הכי צפופים."
-    },
-    {
-     "t": "יוצאים לים",
-     "x": "בצד המערבי, ויושבים קצת על החוף."
-    }
-   ],
-   "best": "אחר הצהריים, אחרי האקווריום, כשהאור נכנס בין העצים.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "מעט מטיילים יפנים וזרים, ותושבים.",
-   "price": "בחינם",
-   "duration": "שעה",
-   "hidden": true,
-   "shot": "באמצע שביל ישר, כשהעצים סוגרים משני הצדדים."
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "okinawa-tamaudun",
-   "name": {
-    "he": "טאמאודון, קברי המלכים",
-    "local": "玉陵",
-    "en": "Tamaudun Royal Mausoleum"
-   },
-   "category": "history",
-   "tags": [
-    "אונסק\"ו",
-    "ריוקיו",
-    "ליד הטירה"
+   "id": "okinawa-kudaka",
+   "en": "Kudaka Island",
+   "local": "久高島",
+   "he": "האי קודאקה",
+   "ll": [
+    26.15441,
+    127.88616
    ],
-   "coords": [
-    26.21831,
-    127.71475
-   ],
-   "address": "沖縄県那覇市首里金城町",
-   "fit": 5,
-   "fame": 4,
-   "touristy": 3,
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "checked": "2026-12-25",
-   "summary": "ארמון של אבן למתים: כאן הונחו מלכי ריוקיו ומלכותיה. חמש דקות מהטירה, ושקט לגמרי.",
-   "body": [
-    "רוב האנשים יוצאים מהטירה ישר לאוטובוס, וחבל. ממש ליד, מאחורי שתי חומות אבן, עומד **הקבר הגדול ביותר באוקינאווה** מסוגו: שלושה תאים עם גגות משולשים, חצר מרוצפת שברי אלמוגים, ואריות אבן למעלה.",
-    "הוא בנוי כמו ארמון, וזו הכוונה. אחרי הטירה הצבעונית, האבן האפורה כאן מרגישה הרבה יותר ישנה, אף שגם חלק גדול ממנה שוחזר. ההפגזות של 1945 הרסו את התאים הצדדיים.",
-    "כאן הייתי עומדת כמה דקות בלי לעשות כלום. זה עדיין קבר משפחתי, אז מדברים בשקט ולא נוגעים. יש באתר גם חדר תצוגה קטן, שבו כדאי לעבור לפני שיוצאים אל החצר, כדי להבין למה יש שלושה תאים ומי שוכב איפה."
-   ],
-   "tip": "ליד הכניסה יש אנדרטה לתלמידי התיכון שגויסו ונהרגו ב-1945. קל לעבור לידה בלי לשים לב.",
-   "story": "המלך שו שין בנה את הקבר לאביו בתחילת המאה השש-עשרה. לפי המנהג בריוקיו לא קברו ולא שרפו: הגופה הונחה בתא האמצעי, ואחרי כמה שנים בני המשפחה הוציאו את העצמות, רחצו אותן והעבירו לכד אבן. המלכים והמלכות עברו לתא המזרחי, והשאר למערבי. באבן בחצר חקוק מי מצאצאי המלך רשאי להיקבר כאן, ומי לא.",
-   "do": [
-    {
-     "t": "חדר התצוגה",
-     "x": "מתחילים בו, להבין את סדר הקבורה ואת רחיצת העצמות."
-    },
-    {
-     "t": "אבן הכתובת",
-     "x": "בחצר החיצונית, הרשימה של מי זכאי להיקבר."
-    },
-    {
-     "t": "השער הפנימי",
-     "x": "עוברים אל החצר המרוצפת ומסתכלים על שלושת התאים."
-    },
-    {
-     "t": "האריות",
-     "x": "מחפשים את פסלי האבן על הגגות."
-    }
-   ],
-   "best": "בבוקר, לפני או אחרי הטירה. אור צד מבליט את האבן.",
-   "crowd": "מטיילים יפנים וזרים, הרבה פחות מאשר בטירה.",
-   "fitWhy": "ההיסטוריה של ריוקיו בלי המונים.",
-   "access": "מונורייל לתחנת שורי, כ-15 דקות ברגל. מהטירה זו הליכה של כמה דקות.",
-   "duration": "40 דקות",
-   "sources": [
-    {
-     "title": "玉陵 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E9%99%B5",
-     "lang": "ja"
-    },
-    {
-     "title": "玉陵のアクセス - ウォーカープラス",
-     "url": "https://www.walkerplus.com/spot/ar1047s05246/price.html",
-     "lang": "ja"
-    }
-   ]
-  },
-  {
-   "id": "okinawa-peace-park",
-   "name": {
-    "he": "פארק השלום במאבוני",
-    "local": "沖縄県平和祈念公園",
-    "en": "Okinawa Peace Memorial Park"
-   },
-   "category": "history",
-   "tags": [
-    "זיכרון",
-    "מוזיאון",
-    "מצוקים"
-   ],
-   "coords": [
-    26.09522,
-    127.72579
-   ],
-   "address": "沖縄県糸満市摩文仁614-1",
-   "fit": 4,
-   "fame": 4,
-   "touristy": 3,
-   "effort": "easy",
+   "cat": "village",
+   "art": "sea",
+   "address": "沖縄県南城市知念字久高",
    "months": [
     1,
     2,
@@ -1685,244 +1596,68 @@
     11,
     12
    ],
-   "checked": "2026-12-25",
-   "summary": "קירות אבן עם יותר מ-240 אלף שמות, מוזיאון של עדויות ומצוק מעל הים, במקום שבו נגמר הקרב.",
-   "body": [
-    "על המצוק בדרום האי עומדים בשורות **קירות אבן שחורים**, ועליהם שמות כל מי שנהרג בקרב ובמלחמה סביבו: תושבי אוקינאווה, חיילים יפנים, אמריקאים, קוריאנים וטאיוואנים, בלי לחלק למנצחים ומפסידים. מי שמכירה את קוריאה תמצא כאן משהו שמדבר אליה.",
-    "לידם המוזיאון, שמספר את הקרב מנקודת מבטם של האזרחים. הלב שלו הוא העדויות של ניצולים, כתובות, שאפשר לקרוא בזו אחר זו. יש שם גם שחזור של מערה, שלא קל לעמוד מולו.",
-    "אם יש כוח רק לאחד, בחרי בין המוזיאון הזה לבין מוזיאון הימיורי. הימיורי אישי וקטן, וכאן התמונה הרחבה. שניהם ביום אחד זה הרבה מאוד."
-   ],
-   "tip": "ב-23 ביוני, יום הזיכרון של אוקינאווה, נערך כאן הטקס הרשמי. זה יום לתושבים, לא לביקור רגיל.",
-   "story": "במאי 1945 נסוגה המפקדה היפנית משורי אל דרום האי, ושם נדחסו יחד חיילים ואזרחים. ההתנגדות המאורגנת נגמרה ב-23 ביוני, כשמפקד הצבא התאבד בבונקר במאבוני. הקירות נחנכו ב-1995, חמישים שנה אחר כך. אש התמיד שבמרכז נלקחה מהאי אקה, שם נחתו האמריקאים לראשונה, ומהלפידים של הירושימה ונגסאקי.",
-   "do": [
-    {
-     "t": "המוזיאון",
-     "x": "מתחילים בו, ומקדישים את רוב הזמן לחדר העדויות."
-    },
-    {
-     "t": "אש התמיד",
-     "x": "בכיכר שמעל המצוק, שממנה נפתחים קירות השמות."
-    },
-    {
-     "t": "קירות השמות",
-     "x": "מוצאים את אזור הקוריאנים ואת אזור הטאיוואנים."
-    },
-    {
-     "t": "קצה הכיכר",
-     "x": "עומדים מול הים לפני שהולכים לאוטובוס."
-    }
-   ],
-   "best": "בבוקר ביום חול. בצהריים של קיץ אין צל בין הקירות.",
-   "crowd": "תלמידים מכל יפן, משפחות שבאות לגעת בשם, ומטיילים. שקט.",
-   "fitWhy": "היסטוריה חזקה, ובשטח שטוח. לא ליום קליל.",
-   "access": "אוטובוס 89 מטרמינל נאהה לאיטומאן (¥560), ומשם 82 (¥460, בערך פעם בשעה) לתחנת הכניסה למוזיאון.",
-   "price": "הפארק בחינם, המוזיאון ¥300",
-   "priceAmount": 300,
-   "hours": "המוזיאון 9:00-17:00, כניסה לתצוגה עד 16:30",
-   "closed": "המוזיאון: 29 בדצמבר עד 3 בינואר",
-   "duration": "שעתיים-שלוש",
-   "rain": true,
-   "sources": [
-    {
-     "title": "沖縄県平和祈念資料館 - museum.or.jp",
-     "url": "https://www.museum.or.jp/museum/7698",
-     "lang": "ja"
-    },
-    {
-     "title": "平和の礎 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%92%8C%E3%81%AE%E7%A4%8E",
-     "lang": "ja"
-    },
-    {
-     "title": "沖縄戦跡国定公園 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%B2%96%E7%B8%84%E6%88%A6%E8%B7%A1%E5%9B%BD%E5%AE%9A%E5%85%AC%E5%9C%92",
-     "lang": "ja"
-    }
-   ]
-  },
-  {
-   "id": "okinawa-nakijin",
-   "name": {
-    "he": "טירת נאקיג'ין",
-    "local": "今帰仁城跡",
-    "en": "Nakijin Castle Ruins"
-   },
-   "category": "history",
-   "tags": [
-    "אונסק\"ו",
-    "חומות",
-    "פריחה"
-   ],
-   "coords": [
-    26.69078,
-    127.92978
-   ],
-   "address": "沖縄県国頭郡今帰仁村今泊",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
    "fit": 4,
-   "fame": 4,
-   "touristy": 3,
-   "effort": "medium",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    11,
-    12
-   ],
-   "checked": "2026-12-25",
-   "summary": "חומות אבן מתפתלות על רכס בצפון, שריד של ממלכה שהייתה לפני ריוקיו. בסוף ינואר, דובדבנים ורודים.",
-   "body": [
-    "אם בשורי ראית ארמון משוחזר, כאן את רואה **את האבן עצמה**. חומות גיר שמטפסות ויורדות עם קו הגבעה, בלי בניינים, ומהחלק העליון ים פתוח. זה אחד ממתחמי המבצרים הגדולים באוקינאווה.",
-    "יש מדרגות. לא טיפוס, אבל בין השער הראשי לחצר העליונה עולים, וחלק מהאבנים לא ישרות. בקיץ אין כמעט צל. בחורף זו הליכה נעימה.",
-    "הכרטיס כולל גם את מוזיאון ההיסטוריה של הכפר, שבו רואים שברי כלים מסין, מקוריאה ומדרום-מזרח אסיה שנמצאו בחפירות. זה מסביר למה מבצר על גבעה נידחת היה עשיר כל כך. מי שכבר בצפון בשביל האקווריום יכולה לשלב, אבל שלושתם עם ביסה ביום אחד זה יותר מדי."
-   ],
-   "tip": "ממרכז נאגו, קו 66 זול ומהיר יותר מ-65, ומגיע לתחנת הכניסה. ההליכה ממנה כ-15 דקות.",
-   "story": "במאה הארבע-עשרה היו באוקינאווה שלוש ממלכות, והצפונית, הוקוזאן, ישבה כאן ושלחה משלחות סחר לקיסר סין. ב-1416 כבש אותה המלך שו האשי, מי שאיחד את האי. אחר כך ישבו כאן מושלים מטעמו, וכשפלשו כוחות סאצומה מדרום יפן ב-1609, זה היה היעד הראשון שלהם.",
+   "rank": 19,
+   "short": "Sacred flat island living by old rules",
+   "desc": "Where the creator goddess is said to have landed: about 200 residents, land sold to nobody, prayer groves and a path to the northern cape. Walk or rent a bike. Few signs, on purpose. Don't enter groves or take stones, sand or plants.",
    "do": [
     {
-     "t": "השער הראשי",
-     "x": "נכנסים דרך הפתח הצר בחומה."
+     "t": "Village",
+     "x": "Walk quietly between stone walls."
     },
     {
-     "t": "מדרגות הדובדבנים",
-     "x": "עולים בגרם המדרגות המרכזי, שמשני צדדיו עצי סאקורה."
+     "t": "Cape Kaberu",
+     "x": "Go to the northern tip on the main path only."
     },
     {
-     "t": "החצר העליונה",
-     "x": "מסתכלים על קו החומה המתפתל ועל הים."
-    },
-    {
-     "t": "המוזיאון",
-     "x": "עוברים בו בסוף, עם אותו כרטיס."
+     "t": "Ishiki beach",
+     "x": "Look at the water and take nothing away."
     }
    ],
-   "best": "בסוף ינואר ובתחילת פברואר, בפריחה. אז גם עמוס יותר.",
-   "crowd": "תיירים יפנים וזרים, רבים עם רכב. בפריחה מגיעים גם תושבים מכל האי.",
-   "fitWhy": "חומות ונוף, עם מעט מדרגות.",
-   "access": "מנאגו אוטובוס 66 או 65 לתחנת 今帰仁城跡入口, וכ-15 דקות ברגל. מנאהה זה יום שלם.",
-   "price": "¥600, כולל מוזיאון הכפר",
-   "priceAmount": 600,
-   "duration": "שעה וחצי",
-   "shot": "מהחצר העליונה, כשהחומה יורדת בפיתולים אל תוך התמונה.",
+   "eat": [],
+   "story": "Myth says Amamikiyo descended at the northern end and the land began, and a jar with seeds of five grains washed up on the east shore. Every twelve years women aged 30 to 41 underwent a secret six-day rite to become family guardians, last held in 1978.",
+   "best": "A weekday morning. Avoid rite days, when areas close.",
+   "tip": "Irabu-jiru, smoked sea snake soup, is the island dish; ask the price first. The Kubo grove bars men, and in practice visitors.",
+   "skip": null,
+   "getThere": "Bus from Naha to Azama port (安座真港), near Sefa-utaki, then a 15 to 25 minute boat, six a day.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "half a day",
+   "warn": null,
    "sources": [
     {
-     "title": "今帰仁城 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E5%B8%B0%E4%BB%81%E5%9F%8E",
+     "title": "久高島 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E9%AB%98%E5%B3%B6",
      "lang": "ja"
     },
     {
-     "title": "Nakijin Castle - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Nakijin_Castle",
+     "title": "Kudaka Island - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kudaka_Island",
      "lang": "en"
     }
-   ]
-  },
-  {
-   "id": "okinawa-american-village",
-   "name": {
-    "he": "אמריקן וילג' במיהאמה",
-    "local": "美浜アメリカンビレッジ",
-    "en": "Mihama American Village"
-   },
-   "category": "shop",
-   "tags": [
-    "קניות",
-    "שקיעה",
-    "טיילת"
    ],
-   "coords": [
-    26.31618,
-    127.75667
-   ],
-   "address": "沖縄県中頭郡北谷町美浜",
-   "fit": 3,
-   "fame": 4,
-   "touristy": 5,
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "checked": "2026-12-25",
-   "summary": "עיירת קניות צבעונית בסגנון אמריקאי, שנבנתה על שטח בסיס שהוחזר. טיילת לשקיעה ואורות בערב.",
-   "body": [
-    "זה מקום מתוכנן לגמרי, ולא מתיימר להיות משהו אחר: **כמאתיים חנויות**, בתים בצבעי ממתק, קולנוע, מסעדות ומוזיקה. אם באת לאוקינאווה בשביל ריוקיו, לא כאן. אם בא לך ערב קליל אחרי ימים של היסטוריה, כן.",
-    "החלק הטוב הוא דיפו איילנד והטיילת מעל המים, שם רוב החנויות מקומיות ולא רשתות, ומשם רואים את השמש שוקעת בים הפתוח. יש גם חוף, סאנסט ביץ', ממש ליד.",
-    "גלגל הענק שמופיע בתמונות ישנות **פורק ב-2022**, אז אל תחפשי אותו. לקניות, בדקי מחירים: בגדי יד שנייה אמריקאיים נראים כמו מציאה ולא תמיד כאלה."
-   ],
-   "tip": "תחנת האוטובוס הנוחה היא קוואה (桑江), שלוש דקות ברגל. בדקי את שעת האוטובוס האחרון לפני ארוחת הערב.",
-   "story": "אחרי המלחמה יותר ממחצית שטחה של העיירה צ'אטאן הפכה לבסיסים אמריקאיים. ב-1981 הוחזרו שדה תעופה ומטווח לאורך החוף, והעיירה ייבשה עוד קרקע מהים. במקום להסתיר את הנוכחות האמריקאית היא בנתה ממנה סגנון, וב-1997 נפתח כאן הקולנוע רב האולמות הראשון באוקינאווה.",
-   "do": [
-    {
-     "t": "דיפו איילנד",
-     "x": "מתחילים בסמטאות הצבעוניות, לאור יום."
-    },
-    {
-     "t": "הטיילת",
-     "x": "יוצאים לדק שעל המים לפני השקיעה."
-    },
-    {
-     "t": "סאנסט ביץ'",
-     "x": "ממשיכים לחוף ומחכים לשמש."
-    },
-    {
-     "t": "אורות",
-     "x": "חוזרים בין הבתים כשהם מוארים."
-    }
-   ],
-   "best": "משעה לפני השקיעה ואילך. בסופי שבוע צפוף מאוד.",
-   "crowd": "תיירים מכל אסיה, אנשי בסיס ומשפחותיהם וצעירים מקומיים.",
-   "fitWhy": "קניות וצילום, אבל אין בזה הרבה אוקינאווה.",
-   "access": "אוטובוס 20, 28 או 29 מנאהה, או 120 משדה התעופה, לתחנת קוואה.",
-   "price": "הכניסה חופשית",
-   "duration": "3 שעות",
-   "shot": "מהטיילת אל הבתים הצבעוניים, בדקות שאחרי השקיעה.",
-   "sources": [
-    {
-     "title": "美浜タウンリゾート・アメリカンビレッジ - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E6%B5%9C%E3%82%BF%E3%82%A6%E3%83%B3%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%E3%83%BB%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%83%B3%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8",
-     "lang": "ja"
-    },
-    {
-     "title": "Chatan, Okinawa - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Chatan,_Okinawa",
-     "lang": "en"
-    }
-   ]
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "okinawa-fukushuen",
-   "name": {
-    "he": "גן פוקושו בקומה",
-    "local": "福州園",
-    "en": "Fukushuen Garden"
-   },
-   "category": "photo",
-   "tags": [
-    "גן סיני",
-    "תאורת ערב",
-    "נאהה"
-   ],
-   "coords": [
+   "en": "Fukushuen Garden",
+   "local": "福州園",
+   "he": "גן פוקושו בקומה",
+   "ll": [
     26.21797,
     127.67594
    ],
+   "cat": "photo",
+   "art": "garden",
    "address": "沖縄県那覇市久米2丁目29番19号",
-   "fit": 3,
-   "fame": 2,
-   "touristy": 2,
-   "effort": "easy",
    "months": [
     1,
     2,
@@ -1933,40 +1668,44 @@
     11,
     12
    ],
-   "checked": "2026-12-25",
-   "summary": "גן סיני עם בריכות, גשרים ומפל באמצע נאהה, פתוח עד תשע בערב. מזכיר שהקשר לסין כאן ישן.",
-   "body": [
-    "בין בנייני משרדים, מאחורי חומה לבנה, יש **גן בסגנון העיר פוג'ואו**: סלעים, מפל, ביתנים וגשרים. הוא קטן, וסיבוב איטי לוקח כשעה.",
-    "היתרון הגדול שלו הוא השעות. בערב הגן מואר, והאוויר כבר פחות כבד, אז הוא תוכנית נעימה בין רחוב קוקוסאי לארוחת ערב. בצהריים של קיץ הייתי מדלגת.",
-    "עשר דקות ברגל ממנו, על צוק מעל הים, יושב מקדש נאמינואואה, שהתושבים קוראים לו נאנמין והוא נחשב למקדש הראשי של אוקינאווה. אם כבר כאן, שלבי: המקדש לאור אחרון, והגן אחרי החשכה. מי שראתה גנים גדולים בסוג'ואו או בטאיוואן תמצא כאן גרסה צנועה."
-   ],
-   "tip": "ביום רביעי הגן סגור. אם רביעי הוא חג, הסגירה עוברת ליום שאחרי.",
-   "story": "השכונה נקראת קומה, ובמשך מאות שנים גרו בה משפחות שהגיעו מסין. הם היו המתורגמנים, הנווטים וכותבי המכתבים הדיפלומטיים של ממלכת ריוקיו, והשליחים שלה לסין עגנו ושהו בפוג'ואו. ב-1992, לציון עשר שנים לברית ערים תאומות, נבנה הגן בעזרת מתכננים מפוג'ואו, והאבן והעץ הובאו משם.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 3,
+   "rank": 20,
+   "short": "Chinese garden lit up in the evening",
+   "desc": "Behind a white wall among office blocks is a small garden in Fuzhou style, with rocks, a waterfall, pavilions and bridges. A slow loop takes about an hour. Come in the evening, when it is lit and cooler, and skip summer middays.",
    "do": [
     {
-     "t": "המפל",
-     "x": "מקיפים את הבריכה עד למפל, ויש מעבר מאחוריו."
+     "t": "Waterfall",
+     "x": "Circle the pond; there is a passage behind the falls."
     },
     {
-     "t": "הגשרים והביתנים",
-     "x": "יושבים באחד הביתנים מול המים."
+     "t": "Pavilions",
+     "x": "Sit by the water."
     },
     {
-     "t": "הפגודות",
-     "x": "מחפשים את המגדל הלבן והשחור, על שם שניים בפוג'ואו."
-    },
-    {
-     "t": "אחרי החשכה",
-     "x": "חוזרים על הסיבוב כשהתאורה דולקת."
+     "t": "Naminoue Shrine",
+     "x": "10 minutes away, on a sea cliff; go at last light, then garden."
     }
    ],
-   "best": "לקראת ערב, ביום שאינו רביעי.",
-   "crowd": "תושבים, זוגות ומעט מטיילים. שקט יחסית לקוקוסאי.",
-   "fitWhy": "שעה רגועה בערב, עם קשר להיסטוריה.",
-   "access": "כ-10 דקות ברגל מתחנת המונורייל קנצ'ומאה (県庁前).",
+   "eat": [],
+   "story": "The Kume district was home for centuries to families from China who served Ryukyu as interpreters, navigators, letter writers and envoys, staying at Fuzhou on missions. In 1992, marking ten years as sister cities, Fuzhou planners helped build the garden with stone and wood from there.",
+   "best": "Towards evening, any day but Wednesday.",
+   "tip": "Closed Wednesdays; if Wednesday is a holiday, it closes the next day instead.",
+   "skip": null,
+   "getThere": "About 10 minutes' walk from Kencho-mae (県庁前) monorail station.",
    "hours": "9:00-21:00",
-   "closed": "ימי רביעי",
-   "duration": "שעה",
+   "closed": "Wednesdays",
+   "closedDays": [
+    {
+     "d": 3
+    }
+   ],
+   "price": null,
+   "time": "an hour",
+   "warn": null,
    "sources": [
     {
      "title": "福州園 - Wikipedia",
@@ -1978,103 +1717,23 @@
      "url": "https://ja.wikipedia.org/wiki/%E6%B3%A2%E4%B8%8A%E5%AE%AE",
      "lang": "ja"
     }
-   ]
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "okinawa-minatogawa",
-   "name": {
-    "he": "בתי הזרים של מינאטוגאווה",
-    "local": "港川外人住宅",
-    "en": "Minatogawa Stateside Town"
-   },
-   "category": "cafe",
-   "tags": [
-    "בתי קפה",
-    "עיצוב",
-    "בתים היסטוריים"
+   "id": "okinawa-sakaemachi",
+   "en": "Sakaemachi Market",
+   "local": "栄町市場",
+   "he": "שוק סקאאמאצ'י",
+   "ll": [
+    26.21724,
+    127.69704
    ],
-   "coords": [
-    26.26106,
-    127.71986
-   ],
-   "address": "沖縄県浦添市港川2-18-3",
-   "fit": 4,
-   "fame": 2,
-   "touristy": 3,
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "checked": "2026-12-25",
-   "summary": "שכונה של בתי בטון לבנים שנבנו לאנשי צבא אמריקאים, והיום בתי קפה, וינטג' וקרמיקה. אחר צהריים נחמד.",
-   "body": [
-    "רחובות קטנים עם שמות של מדינות בארצות הברית, ובתים נמוכים ושטוחי גג עם דשא. פעם גרו כאן משפחות של חיילים. היום בכל בית עסק קטן: **קפה, מאפייה, בגדים משומשים, מנורות בעבודת יד וכלי חרס** מאוקינאווה.",
-    "זה מקום לשוטט בו בלי תוכנית. נכנסים, יוצאים, ומתיישבים באיפה שנראה טוב. לא כל החנויות פתוחות באותם ימים, ולכן לא הייתי באה בשביל מקום אחד מסוים בלי לבדוק אותו קודם.",
-    "אל תצפי לסוד שמור: זה מוכר היטב בין מי שמחפשות תמונות. ובכל זאת הקצב רגוע יותר מאשר בקוקוסאי, והקניות מעניינות יותר."
-   ],
-   "tip": "בתוך הבתים עובדים אנשים. לפני שמצלמים בחנות או בבית קפה, שואלים.",
-   "story": "בשנות השלטון האמריקאי, מ-1945 עד 1972, נבנו ברחבי אוקינאווה שכונות שלמות של בתי בטון לאנשי הצבא ולמשפחותיהם, עמידים לטייפונים ולטרמיטים. כשהשלטון התחלף והדיירים עזבו, הבתים הוצעו להשכרה. צעירים גילו ששכר הדירה סביר ושהקירות סובלים צבע, ופתחו בהם עסקים. כך נולדה גרסה אוקינאווית של פרבר אמריקאי.",
-   "do": [
-    {
-     "t": "הליכה ראשונה",
-     "x": "מקיפים את כל הרחובות לפני שמתיישבים."
-    },
-    {
-     "t": "כלי חרס",
-     "x": "משווים מחירים למה שראית בצובויה."
-    },
-    {
-     "t": "קפה",
-     "x": "בוחרים בית עם מרפסת."
-    }
-   ],
-   "best": "אחר הצהריים ביום חול.",
-   "crowd": "צעירים יפנים, קוריאנים וטאיוואנים עם מצלמות, ותושבים בסופי שבוע.",
-   "fitWhy": "קפה, קניות קטנות וצילום.",
-   "access": "משדה התעופה נאהה אוטובוס, כ-35 דקות, לתחנת מינאטוגאווה (港川), ומשם 6 דקות ברגל.",
-   "duration": "שעתיים",
-   "sources": [
-    {
-     "title": "港川外人住宅 - ANA",
-     "url": "https://www.ana.co.jp/ja/es/japan-travel-planner/okinawa/0000025.html",
-     "lang": "ja"
-    },
-    {
-     "title": "港川ステイツサイドタウン - GLTJP",
-     "url": "https://www.gltjp.com/ja/directory/item/17279/",
-     "lang": "ja"
-    }
-   ]
-  },
-  {
-   "id": "okinawa-ryusen",
-   "name": {
-    "he": "סדנת צביעה בשורי",
-    "local": "首里琉染",
-    "en": "Shuri Ryusen Dye Workshop"
-   },
-   "category": "workshop",
-   "tags": [
-    "צביעה",
-    "אלמוגים",
-    "מוקה גשם"
-   ],
-   "coords": [
-    26.22076,
-    127.71261
-   ],
-   "address": "沖縄県那覇市首里山川町1-54",
-   "fit": 4,
-   "fame": 2,
-   "touristy": 4,
-   "effort": "easy",
+   "cat": "night",
+   "art": "food",
+   "address": "沖縄県那覇市安里388",
    "months": [
     1,
     2,
@@ -2089,38 +1748,287 @@
     11,
     12
    ],
-   "checked": "2026-12-25",
-   "summary": "צובעים בד בעזרת חתיכות אלמוג ולוקחים אותו הביתה באותו יום. שעה של ידיים, ליד הטירה.",
-   "body": [
-    "זה בית מלאכה מסחרי ומסודר, שפונה למבקרים, ואין בזה בושה. הסדנה המוכרת שלו היא **צביעת אלמוג**: מניחים בד על חתך של אלמוג ומשפשפים צבע, והדוגמה של השלד עוברת לבד. עולה ¥3,300 למבוגרת, והתוצאה יוצאת איתך באותו יום.",
-    "זו לא בינגטה, הצביעה המלכותית בשבלונות, ושווה להבדיל. בינגטה היא עבודה של שלבים רבים, וכאן מקבלים משהו קל ומהיר שגם מי שבטוחה שאין לה ידיים לזה מצליחה בו.",
-    "הייתי משלבת את זה ביום של שורי: בטירה בבוקר, ואחרי הצהריים כאן, במיוחד אם התחיל לרדת גשם. ספל קטן מצובויה הוא מזכרת זולה יותר, אבל אותו לא עשית בעצמך."
-   ],
-   "tip": "בוחרים בד כהה פחות ושני צבעים קרובים. ככה הדוגמה של האלמוג נשארת ברורה.",
-   "story": "בינגטה, צביעת השבלונות של ריוקיו, נועדה למשפחת המלוכה ולאצילים, והצביעה נעשתה בבתי מלאכה מסביב לטירת שורי. ב-1945 נשרפו רוב השבלונות והכלים. האומנים שחזרו אותה ממה שמצאו: שרטטו על מפות צבאיות ישנות, מרחו משחה בשברי תקליטים, השתמשו בשפתון במקום פיגמנט, ותרמילי כדורים שימשו פיה לשקית המשחה.",
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 5,
+   "rank": 21,
+   "short": "Day market that turns into small bars",
+   "desc": "About 150 shops in a tangle of covered lanes with a mid-century feel. Quiet food market by day, bars and standing counters by night, and good even alone, since people chat. The pick for an evening eating in Naha like a local. Arrive around 17:00.",
    "do": [
     {
-     "t": "לבחור פריט",
-     "x": "חולצה, תיק או מטפחת. המחיר משתנה לפי הפריט."
+     "t": "Scout the lanes",
+     "x": "Do a loop and see which counter has room."
     },
     {
-     "t": "לשפשף",
-     "x": "עובדים בתנועות עדינות על פני האלמוג."
+     "t": "Standing bar",
+     "x": "At Sakaemachi Nishiguchi Shoten a plate of Okinawan bites is ¥1,300."
     },
     {
-     "t": "להציץ בעבודות",
-     "x": "מסתכלים על הבדים התלויים לפני שיוצאים."
+     "t": "Coffee first",
+     "x": "COFFEE potohoto, from ¥250, opens 10:00, closed Sundays."
     }
    ],
-   "best": "ביום חול בבוקר או ביום גשם אחרי הטירה.",
-   "crowd": "תיירים יפנים וזרים, משפחות ותלמידים.",
-   "fitWhy": "סדנה קצרה עם תוצר ביד, אבל לתיירים.",
-   "access": "מתחנת שורי כ-5 דקות במונית, או אוטובוס לתחנת 首里高校前 ו-3 דקות ברגל.",
-   "price": "צביעת אלמוג ¥3,300",
-   "priceAmount": 3300,
-   "hours": "9:00-18:00, כל השנה",
-   "duration": "שעה",
+   "eat": [
+    {
+     "name": "Gyoza",
+     "local": "餃子",
+     "x": "At Benriya, 8 for ¥770, 17:00-23:00, closed Sundays."
+    },
+    {
+     "name": "Okinawa soba",
+     "local": "沖縄そば",
+     "x": "At Sakaemachi Bottleneck, ¥600, from 18:00, closed Tuesdays."
+    },
+    {
+     "name": "Jimami tofu",
+     "local": "ジーマーミ豆腐",
+     "x": "Soft, sweet-salty peanut tofu from the Kanoya stall."
+    }
+   ],
+   "story": "The market was set up in 1955 as part of a plan for a new commercial area while Naha was still recovering from the war. No big makeover turned it into an attraction, so low roofs, old signs and family shops sit beside new bars.",
+   "best": "From 18:00 midweek. Fridays and Saturdays are more crowded.",
+   "tip": "Every place has its own closing day, so a midweek evening such as Thursday gets you more open doors.",
+   "skip": null,
+   "getThere": "Monorail to Asato; the market is right beside it.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": "Bar lanes: pleasant in the evening. Late at night go home by monorail or taxi.",
+   "sources": [
+    {
+     "title": "栄町市場 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A0%84%E7%94%BA%E5%B8%82%E5%A0%B4",
+     "lang": "ja"
+    },
+    {
+     "title": "栄町市場のお店 - まっぷる",
+     "url": "https://www.mapple.net/article/51445/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "okinawa-tomari",
+   "en": "Tomari Iyumachi Fish Market",
+   "local": "泊いゆまち",
+   "he": "שוק הדגים טומארי איומאצ'י",
+   "ll": [
+    26.23007,
+    127.68025
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "沖縄県那覇市港町1丁目1-18",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
    "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 22,
+   "short": "Tuna breakfast at the fishing harbour",
+   "desc": "Twenty-four traders sell the day's catch, bright warm-water fish and red blocks of tuna. Wet floor, foam boxes, locals shopping, little English or seating. Buy a sashimi tray or tuna bowl and eat it. Skip it for Makishi if fish smell bothers you.",
+   "do": [
+    {
+     "t": "Compare trays",
+     "x": "Walk the stalls and check prices before buying."
+    },
+    {
+     "t": "Cutting room",
+     "x": "Peer through the glass at the back; with luck a whole tuna is being cut."
+    },
+    {
+     "t": "Eat on the spot",
+     "x": "A fresh tray with soy sauce."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Tuna",
+     "local": "まぐろ",
+     "x": "A tray or bowl from any stall, depending on the day's catch."
+    }
+   ],
+   "story": "Tomari is Naha's fishing port, and fish for the city's tables comes through here. The market lets ordinary people buy straight from wholesalers without going through a supermarket or restaurant, so you see cooks and grandmothers alike.",
+   "best": "9:00 to 11:00, with the full choice. Some stalls close when they sell out.",
+   "tip": "Come before 11:00, or the good trays are gone. It pairs well with the museum in Omoromachi.",
+   "skip": null,
+   "getThere": "A short taxi from central Naha to Tomari port, or a longer walk from nearby monorail stations.",
+   "hours": "6:00-18:00, some stalls close earlier",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "an hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "泊いゆまち",
+     "url": "https://www.tomariiyumachi.com/",
+     "lang": "ja"
+    },
+    {
+     "title": "泊漁港 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B3%8A%E6%BC%81%E6%B8%AF",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "okinawa-minatogawa",
+   "en": "Minatogawa Stateside Town",
+   "local": "港川外人住宅",
+   "he": "בתי הזרים של מינאטוגאווה",
+   "ll": [
+    26.26106,
+    127.71986
+   ],
+   "cat": "cafe",
+   "art": "cafe",
+   "address": "沖縄県浦添市港川2-18-3",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 23,
+   "short": "Old military homes turned cafés and shops",
+   "desc": "Little streets named after US states, with low flat-roofed houses once home to American service families. Now each holds a small business: coffee, baking, vintage clothes, handmade lamps, pottery. Well known, but calmer than Kokusai with more interesting shopping.",
+   "do": [
+    {
+     "t": "Full loop",
+     "x": "Walk all the streets before sitting down."
+    },
+    {
+     "t": "Pottery",
+     "x": "Compare prices with Tsuboya."
+    },
+    {
+     "t": "Coffee",
+     "x": "Choose a house with a veranda."
+    }
+   ],
+   "eat": [],
+   "story": "Under American rule, 1945 to 1972, whole neighbourhoods of typhoon and termite proof concrete houses were built for military families. After the handover they went up for rent; young people found the rent fair and the walls happy to take paint, and opened businesses.",
+   "best": "A weekday afternoon.",
+   "tip": "Shops keep different days, so check before coming for one in particular. Ask before photographing inside.",
+   "skip": null,
+   "getThere": "Bus from Naha Airport to 港川, about 35 minutes, then 6 minutes on foot.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "港川外人住宅 - ANA",
+     "url": "https://www.ana.co.jp/ja/es/japan-travel-planner/okinawa/0000025.html",
+     "lang": "ja"
+    },
+    {
+     "title": "港川ステイツサイドタウン - GLTJP",
+     "url": "https://www.gltjp.com/ja/directory/item/17279/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "okinawa-ryusen",
+   "en": "Shuri Ryusen Dye Workshop",
+   "local": "首里琉染",
+   "he": "סדנת צביעה בשורי",
+   "ll": [
+    26.22076,
+    127.71261
+   ],
+   "cat": "workshop",
+   "art": "museum",
+   "address": "沖縄県那覇市首里山川町1-54",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 3300,
+   "fame": 2,
+   "fit": 4,
+   "rank": 24,
+   "short": "Dye cloth on coral and take it home",
+   "desc": "A tidy commercial workshop near the castle for visitors. In coral dyeing you lay cloth on sliced coral and rub on colour, and the skeleton pattern appears. Easy even if you think you are hopeless, and finished the same day. It is not bingata.",
+   "do": [
+    {
+     "t": "Pick an item",
+     "x": "T-shirt, bag or handkerchief; price varies."
+    },
+    {
+     "t": "Rub",
+     "x": "Work gently over the coral."
+    },
+    {
+     "t": "Look around",
+     "x": "See the hanging fabrics before leaving."
+    }
+   ],
+   "eat": [],
+   "story": "Bingata, Ryukyu stencil dyeing, was for royalty and nobles, made in workshops around Shuri Castle. Most stencils and tools burned in 1945. Makers revived it with what they found: old military maps to draw on, record shards to spread paste, lipstick as pigment and bullet casings as nozzles.",
+   "best": "A weekday morning, or a rainy afternoon after the castle.",
+   "tip": "Choose a paler cloth and two close colours, so the coral pattern stays clear.",
+   "skip": null,
+   "getThere": "About 5 minutes by taxi from Shuri Station, or bus to 首里高校前 and 3 minutes' walk.",
+   "hours": "9:00-18:00, all year",
+   "closed": null,
+   "closedDays": [],
+   "price": "Coral dyeing ¥3,300",
+   "time": "an hour",
+   "warn": null,
    "sources": [
     {
      "title": "首里琉染 - るるぶ",
@@ -2137,182 +2045,23 @@
      "url": "https://www.gltjp.com/ja/directory/item/18343/",
      "lang": "ja"
     }
-   ]
-  },
-  {
-   "id": "okinawa-zamami",
-   "name": {
-    "he": "האי זאמאמי",
-    "local": "座間味島",
-    "en": "Zamami Island"
-   },
-   "category": "village",
-   "tags": [
-    "אי",
-    "שיט",
-    "קראמה"
    ],
-   "coords": [
-    26.22664,
-    127.302
-   ],
-   "address": "沖縄県島尻郡座間味村座間味",
-   "fit": 3,
-   "fame": 3,
-   "touristy": 3,
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11
-   ],
-   "checked": "2026-12-25",
-   "summary": "אי קטן ממערב לנאהה, 50 דקות בסירה מהירה. ים צלול בצבעים עזים, תצפיות וכפר שקט.",
-   "body": [
-    "זה **היום בים בלי לטוס**. מנמל טומארי בנאהה יוצאות שתי אפשרויות: ספינה מהירה, כ-50 דקות, ומעבורת איטית וזולה יותר, כשעתיים. המקומות בעונה אוזלים, אז מזמינים מראש.",
-    "באי כפר קטן, אוטובוס כפרי לשני קווים, לחוף פורוזאמאמי ולחוף אמה, ואין מוניות בכלל. את רוב הזמן אנשים מבלים בשנורקל, אבל גם מהחוף ומהתצפיות הים נראה נהדר. תצפית טקאצוקי, 131 מטר, היא הגבוהה והמוכרת.",
-    "בחורף הים גבוה והסירות נוטות להתבטל, ובקיץ חם ומלא. אביב וסתיו הכי טובים. האי טוקאשיקי, שגם הוא באשכול קראמה, דומה, אז לא צריך את שניהם. אם ים לא עושה לך כלום, דלגי."
-   ],
-   "tip": "קונים אוכל ושתייה לפני שמפליגים או מיד בנחיתה. אין בחופים הרבה מה לקנות, ובדקי את שעת הסירה חזרה לפני הכול.",
-   "story": "ב-1945 איי קראמה היו המקום הראשון שבו נחתו האמריקאים בקרב על אוקינאווה. היום הים סביבם הוא פארק לאומי, שהוכרז בנפרד ב-2014. לפני התיירות חיו כאן מדיג הבוניטו, והדג המיובש של קראמה היה מבוקש. כאן גם סיפרו על כלב בשם שירו, ששחה מהאי אקה אל כלבה בזאמאמי, ונעשה מזה סרט.",
-   "do": [
-    {
-     "t": "נמל",
-     "x": "שואלים מתי הסירה האחרונה ומצלמים את הלוח."
-    },
-    {
-     "t": "תצפית",
-     "x": "עולים לאחת התצפיות, אין מוניות, אז ברגל ובנחת."
-    },
-    {
-     "t": "חוף",
-     "x": "באוטובוס לפורוזאמאמי. נכנסים רק איפה שמותר."
-    },
-    {
-     "t": "פסל מרילין",
-     "x": "הכלבה מהסיפור, בדרך לחוף אמה."
-    }
-   ],
-   "best": "ביום חול באביב או בסתיו, בסירה הראשונה.",
-   "crowd": "צוללנים ושנורקליסטים מיפן ומחוצה לה, בעיקר בקיץ.",
-   "fitWhy": "יום ים קל, למקרה שבא לך מים. אם חופים משעממים אותך, אפשר לוותר.",
-   "access": "מנמל טומארי בנאהה, ספינה מהירה כ-50 דקות או מעבורת כשעתיים. באי אוטובוס כפרי.",
-   "duration": "יום",
-   "safety": "זרמים. לא נכנסים לבד למים עמוקים.",
-   "sources": [
-    {
-     "title": "座間味島 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%BA%A7%E9%96%93%E5%91%B3%E5%B3%B6",
-     "lang": "ja"
-    },
-    {
-     "title": "Zamami - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Zamami_(village)",
-     "lang": "en"
-    }
-   ]
-  },
-  {
-   "id": "okinawa-kudaka",
-   "name": {
-    "he": "האי קודאקה",
-    "local": "久高島",
-    "en": "Kudaka Island"
-   },
-   "category": "village",
-   "tags": [
-    "אי קדוש",
-    "אופניים",
-    "מסורת"
-   ],
-   "coords": [
-    26.15441,
-    127.88616
-   ],
-   "address": "沖縄県南城市知念字久高",
-   "fit": 4,
-   "fame": 2,
-   "touristy": 2,
-   "effort": "medium",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "checked": "2026-12-25",
-   "summary": "אי שטוח וצר שבו לפי האגדה ירדה אלת הבריאה. רבע שעה בסירה, ואנשים שחיים לפי כללים ישנים.",
-   "body": [
-    "קודאקה הוא **המקום הקדוש ביותר בריוקיו** שעדיין חיים בו ככה. כמאתיים תושבים, אדמה שאינה נמכרת לאיש, חורשות תפילה ושביל אל כף צפוני. מגיעים מנמל אזאמה, קרוב לסייפה אוטאקי: ספינה מהירה כ-15 דקות, מעבורת כ-25, שש הפלגות ביום.",
-    "אין תחבורה באי. הוא שטוח, 17 מטר בנקודה הגבוהה, אז הולכים או שוכרים אופניים. אין שלטים ברורים לאתרי התפילה, וזה לא במקרה.",
-    "הכלל שלי כאן: לא נכנסים לחורשות, לא לוקחים מהאי אבן, חול או צמח, ולא מתייחסים לאנשים כאטרקציה. חורשת קובו אסורה לכניסה לגברים, ובפועל גם למבקרים. מי שרוצה מקום עם הסברים תתאכזב. מי שרוצה להרגיש איך נראה מקום קדוש בלי מקדש, תמצא אותו כאן."
-   ],
-   "tip": "המאכל של האי הוא אירבו-ג'ירו, מרק מנחש ים מעושן. אם סקרנית, שואלים מראש מה המחיר.",
-   "story": "לפי המיתוס, אלת הבריאה אמאמיקיו ירדה בקצה הצפוני, ומכאן התחילה הארץ. על החוף המזרחי, אומרים, נסחף כד עם זרעי חמשת הדגנים. פעם בשתים עשרה שנה עברו נשות האי, בגיל שלושים עד ארבעים ואחת, טקס סודי בן שישה ימים שהפך אותן לשומרות המשפחה. הוא נערך לאחרונה ב-1978, כי לא נשארו מספיק ממשיכות.",
-   "do": [
-    {
-     "t": "נמל אזאמה",
-     "x": "בודקים את שעות החזרה וקונים כרטיס."
-    },
-    {
-     "t": "הכפר",
-     "x": "הולכים בשקט בין חומות האבן."
-    },
-    {
-     "t": "כף קאבר",
-     "x": "אל הקצה הצפוני, לפי השביל הראשי בלבד."
-    },
-    {
-     "t": "חוף אישיקי",
-     "x": "מסתכלים על המים, ולא לוקחים שום דבר."
-    }
-   ],
-   "best": "ביום חול בבוקר. נמנעים מימי טקס, שבהם אזורים נסגרים.",
-   "crowd": "מתפללים מאוקינאווה, מטיילים יפנים ומעט זרים.",
-   "fitWhy": "כפר ואמונה, מעט מוכר. דורש כבוד והליכה.",
-   "access": "אוטובוס מנאהה לנמל אזאמה (安座真港), ומשם סירה של 15-25 דקות, שש ביום.",
-   "duration": "חצי יום",
-   "hidden": true,
-   "sources": [
-    {
-     "title": "久高島 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E9%AB%98%E5%B3%B6",
-     "lang": "ja"
-    },
-    {
-     "title": "Kudaka Island - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Kudaka_Island",
-     "lang": "en"
-    }
-   ]
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "okinawa-bashofu",
-   "name": {
-    "he": "אולם אריגת הבננה בקיג'וקה",
-    "local": "喜如嘉の芭蕉布会館",
-    "en": "Kijoka Bashofu Hall"
-   },
-   "category": "workshop",
-   "tags": [
-    "אריגה",
-    "כפר",
-    "אוגימי"
-   ],
-   "coords": [
+   "en": "Kijoka Bashofu Hall",
+   "local": "喜如嘉の芭蕉布会館",
+   "he": "אולם אריגת הבננה בקיג'וקה",
+   "ll": [
     26.70565,
     128.14408
    ],
+   "cat": "workshop",
+   "art": "museum",
    "address": "沖縄県国頭郡大宜味村喜如嘉454",
-   "fit": 4,
-   "fame": 2,
-   "touristy": 1,
-   "effort": "easy",
    "months": [
     1,
     2,
@@ -2322,40 +2071,44 @@
     11,
     12
    ],
-   "checked": "2026-12-25",
-   "summary": "בד שנעשה מסיבי צמח בננה, בכפר צפוני של זקנים ושקט. כניסה חופשית, דרך ארוכה.",
-   "body": [
-    "מקיג'וקה יוצא אחד האריגים המיוחדים ביפן: **בשופו**, בד קל ונוקשה מעט, מסיבי בננה מקומית. האולם הוא בית עבודה משותף להכשרת ממשיכות, ורואים בו גם תצוגה וסרט על התהליך.",
-    "המספרים מסבירים את המחיר: צמח אחד נותן כ-20 גרם סיבים, ולגליל בד אחד צריך כ-200 צמחים וחודשיים. זה לא מקום לקנות חולצה.",
-    "הכפר עצמו הוא חלק מהביקור. אוגימי נקרא כפר של אריכות ימים, ויש בו בתי קפה ומאכלים מקומיים, כמו פרי השיקוואסה, הדר קטן וחמוץ שגדל כאן. **הדרך ארוכה**: יותר משעתיים מנאהה בשני אוטובוסים, ולכן זה יום שלם בשביל שעה. הייתי עושה את זה רק אם אריגה וכפרים הם ממש שלך, או בלילה בצפון."
-   ],
-   "tip": "ביום ראשון סגור, ויש גם סגירות לא קבועות. להתקשר לפני שיוצאים לדרך כזו.",
-   "story": "בממלכה גידלו את הבננה הזאת במטעים של הארמון ושלחו את הבד כמנחה לסין ואחר כך ליפן. בכפרים כל בית גידל כמה צמחים בחצר. אחרי המלחמה הצבא האמריקאי שרף הרבה מהם כדי להילחם ביתושי המלריה, והמלאכה כמעט נעלמה. אישה מקיג'וקה, טאירה טושיקו, החזירה אותה לחיים, וב-1974 הוכרה כנכס תרבות.",
+   "rain": true,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
+   "fit": 4,
+   "rank": 25,
+   "short": "Cloth woven from banana plant fibre",
+   "desc": "In a quiet northern village, a shared workshop trains new makers of bashofu, a light, slightly stiff cloth, with a display and film. One plant gives about 20 g of fibre; a bolt needs some 200 and two months. A full day for an hour, so for weaving and village lovers.",
    "do": [
     {
-     "t": "הסרט",
-     "x": "מתחילים בו כדי להבין את השלבים."
+     "t": "The film",
+     "x": "Watch it first to understand the steps."
     },
     {
-     "t": "העבודה",
-     "x": "מסתכלים בשקט על מי שקורעת ומחברת חוטים."
+     "t": "The work",
+     "x": "Quietly watch threads being split and joined."
     },
     {
-     "t": "הכפר",
-     "x": "מסתובבים בין התעלות והבתים, בלי להציץ לחצרות."
+     "t": "The village",
+     "x": "Stroll among channels and houses; try local shikuwasa citrus."
     }
    ],
-   "best": "ביום חול בבוקר המאוחר.",
-   "crowd": "חובבי טקסטיל ומעט מטיילים.",
-   "fitWhy": "מלאכה וכפר שלא כתוב עליהם הרבה, בדרך ארוכה.",
-   "access": "מטרמינל נאהה אוטובוס לנאגו (כשעה ו-40 דקות), קו 67 כ-45 דקות לתחנת 第一喜如嘉, ו-5 דקות ברגל.",
-   "price": "בחינם",
-   "priceAmount": 0,
+   "eat": [],
+   "story": "Under the kingdom the plant grew in palace plantations and the cloth went as tribute to China, later Japan; village homes grew a few each. After the war the US army burned many against malaria mosquitoes and the craft nearly died. Taira Toshiko revived it, recognised in 1974.",
+   "best": "Late morning on a weekday.",
+   "tip": "Closed Sundays, with irregular closures too, so phone before making the trip.",
+   "skip": null,
+   "getThere": "Bus from Naha terminal to Nago (about 1 hour 40), bus 67 about 45 minutes to 第一喜如嘉, then 5 minutes' walk.",
    "hours": "10:00-17:00",
-   "closed": "ימי ראשון וסגירות לא קבועות",
-   "duration": "שעה",
-   "hidden": true,
-   "rain": true,
+   "closed": "Sundays and irregular days",
+   "closedDays": [
+    {
+     "d": 0
+    }
+   ],
+   "price": "Free",
+   "time": "an hour",
+   "warn": null,
    "sources": [
     {
      "title": "大宜味村立芭蕉布会館 - るるぶ",
@@ -2372,7 +2125,161 @@
      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%AE%9C%E5%91%B3%E6%9D%91",
      "lang": "ja"
     }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  }
+ ],
+ "routes": [
+  {
+   "id": "okinawa-shuri-day",
+   "title": "Palace by day, market by night",
+   "summary": "Shuri in the morning, old stone at midday, evening in local lanes.",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Shuri and Sakaemachi",
+     "text": "Be at the castle at 8:30 with your hall slot booked, then see Tamaudun and the stone path. Rest, then ride the monorail to Asato for Sakaemachi. Not on Sunday, when Benriya is closed.",
+     "stops": [
+      "okinawa-shuri-castle",
+      "okinawa-tamaudun",
+      "okinawa-shuri-kinjo",
+      "okinawa-sakaemachi"
+     ]
+    }
    ]
+  },
+  {
+   "id": "okinawa-rain",
+   "title": "A rainy day in Naha",
+   "summary": "Fish, museum and covered market, barely getting wet.",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Fish, museum, market",
+     "text": "Reach Tomari market around 9:30, take a short taxi to the museum in Omoromachi, and ride the monorail to Makishi in the afternoon. Avoid the fourth Sunday of the month.",
+     "stops": [
+      "okinawa-museum",
+      "okinawa-tomari",
+      "okinawa-makishi-market"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "okinawa-two-days",
+   "title": "South one day, north the next",
+   "summary": "Two long bus days: sacred forest and cave, then sharks and village.",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Nanjo",
+     "text": "Leave early for Sefa-utaki and buy your ticket first. Continue to the cave; a taxi saves much time over the 8 km or so between. Until 5 January 2027 you only see the Sefa entrance.",
+     "stops": [
+      "okinawa-sefa",
+      "okinawa-world"
+     ]
+    },
+    {
+     "title": "Motobu",
+     "text": "Take an early bus 117, stay at the aquarium into the afternoon, then walk 1.5 km north to Bise. Check the last bus before you start.",
+     "stops": [
+      "okinawa-churaumi",
+      "okinawa-bise"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "okinawa-three-days",
+   "title": "Memory, sacred island and cafés",
+   "summary": "The wartime south, a small holy island and an easy day.",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Mabuni",
+     "text": "Take the bus via Itoman to the Peace Park and museum, adding the Himeyuri museum a few kilometres away if you have the energy. Plan nothing for the evening.",
+     "stops": [
+      "okinawa-peace-park",
+      "okinawa-himeyuri"
+     ]
+    },
+    {
+     "title": "Kudaka",
+     "text": "Bus to Azama port, boat over, explore on foot or by bike, and return in the afternoon. Check the last sailing before you set out.",
+     "stops": [
+      "okinawa-kudaka"
+     ]
+    },
+    {
+     "title": "Minatogawa and Kume",
+     "text": "Lunch and coffee among the white houses, back to Naha for Kokusai-dori, then the lit garden in the evening. Not on Wednesday, when the garden is closed.",
+     "stops": [
+      "okinawa-minatogawa",
+      "okinawa-fukushuen",
+      "okinawa-kokusai"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "首里城 - Wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%A6%96%E9%87%8C%E5%9F%8E",
+   "lang": "ja"
+  },
+  {
+   "title": "Naha - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Naha",
+   "lang": "en"
+  },
+  {
+   "title": "Naha Airport - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Naha_Airport",
+   "lang": "en"
+  },
+  {
+   "title": "沖縄県立博物館・美術館",
+   "url": "https://okimu.jp/",
+   "lang": "ja"
   }
  ]
 }

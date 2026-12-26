@@ -1,260 +1,199 @@
 {
  "id": "hokkaido-east",
- "vibe": "לבנדר, קרח צף, שווקים ותרבות איינו: האי הגדול בקצב איטי, ברכבות ארוכות",
- "intro": [
-  "החלק הזה של הוקאידו הוא המרחבים. אסהיקאווה ופורנו במרכז, אוביהירו ומישור טוקאצ'י בדרום, ואבשירי, שירטוקו וקושירו בקצה המזרחי. בין עיר לעיר עוברות שעות, ומהחלון רואים שדות, ביצות והרים. זה חלק מהכיף, בתנאי שמקבלים את זה מראש.",
-  "יש כאן שתי עונות שונות לגמרי. בקיץ לבנדר בפורנו, ביצות ואגמים, ואוויר קל יותר מזה של קוריאה. בחורף קרח צף באבשירי, ינשופים מעץ בבקתות מוארות וקור שמצריך ציוד אמיתי. באמצע, כל השנה, אוכל טוב בלי טקסים: קאטה-דון בשוק של קושירו, בוטאדון באוביהירו ומתוקים של רוקאטיי.",
-  "אל תנסי את הכול בנסיעה אחת. הייתי בוחרת ציר: או אסהיקאווה, פורנו וביאי ל-2-3 ימים, או המזרח ל-4-5 ימים עם לילה בקושירו ולילה באבשירי. אוביהירו נכנסת כעצירה של יום ולילה."
+ "c": "jp",
+ "area": "north-japan",
+ "en": "Central and East Hokkaido",
+ "local": "旭川・富良野・網走・釧路",
+ "he": "מרכז ומזרח הוקאידו: אסהיקאווה, אבשירי וקושירו",
+ "pin": [
+  43.55,
+  143.3
  ],
- "forYou": {
-  "score": 3,
-  "why": "שווקים, אוכל, איינו ונופים שאין בקוריאה. פחות יתאים אם את רוצה להספיק הרבה בלי רכב: המרחקים ארוכים, הרכבות יקרות, ואין כאן ארמונות."
- },
- "climate": {
-  "station": "אסהיקאווה",
-  "url": "https://en.wikipedia.org/wiki/Asahikawa",
-  "months": [
-   [
-    -3.3,
-    82,
-    66.9
-   ],
-   [
-    -1.7,
-    78,
-    54.7
-   ],
-   [
-    3,
-    73,
-    55
-   ],
-   [
-    11.2,
-    66,
-    48.5
-   ],
-   [
-    18.8,
-    67,
-    66.6
-   ],
-   [
-    22.8,
-    73,
-    71.4
-   ],
-   [
-    26.2,
-    77,
-    129.5
-   ],
-   [
-    26.6,
-    79,
-    152.9
-   ],
-   [
-    21.9,
-    79,
-    136.3
-   ],
-   [
-    14.9,
-    79,
-    105.8
-   ],
-   [
-    6.2,
-    80,
-    114.5
-   ],
-   [
-    -0.8,
-    83,
-    102.4
-   ]
+ "tagline": "Lavender, drift ice, marshes and Ainu culture at a slow pace",
+ "intro": "Hokkaido's wide spaces: lavender in Furano, drift ice off Abashiri, Kushiro's marsh, lakes and good plain food, with hours of train between towns. Pick one axis: Asahikawa, Furano and Biei for 2 to 3 days, or the east for 4 to 5.",
+ "weather": "June to September for touring, July for lavender, February for drift ice. Asahikawa stays below zero even at midday in winter.",
+ "climate": [
+  [
+   -3.3,
+   82,
+   66.9
   ],
-  "note": "יוני עד ספטמבר לטיולים, יולי ללבנדר, ופברואר לקרח הצף. יולי ואוגוסט גשומים יותר ולחים, אם כי קרירים מסיאול. בחורף באסהיקאווה גם שיא היום מתחת לאפס."
+  [
+   -1.7,
+   78,
+   54.7
+  ],
+  [
+   3,
+   73,
+   55
+  ],
+  [
+   11.2,
+   66,
+   48.5
+  ],
+  [
+   18.8,
+   67,
+   66.6
+  ],
+  [
+   22.8,
+   73,
+   71.4
+  ],
+  [
+   26.2,
+   77,
+   129.5
+  ],
+  [
+   26.6,
+   79,
+   152.9
+  ],
+  [
+   21.9,
+   79,
+   136.3
+  ],
+  [
+   14.9,
+   79,
+   105.8
+  ],
+  [
+   6.2,
+   80,
+   114.5
+  ],
+  [
+   -0.8,
+   83,
+   102.4
+  ]
+ ],
+ "station": {
+  "name": "אסהיקאווה",
+  "url": "https://en.wikipedia.org/wiki/Asahikawa"
  },
- "gettingThere": [
+ "getThere": [
   {
-   "from": "סיאול",
-   "how": "טיסה מאינצ'ון לניו צ'יטוסה (新千歳) ליד סאפורו, בערך שעתיים ו-45 דקות, ומשם ברכבת. לאסהיקאווה זה עוד בערך שעתיים מסאפורו."
+   "from": "Seoul",
+   "how": "Fly Incheon to New Chitose (新千歳) near Sapporo, about 2 hours 45 minutes, then take the train. Asahikawa is about 2 more hours from Sapporo."
   },
   {
-   "from": "סאפורו",
-   "how": "ברכבת JR לאסהיקאווה, אוביהירו, קושירו או אבשירי. אלה נסיעות של שעות, אז מזמינים מקום ובודקים אם כרטיס אזורי משתלם."
+   "from": "Sapporo",
+   "how": "JR to Asahikawa, Obihiro, Kushiro or Abashiri. These take hours, so reserve a seat and check whether a regional pass pays off."
   },
   {
-   "from": "טוקיו",
-   "how": "טיסה פנימית לשדה תעופה באזור, למשל לשדה התעופה ממאנבטסו, ומשם אוטובוס לתחנת אבשירי."
+   "from": "Tokyo",
+   "how": "Domestic flight to a regional airport, such as Memanbetsu, then a bus to Abashiri station."
   }
  ],
- "gettingAround": "רכבות JR בין הערים, ואוטובוסים מהתחנות לאתרים. הרכבות במזרח מעטות, אז בונים את היום סביב לוח הזמנים. אגם מאשו, קושארו ואקאן נוחים באוטובוס הסיור פיריקה מקושירו. לשירטוקו אוטובוס מתחנת שירטוקו-שארי. בטרסת נינגלה מונית מתחנת פורנו.",
+ "getAround": "JR between towns, buses from stations to sights. Eastern trains are few, so plan around them. Mashu, Kussharo and Akan are easy on the Pirika tour bus. Ningle Terrace needs a taxi.",
  "stay": [
   {
-   "area": "אסהיקאווה, ליד התחנה",
-   "why": "בסיס נוח למרכז: אוטובוסים לגן החיות ולמבשלה, ורכבות לביאי ולפורנו. רחובות מרכזיים ואוכל קרוב."
+   "area": "Asahikawa, near the station",
+   "why": "Good central base, with buses to the zoo and brewery and trains to Biei and Furano. Food close by."
   },
   {
-   "area": "קושירו, ליד התחנה",
-   "why": "שוק ואשו ואוטובוס הסיור יוצאים משם. בבוקר לא צריך תחבורה, ובערב חוזרים בקלות."
+   "area": "Kushiro, near the station",
+   "why": "Washo Market and the tour bus start there, so mornings need no transport and evenings are easy."
   },
   {
-   "area": "אבשירי, ליד התחנה או הנמל",
-   "why": "בחורף האוטובוסים הם העניין, אז לינה קרוב לתחנה חוסכת המתנה בקור. כשיש קרח מזמינים מוקדם."
+   "area": "Abashiri, near station or port",
+   "why": "In winter, buses matter, so staying close cuts waiting in the cold. Book early in ice season."
   }
  ],
  "food": [
   {
-   "he": "קאטה-דון",
+   "name": "Katte-don bowl",
    "local": "勝手丼",
-   "text": "קערת אורז שמרכיבים לבד בשוק ואשו בקושירו, דג אחרי דג."
+   "text": "A rice bowl you build yourself at Kushiro's Washo Market, one fish at a time."
   },
   {
-   "he": "בוטאדון",
+   "name": "Butadon pork bowl",
    "local": "豚丼",
-   "text": "חזיר צלוי ברוטב מתוק-מלוח על אורז, המנה של אוביהירו."
+   "text": "Grilled pork in sweet-salty sauce over rice, Obihiro's dish."
   },
   {
-   "he": "סנדוויץ' חמאה",
+   "name": "Butter sandwich",
    "local": "マルセイバターサンド",
-   "text": "המתוק המוכר של רוקאטיי, קונים ביחידות."
+   "text": "Rokkatei's best-known sweet, sold by the piece."
   },
   {
-   "he": "מלון פורנו",
+   "name": "Furano melon",
    "local": "富良野メロン",
-   "text": "בקיץ קונים פרוסה אחת בחווה או בשוק. מלון שלם יקר ולא צריך."
+   "text": "In summer, buy one slice at a farm or market. A whole melon is expensive and unnecessary."
   },
   {
-   "he": "גלידת לבנדר",
+   "name": "Lavender ice cream",
    "local": "ラベンダーソフト",
-   "text": "הקינוח של חוות טומיטה. טעם פרחוני, לנסות פעם אחת."
+   "text": "Farm Tomita's dessert. Floral, worth trying once."
   },
   {
-   "he": "ארוחת אסירים",
+   "name": "Prison lunch",
    "local": "監獄食",
-   "text": "מגש אורז, מרק ודג במוזיאון בית הכלא באבשירי."
+   "text": "A tray of rice, soup and fish at the Abashiri Prison Museum."
   }
  ],
- "meet": [],
  "places": [
   {
-   "id": "furano-farm-tomita",
-   "name": {
-    "he": "חוות הלבנדר טומיטה",
-    "local": "ファーム富田",
-    "en": "Farm Tomita"
-   },
-   "summary": "שדות לבנדר ופרחים בנאקאפורנו, עם גלידת לבנדר ומלון. ביולי זו הסיבה הכי טובה לבוא לאזור.",
-   "body": [
-    "את הלבנדר צריך לתזמן. **בפורנו הוא במיטבו מסוף יוני עד תחילת אוגוסט, והשיא בתחילת עד אמצע יולי**. אם את באה באמצע אוגוסט, אל תבני יום שלם על סגול.",
-    "בלי רכב יש שתי דרכים. הראשונה: בעונה עוצרות רכבות התיירות בתחנה זמנית בשם שדה הלבנדר (ラベンダー畑駅), ומשם רק 7 דקות ברגל לחווה. התחנה פועלת רק בקיץ. השנייה: רכבת רגילה לנאקאפורנו (中富良野) ומשם בערך 25 דקות הליכה. מסאפורו לנאקאפורנו זה 2 עד 3 שעות, ורכבת ישירה בשם Furano Lavender Express מחברת את סאפורו לפורנו בערך בשעתיים בין יוני לספטמבר.",
-    "בחווה הולכים בין הפסים הצבעוניים, לוקחים ==גלידת לבנדר== ופרוסת מלון פורנו, וזהו. אם נשאר כוח, ליד נמצאת הגבעה קיטאבושיאמה (北星山) עם רכבל כיסאות קצר לפסגה, בערך דקה.",
-    "אם כל ההחלפות נשמעות לך כמו כאב ראש, יש טיולי אוטובוס יומיים מסאפורו בעונה. זה עולה יותר וחוסך חשיבה. לפני שאת מזמינה, תבדקי כמה זמן עוצרים בחווה עצמה."
-   ],
-   "tip": "ימי ההפעלה של רכבת הנורוקו והתחנה הזמנית משתנים משנה לשנה. תבדקי באתר JR Hokkaido לפני שאת קובעת תאריך, ותצאי ברכבת המוקדמת.",
-   "category": "photo",
-   "tags": [
-    "לבנדר",
-    "פרחים",
-    "יולי",
-    "יום טיול"
-   ],
-   "coords": [
-    43.4173,
-    142.42548
-   ],
-   "address": "北海道空知郡中富良野町基線北15号",
-   "sources": [
-    {
-     "title": "富良野のラベンダー畑3選 (MATCHA)",
-     "url": "https://matcha-jp.com/jp/11285",
-     "lang": "ja"
-    },
-    {
-     "title": "ファーム富田 (るるぶ)",
-     "url": "https://rurubu.jp/andmore/spot/80001554",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "שדות ופרחים בשיא העונה נראים כאן נהדר, אבל הדרך ארוכה.",
-   "effort": "easy",
-   "months": [
-    7
-   ],
-   "access": "ברכבת מסאפורו לנאקאפורנו (2 עד 3 שעות) ומשם בערך 25 דקות ברגל, או בקיץ לתחנת שדה הלבנדר, 7 דקות ברגל. יש גם טיולי אוטובוס.",
-   "duration": "יום שלם",
-   "price": "כניסה חינם",
-   "priceAmount": 0,
-   "hours": "8:30-17:30, משתנה לפי עונה",
-   "story": "ב-1958 התחילו טאדאו טומיטה ואשתו לגדל לבנדר לתעשיית הבשמים, על חלקה של עשרה דונם בקושי. כשהשמן הזול והריחות הסינתטיים הגיעו, השכנים עקרו את השדות, ובתחילת שנות השבעים הם נשארו כמעט לבד. תמונה בלוח השנה של הרכבות הלאומיות ב-1976 הביאה צלמים, והסדרה ״מהארץ הצפונית״ עשתה את השאר.",
-   "do": [
-    {
-     "t": "השדות",
-     "x": "מתחילים בחלקות הלבנדר כשהאור עוד רך, לפני האוטובוסים."
-    },
-    {
-     "t": "בית הפרחים המיובשים",
-     "x": "חנות ותצוגה בתוך החווה. כאן מריחים את התוצרת."
-    },
-    {
-     "t": "גלידה ומלון",
-     "x": "עומדים בתור פעם אחת לשניהם."
-    },
-    {
-     "t": "הדרך חזרה",
-     "x": "בודקים בהגעה את שעת הרכבת חזרה."
-    }
-   ],
-   "best": "תחילת יולי, מהפתיחה ב-8:30, ולא בסוף שבוע: בשיא הפריחה עמוס מאוד.",
-   "fame": 5,
-   "touristy": 4,
-   "crowd": "אוטובוסים של קבוצות מיפן, טאיוואן וקוריאה ומשפחות. בצהריים השבילים מלאים.",
-   "eat": [
-    {
-     "he": "גלידת לבנדר",
-     "local": "ラベンダーソフト",
-     "x": "בדוכני החווה."
-    },
-    {
-     "he": "מלון פורנו",
-     "local": "富良野メロン",
-     "x": "פרוסה צוננת, עדיף ממלון שלם."
-    }
-   ],
-   "skip": "לבוא בספטמבר בשביל לבנדר. הוא כבר לא שם.",
-   "shot": "מתחתית השדה המשופע, כשהפסים הסגולים עולים במעלה הגבעה."
-  },
-  {
    "id": "asahikawa-asahiyama-zoo",
-   "name": {
-    "he": "גן החיות אסהייאמה",
-    "local": "旭川市旭山動物園",
-    "en": "Asahiyama Zoo"
-   },
-   "summary": "בנוי כך שרואים איך החיות זזות, לא רק איך הן נראות. אוטובוס ישיר מתחנת אסהיקאווה.",
-   "body": [
-    "אם את אוהבת חיות, זה היום בשבילך. הגן נמצא מחוץ לאסהיקאווה, ומגיעים אליו באוטובוס של חברת Asahikawa Denki Kido, קו גן החיות, מספר 41 או 47, מתחנת JR אסהיקאווה. **הנסיעה בערך 40 דקות** ויורדים ממש ליד הגן.",
-    "בקיץ 2026 השעות היו 9:30-17:15, עם כניסה אחרונה ב-16:00. ==בין 10 ל-16 באוגוסט היה פתוח 9:00-21:00==, ואם התאריכים שלך נופלים שם, זה הזמן ללכת: מתחילים אחר הצהריים, כשפחות חם, ונשארים לערב. בעונה אחרת הייתי מגיעה בפתיחה.",
-    "איך לא להתעייף: תבחרי ארבע או חמש חיות שאת באמת רוצה לראות, תבדקי בכניסה את שעות ההאכלה וההסברים של המטפלים, ותבני את הסדר לפיהן. אין צורך לכסות הכול.",
-    "מסאפורו לאסהיקאווה יש בערך שעתיים ברכבת, ועוד האוטובוס, אז זה יום ארוך. אם ישנים באסהיקאווה זה נהיה הרבה יותר נוח, ואפשר לחבר את זה ליום של פורנו שלמחרת או שלפני."
-   ],
-   "tip": "תבדקי את לוח האוטובוסים חזרה כבר כשאת יורדת, בעיקר בערבי אוגוסט הארוכים. אוטובוס שפוספס אחרי יום כזה מרגיש ארוך מאוד.",
-   "category": "animals",
-   "tags": [
-    "חיות",
-    "אוגוסט",
-    "יום טיול"
-   ],
-   "coords": [
+   "en": "Asahiyama Zoo",
+   "local": "旭川市旭山動物園",
+   "he": "גן החיות אסהייאמה",
+   "ll": [
     43.76864,
     142.47927
    ],
+   "cat": "animals",
+   "art": "garden",
    "address": "北海道旭川市 旭山動物園",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 1000,
+   "fame": 5,
+   "fit": 3,
+   "rank": 1,
+   "short": "A zoo built to show animals moving",
+   "desc": "A day for animal lovers, outside Asahikawa, designed so you see how animals move: a tunnel under the penguins and a clear column for seals. Pick four or five you really want, check feeding times at the entrance and plan around them.",
+   "do": [
+    {
+     "t": "Penguin house",
+     "x": "Walk through the clear tunnel and look up."
+    },
+    {
+     "t": "Seal house",
+     "x": "Stand by the clear column and wait for one to swim past."
+    },
+    {
+     "t": "Polar bears",
+     "x": "Come at feeding time for a chance of seeing them jump in."
+    }
+   ],
+   "eat": [],
+   "story": "Opened in 1967, the zoo was down to about 260,000 visitors in 1996, after a hard year when a gorilla and a lemur died of a parasitic disease. Staff began building enclosures that show movement. By 2006 more than three million came.",
+   "best": "From opening on a weekday. Japanese summer holidays crowd the famous enclosures.",
+   "tip": "Check return buses as you get off. Sleeping in Asahikawa makes the day much easier and pairs well with Furano.",
+   "skip": "Trying to see everything in the heat. Sit and wait at one enclosure instead.",
+   "getThere": "Train to Asahikawa (about 2 hours from Sapporo), then Asahikawa Denki Kido bus 41 or 47 from the station, about 40 minutes.",
+   "hours": "Summer 2026: 9:30-17:15, last entry 16:00. 10-16 August 9:00-21:00",
+   "closed": "30 December to 1 January, plus April and November breaks (2026: 8-28 April, 4-10 November)",
+   "closedDays": [],
+   "price": "Adults ¥1,000",
+   "time": "half to a full day",
+   "warn": null,
    "sources": [
     {
      "title": "旭山動物園 入園料・チケット (旭川市)",
@@ -272,97 +211,98 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "כיף אם את אוהבת חיות, אבל רחוק מסאפורו.",
-   "effort": "easy",
-   "months": [
-    5,
-    6,
-    7,
-    8,
-    9
-   ],
-   "access": "ברכבת מסאפורו לאסהיקאווה (בערך שעתיים), ואז אוטובוס 41 או 47 מהתחנה, בערך 40 דקות.",
-   "hours": "בקיץ 2026: 9:30-17:15 (כניסה עד 16:00), ב-10 עד 16 באוגוסט 9:00-21:00",
-   "closed": "30 בדצמבר עד 1 בינואר, והפסקות באפריל ובנובמבר (ב-2026: 8-28.4, 4-10.11)",
-   "duration": "חצי יום עד יום",
-   "story": "הגן נפתח ב-1967, וב-1996 ירד לכמאתיים ושישים אלף מבקרים אחרי שנה קשה שבה מתו גורילה ולמור ממחלה טפילית. הצוות התחיל לבנות מתקנים שמראים איך חיה זזה ולא רק איך היא נראית, מנהרה מתחת לפינגווינים ומסלולים לחיות טרף. ב-2006 כבר באו יותר משלושה מיליון.",
-   "do": [
-    {
-     "t": "לוח ההאכלות",
-     "x": "בודקים בכניסה את זמני ה-もぐもぐタイム, כשהמטפלים מאכילים ומסבירים."
-    },
-    {
-     "t": "בית הפינגווינים",
-     "x": "עוברים במנהרה השקופה ומסתכלים למעלה."
-    },
-    {
-     "t": "בית כלבי הים",
-     "x": "עומדים ליד הגליל השקוף ומחכים שאחד יעבור."
-    },
-    {
-     "t": "דובי הקוטב",
-     "x": "מגיעים לשעת ההאכלה, כשיש סיכוי לראות אותם קופצים למים."
-    }
-   ],
-   "best": "מהפתיחה, ביום חול. בחופשת הקיץ היפנית צפוף ליד המתקנים המפורסמים.",
-   "fame": 5,
-   "touristy": 3,
-   "crowd": "הרבה משפחות יפניות וגם מטיילים מאסיה. תורים קצרים לכניסה למתקנים הפופולריים.",
-   "skip": "לנסות להספיק את כל המתקנים בחום. עדיף לשבת ולחכות ליד אחד.",
-   "price": "¥1,000 למבוגרת",
-   "priceAmount": 1000
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "biei-blue-pond",
-   "name": {
-    "he": "הבריכה הכחולה בביאי",
-    "local": "白金青い池",
-    "en": "Shirogane Blue Pond"
-   },
-   "category": "photo",
-   "coords": [
-    43.49349,
-    142.6141
+   "id": "furano-farm-tomita",
+   "en": "Farm Tomita",
+   "local": "ファーム富田",
+   "he": "חוות הלבנדר טומיטה",
+   "ll": [
+    43.4173,
+    142.42548
    ],
-   "address": "北海道上川郡美瑛町白金",
-   "checked": "2026-12-25",
-   "fame": 4,
-   "touristy": 4,
-   "fit": 3,
-   "effort": "easy",
-   "summary": "בריכה בצבע טורקיז עם גזעי לגש מתים שעומדים בתוך המים. קטנה, מהירה, ומצטלמת מצוין.",
-   "body": [
-    "תדעי מראש מה זה: בריכה אחת, שביל לאורכה, ושלושים עד ארבעים וחמש דקות. מי שמצפה לאגם תתאכזב. מי שבאה בשביל הצבע תקבל אותו, בעיקר ביום בהיר.",
-    "בלי רכב: **אוטובוס של Dohoku (道北バス) מתחנת JR ביאי לכיוון שירוגאנה אונסן**, בערך 20 דקות, יורדים בתחנה 白金青い池入口 והולכים כעשר דקות. האוטובוסים לא תכופים, אז מצלמים את לוח הזמנים חזרה ברגע שיורדים.",
-    "בקיץ, בין סוף הבוקר לאחר הצהריים, הכביש והחניה נסתמים, וזה יכול לעכב גם את האוטובוס. תכניסי מרווח לפני הרכבת הבאה. כדאי לשלב את זה עם לילה באסהיקאווה ולא לעשות יום מסאפורו הלוך וחזור: הדרך ארוכה, והבריכה עצמה נגמרת מהר. ואם התחזית אפורה, הייתי מחליפה ביום אחר.",
-    "בחורף המים קופאים ומתכסים שלג, ואין כחול. במקום זה יש תאורת לילה מסוף אוקטובר עד סוף אפריל. זה יפה, אבל קר, והחזרה בחושך מחייבת תכנון."
+   "cat": "photo",
+   "art": "garden",
+   "address": "北海道空知郡中富良野町基線北15号",
+   "months": [
+    7
    ],
-   "story": "אף אחד לא תכנן את הבריכה. הטורקיז בא מחלקיקים זעירים של אלומיניום שמפזרים את האור. אחרי התפרצות הר טוקאצ'י בדצמבר 1988 בנו סכרים בנהר ביאי כדי לעצור זרמי בוץ. מים נקוו מאחורי אחד מהם והטביעו עצי לגש ולבנה. צלם מקומי, טאקאהאשי מסומי, צילם אותה שנה אחרי שנה, וב-2012 תמונה של הבריכה כבר הייתה רקע רשמי במחשבי מק.",
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 5,
+   "fit": 4,
+   "rank": 2,
+   "short": "Lavender fields that peak in July",
+   "desc": "Lavender and flower fields in Nakafurano, the best reason to come here in July. Walk between the colour stripes, have lavender ice cream and a slice of melon, and that is the visit. Lavender is best late June to early August, so do not count on mid-August.",
    "do": [
     {
-     "t": "השביל לאורך הגדה",
-     "x": "הולכים עד סופו לפני שמצלמים. הזווית והצבע משתנים לאורך הדרך."
+     "t": "See the fields early",
+     "x": "Go while the light is soft, before the buses arrive."
     },
     {
-     "t": "הגזעים",
-     "x": "מחפשים את הקבוצה הצפופה של העצים המתים, היא עושה את התמונה."
+     "t": "Dried flower house",
+     "x": "A shop and display where you can smell the produce."
     },
     {
-     "t": "חוזרים לתחנה",
-     "x": "מגיעים לתחנת האוטובוס כמה דקות לפני הזמן."
+     "t": "Kitaboshiyama chairlift",
+     "x": "If you have energy, a ride of about a minute goes up the hill nearby."
     }
    ],
-   "best": "בוקר בהיר ובלי רוח, בערך 7:00-10:00. אחרי 13:00 הכי עמוס.",
-   "crowd": "מטיילים יפנים ברכבים וקבוצות מאסיה. צפיפות ליד המעקה בקיץ.",
-   "tags": [
-    "טבע",
-    "צילום",
-    "אוטובוס"
+   "eat": [
+    {
+     "name": "Lavender ice cream",
+     "local": "ラベンダーソフト",
+     "x": "At the farm stalls. A floral taste to try once."
+    },
+    {
+     "name": "Furano melon",
+     "local": "富良野メロン",
+     "x": "A chilled slice is better than a whole melon."
+    }
    ],
-   "fitWhy": "יפה מאוד, אבל דרך ארוכה בשביל חצי שעה.",
-   "access": "אוטובוס Dohoku (道北バス) קו 39/42 מתחנת אסהיקאווה או מתחנת ביאי לכיוון שירוגאנה. מביאי כ-20 דקות, יורדים ב-白金青い池入口 והולכים כ-10 דקות.",
+   "story": "Tadao Tomita and his wife began growing lavender for perfume in 1958. When cheap oil and synthetic scents arrived, neighbours pulled up their fields, leaving the couple almost alone. A 1976 national railway calendar photo brought photographers, and a TV series did the rest.",
+   "best": "Early July from the 8:30 opening, on a weekday. Peak bloom is very crowded.",
+   "tip": "Furano Norokko train and summer station dates change yearly, so check JR Hokkaido. Take an early train and note your return time.",
+   "skip": "Coming in September for lavender. It is gone.",
+   "getThere": "Summer only: Lavender-batake station (ラベンダー畑駅), 7 minutes' walk. Otherwise Nakafurano (中富良野), 25 minutes. From Sapporo 2 to 3 hours. Day bus tours run too.",
+   "hours": "8:30-17:30, varies by season",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free entry",
+   "time": "a full day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "富良野のラベンダー畑3選 (MATCHA)",
+     "url": "https://matcha-jp.com/jp/11285",
+     "lang": "ja"
+    },
+    {
+     "title": "ファーム富田 (るるぶ)",
+     "url": "https://rurubu.jp/andmore/spot/80001554",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "mashu-lake-viewpoint",
+   "en": "Lake Mashu",
+   "local": "摩周湖",
+   "he": "אגם מאשו",
+   "ll": [
+    43.557,
+    144.50742
+   ],
+   "cat": "photo",
+   "art": "lake",
+   "address": "北海道川上郡弟子屈町",
    "months": [
     5,
     6,
@@ -371,6 +311,341 @@
     9,
     10
    ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 6000,
+   "fame": 4,
+   "fit": 3,
+   "rank": 3,
+   "short": "Deep blue crater lake seen from above",
+   "desc": "A lake in a volcanic crater with steep walls and a small island. You cannot reach the shore and there are no boats. On a clear day the blue is very dark; in fog you see nothing, which happens often. A tour bus saves needing a car.",
+   "do": [
+    {
+     "t": "First viewpoint",
+     "x": "Go to the railing and find Kamuishu island in the middle."
+    },
+    {
+     "t": "Mount Iozan",
+     "x": "The bus continues to a mountain steaming with sulphur."
+    },
+    {
+     "t": "Hot sand",
+     "x": "At Sunayu on Lake Kussharo, scoop a hole and find warm water."
+    }
+   ],
+   "eat": [],
+   "story": "A volcano blew up here about 7,000 years ago and the hollow filled. No river flows in or out, so little dirt reaches it and it is among the clearest lakes anywhere. Until fish were introduced in 1926, only a salamander lived there.",
+   "best": "A clear day. Check the forecast before booking the bus.",
+   "tip": "In 2026 it ran daily 18 April to 20 December. Buy your own lunch at Akan, where you can also get off and stay.",
+   "skip": "An expensive taxi just for the lake on a foggy day.",
+   "getThere": "Akan Bus Pirika tour (ピリカ号) from Kushiro station at 8:00, back 16:50. Book ahead; there is an English booking site.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "¥6,000 for the day tour",
+   "time": "a full day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "ピリカ号 (阿寒バス)",
+     "url": "https://www.akanbus.co.jp/sightse/pirika.html",
+     "lang": "ja"
+    },
+    {
+     "title": "摩周湖 (Wikipedia)",
+     "url": "https://ja.wikipedia.org/wiki/摩周湖",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "abashiri-prison-museum",
+   "en": "Abashiri Prison Museum",
+   "local": "博物館網走監獄",
+   "he": "מוזיאון בית הכלא של אבשירי",
+   "ll": [
+    43.99677,
+    144.2296
+   ],
+   "cat": "history",
+   "art": "museum",
+   "address": "北海道網走市呼人1-1",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 1500,
+   "fame": 4,
+   "fit": 4,
+   "rank": 4,
+   "short": "Old wooden prison and the convicts' story",
+   "desc": "An open-air museum on Mount Tento with original buildings, including five cell wings fanning from a central guard post. It is one of the most interesting history stops on the island. As of 2026, wings 3 and 4 are closed for restoration. Dress warmly.",
+   "do": [
+    {
+     "t": "Guard post",
+     "x": "Stand in the middle and look down each corridor."
+    },
+    {
+     "t": "Open cells",
+     "x": "See how much space one person had, in wings 1, 2 and 5."
+    },
+    {
+     "t": "Prison lunch",
+     "x": "Based on the working prison's menu, with last order at 14:30."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Prison lunch",
+     "local": "監獄食",
+     "x": "Rice, soup and fish, ¥1,100-1,200, 11:00-15:00. Better than expected."
+    }
+   ],
+   "story": "In 1890 the Meiji government brought about 1,400 prisoners here, when the village had about 630 people. Fear of Russia demanded a road, and convicts built about 160 km within a year. More than 200 died and were buried by the roadside.",
+   "best": "Arrive around 10:00 for a calm round, then lunch. Summer and ice season are busier.",
+   "tip": "Check online which buildings are under restoration. Fans of the manga Golden Kamuy will recognise the setting.",
+   "skip": "Expecting to see everything. Spoken guiding is also suspended.",
+   "getThere": "Bus from JR Abashiri station, about 10 minutes. The museum is about 4 km out.",
+   "hours": "9:00-17:00, last entry 16:00",
+   "closed": "31 December and 1 January",
+   "closedDays": [],
+   "price": "¥1,500",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "博物館網走監獄 2026年ガイド",
+     "url": "https://rojico.com/ja-JP/blog/abashiri-prison-museum-2026-guide/",
+     "lang": "ja"
+    },
+    {
+     "title": "博物館網走監獄 (Wikipedia)",
+     "url": "https://ja.wikipedia.org/wiki/博物館網走監獄",
+     "lang": "ja"
+    },
+    {
+     "title": "網走刑務所 (Wikipedia)",
+     "url": "https://ja.wikipedia.org/wiki/網走刑務所",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "shiretoko-five-lakes",
+   "en": "Shiretoko Five Lakes",
+   "local": "知床五湖",
+   "he": "חמשת האגמים של שירטוקו",
+   "ll": [
+    44.12218,
+    145.08056
+   ],
+   "cat": "photo",
+   "art": "lake",
+   "address": "北海道斜里郡斜里町",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 4,
+   "fit": 3,
+   "rank": 5,
+   "short": "Free boardwalk over lakes in bear country",
+   "desc": "A peninsula where the roads end, with a flat elevated boardwalk, 800 metres each way, behind an electric bear fence. You see a lake, the mountain chain and the Okhotsk Sea, with no registration. It is enough for most people. Paths can close suddenly when a bear is near.",
+   "do": [
+    {
+     "t": "Visitor centre",
+     "x": "Check for bear notices first."
+    },
+    {
+     "t": "Boardwalk",
+     "x": "Walk to the end for the first lake and the mountains."
+    },
+    {
+     "t": "Ground trail",
+     "x": "About 3 km past all five lakes, with stricter rules in bear season."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Lingonberry ice cream",
+     "local": "コケモモソフト",
+     "x": "Sold by the visitor centre near the car park."
+    }
+   ],
+   "story": "The lakes sit on a natural step above the sea, on a World Heritage peninsula. More visitors meant more bear encounters, and in 2004 hikers photographed one up close with flash. The answer was the raised walkway and fence, with tighter rules on the ground.",
+   "best": "A calm morning, when the mountains reflect. July and August are busy.",
+   "tip": "Take no food on the trail, as the smell attracts bears. Ground trail: guided only 10 May to July, paid briefing August to about 20 October.",
+   "skip": "Booking a ground tour if walking does not appeal. The boardwalk shows the main thing.",
+   "getThere": "JR to Shiretoko-Shari, then a bus of about 1 hour 20 minutes via Utoro. In summer also from Memanbetsu airport. Sleep in Utoro rather than day-trip from Abashiri.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Boardwalk free",
+   "time": "about an hour on site",
+   "warn": null,
+   "sources": [
+    {
+     "title": "知床五湖 2026ガイド",
+     "url": "https://kaibutsu-blog.com/shiretoko-goko-summer-2026/",
+     "lang": "ja"
+    },
+    {
+     "title": "知床五湖 (Wikipedia)",
+     "url": "https://ja.wikipedia.org/wiki/知床五湖",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "abashiri-drift-ice",
+   "en": "Abashiri Drift Ice Cruise",
+   "local": "網走流氷観光砕氷船おーろら",
+   "he": "שייט בקרח הצף באבשירי",
+   "ll": [
+    44.0215,
+    144.2761
+   ],
+   "cat": "photo",
+   "art": "mountain",
+   "address": "北海道網走市南3条東4丁目5-1",
+   "months": [
+    1,
+    2,
+    3
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 6,
+   "short": "Icebreaker cruise through floating sea ice",
+   "desc": "The Aurora ship breaks through drift ice on the Sea of Okhotsk for about an hour, with no effort from you. In the 2027 season it sails 20 January to 31 March. Ice has no timetable: some days it covers everything, others you get cold open water.",
+   "do": [
+    {
+     "t": "Check that morning",
+     "x": "Before leaving your room, see if it is sailing and where the ice is."
+    },
+    {
+     "t": "Get out on deck",
+     "x": "Wear layers and go outside at the ice. A window is half of it."
+    },
+    {
+     "t": "Listen",
+     "x": "Hear the floe break under the bow as the ship pushes in."
+    }
+   ],
+   "eat": [],
+   "story": "The Amur River pours a lot of fresh water into the Sea of Okhotsk, so the less salty top layer freezes easily and winds push the floes south. Abashiri is at a latitude like the French Riviera, one of the southernmost places to see this from shore.",
+   "best": "February, mid-season. A weekday morning, with a spare day in case of cancellation.",
+   "tip": "Wait inside the roadside station rather than in the wind. Sunglasses help against the glare. Sailings cancel in storms or under 15 bookings.",
+   "skip": "Coming to Abashiri for just one day. One cancellation wastes the whole journey.",
+   "getThere": "Bus about 10 minutes from JR Abashiri station to the port, at the roadside station (流氷街道網走).",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "about an hour at sea",
+   "warn": null,
+   "sources": [
+    {
+     "title": "網走流氷観光砕氷船おーろら (HOKKAIDO LOVE)",
+     "url": "https://www.visit-hokkaido.jp/event/detail_10045.html",
+     "lang": "ja"
+    },
+    {
+     "title": "流氷 (Wikipedia)",
+     "url": "https://ja.wikipedia.org/wiki/流氷",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "biei-blue-pond",
+   "en": "Shirogane Blue Pond",
+   "local": "白金青い池",
+   "he": "הבריכה הכחולה בביאי",
+   "ll": [
+    43.49349,
+    142.6141
+   ],
+   "cat": "photo",
+   "art": "lake",
+   "address": "北海道上川郡美瑛町白金",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 4,
+   "fit": 3,
+   "rank": 7,
+   "short": "A turquoise pond with dead larch trunks",
+   "desc": "One pond, a path beside it and 30 to 45 minutes. If you expect a lake you will be let down; for the colour, especially on a bright day, it delivers. In winter it freezes white with night lighting instead, late October to late April.",
+   "do": [
+    {
+     "t": "Walk the bank",
+     "x": "Go to the end of the path before shooting, as the angle and colour change."
+    },
+    {
+     "t": "Find the trunks",
+     "x": "The dense cluster of dead trees makes the picture."
+    },
+    {
+     "t": "Head back early",
+     "x": "Be at the bus stop a few minutes ahead."
+    }
+   ],
+   "eat": [],
+   "story": "Nobody planned it. After Mount Tokachi erupted in December 1988, dams were built on the Biei River to stop mudflows, and water pooled behind one. Tiny aluminium particles scatter the light. By 2012 a photo of it was an official Mac wallpaper.",
+   "best": "A clear, still morning, about 7:00-10:00. After 13:00 is busiest.",
+   "tip": "Check the forecast, since the colour needs sun. Photograph the return timetable, and leave slack as summer traffic can delay buses.",
+   "skip": "Coming right after days of heavy rain. The water is murky and the colour gone.",
+   "getThere": "Dohoku Bus (道北バス) 39/42 from Asahikawa or Biei station towards Shirogane, 20 minutes from Biei, to 白金青い池入口, then walk 10 minutes.",
+   "hours": "Always open",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "30 to 45 minutes",
+   "warn": null,
    "sources": [
     {
      "title": "青い池",
@@ -393,311 +668,64 @@
      "lang": "ja"
     }
    ],
-   "tip": "לפני שאת יוצאת, תסתכלי על התחזית: הצבע תלוי בשמש.",
-   "skip": "לבוא ישר אחרי ימים של גשם חזק: המים עכורים והצבע נעלם.",
-   "shot": "מהשביל, כשהגזעים בקדמת הפריים והשמש מאחורייך.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "duration": "30-45 דקות",
-   "hours": "פתוח תמיד"
-  },
-  {
-   "id": "abashiri-drift-ice",
-   "name": {
-    "he": "שייט בקרח הצף באבשירי",
-    "local": "網走流氷観光砕氷船おーろら",
-    "en": "Abashiri Drift Ice Cruise"
-   },
-   "summary": "ספינה שוברת קרח יוצאת לשעה בים אוחוצק, בין משטחי קרח לבנים. פועלת רק בחורף, ב-2027 עד סוף מרץ.",
-   "body": [
-    "אם יש דבר אחד בהוקאידו שקשה למצוא במקום אחר, זה הקרח הצף. בחורף הוא מגיע מצפון ומכסה את הים מול אבשירי, והספינה אורורה (おーろら) נכנסת לתוכו ושוברת אותו בדרך. אין כאן הליכה ואין מאמץ: עולים, עומדים על הסיפון ומסתכלים.",
-    "**בעונת 2027 היא מפליגה מ-20 בינואר עד 31 במרץ**, וההפלגה נמשכת בערך שעה. לקרח אין לוח זמנים. יש ימים שהוא מכסה את הכול, ויש ימים שהרוח דחפה אותו הרחק ואת מקבלת שייט בים פתוח וקר. גם ביטולים קורים: בים סוער, או ביום עם פחות מ-15 הזמנות.",
-    "לכן לא הייתי בונה את כל הטיול על שעה אחת. תני לאבשירי שני בקרים, ואת היום האחר תשמרי למוזיאון בית הכלא, שנמצא באותה עיר ולא תלוי במזג האוויר. ומשקפי שמש עוזרים יותר ממה שחושבים, כי הלבן מסנוור."
-   ],
-   "tip": "ההפלגה יוצאת מתחנת הדרכים 流氷街道網走. אפשר להשאיר שם זמן לפני או אחרי, במקום לחכות בחוץ ברוח.",
-   "category": "photo",
-   "tags": [
-    "חורף",
-    "קרח",
-    "שייט",
-    "ים"
-   ],
-   "coords": [
-    44.0215,
-    144.2761
-   ],
-   "address": "北海道網走市南3条東4丁目5-1",
-   "sources": [
-    {
-     "title": "網走流氷観光砕氷船おーろら (HOKKAIDO LOVE)",
-     "url": "https://www.visit-hokkaido.jp/event/detail_10045.html",
-     "lang": "ja"
-    },
-    {
-     "title": "流氷 (Wikipedia)",
-     "url": "https://ja.wikipedia.org/wiki/流氷",
-     "lang": "ja"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "משהו שלא תראי בקוריאה, בלי צעד של מאמץ. קר מאוד.",
-   "months": [
-    1,
-    2,
-    3
-   ],
-   "access": "מתחנת JR אבשירי אוטובוס של בערך 10 דקות לנמל, לתחנת הדרכים 流氷街道網走.",
-   "duration": "שעה בים",
-   "hidden": false,
-   "story": "הקרח הזה נולד רחוק. נהר אמור שופך לים אוחוצק כמות גדולה של מים מתוקים, השכבה העליונה של הים פחות מלוחה ולכן קופאת בקלות, והרוחות מסיעות את המשטחים דרומה. אבשירי יושבת בקו רוחב דומה לזה של הריביירה הצרפתית, וזה אחד המקומות הדרומיים בעולם שבהם רואים קרח כזה מהחוף.",
-   "do": [
-    {
-     "t": "לבדוק בבוקר",
-     "x": "לפני שיוצאים מהלינה בודקים אם ההפלגה מתקיימת ואיפה הקרח היום."
-    },
-    {
-     "t": "לעלות לסיפון",
-     "x": "מתלבשים בשכבות ויוצאים החוצה כשמגיעים לקרח. מהחלון זה חצי מהעניין."
-    },
-    {
-     "t": "להקשיב",
-     "x": "כשהספינה נכנסת למשטח שומעים אותו נשבר מתחת לחרטום."
-    }
-   ],
-   "best": "פברואר הוא אמצע העונה. בוקר ביום חול, ועם יום רזרבה למקרה של ביטול.",
-   "skip": "להגיע לאבשירי ליום אחד בלבד. ביטול אחד וכל הדרך הלכה.",
-   "shot": "מהסיפון לכיוון החרטום, כשהקרח נסדק. אור נמוך של אחר הצהריים מדגיש את השברים.",
-   "fame": 4,
-   "touristy": 4,
-   "crowd": "קבוצות מאורגנות מיפן ומאסיה ומטיילים פרטיים. בעונה זה עמוס, בעיקר בסופי שבוע.",
-   "rain": false,
-   "checked": "2026-12-25",
-   "effort": "easy"
-  },
-  {
-   "id": "abashiri-prison-museum",
-   "name": {
-    "he": "מוזיאון בית הכלא של אבשירי",
-    "local": "博物館網走監獄",
-    "en": "Abashiri Prison Museum"
-   },
-   "summary": "מבני כלא מעץ שהועברו לגבעה מחוץ לעיר, והסיפור של האסירים שסללו את הכבישים של הוקאידו.",
-   "body": [
-    "זה נשמע כמו אטרקציה מוזרה, ובפועל זה אחד המקומות ההיסטוריים המעניינים באי. מדובר במוזיאון פתוח על צלע ההר טנטו (天都山), עם המבנים המקוריים: מגדל שמירה מתומן ובמרכזו עמדה אחת, וממנו יוצאים חמישה אגפים כמו אצבעות. שומר אחד ראה את כל המסדרונות.",
-    "**הכניסה ¥1,500, פתוח 9:00-17:00** וכניסה אחרונה ב-16:00. נכון ל-2026 אגפים 3 ו-4 סגורים לשיקום ואולם ההטפה מכוסה, כך שרואים את אגפים 1, 2 ו-5. ההדרכה בעל פה מושבתת.",
-    "בצהריים יש במקום משהו שלא הייתי מוותרת עליו: ==ארוחת אסירים==, לפי התפריט של הכלא הפעיל היום. מגש A עם דג סאנמה עולה ¥1,100, ומגש B עם דג הוקה ¥1,200. מוגש 11:00-15:00, הזמנה אחרונה 14:30. ומי שאכלו אומרים שזה טעים מהצפוי.",
-    "תלבשי חם. המבנים מעץ, השטח פתוח, ובחורף קר שם כמעט כמו בחוץ."
-   ],
-   "tip": "מעריצות המנגה Golden Kamuy יזהו את המקום: הסיפור קשור לכלא אבשירי.",
-   "category": "history",
-   "tags": [
-    "כלא",
-    "היסטוריה",
-    "מוזיאון פתוח",
-    "אוכל"
-   ],
-   "coords": [
-    43.99677,
-    144.2296
-   ],
-   "address": "北海道網走市呼人1-1",
-   "sources": [
-    {
-     "title": "博物館網走監獄 2026年ガイド",
-     "url": "https://rojico.com/ja-JP/blog/abashiri-prison-museum-2026-guide/",
-     "lang": "ja"
-    },
-    {
-     "title": "博物館網走監獄 (Wikipedia)",
-     "url": "https://ja.wikipedia.org/wiki/博物館網走監獄",
-     "lang": "ja"
-    },
-    {
-     "title": "網走刑務所 (Wikipedia)",
-     "url": "https://ja.wikipedia.org/wiki/網走刑務所",
-     "lang": "ja"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "היסטוריה קשה ומסופרת היטב, עם ארוחת צהריים שתזכרי.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11
-   ],
-   "access": "מתחנת JR אבשירי אוטובוס, בערך 10 דקות (המוזיאון כ-4 קילומטר מהתחנה).",
-   "price": "¥1,500",
-   "priceAmount": 1500,
-   "hours": "9:00-17:00, כניסה אחרונה 16:00",
-   "closed": "31 בדצמבר ו-1 בינואר",
-   "duration": "2-3 שעות",
-   "rain": false,
-   "hidden": false,
-   "story": "ב-1890 הביאה ממשלת מייג'י לאבשירי כ-1,400 אסירים, בזמן שבכפר עצמו חיו כ-630 איש. החשש מרוסיה דרש כביש, והאסירים סללו כ-160 קילומטר בתוך שנה אחת. יותר מ-200 מתו, ונקברו בצד הדרך. כשהכלא נבנה מחדש, בעל עיתון מקומי נאבק להציל את המבנים הישנים ואף ערב אישית להלוואה.",
-   "do": [
-    {
-     "t": "השער והמטה",
-     "x": "עוברים בשער הלבנים האדומות ונכנסים לבניין המטה הישן."
-    },
-    {
-     "t": "עמדת השמירה",
-     "x": "עומדים במרכז ומסתכלים לאורך כל מסדרון."
-    },
-    {
-     "t": "האגפים הפתוחים",
-     "x": "נכנסים לתאים ומסתכלים על גודל המקום שאדם קיבל."
-    },
-    {
-     "t": "ארוחת צהריים",
-     "x": "יושבים בחדר האוכל לפני 14:30."
-    }
-   ],
-   "best": "להגיע בסביבות 10:00, לסיבוב רגוע ואז ארוחה. בקיץ ובעונת הקרח עמוס יותר.",
-   "skip": "לצפות לראות את הכול. תבדקי באתר אילו מבנים בשיקום.",
-   "shot": "מקצה אחד המסדרונות אל עמדת השמירה, עם שורות הדלתות משני הצדדים.",
-   "eat": [
-    {
-     "he": "ארוחת אסירים",
-     "local": "監獄食",
-     "x": "אורז, מרק ודג בחדר האוכל של המוזיאון, ¥1,100-1,200."
-    }
-   ],
-   "fame": 4,
-   "touristy": 4,
-   "crowd": "תיירים יפנים, משפחות וקבוצות חורף שמגיעות אחרי השייט. השטח גדול ולא נדחסים.",
-   "checked": "2026-12-25",
-   "effort": "easy"
-  },
-  {
-   "id": "kushiro-washo-market",
-   "name": {
-    "he": "שוק ואשו בקושירו",
-    "local": "釧路和商市場",
-    "en": "Kushiro Washo Market"
-   },
-   "summary": "קונים קערת אורז, עוברים בין הדוכנים ובוחרים דג אחרי דג. כך נולדת קאטה-דון, ליד תחנת קושירו.",
-   "body": [
-    "בקושירו לא מזמינים קערת דגים מתפריט. מרכיבים אותה. זה נקרא קאטה-דון (勝手丼), בערך ״קערה איך שבא לך״: קונים אורז בדוכן אחד, ואז עוברים בין מוכרי הדגים ומוסיפים פרוסה מפה וכף ביצי דגים משם, ומשלמים על כל תוספת.",
-    "היתרון ברור למי שאוכלת לבד ורוצה לטעום הרבה: **את שולטת במחיר ובכמות**. החיסרון הוא שכל פרוסה נראית זולה, והסכום מצטבר. הייתי מחליטה מראש על תקרה, ומתחילה מדגים מקומיים לפני שנוגעים בסרטן.",
-    "השוק **פתוח 8:00-17:00 וסגור בימי ראשון**. זה שוק עירוני ותיק, לא דוכנים לתיירים בלבד: יש בו גם ירקות, פרחים, חמוצים, תה ובית מרקחת, ותושבי מרכז העיר קונים כאן. מוכרים גם קוראים זה לזה ולקונים, ומכאן לפי ההסבר חלק מהשם.",
-    "בבוקר הכי נעים. אחר הצהריים חלק מהדוכנים כבר מדוללים, והבחירה קטנה."
-   ],
-   "tip": "לפני שמוסיפים משהו יקר, שואלים מחיר לפרוסה אחת. אצבע ו-いくら ですか (איקורה דס קה) מספיקים.",
-   "category": "food",
-   "tags": [
-    "שוק",
-    "קאטה-דון",
-    "בוקר",
-    "ליד התחנה"
-   ],
-   "coords": [
-    42.98917,
-    144.38
-   ],
-   "address": "北海道釧路市黒金町13丁目25",
-   "sources": [
-    {
-     "title": "釧路和商市場 (ENJOY KUSHIRO)",
-     "url": "https://enjoy-kushiro.com/explore/154/",
-     "lang": "ja"
-    },
-    {
-     "title": "釧路和商市場 (Wikipedia)",
-     "url": "https://ja.wikipedia.org/wiki/釧路和商市場",
-     "lang": "ja"
-    }
-   ],
-   "fit": 5,
-   "fitWhy": "לבנות לבד קערה בשוק: בדיוק הסוג של אוכל שבשבילו נוסעים.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "כמה דקות ברגל מתחנת JR קושירו, בצד המערבי שלה.",
-   "hours": "8:00-17:00",
-   "closed": "ימי ראשון",
-   "duration": "שעה",
-   "rain": true,
-   "hidden": true,
-   "story": "השוק התארגן ב-1954 והוא הוותיק בקושירו. השם משחק על קריאת העידוד ״ואשוי, ואשוי״ ועל המילים ״לסחור בהרמוניה״. ב-1978 פורק המבנה הראשון ונבנה הנוכחי. כשנסגרו חנויות מכולת בשכונות הדרומיות, השוק אף הפעיל אוטובוס קניות חינם לתושבים. היום יש בו קרוב למאה חנויות, ומוכרי הדגים חולקים את הגג עם מוכרי תה, פרחים וסובה.",
-   "do": [
-    {
-     "t": "סיבוב ראשון",
-     "x": "עוברים על כל הדוכנים לפני שקונים אורז."
-    },
-    {
-     "t": "קערת אורז",
-     "x": "בוחרים גודל קטן. תמיד אפשר להוסיף."
-    },
-    {
-     "t": "דג אחרי דג",
-     "x": "מוסיפים ארבעה או חמישה דברים ומשלמים בכל דוכן."
-    },
-    {
-     "t": "מרק",
-     "x": "אם מוכרים מרק ליד, לוקחים. בקושירו קריר גם בקיץ."
-    }
-   ],
-   "eat": [
-    {
-     "he": "קאטה-דון",
-     "local": "勝手丼",
-     "x": "אורז עם דגים ופירות ים שבוחרים אחד אחד. המחיר לפי מה שהוספת."
-    }
-   ],
-   "best": "בין 8:00 ל-11:00 ביום חול, כשהדוכנים מלאים.",
-   "skip": "לבוא ביום ראשון. סגור.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "מטיילים יפנים שמגיעים בשביל הקערה, לצד תושבים שקונים לבית.",
-   "checked": "2026-12-25",
-   "effort": "easy"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "kushiro-marsh-hosooka",
-   "name": {
-    "he": "ביצות קושירו מתצפית הוסואוקה",
-    "local": "釧路湿原 細岡展望台",
-    "en": "Kushiro Marsh, Hosooka Observatory"
-   },
-   "summary": "הביצה הגדולה ביפן, ונהר שמתפתל בתוכה. מגיעים ברכבת קטנה מקושירו ועולים לתצפית.",
-   "body": [
-    "מקושירו יוצאת רכבת אל תוך מה שנראה כמו ערבה בלי סוף: קנים, מים, עצים בודדים ונהר שלא ממהר לשום מקום. בתחנת קושירו שיטסוגן (釧路湿原駅) יורדים, ומשם הולכים לתצפית הוסואוקה (細岡展望台), שממנה רואים את פיתולי הנהר מלמעלה. **הנסיעה מקושירו בערך 26 דקות**.",
-    "חשוב לדעת: רכבת התיירות הפתוחה, נורוקו (ノロッコ号), שהופיעה שנים בכל מדריך, **יצאה לגמלאות בסוף עונת 2026**. אם קראת עליה, אל תחפשי אותה. הרכבות הרגילות ממשיכות לעצור באזור, ו-JR מתכננת רכבות תיירות חדשות מ-2027.",
-    "זה לא מקום של ״וואו״ מיידי. זה נוף שקט ושטוח, וכאן הייתי יושבת שעה עם משהו חם ולא עושה כלום. מי שמחפשת דרמה תעדיף את אגם מאשו.",
-    "בדרך מהתחנה יש טרקלין מבקרים קטן (細岡ビジターズラウンジ) עם מנוחה בחינם, תמונות של הביצה בעונות השונות ואפשרות לאכול."
-   ],
-   "tip": "הרכבות בקו הזה מעטות. מצלמים את לוח הזמנים בתחנה מיד כשיורדים.",
-   "category": "photo",
-   "tags": [
-    "ביצה",
-    "נוף",
-    "רכבת",
-    "שקט"
-   ],
-   "coords": [
+   "en": "Kushiro Marsh, Hosooka Observatory",
+   "local": "釧路湿原 細岡展望台",
+   "he": "ביצות קושירו מתצפית הוסואוקה",
+   "ll": [
     43.09818,
     144.44922
    ],
+   "cat": "photo",
+   "art": "city",
    "address": "北海道釧路郡釧路町字達古武22-9",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 8,
+   "short": "Japan's largest marsh and its winding river",
+   "desc": "A small train from Kushiro runs into what looks like endless wet prairie, then a walk takes you to a lookout over the river bends. It is quiet, flat scenery with no instant thrill. If you want drama, choose Lake Mashu.",
+   "do": [
+    {
+     "t": "Note the return train",
+     "x": "Photograph the timetable as soon as you get off."
+    },
+    {
+     "t": "Visitor lounge",
+     "x": "Free rest spot with seasonal photos and food. Ask about the path."
+    },
+    {
+     "t": "Both viewpoints",
+     "x": "There are two, each with a different angle."
+    }
+   ],
+   "eat": [],
+   "story": "The marsh was long seen as wasted land. After the war parts were drained and the river straightened, shrinking it by about a fifth. Protection began with the red-crowned crane. It became a national park in 1987, and some river bends are being restored.",
+   "best": "A clear afternoon with low light on the river. Summer weekends are busier.",
+   "tip": "The open Norokko sightseeing train in old guidebooks retired after the 2026 season. Regular trains still stop, and they are few.",
+   "skip": "Coming in heavy fog, which Kushiro is known for in summer.",
+   "getThere": "JR from Kushiro to Kushiro Shitsugen station (釧路湿原駅), about 26 minutes, then walk to Hosooka observatory.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "half a day",
+   "warn": null,
    "sources": [
     {
      "title": "くしろ湿原ノロッコ号の運転について (JR北海道)",
@@ -715,85 +743,22 @@
      "lang": "ja"
     }
    ],
-   "fit": 3,
-   "fitWhy": "טבע רגוע עם הליכה קצרה. יפה, אבל לא אוכל ולא היסטוריה.",
-   "months": [
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-   ],
-   "access": "ברכבת JR מקושירו לתחנת קושירו שיטסוגן, בערך 26 דקות, ומשם ברגל לתצפית.",
-   "duration": "חצי יום",
-   "rain": false,
-   "hidden": false,
-   "story": "במשך שנים נחשבה הביצה לאדמה מבוזבזת. אחרי המלחמה ייבשו חלקים ממנה ויישרו את הנהר, והיא הצטמקה בכחמישית. שמירת הטבע התחילה דווקא בגלל עגור אחד, הטנצ'ו עם הכתר האדום, שההגנה על אזור הקינון שלו קדמה למלחמה. ב-1980 הוכרזה אתר רמסר וב-1987 פארק לאומי, ועכשיו מחזירים לנהר חלק מהפיתולים.",
-   "do": [
-    {
-     "t": "יורדים בתחנה",
-     "x": "מצלמים את לוח הרכבות חזרה."
-    },
-    {
-     "t": "טרקלין המבקרים",
-     "x": "מציצים בתמונות ושואלים על מצב השביל."
-    },
-    {
-     "t": "שתי נקודות התצפית",
-     "x": "יש ראשונה ושנייה, והזווית שונה בכל אחת."
-    }
-   ],
-   "best": "אחר הצהריים ביום בהיר, כשהאור על הנהר נמוך. בסופי שבוע של הקיץ יש יותר אנשים.",
-   "skip": "לבוא ביום של ערפל כבד. קושירו ידועה בערפילים בקיץ.",
-   "shot": "מהתצפית, עם פיתול הנהר באלכסון, לקראת שקיעה.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "מטיילים יפנים, חובבי רכבות וצלמים. שקט רוב הזמן.",
-   "checked": "2026-12-25",
-   "effort": "easy"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "akan-ainu-kotan",
-   "name": {
-    "he": "כפר האיינו באגם אקאן",
-    "local": "阿寒湖アイヌコタン",
-    "en": "Lake Akan Ainu Kotan"
-   },
-   "summary": "רחוב של בתי מלאכה ליד אגם אקאן, שבו אנשים מהאיינו חיים, מגלפים ומופיעים. הכניסה לרחוב חופשית.",
-   "body": [
-    "שלא כמו מוזיאון, כאן לא קונים כרטיס כניסה. זה רחוב בעלייה, משני צדדיו חנויות של גילוף בעץ ורקמה, ובחלק מהבתים גרים מעל החנות. לכן הייתי מתנהגת כמו אורחת בשכונה: שואלת לפני שמצלמים אנשים או עבודות.",
-    "בתיאטרון איקור (イコㇿ) יש שלוש תוכניות של בערך 30 דקות. **המחול המסורתי עולה ¥1,500**, והמופעים ״לוסט קמוי״ ו״רימסה של ירח מלא״ ¥2,200. ממאי עד אוקטובר המחול המסורתי ב-11:00, 13:30 ו-20:00, ובחורף רק ב-20:00. ==אם יש לך זמן למופע אחד, הייתי בוחרת במחול המסורתי==, כי הוא הפשוט והישיר מכולם.",
-    "אין הופעות מ-31 בדצמבר עד 2 בינואר, ובינואר 2027 גם מ-20 עד 23 בגלל פסטיבל.",
-    "מי שהייתה באופופוי בשיראוי תראה כאן את הצד השני: פחות הסברים ותצוגות, ויותר אנשים שזו הפרנסה שלהם."
+   "id": "obihiro-pancho",
+   "en": "Butadon Pancho",
+   "local": "元祖豚丼のぱんちょう",
+   "he": "פאנצ'ו, בוטאדון באוביהירו",
+   "ll": [
+    42.91921,
+    143.20346
    ],
-   "tip": "אם ישנים באגם, מופע הערב ב-20:00 הוא תוכנית טובה. מי שמגיעה באוטובוס יום צריכה לתפוס את המופע של 13:30.",
-   "category": "workshop",
-   "tags": [
-    "איינו",
-    "מלאכה",
-    "מופע",
-    "אגם"
-   ],
-   "coords": [
-    43.43368,
-    144.08998
-   ],
-   "address": "北海道釧路市阿寒町阿寒湖温泉",
-   "sources": [
-    {
-     "title": "阿寒湖アイヌシアターイコㇿ",
-     "url": "https://www.akanainu.jp/facilities/ikor.html",
-     "lang": "ja"
-    },
-    {
-     "title": "阿寒湖アイヌコタン (Wikipedia)",
-     "url": "https://ja.wikipedia.org/wiki/阿寒湖アイヌコタン",
-     "lang": "ja"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "תרבות חיה ומלאכת יד, ברחוב קטן שלא דורש מאמץ.",
+   "cat": "food",
+   "art": "food",
+   "address": "北海道帯広市西1南11-19",
    "months": [
     1,
     2,
@@ -808,226 +773,57 @@
     11,
     12
    ],
-   "access": "מקושירו באוטובוס של Akan Bus לאגם אקאן. בעונה גם אוטובוס הסיור פיריקה עוצר כאן לשעתיים.",
-   "price": "הרחוב חינם, מופע ¥1,500-2,200",
-   "hours": "מופעים 11:00-21:30, משתנה לפי עונה",
-   "duration": "2 שעות",
    "rain": true,
-   "hidden": false,
-   "story": "לפני המאה העשרים לא היה כאן כפר קבע, רק מקום שהאיינו עברו בו לציד ולעבודה. כשהאגם נעשה יעד תיירות, אנשים התחילו למכור גילופים ליד המלונות וחזרו הביתה בחורף. מדיניות ההתיישבות של יפן השאירה רבים בעוני, ומיצוקו מאדה, בעלת האדמות, נתנה להם קרקע בלי תשלום. מ-1959 קם כאן הכפר.",
-   "do": [
-    {
-     "t": "עולים ברחוב",
-     "x": "נכנסים לחנויות ומחפשים אומן שמגלף."
-    },
-    {
-     "t": "בית הזיכרון",
-     "x": "בית קנים משוחזר (ポンチセ) עם כלים וחפצי טקס."
-    },
-    {
-     "t": "איקור",
-     "x": "בודקים את שעת המופע וקונים כרטיס מראש באותו יום."
-    }
-   ],
-   "best": "אחר צהריים ואז מופע. בקיץ ובאוקטובר, עונת השלכת, יש יותר אנשים.",
-   "skip": "לקנות מזכרת זולה שנראית תעשייתית. עדיף דבר קטן אחד מיד של אומן.",
-   "fame": 3,
-   "touristy": 4,
-   "crowd": "אורחי מלונות האגם וקבוצות יפניות וזרות. ביום הרחוב רגוע.",
-   "checked": "2026-12-25",
-   "effort": "easy"
-  },
-  {
-   "id": "mashu-lake-viewpoint",
-   "name": {
-    "he": "אגם מאשו",
-    "local": "摩周湖",
-    "en": "Lake Mashu"
-   },
-   "summary": "אגם לוע כחול עמוק בלי נהר שנכנס או יוצא. בעונה מגיעים באוטובוס סיור מקושירו, בלי רכב.",
-   "body": [
-    "אגם בתוך לוע של הר געש, מוקף קירות תלולים, עם אי קטן באמצע. לחוף אי אפשר לרדת: מסתכלים מלמעלה, ואין סירות, רק מים. ביום בהיר הכחול כל כך כהה שקוראים לו ״כחול מאשו״. ביום של ערפל לא רואים כלום, וזה קורה לא מעט.",
-    "בלי רכב הדרך הנוחה היא **אוטובוס הסיור פיריקה (ピリカ号)** של Akan Bus. ב-2026 הוא יצא כל יום מ-18 באפריל עד 20 בדצמבר, ב-8:00 מתחנת קושירו, וחזר ב-16:50. המסלול: אגם מאשו, הר הגופרית איוזאן (硫黄山), חוף החול באגם קושארו (屈斜路湖) ואגם אקאן. מחיר לסבב מלא ¥6,000, בהזמנה מראש, ויש אתר הזמנות גם באנגלית.",
-    "זה לא זול, אבל זה יום שלם עם ארבעה מקומות ובלי לחשוב על החלפות. ארוחת הצהריים באקאן על חשבונך. מי שישנה באקאן יכולה לרדת שם ולא לחזור לקושירו."
-   ],
-   "tip": "בקושארו, בחוף סונאיו (砂湯), חופרים בחול ומוצאים מים חמים. שווה להוריד נעל.",
-   "category": "photo",
-   "tags": [
-    "אגם",
-    "לוע",
-    "אוטובוס סיור",
-    "נוף"
-   ],
-   "coords": [
-    43.557,
-    144.50742
-   ],
-   "address": "北海道川上郡弟子屈町",
-   "sources": [
-    {
-     "title": "ピリカ号 (阿寒バス)",
-     "url": "https://www.akanbus.co.jp/sightse/pirika.html",
-     "lang": "ja"
-    },
-    {
-     "title": "摩周湖 (Wikipedia)",
-     "url": "https://ja.wikipedia.org/wiki/摩周湖",
-     "lang": "ja"
-    }
-   ],
-   "fit": 3,
-   "fitWhy": "נוף גדול בלי הליכה, אבל הערפל מחליט אם תראי אותו.",
-   "months": [
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-   ],
-   "access": "אוטובוס הסיור פיריקה מתחנת קושירו ב-8:00, בהזמנה מראש.",
-   "price": "¥6,000 לסיור יום",
-   "priceAmount": 6000,
-   "duration": "יום שלם",
-   "rain": false,
-   "hidden": false,
-   "story": "לפני כ-7,000 שנה התפוצץ כאן הר געש, והשקע התמלא מים. אף נהר לא נכנס לאגם ואף נהר לא יוצא ממנו, ולכן כמעט שום לכלוך לא מגיע אליו והוא מהשקופים בעולם. האיינו קראו לו אגמו של אל ההרים. עד שאדם הכניס אליו דגים ב-1926, חיה בו רק סלמנדרה.",
-   "do": [
-    {
-     "t": "תצפית ראשונה",
-     "x": "מתקרבים למעקה ומחפשים את האי קאמוישו באמצע."
-    },
-    {
-     "t": "איוזאן",
-     "x": "באוטובוס ממשיכים להר שמעלה אדי גופרית."
-    },
-    {
-     "t": "החול החם",
-     "x": "בקושארו חופרים גומה קטנה ומכניסים אצבעות."
-    }
-   ],
-   "best": "יום בהיר. בודקים תחזית לפני שמזמינים מקום באוטובוס, כי בערפל כל האגם נעלם.",
-   "skip": "לקחת מונית יקרה רק בשביל האגם ביום של ערפל.",
-   "shot": "מהתצפית הראשונה, עם הר קאמוינופורי מימין.",
+   "quiet": false,
+   "free": false,
    "fame": 4,
-   "touristy": 4,
-   "crowd": "אוטובוסים וקבוצות, ורוכבי אופנוע יפנים בקיץ. העצירות קצרות.",
-   "checked": "2026-12-25",
-   "effort": "easy"
-  },
-  {
-   "id": "shiretoko-five-lakes",
-   "name": {
-    "he": "חמשת האגמים של שירטוקו",
-    "local": "知床五湖",
-    "en": "Shiretoko Five Lakes"
-   },
-   "summary": "שביל עץ מוגבה וחינמי בין ביצה להרים, בקצה המזרחי של הוקאידו, במקום שהדובים חיים בו.",
-   "body": [
-    "שירטוקו היא חצי אי שהכבישים נגמרים בו, וחמשת האגמים הם החלק שאפשר להגיע אליו בלי להיות מטיילת רצינית. **שביל העץ המוגבה חינם**, בערך 800 מטר לכל כיוון, שטוח, בלי הרשמה, ומוגן מדובים בגדר חשמלית. רואים ממנו אגם, את שרשרת ההרים ובאופק את ים אוחוצק.",
-    "יש גם שביל קרקע של כ-3 קילומטר שעובר בין כל חמשת האגמים, והוא סיפור אחר. מ-10 במאי עד סוף יולי, עונת הדובים, נכנסים אליו רק בסיור מודרך בהזמנה. מאוגוסט עד סביב 20 באוקטובר עוברים הדרכה קצרה בתשלום ואז הולכים לבד. לרוב המטיילות שביל העץ מספיק.",
-    "ההגעה היא העניין: רכבת לשירטוקו-שארי ומשם אוטובוס, בערך שעה ועשרים, דרך כפר אוטורו (ウトロ). זה יום ארוך מאבשירי, ועדיף לישון לילה באוטורו.",
-    "כשיש דוב בסביבה סוגרים שבילים, לפעמים באמצע היום. זה לא תקלה."
-   ],
-   "tip": "לא מביאים אוכל לשביל. הריח מושך דובים, וזה מסכן אותם יותר ממך.",
-   "category": "photo",
-   "tags": [
-    "אגמים",
-    "שביל עץ",
-    "דובים",
-    "אונסק\"ו"
-   ],
-   "coords": [
-    44.12218,
-    145.08056
-   ],
-   "address": "北海道斜里郡斜里町",
-   "sources": [
-    {
-     "title": "知床五湖 2026ガイド",
-     "url": "https://kaibutsu-blog.com/shiretoko-goko-summer-2026/",
-     "lang": "ja"
-    },
-    {
-     "title": "知床五湖 (Wikipedia)",
-     "url": "https://ja.wikipedia.org/wiki/知床五湖",
-     "lang": "ja"
-    }
-   ],
-   "fit": 3,
-   "fitWhy": "טבע מרשים בהליכה קלה, במחיר של דרך ארוכה מאוד.",
-   "months": [
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-   ],
-   "access": "ברכבת JR לתחנת שירטוקו-שארי ומשם באוטובוס, בערך שעה ועשרים, דרך אוטורו. בקיץ יש גם אוטובוס ישיר משדה התעופה ממאנבטסו לאוטורו.",
-   "price": "שביל העץ חינם",
-   "priceAmount": 0,
-   "duration": "שעה באתר",
-   "rain": false,
-   "hidden": false,
-   "story": "האגמים יושבים על מדרגה טבעית מעל הים, בחצי אי שנכלל ברשימת המורשת העולמית. ככל שהגיעו יותר מבקרים, גדלו המפגשים עם דובים, וב-2004 מטיילים צילמו דוב עם פלאש מקרוב. התשובה הייתה שביל גבוה וגדר חשמלית לרוב המבקרים, וכללים מחמירים למי שיורדת לקרקע.",
+   "fit": 5,
+   "rank": 9,
+   "short": "Where Obihiro's grilled pork bowl began",
+   "desc": "Pork grilled over charcoal, brushed with dark sweet-salty sauce and laid on rice, at the restaurant tied to its invention in 1933. Four bowls, named Matsu, Take, Ume and Hana, differ only in the amount of meat. Add miso or mushroom soup.",
    "do": [
     {
-     "t": "בית המבקרים",
-     "x": "בודקים קודם אם יש הודעות על דובים."
+     "t": "Queue",
+     "x": "Follow the instructions at the entrance."
     },
     {
-     "t": "שביל העץ",
-     "x": "הולכים עד הסוף, לתצפית על האגם הראשון וההרים."
+     "t": "Pick by hunger",
+     "x": "The smallest amount of meat is enough if dessert is planned."
     },
     {
-     "t": "גלידה",
-     "x": "ליד החניה מוכרים גלידת לינגונברי מקומית (コケモモ)."
+     "t": "Taste it plain",
+     "x": "Try a slice with the sauce before adding seasoning."
     }
    ],
    "eat": [
     {
-     "he": "גלידת לינגונברי",
-     "local": "コケモモソフト",
-     "x": "הגלידה המוכרת של האתר, ליד בית המבקרים."
+     "name": "Butadon pork bowl",
+     "local": "豚丼",
+     "x": "Charcoal-grilled pork in sweet-salty sauce over rice."
     }
    ],
-   "best": "בוקר ביום רגוע, כשההרים משתקפים במים. יולי ואוגוסט עמוסים.",
-   "skip": "להזמין סיור קרקע אם ההליכה לא מושכת אותך. מהשביל המוגבה רואים את העיקר.",
-   "shot": "מסוף שביל העץ, עם ההרים מאחורי האגם.",
-   "fame": 4,
-   "touristy": 4,
-   "crowd": "מטיילים יפנים וזרים וקבוצות. על שביל העץ תנועה איטית בעונה.",
-   "checked": "2026-12-25",
-   "effort": "easy"
-  },
-  {
-   "id": "obihiro-pancho",
-   "name": {
-    "he": "פאנצ'ו, בוטאדון באוביהירו",
-    "local": "元祖豚丼のぱんちょう",
-    "en": "Butadon Pancho"
-   },
-   "summary": "המסעדה שבה נולדה קערת החזיר הצלוי של אוביהירו ב-1933, שתי דקות מהתחנה.",
-   "body": [
-    "בוטאדון (豚丼) של אוביהירו הוא לא תבשיל בצל כמו ברשתות. זה נתחי חזיר שנצלים על פחמים, נמרחים ברוטב מתוק-מלוח כהה ומונחים על אורז. פאנצ'ו היא המקום שמזוהה עם ההמצאה, **שתי דקות מתחנת אוביהירו**.",
-    "התפריט קצר מאוד. יש ארבע קערות בשמות של עצים ופרחים (מאצו, טאקה, אומה, האנה), וההבדל ביניהן הוא כמות הבשר. לצידן מרק מיסו או מרק פטריות. זה הכול, ואין צורך להתלבט.",
-    "**פתוח 11:00-19:00. סגור בימי שני ובשלישי הראשון והשלישי בחודש**, ואם זה חג, ביום שאחריו. המקום מוכר היטב, אז בצהריים של סוף שבוע יש תור. הייתי באה ב-11:00 או באמצע אחר הצהריים.",
-    "אפשר גם לקחת הביתה, אבל הבשר על אורז חם בדלפק הוא העניין. אחרי זה, חמש דקות הליכה ואת בקפה של רוקאטיי לקינוח."
+   "story": "Pig farming reached Tokachi in the late Meiji era, but cutlets were hard to make then. In 1933 founder Abe Shuji wanted a simple dish ordinary people could afford, and borrowed the eel bowl idea: grilled meat, sweet soy sauce, rice.",
+   "best": "At the 11:00 opening or after 14:00, on a weekday.",
+   "tip": "Expect a queue at weekend lunchtime. Rokkatei's cafe is five minutes away for dessert.",
+   "skip": "Turning up on a Monday.",
+   "getThere": "JR to Obihiro station, then about 2 minutes on foot.",
+   "hours": "11:00-19:00",
+   "closed": "Mondays, and the first and third Tuesday of the month (holiday: the next day)",
+   "closedDays": [
+    {
+     "d": 1
+    },
+    {
+     "d": 2,
+     "n": [
+      1,
+      3
+     ]
+    }
    ],
-   "tip": "לא בטוחה כמה רעבה? הקערה עם הכי מעט בשר מספיקה אם מתוכנן קינוח.",
-   "category": "food",
-   "tags": [
-    "בוטאדון",
-    "מוסד",
-    "ליד התחנה",
-    "צהריים"
-   ],
-   "coords": [
-    42.91921,
-    143.20346
-   ],
-   "address": "北海道帯広市西1南11-19",
+   "price": null,
+   "time": "about an hour",
+   "warn": null,
    "sources": [
     {
      "title": "元祖豚丼のぱんちょう (るるぶ)",
@@ -1040,8 +836,22 @@
      "lang": "ja"
     }
    ],
-   "fit": 5,
-   "fitWhy": "מנה אחת, מקום אחד, כמעט מאה שנות ניסיון.",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "obihiro-rokkatei",
+   "en": "Rokkatei Obihiro Main Shop Cafe",
+   "local": "六花亭 帯広本店喫茶室",
+   "he": "בית הקפה של רוקאטיי באוביהירו",
+   "ll": [
+    42.92221,
+    143.20226
+   ],
+   "cat": "cafe",
+   "art": "cafe",
+   "address": "北海道帯広市西2条南9-6",
    "months": [
     1,
     2,
@@ -1056,69 +866,50 @@
     11,
     12
    ],
-   "access": "ברכבת JR לתחנת אוביהירו ומשם בערך 2 דקות ברגל.",
-   "hours": "11:00-19:00",
-   "closed": "ימי שני, ושלישי ראשון ושלישי בחודש",
-   "duration": "שעה",
    "rain": true,
-   "hidden": false,
-   "story": "בטוקאצ'י התחילו לגדל חזירים בסוף תקופת מייג'י, אבל שניצל היה קשה להכנה בתנאי הזמן. ב-1933 חיפש אבה שוג'י, מייסד פאנצ'ו, מנה פשוטה שאנשים רגילים יוכלו להרשות לעצמם, ולקח את הרעיון מקערת צלופח: בשר צלוי, רוטב סויה מתוק, אורז. היום זו המנה שמזוהה עם כל האזור.",
+   "quiet": true,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 10,
+   "short": "Cafe above Hokkaido's famous sweet maker",
+   "desc": "The home shop of Rokkatei, whose boxes you see at Hokkaido airports. Buy a piece or two downstairs, then sit upstairs with tea or coffee and something served fresh, or a light dish. It is a comfortable local cafe, not a designed photo spot.",
    "do": [
     {
-     "t": "תור",
-     "x": "כותבים או מחכים לפי ההוראה בכניסה."
+     "t": "Shop first",
+     "x": "Buy single pieces of a few things, not a box."
     },
     {
-     "t": "בוחרים קערה",
-     "x": "לפי כמות הבשר, ומוסיפים מרק."
+     "t": "Upstairs",
+     "x": "Order coffee or tea, both house blends, and a sweet."
     },
     {
-     "t": "קודם בלי כלום",
-     "x": "טועמים פרוסה עם הרוטב לפני שמוסיפים תבלינים."
+     "t": "Read the wrappers",
+     "x": "Names and designs draw on the history of Tokachi."
     }
    ],
    "eat": [
     {
-     "he": "בוטאדון",
-     "local": "豚丼",
-     "x": "חזיר צלוי על פחמים ברוטב מתוק-מלוח על אורז."
+     "name": "Marusei butter sandwich",
+     "local": "マルセイバターサンド",
+     "x": "Two biscuits with butter cream and raisins, sold in the shop."
     }
    ],
-   "best": "ב-11:00 בפתיחה או אחרי 14:00, ביום חול.",
-   "skip": "להגיע ביום שני.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "תושבים ומטיילים יפנים שמגיעים במיוחד. תור בשעות האוכל.",
-   "checked": "2026-12-25",
-   "effort": "easy"
-  },
-  {
-   "id": "obihiro-rokkatei",
-   "name": {
-    "he": "בית הקפה של רוקאטיי באוביהירו",
-    "local": "六花亭 帯広本店喫茶室",
-    "en": "Rokkatei Obihiro Main Shop Cafe"
-   },
-   "summary": "קומת קפה מעל חנות הדגל של יצרנית הממתקים המוכרת של הוקאידו, בעיר שבה היא נולדה.",
-   "body": [
-    "אם עברת בשדה תעופה בהוקאידו, ראית את הקופסאות של רוקאטיי, בעיקר את סנדוויץ' החמאה והצימוקים מארוסיי (マルセイバターサンド). הבית שלהם הוא כאן, באוביהירו. למטה חנות, ולמעלה בית קפה עם תה וקפה בתערובת של המקום, מתוקים ומנות קלות כמו פיצה.",
-    "**הקפה פתוח 11:00-16:30, הזמנה אחרונה 16:00, וסגור בימי רביעי**, והשעות משתנות לפי העונה. מהתחנה זה בערך 5 דקות ברגל.",
-    "הדרך שלי: קונים למטה פריט אחד או שניים בנפרד, לא קופסה. כך טועמים בלי לסחוב. אחר כך עולים, מזמינים משהו שמגישים טרי ויושבים. אחרי קערת בוטאדון זה בדיוק הקצב הנכון, ובחורף זה מקום טוב להפשיר בו לפני הרכבת.",
-    "אל תצפי לבית קפה מעוצב של אינסטגרם. זה מקום מקומי ונוח, ובאים אליו בשביל המתוקים."
+   "story": "The name means six flowers, a term for a snowflake. Marusei was the first butter made in Hokkaido, by Yoda Benzo's settler company, and the sandwich wrapper pays tribute. The firm wanted a treat locals could buy daily, so prices stayed low.",
+   "best": "A weekday afternoon, before 16:00.",
+   "tip": "Leave box buying to the end of your trip, as main Hokkaido airports sell them.",
+   "skip": "Arriving on a Wednesday or after last order.",
+   "getThere": "JR to Obihiro station, then about 5 minutes on foot.",
+   "hours": "11:00-16:30, last order 16:00, varies by season",
+   "closed": "Wednesdays",
+   "closedDays": [
+    {
+     "d": 3
+    }
    ],
-   "tip": "שמרי את הקופסאות לסוף הטיול. רוקאטיי נמכרת גם בשדות התעופה המרכזיים של הוקאידו.",
-   "category": "cafe",
-   "tags": [
-    "ממתקים",
-    "בתי קפה",
-    "חמאה",
-    "ליד התחנה"
-   ],
-   "coords": [
-    42.92221,
-    143.20226
-   ],
-   "address": "北海道帯広市西2条南9-6",
+   "price": null,
+   "time": "45 minutes",
+   "warn": null,
    "sources": [
     {
      "title": "六花亭 帯広本店喫茶室 (るるぶ)",
@@ -1131,8 +922,22 @@
      "lang": "ja"
     }
    ],
-   "fit": 4,
-   "fitWhy": "מתוק טוב, מקום חם לשבת, ובלי להתאמץ.",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "akan-ainu-kotan",
+   "en": "Lake Akan Ainu Kotan",
+   "local": "阿寒湖アイヌコタン",
+   "he": "כפר האיינו באגם אקאן",
+   "ll": [
+    43.43368,
+    144.08998
+   ],
+   "cat": "workshop",
+   "art": "lake",
+   "address": "北海道釧路市阿寒町阿寒湖温泉",
    "months": [
     1,
     2,
@@ -1147,69 +952,216 @@
     11,
     12
    ],
-   "access": "ברכבת JR לתחנת אוביהירו ומשם בערך 5 דקות ברגל.",
-   "hours": "11:00-16:30, הזמנה אחרונה 16:00",
-   "closed": "ימי רביעי",
-   "duration": "45 דקות",
    "rain": true,
-   "hidden": false,
-   "story": "שם החברה פירושו ״שישה פרחים״, כינוי לפתית שלג. שמות המוצרים מספרים את ההתיישבות בטוקאצ'י: מארוסיי היא החמאה הראשונה שייצרה בהוקאידו חברת המתיישבים של יודה בנזו, ועטיפת הסנדוויץ' מחווה לה. מטרת החברה הייתה חטיף שאנשי האזור יכולים לקנות כל יום, ולכן המחירים נשארו נמוכים.",
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 11,
+   "short": "An Ainu craft street with dance shows",
+   "desc": "A sloping street by Lake Akan where Ainu people live, carve and perform. There is no entry ticket, and some live above their shops, so ask before photographing people or work. After Upopoy, you see fewer displays and more people making a living.",
    "do": [
     {
-     "t": "חנות למטה",
-     "x": "קונים יחידה אחת של כמה דברים."
+     "t": "Meet a carver",
+     "x": "Walk up the street and into the wood and embroidery shops."
     },
     {
-     "t": "למעלה",
-     "x": "מזמינים קפה או תה ומתוק."
+     "t": "Pon Cise house",
+     "x": "A reconstructed reed house with tools and ritual objects."
     },
     {
-     "t": "להסתכל על העטיפות",
-     "x": "העיצוב והשמות קשורים לתולדות טוקאצ'י."
+     "t": "Traditional dance",
+     "x": "At Ikor theatre, ¥1,500, about 30 minutes. The simplest, most direct show."
+    }
+   ],
+   "eat": [],
+   "story": "Before the 20th century there was no permanent village here. When the lake drew tourists, Ainu sold carvings by the hotels and went home for winter. Settlement policy left many poor, and landowner Mitsuko Maeda gave them land free. The village grew from 1959.",
+   "best": "An afternoon followed by a show. Summer and October foliage are busier.",
+   "tip": "Dance shows run 11:00, 13:30 and 20:00 May to October, only 20:00 in winter. None 31 December to 2 January or 20-23 January 2027.",
+   "skip": "Cheap factory-looking souvenirs. Buy one small thing from a maker.",
+   "getThere": "Akan Bus from Kushiro to Lake Akan. In season the Pirika tour bus also stops here for two hours.",
+   "hours": "Shows 11:00-21:30, varies by season",
+   "closed": null,
+   "closedDays": [],
+   "price": "Street free, shows ¥1,500-2,200",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "阿寒湖アイヌシアターイコㇿ",
+     "url": "https://www.akanainu.jp/facilities/ikor.html",
+     "lang": "ja"
+    },
+    {
+     "title": "阿寒湖アイヌコタン (Wikipedia)",
+     "url": "https://ja.wikipedia.org/wiki/阿寒湖アイヌコタン",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "kushiro-washo-market",
+   "en": "Kushiro Washo Market",
+   "local": "釧路和商市場",
+   "he": "שוק ואשו בקושירו",
+   "ll": [
+    42.98917,
+    144.38
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "北海道釧路市黒金町13丁目25",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 5,
+   "rank": 12,
+   "short": "Build your own seafood rice bowl",
+   "desc": "In Kushiro you assemble your fish bowl: buy rice at one stall, then add slices and roe from the fishmongers, paying for each. It suits eating alone and tasting widely. Each slice seems cheap, so set a limit first. It is a real town market.",
+   "do": [
+    {
+     "t": "Lap first",
+     "x": "See every stall before buying rice."
+    },
+    {
+     "t": "Small rice bowl",
+     "x": "You can always add more."
+    },
+    {
+     "t": "Four or five toppings",
+     "x": "Start with local fish before touching crab."
     }
    ],
    "eat": [
     {
-     "he": "סנדוויץ' חמאה",
-     "local": "マルセイバターサンド",
-     "x": "שני ביסקוויטים עם קרם חמאה וצימוקים, נמכר בחנות."
+     "name": "Katte-don bowl",
+     "local": "勝手丼",
+     "x": "Roughly have it your way. The price depends on what you add."
     }
    ],
-   "best": "אחר צהריים של יום חול, לפני 16:00.",
-   "skip": "לבוא ברביעי או אחרי ההזמנה האחרונה.",
-   "fame": 4,
-   "touristy": 2,
-   "crowd": "תושבים שבאים לקפה ומטיילים יפנים עם שקיות.",
-   "checked": "2026-12-25",
-   "effort": "easy"
+   "story": "The city's oldest market was organised in 1954, its name playing on a festive cheer and on trading in harmony. The present building dates from 1978. When grocery shops closed in the southern neighbourhoods, the market even ran a free shopping bus for residents.",
+   "best": "8:00 to 11:00 on a weekday, when stalls are full. Choice thins by afternoon.",
+   "tip": "Ask the price of one slice before adding anything expensive. Point and say ikura desu ka.",
+   "skip": "Coming on a Sunday. It is closed.",
+   "getThere": "A few minutes' walk from the west side of JR Kushiro station.",
+   "hours": "8:00-17:00",
+   "closed": "Sundays",
+   "closedDays": [
+    {
+     "d": 0
+    }
+   ],
+   "price": null,
+   "time": "about an hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "釧路和商市場 (ENJOY KUSHIRO)",
+     "url": "https://enjoy-kushiro.com/explore/154/",
+     "lang": "ja"
+    },
+    {
+     "title": "釧路和商市場 (Wikipedia)",
+     "url": "https://ja.wikipedia.org/wiki/釧路和商市場",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "obihiro-banei-horses",
-   "name": {
-    "he": "מרוץ הסוסים באנאיי",
-    "local": "帯広競馬場 ばんえい十勝",
-    "en": "Banei Horse Racing"
-   },
-   "summary": "סוסי משא ענקיים גוררים מזחלות במעלה גבעות, לאט. נשאר רק כאן, באוביהירו, ואפשר לבוא בלי להמר.",
-   "body": [
-    "זה לא מרוץ סוסים כמו שאת מדמיינת. הסוסים כאן הם סוסי משא שמגיעים לבערך טון, והם גוררים מזחלת ברזל עמוסה לאורך 200 מטר ומעל שתי תלוליות. הם עוצרים, נושמים, ומושכים שוב, והקהל יכול ללכת לצידם לאורך המסלול.",
-    "בכנות: יש אנשים שקשה להם לראות את המאמץ של החיות, ואם את כזאת, תדלגי. ההימורים הם חלק מהמקום, אבל אף אחד לא מחייב אותך, ואפשר פשוט לצפות.",
-    "**המרוצים בשבת, ראשון ושני, בדרך כלל 13:30-20:45**. בחורף אדי הנשימה של הסוסים באוויר הקפוא הם מראה שלא שוכחים. מתחנת אוביהירו נוסעים באוטובוס ויורדים ממש בכניסה.",
-    "ליד המסלול יש מוזיאון סוסים קטן בחינם, פינת חיות עם פוני, ומתחם שנקרא טוקאצ'ימורה (とかちむら) שמוכר תוצרת חקלאית ומתוקים מהאזור. גם בלי מרוץ זו תחנה נעימה."
-   ],
-   "tip": "עומדים ליד התלולית השנייה. שם המרוץ מוכרע, ורואים את הסוסים מקרוב.",
-   "category": "animals",
-   "tags": [
-    "סוסים",
-    "מרוץ",
-    "ייחודי",
-    "ערב"
-   ],
-   "coords": [
+   "en": "Banei Horse Racing",
+   "local": "帯広競馬場 ばんえい十勝",
+   "he": "מרוץ הסוסים באנאיי",
+   "ll": [
     42.9225,
     143.18095
    ],
+   "cat": "animals",
+   "art": "garden",
    "address": "北海道帯広市西13条南9-1",
+   "months": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 13,
+   "short": "Giant draft horses hauling sleds uphill",
+   "desc": "Horses of about a tonne drag a loaded iron sled 200 metres over two mounds, stopping to breathe and pulling again, while the crowd walks alongside. Betting is optional. If watching animals strain upsets you, skip it.",
+   "do": [
+    {
+     "t": "Horse museum",
+     "x": "Free and small; start here to understand the horses and sleds."
+    },
+    {
+     "t": "Paddock",
+     "x": "See the horses before the start. Their size surprises."
+    },
+    {
+     "t": "Walk alongside",
+     "x": "Follow a race along the fence, then browse Tokachimura for local produce."
+    }
+   ],
+   "eat": [],
+   "story": "Settlers in Hokkaido ploughed and hauled timber with heavy horses, and on holidays competed over whose pulled best. That grew into a public sport run by several towns. Since 2007 only Obihiro remains, and it is the only such race anywhere.",
+   "best": "Saturday or Sunday, afternoon into evening under lights. In winter the horses' breath steams.",
+   "tip": "Stand by the second mound. Races are decided there and you see the horses close.",
+   "skip": "Betting just to feel part of it. It is not needed.",
+   "getThere": "Bus from JR Obihiro station to the racecourse stop (帯広競馬場), then a minute on foot.",
+   "hours": "Races Saturday, Sunday and Monday, usually 13:30-20:45",
+   "closed": "Tuesdays and Wednesdays. Races only Saturday to Monday",
+   "closedDays": [
+    {
+     "d": 2
+    },
+    {
+     "d": 3
+    },
+    {
+     "d": 4,
+     "part": true
+    },
+    {
+     "d": 5,
+     "part": true
+    }
+   ],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "帯広競馬場 (ウォーカープラス)",
@@ -1227,96 +1179,22 @@
      "lang": "ja"
     }
    ],
-   "fit": 3,
-   "fitWhy": "משהו שקיים רק כאן. תלוי איך את מרגישה עם סוסים שעובדים קשה.",
-   "months": [
-    1,
-    2,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת JR אוביהירו באוטובוס לתחנת 帯広競馬場, ומשם דקה ברגל.",
-   "hours": "ימי מרוצים 13:30-20:45",
-   "closed": "ימי שלישי ורביעי",
-   "duration": "2 שעות",
-   "rain": false,
-   "hidden": true,
-   "story": "המתיישבים בהוקאידו חרשו וגררו עצים עם סוסים כבדים, ובחגים התחרו ביניהם מי מושך יותר. מהתחרות הזאת צמח ענף ציבורי. כמה ערים קיימו אותו, ומאז 2007 נשארה רק אוביהירו, והיום זה המקום היחיד בעולם עם מרוץ כזה. תרבות הסוסים הזאת נכללה במורשת הוקאידו.",
-   "do": [
-    {
-     "t": "מוזיאון הסוס",
-     "x": "מתחילים בו כדי להבין את הסוסים והמזחלות."
-    },
-    {
-     "t": "פאדוק",
-     "x": "מסתכלים על הסוסים לפני הזינוק. הגודל מפתיע."
-    },
-    {
-     "t": "לצד המסלול",
-     "x": "הולכים עם הסוסים לאורך הגדר."
-    },
-    {
-     "t": "טוקאצ'ימורה",
-     "x": "קונים משהו מקומי בדרך החוצה."
-    }
-   ],
-   "best": "שבת או ראשון אחר הצהריים, ובערב כשהאורות דולקים.",
-   "skip": "להמר כדי להרגיש חלק. זה לא נדרש.",
-   "shot": "מהגדר ליד התלולית, ברגע שהסוס מתחיל לטפס.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "משפחות, תושבים שמהמרים ומטיילים. בסופי שבוע יותר צעירים.",
-   "checked": "2026-12-25",
-   "effort": "easy"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "asahikawa-otokoyama",
-   "name": {
-    "he": "מוזיאון הסאקה אוטוקויאמה",
-    "local": "男山酒造り資料館",
-    "en": "Otokoyama Sake Museum"
-   },
-   "summary": "בתוך מבשלה באסהיקאווה מחכה מוזיאון סאקה חינם, עם כלי עץ ישנים והדפסים מתקופת אדו.",
-   "body": [
-    "אסהיקאווה מוכרת לתיירים בעיקר בגלל גן החיות, ומעט מהם מגיעים לשכונת נגאיאמה (永山) שבה יושבת מבשלת אוטוקויאמה. **הכניסה למוזיאון חינם**, והוא פתוח 9:00-17:00 וסגור רק בחופשת סוף השנה.",
-    "בפנים יש כלים וחביות עץ, מסמכים והדפסי אוקיו-אה מתקופת אדו, שבהם הסאקה הזה מופיע כמותג מבוקש. זה ביקור קצר, שעה בערך, ומתאים ליום גשום או קפוא כשאין כוח לגן חיות.",
-    "ב-2024 נפתח במקום גם OTOKOYAMA SAKE PARK, עם מרפסת שמגישה קוקטיילים על בסיס סאקה ומתוקים ממשקע הסאקה (酒粕). את המתוקים אפשר לנסות גם אם אלכוהול לא מעניין אותך.",
-    "מהתחנה המרכזית זה בערך 20 דקות באוטובוס. לא הייתי נוסעת מסאפורו רק בשביל זה. כחצי היום השני באסהיקאווה זה סידור טוב, ואחריו קערת ראמן שויו בעיר."
+   "id": "furano-ningle-terrace",
+   "en": "Ningle Terrace",
+   "local": "ニングルテラス",
+   "he": "טרסת נינגלה בפורנו",
+   "ll": [
+    43.32343,
+    142.35634
    ],
-   "tip": "ההדפסים הישנים הם החלק שקל לפספס. חפשי איפה מופיעות חביות עם השם 男山.",
-   "category": "art",
-   "tags": [
-    "סאקה",
-    "מוזיאון",
-    "חינם",
-    "גשם"
-   ],
-   "coords": [
-    43.79604,
-    142.40937
-   ],
-   "address": "北海道旭川市永山2条7丁目1-33",
-   "sources": [
-    {
-     "title": "男山酒造り資料館 (HOKKAIDO LOVE)",
-     "url": "https://www.visit-hokkaido.jp/spot/detail_10118.html",
-     "lang": "ja"
-    },
-    {
-     "title": "男山 (Wikipedia)",
-     "url": "https://ja.wikipedia.org/wiki/男山",
-     "lang": "ja"
-    }
-   ],
-   "fit": 3,
-   "fitWhy": "אם מושכים אותך סיפורים של מקצוע ישן, זה ביקור קטן וחינמי ששווה שעה.",
+   "cat": "shop",
+   "art": "food",
+   "address": "北海道富良野市中御料",
    "months": [
     1,
     2,
@@ -1328,73 +1206,42 @@
     8,
     9,
     10,
-    11,
     12
    ],
-   "access": "מתחנת JR אסהיקאווה באוטובוס, בערך 20 דקות.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "9:00-17:00",
-   "closed": "חופשת סוף השנה",
-   "duration": "שעה",
-   "rain": true,
-   "hidden": true,
-   "story": "השם ״אוטוקויאמה״ נולד רחוק מכאן, בעיר איטאמי שליד אוסקה, על שם מקדש. באדו זה היה סאקה מהשורה הראשונה, והמבשלה המקורית נסגרה בתחילת מייג'י. מבשלות ברחבי יפן אימצו את השם. מ-1968, כשצאצאי המשפחה העבירו לאסהיקאווה את חותמות המסורת, המבשלה הזאת נחשבת היורשת.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 14,
+   "short": "Craft cabins lit up in the forest",
+   "desc": "Fifteen wooden cabins joined by boardwalks beside the New Furano Prince hotel, each a different craft: wooden owls, paper cuts, candles, glass, silver, leather. Entry is free and prices are handmade ones. Come at dusk, especially with snow.",
    "do": [
     {
-     "t": "קומות התצוגה",
-     "x": "עוברים בין הכלים וההדפסים."
+     "t": "Lap the boardwalks",
+     "x": "See all the cabins before buying."
     },
     {
-     "t": "המים",
-     "x": "שואלים איפה מי המבשלה, שהם חלק מהסיפור של כל סאקה."
+     "t": "Watch makers",
+     "x": "Go in where someone is sitting and working."
     },
     {
-     "t": "סאקה פארק",
-     "x": "מתיישבים למתוק ממשקע סאקה."
+     "t": "Stay after dark",
+     "x": "Wait for the lights and go round again."
     }
    ],
-   "eat": [
-    {
-     "he": "מתוק סאקאקאסו",
-     "local": "酒粕スイーツ",
-     "x": "קינוח ממשקע הסאקה, במרפסת של SAKE PARK."
-    }
-   ],
-   "best": "יום קפוא או גשום, כשגן החיות פחות מושך.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "חובבי סאקה, מבוגרים יפנים ומעט זרים.",
-   "checked": "2026-12-25",
-   "effort": "easy"
-  },
-  {
-   "id": "furano-ningle-terrace",
-   "name": {
-    "he": "טרסת נינגלה בפורנו",
-    "local": "ニングルテラス",
-    "en": "Ningle Terrace"
-   },
-   "summary": "בקתות עץ קטנות ביער, בכל אחת מלאכה אחרת. הכי יפה אחרי החשכה, ובמיוחד כשיש שלג.",
-   "body": [
-    "15 בקתות עץ מחוברות במדרכות בתוך יער, ליד מלון New Furano Prince. בכל אחת אומן או חנות אחרת: ינשופים מעץ וקרמיקה, גזרי נייר, נרות, זכוכית, כסף, עור, צביעה צמחית. אין דמי כניסה, ואפשר רק להסתובב.",
-    "**בחורף פתוח בערך 12:00-20:45, ובקיץ 11:00-19:45**. בנובמבר סגור לתחזוקה, ולכל חנות ימים משלה. ==לבוא בשעת הדמדומים==, כשהחלונות מוארים והשלג מחזיר את האור.",
-    "ההגעה היא החלק הפחות נוח: מתחנת פורנו זה בערך 10 דקות במונית. זה לא מקום שמצדיק נסיעה מסאפורו לבדו, אבל אם את כבר בפורנו, בקיץ אחרי הלבנדר או בחורף, הייתי מקדישה לו ערב.",
-    "המחירים הם של עבודת יד. גם פריט זעיר אחד ממקום שאהבת הוא מזכרת טובה יותר ממגנט משדה התעופה."
-   ],
-   "tip": "ליד הטרסה נמצא בית הקפה ״מורי נו טוקיי״ (森の時計), שנבנה בשביל דרמה טלוויזיונית ונשאר.",
-   "category": "shop",
-   "tags": [
-    "מלאכת יד",
-    "יער",
-    "ערב",
-    "חורף"
-   ],
-   "coords": [
-    43.32343,
-    142.35634
-   ],
-   "address": "北海道富良野市中御料",
+   "eat": [],
+   "story": "Ningle are tiny forest people from a story by screenwriter So Kuramoto, who moved to Furano in 1977 and wrote the series From the Northern Country here. He founded a school for actors and writers. He died at home in Furano in September 2026.",
+   "best": "A winter weekday evening, or summer after 18:00 once the buses have gone.",
+   "tip": "The Mori no Tokei cafe nearby was built for a TV drama and stayed.",
+   "skip": "Coming in November, when it is closed for maintenance.",
+   "getThere": "Train to Furano station, then about 10 minutes by taxi.",
+   "hours": "About 12:00-20:45 in winter, 11:00-19:45 in summer",
+   "closed": "November; shops also have their own days",
+   "closedDays": [],
+   "price": null,
+   "time": "1 to 2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "ニングルテラス (新富良野プリンスホテル)",
@@ -1412,8 +1259,22 @@
      "lang": "ja"
     }
    ],
-   "fit": 4,
-   "fitWhy": "מלאכת יד, אורות ביער ומקום מסדרה יפנית, בקצב איטי.",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "asahikawa-otokoyama",
+   "en": "Otokoyama Sake Museum",
+   "local": "男山酒造り資料館",
+   "he": "מוזיאון הסאקה אוטוקויאמה",
+   "ll": [
+    43.79604,
+    142.40937
+   ],
+   "cat": "art",
+   "art": "food",
+   "address": "北海道旭川市永山2条7丁目1-33",
    "months": [
     1,
     2,
@@ -1425,44 +1286,71 @@
     8,
     9,
     10,
+    11,
     12
    ],
-   "access": "ברכבת לתחנת פורנו ומשם מונית, בערך 10 דקות.",
-   "hours": "12:00-20:45 בחורף, 11:00-19:45 בקיץ",
-   "closed": "נובמבר",
-   "duration": "שעה עד שעתיים",
-   "rain": false,
-   "hidden": true,
-   "story": "נינגלה הם אנשי יער זעירים מסיפור של התסריטאי סו קוראמוטו, שעבר לגור בפורנו ב-1977 וכתב כאן את הסדרה ״מהארץ הצפונית״. הוא הקים בעמק בית ספר לשחקנים ולכותבים, ובהמשך עבד להחזיר מגרש גולף סגור ליער. קוראמוטו מת בביתו בפורנו בספטמבר 2026.",
+   "rain": true,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
+   "fit": 3,
+   "rank": 15,
+   "short": "Free sake museum inside a brewery",
+   "desc": "A brewery in the Nagayama neighbourhood that few visitors reach, with wooden tools, barrels, documents and Edo-era prints showing this sake as a sought-after brand. A short visit for a wet or freezing day, but not worth a trip from Sapporo alone.",
    "do": [
     {
-     "t": "מדרכות העץ",
-     "x": "עוברים פעם אחת על כל הבקתות לפני שקונים."
+     "t": "Old prints",
+     "x": "Look for barrels bearing the name, easy to miss."
     },
     {
-     "t": "אומנים בעבודה",
-     "x": "נכנסים איפה שמישהו יושב ומכין."
+     "t": "Brewing water",
+     "x": "Ask where it is, as water is part of every sake's story."
     },
     {
-     "t": "אחרי החשכה",
-     "x": "מחכים לאורות ועושים עוד סיבוב."
+     "t": "Sake Park",
+     "x": "A terrace opened in 2024 with sake cocktails and lees sweets."
     }
    ],
-   "best": "ערב חורף ביום חול. בקיץ אחרי 18:00, כשהאוטובוסים הלכו.",
-   "skip": "להגיע בנובמבר, כשהטרסה סגורה.",
-   "shot": "מתחילת המדרכה, עם שתי בקתות מוארות ועצים ביניהן.",
-   "fame": 3,
-   "touristy": 4,
-   "crowd": "אורחי המלון וקבוצות מיפן ומאסיה. בערב רגוע יותר.",
-   "checked": "2026-12-25",
-   "effort": "easy"
+   "eat": [
+    {
+     "name": "Sake lees sweets",
+     "local": "酒粕スイーツ",
+     "x": "A dessert at the Sake Park terrace, worth trying even if you skip alcohol."
+    }
+   ],
+   "story": "The name Otokoyama comes from Itami near Osaka, after a shrine. It was a top sake in Edo, and the original brewery closed in early Meiji. Breweries across Japan borrowed the name. After the family's descendants passed its seals here in 1968, this one counts as heir.",
+   "best": "A freezing or rainy day, when the zoo appeals less.",
+   "tip": "Make it the second half of an Asahikawa day, then have soy sauce ramen in town.",
+   "skip": null,
+   "getThere": "Bus from JR Asahikawa station, about 20 minutes.",
+   "hours": "9:00-17:00",
+   "closed": "Year-end holiday",
+   "closedDays": [],
+   "price": "Free",
+   "time": "about an hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "男山酒造り資料館 (HOKKAIDO LOVE)",
+     "url": "https://www.visit-hokkaido.jp/spot/detail_10118.html",
+     "lang": "ja"
+    },
+    {
+     "title": "男山 (Wikipedia)",
+     "url": "https://ja.wikipedia.org/wiki/男山",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   }
  ],
  "routes": [
   {
    "id": "hokkaido-east-obihiro-day",
-   "title": "יום אוכל באוביהירו",
-   "summary": "בוטאדון, מתוק חם וסוסי באנאיי, הכול קרוב לתחנה.",
+   "title": "A food day in Obihiro",
+   "summary": "Pork bowl, a warm sweet and Banei horses, all near the station.",
    "months": [
     1,
     2,
@@ -1478,20 +1366,20 @@
    ],
    "days": [
     {
-     "title": "חזיר, חמאה וסוסים",
-     "main": "obihiro-banei-horses",
-     "also": [
+     "title": "Pork, butter and horses",
+     "text": "Butadon at 11:00, then coffee and a sweet at Rokkatei five minutes away, and a bus to the racetrack in the afternoon. Go on a Saturday or Sunday, since Monday to Wednesday at least one place is shut.",
+     "stops": [
+      "obihiro-banei-horses",
       "obihiro-pancho",
       "obihiro-rokkatei"
-     ],
-     "text": "בוטאדון ב-11:00, קפה ומתוק ברוקאטיי חמש דקות משם, ואחר הצהריים אוטובוס למסלול. ללכת בשבת או בראשון: בין שני לרביעי לפחות מקום אחד סגור."
+     ]
     }
    ]
   },
   {
    "id": "hokkaido-asahikawa-biei",
-   "title": "יומיים: חיות והבריכה הכחולה",
-   "summary": "גן החיות אסהייאמה ביום הראשון, לינה באסהיקאווה, ובבוקר אוטובוס לבריכה הכחולה.",
+   "title": "Two days: zoo and Blue Pond",
+   "summary": "Asahiyama Zoo first, a night in Asahikawa, then the pond.",
    "months": [
     6,
     7,
@@ -1500,25 +1388,26 @@
    ],
    "days": [
     {
-     "title": "אסהייאמה",
-     "main": "asahikawa-asahiyama-zoo",
-     "also": [],
-     "text": "מניחים תיק ליד התחנה ועולים לאוטובוס 41 או 47, בערך 40 דקות. בוחרים כמה מתקנים לפי שעות ההאכלה, ובערב ישנים באסהיקאווה."
+     "title": "Asahiyama",
+     "text": "Drop your bag near the station and take bus 41 or 47, about 40 minutes. Choose a few enclosures around feeding times and sleep in Asahikawa.",
+     "stops": [
+      "asahikawa-asahiyama-zoo"
+     ]
     },
     {
-     "title": "הבריכה הכחולה",
-     "main": "biei-blue-pond",
-     "also": [
+     "title": "Blue Pond",
+     "text": "On a clear morning, take the Dohoku bus, or train to Biei and then a bus. Return to Asahikawa in the afternoon and visit the sake brewery if you have energy.",
+     "stops": [
+      "biei-blue-pond",
       "asahikawa-otokoyama"
-     ],
-     "text": "בבוקר בהיר אוטובוס 道北バス או רכבת לביאי ומשם אוטובוס. אחרי הצהריים חוזרים לאסהיקאווה, ואם נשאר כוח, מבשלת הסאקה."
+     ]
     }
    ]
   },
   {
    "id": "hokkaido-east-winter-abashiri",
-   "title": "יומיים של קרח באבשירי",
-   "summary": "שייט בקרח הצף ומוזיאון בית הכלא, עם יום רזרבה לביטול.",
+   "title": "Two days of ice in Abashiri",
+   "summary": "Drift ice cruise and prison museum, with room for a cancellation.",
    "months": [
     1,
     2,
@@ -1526,23 +1415,25 @@
    ],
    "days": [
     {
-     "title": "על הקרח",
-     "main": "abashiri-drift-ice",
-     "also": [],
-     "text": "בודקים בבוקר שיש הפלגה, אוטובוס של 10 דקות לנמל ושעה בים. שאר היום מתחממים."
+     "title": "On the ice",
+     "text": "Check in the morning that the ship is sailing, take the 10-minute bus to the port and spend an hour at sea. Warm up for the rest of the day.",
+     "stops": [
+      "abashiri-drift-ice"
+     ]
     },
     {
-     "title": "מאחורי הסורגים",
-     "main": "abashiri-prison-museum",
-     "also": [],
-     "text": "אוטובוס למוזיאון, סיבוב באגפים וארוחת אסירים לפני 14:30. אם השייט של אתמול בוטל, מחליפים בין הימים."
+     "title": "Behind bars",
+     "text": "Bus to the museum, tour the cell wings and eat the prison lunch before 14:30. If yesterday's cruise was cancelled, swap the two days.",
+     "stops": [
+      "abashiri-prison-museum"
+     ]
     }
    ]
   },
   {
    "id": "hokkaido-east-kushiro",
-   "title": "שלושה ימים מקושירו",
-   "summary": "שוק, ביצה, אגמים ואיינו. שני אוטובוסים ורכבת, בלי רכב.",
+   "title": "Three days from Kushiro",
+   "summary": "Market, marsh, lakes and Ainu culture by bus and train.",
    "months": [
     5,
     6,
@@ -1553,24 +1444,26 @@
    ],
    "days": [
     {
-     "title": "שוק וביצה",
-     "main": "kushiro-marsh-hosooka",
-     "also": [
+     "title": "Market and marsh",
+     "text": "Breakfast at the market, not on a Sunday, then the 26-minute train to the marsh and Hosooka observatory.",
+     "stops": [
+      "kushiro-marsh-hosooka",
       "kushiro-washo-market"
-     ],
-     "text": "ארוחת בוקר בשוק (לא בראשון), ואז רכבת של 26 דקות אל הביצה ותצפית הוסואוקה."
+     ]
     },
     {
-     "title": "אגם מאשו",
-     "main": "mashu-lake-viewpoint",
-     "also": [],
-     "text": "אוטובוס פיריקה ב-8:00 מהתחנה. מאשו, איוזאן, קושארו, ובסביבות 13:00 אקאן. יורדים שם ונשארים ללילה."
+     "title": "Lake Mashu",
+     "text": "Take the 8:00 Pirika bus from the station past Mashu, Iozan and Kussharo to Akan around 13:00. Get off there and stay the night.",
+     "stops": [
+      "mashu-lake-viewpoint"
+     ]
     },
     {
-     "title": "כפר האיינו",
-     "main": "akan-ainu-kotan",
-     "also": [],
-     "text": "בוקר ברחוב בתי המלאכה, מחול ב-11:00 וחזרה לקושירו באוטובוס."
+     "title": "Ainu village",
+     "text": "Spend the morning on the craft street, watch the 11:00 dance, which runs May to October, then take the bus back to Kushiro.",
+     "stops": [
+      "akan-ainu-kotan"
+     ]
     }
    ]
   }

@@ -1,189 +1,159 @@
 {
  "id": "taipei",
- "vibe": "שוקי לילה, מקדשים חיים, סמטאות של בתי קפה ותה בגבעות, הכול במרחק כמה תחנות מטרו",
- "intro": [
-  "מרכז טאיפיי ודרומה הם עיר שנוחה למטיילת לבד. המטרו לוקח אותך כמעט לכל מקום, אוכלים בחוץ בזול בכל שעה, ובין מקדש ישן לשוק לילה יש לפעמים כמה תחנות בלבד.",
-  "הייתי בונה כל יום סביב דבר גדול אחד ומסיימת בשוק אחר. את המערב הישן, דאדאוצ'נג, וואנחואה והשער הצפוני, עושים ברגל ובתחנות קצרות. במזרח ובדרום מחכים מפעלים שנעשו מתחמי תרבות, גן חיות ורכבל לתה. הדבר שהכי הייתי מתגעגעת אליו מכאן הוא קערה קטנה של אורז עם חזיר ליד שולחן מתכת.",
-  "שימי לב ליום שני: הרכבל למאוקונג בדרך כלל מושבת, וגם כפר האמנים ומוזיאון המיניאטורות סגורים."
+ "c": "tw",
+ "area": "north-taiwan",
+ "en": "Taipei Centre",
+ "local": "臺北市中心",
+ "he": "טאיפיי: מרכז ודרום",
+ "pin": [
+  25.04,
+  121.54
  ],
- "forYou": {
-  "score": 5,
-  "why": "אוכל, שווקים, מקדשים והיסטוריה בהליכות קצרות ובלי רכב, ובזול. פחות מתאים בקיץ, שחם ולח מאוד, ומי שמחפשת טבע וכפרים תמצא אותם בצפון העיר ומחוצה לה."
- },
- "climate": {
-  "station": "Taipei",
-  "url": "https://en.wikipedia.org/wiki/Taipei",
-  "months": [
-   [
-    19.4,
-    77.2,
-    93.8
-   ],
-   [
-    20.3,
-    77.8,
-    102.4
-   ],
-   [
-    22.7,
-    76.1,
-    107.8
-   ],
-   [
-    26.4,
-    74.9,
-    101.4
-   ],
-   [
-    29.7,
-    74.7,
-    225.2
-   ],
-   [
-    32.7,
-    75.3,
-    234.6
-   ],
-   [
-    34.8,
-    70.2,
-    214.2
-   ],
-   [
-    34.2,
-    72.1,
-    236.5
-   ],
-   [
-    31.5,
-    73.9,
-    236.8
-   ],
-   [
-    27.6,
-    74.4,
-    162.6
-   ],
-   [
-    24.8,
-    75,
-    89.3
-   ],
-   [
-    21,
-    75.9,
-    96.9
-   ]
+ "tagline": "Night markets, living temples, cafe lanes and hill tea by metro",
+ "intro": "Central and southern Taipei is easy on your own: the metro goes almost everywhere, cheap food is there at any hour, and a temple and a night market are often a few stops apart. Build each day around one big thing.",
+ "weather": "November to March is most comfortable, cool but humid. June to September is hot and rainy. Most Mondays the Maokong gondola stops.",
+ "climate": [
+  [
+   19.4,
+   77.2,
+   93.8
   ],
-  "note": "הכי נוח מנובמבר עד מרץ, קריר אם כי לח. מיוני עד ספטמבר חם, לח וגשום, ופחות כדאי לבוא אז. מאי ואוקטובר באמצע."
+  [
+   20.3,
+   77.8,
+   102.4
+  ],
+  [
+   22.7,
+   76.1,
+   107.8
+  ],
+  [
+   26.4,
+   74.9,
+   101.4
+  ],
+  [
+   29.7,
+   74.7,
+   225.2
+  ],
+  [
+   32.7,
+   75.3,
+   234.6
+  ],
+  [
+   34.8,
+   70.2,
+   214.2
+  ],
+  [
+   34.2,
+   72.1,
+   236.5
+  ],
+  [
+   31.5,
+   73.9,
+   236.8
+  ],
+  [
+   27.6,
+   74.4,
+   162.6
+  ],
+  [
+   24.8,
+   75,
+   89.3
+  ],
+  [
+   21,
+   75.9,
+   96.9
+  ]
+ ],
+ "station": {
+  "name": "Taipei",
+  "url": "https://en.wikipedia.org/wiki/Taipei"
  },
- "gettingThere": [
+ "getThere": [
   {
-   "from": "סיאול",
-   "how": "טיסה מאינצ'ון לנמל התעופה טאויואן, ומשם מטרו שדה התעופה לתחנה המרכזית. יש גם טיסות מגימפו לנמל התעופה סונגשאן, שבתוך העיר."
+   "from": "Seoul",
+   "how": "Fly from Incheon to Taoyuan Airport, then take the Airport MRT to Taipei Main Station. There are also flights from Gimpo to Songshan Airport, inside the city."
   }
  ],
- "gettingAround": "כמעט הכול במטרו, עם כרטיס נטען. לגן החיות ולרכבל בקו החום, לראוחה, לביימן ולגונגוואן בקו הירוק, ללונגשאן ולמפעלי התרבות בקו הכחול. בין שכונות סמוכות במערב העיר אפשר פשוט ללכת.",
+ "getAround": "The metro covers almost everything, with a rechargeable card. Brown line for zoo and gondola, green for Raohe, Beimen and Gongguan, blue for Longshan and the creative parks. Walk between neighbouring western districts.",
  "stay": [
   {
-   "area": "דאדאוצ'נג וסביבת תחנת Zhongshan",
-   "why": "הליכה לשוק נינגשיה ולרחוב דיהואה, שני קווי מטרו ורחובות מוארים. נוח לחזור בערב ברגל."
+   "area": "Dadaocheng and Zhongshan station area",
+   "why": "Walk to Ningxia market and Dihua Street, two metro lines and lit streets for coming back at night."
   },
   {
-   "area": "סביב התחנה המרכזית",
-   "why": "הכי נוח לימי טיול מחוץ לעיר ולשדה התעופה. יש הרבה אכסניות. תבחרי לפי ביקורות של מטיילות."
+   "area": "Around Taipei Main Station",
+   "why": "Best for day trips and the airport, with many hostels. Choose by reviews from women travellers."
   },
   {
-   "area": "שימנדינג",
-   "why": "ער עד מאוחר ומלא אוכל. טוב אם את אוהבת להיות באמצע, פחות אם את ישנה קל."
+   "area": "Ximending",
+   "why": "Up late and full of food. Good if you like the middle of things, less so for light sleepers."
   }
  ],
  "food": [
   {
-   "he": "אורז עם חזיר ברוטב",
+   "name": "Braised pork rice",
    "local": "滷肉飯",
-   "text": "קערה קטנה וזולה שמשלימה כל ארוחה. יש אותה בכל שוק."
+   "text": "A small, cheap bowl that completes any meal. Every market has it."
   },
   {
-   "he": "כיסוני מרק",
+   "name": "Soup dumplings",
    "local": "小籠包",
-   "text": "ביונגקאנג. נושכים בקצה, שותים את הנוזל ואז אוכלים."
+   "text": "On Yongkang Street. Nip the edge, drink the juice, then eat."
   },
   {
-   "he": "עוגיית פלפל",
+   "name": "Pepper bun",
    "local": "胡椒餅",
-   "text": "מתנור חרס, בפתח שוק ראוחה. רותחת בפנים."
+   "text": "From a clay oven at the Raohe market entrance. Scalding inside."
   },
   {
-   "he": "חביתת צדפות",
+   "name": "Oyster omelette",
    "local": "蚵仔煎",
-   "text": "מנה קלאסית של שוקי הלילה, דביקה מעמילן. מזמינים בנינגשיה."
+   "text": "A night market classic, sticky with starch. Order it at Ningxia."
   },
   {
-   "he": "אטריות אורז עבות במרק",
+   "name": "Thick rice noodle soup",
    "local": "米苔目",
-   "text": "ארוחת בוקר פשוטה בדאדאוצ'נג. מוסיפים בצד טופו מטוגן."
+   "text": "A simple Dadaocheng breakfast. Add fried tofu on the side."
   },
   {
-   "he": "מרק אטריות בקר",
+   "name": "Beef noodle soup",
    "local": "牛肉麵",
-   "text": "ארוחה שלמה בקערה. מחפשים מקום שבו יושבים תושבים, או ביונגקאנג."
+   "text": "A whole meal in a bowl. Look where residents sit, or try Yongkang Street."
   },
   {
-   "he": "טופו מסריח",
+   "name": "Stinky tofu",
    "local": "臭豆腐",
-   "text": "מאודה או מטוגן. הריח חזק בהרבה מהטעם. בנאנג'יצ'אנג מאדים אותו."
+   "text": "Steamed or fried; the smell is far stronger than the taste. Nanjichang steams it."
   },
   {
-   "he": "תה טייה-גואן-יין",
+   "name": "Tieguanyin tea",
    "local": "鐵觀音",
-   "text": "אולונג קלוי מגבעות מאוקונג. שותים בבית תה, בכמה מזיגות."
+   "text": "Roasted oolong from the Maokong hills, drunk at a teahouse over several infusions."
   }
  ],
- "meet": [],
  "places": [
   {
-   "id": "taipei-dadaocheng",
-   "name": {
-    "he": "דאדאוצ'נג ורחוב דיהואה",
-    "local": "大稻埕・迪化街",
-    "en": "Dadaocheng and Dihua Street"
-   },
-   "summary": "רובע סוחרים ישן עם חנויות מצרכים, מקדש שדכנות ודוכנים ותיקים. אוכל, היסטוריה וקניות בהליכה אחת שטוחה.",
-   "body": [
-    "רחוב דיהואה עדיין עובד כרחוב של סוחרים: שקים של פטריות ופירות מיובשים, חנויות רפואה סינית, ובין לבין בתי תה וחנויות עיצוב שנכנסו לאותם מבנים צרים וארוכים. הכול על ציר שטוח אחד.",
-    "הייתי באה בבוקר ומתחילה באוכל, כי הדוכנים הוותיקים נסגרים מוקדם. משם עולים צפונה לאט, נכנסים לחנויות שמציעות טעימות ועוצרים לקינוח. ==לקראת השקיעה תמשיכי לרציף ליד שער המים מספר 5==, שם יש מתחם מכולות עם אוכל ובירה.",
-    "מתנות שנכנסות למזוודה: תה ארוז, פטריות מיובשות, פירות מסוכרים ותבלינים. חנויות סמוכות מוכרות דברים דומים, אז משווים מחיר. כשמוכרים לפי משקל, תבקשי כמות קטנה ותראי את הסכום לפני שאורזים."
+   "id": "taipei-cks",
+   "en": "Chiang Kai-shek Memorial Hall",
+   "local": "中正紀念堂",
+   "he": "היכל הזיכרון לצ'יאנג קאי-שק",
+   "ll": [
+    25.03457,
+    121.52178
    ],
-   "tip": "לפני ראש השנה הסיני הרחוב נעשה שוק חג צפוף מאוד. אם את רוצה לראות אותו כך בלי להידחק יותר מדי, תלכי ביום חול בבוקר.",
-   "category": "food",
-   "tags": [
-    "שוק",
-    "בתים היסטוריים",
-    "מקדש",
-    "קניות"
-   ],
-   "coords": [
-    25.05454,
-    121.51052
-   ],
-   "address": "台北市大同區迪化街一段",
-   "sources": [
-    {
-     "title": "5 Day Taipei Itinerary",
-     "url": "https://taiwanderers.com/5-day-taipei-itinerary/",
-     "lang": "en"
-    },
-    {
-     "title": "大稻埕一日遊",
-     "url": "https://www.funtime.com.tw/blog/funtime/one-day-tour-in-dadaocheng",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-26",
-   "fit": 5,
-   "fitWhy": "אוכל, היסטוריה וחנויות בלי מאמץ.",
-   "effort": "easy",
+   "cat": "history",
+   "art": "museum",
+   "address": "台北市中正區中山南路21號",
    "months": [
     1,
     2,
@@ -191,78 +161,142 @@
     4,
     10,
     11,
-    12
+    12,
+    5,
+    9
    ],
-   "access": "במטרו לתחנת ביימן (Beimen) בקו הירוק, יציאה 3, או לדאצ'יאוטואו (Daqiaotou) בקו הכתום, יציאה 1, ומשם ברגל.",
-   "duration": "חצי יום",
-   "fame": 4,
-   "touristy": 3,
-   "story": "באזור הזה ייבשו פעם אורז, ומכאן השם. ב-1851 עבר לכאן סוחר בשם לין לאנטיאן ופתח שלוש חנויות, הראשונות ברחוב. שנתיים אחר כך פרצה ברובע השכן מלחמה בין שתי קבוצות מהגרים, והמפסידים ברחו צפונה עם פסל אל העיר שלהם. אחרי פתיחת הנמל ב-1860 התה והבדים עשו את הרובע לשוק העשיר בטאיפיי.",
+   "rain": true,
+   "quiet": false,
+   "free": true,
+   "fame": 5,
+   "fit": 5,
+   "rank": 1,
+   "short": "Vast square, white hall, hourly honour guard",
+   "desc": "The white, blue-roofed hall honours a ruler; the plaza before it is now Liberty Square, and Taiwan still argues about the place. Garden, hall and permanent exhibition are free. The guard drill is now outside, below the main steps, hourly 9:00-17:00.",
    "do": [
     {
-     "t": "אטריות ברחוב מינלה",
-     "x": "ב-永樂米苔目 (民樂街 111) מזמינים אטריות אורז עבות במרק עצמות, עם טופו מטוגן בצד."
+     "t": "Liberty Square gate",
+     "x": "Enter from the west through the big white arch to see the whole axis."
     },
     {
-     "t": "מקדש אל העיר",
-     "x": "בדיהואה 61, מקדש שיאהאי. באים אליו בעיקר בשביל אל השידוכים, שעומד ליד אל העיר עצמו."
+     "t": "Guard drill",
+     "x": "On the hour, on the avenue below the hall. Cancelled in rain."
     },
     {
-     "t": "צפונה בדיהואה",
-     "x": "מסתכלים למעלה על החזיתות ופנימה לעומק החנויות. במספר 207 יש מוזיאון קטן, סגור בשלישי."
-    },
-    {
-     "t": "הרציף",
-     "x": "יוצאים לנהר דרך שער מים 5 ויושבים במתחם המכולות עד שמחשיך."
+     "t": "Freedom exhibition",
+     "x": "The free one on free speech and human rights in Taiwan."
     }
    ],
    "eat": [
     {
-     "he": "אטריות אורז במרק",
-     "local": "米苔目",
-     "x": "永樂米苔目 ברחוב מינלה 111, פתוח מ-7:00. כדאי לבוא לפני 15:00, כי לגבי שעת הסגירה המקורות חלוקים."
+     "name": "Braised pork rice",
+     "local": "滷肉飯",
+     "x": "Jin Feng braised pork rice, by Nanmen Market, a few minutes from the station."
     },
     {
-     "he": "גליל עוף מטוגן",
-     "local": "雞捲",
-     "x": "ב-永樂雞捲大王, עד 13:00 או עד שנגמר. סגור בשני."
-    },
-    {
-     "he": "טופו שקדים חם",
-     "local": "杏仁豆腐",
-     "x": "ב-夏樹甜品, דיהואה 240."
+     "name": "Soup dumplings",
+     "local": "小籠湯包",
+     "x": "Hangzhou Xiaolong Tangbao on Hangzhou Street."
     }
    ],
-   "best": "בבוקר, באמצע השבוע, לאוכל ולחנויות בלי דוחק. אחר הצהריים מאוחר אם באים בעיקר בשביל הנהר.",
-   "skip": "ביקור אחרי ארוחת צהריים כבדה. חצי מהעניין כאן הוא לטעום.",
-   "shot": "החזיתות המעוטרות של דיהואה מהמדרכה שממול, בבוקר. בשקיעה, מהרציף אל הגשר.",
-   "crowd": "תושבים שקונים מצרכים, צעירים מטאיוואן בבתי הקפה ותיירים, בעיקר ליד המקדש. לפני ראש השנה הסיני כולם ביחד."
+   "story": "Chiang Kai-shek lost China's civil war, moved to Taiwan and ruled for decades under martial law. He died in 1975 and the hall opened in 1980. Each staircase has 89 steps, his age. In March 1990 students sat in here demanding free elections.",
+   "best": "Morning or towards 17:00, ideally not at weekends. The hall closes on 28 February in memory of 1947.",
+   "tip": "During the drill, stand at the side of the avenue, not facing the steps, to see the movements up close.",
+   "skip": "Waiting inside by the statue for a changing of the guard, as old guides suggest. It no longer happens there.",
+   "getThere": "MRT red or green line to Chiang Kai-shek Memorial Hall, exit 5.",
+   "hours": "Hall 9:00-18:00, grounds 5:00-24:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free; some temporary exhibitions charge",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "國立中正紀念堂-開放時間",
+     "url": "https://www.cksmh.gov.tw/cp.aspx?n=6026",
+     "lang": "zh"
+    },
+    {
+     "title": "中正紀念堂攻略",
+     "url": "https://mimigo.tw/liberty-square/",
+     "lang": "zh"
+    },
+    {
+     "title": "中正紀念堂 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/中正紀念堂",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://www.cksmh.gov.tw/cp.aspx?n=6026",
+    "title": "國立中正紀念堂-開放時間"
+   }
   },
   {
    "id": "taipei-longshan",
-   "name": {
-    "he": "מקדש לונגשאן ובופיליאו",
-    "local": "艋舺龍山寺・剝皮寮",
-    "en": "Longshan Temple and Bopiliao"
-   },
-   "summary": "המקדש הוותיק של רובע וואנחואה, ולידו רחוב היסטורי משוחזר. שניהם ליד תחנת מטרו אחת.",
-   "body": [
-    "זה המקדש שכל מדריך פותח איתו, והוא עדיין של התושבים: אנשים עוצרים בדרך מהעבודה, מניחים פרחים ופירות ושואלים את האלים שאלות. ==טקס השירה של אחר הצהריים, בערך 15:45-17:00==, שווה תזמון. עומדים בצד ומקשיבים.",
-    "ליד האולמות אנשים מתייעצים בעזרת זוג חצאי ירח מעץ (筊杯): זורקים אותם לרצפה, וצורת הנחיתה היא התשובה. כמה דקות של צפייה, כולל התסכול כשיוצא לא, מלמדות הרבה.",
-    "צמוד למקדש נמצא בופיליאו (剝皮寮), רצועה קצרה של בתים ישנים עם קשתות ולבנים, לחצי שעה. רובע וואנחואה מחוספס יותר ממרכז העיר, ובפארק שממול ישנים אנשים. ביום ובתחילת הערב זה בסדר גמור. שימנדינג נמצאת תחנה אחת משם, אז נוח לצרף אותה לאותו ערב."
-   ],
-   "tip": "בזמן הטקס אל תעמדי מול המתפללים עם מצלמה. מהצד רואים ושומעים מצוין.",
-   "category": "history",
-   "tags": [
-    "מקדש",
-    "בתים היסטוריים",
-    "שוק לילה"
-   ],
-   "coords": [
+   "en": "Longshan Temple and Bopiliao",
+   "local": "艋舺龍山寺・剝皮寮",
+   "he": "מקדש לונגשאן ובופיליאו",
+   "ll": [
     25.03728,
     121.49988
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "台北市萬華區廣州街211號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12,
+    5,
+    9
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 5,
+   "fit": 4,
+   "rank": 2,
+   "short": "Living neighbourhood temple and old brick street",
+   "desc": "Wanhua's old temple still belongs to locals, who stop on the way from work with flowers, fruit and questions for the gods. Next door, Bopiliao is a short restored strip of arcaded brick houses. Both are by one MRT station.",
+   "do": [
+    {
+     "t": "Afternoon chanting",
+     "x": "About 15:45-17:00. Stand to the side and listen."
+    },
+    {
+     "t": "Watch the moon blocks",
+     "x": "People throw two wooden crescents and read their answer from how they land."
+    },
+    {
+     "t": "Rear courtyard",
+     "x": "More gods, including Mazu of sailors, and students before exams at the god of learning."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Braised pork rice",
+     "local": "滷肉飯",
+     "x": "A small, cheap bowl at the stalls and plain restaurants around the temple."
+    }
+   ],
+   "story": "Merchants from three districts of southern China built it between 1738 and 1740, and ran local affairs from here, settling disputes and even raising a fighting force. An American bomb destroyed the main hall in May 1945; today's was restored in the fifties.",
+   "best": "Around the 15:45 ceremony, ideally midweek. Far busier at the start and middle of the lunar month.",
+   "tip": "Do not stand in front of worshippers with a camera. You see and hear well from the side.",
+   "skip": "Bopiliao beyond ten minutes, if you do not care about photos.",
+   "getThere": "MRT blue line to Longshan Temple, exit 1, about 3 minutes on foot. One stop from Ximen.",
+   "hours": "6:00-22:00, last entry 21:45",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": null,
+   "warn": "Wanhua is rougher than the centre and people sleep in the park opposite. It is perfectly fine by day and early evening.",
    "sources": [
     {
      "title": "5 Day Taipei Itinerary",
@@ -280,214 +314,75 @@
      "lang": "zh"
     }
    ],
-   "checked": "2026-12-26",
-   "fit": 4,
-   "fitWhy": "היסטוריה חיה בלי כניסה מסובכת.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12,
-    5,
-    9
-   ],
-   "access": "במטרו בקו הכחול (Bannan) לתחנת Longshan Temple, יציאה 1, כ-3 דקות הליכה. תחנה אחת מ-Ximen.",
-   "hours": "6:00-22:00, כניסה אחרונה 21:45",
-   "fame": 5,
-   "touristy": 3,
-   "story": "המקדש נבנה בין 1738 ל-1740 על ידי סוחרים משלושה מחוזות בדרום סין, ומכאן ניהלו גם את ענייני הרובע: כאן פסקו בסכסוכים ואפילו הקימו כוח לוחם. בסוף מאי 1945 הפצצה אמריקאית הרסה את האולם המרכזי. מה שאת רואה היום שוקם בשנות החמישים, והגג בנוי מאלפי חלקי עץ קטנים שננעלים זה בזה.",
-   "do": [
-    {
-     "t": "נכנסים מצד ימין",
-     "x": "הולכים עם הזרם של המקומיים. בחצר הקדמית מסתכלים על עמודי הדרקון היצוקים בברונזה."
-    },
-    {
-     "t": "האולם המרכזי",
-     "x": "קואן-יין, אלת הרחמים. מרימים את הראש לתקרה המגולפת."
-    },
-    {
-     "t": "החצר האחורית",
-     "x": "כאן יש אלים נוספים, בהם מאזו של יורדי הים ואל הלימודים. רואים סטודנטים לפני בחינות."
-    },
-    {
-     "t": "בופיליאו",
-     "x": "יוצאים והולכים כמה דקות אל רחוב הקשתות."
-    }
-   ],
-   "eat": [
-    {
-     "he": "אורז עם חזיר ברוטב",
-     "local": "滷肉飯",
-     "x": "קערה קטנה וזולה בדוכנים ובמסעדות הפשוטות סביב המקדש."
-    }
-   ],
-   "best": "סביב טקס 15:45, ועדיף באמצע השבוע. בתחילת החודש הסיני ובאמצעו צפוף בהרבה.",
-   "skip": "להצטלם מול המתפללים. ואם אין לך עניין בתמונות, גם את בופיליאו אפשר לקצר לעשר דקות.",
-   "shot": "מהחצר הקדמית אל גג האולם המרכזי, כשנדלקים האורות.",
-   "crowd": "מתפללים מקומיים בכל הגילים וקבוצות תיירים זרות. שניהם מסתדרים זה ליד זה, וזה חלק מהעניין."
-  },
-  {
-   "id": "taipei-ningxia",
-   "name": {
-    "he": "שוק הלילה נינגשיה",
-    "local": "寧夏夜市",
-    "en": "Ningxia Night Market"
-   },
-   "summary": "שוק לילה קומפקטי של אוכל, ליד תחנת מטרו. טוב לארוחת ערב של כמה מנות קטנות.",
-   "body": [
-    "שוק של רחוב אחד, כמעט כולו אוכל, ולכן הוא הבחירה שלי לערב ראשון. נכנסים מצד אחד, אוכלים ויוצאים, ואפשר להשוות תורים לפני שמתחייבים.",
-    "תגיעי סביב 17:30, כשרוב הדוכנים כבר עובדים ועוד נוח לעבור. לתורים המפורסמים מחכים רבע שעה ויותר, אז תבחרי אחד או שניים ואת השאר תאכלי איפה שפנוי.",
-    "ברחובות שסביב השוק נשארו עסקים ותיקים של השכונה, ושווה להם עשר דקות. מדאדאוצ'נג זה סוף טבעי ליום, במרחק הליכה. קחי שטרות קטנים ומגבונים, כי אוכלים בידיים ומקומות הישיבה מעטים. אם את רוצה לשבת, בחרי דוכן עם שולחנות מאחור."
-   ],
-   "tip": "חלק מהדוכנים סגורים ביום שני. אם יש מנה שאת רוצה במיוחד, אל תבני על יום שני.",
-   "category": "food",
-   "tags": [
-    "שוק לילה",
-    "טארו",
-    "צדפות"
-   ],
-   "coords": [
-    25.05619,
-    121.51522
-   ],
-   "address": "台北市大同區寧夏路",
-   "sources": [
-    {
-     "title": "寧夏夜市攻略",
-     "url": "https://travel.yam.com/article/131342",
-     "lang": "zh"
-    },
-    {
-     "title": "寧夏夜市必吃攤位",
-     "url": "https://supertaste.tvbs.com.tw/food/310800",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "אוכל זול ומגוון בשטח קטן.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12,
-    5,
-    9
-   ],
-   "access": "ברגל כ-8 דקות מתחנת Shuanglian, יציאה 1, או כ-10 דקות מתחנת Zhongshan, יציאה 1.",
-   "hours": "רוב הדוכנים מ-17:00 עד מאוחר",
-   "fame": 3,
-   "touristy": 3,
-   "story": "ליד השוק עומדת כיכר צ'יינצ'נג (建成圓環). בתקופה היפנית, ב-1908, היא הייתה גינה עגולה קטנה, ורוכלים התקבצו סביבה עד שנעשתה שוק הלילה החשוב בעיר. במלחמה חפרו בה מאגר מים נגד שריפות. אחר כך באו שריפות אמיתיות, בניין זכוכית שהעירייה בנתה ונכשל, ולבסוף רחבה ירוקה. נינגשיה הוא ההמשך החי של אותה מסורת.",
-   "do": [
-    {
-     "t": "טארו קודם",
-     "x": "אצל 劉芋仔 מ-17:30: עוגת טארו עם חלמון וכדורי טארו, וזה כל התפריט."
-    },
-    {
-     "t": "צדפות",
-     "x": "חביתת צדפות בדוכן 圓環邊."
-    },
-    {
-     "t": "מרק",
-     "x": "למי שאוהבת איברים: מרק כבד חזיר אצל 豬肝榮仔."
-    },
-    {
-     "t": "קינוח",
-     "x": "מול השוק, מוצ'י חם על אש או דוחואה, פודינג סויה רך."
-    }
-   ],
-   "eat": [
-    {
-     "he": "עוגת טארו עם חלמון",
-     "local": "蛋黃芋餅",
-     "x": "ב-劉芋仔. אוכלים חם, ליד הדוכן."
-    },
-    {
-     "he": "חביתת צדפות",
-     "local": "蚵仔煎",
-     "x": "בדוכן 圓環邊, עם עמילן שנותן מרקם דביק."
-    },
-    {
-     "he": "מרק כבד חזיר",
-     "local": "豬肝湯",
-     "x": "ב-豬肝榮仔, סגור בשני."
-    },
-    {
-     "he": "מוצ'י על אש",
-     "local": "燒麻糬",
-     "x": "מתוק וחם, בסוף הסיבוב."
-    }
-   ],
-   "best": "בין 17:30 ל-19:00, לפני שמצטופף.",
-   "skip": "לעמוד בכל תור. שני תורים בערב מספיקים.",
-   "shot": "מקצה הרחוב אל שורת השלטים, ממש אחרי שמחשיך.",
-   "crowd": "תושבים, משפחות מטאיוואן והרבה תיירים מיפן ומקוריאה. בסופי שבוע המעבר צר."
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://www.travel.taipei/en/attraction/details/487",
+    "title": "Lungshan Temple, Taipei Travel"
+   }
   },
   {
    "id": "taipei-101",
-   "name": {
-    "he": "טאיפיי 101 והנוף מהר הפיל",
-    "local": "臺北101・象山",
-    "en": "Taipei 101 and Elephant Mountain"
-   },
-   "summary": "המגדל שמסמן את העיר, עם תצפית בקומה 89, ומולו הר קטן שממנו מצלמים אותו. מספיק אחד מהשניים.",
-   "body": [
-    "מבפנים: מעלית מהירה לתצפית ומבט על משקולת הפלדה הענקית שמייצבת את הבניין. **עד 17 בינואר 2027 כרטיס מלא עולה NT$600, ומ-18 בינואר NT$800**. באותו יום נפתחת גם מרפסת פתוחה חדשה בקומה 91.",
-    "מבחוץ: הר הפיל (象山) נותן את הנוף של הגלויות, בחינם, אבל זה טיפוס במדרגות צרות ותלולות. בנוסף, **חלק מהשביל סגור בגלל עבודות עד 13 באפריל 2027**, ולפי הודעת העירייה, מ-25 בדצמבר 2026 פתוחה בהר מרפסת צלמים חדשה. סביב שש האבנים הגדולות (六巨石) עדיין עובדים, אז תלכי לפי שלטי העקיפה.",
-    "ואם לא בא לך לשלם או לטפס, תסתובבי ברחובות ובגשרים להולכי רגל של רובע שיניי ותתפסי את המגדל מלמטה. בערב הוא מואר בצבע אחר בכל יום בשבוע, לפי צבעי הקשת. בליל השנה החדשה יורים ממנו זיקוקים והאזור נסתם, אז תבחרי נקודה רחוקה."
+   "en": "Taipei 101 and Elephant Mountain",
+   "local": "臺北101・象山",
+   "he": "טאיפיי 101 והנוף מהר הפיל",
+   "ll": [
+    25.03384,
+    121.5645
    ],
-   "story": "המגדל נבנה בין 1998 ל-2004 בקונסורציום פרטי על קרקע של העירייה, ובמשך חמש שנים היה הבניין הגבוה בעולם, 508 מטרים. האדריכל לי דזו-יואן תכנן אותו בהשראת צורות מסורתיות, באי שסובל גם מרעידות אדמה וגם מטייפונים. לכן תלויה בתוכו משקולת של מאות טונות שזזה נגד התנודות, ובניגוד לרוב הבניינים, כאן נותנים לקהל לראות אותה.",
+   "cat": "photo",
+   "art": "city",
+   "address": "台北市信義區信義路五段7號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 800,
+   "fame": 5,
+   "fit": 3,
+   "rank": 3,
+   "short": "City tower and the hill facing it",
+   "desc": "Either ride the fast lift to the observatory and see the giant steel damper, or climb Elephant Mountain for the postcard view, free but up narrow, steep stairs. One of the two is enough. You can also just admire the tower from Xinyi's streets.",
    "do": [
     {
-     "t": "כרטיסים בקומה 5",
-     "x": "מגיעים מיציאה 4 של המטרו ישר לקניון ועולים לדלפק."
+     "t": "Floor 89",
+     "x": "The indoor observatory. Walk all four sides: eastern mountains and western city look very different."
     },
     {
-     "t": "קומה 89",
-     "x": "התצפית המקורה. מקיפים את כל ארבעת הצדדים, ההרים במזרח שונים לגמרי מהעיר במערב."
+     "t": "The damper",
+     "x": "See it on floor 88 on your way out."
     },
     {
-     "t": "המשקולת",
-     "x": "בדרך החוצה, בקומה 88."
-    },
-    {
-     "t": "ההר",
-     "x": "למי שבוחרת בהר: מתחנת Xiangshan, יציאה 2, 10 עד 15 דקות לפתח השביל ליד מקדש 靈雲宮."
+     "t": "Elephant Mountain",
+     "x": "From Xiangshan station, exit 2, 10-15 minutes to the trailhead by Lingyun Temple."
     }
    ],
    "eat": [
     {
-     "he": "קומת האוכל של 101",
+     "name": "101 food court",
      "local": "美食街",
-     "x": "בקומה B1, מגוון מנות אסייתיות. נוח ביום גשום."
+     "x": "Floor B1, a range of Asian dishes. Handy on a rainy day."
     }
    ],
-   "best": "ביום בהיר, בסביבות 17:00, כדי לראות אור יום, שקיעה ואורות. בענן נמוך לא רואים כלום.",
-   "skip": "לעמוד בתור לתצפית בשקיעה של סוף שבוע, אם מה שאת רוצה הוא תמונה של המגדל. אותה תמונה לא אפשרית מתוכו.",
-   "shot": "מהר הפיל בין ערביים. מלמטה, מהרחובות של רובע שיניי, כשהמגדל כולו בפריים.",
-   "fame": 5,
-   "touristy": 5,
-   "crowd": "תיירים זרים בתצפית. בהר הפיל גם תושבים בכושר וצלמים עם חצובות, ובשקיעה יש דוחק על האבנים.",
-   "category": "photo",
-   "tags": [
-    "תצפית",
-    "נוף",
-    "אייקון"
-   ],
-   "coords": [
-    25.03384,
-    121.5645
-   ],
-   "address": "台北市信義區信義路五段7號",
+   "story": "A private consortium built it on city land between 1998 and 2004, and for five years it was the world's tallest building at 508 metres. Architect C.Y. Lee drew on traditional forms. A damper weighing hundreds of tonnes counters typhoons and earthquakes.",
+   "best": "A clear day around 17:00 for daylight, sunset and lights. Low cloud means you see nothing.",
+   "tip": "Look up before buying: if the top is hidden from the street, you will see nothing. Part of the trail is shut until 13 April 2027.",
+   "skip": "A weekend sunset queue if you want a photo of the tower. You cannot get that from inside it.",
+   "getThere": "MRT red line to Taipei 101/World Trade Center, exit 4. Elephant Mountain is one stop further, at Xiangshan.",
+   "hours": "Observatory 10:00-21:00, last entry 20:15; hill trail always open except the works section",
+   "closed": null,
+   "closedDays": [],
+   "price": "NT$600, from 18 January 2027 NT$800. Elephant Mountain free",
+   "time": "1.5 to 2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "TAIPEI 101 Observatory",
@@ -520,9 +415,25 @@
      "lang": "zh"
     }
    ],
-   "fit": 3,
-   "fitWhy": "נוף גדול, אבל או יקר או מלא מדרגות.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://www.taipei-101.com.tw/en/observatory",
+    "title": "TAIPEI 101 Observatory"
+   }
+  },
+  {
+   "id": "taipei-zoo",
+   "en": "Taipei Zoo",
+   "local": "臺北市立動物園",
+   "he": "גן החיות של טאיפיי",
+   "ll": [
+    24.9986,
+    121.58
+   ],
+   "cat": "animals",
+   "art": "garden",
+   "address": "台北市文山區新光路二段30號",
    "months": [
     1,
     2,
@@ -532,395 +443,293 @@
     11,
     12
    ],
-   "access": "מטרו בקו האדום לתחנת Taipei 101/World Trade Center, יציאה 4. להר הפיל ממשיכים תחנה אחת ל-Xiangshan.",
-   "price": "תצפית NT$600, ומ-18.1.2027 NT$800. הר הפיל בחינם",
-   "priceAmount": 800,
-   "hours": "התצפית 10:00-21:00, כניסה אחרונה 20:15. שביל ההר פתוח תמיד, מלבד הקטע שבעבודות",
-   "duration": "שעה וחצי עד שעתיים",
-   "rain": true,
-   "checked": "2026-12-26",
-   "tip": "אם קצה המגדל לא נראה מהרחוב, גם מלמעלה לא תראי כלום. מסתכלים למעלה לפני שקונים."
-  },
-  {
-   "id": "taipei-cks",
-   "name": {
-    "he": "היכל הזיכרון לצ'יאנג קאי-שק",
-    "local": "中正紀念堂",
-    "en": "Chiang Kai-shek Memorial Hall"
-   },
-   "summary": "רחבה עצומה, היכל לבן עם גג כחול ותרגיל משמר כבוד בכל שעה עגולה. כאן נפגשות ההיסטוריה והפוליטיקה של טאיוואן.",
-   "body": [
-    "ההיכל נבנה להנציח שליט, והרחבה שלפניו נקראת היום כיכר החירות. שני הדברים עומדים זה מול זה, והמדינה עדיין מתווכחת מה לעשות עם המקום. הכניסה לגן, להיכל ולתערוכה הקבועה חופשית.",
-    "**משמר הכבוד כבר לא מתחלף בפנים, ליד הפסל.** התרגיל מתקיים בחוץ, בשדרה שמתחת למדרגות הראשיות, בכל שעה עגולה, 9:00-17:00, ובגשם הוא מבוטל. הייתי רואה אותו ואז עולה להיכל, ואחר הצהריים נשארת עד הורדת הדגל.",
-    "ממשלות שונות שינו את שם ההיכל, החזירו אותו, והעבירו את המשמר מהפסל החוצה. אם יש לך חברה מטאיוואן מחילופי שפות, תשאלי אותה מה דעתה, כי התשובות משתנות מאוד בין דורות ומשפחות. בצדי הרחבה עומדים התיאטרון ואולם הקונצרטים בסגנון ארמון."
-   ],
-   "story": "צ'יאנג קאי-שק הפסיד במלחמת האזרחים בסין, עבר לטאיוואן ושלט בה עשרות שנים תחת משטר צבאי. הוא מת ב-1975, וההיכל נפתח ב-1980. בכל אחד משני גרמי המדרגות יש 89 מדרגות, כמניין שנותיו. עשר שנים אחר כך, במרץ 1990, התיישבו כאן סטודנטים ודרשו בחירות חופשיות. המחאה שלהם היא אחת הסיבות לשם החדש של הכיכר.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 4,
+   "short": "Big hillside zoo beside the gondola",
+   "desc": "The zoo is large and arranged by world regions on wooded slopes, so pick two or three zones. Taiwan's own animals, such as the black bear and pangolin, are the best choice. If you came for food and temples, skip it happily.",
    "do": [
     {
-     "t": "שער החירות",
-     "x": "נכנסים דרך השער הלבן הגדול ממערב. משם רואים את כל הציר."
+     "t": "Taiwan zone",
+     "x": "Local animals, near the entrance."
     },
     {
-     "t": "תרגיל המשמר",
-     "x": "בשדרה שלמרגלות ההיכל, בשעה העגולה."
+     "t": "Panda house",
+     "x": "Indoors and handy in drizzle."
     },
     {
-     "t": "המדרגות והפסל",
-     "x": "עולים לאולם העליון, שפתוח 9:00-18:00."
-    },
-    {
-     "t": "התערוכה",
-     "x": "'自由花蕊', על חופש הביטוי וזכויות האדם בטאיוואן. חינם, ומשלימה את מה שראית למעלה."
+     "t": "Pangolin dome",
+     "x": "Shaped after the pangolin, showing rainforest."
     }
    ],
-   "eat": [
-    {
-     "he": "אורז עם חזיר ברוטב",
-     "local": "滷肉飯",
-     "x": "ב-金峰魯肉飯, ליד שוק נאנמן, כמה דקות מהתחנה."
-    },
-    {
-     "he": "כיסוני מרק",
-     "local": "小籠湯包",
-     "x": "ב-杭州小籠湯包 ברחוב האנגג'ואו."
-    }
-   ],
-   "best": "בבוקר או לקראת 17:00, רצוי לא בסוף שבוע. ב-28 בפברואר ההיכל סגור לזכר אירועי 1947.",
-   "skip": "לחכות לחילופי משמר בתוך האולם לפי מדריך ישן. זה כבר לא קורה.",
-   "shot": "מתחת לקשת המרכזית של שער החירות, כשההיכל ממוסגר בתוכה.",
-   "fame": 5,
-   "touristy": 4,
-   "crowd": "קבוצות תיירים סביב המשמר, ותושבים שרוקדים ומתאמנים בצללים של התיאטרון ואולם הקונצרטים.",
-   "category": "history",
-   "tags": [
-    "היסטוריה",
-    "חינם",
-    "משמר כבוד",
-    "אדריכלות"
-   ],
-   "coords": [
-    25.03457,
-    121.52178
-   ],
-   "address": "台北市中正區中山南路21號",
+   "eat": [],
+   "story": "It began in 1914 as a small private Japanese business at Yuanshan, bought by the authorities a year later. With no room to grow, it moved to the Muzha hills in 1986. Pandas from China, shown from 2009, drew real queues. Over 300 species live here.",
+   "best": "A cool weekday morning, when animals are awake.",
+   "tip": "Take the internal train up first and walk down. Carry water, even in winter.",
+   "skip": "The whole zoo, if you came to Taiwan mainly for food and temples.",
+   "getThere": "MRT brown line to the last stop, Taipei Zoo.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "3 hours",
+   "warn": "Part of the rainforest area has been closed for renovation since December 2026, so you may not see the Malayan tiger or tapir.",
    "sources": [
     {
-     "title": "國立中正紀念堂-開放時間",
-     "url": "https://www.cksmh.gov.tw/cp.aspx?n=6026",
+     "title": "臺北市立動物園 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%8B%95%E7%89%A9%E5%9C%92",
      "lang": "zh"
     },
     {
-     "title": "中正紀念堂攻略",
-     "url": "https://mimigo.tw/liberty-square/",
-     "lang": "zh"
-    },
-    {
-     "title": "中正紀念堂 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/中正紀念堂",
+     "title": "貓空纜車票種介紹",
+     "url": "https://www.gondola.taipei/cp.aspx?n=9D2297A39C28B002",
      "lang": "zh"
     }
    ],
-   "fit": 5,
-   "fitWhy": "היסטוריה מרתקת, חינם ובלי מאמץ.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-presidential",
+   "en": "Presidential Office Building tour",
+   "local": "總統府",
+   "he": "ביקור בבניין הנשיאות",
+   "ll": [
+    25.04,
+    121.512
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "臺北市中正區重慶南路一段122號",
    "months": [
     1,
     2,
     3,
     4,
+    5,
+    6,
+    7,
+    8,
+    9,
     10,
     11,
-    12,
-    5,
-    9
+    12
    ],
-   "access": "מטרו בקו האדום או הירוק לתחנת Chiang Kai-shek Memorial Hall, יציאה 5.",
-   "price": "חינם, חלק מהתערוכות המתחלפות בתשלום",
-   "priceAmount": 0,
-   "hours": "ההיכל 9:00-18:00, הגן 5:00-24:00",
-   "duration": "שעה וחצי",
    "rain": true,
-   "checked": "2026-12-26",
-   "tip": "בזמן התרגיל תעמדי בצד השדרה ולא מול המדרגות, ותראי את התנועות מקרוב."
-  },
-  {
-   "id": "taipei-ximending",
-   "name": {
-    "he": "שימנדינג והבית האדום",
-    "local": "西門町・西門紅樓",
-    "en": "Ximending and the Red House"
-   },
-   "summary": "מדרחוב הנוער של טאיפיי: קולנוע, אופנה, אמני רחוב ובניין לבנים בן יותר ממאה שנה. ערב קל של שיטוט.",
-   "body": [
-    "מדרחוב, שלטים, הופעות רחוב, קוסמטיקה, חנויות אספנות וסמטה של מקעקעים. מי שמכירה את הונגדה תרגיש בבית. את טאיוואן הישנה לא תמצאי כאן, אבל זה נוח לקניות, לקולנוע ולערב בלי תוכנית.",
-    "העוגן הוא הבית האדום (西門紅樓), מבנה מתומן עם חנויות קטנות של מעצבים מקומיים שמתחלפות כל כמה חודשים. ברחבה שמאחוריו נפתחים בערב ברים, מוקד מוכר של הקהילה הגאה, וישיבה בחוץ שם נוחה לשיחה. אוהבות בובות ודמויות אנימה ימצאו אותן בבניין Wannian (萬年), ובמרתף שלו אוכלים בזול.",
-    "סמטה אחת פנימה מהציר הראשי יש פחות רעש ובתי קפה עם מקום לשבת. בבתי הקולנוע כאן יש הקרנות בשפת המקור עם כתוביות בסינית."
-   ],
-   "story": "האזור היה בית קברות ושדות בטטה מחוץ לשער המערבי של העיר. היפנים רצו מקום בילוי בסגנון אסאקוסה שבטוקיו, ולפני שבנו את השוק פינו כאן אלפי קברים. האדריכל קונדו ג'ורו תכנן את המתומן, שנפתח ב-1908. אחרי המלחמה הוא היה בית תה ותיאטרון, ונשים צעירות שרו בו אופרה לפי הזמנה של צופים עשירים, שהתחרו זה בזה.",
+   "quiet": true,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 5,
+   "short": "Free weekday tour of the presidential seat",
+   "desc": "The red and white Japanese-era tower can be entered. On weekdays it is free, 9:00-12:00, no booking for individuals; arrive before 11:30 with photo ID. It is a working office with security, and history lovers get more than palace seekers.",
    "do": [
     {
-     "t": "הבית האדום",
-     "x": "ממש ליד תחנת Ximen. נכנסים למתומן ומסתכלים למעלה על שלד הפלדה שפרוש כמו מטרייה."
+     "t": "Queue at Gate 3",
+     "x": "On Baoqing Road: show your passport, pass security and leave large bags."
     },
     {
-     "t": "המדרחוב",
-     "x": "נכנסים פנימה והולכים בלי מסלול. בערב ובסופי שבוע יש אמני רחוב."
+     "t": "Exhibits",
+     "x": "Ground floor: the building, the presidents and the road to democracy."
     },
     {
-     "t": "Wannian",
-     "x": "קומות של חנויות אספנים, ואוכל במרתף."
-    },
-    {
-     "t": "רחוב הקולנוע",
-     "x": "ב-武昌街 נשארו כמה מבתי הקולנוע של פעם."
+     "t": "Audio guide",
+     "x": "Ask at the desk; free against ID."
     }
    ],
-   "eat": [
+   "eat": [],
+   "story": "The Japanese built it for Taiwan's governor-general, finishing in 1919. The 60-metre tower was then the island's tallest, raised so people would see who ruled. American bombs hit it in 1945. Restored, it has housed the president since 1949.",
+   "best": "At 9:00 sharp, before groups. Open Saturdays are far busier but show much more.",
+   "tip": "2027 open days: 27 February, 13 March, 10 April, 8 May, 5 June, 9:00-16:00. No food; typhoons cancel visits.",
+   "skip": "Arriving after 11:30. You will not get in, and there is no afternoon entry.",
+   "getThere": "MRT to Ximen, exit 3, or NTU Hospital, exit 1. Enter at Gate 3, Baoqing and Boai roads.",
+   "hours": "Weekdays 9:00-12:00",
+   "closed": "Weekends, except announced open days",
+   "closedDays": [
     {
-     "he": "אטריות דקות במרק סמיך",
-     "local": "麵線",
-     "x": "阿宗麵線 ברחוב אמיי, קערה שאוכלים בעמידה."
+     "d": 6
     },
     {
-     "he": "מיץ קרמבולה",
-     "local": "楊桃冰",
-     "x": "דוכן ותיק ברחוב צ'נגדו."
+     "d": 0
     }
    ],
-   "best": "אחר הצהריים המאוחר ובערב. בסופי שבוע יש הכי הרבה הופעות והכי הרבה אנשים.",
-   "skip": "ביקור בבוקר. רוב מה שבאים בשבילו עוד סגור.",
-   "shot": "הבית האדום מהרחבה שמולו, כשהוא מואר.",
-   "fame": 4,
-   "touristy": 4,
-   "crowd": "צעירים מקומיים והמון תיירים מהאזור. אין כאן שקט בשום שעה של הערב.",
-   "category": "shop",
-   "tags": [
-    "קניות",
-    "ערב",
-    "קולנוע",
-    "אופנה"
-   ],
-   "coords": [
-    25.04214,
-    121.50628
-   ],
-   "address": "台北市萬華區成都路10號",
+   "price": "Free",
+   "time": "1 hour",
+   "warn": null,
    "sources": [
     {
-     "title": "5 Day Taipei Itinerary",
-     "url": "https://taiwanderers.com/5-day-taipei-itinerary/",
+     "title": "參觀時間 - 中華民國總統府",
+     "url": "https://www.president.gov.tw/Page/124",
+     "lang": "zh"
+    },
+    {
+     "title": "Open house schedule - Office of the President",
+     "url": "https://english.president.gov.tw/Page/124",
      "lang": "en"
     },
     {
-     "title": "西門紅樓 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/西門紅樓",
-     "lang": "zh"
-    },
-    {
-     "title": "西門町 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/西門町",
+     "title": "總統府 (臺灣) - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/總統府_(臺灣)",
      "lang": "zh"
     }
    ],
-   "fit": 3,
-   "fitWhy": "קניות וערב, פחות אופי מקומי.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12,
-    5,
-    9
-   ],
-   "access": "מטרו לתחנת Ximen, בקו הכחול או הירוק. תחנה אחת מלונגשאן.",
-   "duration": "שעתיים שלוש",
-   "checked": "2026-12-25",
-   "tip": "ביציאה מהמטרו קל להתבלבל בין הצדדים. קודם מוצאים את הבית האדום, וממנו המדרחוב נמצא מעבר לכביש."
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "taipei-raohe",
-   "name": {
-    "he": "שוק ראוחה ומקדש מאזו",
-    "local": "饒河街夜市・松山慈祐宮",
-    "en": "Raohe Night Market and Ciyou Temple"
-   },
-   "summary": "רחוב אחד ארוך של אוכל שמתחיל ליד מקדש מפואר, דקה מהמטרו. שוק הלילה שהייתי בוחרת מבין הגדולים.",
-   "body": [
-    "רחוב ישר אחד עם דוכנים באמצע ובצדדים. אי אפשר ללכת לאיבוד, ולכן נוח כאן לבד. בכניסה עומד מקדש של מאזו, אלת הים, גבוה וצבעוני, ומולו התור לעוגיות הפלפל.",
-    "התור זז, כי אופים בתנורי חרס בלי הפסקה. ==עוגיית פלפל חמה== היא המנה הראשונה, ונוגסים בזהירות כי הנוזל שבפנים רותח. אחר כך הולכים עד הקצה וחוזרים. אם נשאר כוח, כארבע דקות משם יש גשר קשת צבעוני מעל נהר קילונג, מואר בלילה.",
-    "בניגוד לשילין אין כאן סמטאות צדדיות להתבלבל בהן, ובשעה וחצי רואים הכול. מתאים לערב אחרי יום עמוס. תביאי מזומן. יושבים בעיקר בתוך הדוכנים הוותיקים, ומי שיושבת מזמינה. מה שקנית בעמידה אוכלים בצד, לא באמצע הזרם."
+   "id": "taipei-huashan",
+   "en": "Huashan 1914 Creative Park",
+   "local": "華山1914文化創意產業園區",
+   "he": "פארק היצירה חואה-שאן 1914",
+   "ll": [
+    25.0446,
+    121.5292
    ],
-   "story": "ב-1753 בא לכאן נזיר נודד, לין שואוי, ובחר מקום למקדש בין ההרים לנהר. מאחוריו היה נמל נהרי, וסבלים חיכו בפתח המקדש לסירות שהעמיסו סחורה מקילונג. כשהנהר נסתם בסחף והרכבת תפסה את מקומו, הרחוב דעך. ב-1987 הכריזו עליו שוק לילה תיירותי, כדי להחזיר לתושבים פרנסה.",
-   "do": [
-    {
-     "t": "המקדש",
-     "x": "לפני האוכל, עוברים באולמות. האולם האחורי מתנשא לשש קומות, וכדאי להרים את הראש."
-    },
-    {
-     "t": "עוגיית פלפל",
-     "x": "福州世祖胡椒餅, בתוך הרחוב מול מספר 249."
-    },
-    {
-     "t": "עד הקצה",
-     "x": "הולכים בצד אחד וחוזרים בשני, וקונים רק בדרך חזרה."
-    },
-    {
-     "t": "הגשר",
-     "x": "彩虹橋 על גדת הנהר, מואר בצבעים אחרי שמחשיך."
-    }
-   ],
-   "eat": [
-    {
-     "he": "עוגיית פלפל",
-     "local": "胡椒餅",
-     "x": "בצק אפוי בתנור חרס עם בשר ובצל ירוק. 15:30-23:00."
-    },
-    {
-     "he": "צלעות במרק צמחים",
-     "local": "藥燉排骨",
-     "x": "陳董, מספר 160, מ-16:30. חם ומתאים לערב קריר."
-    },
-    {
-     "he": "אטריות עם צדפות",
-     "local": "蚵仔麵線",
-     "x": "東發號, מספר 143, ליד המקדש."
-    },
-    {
-     "he": "פודינג סויה",
-     "local": "豆花",
-     "x": "甘泉豆花, מספר 204, סגור בחמישי."
-    }
-   ],
-   "best": "מ-17:00 ביום חול. בסופי שבוע הטור צפוף וזזים בקצב של הקהל.",
-   "skip": "לקנות בטור הראשון לפני שראית מה יש בהמשך, חוץ מעוגיית הפלפל.",
-   "shot": "שער השוק וגג המקדש יחד, בין ערביים.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "תושבי הסביבה אחרי העבודה ותיירים, בערך חצי חצי. ליד הדוכנים עם התורים יש יותר זרים.",
-   "category": "food",
-   "tags": [
-    "שוק לילה",
-    "מקדש",
-    "אוכל"
-   ],
-   "coords": [
-    25.05068,
-    121.57598
-   ],
-   "address": "台北市松山區饒河街",
-   "sources": [
-    {
-     "title": "饒河夜市攻略",
-     "url": "https://tw.trip.com/blog/raohe-night-market/",
-     "lang": "zh"
-    },
-    {
-     "title": "饒河街觀光夜市 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/饒河街觀光夜市",
-     "lang": "zh"
-    },
-    {
-     "title": "松山慈祐宮 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/松山慈祐宮",
-     "lang": "zh"
-    }
-   ],
-   "fit": 5,
-   "fitWhy": "אוכל ומקדש במקום אחד, קל מאוד להגעה.",
-   "effort": "easy",
+   "cat": "art",
+   "art": "garden",
+   "address": "台北市中正區八德路一段1號",
    "months": [
     1,
     2,
     3,
     4,
+    5,
+    6,
+    7,
+    8,
+    9,
     10,
     11,
-    12,
-    5,
-    9
+    12
    ],
-   "access": "מטרו בקו הירוק לתחנה האחרונה Songshan, יציאה 5, ואת בפתח.",
-   "hours": "בערך מ-17:00 עד חצות",
-   "duration": "שעה וחצי",
-   "checked": "2026-12-25",
-   "tip": "תעמדי בתור של עוגיות הפלפל מיד כשאת מגיעה. אם הוא ארוך מאוד, תחזרי אליו בסוף דרך המקדש."
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 6,
+   "short": "Brick liquor factory turned arts park",
+   "desc": "It looks like a factory because it was one, with chimneys, brick and walls that shed their plaster long ago. Just walk in and wander; paid exhibitions are extra. There are small shops, food and changing shows, and it is a good rain shelter over coffee.",
+   "do": [
+    {
+     "t": "Front plaza",
+     "x": "Start facing the junction, usually with stalls or an installation."
+    },
+    {
+     "t": "Brick warehouses",
+     "x": "Walk between them and try every open door."
+    },
+    {
+     "t": "Small shops",
+     "x": "Xiaoshiguang for books and Xiaoqi for Japanese kitchenware."
+    }
+   ],
+   "eat": [],
+   "story": "A Japanese drinks company opened here in 1914, later run as a government monopoly making rice alcohol and fruit wines. Production left in 1987. In 1997 a theatre group staged a show without permission, its director was arrested, and the uproar helped make it an arts site.",
+   "best": "A weekday afternoon, even a grey one, when it is half empty. Weekends feel like a fair.",
+   "tip": "Check the park's website before paying for a show. Some exhibitions are free.",
+   "skip": null,
+   "getThere": "MRT to Zhongxiao Xinsheng, exit 1, 3-5 minutes; or Shandao Temple, exit 6, 5-10 minutes.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "華山1914文化創意產業園區 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E8%8F%AF%E5%B1%B11914%E6%96%87%E5%8C%96%E5%89%B5%E6%84%8F%E7%94%A2%E6%A5%AD%E5%9C%92%E5%8D%80",
+     "lang": "zh"
+    },
+    {
+     "title": "松菸、華山文創園區攻略 - 微笑台灣",
+     "url": "https://smiletaiwan.cw.com.tw/article/8986",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "taipei-yongkang",
-   "name": {
-    "he": "רחוב יונגקאנג",
-    "local": "永康街",
-    "en": "Yongkang Street"
-   },
-   "summary": "כמה רחובות ירוקים סביב גינה קטנה, עם כיסונים, קרח, תה ובתי קפה. צהריים ארוכים של אכילה.",
-   "body": [
-    "כאן אוכלים בישיבה: גינת יונגקאנג במרכז, וסביבה רחובות צרים עם מסעדות קטנות, מאפים, קרח וחנויות כלים ותה. מכאן יצא דין טאי פונג (鼎泰豐), שהיום יש לו סניפים בכל העולם.",
-    "המחירים גבוהים יותר מבשוק, אז הייתי בוחרת מנה אחת בישיבה ואת השאר ביד. בצהריים ובסופי שבוע התורים ארוכים. אפשר לקחת אוכל, לשבת בגינה, ואחר כך ללכת כשבע דקות לספסל בפארק דאאן (大安森林公園).",
-    "זה מקום טוב למתנות שאינן מגנט: עלי תה, קערות קטנות, מקלות אכילה. בבתי התה תשאלי מה מחיר הטעימה לפני שמתחילים למזוג. חלק מהמקומות הטובים מסתתרים בסמטאות, ולכל אחד יום מנוחה משלו."
+   "en": "Yongkang Street",
+   "local": "永康街",
+   "he": "רחוב יונגקאנג",
+   "ll": [
+    25.03161,
+    121.5298
    ],
-   "story": "דין טאי פונג התחיל ב-1958 כחנות לשמן בישול. הבעלים, יאנג בינג-יי, הגיע מסין כפליט ועבד כשליח בחנות שמן שפשטה רגל. כשחנויות התחילו למכור שמן מוכן בבקבוקים, העסק שלו דעך, וב-1972 השכיר חצי מהחנות לטבח שהכין כיסוני מרק. הכיסונים ניצחו את השמן. את הקפלים המפורסמים, שמונה עשר בכל כיסון, קבע אחר כך בנו.",
+   "cat": "food",
+   "art": "food",
+   "address": "台北市大安區永康街",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12,
+    5,
+    9
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 7,
+   "short": "Green lanes for dumplings, ice and tea",
+   "desc": "Here you eat sitting down: a small park with narrow streets of restaurants, pastries, ice, tea and homeware around it. Din Tai Fung started here. Prices are higher than at markets, and lunch and weekend queues are long.",
    "do": [
     {
-     "t": "מתחנת Dongmen",
-     "x": "יוצאים ביציאה 5 ונכנסים לרחוב."
+     "t": "Dumplings",
+     "x": "Jin Ji Yuan at 28-1, or the Din Tai Fung at 277 Xinyi Road."
     },
     {
-     "t": "כיסונים",
-     "x": "ב-好公道金雞園 (永康街 28-1) או בסניף דין טאי פונג ברחוב שיניי 277."
+     "t": "Park bench",
+     "x": "Eat a scallion pancake or shaved ice, or stroll seven minutes to Daan Forest Park."
     },
     {
-     "t": "הגינה",
-     "x": "אוכלים פנקייק בצל או קרח על ספסל."
-    },
-    {
-     "t": "סמטאות",
-     "x": "נכנסים ל-麗水街 ול-金華街 לחנויות תה וכלי קרמיקה."
+     "t": "Side lanes",
+     "x": "Lishui and Jinhua streets for tea and ceramics. Ask tasting prices first."
     }
    ],
    "eat": [
     {
-     "he": "כיסוני מרק",
+     "name": "Soup dumplings",
      "local": "小籠包",
-     "x": "好公道金雞園, 9:00-14:00 ו-17:00-20:30, סגור ברביעי."
+     "x": "Jin Ji Yuan, 9:00-14:00 and 17:00-20:30, closed Wednesdays."
     },
     {
-     "he": "פנקייק בצל ירוק",
+     "name": "Scallion pancake",
      "local": "蔥抓餅",
-     "x": "מהדוכנים ברחוב. אוכלים ביד."
+     "x": "From the street stalls, eaten in hand."
     },
     {
-     "he": "מרק אטריות בקר",
+     "name": "Beef noodle soup",
      "local": "牛肉麵",
-     "x": "ב-永康牛肉麵, שם ותיק באזור."
-    },
-    {
-     "he": "גלידה",
-     "local": "義式冰淇淋",
-     "x": "8%ice, סמטה 23 מספר 6. טעמי את השומשום השחור."
+     "x": "Yong Kang Beef Noodle, a long-standing name here."
     }
    ],
-   "best": "בסביבות 11:00, לפני תורי הצהריים, או אחר הצהריים המאוחר.",
-   "skip": "תור של שעה לכיסונים. יש טובים גם בלי השם.",
-   "shot": "הסמטאות עם העצים והשלטים הקטנים, באור רך של אחר הצהריים.",
-   "fame": 4,
-   "touristy": 4,
-   "crowd": "הרבה תיירים מיפן ומקוריאה, ולצדם תושבי השכונה בבתי הקפה.",
-   "category": "food",
-   "tags": [
-    "כיסונים",
-    "קינוחים",
-    "תה",
-    "בתי קפה"
-   ],
-   "coords": [
-    25.03161,
-    121.5298
-   ],
-   "address": "台北市大安區永康街",
+   "story": "Din Tai Fung began in 1958 as a cooking oil shop run by Yang Bing-yi, a refugee from China. When bottled oil hurt business, he let half the shop to a dumpling cook in 1972. The dumplings won. His son later fixed the eighteen folds.",
+   "best": "Around 11:00, before lunch queues, or late afternoon.",
+   "tip": "Din Tai Fung gives queue numbers. Take one, wander the lanes and come back.",
+   "skip": "An hour's queue for dumplings. There are good ones without the name.",
+   "getThere": "MRT red or orange line to Dongmen, exit 5.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "永康街美食推薦",
@@ -938,9 +747,112 @@
      "lang": "en"
     }
    ],
-   "fit": 4,
-   "fitWhy": "אוכל טוב בקצב נינוח, קצת יקר.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-dadaocheng",
+   "en": "Dadaocheng and Dihua Street",
+   "local": "大稻埕・迪化街",
+   "he": "דאדאוצ'נג ורחוב דיהואה",
+   "ll": [
+    25.05454,
+    121.51052
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "台北市大同區迪化街一段",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 5,
+   "rank": 8,
+   "short": "Old merchant street of food and dry goods",
+   "desc": "Dihua Street still works as a traders' street: sacks of dried mushrooms and fruit, Chinese medicine shops, teahouses and design stores in long, narrow buildings, all on one flat line. You get food, history and shopping in a single walk.",
+   "do": [
+    {
+     "t": "City God Temple",
+     "x": "Xiahai temple at 61 Dihua Street, visited mainly for the matchmaking god beside the City God."
+    },
+    {
+     "t": "Walk north",
+     "x": "Look up at the facades and deep into shops. A small museum at number 207 closes Tuesdays."
+    },
+    {
+     "t": "The riverside wharf",
+     "x": "Exit through Water Gate 5 around sunset for food and beer among containers."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Rice noodle soup",
+     "local": "米苔目",
+     "x": "Yongle Mi Tai Mu, 111 Minle Street, from 7:00. Come before 15:00; closing time is disputed."
+    },
+    {
+     "name": "Fried chicken roll",
+     "local": "雞捲",
+     "x": "Yongle Chicken Roll King, until 13:00 or sold out. Closed Mondays."
+    },
+    {
+     "name": "Warm almond tofu",
+     "local": "杏仁豆腐",
+     "x": "Xiashu desserts, 240 Dihua Street."
+    }
+   ],
+   "story": "Rice was once dried here, hence the name. In 1851 a merchant, Lin Lan-tien, opened the street's first three shops. Migrants who lost a feud in the neighbouring district fled here with their City God statue. After the port opened in 1860, tea and cloth made it rich.",
+   "best": "A weekday morning for food and shops without crowds. Late afternoon if you mainly want the river.",
+   "tip": "Start with food, as old stalls close early. When buying by weight, ask for a little and see the total before it is packed.",
+   "skip": "Coming after a big lunch. Half the point here is tasting.",
+   "getThere": "MRT to Beimen (green line, exit 3) or Daqiaotou (orange line, exit 1), then walk.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "half a day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "5 Day Taipei Itinerary",
+     "url": "https://taiwanderers.com/5-day-taipei-itinerary/",
+     "lang": "en"
+    },
+    {
+     "title": "大稻埕一日遊",
+     "url": "https://www.funtime.com.tw/blog/funtime/one-day-tour-in-dadaocheng",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://supertaste.tvbs.com.tw/infocard/4628",
+    "title": "永樂米苔目｜食尚玩家"
+   }
+  },
+  {
+   "id": "taipei-ximending",
+   "en": "Ximending and the Red House",
+   "local": "西門町・西門紅樓",
+   "he": "שימנדינג והבית האדום",
+   "ll": [
+    25.04214,
+    121.50628
+   ],
+   "cat": "shop",
+   "art": "village",
+   "address": "台北市萬華區成都路10號",
    "months": [
     1,
     2,
@@ -952,73 +864,310 @@
     5,
     9
    ],
-   "access": "מטרו לתחנת Dongmen, בקו האדום או הכתום, יציאה 5.",
-   "duration": "שעתיים",
-   "checked": "2026-12-25",
-   "tip": "לדין טאי פונג יש תור עם מספרים. לוקחים מספר, מסתובבים בסמטאות וחוזרים, במקום לעמוד בפתח."
-  },
-  {
-   "id": "taipei-maokong",
-   "name": {
-    "he": "רכבל מאוקונג ובתי התה",
-    "local": "貓空纜車",
-    "en": "Maokong Gondola and teahouses"
-   },
-   "summary": "רכבל ארוך מגן החיות אל גבעות התה שמעל העיר. אחר צהריים של תה, אוכל ונוף בלי טיפוס.",
-   "body": [
-    "עולים ברכבל כארבעה קילומטרים מעל היער, ולמעלה יושבים בבית תה מול הנוף. **NT$180 לכיוון**, ועם כרטיס מטרו נטען הנסיעה השנייה באותו יום עולה NT$120. קרון עם רצפת זכוכית עולה עוד NT$50.",
-    "**ברוב ימי שני הרכבל מושבת לתחזוקה**, והוא עוצר גם ברוחות ובברקים. התה המקומי הוא טייה-גואן-יין (鐵觀音), אולונג קלוי וכהה. משלמים על העלים ועל המים ויושבים כמה שרוצים, אז תביאי ספר או חברה.",
-    "למעלה יש שבילים בין שיחי התה, אבל הנוף מגיע אלייך גם מהמושב. אחרי רדת החשכה העיר נדלקת מתחת, ובשביל זה שווה להישאר. רק תבדקי מתי הקרון האחרון, כי הדרך למטה בלעדיו ארוכה ומפותלת. עם חברה אפשר לחלוק סיר עוף בתה."
-   ],
-   "story": "בתקופה היפנית יצאו שני אחים ממשפחת ג'אנג לאנשי, בדרום סין, והביאו משם שתילי טייה-גואן-יין. השתילים נקלטו במדרונות המזרחיים כאן, ועם השנים התפתחה שיטת עיבוד מקומית: את העלים עוטפים בבד, מגלגלים וקולים שוב ושוב על אש נמוכה. הרכבל נפתח ב-2007, ונסגר לשנה וחצי אחרי שטייפון ב-2008 ערער את אחד העמודים.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 9,
+   "short": "Youth shopping streets and a brick theatre",
+   "desc": "Pedestrian lanes of signs, street acts, cosmetics, collectors' shops and tattoo parlours. If you know Hongdae, you will feel at home. You will not find old Taiwan here, but it is easy for shopping, a film or a plan-free evening.",
    "do": [
     {
-     "t": "תחנת גן החיות",
-     "x": "מגיעים בקו החום ל-Taipei Zoo והולכים אל תחנת הרכבל."
+     "t": "The Red House",
+     "x": "An octagon by Ximen station with rotating local designers. Look up at the umbrella-like steel frame."
     },
     {
-     "t": "העלייה",
-     "x": "ביום בהיר יושבים עם הגב להר, כדי לראות את העיר."
+     "t": "Bars behind it",
+     "x": "Outdoor tables open in the evening, a known LGBT hub and easy for talking."
     },
     {
-     "t": "ג'ירנאן",
-     "x": "בתחנת הביניים יש מקדש גדול, 指南宮. יורדים אם יש זמן."
-    },
-    {
-     "t": "בית תה",
-     "x": "מתחנת Maokong הולכים לאחד מבתי התה. 邀月茶坊 פתוח כל הלילה, עם יותר מעשרים סוגי תה."
+     "t": "Wannian building",
+     "x": "Floors of figures and collectibles, cheap food in the basement."
     }
    ],
    "eat": [
     {
-     "he": "עוף במרק טייה-גואן-יין",
-     "local": "鐵觀音雞湯",
-     "x": "ב-阿義師的大茶壺, מטבח שמבשל עם תה. סגור בשני."
+     "name": "Thick vermicelli soup",
+     "local": "麵線",
+     "x": "Ay-Chung Flour-Rice Noodle on Emei Street, a bowl eaten standing."
     },
     {
-     "he": "תה אולונג קלוי",
-     "local": "鐵觀音",
-     "x": "בבתי התה. כדאי לבקש במפורש 正欉, מהזן המקורי."
+     "name": "Starfruit juice",
+     "local": "楊桃冰",
+     "x": "An old stall on Chengdu Road."
     }
    ],
-   "best": "יום חול אחרי הצהריים, ולהישאר עד שמחשיך. בסופי שבוע יש תור לרכבל.",
-   "skip": "קרון הזכוכית אם יש לו תור ארוך משלו. הנוף זהה.",
-   "shot": "מהקרון אל טאיפיי 101, ובערב מהמרפסת של בית התה.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "בעיקר תושבי טאיפיי, זוגות ומשפחות בסופי שבוע. ביום חול בבתי התה שקט.",
-   "category": "village",
-   "tags": [
-    "תה",
-    "רכבל",
-    "נוף",
-    "ערב"
+   "story": "This was cemetery and sweet potato fields outside the west gate. The Japanese wanted an entertainment district like Tokyo's Asakusa and cleared thousands of graves. Kondo Juro's octagonal market hall opened in 1908, and after the war became a teahouse and theatre.",
+   "best": "Late afternoon and evening. Weekends bring the most performers and the most people.",
+   "tip": "Find the Red House first when leaving the station; the pedestrian area is across the road from it.",
+   "skip": "A morning visit. Most of what people come for is still shut.",
+   "getThere": "MRT blue or green line to Ximen. One stop from Longshan Temple.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "5 Day Taipei Itinerary",
+     "url": "https://taiwanderers.com/5-day-taipei-itinerary/",
+     "lang": "en"
+    },
+    {
+     "title": "西門紅樓 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/西門紅樓",
+     "lang": "zh"
+    },
+    {
+     "title": "西門町 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/西門町",
+     "lang": "zh"
+    }
    ],
-   "coords": [
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-raohe",
+   "en": "Raohe Night Market and Ciyou Temple",
+   "local": "饒河街夜市・松山慈祐宮",
+   "he": "שוק ראוחה ומקדש מאזו",
+   "ll": [
+    25.05068,
+    121.57598
+   ],
+   "cat": "food",
+   "art": "night",
+   "address": "台北市松山區饒河街",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12,
+    5,
+    9
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 5,
+   "rank": 10,
+   "short": "Long straight food market beside a temple",
+   "desc": "One straight street that you cannot get lost on, so it is easy alone. A tall, colourful temple to the sea goddess Mazu stands at the entrance, facing the pepper bun queue. Of the big night markets, pick this one.",
+   "do": [
+    {
+     "t": "Ciyou Temple",
+     "x": "Before eating, walk through. The rear hall rises six floors."
+    },
+    {
+     "t": "Out and back",
+     "x": "Walk down one side, return up the other, and buy mostly on the way back."
+    },
+    {
+     "t": "Rainbow Bridge",
+     "x": "About four minutes away over the Keelung River, lit after dark."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Pepper bun",
+     "local": "胡椒餅",
+     "x": "Clay-oven dough with meat and spring onion, 15:30-23:00."
+    },
+    {
+     "name": "Herbal pork rib soup",
+     "local": "藥燉排骨",
+     "x": "Chen Dong, number 160, from 16:30. Warming on a cool evening."
+    },
+    {
+     "name": "Oyster vermicelli",
+     "local": "蚵仔麵線",
+     "x": "Dong Fa Hao, number 143, by the temple."
+    }
+   ],
+   "story": "A wandering monk, Lin Shou-yi, chose the temple site in 1753. A river port grew behind it, with porters waiting at the door for cargo boats. When silt and the railway took over, the street declined; in 1987 it was made a tourist night market.",
+   "best": "From 17:00 on a weekday. At weekends you shuffle at the crowd's pace.",
+   "tip": "Join the pepper bun queue on arrival; bite carefully, the juice is scalding. If it is huge, return later through the temple.",
+   "skip": "Buying at the first stalls before seeing the rest, pepper buns aside.",
+   "getThere": "MRT green line to the last stop, Songshan, exit 5. You are at the entrance.",
+   "hours": "About 17:00 to midnight",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "饒河夜市攻略",
+     "url": "https://tw.trip.com/blog/raohe-night-market/",
+     "lang": "zh"
+    },
+    {
+     "title": "饒河街觀光夜市 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/饒河街觀光夜市",
+     "lang": "zh"
+    },
+    {
+     "title": "松山慈祐宮 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/松山慈祐宮",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-xingtian",
+   "en": "Xingtian Temple",
+   "local": "行天宮",
+   "he": "מקדש שינגטיאן",
+   "ll": [
+    25.06308,
+    121.53385
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "台北市中山區民權東路二段109號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12,
+    5,
+    9
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 3,
+   "fit": 4,
+   "rank": 11,
+   "short": "Quiet working temple without incense",
+   "desc": "After colourful Longshan, this is calm and orderly. There is no incense burner and no offering table, both dropped in 2014. Office workers stand in the courtyard, pray for a few minutes and go back to work, many before an exam or interview.",
+   "do": [
+    {
+     "t": "The doors",
+     "x": "Count the studs: 108, the number of stars they stand for."
+    },
+    {
+     "t": "Calming ritual",
+     "x": "Volunteers in blue robes pass hands over people to return a startled soul. No close photos."
+    },
+    {
+     "t": "Main hall",
+     "x": "Red-faced Guan Yu, patron of merchants, police and soldiers."
+    }
+   ],
+   "eat": [],
+   "story": "A coal mine owner, Huang Chung, founded it. In 1945, with malaria raging near his mines, he installed a statue of Guan Yu, a third-century general turned god, in the mine office, and tradition says the epidemic stopped. This temple opened in 1968.",
+   "best": "A weekday lunchtime, when office workers come in. Very crowded at Lunar New Year.",
+   "tip": "Dress normally and bring no offerings. To pray, put your palms together and bow slightly like everyone else.",
+   "skip": "Looking for incense or a souvenir stall. There is none, which is the point.",
+   "getThere": "MRT orange line to Xingtian Temple, then walk.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "30 to 45 minutes",
+   "warn": null,
+   "sources": [
+    {
+     "title": "行天宮 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/行天宮",
+     "lang": "zh"
+    },
+    {
+     "title": "Xingtian Temple - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Xingtian_Temple",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-maokong",
+   "en": "Maokong Gondola and teahouses",
+   "local": "貓空纜車",
+   "he": "רכבל מאוקונג ובתי התה",
+   "ll": [
     24.96828,
     121.5882
    ],
+   "cat": "village",
+   "art": "mountain",
    "address": "台北市文山區指南路三段38巷",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 180,
+   "fame": 3,
+   "fit": 4,
+   "rank": 12,
+   "short": "Cable car to tea hills above town",
+   "desc": "Ride about four kilometres over forest from the zoo, then sit in a teahouse facing the view. You pay for leaves and water and stay as long as you like, so bring a book or a friend. No climbing needed.",
+   "do": [
+    {
+     "t": "The ride up",
+     "x": "On a clear day, sit with your back to the hill to see the city."
+    },
+    {
+     "t": "Zhinan Temple",
+     "x": "A large temple at one of the middle stations. Get off if there is time."
+    },
+    {
+     "t": "Teahouse",
+     "x": "Yaoyue Teahouse is open all night with over twenty teas. Stay for the city lights."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Tea chicken soup",
+     "local": "鐵觀音雞湯",
+     "x": "A-Yi Shi's Big Teapot cooks with tea. Good to share. Closed Mondays."
+    },
+    {
+     "name": "Roasted oolong",
+     "local": "鐵觀音",
+     "x": "At teahouses. Ask for zhengcong, the original variety."
+    }
+   ],
+   "story": "Under Japanese rule, two Chang brothers brought Tieguanyin seedlings from Anxi in southern China. They took to these slopes, and a local method grew up: leaves wrapped in cloth, rolled and slowly roasted again and again. The gondola opened in 2007.",
+   "best": "A weekday afternoon, staying until dark. Weekends mean a queue.",
+   "tip": "Check the last car. NT$180 each way, NT$120 for a second ride that day by transit card; glass floor NT$50 extra.",
+   "skip": "The glass-floor car if it has its own long queue. The view is the same.",
+   "getThere": "MRT brown line to Taipei Zoo, then walk to the gondola station.",
+   "hours": "Weekdays 9:00-21:00, weekends and holidays until 22:00",
+   "closed": "Most Mondays; also stops in wind or lightning",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "NT$180 each way",
+   "time": "half a day",
+   "warn": null,
    "sources": [
     {
      "title": "貓空纜車票種介紹",
@@ -1036,91 +1185,98 @@
      "lang": "zh"
     }
    ],
-   "fit": 4,
-   "fitWhy": "כפרי, רגוע ובלי הליכה ממשית.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-songshan",
+   "en": "Songshan Cultural and Creative Park",
+   "local": "松山文創園區",
+   "he": "מתחם מפעל הטבק סונגשאן",
+   "ll": [
+    25.0437,
+    121.5608
+   ],
+   "cat": "art",
+   "art": "garden",
+   "address": "台北市信義區光復南路133號",
    "months": [
     1,
     2,
     3,
     4,
+    5,
+    6,
+    7,
+    8,
+    9,
     10,
     11,
     12
    ],
-   "access": "מטרו בקו החום (Wenhu) לתחנת Taipei Zoo, ומשם ברגל לתחנת הרכבל.",
-   "price": "NT$180 לכיוון",
-   "priceAmount": 180,
-   "hours": "בימי חול 9:00-21:00, בסופי שבוע וחגים עד 22:00",
-   "closed": "רוב ימי שני",
-   "duration": "חצי יום",
-   "checked": "2026-12-25",
-   "tip": "הלוך וחזור בכרטיס מטרו עולה NT$300, בדיוק כמו כרטיס יומי. היומי משתלם אם את מתכננת לרדת גם בתחנות הביניים."
-  },
-  {
-   "id": "taipei-xingtian",
-   "name": {
-    "he": "מקדש שינגטיאן",
-    "local": "行天宮",
-    "en": "Xingtian Temple"
-   },
-   "summary": "מקדש של אל המלחמה והמסחר באמצע רחובות העיר, בלי קטורת ובלי מזכרות. רואים בו אמונה יומיומית.",
-   "body": [
-    "אחרי לונגשאן הצבעוני, כאן הכול שקט ומסודר. **אין כיור קטורת ואין שולחנות מנחות**: ב-2014 ביטל המקדש את שניהם וביקש מהמאמינים להסתפק בידיים צמודות. אנשים בבגדי משרד עומדים בחצר, מתפללים כמה דקות וחוזרים לעבודה.",
-    "בחצר מתקיים טקס 收驚, 'איסוף הפחד': מתנדבות ומתנדבים בחלוקים כחולים מעבירים ידיים מעל מי שעומד מולם, כדי להחזיר לו נפש שנבהלה. מביאים לשם גם תינוקות.",
-    "אין כאן הסברים, כרטיס או סדר ביקור. עומדים בצל ורואים איך אנשים נכנסים, משתחווים, מחכים בתור לטקס ויוצאים. חצי שעה מספיקה, ואפשר לשלב עם ארוחה באזור Zhongshan. רבים באים לבקש הצלחה לפני בחינה או ראיון."
-   ],
-   "story": "את המקדש הקים בעל מכרות פחם, הואנג ג'ונג. ב-1945 השתוללה מלריה ליד המכרות שלו, והוא לקח על עצמו פסל של גואן יו, גנרל מהמאה השלישית שנעשה אל, והציב אותו במשרד שבמכרה. לפי המסורת המגפה נעצרה. הוא עזב בהדרגה את העסקים, בנה שלושה מקדשים, והאחרון והמרכזי נחנך ב-1968.",
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 13,
+   "short": "Tobacco factory with long corridors and pond",
+   "desc": "A cigarette factory from the thirties of tiles, long windows and endless corridors, with a garden good for a cold drink. There are small brands, rotating design shows and an Eslite bookshop. If you only do one creative park, Huashan has more going on; this one is calmer.",
    "do": [
     {
-     "t": "השער",
-     "x": "סופרים את המסמרות על הדלתות: 108, כמניין הכוכבים שהם מסמלים."
+     "t": "The corridors",
+     "x": "Walk the main building and study the tiles and the light and shade."
     },
     {
-     "t": "החצר",
-     "x": "עומדים בצד ומסתכלים על טקס איסוף הפחד. לא מצלמים מקרוב."
+     "t": "The pond",
+     "x": "Sit by the water in the courtyard."
     },
     {
-     "t": "האולם המרכזי",
-     "x": "גואן יו פניו אדומות. הוא הפטרון של סוחרים, שוטרים וחיילים."
-    },
-    {
-     "t": "הדרקונים",
-     "x": "מרימים מבט אל הגגות ואל הגילופים."
+     "t": "Shops",
+     "x": "Browse the small brands and the bookshop."
     }
    ],
-   "best": "יום חול בשעות הצהריים, כשעובדי המשרדים נכנסים. בראש השנה הסיני הומה מאוד.",
-   "skip": "לחפש דוכן מזכרות או קטורת. אין, וזה העניין.",
-   "shot": "מהחצר אל קו הגג עם מגדלי המשרדים מאחור.",
-   "fame": 3,
-   "touristy": 1,
-   "crowd": "כמעט רק תושבים, הרבה נשים ואנשי עסקים. תיירים מעטים, והמקום לא משתנה בשבילם.",
-   "category": "history",
-   "tags": [
-    "מקדש",
-    "טקסים",
-    "חינם"
-   ],
-   "coords": [
-    25.06308,
-    121.53385
-   ],
-   "address": "台北市中山區民權東路二段109號",
+   "eat": [],
+   "story": "Opened in 1939 under Japanese rule, it was planned like an industrial village, with showers, a clinic, a nursing room and childcare for women workers. It kept making cigarettes for decades after the war, with about 2,000 staff at its peak, and closed in 1998.",
+   "best": "Late afternoon, when light enters the corridors. Weekends add stalls. A design festival runs in October and November.",
+   "tip": "Approach along Yanchang Road rather than through the neighbouring mall, so you see the factory first.",
+   "skip": null,
+   "getThere": "MRT blue line to Sun Yat-Sen Memorial Hall, exit 5, 600 metres, or Taipei City Hall, exit 2, 900 metres.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
    "sources": [
     {
-     "title": "行天宮 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/行天宮",
+     "title": "松山文創園區 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E6%96%87%E5%89%B5%E5%9C%92%E5%8D%80",
      "lang": "zh"
     },
     {
-     "title": "Xingtian Temple - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Xingtian_Temple",
-     "lang": "en"
+     "title": "松菸、華山文創園區攻略 - 微笑台灣",
+     "url": "https://smiletaiwan.cw.com.tw/article/8986",
+     "lang": "zh"
     }
    ],
-   "fit": 4,
-   "fitWhy": "הצצה לאמונה חיה בלי תיירות.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-ningxia",
+   "en": "Ningxia Night Market",
+   "local": "寧夏夜市",
+   "he": "שוק הלילה נינגשיה",
+   "ll": [
+    25.05619,
+    121.51522
+   ],
+   "cat": "food",
+   "art": "night",
+   "address": "台北市大同區寧夏路",
    "months": [
     1,
     2,
@@ -1132,70 +1288,235 @@
     5,
     9
    ],
-   "access": "מטרו בקו הכתום לתחנת Xingtian Temple, ומשם ברגל.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "duration": "30 עד 45 דקות",
-   "checked": "2026-12-25",
-   "tip": "באים בלבוש רגיל ובלי מנחות. אם רוצים להתפלל, פשוט מצמידים ידיים ומשתחווים קלות כמו כולם."
-  },
-  {
-   "id": "taipei-228-museum",
-   "name": {
-    "he": "מוזיאון טאיוואן ופארק 228",
-    "local": "國立臺灣博物館・二二八和平公園",
-    "en": "National Taiwan Museum and 228 Peace Park"
-   },
-   "summary": "המוזיאון הוותיק באי, בבניין עם עמודים וכיפה, בתוך פארק שנושא את שם הטבח של 1947.",
-   "body": [
-    "בבניין הלבן יש תצוגות על העמים הילידים של טאיוואן, על טבע האי ועל מה שאספו חוקרים יפנים לפני יותר ממאה שנה. הוא לא גדול, שעה וחצי מספיקות, ולכן הוא טוב לגשם או לחום.",
-    "בחוץ הפארק: בריכות, ביתנים סיניים, אנדרטה לקורבנות 28 בפברואר ומוזיאון נפרד לאירועים. הייתי מתחילה במוזיאון טאיוואן ואז יוצאת לאנדרטה. ארמון הנשיאות במרחק כמה דקות הליכה, ורואים אותו מבחוץ.",
-    "בתצוגה על העמים הילידים תשימי לב לכלים ולבגדים: טאיוואן היא אחד ממוקדי המוצא של משפחת שפות שמדברים היום מהפיליפינים ועד ניו זילנד. ממול יש בניין בנק ישן ששייך למוזיאון, עם שלדי דינוזאורים בתוך אולם עמודים, שילוב מוזר ומשעשע."
-   ],
-   "story": "ב-1947 מכת שוטרים לרוכלת סיגריות הציתה מרד נגד השלטון החדש שהגיע מסין. ההמון השתלט על תחנת הרדיו שבפארק הזה ושידר מכאן לכל האי. הדיכוי שבא אחר כך גבה אלפי הרוגים, ועשרות שנים היה אסור לדבר עליו. המוזיאון עצמו ותיק יותר: הוא נוסד ב-1908, והבניין הנוכחי נפתח ב-1915 לזכר שני מושלים יפנים.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 5,
+   "rank": 14,
+   "short": "Compact one-street market made for eating",
+   "desc": "A single street, almost all food, so it is a good first evening: walk in, eat, walk out, and compare queues before committing. Famous stalls mean 15 minutes or more, so pick one or two and eat the rest where there is space.",
    "do": [
     {
-     "t": "האולם המרכזי",
-     "x": "נכנסים מהחזית הצפונית ומרימים את הראש אל חלון הזכוכית הצבעונית והעמודים."
+     "t": "Taro first",
+     "x": "Liu Yu Zai from 17:30: taro cake with egg yolk and taro balls, the whole menu."
     },
     {
-     "t": "תצוגות קבע",
-     "x": "'發現臺灣', על האי ויושביו, ו'博物臺灣', על האוספים."
+     "t": "Oyster omelette",
+     "x": "At the Yuanhuanbian stall."
     },
     {
-     "t": "האנדרטה",
-     "x": "במרכז הפארק. עוברים סביבה בשקט."
-    },
-    {
-     "t": "מוזיאון 228",
-     "x": "בבניין תחנת הרדיו לשעבר. שלישי עד ראשון 10:00-17:00, חינם."
+     "t": "Sweet finish",
+     "x": "Opposite the market, warm grilled mochi or douhua, a soft soy pudding."
     }
    ],
    "eat": [
     {
-     "he": "משקה שזיפים חמוצים",
-     "local": "酸梅湯",
-     "x": "公園號, ברחוב ליד הפארק, מוכרים אותו מאז שנות החמישים."
+     "name": "Taro cake with yolk",
+     "local": "蛋黃芋餅",
+     "x": "Liu Yu Zai. Eat it hot beside the stall."
+    },
+    {
+     "name": "Oyster omelette",
+     "local": "蚵仔煎",
+     "x": "At Yuanhuanbian, sticky from the starch."
+    },
+    {
+     "name": "Pork liver soup",
+     "local": "豬肝湯",
+     "x": "Zhugan Rongzai, closed Mondays."
     }
    ],
-   "best": "יום חול בבוקר, כשבפארק מתאמנים בטאי צ'י. בסוף פברואר יש טקסי זיכרון.",
-   "skip": "ביקור בפארק בלי לקרוא על 1947. בלי זה הוא נראה כמו עוד גינה.",
-   "shot": "חזית המוזיאון מקצה הרחוב שמוביל מהתחנה המרכזית.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "משפחות, תלמידים ומבוגרים מהשכונה. תיירים זרים עוברים בפארק ופחות נכנסים.",
-   "category": "history",
-   "tags": [
-    "מוזיאון",
-    "היסטוריה",
-    "ילידים",
-    "פארק"
+   "story": "Jiancheng Circle beside it was a small round garden in 1908, under Japanese rule. Vendors gathered around until it became the city's key night market. Later came a wartime firefighting reservoir, real fires, a failed glass building and a green plaza. Ningxia carries the tradition on.",
+   "best": "17:30 to 19:00, before it gets packed.",
+   "tip": "Some stalls close on Mondays. Bring small notes and wipes; for a seat, choose a stall with tables at the back.",
+   "skip": "Queueing for everything. Two queues a night is enough.",
+   "getThere": "About 8 minutes on foot from Shuanglian, exit 1, or 10 from Zhongshan, exit 1.",
+   "hours": "Most stalls 17:00 until late",
+   "closed": null,
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
    ],
-   "coords": [
+   "price": null,
+   "time": null,
+   "warn": null,
+   "sources": [
+    {
+     "title": "寧夏夜市攻略",
+     "url": "https://travel.yam.com/article/131342",
+     "lang": "zh"
+    },
+    {
+     "title": "寧夏夜市必吃攤位",
+     "url": "https://supertaste.tvbs.com.tw/food/310800",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-linjiang",
+   "en": "Tonghua (Linjiang) Night Market",
+   "local": "臨江街觀光夜市",
+   "he": "שוק הלילה טונגחואה (לינג'יאנג)",
+   "ll": [
+    25.03,
+    121.5557
+   ],
+   "cat": "food",
+   "art": "night",
+   "address": "臺北市大安區臨江街",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 15,
+   "short": "Short, dense neighbourhood market near 101",
+   "desc": "One long street crossed by a lane, with over two hundred stalls and eateries, for eating well without making an event of it. Signs say Linjiang, locals say Tonghua. For games, colour and a temple, Raohe does it better.",
+   "do": [
+    {
+     "t": "Start at Tonghua",
+     "x": "Walk from the Tonghua corner towards Keelung Road."
+    },
+    {
+     "t": "The key lane",
+     "x": "Lane 50 of Alley 39, Tonghua Street, holds most of the names."
+    },
+    {
+     "t": "On to 101",
+     "x": "From the Keelung Road end it is about 15 minutes on foot."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Hot and iced rice balls",
+     "local": "御品元冰火湯圓",
+     "x": "Sesame or peanut dumplings on shaved ice, 31 lane 50."
+    },
+    {
+     "name": "Cold braised dishes",
+     "local": "梁記滷味",
+     "x": "Fill a basket with tofu and seaweed. 33 lane 50, closed Tuesdays."
+    },
+    {
+     "name": "Pork belly bun",
+     "local": "石家割包",
+     "x": "Steamed bun, pickled greens and peanut powder, 104 Tonghua Street."
+    }
+   ],
+   "story": "By day this is a neighbourhood produce market, and towards evening the morning stalls give way to food carts. Some names are very old: Liang-chi has sold cold braised dishes here for decades, and several stalls are in the Michelin guide for good-value food.",
+   "best": "A weekday, 18:30 to 20:00. Weekend queues are longer.",
+   "tip": "Bring small cash. Three key stalls rest early in the week, including the braised dishes and Luo-chi's stir-fry on Tuesdays.",
+   "skip": "Early afternoon: most stalls only open towards 18:00.",
+   "getThere": "MRT red line to Xinyi Anhe, then a few minutes along Tonghua Street.",
+   "hours": "18:00-0:00",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "臨江街夜市必吃美食 - 兔兒毛毛",
+     "url": "https://twobunny.tw/linjiang-st-night-market/",
+     "lang": "zh"
+    },
+    {
+     "title": "臨江街夜市美食推薦2026 - Trip.com",
+     "url": "https://tw.trip.com/blog/linjiang-night-market/",
+     "lang": "zh"
+    },
+    {
+     "title": "臨江街夜市介紹 - AT台灣夜市",
+     "url": "https://atsunny.tw/linjiang-street-tourist-night-market-guide/",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-228-museum",
+   "en": "National Taiwan Museum and 228 Peace Park",
+   "local": "國立臺灣博物館・二二八和平公園",
+   "he": "מוזיאון טאיוואן ופארק 228",
+   "ll": [
     25.04276,
     121.515
    ],
+   "cat": "history",
+   "art": "museum",
    "address": "台北市中正區襄陽路2號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 16,
+   "short": "Old museum in a park of remembrance",
+   "desc": "The white columned building covers Taiwan's Indigenous peoples, its nature and Japanese-era collections, and takes about 90 minutes, good in rain or heat. Outside, the park has ponds, pavilions, a memorial to the 1947 killings and a separate museum about them.",
+   "do": [
+    {
+     "t": "Main hall",
+     "x": "Enter from the north and look up at the stained glass and columns."
+    },
+    {
+     "t": "Indigenous displays",
+     "x": "Tools and clothing from one of the homelands of a language family reaching New Zealand."
+    },
+    {
+     "t": "228 Museum",
+     "x": "In the former radio station. Tuesday to Sunday 10:00-17:00, free."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Sour plum drink",
+     "local": "酸梅湯",
+     "x": "Gong Yuan Hao, on the street by the park, selling it since the fifties."
+    }
+   ],
+   "story": "In 1947 police beating a cigarette seller sparked a revolt against the new government from China. Crowds took the radio station in this park and broadcast island-wide. The crackdown killed thousands, and speaking of it was banned for decades. The museum dates from 1908.",
+   "best": "A weekday morning, when people practise tai chi. Memorial ceremonies come at the end of February.",
+   "tip": null,
+   "skip": "The park without reading about 1947. Otherwise it looks like just another garden.",
+   "getThere": "MRT red line to NTU Hospital beside the park, or walk from Taipei Main Station.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
    "sources": [
     {
      "title": "國立臺灣博物館 - 維基百科",
@@ -1218,9 +1539,22 @@
      "lang": "zh"
     }
    ],
-   "fit": 4,
-   "fitWhy": "היסטוריה ברורה, קצר ומקורה.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-jianguo",
+   "en": "Jianguo Holiday Flower and Jade Markets",
+   "local": "建國假日花市・玉市",
+   "he": "שוקי הפרחים והג'ייד של ג'ייאנגוו",
+   "ll": [
+    25.0353,
+    121.5376
+   ],
+   "cat": "shop",
+   "art": "food",
+   "address": "台北市大安區建國南路一段",
    "months": [
     1,
     2,
@@ -1235,62 +1569,223 @@
     11,
     12
    ],
-   "access": "מטרו בקו האדום לתחנת NTU Hospital שליד הפארק, או ברגל מהתחנה המרכזית.",
-   "duration": "שעה וחצי",
    "rain": true,
-   "checked": "2026-12-25",
-   "tip": "הפארק צמוד לתחנת NTU Hospital, אז ביום גשום כמעט לא נרטבים בדרך."
+   "quiet": true,
+   "free": true,
+   "fame": 3,
+   "fit": 4,
+   "rank": 17,
+   "short": "Weekend flower and jade under a flyover",
+   "desc": "On Friday night the cars leave the car park beneath the bridge, and by Saturday there is half a kilometre of orchids, bonsai and garden tools, plus jade tables next door. It is fun even if you buy nothing. Aisles are narrow.",
+   "do": [
+    {
+     "t": "Flower market",
+     "x": "Walk the row between Xinyi and Renai roads."
+    },
+    {
+     "t": "Jade market",
+     "x": "Look before touching. Buy only what you like at a price that would not hurt if it were glass."
+    },
+    {
+     "t": "Daan Park",
+     "x": "Cross the road and finish on a bench or the grass."
+    }
+   ],
+   "eat": [],
+   "story": "A weekend flower market opened in the city in 1976 and moved around. When this flyover was finished in 1982, someone proposed using the space below. Selling began that December, and it soon became one of the world's largest open-air plant markets.",
+   "best": "Saturday or Sunday morning. Busier in the afternoon.",
+   "tip": "Live plants cannot fly, so leave them. Check destination import rules before taking seeds or small tools.",
+   "skip": null,
+   "getThere": "MRT to Daan Park (red line) or Daan (brown line), then along Xinyi Road to Jianguo South Road.",
+   "hours": "Saturday and Sunday 9:00-18:00",
+   "closed": "Monday to Friday",
+   "closedDays": [
+    {
+     "d": 1
+    },
+    {
+     "d": 2
+    },
+    {
+     "d": 3
+    },
+    {
+     "d": 4
+    },
+    {
+     "d": 5
+    }
+   ],
+   "price": "Free",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "台北市建國假日花市 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97%E5%B8%82%E5%BB%BA%E5%9C%8B%E5%81%87%E6%97%A5%E8%8A%B1%E5%B8%82",
+     "lang": "zh"
+    },
+    {
+     "title": "Jianguo Holiday Flower Market - TravelKing",
+     "url": "https://www.travelking.com.tw/eng/tourguide/scenery102488.html",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-chifeng",
+   "en": "Chifeng Street",
+   "local": "赤峰街",
+   "he": "רחוב צ'יפנג",
+   "ll": [
+    25.0549,
+    121.5196
+   ],
+   "cat": "cafe",
+   "art": "cafe",
+   "address": "台北市大同區赤峰街",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 5,
+   "rank": 18,
+   "short": "Metalwork lanes now full of cafes",
+   "desc": "On one ground floor they bake cinnamon buns, next door someone still takes apart metal parts. Wander without a plan between 12:00 and 18:00, when most places are open. Each has its own day off, so if one is shut, try the next lane.",
+   "do": [
+    {
+     "t": "Something sweet",
+     "x": "Miss V, cinnamon buns, 22 lane 49, 11:00-19:00."
+    },
+    {
+     "t": "Coffee",
+     "x": "Dengbo, 25 lane 49, 12:00-18:00, closed Wednesday and Friday."
+    },
+    {
+     "t": "Noodles",
+     "x": "A-Tian noodles, a plain bowl for NT$70, weekdays 10:00-15:00 only."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Cannoli",
+     "local": "CANNOLI",
+     "x": "PAI PAI, 5 lane 17, 12:00-19:45. Pistachio is the usual pick."
+    },
+    {
+     "name": "Seafood vermicelli",
+     "local": "麵線",
+     "x": "Mianxianding, 25 lane 49, 11:30-19:30, closed Tuesdays."
+    },
+    {
+     "name": "Skillet pancake",
+     "local": "鬆餅",
+     "x": "XHALE, 35-1 Chifeng Street, about NT$280. Closed Mondays."
+    }
+   ],
+   "story": "This was once a hub of smiths and metal dealers. After Shuanglian railway station was built, scrapped ships were brought here, taken apart and sold for parts, hence the nickname Old Iron Street. Chifeng Street's trade grew after the war.",
+   "best": "After 14:00 on a weekday, before pastries need a queue. Mornings are mostly shutters.",
+   "tip": "Go early to Shiyi on lane 8 for layer cakes; they run out. In rain, use the underground mall by Zhongshan station.",
+   "skip": null,
+   "getThere": "Between Zhongshan and Shuanglian stations, about 5 minutes from Zhongshan exit 5.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "中山赤峰街必吃清單 - 食尚玩家",
+     "url": "https://supertaste.tvbs.com.tw/food/346312",
+     "lang": "zh"
+    },
+    {
+     "title": "打鐵仔街 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E6%89%93%E9%90%B5%E4%BB%94%E8%A1%97",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "taipei-treasure-hill",
-   "name": {
-    "he": "כפר האמנים בגבעת האוצר",
-    "local": "寶藏巖國際藝術村",
-    "en": "Treasure Hill Artist Village"
-   },
-   "summary": "שכונה שנבנתה בלי אישור על גבעה מעל הנהר, ניצלה מהריסה, והיום חיים בה גם אמנים. מבוך קטן של מדרגות.",
-   "body": [
-    "בתים קטנים זה על גבי זה, מדרגות צרות, חדרי תצוגה וציורי קיר, על גבעה בקצה שכונת סטודנטים. יש מדרגות, אבל השטח קטן ואפשר לעשות אותו לאט בשעה.",
-    "**אנשים גרים כאן.** מדברים בשקט, לא מציצים לחלונות ולא נכנסים לדלת בלי שלט. חלק מהסטודיואים פתוחים וחלק סגורים, ומה שמוצג מתחלף עם האמנים. בעיקר באים לראות איך אנשים בנו לעצמם בתים מאבני נחל, ואיך העיר כמעט מחקה את זה.",
-    "באביב מתקיים כאן פסטיבל אורות. מאחורי הגבעה עובר שביל אופניים לאורך המים, ונעים לשבת שם לפני שחוזרים לשוק של Gongguan, ליד האוניברסיטה הלאומית, שם האוכל זול כי הקהל הוא סטודנטים."
-   ],
-   "story": "למטה עומד מקדש קטן לאלת הרחמים מתקופת שושלת צ'ינג. היפנים הציבו בגבעה תותחים נגד מטוסים וחפרו בונקרים. אחרי 1949 הגיעו מסין חיילים, ובלי כסף לדירה בנו לעצמם חדרים במדרון, מאבני נחל ושאריות. העירייה רצתה לפנות, התושבים ותומכיהם נאבקו, וב-2004 הוכרז המקום כמבנה היסטורי.",
-   "do": [
-    {
-     "t": "דרך הטיילת",
-     "x": "מתחנת Gongguan עוברים את שוק 水源 ועולים בשביל העץ של הגבעה הקטנה."
-    },
-    {
-     "t": "המקדש",
-     "x": "מתחילים בו, בפתח השכונה."
-    },
-    {
-     "t": "הסמטאות",
-     "x": "עולים ויורדים לפי שלטי התערוכות."
-    },
-    {
-     "t": "הנהר",
-     "x": "יורדים לגדה ומסתכלים על הכפר מלמטה."
-    }
-   ],
-   "best": "אחר צהריים, משלישי עד שישי, לפני שהחללים נסגרים ב-18:00.",
-   "skip": "להגיע ביום שני, או אחרי 18:00 אם את רוצה לראות תערוכות.",
-   "shot": "מגדת הנהר, כשכל שכבות הבתים נכנסות לפריים.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "סטודנטים, צלמים וזוגות מטאיוואן. תיירים זרים מעטים.",
-   "category": "art",
-   "tags": [
-    "אמנות",
-    "שכונה",
-    "צילום",
-    "חינם לשיטוט"
-   ],
-   "coords": [
+   "en": "Treasure Hill Artist Village",
+   "local": "寶藏巖國際藝術村",
+   "he": "כפר האמנים בגבעת האוצר",
+   "ll": [
     25.01053,
     121.53318
    ],
+   "cat": "art",
+   "art": "village",
    "address": "台北市中正區汀州路三段230巷",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 19,
+   "short": "Hillside squatter village shared with artists",
+   "desc": "A small maze of stacked houses, narrow stairs, galleries and murals above the river, saved from demolition. People still live here, so speak quietly and do not peer into windows. An hour at a slow pace covers it.",
+   "do": [
+    {
+     "t": "Come by boardwalk",
+     "x": "From Gongguan, pass the Shuiyuan market and take the wooden path over the little hill."
+    },
+    {
+     "t": "The lanes",
+     "x": "Start at the small temple, then follow exhibition signs up and down."
+    },
+    {
+     "t": "The riverbank",
+     "x": "Look back at the village from below."
+    }
+   ],
+   "eat": [],
+   "story": "The Japanese put anti-aircraft guns and bunkers on this hill. After 1949, soldiers from China with no money for flats built rooms on the slope from river stones and scraps. Residents and supporters fought city eviction, and in 2004 it became a historic structure.",
+   "best": "A Tuesday to Friday afternoon, before indoor spaces close at 18:00.",
+   "tip": "Eat cheaply in the lanes by Gongguan station, before or after. Do not count on food in the village.",
+   "skip": "Coming on a Monday, or after 18:00 if you want exhibitions.",
+   "getThere": "MRT green line to Gongguan, exit 1, then about 10 minutes on foot.",
+   "hours": "Outdoor areas 11:00-22:00, indoor spaces 11:00-18:00",
+   "closed": "Mondays",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
    "sources": [
     {
      "title": "寶藏巖 - 維基百科",
@@ -1308,964 +1803,70 @@
      "lang": "zh"
     }
    ],
-   "fit": 4,
-   "fitWhy": "מקום קטן ושונה, עם אמנות והיסטוריה.",
-   "effort": "medium",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "access": "מטרו בקו הירוק לתחנת Gongguan, יציאה 1, וכ-10 דקות הליכה.",
-   "duration": "שעה",
-   "hidden": true,
-   "checked": "2026-12-25",
-   "tip": "האוכל הזול נמצא למטה, בסמטאות שליד תחנת Gongguan. תאכלי לפני העלייה או אחריה, לא תחפשי בתוך הכפר.",
-   "hours": "השטח הפתוח 11:00-22:00, החללים הסגורים 11:00-18:00",
-   "closed": "ימי שני"
-  },
-  {
-   "id": "taipei-nanjichang",
-   "name": {
-    "he": "שוק נאנג'יצ'אנג",
-    "local": "南機場夜市",
-    "en": "Nanjichang Night Market"
-   },
-   "summary": "שוק אוכל של שכונת שיכונים ישנה, כמעט בלי תיירים. אוכלים בין הבניינים, במחירים של תושבים.",
-   "body": [
-    "השם אומר 'שדה התעופה הדרומי', ואין כאן שום מטוס. זה שוק צנוע בתחתית שיכונים ותיקים, עם סמטאות צרות, שולחנות פלסטיק ושכנים שירדו לאכול. כמה מהדוכנים זכו להמלצה של מישלן, והמחירים נשארו של שכונה.",
-    "**השוק משתנה:** באוקטובר 2026 נחתם הסכם לפינוי ובינוי של אחד ממתחמי השיכון, והסמטאות בין מספר 307 ל-311 של ג'ונגחואה מושפעות. דוכנים עשויים לעבור או להיסגר, אז אל תיקשרי למנה אחת.",
-    "אין אנגלית בתפריטים. מצביעים, או מראים את שם המנה בסינית מהמסך, ומסמנים כמות באצבעות. קחי מזומן. הייתי מחלקת את הערב לשלוש מנות קטנות בשלושה מקומות. שולחנות יש מעט, והרבה אנשים פשוט קונים ועולים הביתה."
-   ],
-   "story": "בתקופה היפנית נחתו כאן מטוסים, לפני שנבנה שדה התעופה סונגשאן בצפון. אחרי המלחמה קמו על השטח שיכונים, בעיקר למשפחות חיילים שבאו מסין. מי שלא היה לו מקצוע פתח דוכן מתחת לבית, והאזור התמלא באוכל. ב-1986 הוכר כמתחם רוכלים, והוא פועל גם ביום.",
-   "do": [
-    {
-     "t": "להגיע רעבה",
-     "x": "נכנסים לסמטה 315 ו-313 של 中華路二段, שם רוב האוכל."
-    },
-    {
-     "t": "מאפה מעגלה",
-     "x": "עגלה בלי שם בסמטה 315 מספר 5, מוכרת 燒餅 מ-16:30-20:00."
-    },
-    {
-     "t": "טופו מסריח",
-     "x": "臭老闆, מאודה ולא מטוגן, סמטה 313 מספר 6."
-    },
-    {
-     "t": "גליל ומרק",
-     "x": "לסיום, גליל ירקות ומרק עוף בשמן שומשום."
-    }
-   ],
-   "eat": [
-    {
-     "he": "מאפה אפוי",
-     "local": "燒餅",
-     "x": "העגלה בסמטה 315, 16:30-20:00."
-    },
-    {
-     "he": "טופו מסריח מאודה",
-     "local": "清蒸臭豆腐",
-     "x": "臭老闆, 11:00-22:30, סגור ברביעי."
-    },
-    {
-     "he": "גליל ירקות",
-     "local": "潤餅",
-     "x": "吾旺再季, סמטה 313 מספר 29, 15:30-21:30, סגור בשני."
-    },
-    {
-     "he": "עוף בשמן שומשום",
-     "local": "麻油雞",
-     "x": "阿男麻油雞, סמטה 311 מספר 34, מ-17:00, סגור בשני."
-    }
-   ],
-   "best": "ערב של יום חמישי או שישי, בסביבות 17:30. אז העגלה והדוכנים של הערב פתוחים יחד.",
-   "skip": "יום שני ורביעי. בכל אחד מהם חסרים כמה מהשמות הטובים.",
-   "shot": "הסמטה מתחת למרפסות השיכון, כשהאורות נדלקים. מצלמים את האוכל ואת הרחוב, לא פנים מקרוב.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "תושבי השיכונים והסביבה, ופה ושם חובבי אוכל מטאיוואן. אנגלית כמעט לא תשמעי.",
-   "category": "food",
-   "tags": [
-    "שוק",
-    "אוכל זול",
-    "שכונה"
-   ],
-   "coords": [
-    25.02851,
-    121.50602
-   ],
-   "address": "台北市中正區中華路二段313巷",
-   "sources": [
-    {
-     "title": "台北南機場一日散策",
-     "url": "https://supertaste.tvbs.com.tw/food/359119",
-     "lang": "zh"
-    },
-    {
-     "title": "南機場夜市 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/南機場夜市",
-     "lang": "zh"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "אוכל מקומי וזול, עם ניווט קצת מבלבל.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12,
-    5,
-    9
-   ],
-   "access": "מטרו בקו הירוק לתחנת Xiaonanmen, ומשם כקילומטר דרומה ברגל או באוטובוס לאורך ג'ונגחואה.",
-   "duration": "שעה וחצי",
-   "hidden": true,
-   "checked": "2026-12-25",
-   "tip": "צלמי מראש את שמות המנות בסינית מהעמוד הזה. המספרים בכתובות עוזרים למצוא את הדוכן בתוך הסמטאות."
-  },
-  {
-   "id": "taipei-huashan",
-   "name": {
-    "he": "פארק היצירה חואה-שאן 1914",
-    "local": "華山1914文化創意產業園區",
-    "en": "Huashan 1914 Creative Park"
-   },
-   "summary": "מפעל אלכוהול מ-1914 שנעשה מתחם תרבות: מחסני לבנים, תערוכות מתחלפות, חנויות עיצוב ובתי קפה.",
-   "body": [
-    "המבנים נראים כמו מפעל כי הם היו מפעל, עם ארובות, לבנים וקירות שהטיח שלהם ויתר מזמן. **אפשר פשוט להיכנס ולשוטט**, והתערוכות שבתשלום הן תוספת ולא חובה.",
-    "בפנים תמצאי חנות ספרים קטנה, חנות כלי בית ומלאכה בסגנון יפני ומתחם בשם 芳釀所 עם אוכל, חנויות ותערוכות. מה שמוצג משתנה כל הזמן, ולכן אין טעם לתכנן.",
-    "אני אוהבת את המקום הזה יותר ביום חול קצת אפור, כשהוא חצי ריק. בסופי שבוע הוא נהיה יריד.",
-    "זה גם מקלט טוב ביום גשם: עוברים מאולם לאולם ומחכים שזה ייגמר ליד כוס קפה. מי שאין לה סבלנות לתערוכות יכולה להסתפק בחצי שעה בין הלבנים ולהמשיך הלאה."
-   ],
-   "tip": "לפני שמשלמים על תערוכה מציצים באתר של המתחם. חלק מהתערוכות חינם.",
-   "category": "art",
-   "tags": [
-    "תערוכות",
-    "עיצוב",
-    "גשם"
-   ],
-   "coords": [
-    25.0446,
-    121.5292
-   ],
-   "address": "台北市中正區八德路一段1號",
-   "sources": [
-    {
-     "title": "華山1914文化創意產業園區 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E8%8F%AF%E5%B1%B11914%E6%96%87%E5%8C%96%E5%89%B5%E6%84%8F%E7%94%A2%E6%A5%AD%E5%9C%92%E5%8D%80",
-     "lang": "zh"
-    },
-    {
-     "title": "松菸、華山文創園區攻略 - 微笑台灣",
-     "url": "https://smiletaiwan.cw.com.tw/article/8986",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "מפעל אלכוהול ישן עם חנויות ותערוכות. כיף לשוטט בלי לקנות כרטיס.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מטרו לתחנת Zhongxiao Xinsheng, יציאה 1, 3-5 דקות הליכה. מתחנת Shandao Temple, יציאה 6, 5-10 דקות.",
-   "story": "ב-1914 הוקמה כאן חברה יפנית לייצור סאקה ומשקאות, ואחר כך עבר המפעל לידי המונופול הממשלתי וייצר אלכוהול אורז ויינות פרי. ב-1987 עבר הייצור לטאויואן והמקום ננטש. ב-1997 להקת תיאטרון העלתה כאן הצגה בלי רשות ומנהלה נעצר, והסערה עזרה להפוך את המקום למתחם אמנות.",
-   "do": [
-    {
-     "t": "החזית",
-     "x": "מתחילים ברחבה שפונה לצומת, שם לרוב יש דוכנים או מיצב."
-    },
-    {
-     "t": "המחסנים",
-     "x": "עוברים בין מבני הלבנים ונכנסים לכל דלת פתוחה."
-    },
-    {
-     "t": "חנויות",
-     "x": "小時光 לספרים ו-小器 לכלים יפניים."
-    }
-   ],
-   "best": "אחר צהריים באמצע השבוע. בסופי שבוע יש יותר שווקים והופעות, וגם יותר אנשים.",
-   "crowd": "זוגות, משפחות עם ילדים וכלבים, סטודנטים ומטיילים. בסופי שבוע עמוס.",
-   "fame": 4,
-   "touristy": 3,
-   "rain": true,
-   "duration": "שעה וחצי"
-  },
-  {
-   "id": "taipei-songshan",
-   "name": {
-    "he": "מתחם מפעל הטבק סונגשאן",
-    "local": "松山文創園區",
-    "en": "Songshan Cultural and Creative Park"
-   },
-   "summary": "מפעל סיגריות משנות השלושים עם מסדרונות ארוכים, גינה ובריכה. היום יש בו תערוכות עיצוב וחנויות קטנות.",
-   "body": [
-    "זה המתחם לאנשים שאוהבים קווים ישרים: אריחים, חלונות ארוכים ומסדרונות שנמשכים עד שהעין מתעייפת. **השטח הפתוח נגיש בכל היום**, והגינה היא מקום טוב לשבת בו עם משהו קר.",
-    "יש חנויות של מותגים קטנים, תערוכות מתחלפות וחנות ספרים של רשת אסליטה. באוקטובר ובנובמבר מתקיים פסטיבל עיצוב של המקום.",
-    "אם יש לך זמן רק לאחד משני מפעלי התרבות, בחואה-שאן קורה יותר וסונגשאן נעים יותר.",
-    "זה לא מקום של יום שלם. שעה של הליכה איטית, ספסל, ואז ממשיכים לארוחה. מי שמצלמת תמצא כאן משחקי אור וצל טובים בלי לחכות שמישהו יזוז."
-   ],
-   "tip": "מגיעים דרך רחוב 菸廠路 ולא דרך הקניון הסמוך, ואז רואים קודם את המפעל.",
-   "category": "art",
-   "tags": [
-    "עיצוב",
-    "אדריכלות",
-    "גינה"
-   ],
-   "coords": [
-    25.0437,
-    121.5608
-   ],
-   "address": "台北市信義區光復南路133號",
-   "sources": [
-    {
-     "title": "松山文創園區 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E6%96%87%E5%89%B5%E5%9C%92%E5%8D%80",
-     "lang": "zh"
-    },
-    {
-     "title": "松菸、華山文創園區攻略 - 微笑台灣",
-     "url": "https://smiletaiwan.cw.com.tw/article/8986",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "שקט וירוק יותר מחואה-שאן, טוב לעיצוב ולמנוחה ליד המים.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מטרו בקו הכחול לתחנת Sun Yat-Sen Memorial Hall, יציאה 5, כ-600 מטר, או Taipei City Hall, יציאה 2, כ-900 מטר.",
-   "story": "המפעל נחנך ב-1939 בתקופה היפנית ויוצרו בו סיגריות. הוא תוכנן כמו כפר תעשייתי, עם מקלחות, מרפאה, חדר הנקה ומעון לילדי העובדות. אחרי המלחמה המשיך לייצר עשרות שנים, עם כאלפיים עובדים בשיא, ונסגר ב-1998. היום הוא נמצא ליד קניון ואצטדיון חדשים, וההבדל בין הישן לחדש בולט.",
-   "do": [
-    {
-     "t": "המסדרונות",
-     "x": "הולכים לאורך הבניין הראשי ומסתכלים על פרטי האריחים."
-    },
-    {
-     "t": "הבריכה",
-     "x": "יושבים ליד המים בחצר."
-    },
-    {
-     "t": "החנויות",
-     "x": "מדפדפים בין המותגים הקטנים ובחנות הספרים."
-    }
-   ],
-   "best": "אחר הצהריים המאוחר, כשהאור נכנס למסדרונות. בסופי שבוע יש יותר דוכנים.",
-   "crowd": "תושבים, סטודנטים לעיצוב וצלמים. פחות עמוס מחואה-שאן.",
-   "fame": 3,
-   "touristy": 2,
-   "rain": true,
-   "duration": "שעה"
-  },
-  {
-   "id": "taipei-jianguo",
-   "name": {
-    "he": "שוקי הפרחים והג'ייד של ג'ייאנגוו",
-    "local": "建國假日花市・玉市",
-    "en": "Jianguo Holiday Flower and Jade Markets"
-   },
-   "summary": "בסופי שבוע החניון שמתחת לגשר מתרוקן ממכוניות ומתמלא בסחלבים, עצי בונסאי ודוכני ג'ייד.",
-   "body": [
-    "בשישי בערב מפנים את המכוניות, ובבוקר שבת יש כאן **חצי קילומטר של צמחים** בצל הגשר. סחלבים, קקטוסים, עציצים זעירים וכלים לגינון.",
-    "בקטע הסמוך פועל שוק הג'ייד, עם שולחנות של אבנים, צמידים ותכשיטים. אם את לא מבינה בג'ייד, ואת כנראה לא, קני רק דברים שאת אוהבת ובמחיר שלא יכאב אם האבן היא זכוכית.",
-    "מכאן עוברים את הכביש לפארק דאאן ויושבים על הדשא.",
-    "גם מי שלא קונה כלום תהנה: המוכרים מרססים מים, מישהו מתווכח על שורש של בונסאי, והגשר למעלה שומר מהשמש. לכי בנחת, המעברים צרים. אם השבוע שלך מסתיים בלי תוכנית, זו תוכנית."
-   ],
-   "tip": "צמחים חיים לא עוברים בטיסות, אז מצטלמים איתם ומשאירים אותם שם. זרעים וכלים קטנים בודקים לפי כללי היבוא של היעד.",
-   "category": "shop",
-   "tags": [
-    "סופי שבוע",
-    "שוק",
-    "פרחים"
-   ],
-   "coords": [
-    25.0353,
-    121.5376
-   ],
-   "address": "台北市大安區建國南路一段",
-   "sources": [
-    {
-     "title": "台北市建國假日花市 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97%E5%B8%82%E5%BB%BA%E5%9C%8B%E5%81%87%E6%97%A5%E8%8A%B1%E5%B8%82",
-     "lang": "zh"
-    },
-    {
-     "title": "Jianguo Holiday Flower Market - TravelKing",
-     "url": "https://www.travelking.com.tw/eng/tourguide/scenery102488.html",
-     "lang": "en"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "שוק שמתקיים רק בסופי שבוע, מתחת לגשר. צבע, ריח ומציאות קטנות.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מטרו לתחנת Daan Park בקו האדום, או לתחנת Daan בקו החום, והולכים ברחוב Xinyi עד רחוב Jianguo S.",
-   "story": "שוק פרחים של חגים וסופי שבוע נפתח בעיר כבר ב-1976, ונדד ממקום למקום. ב-1982, כשנגמרה בניית הגשר הזה, הוצע לנצל את החלל שמתחתיו. בדצמבר באותה שנה התחילו למכור, ובמהרה נעשה לאחד משוקי הצמחים הגדולים בעולם באוויר הפתוח. היום קשה לדמיין שביום חול חונות כאן מכוניות.",
-   "do": [
-    {
-     "t": "שוק הפרחים",
-     "x": "הולכים לאורך השורה בין Xinyi ל-Renai."
-    },
-    {
-     "t": "שוק הג'ייד",
-     "x": "ממשיכים לקטע הסמוך ומסתכלים לפני שנוגעים."
-    },
-    {
-     "t": "פארק דאאן",
-     "x": "מסיימים בספסל מתחת לעצים."
-    }
-   ],
-   "best": "שבת או ראשון בבוקר. אחר הצהריים צפוף יותר.",
-   "crowd": "גננים חובבים, משפחות ואספני ג'ייד מבוגרים עם פנסים קטנים.",
-   "fame": 3,
-   "touristy": 2,
-   "rain": true,
-   "hours": "שבת וראשון 9:00-18:00",
-   "closed": "ימי שני עד שישי",
-   "price": "חינם",
-   "priceAmount": 0,
-   "duration": "שעה וחצי"
-  },
-  {
-   "id": "taipei-botanical",
-   "name": {
-    "he": "הגן הבוטני ונאנהאי",
-    "local": "臺北植物園・南海學園",
-    "en": "Taipei Botanical Garden and Nanhai"
-   },
-   "summary": "גן בוטני ותיק עם בריכת לוטוס, דקלים גבוהים ובתי עץ יפניים, ליד המוזיאון להיסטוריה.",
-   "body": [
-    "בתוך מרכז העיר יש **שטח של כ-80 דונם של עצים**, ורוב מי שעובר בטאיפיי לא נכנס אליו. שבילים מוצלים, בריכת לוטוס, אזורי במבוק וגן צמחים שמופיעים בספרות הסינית.",
-    "בפינות הגן יש מבנים ישנים: אולם ממשל מתקופת שושלת צ'ינג שהועבר לכאן, וארכיון צמחים מהתקופה היפנית. בית עץ יפני עם גן אבנים יבש נמצא ליד הבריכה.",
-    "הלוטוס בקיץ, אבל בקיץ חם. אני הייתי באה בבוקר של מאי ויושבת מול המים.",
-    "זה לא יעד שחוצים בשבילו את העיר, אבל כשאת כבר באזור או צריכה הפסקה מרעש, הוא בדיוק הדבר. כאן הייתי יושבת שעה עם משהו לקרוא ולא עושה כלום. צמוד אליו המוזיאון להיסטוריה, למי שיש לה עוד כוח."
-   ],
-   "tip": "בגזעים של כמה דקלים מלכותיים עדיין רואים חורים מפגזים ממלחמת העולם השנייה.",
-   "category": "history",
-   "tags": [
-    "גינה",
-    "לוטוס",
-    "שקט"
-   ],
-   "coords": [
-    25.0323,
-    121.5095
-   ],
-   "address": "台北市中正區南海路53號",
-   "sources": [
-    {
-     "title": "台北植物園 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97%E6%A4%8D%E7%89%A9%E5%9C%92",
-     "lang": "zh"
-    },
-    {
-     "title": "國立歷史博物館 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%AB%8B%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "שעה ירוקה ושקטה באמצע העיר, עם כמה מבנים היסטוריים בפנים.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12,
-    5,
-    6
-   ],
-   "access": "מטרו לתחנת Xiaonanmen בקו הירוק, ומשם הליכה קצרה דרומה.",
-   "story": "ב-1895 בחרו היפנים בשטח של הצבא ליד השער הדרומי הקטן ופתחו בו משתלה. ב-1921 קיבל המקום את השם גן בוטני, והמטרה הייתה ללמוד צמחים טרופיים לקראת ההתפשטות לדרום-מזרח אסיה. לכן יש כאן כל כך הרבה דקלים שלא צומחים באי מעצמם.",
-   "do": [
-    {
-     "t": "בריכת הלוטוס",
-     "x": "מתחילים במים, ליד הצד של המוזיאון להיסטוריה."
-    },
-    {
-     "t": "בית 323",
-     "x": "南門町三二三, בית עץ עם גן אבנים. רביעי עד ראשון 9:30-16:30."
-    },
-    {
-     "t": "הדקלים",
-     "x": "מחפשים את סימני הפגזים בגזעים."
-    }
-   ],
-   "best": "מוקדם בבוקר, כשקשישים עושים תרגילים ויש צל.",
-   "crowd": "תושבים מבוגרים, ציירים, צלמי ציפורים ומעט תיירים.",
-   "fame": 2,
-   "touristy": 1,
-   "hidden": true,
-   "price": "הגן חינם",
-   "priceAmount": 0,
-   "duration": "שעה"
-  },
-  {
-   "id": "taipei-zoo",
-   "name": {
-    "he": "גן החיות של טאיפיי",
-    "local": "臺北市立動物園",
-    "en": "Taipei Zoo"
-   },
-   "summary": "גן חיות גדול על מדרונות מיוערים, שמסודר לפי אזורי העולם. צמוד לתחנה התחתונה של הרכבל למאוקונג.",
-   "body": [
-    "הגן משתרע על שטח גדול, ולכן **בוחרים שניים או שלושה אזורים ולא מנסים הכול**. אזור החיות של טאיוואן הוא הבחירה שלי, כי אותן לא תראי במקום אחר: דוב שחור מקומי ופנגולין.",
-    "החיות מוצגות בתוך נוף שמחקה את סביבתן, ולא בכלובים צפופים, אז לפעמים צריך לחפש אותן. ביום חם רובן ישנות, ובצדק.",
-    "רכבת פנימית חוסכת את העלייה, ואחרי הגן אפשר לעלות ברכבל לתה.",
-    "אם באת לטאיוואן בשביל אוכל ומקדשים, אפשר לוותר עליו בלב שלם. אם את מהאנשים שנעצרים ליד כל חתול, קחי חצי יום. אל תשכחי מים, גם בחורף הלחות מורגשת."
-   ],
-   "tip": "מתחילים ברכבת הפנימית אל החלק העליון ויורדים ברגל. כך הולכים רק בירידה.",
-   "category": "animals",
-   "tags": [
-    "חיות",
-    "משפחות",
-    "רכבל"
-   ],
-   "coords": [
-    24.9986,
-    121.58
-   ],
-   "address": "台北市文山區新光路二段30號",
-   "sources": [
-    {
-     "title": "臺北市立動物園 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%8B%95%E7%89%A9%E5%9C%92",
-     "lang": "zh"
-    },
-    {
-     "title": "貓空纜車票種介紹",
-     "url": "https://www.gondola.taipei/cp.aspx?n=9D2297A39C28B002",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "גן חיות גדול וירוק בסוף קו מטרו. כדאי רק אם חיות באמת מדברות אלייך.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "access": "מטרו בקו החום (Wenhu) עד התחנה האחרונה Taipei Zoo.",
-   "story": "גן החיות התחיל ב-1914 כעסק פרטי קטן של יפני באזור יואנשאן, והשלטונות קנו אותו כעבור שנה. כשכבר לא היה איפה לגדול, עבר ב-1986 לגבעות מוג'ה. דובי הפנדה שהגיעו מסין ב-2008 ונחשפו לקהל ב-2009 הביאו תורים של ממש. היום חיים בו יותר מ-300 מינים.",
-   "do": [
-    {
-     "t": "אזור טאיוואן",
-     "x": "ליד הכניסה, החיות המקומיות."
-    },
-    {
-     "t": "בית הפנדה",
-     "x": "大貓熊館, מבנה מקורה שנוח גם כשמטפטף."
-    },
-    {
-     "t": "בית הפנגולין",
-     "x": "穿山甲館, מבנה שעוצב בהשראת הפנגולין ומציג את יער הגשם."
-    }
-   ],
-   "best": "בוקר של יום חול קריר, כשהחיות ערות.",
-   "crowd": "משפחות טאיוואניות וכיתות. בסופי שבוע מלא בעגלות.",
-   "fame": 4,
-   "touristy": 2,
-   "duration": "שלוש שעות",
-   "safety": "חלק מאזור יער הגשם סגור לשיפוץ מאז דצמבר 2026, ולכן ייתכן שלא תראי את הנמר המלאי והטפיר."
-  },
-  {
-   "id": "taipei-chifeng",
-   "name": {
-    "he": "רחוב צ'יפנג",
-    "local": "赤峰街",
-    "en": "Chifeng Street"
-   },
-   "summary": "סמטאות של מוסכים וחנויות ברזל שהתמלאו בבתי קפה, מאפיות קטנות וחנויות עיצוב. המקום להיות בו בלי תוכנית.",
-   "body": [
-    "בקומת קרקע אחת אופים לחמניות קינמון, בדלת הבאה עדיין מפרקים חלקי מתכת. **זה רחוב לשוטט בו בין 12:00 ל-18:00**, כשרוב המקומות פתוחים.",
-    "הייתי בוחרת מתוק אחד וישיבה אחת, לא שלושה. לכל מקום יום סגירה משלו, אז אם משהו נעול פשוט ממשיכים לסמטה הבאה.",
-    "אם יורד גשם, ליד תחנת Zhongshan יש מעבר תת-קרקעי ארוך עם חנויות ספרים.",
-    "מי שמגיעה בבוקר תמצא בעיקר תריסים סגורים ומוסכים, אז אל תקדימי. אני אוהבת שהרחוב לא ניקה לגמרי את עצמו: עדיין יש שמן על המדרכה ליד ויטרינה עם עוגות שכבות, ושניהם מרגישים כאן בבית."
-   ],
-   "tip": "ל-時飴, מקום עוגות השכבות ברחוב 赤峰街 8巷, מגיעים מוקדם. העוגות נוטות להיגמר.",
-   "category": "cafe",
-   "tags": [
-    "בתי קפה",
-    "קינוחים",
-    "סמטאות"
-   ],
-   "coords": [
-    25.0549,
-    121.5196
-   ],
-   "address": "台北市大同區赤峰街",
-   "sources": [
-    {
-     "title": "中山赤峰街必吃清單 - 食尚玩家",
-     "url": "https://supertaste.tvbs.com.tw/food/346312",
-     "lang": "zh"
-    },
-    {
-     "title": "打鐵仔街 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E6%89%93%E9%90%B5%E4%BB%94%E8%A1%97",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "בתי קפה קטנים, מאפים ואטריות בסמטאות, בקצב של אחר צהריים.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "בין תחנות Zhongshan ו-Shuanglian בקו האדום, כ-5 דקות מיציאה 5 של Zhongshan.",
-   "story": "האזור היה פעם מוקד של נפחים וסוחרי מתכת. אחרי הקמת תחנת הרכבת שואנגליין הביאו לכאן ספינות שיצאו משימוש, פירקו אותן ומכרו את החלקים, ומכאן הכינוי רחוב הברזל הישן. ברחוב צ'יפנג עצמו התפתח המסחר הזה אחרי המלחמה. השם החדש עוד לא מחק את הישן.",
-   "do": [
-    {
-     "t": "מתוק",
-     "x": "Miss V, לחמניות קינמון, 赤峰街 49巷22号, 11:00-19:00."
-    },
-    {
-     "t": "קפה",
-     "x": "登波, ברחוב 赤峰街 49巷25, 12:00-18:00. סגור ברביעי ובשישי."
-    },
-    {
-     "t": "אטריות",
-     "x": "阿田麵, קערה פשוטה ב-NT$70. ימי חול 10:00-15:00 בלבד."
-    }
-   ],
-   "best": "אחרי 14:00 באמצע השבוע, כשהמאפים עוד לא דורשים תור.",
-   "crowd": "צעירים מטאיוואן וזוגות, ובשנים האחרונות גם הרבה תיירים מהאזור.",
-   "fame": 3,
-   "touristy": 3,
-   "rain": false,
-   "duration": "שעתיים",
-   "eat": [
-    {
-     "he": "קנולי",
-     "local": "CANNOLI",
-     "x": "PAI PAI, 赤峰街 17巷5号, 12:00-19:45. הפיסטוק הוא הבחירה המקובלת."
-    },
-    {
-     "he": "מיאן-שיאן עם פירות ים",
-     "local": "麵線",
-     "x": "面線町, 赤峰街 49巷25号, 11:30-19:30, סגור בשלישי."
-    },
-    {
-     "he": "פנקייק מהמחבת",
-     "local": "鬆餅",
-     "x": "敘 XHALE, 赤峰街 35-1, בערך NT$280. סגור בשני."
-    }
-   ]
-  },
-  {
-   "id": "taipei-miniatures",
-   "name": {
-    "he": "מוזיאון המיניאטורות",
-    "local": "袖珍博物館",
-    "en": "Miniatures Museum of Taiwan"
-   },
-   "summary": "מרתף בבניין משרדים, מלא בתי בובות וסצנות זעירות בקנה מידה של 1:12. מקלט טוב מגשם.",
-   "body": [
-    "יורדים קומה בבניין אפרורי ומוצאים אחוזות עם נברשות בגודל ציפורן. **הפריט המפורסם הוא אחוזת הוורדים**, בית ענק שנבנה במשך יותר מארבע שנים.",
-    "יש סצנות ממסעות גוליבר, בית בובות עם טלוויזיה שעובדת, דמויות מאנימציה יפנית ופיסול בביצים. הרבה מהבתים נבנו מחומרי בניין אמיתיים, ולכן שווה להתקרב.",
-    "זה מקום קטן. שעה מספיקה, ואז העיניים צריכות משהו בגודל רגיל.",
-    "זה לא המוזיאון שיספר לך משהו על טאיוואן, ורוב הסצנות אירופיות ואמריקאיות. באים בשביל הסבלנות המטורפת של מי שבנה כיסא בגודל גרגר אורז. אני הייתי שומרת אותו לאחר צהריים שבו הגשם לא מתכוון להפסיק."
-   ],
-   "tip": "מי שמגיעה עם מזוודה או עגלה: יציאה 4 עם דרגנוע, יציאה 2 עם מעלית.",
-   "category": "art",
-   "tags": [
-    "מיניאטורות",
-    "בית בובות",
-    "גשם"
-   ],
-   "coords": [
-    25.0503,
-    121.5362
-   ],
-   "address": "台北市中山區建國北路一段96號B1",
-   "sources": [
-    {
-     "title": "袖珍博物館 - 輕旅行",
-     "url": "https://travel.yam.com/article/128158",
-     "lang": "zh"
-    },
-    {
-     "title": "袖珍博物館 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E8%A2%96%E7%8F%8D%E5%8D%9A%E7%89%A9%E9%A4%A8",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "עולם זעיר במרתף ממוזג. חמוד ומדויק, פחות טאיוואני.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מטרו לתחנת Songjiang Nanjing, כ-8 דקות מיציאה 4.",
-   "story": "המייסד, לין וון-ז'ן, נתקל ביצירה זעירה באמסטרדם בנסיעת עבודה ונדלק. מ-1993 אספו הוא ואשתו בתים, רהיטים ואביזרים מאנגליה, מארצות הברית, מקנדה ומיפן. המוזיאון נפתח במרץ 1997, והיה הראשון מסוגו באסיה. חלק מהיצירות נעשו בידי אמני מיניאטורה מהשורה הראשונה. היום מוצגות בו יותר מ-200 עבודות.",
-   "do": [
-    {
-     "t": "אחוזת הוורדים",
-     "x": "מחפשים את הבית הגדול ועוברים חדר חדר."
-    },
-    {
-     "t": "סצנות",
-     "x": "עיר מערבית בסערת ברקים, המוצג הגדול ביותר."
-    },
-    {
-     "t": "הקטן ביותר",
-     "x": "מכרה בתוך עץ, בקנה מידה 1:120."
-    }
-   ],
-   "best": "אמצע השבוע, כשאין הרבה משפחות סביב הבתים.",
-   "crowd": "משפחות, זוגות וחובבי מלאכת יד. שקט בדרך כלל.",
-   "fame": 2,
-   "touristy": 2,
-   "hidden": true,
-   "rain": true,
-   "price": "NT$250, מוזל NT$200",
-   "priceAmount": 250,
-   "hours": "10:00-18:00",
-   "closed": "ימי שני",
-   "duration": "שעה"
-  },
-  {
-   "id": "taipei-qingshui-herbs",
-   "name": {
-    "he": "מקדש צ'ינגשוויי וסמטת העשבים",
-    "local": "艋舺清水巖・青草巷",
-    "en": "Bangka Qingshui Temple and Herb Alley"
-   },
-   "summary": "מקדש ישן ושקט של מהגרים ממחוז אנשי, וסמטה צרה של חנויות עשבי מרפא. ההמשך הטוב לביקור בלונגשאן.",
-   "body": [
-    "אחרי לונגשאן רוב האנשים חוזרים למטרו. אם תפני לכיוון ההפוך תגיעי **למקדש שנחשב, יחד עם לונגשאן ובאואן, לאחד משלושת הגדולים של העיר הישנה**, ובדרך כלל כמעט ריק.",
-    "סמטת העשבים היא ממש כזו: ערימות של עלים טריים ומיובשים, ריח ירוק חזק ומשקה צמחים קר למי שמעזה. הוא מר. שלא תגידי שלא הזהרתי.",
-    "רובע וואנחואה מחוספס, אז הייתי באה באור יום.",
-    "שלושת הדברים כאן, מקדש, עשבים ורחוב ישן, לוקחים פחות משעה. זה בדיוק הגודל הנכון אחרי לונגשאן, לפני שנוסעים לאכול. ובמקדש עצמו אפשר לשבת בצד בלי שמישהו ידחף אותך עם מקל סלפי."
-   ],
-   "tip": "בכניסה למקדש מסתכלים על עמודי הדרקון. זוג מהם הוא כל מה שתרמו התוקפים שהבטיחו לבנות את המקדש מחדש.",
-   "category": "history",
-   "tags": [
-    "מקדש",
-    "עשבים",
-    "וואנחואה"
-   ],
-   "coords": [
-    25.0402,
-    121.5028
-   ],
-   "address": "台北市萬華區康定路81號",
-   "sources": [
-    {
-     "title": "艋舺清水巖 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E8%89%8B%E8%88%BA%E6%B8%85%E6%B0%B4%E5%B7%96",
-     "lang": "zh"
-    },
-    {
-     "title": "青草巷 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E8%8D%89%E5%B7%B7",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "שתי דקות מלונגשאן ובלי הקהל. היסטוריה וריחות של שוק ישן.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מטרו בקו הכחול לתחנת Longshan Temple. סמטת העשבים ליד מקדש לונגשאן, וצ'ינגשוויי כמה דקות צפונה.",
-   "story": "מהגרים מאנשי שבדרום סין הביאו לכאן את הנזיר הקדוש צ'ינגשוויי, ובנו לו מקדש שהושלם ב-1790. ב-1853, בקרב בין קבוצות מהגרים, דרשו התוקפים לשרוף את המקדש כדי לעבור דרכו, והבטיחו לבנות אותו מחדש. בסוף תרמו רק זוג עמודים, והקהילה גייסה כסף ובנתה בעצמה. האולם האחורי נשרף ב-1940 ולא נבנה מאז.",
-   "do": [
-    {
-     "t": "סמטת העשבים",
-     "x": "עוברים לאט ומריחים. מי שרוצה טועמת תה צמחים קר."
-    },
-    {
-     "t": "מקדש צ'ינגשוויי",
-     "x": "נכנסים לאולם הקדמי ולאולם המרכזי, שניהם שוקמו."
-    },
-    {
-     "t": "הסמטה שמאחור",
-     "x": "祖師廟後街, שם נולד הפסל הואנג טו-שוויי."
-    }
-   ],
-   "best": "בבוקר, כשהחנויות בסמטה עובדות.",
-   "crowd": "תושבים מבוגרים, קונים של עשבים ומעט מאוד תיירים.",
-   "fame": 2,
-   "touristy": 1,
-   "hidden": true,
-   "safety": "בוואנחואה יש אנשים שחיים ברחוב. ביום זה בסדר, בלילה מאוחר עדיף לא לשוטט בסמטאות.",
-   "duration": "45 דקות"
-  },
-  {
-   "id": "taipei-beimen",
-   "name": {
-    "he": "השער הצפוני ובית האבן של פוטאי",
-    "local": "北門・撫臺街洋樓",
-    "en": "North Gate and Futai Street Mansion"
-   },
-   "summary": "השער האחרון שנשמר כמעט כמו שהיה מחומת טאיפיי, ולידו בית אבן מ-1910 ששרד בין הבניינים החדשים.",
-   "body": [
-    "אפשר לעבור כאן בעשר דקות או בחצי שעה. **השער מ-1884 הוא השמור ביותר מבין שערי העיר**: קוביית לבנים אטומה, שתי קומות, וגג עץ. הוא נראה קטן ועקשן בין הכבישים.",
-    "כמה צעדים משם עומד בית עם קשתות אבן למטה, קומת עץ למעלה וגג עם חלונות. המקומיים קראו לו בית האבן. על שניהם מסתכלים מבחוץ, ולכן זה לא תלוי בשעות.",
-    "זו תחנת ביניים טובה בדרך לרחוב דיהואה.",
-    "אין כאן סיפור גדול להעביר בו אחר צהריים, ולכן אני מתייחסת אליו כתחנה בדרך. אבל אם את אוהבת לראות איך עיר בלעה את העבר שלה והשאירה שתי חתיכות, זה מקום טוב להסתכל."
-   ],
-   "tip": "ליד תקרת הקשתות של בית האבן מסתכלים למעלה: לוחות העץ מסודרים בדגם מעוינים.",
-   "category": "history",
-   "tags": [
-    "חומה",
-    "אדריכלות",
-    "קצר"
-   ],
-   "coords": [
-    25.0477,
-    121.511
-   ],
-   "address": "台北市中正區延平南路26號",
-   "sources": [
-    {
-     "title": "臺北撫臺街洋樓 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E6%92%AB%E8%87%BA%E8%A1%97%E6%B4%8B%E6%A8%93",
-     "lang": "zh"
-    },
-    {
-     "title": "Taipei North Gate - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Taipei_North_Gate",
-     "lang": "en"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "עצירה קצרה למי שאוהבת שרידים של עיר ישנה, בדרך לדאדאוצ'נג.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מטרו לתחנת Beimen בקו הירוק. גם כ-10 דקות ברגל מהתחנה המרכזית.",
-   "story": "טאיפיי של שושלת צ'ינג הייתה מוקפת חומה. היפנים פירקו אותה כדי לסלול שדרות, ואת השער הזה השאירו. ב-1910 בנתה כאן חברת קבלנות יפנית משרד, שהיה אחר כך חנות אלכוהול, מערכת עיתון ומגורים, ושרד שריפה בשנת 2000. היום עומדים שניהם בין כבישים ובנייני משרדים.",
-   "do": [
-    {
-     "t": "השער",
-     "x": "מקיפים אותו ומסתכלים על הפתחים הצרים."
-    },
-    {
-     "t": "בית האבן",
-     "x": "חוצים אל רחוב Yanping S. ומוצאים את מספר 26."
-    },
-    {
-     "t": "צפונה",
-     "x": "ממשיכים ברגל אל דאדאוצ'נג."
-    }
-   ],
-   "best": "לפנות ערב, כשהשער מואר.",
-   "crowd": "עוברי אורח, צלמים וחובבי היסטוריה.",
-   "fame": 2,
-   "touristy": 2,
-   "hidden": true,
-   "price": "חינם מבחוץ",
-   "priceAmount": 0,
-   "duration": "20 דקות"
-  },
-  {
-   "id": "taipei-water-park",
-   "name": {
-    "he": "גונגוואן ומוזיאון מי השתייה",
-    "local": "公館・自來水博物館",
-    "en": "Gongguan and the Museum of Drinking Water"
-   },
-   "summary": "תחנת שאיבה יפנית עם עמודים וכיפה, שנראית כמו ארמון קטן, בפארק מים ליד אוניברסיטה ושוק אוכל.",
-   "body": [
-    "מי היה מאמין שמשאבות מים מקבלות חזית כזו. **מבנה התחנה מ-1908, עם שורת עמודים מעוגלת**, הוא אחד הרקעים האהובים לצילומי חתונה בעיר, ובפנים נשארו המכונות.",
-    "הפארק שסביבו כולל גם מתקני מים בקיץ ואורות בחג המולד. אני באה בשביל הבניין, ואחריו הולכת לאכול בגונגוואן, שם המחירים מותאמים לסטודנטים.",
-    "מחברים אותו לכפר האמנים בגבעת האוצר, שנמצא באותו אזור.",
-    "זה מקום של צילום ושיטוט ולא של הסברים ארוכים. מי שרוצה יום מלא מוסיפה את שביל העץ של הגבעה, את כפר האמנים ואת שוק גונגוואן, וכולם קרובים זה לזה."
-   ],
-   "tip": "בקיץ הפארק מלא ילדים בבגדי ים. אם באת לצלם, עונה קרירה נוחה בהרבה.",
-   "category": "photo",
-   "tags": [
-    "אדריכלות",
-    "סטודנטים",
-    "צילום"
-   ],
-   "coords": [
-    25.0126,
-    121.53
-   ],
-   "address": "台北市中正區思源街1號",
-   "sources": [
-    {
-     "title": "Taipei Water Park - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Taipei_Water_Park",
-     "lang": "en"
-    },
-    {
-     "title": "臺北水源地唧筒室 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E6%B0%B4%E9%81%93%E6%B0%B4%E6%BA%90%E5%9C%B0",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "בניין יפה לצילום ושכונת סטודנטים זולה. כחצי יום יחד עם כפר האמנים.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "access": "מטרו בקו הירוק לתחנת Gongguan, ומשם ברגל.",
-   "story": "ב-1895 איבדו היפנים בטאיוואן הרבה יותר חיילים ממחלות מאשר בקרבות. מהנדס סקוטי בשם ברטון תכנן לעיר מים נקיים: שאיבה מהנהר, סינון ובריכה על ההר שממנה המים יורדים לבתים. ב-1909 המערכת התחילה לעבוד ושירתה כ-120 אלף איש. היום המבנה הוא חלק מפארק מים עירוני ומציג איך העיר שתתה לפני מאה שנה.",
-   "do": [
-    {
-     "t": "חזית התחנה",
-     "x": "מתחילים מבחוץ, עם העמודים."
-    },
-    {
-     "t": "אולם המשאבות",
-     "x": "נכנסים לראות את המכונות הישנות."
-    },
-    {
-     "t": "גונגוואן",
-     "x": "חוזרים לסמטאות שליד התחנה לאכול."
-    }
-   ],
-   "best": "אחר צהריים של יום חול.",
-   "crowd": "זוגות בצילומים, משפחות וסטודנטים.",
-   "fame": 2,
-   "touristy": 2,
-   "hidden": true,
-   "duration": "שעה"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "taipei-jingmei",
-   "name": {
-    "he": "פארק הזיכרון לטרור הלבן בג'ינגמיי",
-    "local": "白色恐怖景美紀念園區",
-    "en": "Jing-Mei White Terror Memorial Park"
-   },
-   "summary": "בית המעצר ובית הדין הצבאי מתקופת השלטון הצבאי, פתוחים היום כמוזיאון. תאים, אולם משפט וסיפורים של מי שישבו שם.",
-   "body": [
-    "זה לא בילוי, וזה בסדר. **עוברים בתאים, במסדרונות ובאולם המשפט** שבו נשפטו ב-1980 מנהיגי המחאה של קאושיונג, שחלקם נעשו אחר כך מראשי המדינה.",
-    "על אנדרטת אבן שחורה חקוקים אלפי שמות. ליד חלקם קוד שמוביל לתיק בארכיון.",
-    "אחרי היכל צ'יאנג זה משלים את התמונה מהצד השני. הייתי משאירה את הערב קל, שוק אוכל ושום מוזיאון נוסף.",
-    "כדאי להקדיש לו שעתיים ולא לדחוף אותו בין שני דברים אחרים. אם יש לך חברה מטאיוואן שמוכנה לדבר על זה, השיחה אחרי הביקור שווה לא פחות מהביקור.",
-    "אין צורך לראות כל חדר. כדאי לתת זמן לתא אחד ולקרוא סיפור של אדם אחד עד הסוף."
-   ],
-   "tip": "את סרט המציאות המדומה על האסירים צריך להזמין מראש. אם זה מעניין אותך, סדרי אותו לפני שאת יוצאת.",
-   "category": "history",
-   "tags": [
-    "זכויות אדם",
-    "בית כלא",
-    "היסטוריה"
-   ],
-   "coords": [
+   "en": "Jing-Mei White Terror Memorial Park",
+   "local": "白色恐怖景美紀念園區",
+   "he": "פארק הזיכרון לטרור הלבן בג'ינגמיי",
+   "ll": [
     24.9883,
     121.5322
    ],
+   "cat": "history",
+   "art": "garden",
    "address": "新北市新店區復興路131號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 20,
+   "short": "Martial-law detention centre, now a museum",
+   "desc": "Not a fun outing, and that is fine: you walk the cells, corridors and courtroom of the military era. A black stone memorial carries thousands of names. It completes the picture after the Chiang Memorial Hall. Keep your evening light.",
+   "do": [
+    {
+     "t": "Ren-ai building",
+     "x": "Cells, a workshop and a visiting room."
+    },
+    {
+     "t": "First courtroom",
+     "x": "Where leaders of the Kaohsiung protests were tried in 1980; some later led the country."
+    },
+    {
+     "t": "The memorial",
+     "x": "Walk along the names, and read one person's story to the end."
+    }
+   ],
+   "eat": [],
+   "story": "From 1949 the island lived under military rule. Civilians were arrested, court-martialled and jailed for what they read or said, or whom they knew. The security command's detention centre and court stood here. It joined the National Human Rights Museum in 2018.",
+   "best": "A weekday, arriving by early afternoon so you are not rushed. Allow two hours.",
+   "tip": "The virtual reality film about the prisoners must be booked ahead, so arrange it before you set out.",
+   "skip": null,
+   "getThere": "MRT green line to Dapinglin, then walk northwest.",
+   "hours": "9:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "國家人權博物館",
@@ -2283,10 +1884,120 @@
      "lang": "en"
     }
    ],
-   "checked": "2026-12-25",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-nanjichang",
+   "en": "Nanjichang Night Market",
+   "local": "南機場夜市",
+   "he": "שוק נאנג'יצ'אנג",
+   "ll": [
+    25.02851,
+    121.50602
+   ],
+   "cat": "food",
+   "art": "night",
+   "address": "台北市中正區中華路二段313巷",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12,
+    5,
+    9
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
    "fit": 4,
-   "fitWhy": "המקום להבין מה קרה כאן לפני הדמוקרטיה. כבד, וחשוב.",
-   "effort": "easy",
+   "rank": 21,
+   "short": "Local food market under old housing blocks",
+   "desc": "The name means south airfield, but there are no planes: just a modest market under old apartment blocks, with plastic tables, neighbours eating and very few tourists. Some stalls have Michelin recommendations at local prices. Menus have no English, so point.",
+   "do": [
+    {
+     "t": "Lanes 315 and 313",
+     "x": "Off Section 2 of Zhonghua Road, where most of the food is."
+    },
+    {
+     "t": "Three small dishes",
+     "x": "Spread the evening over three places rather than filling up at one."
+    },
+    {
+     "t": "Finish warm",
+     "x": "A vegetable roll and sesame oil chicken soup."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Baked flatbread",
+     "local": "燒餅",
+     "x": "The cart at number 5, lane 315, 16:30-20:00."
+    },
+    {
+     "name": "Steamed stinky tofu",
+     "local": "清蒸臭豆腐",
+     "x": "Stinky Boss, 6 lane 313, 11:00-22:30, closed Wednesdays."
+    },
+    {
+     "name": "Sesame oil chicken",
+     "local": "麻油雞",
+     "x": "A-Nan Sesame Oil Chicken, 34 lane 311, from 17:00, closed Mondays."
+    }
+   ],
+   "story": "Planes landed here under Japanese rule, before Songshan airport was built. After the war, housing went up, mostly for soldiers' families from China. Those without a trade opened stalls below their homes. It was recognised as a vendors' zone in 1986.",
+   "best": "Thursday or Friday around 17:30, when the daytime cart and evening stalls overlap.",
+   "tip": "Save dish names in Chinese and carry cash. Redevelopment agreed in October 2026 may move or close stalls around numbers 307-311.",
+   "skip": "Mondays and Wednesdays, when some of the best names are shut.",
+   "getThere": "MRT green line to Xiaonanmen, then about a kilometre south on foot or by bus along Zhonghua Road.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    },
+    {
+     "d": 3,
+     "part": true
+    }
+   ],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "台北南機場一日散策",
+     "url": "https://supertaste.tvbs.com.tw/food/359119",
+     "lang": "zh"
+    },
+    {
+     "title": "南機場夜市 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/南機場夜市",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-miniatures",
+   "en": "Miniatures Museum of Taiwan",
+   "local": "袖珍博物館",
+   "he": "מוזיאון המיניאטורות",
+   "ll": [
+    25.0503,
+    121.5362
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "台北市中山區建國北路一段96號B1",
    "months": [
     1,
     2,
@@ -2301,80 +2012,298 @@
     11,
     12
    ],
-   "access": "מטרו בקו הירוק לתחנת Dapinglin, ומשם הליכה לכיוון צפון-מערב.",
-   "story": "משנת 1949 חי האי תחת ממשל צבאי, ואזרחים נעצרו, נשפטו בבתי דין צבאיים ונכלאו בגלל דבר שקראו, אמרו, או אדם שהכירו. בשטח הזה ישבו בית המעצר ובית הדין של מפקדת הביטחון. ב-2018 עבר המקום למוזיאון הלאומי לזכויות אדם. חלק מהאסירים לשעבר מעורבים בשימור המקום.",
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 250,
+   "fame": 2,
+   "fit": 3,
+   "rank": 22,
+   "short": "Basement of tiny houses and scenes",
+   "desc": "Under a drab office block are mansions with fingernail-sized chandeliers, mostly at 1:12 scale and often built of real materials. Scenes are largely European and American, so it says little about Taiwan. Keep it for an afternoon when rain will not stop.",
    "do": [
     {
-     "t": "השער",
-     "x": "קירות בטון גבוהים עם פס שמיים צר, תכנון מ-2007."
+     "t": "Rose Mansion",
+     "x": "The famous piece, a huge house that took over four years to build."
     },
     {
-     "t": "בניין רן-איי",
-     "x": "仁愛樓: תאים, סדנה וחדר ביקורים."
+     "t": "Lightning town",
+     "x": "A western town in a thunderstorm, the largest exhibit."
     },
     {
-     "t": "אולם המשפט",
-     "x": "第一法庭, בית הדין הראשון."
-    },
-    {
-     "t": "האנדרטה",
-     "x": "עוברים לאורך השמות בסוף."
+     "t": "The smallest",
+     "x": "A mine inside a tree, at 1:120 scale."
     }
    ],
-   "best": "יום חול. להגיע עד תחילת אחר הצהריים, כדי שלא למהר.",
-   "crowd": "תלמידים, חוקרים, משפחות של אסירים ומעט מטיילים זרים.",
-   "fame": 2,
-   "touristy": 1,
-   "hidden": true,
-   "rain": true,
-   "hours": "9:00-17:00",
-   "duration": "שעתיים"
-  },
-  {
-   "id": "taipei-linjiang",
-   "name": {
-    "he": "שוק הלילה טונגחואה (לינג'יאנג)",
-    "local": "臨江街觀光夜市",
-    "en": "Tonghua (Linjiang) Night Market"
-   },
-   "summary": "שוק שכונתי קצר וצפוף, רבע שעה ברגל מטאיפיי 101. מקום לארוחת ערב של כמה ביסים אחרי היום במגדל.",
-   "body": [
-    "זה השוק שהייתי הולכת אליו כשבא לי לאכול טוב בלי לעשות מזה אירוע. רחוב אחד ארוך וסמטה שחוצה אותו בצורת צלב, ולמעלה ממאתיים דוכנים ומסעדונים. **הלב הוא בסמטה 50 של שדרה 39 ברחוב טונגחואה**: שם יושבים זה ליד זה הכופתאות המתוקות, מגש התבשילים הקרים והווק.",
-    "המקומיים קוראים לו טונגחואה, על שם הרחוב של הכניסה, ובשלטים כתוב לינג'יאנג. שני השמות נכונים, אז אל תתבלבלי במפה.",
-    "אין כאן הצגה למצלמות, ואם את מחפשת לוחות משחקים, דוכנים צבעוניים ומקדש בקצה, ראוחה עושה את זה טוב יותר. כאן באים לאכול. קחי מזומן קטן, תבואי רעבה, וקני מכל דוכן מנה אחת. זה טוב בעיקר ביום חול."
+   "eat": [],
+   "story": "Founder Lin Wen-jen saw a miniature in Amsterdam on a work trip and was hooked. From 1993 he and his wife collected houses and furniture from England, the United States, Canada and Japan. Opened in March 1997, it was Asia's first of its kind.",
+   "best": "Midweek, when fewer families crowd the houses.",
+   "tip": "With a suitcase or pushchair: exit 4 has an escalator, exit 2 a lift.",
+   "skip": null,
+   "getThere": "MRT to Songjiang Nanjing, about 8 minutes from exit 4.",
+   "hours": "10:00-18:00",
+   "closed": "Mondays",
+   "closedDays": [
+    {
+     "d": 1
+    }
    ],
-   "tip": "בשלושה דוכנים מרכזיים יש יום מנוחה בתחילת השבוע, וביניהם התבשילים הקרים של ליאנג-ג'י והווק של לואו-ג'י ביום שלישי.",
-   "category": "food",
-   "tags": [
-    "שוק לילה",
-    "אוכל רחוב",
-    "ליד 101"
-   ],
-   "coords": [
-    25.03,
-    121.5557
-   ],
-   "address": "臺北市大安區臨江街",
+   "price": "NT$250, concession NT$200",
+   "time": "1 hour",
+   "warn": null,
    "sources": [
     {
-     "title": "臨江街夜市必吃美食 - 兔兒毛毛",
-     "url": "https://twobunny.tw/linjiang-st-night-market/",
+     "title": "袖珍博物館 - 輕旅行",
+     "url": "https://travel.yam.com/article/128158",
      "lang": "zh"
     },
     {
-     "title": "臨江街夜市美食推薦2026 - Trip.com",
-     "url": "https://tw.trip.com/blog/linjiang-night-market/",
-     "lang": "zh"
-    },
-    {
-     "title": "臨江街夜市介紹 - AT台灣夜市",
-     "url": "https://atsunny.tw/linjiang-street-tourist-night-market-guide/",
+     "title": "袖珍博物館 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E8%A2%96%E7%8F%8D%E5%8D%9A%E7%89%A9%E9%A4%A8",
      "lang": "zh"
     }
    ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-botanical",
+   "en": "Taipei Botanical Garden and Nanhai",
+   "local": "臺北植物園・南海學園",
+   "he": "הגן הבוטני ונאנהאי",
+   "ll": [
+    25.0323,
+    121.5095
+   ],
+   "cat": "history",
+   "art": "garden",
+   "address": "台北市中正區南海路53號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12,
+    5,
+    6
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
    "fit": 4,
-   "fitWhy": "אוכל טוב בקנה מידה קטן, ובלי צורך להידחק שעה.",
-   "effort": "easy",
+   "rank": 23,
+   "short": "Shady old garden with a lotus pond",
+   "desc": "About eight hectares of trees in the middle of town that most visitors to Taipei never enter: shaded paths, a lotus pond, bamboo and plants from Chinese literature. Not worth crossing the city for, but right when you need a break from noise.",
+   "do": [
+    {
+     "t": "Lotus pond",
+     "x": "Start at the water, on the History Museum side."
+    },
+    {
+     "t": "House 323",
+     "x": "Nanmon-cho 323, a Japanese wooden house with a rock garden, Wednesday to Sunday 9:30-16:30."
+    },
+    {
+     "t": "Royal palms",
+     "x": "Look for Second World War shell holes in some trunks."
+    }
+   ],
+   "eat": [],
+   "story": "In 1895 the Japanese chose army land by the small south gate for a nursery. It became a botanical garden in 1921, meant for studying tropical plants ahead of expansion into Southeast Asia, which explains the many palms not native to the island.",
+   "best": "Early morning, when older people exercise and there is shade. Lotus blooms in the hot summer.",
+   "tip": "Bring something to read. The History Museum is right next door if you have energy left.",
+   "skip": null,
+   "getThere": "MRT green line to Xiaonanmen, then a short walk south.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "台北植物園 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97%E6%A4%8D%E7%89%A9%E5%9C%92",
+     "lang": "zh"
+    },
+    {
+     "title": "國立歷史博物館 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%AB%8B%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-qingshui-herbs",
+   "en": "Bangka Qingshui Temple and Herb Alley",
+   "local": "艋舺清水巖・青草巷",
+   "he": "מקדש צ'ינגשוויי וסמטת העשבים",
+   "ll": [
+    25.0402,
+    121.5028
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "台北市萬華區康定路81號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 5,
+   "rank": 24,
+   "short": "Old migrants' temple and medicinal herb lane",
+   "desc": "Turn the other way after Longshan and you find a temple counted among the old city's big three, usually almost empty, and a narrow lane piled with fresh and dried herbs. All of it, with an old back street, takes under an hour.",
+   "do": [
+    {
+     "t": "Herb Alley",
+     "x": "Walk slowly and smell. Try a cold herbal drink if you dare; it is bitter."
+    },
+    {
+     "t": "Qingshui Temple",
+     "x": "See the restored front and main halls, and sit quietly at the side."
+    },
+    {
+     "t": "The back lane",
+     "x": "Zushi Temple Back Street, birthplace of the sculptor Huang Tu-shui."
+    }
+   ],
+   "eat": [],
+   "story": "Migrants from Anxi brought the revered monk Qingshui and finished his temple in 1790. In an 1853 feud, attackers insisted on burning it to get through and promised to rebuild. They gave only one pair of pillars, and the community rebuilt it themselves.",
+   "best": "Morning, when the herb shops are working.",
+   "tip": "Look at the dragon pillars at the entrance. One pair is all the attackers ever gave.",
+   "skip": null,
+   "getThere": "MRT blue line to Longshan Temple. Herb Alley is by Longshan Temple; Qingshui is a few minutes north.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "45 minutes",
+   "warn": "Some people in Wanhua live on the street. Daytime is fine; late at night, do not wander the lanes.",
+   "sources": [
+    {
+     "title": "艋舺清水巖 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E8%89%8B%E8%88%BA%E6%B8%85%E6%B0%B4%E5%B7%96",
+     "lang": "zh"
+    },
+    {
+     "title": "青草巷 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E8%8D%89%E5%B7%B7",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-beimen",
+   "en": "North Gate and Futai Street Mansion",
+   "local": "北門・撫臺街洋樓",
+   "he": "השער הצפוני ובית האבן של פוטאי",
+   "ll": [
+    25.0477,
+    121.511
+   ],
+   "cat": "history",
+   "art": "village",
+   "address": "台北市中正區延平南路26號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
+   "fit": 3,
+   "rank": 25,
+   "short": "Last intact city gate and stone house",
+   "desc": "The 1884 North Gate is the best preserved of the city's gates, a solid brick block with a timber roof, small and stubborn among the roads. Steps away is a 1910 house with stone arches below and wood above. Both are seen from outside.",
+   "do": [
+    {
+     "t": "The gate",
+     "x": "Circle it and look at the narrow openings."
+    },
+    {
+     "t": "The stone house",
+     "x": "Cross to 26 Yanping South Road and look up at the diamond-patterned arcade ceiling."
+    },
+    {
+     "t": "Walk north",
+     "x": "Carry on to Dadaocheng."
+    }
+   ],
+   "eat": [],
+   "story": "Qing-era Taipei was walled. The Japanese tore the wall down to lay boulevards but kept this gate. In 1910 a Japanese contractor built the office nearby, later a liquor shop, a newspaper office and homes, and it survived a fire in 2000.",
+   "best": "Early evening, when the gate is lit.",
+   "tip": "Treat it as a stop on the way to Dihua Street, not an afternoon of its own.",
+   "skip": null,
+   "getThere": "MRT green line to Beimen, or about 10 minutes on foot from Taipei Main Station.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free from outside",
+   "time": "20 minutes",
+   "warn": null,
+   "sources": [
+    {
+     "title": "臺北撫臺街洋樓 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E6%92%AB%E8%87%BA%E8%A1%97%E6%B4%8B%E6%A8%93",
+     "lang": "zh"
+    },
+    {
+     "title": "Taipei North Gate - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Taipei_North_Gate",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-water-park",
+   "en": "Gongguan and the Museum of Drinking Water",
+   "local": "公館・自來水博物館",
+   "he": "גונגוואן ומוזיאון מי השתייה",
+   "ll": [
+    25.0126,
+    121.53
+   ],
+   "cat": "photo",
+   "art": "museum",
+   "address": "台北市中正區思源街1號",
    "months": [
     1,
     2,
@@ -2384,83 +2313,117 @@
     11,
     12
    ],
-   "access": "מטרו בקו האדום לתחנת Xinyi Anhe, ומשם הליכה של כמה דקות לאורך רחוב טונגחואה.",
-   "hours": "18:00-0:00",
-   "duration": "שעה וחצי",
-   "story": "ביום הרחוב הזה הוא שוק של שכונה, ולקראת ערב הדוכנים של הבוקר מפנים מקום לעגלות האוכל. כמה מהשמות כאן ותיקים מאוד: את התבשילים הקרים של ליאנג-ג'י מוכרים בשוק כבר עשרות שנים, וכמה דוכנים נכנסו למדריך מישלן לאוכל זול וטוב. אנשים עוברים כאן בדרך הביתה מהעבודה.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 3,
+   "rank": 26,
+   "short": "Palace-like Japanese pumping station with machines",
+   "desc": "The 1908 pumping station, with its curved row of columns, looks like a small palace and is a favourite wedding photo backdrop; the old machines are still inside. Come to look and wander rather than read, then eat at student prices in Gongguan.",
    "do": [
     {
-     "t": "להיכנס מטונגחואה",
-     "x": "מתחילים בפינה של טונגחואה ולינג'יאנג והולכים לכיוון כביש קילונג."
+     "t": "The facade",
+     "x": "Start outside with the columns."
     },
     {
-     "t": "הסמטה",
-     "x": "פונים לסמטה 50 בשדרה 39. שם רוב השמות שבאים בשבילם."
+     "t": "Pump hall",
+     "x": "Go in to see the old machinery."
     },
     {
-     "t": "לאכול בסיבובים",
-     "x": "קודם תבשילים קרים לקחת, אחר כך צלחת מהווק, ובסוף מתוק."
+     "t": "Add Treasure Hill",
+     "x": "The artist village and its boardwalk are close by."
+    }
+   ],
+   "eat": [],
+   "story": "In 1895 the Japanese lost far more soldiers in Taiwan to disease than to battle. A Scottish engineer, Burton, planned clean water: pumped from the river, filtered, stored on the hill and sent down to homes. From 1909 it served about 120,000 people.",
+   "best": "A weekday afternoon. A cool season suits photos, as summer brings children in swimsuits.",
+   "tip": "The park also has water play in summer and lights at Christmas.",
+   "skip": null,
+   "getThere": "MRT green line to Gongguan, then walk.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "Taipei Water Park - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Taipei_Water_Park",
+     "lang": "en"
     },
     {
-     "t": "להמשיך ל-101",
-     "x": "מהקצה של כביש קילונג זה כרבע שעה ברגל למגדל."
+     "title": "臺北水源地唧筒室 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E6%B0%B4%E9%81%93%E6%B0%B4%E6%BA%90%E5%9C%B0",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taipei-fujin",
+   "en": "Fujin Street",
+   "local": "富錦街／民生社區",
+   "he": "רחוב פוג'ין ושכונת מינשנג",
+   "ll": [
+    25.0605,
+    121.5575
+   ],
+   "cat": "cafe",
+   "art": "cafe",
+   "address": "臺北市松山區富錦街",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 3,
+   "rank": 27,
+   "short": "Leafy residential street with small cafes",
+   "desc": "When Taipei feels like scooters and signs, come here: big trees close over the street, buildings are four floors, and small parks appear every few minutes. Nothing is a required sight. Sit by a window with a drink; shops are not cheap.",
+   "do": [
+    {
+     "t": "From Dunhua Road",
+     "x": "The western stretch to Guangfu Road is widest and shadiest."
+    },
+    {
+     "t": "The middle",
+     "x": "Between Guangfu and Sanmin, cafes, design shops and independent Taiwanese clothing."
+    },
+    {
+     "t": "East to the market",
+     "x": "Simpler and cheaper towards Puyuan Street, with the Xindong Street market."
     }
    ],
    "eat": [
     {
-     "he": "כופתאות אש וקרח",
-     "local": "御品元冰火湯圓",
-     "x": "כופתאות אורז חמות עם שומשום או בוטנים על קרח מגורד. סמטה 50, מספר 31."
-    },
-    {
-     "he": "תבשילים קרים",
-     "local": "梁記滷味",
-     "x": "בוחרים לסלסלה טופו, אצות ועוד ומחכים בתור. סמטה 50, מספר 33, סגור בשלישי."
-    },
-    {
-     "he": "טופו מסריח",
-     "local": "雅口天香臭豆腐",
-     "x": "מטוגן או במרק חריף. רחוב לינג'יאנג 19-1."
-    },
-    {
-     "he": "לחמנייה עם בטן חזיר",
-     "local": "石家割包",
-     "x": "לחמנייה מאודה עם בשר, כרוב כבוש ואבקת בוטנים. טונגחואה 104."
+     "name": "Cold noodles and dumplings",
+     "local": "涼麵、水餃",
+     "x": "Small shops between Sanmin Road and Puyuan Street and around the market."
     }
    ],
-   "best": "יום חול בין 18:30 ל-20:00. בסופי שבוע מגיעים יותר מבקרים והתורים מתארכים.",
-   "skip": "ביקור אחר הצהריים המוקדם: רוב הדוכנים נפתחים רק לקראת שש.",
-   "shot": "מפינת טונגחואה ולינג'יאנג לאורך הרחוב, אחרי שהשלטים נדלקים.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "תושבי השכונה ועובדי המשרדים של שינאיי, ובסופי שבוע גם מבקרים שירדו מהמגדל.",
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "taipei-fujin",
-   "name": {
-    "he": "רחוב פוג'ין ושכונת מינשנג",
-    "local": "富錦街／民生社區",
-    "en": "Fujin Street"
-   },
-   "summary": "שדרה ירוקה בשכונת מגורים שנבנתה בעזרה אמריקאית, היום עם בתי קפה וחנויות עיצוב קטנות. להליכה איטית.",
-   "body": [
-    "כשטאיפיי מרגישה כמו קטנועים ושלטים, באים לכאן. **עצים גדולים סוגרים את הרחוב מלמעלה**, הבניינים בני ארבע קומות, ויש פארקים קטנים כל כמה דקות. אין כאן שום דבר שחייבים לראות, וזו הנקודה.",
-    "הקטע המעניין הוא בין כביש גואנגפו צפון לכביש סאנמין: קפה, חנויות עיצוב, ביגוד טאיוואני עצמאי, ובין לבין חנויות נודלס וכופתאות של שכונה. מזרחה משם, לכיוון רחוב פויואן, זה נהיה פשוט יותר, עם שוק ואוכל זול.",
-    "אין מטרו בתוך השכונה, ולכן היא נשארה שקטה. המחירים בחנויות לא זולים. אפשר להסתכל, לשבת עם כוס אחת, ולאכול אחר כך במקום של מקומיים שני רחובות משם. מקום ליד חלון ושעה פנויה, ולא צריך יותר."
-   ],
-   "tip": "הסרט הטאיוואני 第36個故事 מ-2009 צולם כאן, ובית הקפה שנבנה בשבילו המשיך לפעול אחרי הצילומים. שווה לראות את הסרט לפני.",
-   "category": "cafe",
-   "tags": [
-    "בתי קפה",
-    "שדרה ירוקה",
-    "עיצוב"
-   ],
-   "coords": [
-    25.0605,
-    121.5575
-   ],
-   "address": "臺北市松山區富錦街",
+   "story": "In 1967 the city began a model neighbourhood here with an American aid loan and American planning: buried power lines, wide pavements and a park per unit. The nearby airport capped building height, which is why there is still sky above the trees.",
+   "best": "Late morning or afternoon on a weekday. At weekends the lanes fill with people taking photos.",
+   "tip": "The 2009 Taiwanese film Taipei Exchanges was shot here, and its cafe stayed open afterwards. Watch it first.",
+   "skip": "A heavy rain day: the point is walking the street.",
+   "getThere": "MRT brown line to Songshan Airport, exit 1, then 10 minutes on foot. Buses run on Minsheng Road.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "民生社區成為台北最 chill 街區的原因 - 經濟日報",
@@ -2478,100 +2441,22 @@
      "lang": "zh"
     }
    ],
-   "fit": 3,
-   "fitWhy": "ליום של קצב איטי וקפה. אין כאן אוכל רחוב או היסטוריה ישנה.",
-   "effort": "easy",
-   "access": "מטרו בקו החום לתחנת Songshan Airport, יציאה 1, וכעשר דקות ברגל לקצה הרחוב. יש גם אוטובוסים בכביש מינשנג.",
-   "duration": "שעתיים",
-   "story": "ב-1967 התחילה העירייה, עם הלוואת סיוע אמריקאית, לבנות כאן שכונה לדוגמה לפי תכנון אמריקאי: בלי עמודי חשמל, עם קווים מתחת לאדמה, מדרכות רחבות ופארק בכל יחידה. הקרבה לשדה התעופה הגבילה את גובה הבניינים, וזה מה שהשאיר שמיים מעל העצים. העצים שנשתלו אז הם התקרה של היום.",
-   "do": [
-    {
-     "t": "להיכנס מכביש דונחואה",
-     "x": "הקטע המערבי שבין דונחואה לגואנגפו הוא הרחב והמוצל ביותר."
-    },
-    {
-     "t": "הלב",
-     "x": "בין גואנגפו לסאנמין נכנסים לחנויות ובוחרים מקום לשבת."
-    },
-    {
-     "t": "סמטה 69",
-     "x": "פינה קטנה של עיצוב, ובה חנות החפצים 放放堂 שפתוחה כאן משנות האלפיים."
-    },
-    {
-     "t": "מזרחה לשוק",
-     "x": "ממשיכים לכיוון פויואן לנודלס ולכופתאות בשוק של רחוב שינדונג."
-    }
-   ],
-   "eat": [
-    {
-     "he": "נודלס קרות וכופתאות",
-     "local": "涼麵、水餃",
-     "x": "בחנויות הקטנות בקטע שבין סאנמין לפויואן ובסביבת השוק."
-    }
-   ],
-   "best": "בוקר מאוחר או אחר צהריים ביום חול. בסופי שבוע הסמטאות מתמלאות במצטלמים.",
-   "skip": "יום של גשם חזק: רוב העניין הוא ההליכה ברחוב.",
-   "shot": "מאמצע מעבר החצייה, לאורך מנהרת העצים, באור של אחר הצהריים.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "תושבים עם כלבים ועגלות, מעצבים, זוגות צעירים בסופי שבוע ומעט תיירים מיפן ומקוריאה.",
-   "hidden": true,
-   "checked": "2026-12-25",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ]
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "taipei-presidential",
-   "name": {
-    "he": "ביקור בבניין הנשיאות",
-    "local": "總統府",
-    "en": "Presidential Office Building tour"
-   },
-   "summary": "בניין הממשל היפני מ-1919, שבו יושב היום הנשיא. ביקור חינם בבוקר של יום חול, עם דרכון ותור קצר.",
-   "body": [
-    "את הבניין האדום-לבן עם המגדל רואים מכל השדרה, ורוב המטיילים מצלמים והולכים. אפשר להיכנס. **ביום חול הביקור פתוח בין 9:00 ל-12:00, חינם ובלי הרשמה למבקרים בודדים**, וצריך להגיע לפני 11:30 עם תעודה עם תמונה.",
-    "ביום חול רואים את התצוגות בקומת הקרקע ואת המסדרונות. פעם בכמה שבועות יש שבת פתוחה, ואז נכנסים מהשער הראשי, עולים לאולם הטקסים ומסתובבים בחצרות. אם התאריכים מסתדרים, זה הביקור ששווה יותר.",
-    "זה משרד עובד עם שומרים, בידוק וכללים: לא מכניסים תיקים גדולים או אוכל, ומדברים בשקט. מי שאוהבת היסטוריה תקבל כאן שעה טובה על המעבר משלטון יפני לשלטון צבאי ולדמוקרטיה. מי שמחפשת ארמון מפואר תתאכזב. כאן שווה לקרוא את השלטים לאט."
+   "id": "taipei-cookinn-diy",
+   "en": "Cookinn DIY, Ximen",
+   "local": "CookInn 旅人料理教室 DIY",
+   "he": "סדנת עוגיות אננס ותה פנינים ב-Cookinn",
+   "ll": [
+    25.0418,
+    121.5107
    ],
-   "tip": "ימים פתוחים ב-2027: 27 בפברואר, 13 במרץ, 10 באפריל, 8 במאי ו-5 ביוני, בין 9:00 ל-16:00. בטייפון הביקור מתבטל.",
-   "category": "history",
-   "tags": [
-    "אדריכלות יפנית",
-    "חינם",
-    "פוליטיקה"
-   ],
-   "coords": [
-    25.04,
-    121.512
-   ],
-   "address": "臺北市中正區重慶南路一段122號",
-   "sources": [
-    {
-     "title": "參觀時間 - 中華民國總統府",
-     "url": "https://www.president.gov.tw/Page/124",
-     "lang": "zh"
-    },
-    {
-     "title": "Open house schedule - Office of the President",
-     "url": "https://english.president.gov.tw/Page/124",
-     "lang": "en"
-    },
-    {
-     "title": "總統府 (臺灣) - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/總統府_(臺灣)",
-     "lang": "zh"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "היסטוריה במקום שבו היא עדיין קורית, בחינם ובמאמץ קטן.",
-   "effort": "easy",
+   "cat": "workshop",
+   "art": "food",
+   "address": "臺北市中正區博愛路105號4樓",
    "months": [
     1,
     2,
@@ -2586,64 +2471,41 @@
     11,
     12
    ],
-   "access": "מטרו לתחנת Ximen, יציאה 3, או NTU Hospital, יציאה 1, וכמה דקות ברגל. הכניסה בשער 3, בפינת הרחובות באוצ'ינג ובואיי.",
-   "price": "חינם",
-   "hours": "9:00-12:00 בימי חול",
-   "closed": "סופי שבוע, מלבד ימים פתוחים שפורסמו מראש",
-   "duration": "שעה",
    "rain": true,
-   "story": "היפנים בנו אותו כמושב המושל הכללי של טאיוואן, וסיימו ב-1919. המגדל, 60 מטר, היה אז הגבוה באי, ובתכנון הגביהו אותו כדי שיראו מי שולט. ב-1945 פצצות אמריקאיות פגעו בו ושרפה פרצה בפנים. הוא שוקם, ומ-1949 יושב בו הנשיא. השם שלו הוחלף רשמית ל'בניין הנשיאות' רק ב-2006.",
+   "quiet": false,
+   "free": false,
+   "amount": 1099,
+   "fame": 1,
+   "fit": 4,
+   "rank": 28,
+   "short": "Self-paced pineapple cake or bubble tea",
+   "desc": "An easy alternative to half-day cooking classes: 90 minutes, no lecturing teacher, a tablet showing each step and staff to help when the dough misbehaves. Easy alone. It costs more than a shop box; you pay for an afternoon with your hands in flour.",
    "do": [
     {
-     "t": "להצטלם קודם",
-     "x": "מצד השדרה, לפני שהולכים לכניסה. התור עצמו בצד אחר של הבניין."
+     "t": "Pick one thing",
+     "x": "Pineapple cakes give a gift box of eight; scallion pancakes and pepper buns are savoury options."
     },
     {
-     "t": "התור",
-     "x": "בשער 3 ברחוב באוצ'ינג: מציגים דרכון, עוברים בידוק ומשאירים תיקים גדולים."
+     "t": "Bake",
+     "x": "Follow the tablet; pause and replay as you like."
     },
     {
-     "t": "הסבר",
-     "x": "אפשר לשאול בדלפק על מכשיר שמע, שניתן בחינם כנגד תעודה."
-    },
-    {
-     "t": "התצוגות",
-     "x": "בקומת הקרקע: תולדות הבניין, הנשיאים והדרך לדמוקרטיה."
+     "t": "Pack up",
+     "x": "Cakes are boxed and an illustrated recipe file is sent to you."
     }
    ],
-   "best": "ב-9:00 בדיוק, לפני הקבוצות. בשבת פתוחה יש הרבה יותר אנשים אבל גם הרבה יותר מה לראות.",
-   "skip": "להשאיר את ההגעה ל-11:30: מי שמאחרת לא נכנסת, ואין כניסה אחר הצהריים.",
-   "shot": "משדרת קטאגאלאן, מול המגדל, באור הבוקר שמאיר את החזית המזרחית.",
-   "fame": 4,
-   "touristy": 2,
-   "crowd": "משלחות, תלמידים ומשפחות מטאיוואן, וקבוצות זרות קטנות. בימי הפתיחה בשבת התור ארוך יותר.",
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "taipei-cookinn-diy",
-   "name": {
-    "he": "סדנת עוגיות אננס ותה פנינים ב-Cookinn",
-    "local": "CookInn 旅人料理教室 DIY",
-    "en": "Cookinn DIY, Ximen"
-   },
-   "summary": "סדנה קצרה ליד שימן: אופים עוגיות אננס או מכינים תה פנינים לפי הוראות בטאבלט, בקצב שלך ובאנגלית.",
-   "body": [
-    "יש בטאיפיי הרבה שיעורי בישול של חצי יום. זו הגרסה הקלה: **90 דקות, בלי מורה שמדברת מלפנים**, עם טאבלט שמראה כל שלב בסרטון ואיש צוות שעוזר כשהבצק לא משתף פעולה. אפשר לבוא לבד ולא להרגיש שמחכים לך.",
-    "בוחרים דבר אחד. עוגיות אננס יוצאות בקופסת מתנה של שמונה, וזה פתרון טוב למתנות הביתה. תה פנינים זה שתי כוסות, וכדאי רק אם מעניין אותך איך מגיעים לפנינים. יש גם פנקייק בצל ולחמניות פלפל, למי שמעדיפה מלוח.",
-    "זה לא זול ביחס למחיר של קופסה בחנות, ומשלמים כאן על אחר צהריים של ידיים בקמח. ביום גשום זה שווה בדיוק את זה. ויוצאים עם ריח של חמאה."
-   ],
-   "tip": "ביטול חינם עד 24 שעות מראש בהזמנה באתר שלהם, ומי שמאחרת יותר מחצי שעה מאבדת את התשלום.",
-   "category": "workshop",
-   "tags": [
-    "אפייה",
-    "עוגיות אננס",
-    "תה פנינים"
-   ],
-   "coords": [
-    25.0418,
-    121.5107
-   ],
-   "address": "臺北市中正區博愛路105號4樓",
+   "eat": [],
+   "story": "Pineapple cake, a crisp buttery case with thick filling, is the gift everyone takes home from Taiwan. Cookinn, a cooking school for travellers, built this self-guided version with instructions in four languages for people without half a day to spare.",
+   "best": "Midday on a rainy day, or before an evening in Ximending.",
+   "tip": "Book online, also on Klook or KKday. On their site, cancel free up to 24 hours ahead; over 30 minutes late forfeits payment.",
+   "skip": "Bubble tea if you want a gift for home: you drink it there or on the way.",
+   "getThere": "MRT to Ximen, then a short walk to Boai Road. 4th floor.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "NT$1,099",
+   "time": "1.5 hours",
+   "warn": null,
    "sources": [
     {
      "title": "Cookinn DIY - Cookinn Taiwan",
@@ -2661,57 +2523,16 @@
      "lang": "en"
     }
    ],
-   "fit": 4,
-   "fitWhy": "סדנה קצרה ובאנגלית, עם משהו טעים לקחת הביתה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מטרו לתחנת Ximen, ומשם הליכה קצרה לרחוב בואיי. הסדנה בקומה 4.",
-   "price": "NT$1,099",
-   "priceAmount": 1099,
-   "duration": "שעה וחצי",
-   "rain": true,
-   "hidden": true,
-   "story": "עוגיית האננס היא המתנה שכולם לוקחים מטאיוואן: מעטפת פריכה וחמאתית ומילוי סמיך. האופים בסניף הזה לא מלמדים בעל פה: Cookinn, בית ספר לבישול למטיילים, בנה מסלול עצמאי עם הוראות בארבע שפות, בשביל מי שאין לה חצי יום לשיעור. התוצאה היא יותר משחק מאשר בית ספר.",
-   "do": [
-    {
-     "t": "להזמין",
-     "x": "באתר של Cookinn, ב-Klook או ב-KKday, ולבחור מה מכינים."
-    },
-    {
-     "t": "לאפות",
-     "x": "עוקבים אחרי הטאבלט: בצק, מילוי, תבניות. אפשר לעצור ולחזור לסרטון."
-    },
-    {
-     "t": "לארוז",
-     "x": "העוגיות נארזות בקופסה, והמתכון המאויר נשלח אלייך בקובץ."
-    }
-   ],
-   "best": "צהריים של יום גשום, או לפני ערב בשימנדינג.",
-   "skip": "תה פנינים, אם את רוצה מתנה לקחת הביתה: שותים אותו במקום או בדרך.",
-   "fame": 1,
-   "touristy": 4,
-   "crowd": "מטיילים מיפן, מקוריאה ומהמערב, ומשפחות עם ילדים.",
-   "checked": "2026-12-25"
+   "checked": {
+    "d": "2026-12-25"
+   }
   }
  ],
  "routes": [
   {
    "id": "taipei-one-day",
-   "title": "יום במערב הישן",
-   "summary": "סוחרים בבוקר, מקדש אחר הצהריים ושוק בערב.",
+   "title": "A day in the old west",
+   "summary": "Merchants in the morning, temple in the afternoon, market at night.",
    "months": [
     1,
     2,
@@ -2723,54 +2544,20 @@
    ],
    "days": [
     {
-     "title": "דיהואה, לונגשאן ונינגשיה",
-     "main": "taipei-dadaocheng",
-     "also": [
+     "title": "Dihua, Longshan and Ningxia",
+     "text": "Noodles and Dihua Street in the morning. Rest, then Longshan for the 15:45 chanting. Head back north to Ningxia for dinner. Avoid Monday if you want every stall open.",
+     "stops": [
+      "taipei-dadaocheng",
       "taipei-longshan",
       "taipei-ningxia"
-     ],
-     "text": "בוקר של אטריות ודיהואה. אחרי מנוחה נוסעים ללונגשאן לטקס של 15:45. חוזרים צפונה לנינגשיה לארוחת ערב. כל המעברים הם כמה תחנות. לא ביום שני אם את רוצה את כל הדוכנים."
-    }
-   ]
-  },
-  {
-   "id": "taipei-city-two-days",
-   "title": "יומיים של אתרים גדולים",
-   "summary": "מפעלי תרבות ומגדל ביום אחד, היכל הזיכרון ויונגקאנג ביום השני.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "days": [
-    {
-     "title": "מזרח העיר",
-     "main": "taipei-huashan",
-     "also": [
-      "taipei-songshan",
-      "taipei-101"
-     ],
-     "text": "בוקר מאוחר בחואה-שאן, נסיעה קצרה לסונגשאן, ומנוחה על יד הבריכה. לקראת השקיעה ממשיכים לאזור מגדל 101, לתצפית או רק למבט מלמטה."
-    },
-    {
-     "title": "מרכז העיר",
-     "main": "taipei-cks",
-     "also": [
-      "taipei-botanical",
-      "taipei-yongkang"
-     ],
-     "text": "משמר הכבוד ב-11:00 וההיכל. משם לגן הבוטני לשעה של צל, ואחרי הצהריים ארוחה ארוכה ביונגקאנג."
+     ]
     }
    ]
   },
   {
    "id": "taipei-rainy",
-   "title": "יום של גשם",
-   "summary": "מוזיאון, היכל וקומת אוכל מקורה.",
+   "title": "A rainy day",
+   "summary": "Museum, memorial hall and an indoor food court.",
    "months": [
     1,
     2,
@@ -2787,53 +2574,20 @@
    ],
    "days": [
     {
-     "title": "מתחת לגג",
-     "main": "taipei-228-museum",
-     "also": [
+     "title": "Under a roof",
+     "text": "Morning at the Taiwan Museum, then one stop to the memorial hall exhibition, without expecting the guard drill. Evening at the 101 food court. Go up only if the top is visible.",
+     "stops": [
+      "taipei-228-museum",
       "taipei-cks",
       "taipei-101"
-     ],
-     "text": "בבוקר מוזיאון טאיוואן שבפארק. תחנה אחת להיכל הזיכרון ולתערוכה שבתוכו, בלי לצפות לתרגיל המשמר בגשם. בערב קומת האוכל של 101. את התצפית קונים רק אם ראש המגדל גלוי."
-    }
-   ]
-  },
-  {
-   "id": "taipei-quiet",
-   "title": "יומיים בלי קבוצות",
-   "summary": "מקדשים שקטים ושוק של שכונה, ואז תה בגבעות.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "days": [
-    {
-     "title": "וואנחואה ושוק",
-     "main": "taipei-qingshui-herbs",
-     "also": [
-      "taipei-botanical",
-      "taipei-nanjichang"
-     ],
-     "text": "בבוקר סמטת העשבים ומקדש צ'ינגשוויי. אחר כך הגן הבוטני לשעה. אחרי מנוחה, בסביבות 17:30, נאנג'יצ'אנג בדרום. בחמישי או שישי הדוכנים הכי מלאים."
-    },
-    {
-     "title": "תה מעל העיר",
-     "main": "taipei-maokong",
-     "also": [
-      "taipei-treasure-hill"
-     ],
-     "text": "בצהריים כפר האמנים בגונגוואן, ומשם לגן החיות ולרכבל. יושבים בבית תה עד שנדלקים האורות. לא ביום שני, אז הרכבל בדרך כלל מושבת."
+     ]
     }
    ]
   },
   {
    "id": "taipei-weekend",
-   "title": "סוף שבוע בנחת",
-   "summary": "שוק פרחים, בתי קפה ושוק ערב, בלי אתר גדול אחד.",
+   "title": "An easy weekend",
+   "summary": "Flower market, cafes and an evening market.",
    "months": [
     1,
     2,
@@ -2850,20 +2604,20 @@
    ],
    "days": [
     {
-     "title": "פרחים וקינוחים",
-     "main": "taipei-jianguo",
-     "also": [
+     "title": "Flowers and sweets",
+     "text": "Morning at the flower and jade markets. In the afternoon, Chifeng Street for coffee and pastry, then Ningxia for dinner. A day for sitting and eating, not rushing.",
+     "stops": [
+      "taipei-jianguo",
       "taipei-chifeng",
       "taipei-ningxia"
-     ],
-     "text": "בבוקר שוק הפרחים והג'ייד. אחרי הצהריים נוסעים לרחוב צ'יפנג לקפה ולמאפה, ובערב הולכים לנינגשיה. זה יום לשבת ולאכול, לא להספיק."
+     ]
     }
    ]
   },
   {
    "id": "taipei-memory",
-   "title": "היסטוריה קרובה",
-   "summary": "בית המעצר של שנות הממשל הצבאי ומוזיאון 228.",
+   "title": "Recent history",
+   "summary": "The martial-law detention centre and the 228 story.",
    "months": [
     1,
     2,
@@ -2880,19 +2634,19 @@
    ],
    "days": [
     {
-     "title": "לפני הדמוקרטיה",
-     "main": "taipei-jingmei",
-     "also": [
+     "title": "Before democracy",
+     "text": "Start at Jing-Mei, near Dapinglin station. After a break, ride north to 228 Peace Park and its museum. Keep the evening light and tasty.",
+     "stops": [
+      "taipei-jingmei",
       "taipei-228-museum"
-     ],
-     "text": "מתחילים בבוקר בג'ינגמיי, ליד תחנת Dapinglin. אחרי הפסקה נוסעים צפונה לפארק 228 ולמוזיאון. בערב משהו קל וטעים."
+     ]
     }
    ]
   },
   {
    "id": "taipei-slow-east",
-   "title": "יום ירוק ושוק ערב",
-   "summary": "בוקר איטי ברחוב ירוק, ובערב שקיעה ושוק ליד 101.",
+   "title": "A green day and market",
+   "summary": "A slow leafy morning, then sunset and dinner near 101.",
    "months": [
     1,
     2,
@@ -2904,13 +2658,80 @@
    ],
    "days": [
     {
-     "title": "מינשנג וטונגחואה",
-     "main": "taipei-fujin",
-     "also": [
+     "title": "Minsheng and Tonghua",
+     "text": "Late morning coffee on Fujin Street. Rest, then head to the 101 area for sunset and walk about 15 minutes to Tonghua market for a few bites.",
+     "stops": [
+      "taipei-fujin",
       "taipei-101",
       "taipei-linjiang"
-     ],
-     "text": "בוקר מאוחר ברחוב פוג'ין עם קפה. אחרי מנוחה נוסעים לאזור 101 לשקיעה, ומשם כרבע שעה ברגל לשוק טונגחואה לארוחת ערב של כמה ביסים."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taipei-city-two-days",
+   "title": "Two days of big sights",
+   "summary": "Creative parks and the tower, then the memorial hall and Yongkang.",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "East side",
+     "text": "Late morning at Huashan, a short ride to Songshan and a rest by the pond. Towards sunset, go on to Taipei 101, up it or just looking.",
+     "stops": [
+      "taipei-huashan",
+      "taipei-songshan",
+      "taipei-101"
+     ]
+    },
+    {
+     "title": "Central Taipei",
+     "text": "See the 11:00 guard drill and the hall, spend a shady hour in the botanical garden, then a long late meal on Yongkang Street.",
+     "stops": [
+      "taipei-cks",
+      "taipei-botanical",
+      "taipei-yongkang"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taipei-quiet",
+   "title": "Two days without tour groups",
+   "summary": "Quiet temples and a local market, then hill tea.",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Wanhua and a market",
+     "text": "Morning at Herb Alley and Qingshui Temple, then an hour in the botanical garden. After a rest, Nanjichang around 17:30, fullest on Thursday or Friday.",
+     "stops": [
+      "taipei-qingshui-herbs",
+      "taipei-botanical",
+      "taipei-nanjichang"
+     ]
+    },
+    {
+     "title": "Tea above town",
+     "text": "Treasure Hill at midday, then the zoo station and gondola. Sit in a teahouse until the lights come on. Avoid Monday.",
+     "stops": [
+      "taipei-maokong",
+      "taipei-treasure-hill"
+     ]
     }
    ]
   }

@@ -1,190 +1,283 @@
 {
  "id": "hsinchu-miaoli",
- "vibe": "עיירות האקה, תה טחון ביד, רכבות ישנות בהרים ומקדשים שעדיין שייכים לתושבים",
- "intro": [
-  "בין טאיפיי לטאיצ'ונג יש רצועה שרוב התיירים הזרים עוברים ברכבת המהירה. זו ארץ ההאקה, קהילה עם שפה, אוכל והיסטוריה משלה: תה שכותשים בקערה, אטריות אורז, אפרסמונים שמתייבשים ברוח ועיירות שנבנו על גבול ההרים.",
-  "הסינצ'ו היא העיר, עם מקדש ודוכנים, ומשם יוצאים אל בייפו, ג'ודונג ונייוואן. מיאולי דרומה היא כפרית יותר: מסילה ישנה, גילוף עץ, נאנג'ואנג ומקדש מאזו על החוף.",
-  "בלי רכב צריך לבחור: ביום אחד אזור אחד, עם רכבת ומונית קצרה. ימי חול שקטים, ובסופי שבוע העיירות מתמלאות. מי שאוהבת אוכל ושווקים תמצא כאן הרבה, במחירים של מקומיים, ומי שמחפשת אתרים ענקיים תעדיף אזור אחר."
+ "c": "tw",
+ "area": "north-taiwan",
+ "en": "Hsinchu and Miaoli",
+ "local": "新竹・苗栗・南庄",
+ "he": "הסינצ'ו ומיאולי",
+ "pin": [
+  24.62,
+  121
  ],
- "forYou": {
-  "score": 4,
-  "why": "אוכל, כפרים, היסטוריה וקצב רגוע, עם מעט תיירים זרים. פחות יתאים אם את רוצה חיי לילה או תחבורה תכופה. להרים צריך לפעמים מונית."
- },
- "climate": {
-  "station": "הסינצ'ו",
-  "url": "https://en.wikipedia.org/wiki/Hsinchu",
-  "months": [
-   [
-    19.1,
-    78,
-    75.7
-   ],
-   [
-    19.4,
-    80,
-    123
-   ],
-   [
-    21.6,
-    80,
-    159.8
-   ],
-   [
-    25.6,
-    78,
-    161.9
-   ],
-   [
-    28.9,
-    78,
-    249
-   ],
-   [
-    31.5,
-    77,
-    252
-   ],
-   [
-    33.2,
-    74,
-    120.2
-   ],
-   [
-    32.8,
-    76,
-    197.1
-   ],
-   [
-    31.2,
-    75,
-    174.5
-   ],
-   [
-    28,
-    74,
-    53.6
-   ],
-   [
-    25.1,
-    76,
-    51.1
-   ],
-   [
-    21.1,
-    76,
-    57.7
-   ]
+ "tagline": "Hakka towns, pounded tea, old mountain railways and local temples",
+ "intro": "This strip between Taipei and Taichung, which most foreigners cross by high-speed train, is Hakka country, with its own language and food. Come for markets, old towns and local prices, not giant sights. Weekdays are quiet, weekends crowded.",
+ "weather": "October to December is driest and easiest. May and June are wettest, July and August hot and humid, winter cool and windy.",
+ "climate": [
+  [
+   19.1,
+   78,
+   75.7
   ],
-  "note": "אוקטובר עד דצמבר הכי נוחים, יבשים יחסית. מאי ויוני הכי גשומים, ויולי ואוגוסט חמים ולחים. בחורף קריר ורוחני."
+  [
+   19.4,
+   80,
+   123
+  ],
+  [
+   21.6,
+   80,
+   159.8
+  ],
+  [
+   25.6,
+   78,
+   161.9
+  ],
+  [
+   28.9,
+   78,
+   249
+  ],
+  [
+   31.5,
+   77,
+   252
+  ],
+  [
+   33.2,
+   74,
+   120.2
+  ],
+  [
+   32.8,
+   76,
+   197.1
+  ],
+  [
+   31.2,
+   75,
+   174.5
+  ],
+  [
+   28,
+   74,
+   53.6
+  ],
+  [
+   25.1,
+   76,
+   51.1
+  ],
+  [
+   21.1,
+   76,
+   57.7
+  ]
+ ],
+ "station": {
+  "name": "הסינצ'ו",
+  "url": "https://en.wikipedia.org/wiki/Hsinchu"
  },
- "gettingThere": [
+ "getThere": [
   {
-   "from": "סיאול",
-   "how": "טיסה מאינצ'ון אל נמל התעופה טאויואן, ומשם לתחנת הרכבת המהירה של טאויואן וברכבת אל הסינצ'ו."
+   "from": "Seoul",
+   "how": "Fly Incheon to Taoyuan airport, go to Taoyuan HSR station and take the high-speed train to Hsinchu."
   },
   {
-   "from": "טאיפיי",
-   "how": "רכבת מהירה לתחנת הסינצ'ו, שנמצאת בג'ובאיי, ומשם קו ליוג'יה אל העיר. אפשר גם רכבת TRA רגילה ישר למרכז."
+   "from": "Taipei",
+   "how": "High-speed train to Hsinchu HSR in Zhubei, then the Liujia line into town. Or a regular TRA train straight to the centre."
   },
   {
-   "from": "טאיצ'ונג",
-   "how": "רכבת TRA צפונה. לסאניי ולטונגלואו בקו ההרים, לבאישאטון בקו החוף."
+   "from": "Taichung",
+   "how": "TRA north: the mountain line for Sanyi and Tongluo, the coast line for Baishatun."
   }
  ],
- "gettingAround": "רכבת TRA היא השלד: הסינצ'ו, חוקואו, סאניי, טונגלואו, באישאטון וקו נייוואן. לבייפו ולנאנג'ואנג יש אוטובוסי Taiwan Tourist Shuttle. לשאר המקומות לוקחים מונית קצרה מהתחנה, וכדאי לסכם גם חזרה.",
+ "getAround": "TRA trains are the backbone. Tourist Shuttle buses serve Beipu and Nanzhuang. Elsewhere, take a short taxi and arrange the return. Without a car, do one area a day.",
  "stay": [
   {
-   "area": "ליד תחנת הרכבת של הסינצ'ו",
-   "why": "הבסיס הנוח: רכבות לכל כיוון, אוכל עד הערב ורחובות מוארים. מכאן הולכים ברגל אל שער המזרח והמקדש."
+   "area": "By Hsinchu TRA station",
+   "why": "The easy base: trains every way, food into the evening, lit streets, and a walk to the East Gate and temple."
   },
   {
-   "area": "ג'ובאיי, ליד הרכבת המהירה",
-   "why": "טוב לנסיעה מוקדמת לטאיפיי או לקו 5700 לבייפו. שכונה חדשה ושקטה, עם פחות אופי."
+   "area": "Zhubei, by the HSR",
+   "why": "Good for an early train to Taipei or bus 5700 to Beipu. New, quiet and with less character."
   }
  ],
  "food": [
   {
-   "he": "לֵי צָ'ה",
+   "name": "Lei cha",
    "local": "擂茶",
-   "text": "תה, אגוזים ודגנים שכותשים בקערה ויוצקים מים חמים. בבייפו עושים לבד."
+   "text": "Tea, nuts and grains pounded in a bowl, then topped with hot water. In Beipu you make your own."
   },
   {
-   "he": "באנטיאו",
+   "name": "Bantiao",
    "local": "粄條",
-   "text": "אטריות אורז רחבות של האקה, במרק או מוקפצות. בשינפו ובג'ודונג."
+   "text": "Wide Hakka rice noodles, in soup or fried. Try them in Xinpu and Zhudong."
   },
   {
-   "he": "מִי טַאיְמוּ",
+   "name": "Mi tai mu",
    "local": "米苔目",
-   "text": "אטריות אורז קצרות ועבות. בשוק ג'ודונג, בעיקר בבוקר."
+   "text": "Short, thick rice noodles at Zhudong market, mostly in the morning."
   },
   {
-   "he": "אטריות אורז של הסינצ'ו",
+   "name": "Hsinchu rice noodles",
    "local": "新竹米粉",
-   "text": "דקות ומיובשות ברוח, הכי טובות אחרי קציר הסתיו. מוקפצות או במרק עם כופתאות בשר."
+   "text": "Thin, wind-dried and best after the autumn harvest. Stir-fried or in soup with meatballs."
   },
   {
-   "he": "כופתאות בשר",
+   "name": "Pork meatballs",
    "local": "貢丸",
-   "text": "כדורי חזיר קפיציים במרק, סביב מקדש אל העיר."
+   "text": "Springy balls in clear soup, around the City God Temple."
   },
   {
-   "he": "אפרסמון מיובש",
+   "name": "Dried persimmon",
    "local": "柿餅",
-   "text": "מתוק ורך, נמכר בעונה בשינפו. נוסע טוב בתיק."
+   "text": "Soft and sweet, sold in season in Xinpu, and it travels well."
   }
  ],
- "meet": [],
  "places": [
   {
-   "id": "hsinchu-chenghuang",
-   "name": {
-    "he": "מקדש אל העיר ודוכני האוכל",
-    "local": "新竹都城隍廟",
-    "en": "Hsinchu City God Temple"
-   },
-   "summary": "מקדש ותיק שדוכני אוכל גדלו סביבו ובתוכו. באים לאכול כמה מנות קטנות ולראות איך עיר שלמה מתפללת.",
-   "body": [
-    "**המקדש פתוח 5:00-22:00**, והאוכל ממש על הסף שלו, חלק מהדוכנים בתוך המתחם וחלק ברחובות שמסביב. ערב הוא הזמן הטוב, כשהקטורת והסירים עובדים יחד.",
-    "הייתי באה רעבה ומחלקת: ==כדור טארו או פופיה טרייה== קודם, אחר כך קערת אורז עם בשר, ובסוף כופתאות בשר במרק. המנות קטנות, אז אפשר לטעום הרבה בכסף קטן. לכל דוכן יום סגירה משלו, בדרך כלל באמצע השבוע, אז אם יש אחד שאת רוצה במיוחד, תבדקי את היום.",
-    "מזמינים מנה, יושבים על שרפרף ליד זרים וקמים. כדאי שיהיו לך מטבעות ושטרות קטנים, ומה שאין לך מילה בשבילו מזמינים באצבע, לפי מה שאוכל השכן."
+   "id": "miaoli-baishatun",
+   "en": "Baishatun Gongtian Temple",
+   "local": "白沙屯拱天宮",
+   "he": "מקדש המאזו של באישאטון",
+   "ll": [
+    24.57145,
+    120.70921
    ],
-   "story": "המקדש נבנה ב-1748 כמקדש רשמי של השלטון הצ'ינגי, על אדמה שתרם המתיישב וואנג שיג'יה. אל העיר הוא מעין שופט של העולם שמעבר, ולכן אנשים באו לכאן להישבע שהם צודקים, גם בסכסוכי כסף ובפרשיות שהגיעו לעיתונים. בחודש השביעי לפי הלוח הסיני פותחים כאן את 'שער הנמר', והאל יוצא לסיור ברחובות.",
+   "cat": "history",
+   "art": "palace",
+   "address": "苗栗縣通霄鎮白東里8號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 4,
+   "fit": 4,
+   "rank": 1,
+   "short": "Seaside Mazu temple and its great pilgrimage",
+   "desc": "Most of the year this is a quiet village temple to the sea goddess, ten minutes from a small station. Once a year Mazu sets out on foot for Beigang with no fixed route, in one of Taiwan's biggest pilgrimages; 2026 recorded over 460,000 participants.",
    "do": [
     {
-     "t": "הקטורת לאל השמיים",
-     "x": "מתחילים מול האולם הראשי, בכלי הקטורת של אל השמיים, ואז בזה של אל העיר עצמו."
+     "t": "Main hall",
+     "x": "See the Great Mother, a jointed statue dressed in real clothes, and her two guardians, shown as officials."
     },
     {
-     "t": "האולם הראשי",
-     "x": "להרים את הראש לתקרת העץ המתומנת. בקירות הכניסה חקוקות המילים הגדולות 'ישר' ו'נבון'."
+     "t": "Upper floors",
+     "x": "Go up to the Jade Emperor hall and the Guanyin hall."
     },
     {
-     "t": "המקדש של גואנין",
-     "x": "ממשיכים שמאלה אל פאליאן, ומאחוריו כלי הקטורת של הבודהה הצוחק."
-    },
-    {
-     "t": "סיבוב אוכל",
-     "x": "יוצאים אל הדוכנים ברחוב ג'ונגשאן וברחוב דונגמן."
+     "t": "Village walk",
+     "x": "Watch the paper-burning furnace, then walk to the fishing harbour close by."
     }
    ],
-   "tip": "חלק מהדוכנים נפתחים רק אחרי 13:00 או 14:00. אם תבואי בבוקר תקבלי מקדש שקט, אבל חצי מהאוכל עוד לא יהיה.",
-   "best": "מאחר הצהריים ועד הערב, כשרוב הדוכנים פתוחים. בסופי שבוע צפוף יותר ליד הדוכנים המוכרים.",
-   "crowd": "בעיקר תושבי העיר ומטיילים טאיוואנים. מתפללים לצד אוכלים, ומעט מאוד זרים.",
-   "fame": 4,
-   "touristy": 2,
-   "category": "food",
-   "tags": [
-    "דוכנים",
-    "מקדש",
-    "ערב",
-    "זול"
+   "eat": [],
+   "story": "Fishermen and settlers from Fujian kept the statue in their homes until they raised money for a temple in 1863; the walk to Beigang is older still. Believers say the goddess steers her own palanquin, sometimes to a house or field. It became national heritage in 2010.",
+   "best": "An ordinary weekday for a quiet visit. Roads and the level crossing jam during the pilgrimage and Lunar New Year.",
+   "tip": "Free bikes donated by a believer are by the station. Do not photograph worshippers up close.",
+   "skip": null,
+   "getThere": "TRA coast line to Baishatun station (白沙屯), then about 800 metres on foot.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "白沙屯拱天宮 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E6%B2%99%E5%B1%AF%E6%8B%B1%E5%A4%A9%E5%AE%AE",
+     "lang": "zh"
+    },
+    {
+     "title": "白沙屯媽祖進香 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E6%B2%99%E5%B1%AF%E5%AA%BD%E7%A5%96%E9%80%B2%E9%A6%99",
+     "lang": "zh"
+    }
    ],
-   "coords": [
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "hsinchu-chenghuang",
+   "en": "Hsinchu City God Temple",
+   "local": "新竹都城隍廟",
+   "he": "מקדש אל העיר ודוכני האוכל",
+   "ll": [
     24.80436,
     120.96607
    ],
+   "cat": "food",
+   "art": "palace",
    "address": "新竹市北區中山路75號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 4,
+   "fit": 5,
+   "rank": 2,
+   "short": "Old temple wrapped in food stalls",
+   "desc": "A long-standing temple with food stalls grown up around and inside it. Come hungry in the evening, when incense and cooking pots are going at once. Portions are small and cheap, so you can try several, sitting on stools next to strangers.",
+   "do": [
+    {
+     "t": "Incense for Heaven",
+     "x": "Start at the censer for the God of Heaven facing the main hall, then the City God's own."
+    },
+    {
+     "t": "The main hall",
+     "x": "Look up at the octagonal wooden ceiling. Large characters meaning upright and wise are carved at the entrance."
+    },
+    {
+     "t": "A food round",
+     "x": "Try taro balls or a fresh popiah, then a rice bowl, then meatball soup. Point if you lack the word."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Braised pork rice",
+     "local": "肉燥飯",
+     "x": "At 柳家 inside the temple, 10:30-22:30."
+    },
+    {
+     "name": "Taiwanese popiah",
+     "local": "潤餅",
+     "x": "郭家 (closed Wednesdays) or 阿瑛 (closed Mondays, has a vegetarian one)."
+    },
+    {
+     "name": "Taro balls",
+     "local": "芋泥球",
+     "x": "林家, 191 Dongmen Street, from 14:00, weekends from 12:00."
+    }
+   ],
+   "story": "Built in 1748 as an official Qing temple on land given by a settler, Wang Shijie. The City God is a kind of judge of the afterlife, so people came to swear they were in the right, even in money disputes and scandals that made the newspapers.",
+   "best": "Late afternoon to evening, when most stalls are open. Weekends are more crowded around the well-known stalls.",
+   "tip": "Some stalls open only after 13:00 or 14:00, and each has its own closing day, usually midweek. Carry coins and small notes.",
+   "skip": null,
+   "getThere": "About 1 km north-west of Hsinchu TRA station, on foot or by short taxi. The temple is on Zhongshan Road.",
+   "hours": "Temple 5:00-22:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free entry",
+   "time": "1 to 2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "新竹都城隍廟 - Wikipedia",
@@ -197,112 +290,25 @@
      "lang": "zh"
     }
    ],
-   "checked": "2026-12-26",
-   "fit": 5,
-   "fitWhy": "אוכל ומקדש באותה נקודה, זול, ליד המרכז.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת הרכבת של הסינצ'ו (TRA) הולכים או נוסעים במונית קצרה צפונה-מערבה, בערך קילומטר. המקדש ברחוב ג'ונגשאן.",
-   "eat": [
-    {
-     "he": "אורז עם בשר",
-     "local": "肉燥飯",
-     "x": "אצל 柳家 בתוך המקדש, בין 10:30 ל-22:30."
-    },
-    {
-     "he": "פופיה טאיוואנית",
-     "local": "潤餅",
-     "x": "郭家 (סגור בימי רביעי) או 阿瑛 (סגור בימי שני, יש גרסה צמחונית)."
-    },
-    {
-     "he": "כדורי טארו",
-     "local": "芋泥球",
-     "x": "林家, לפני המקדש ברחוב דונגמן 191, מ-14:00, בסופי שבוע מ-12:00."
-    },
-    {
-     "he": "כופתאות בשר",
-     "local": "貢丸",
-     "x": "המאכל של העיר. 昶瑞 ברחוב ביימן 2, 10:00-22:00."
-    }
-   ],
-   "hours": "המקדש 5:00-22:00",
-   "price": "הכניסה למקדש חינם",
-   "priceAmount": 0,
-   "duration": "שעה עד שעתיים"
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://shin.tw/hsinchu-chenghuang-temple-food/",
+    "title": "新竹城隍廟美食"
+   }
   },
   {
-   "id": "hsinchu-east-gate",
-   "name": {
-    "he": "שער המזרח והחפיר",
-    "local": "竹塹城迎曦門",
-    "en": "Hsinchu East Gate"
-   },
-   "summary": "השער היחיד ששרד מחומת העיר הישנה, עם כיכר שקועה וחפיר שנהפך לפארק מים. עצירה קצרה ונעימה בערב.",
-   "body": [
-    "זה לא אתר שמבלים בו חצי יום, והוא טוב בדיוק כחיבור בין תחנת הרכבת לאוכל. מהתחנה הולכים ישר ברחוב ג'ונגג'נג כ-400 מטר, והשער מופיע באמצע כיכר. התנועה עוברת מסביב, ומתחתיו יש כיכר שקועה מסוף שנות התשעים, עם גלריית אור על תולדות החומה.",
-    "אחרי השער הייתי ממשיכה אל **תעלת החפיר**, שהוסבה לפארק עם דגים, דשא ולפעמים הופעות. מכאן שוק המזרח (東門市場) במרחק דקות, ומקדש אל העיר עוד קצת צפונה-מערבה, כך שהכול על אותו קו הליכה.",
-    "גם רבע שעה בין רכבות מספיקה כדי לראות ולצלם. אם יש ערב שלם, תשבי על שפת הכיכר עם משהו מהדוכנים."
+   "id": "hsinchu-neiwan",
+   "en": "Neiwan Old Street",
+   "local": "內灣老街",
+   "he": "נסיעה ברכבת לנייוואן",
+   "ll": [
+    24.70554,
+    121.18136
    ],
-   "story": "הסינצ'ו נקראה פעם ג'וצ'יאן, על שם שבט מישור שחי כאן. בהתחלה ה'חומה' הייתה גדר של במבוק קוצני, כי השלטון הצ'ינגי חשש ממרידות ולא אישר אבן. רק ב-1827 שכנעו נכבדי העיר, בראשם המלומד ג'נג יונגשי, את המושל לאשר חומה אמיתית, והיא הושלמה ב-1829. היפנים פירקו אותה לטובת תכנון עירוני, ורק השער המזרחי נשאר.",
-   "do": [
-    {
-     "t": "הכתובת",
-     "x": "מעל הקשת חקוקים שני התווים 迎曦, 'קבלת פני הזריחה', כי השער פונה מזרחה."
-    },
-    {
-     "t": "הגג",
-     "x": "להסתכל על הגג הכפול וקצות 'זנב הסנונית'. הקומה העליונה הייתה מעץ והיום היא בטון."
-    },
-    {
-     "t": "הכיכר השקועה",
-     "x": "לרדת במדרגות אל גלריית האור עם סיפור העיר."
-    },
-    {
-     "t": "החפיר",
-     "x": "ללכת לאורך המים עד שנמאס, ואז לחזור לכיוון המקדש."
-    }
-   ],
-   "tip": "החפיר הזה הוא אחד משניים בלבד ששרדו בטאיוואן, השני ליד השער של פנגשאן. שווה ללכת לאורכו ולא רק לצלם את השער.",
-   "best": "בין ערביים, כשהאורות נדלקים והחום יורד. בצהרי קיץ אין כמעט צל בכיכר.",
-   "crowd": "תושבים שעוברים בדרך, סטודנטים וצעירים שיושבים בכיכר. מעט תיירים.",
-   "fame": 3,
-   "touristy": 2,
-   "category": "history",
-   "tags": [
-    "חינם",
-    "ערב",
-    "היסטוריה",
-    "צילום"
-   ],
-   "coords": [
-    24.80421,
-    120.97026
-   ],
-   "address": "新竹市東區迎曦門",
-   "sources": [
-    {
-     "title": "竹塹城 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E7%AB%B9%E5%A1%B9%E5%9F%8E",
-     "lang": "zh"
-    },
-    {
-     "title": "新竹東寧宮 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E6%9D%B1%E5%AF%A7%E5%AE%AE",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "קצר, חינם ויפה בערב: עצירה בדרך ולא יום טיול.",
-   "effort": "easy",
+   "cat": "village",
+   "art": "food",
+   "address": "新竹縣橫山鄉內灣村中正路",
    "months": [
     1,
     2,
@@ -312,142 +318,146 @@
     11,
     12
    ],
-   "access": "כ-400 מטר ברגל מתחנת הרכבת של הסינצ'ו, ישר ברחוב ג'ונגג'נג.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "duration": "30 עד 45 דקות"
-  },
-  {
-   "id": "hsinchu-glass-museum",
-   "name": {
-    "he": "מוזיאון הזכוכית",
-    "local": "新竹市立玻璃工藝博物館",
-    "en": "Glass Museum of Hsinchu City"
-   },
-   "summary": "אוסף זכוכית קטן בבניין יפני משנת 1936, בתוך פארק העיר. פתרון טוב לצהריים חמים או גשומים.",
-   "body": [
-    "הסינצ'ו ידועה בתעשיית הזכוכית שלה, והמוזיאון הזה הוא המקום להבין למה. הוא קטן, אז שעה מספיקה לעבור על היצירות, ואחר כך יוצאים אל פארק סינצ'ו שמסביב. בפארק יש גם גן חיות עירוני, אם בא לך לצרף.",
-    "שימי לב **לבניין עצמו** ולא רק לוויטרינות: אמנות שקופה ועדינה בתוך בית שעבר בין בעלים משונים. התצוגות מתחלפות, אז מה שתראי תלוי במועד.",
-    "אל תצפי לאולפן ניפוח שעובד כל היום או לחנות ענקית, הדגש כאן על יצירות של אמנים מקומיים. זכוכית ואור משתלבים יפה בצילום, בתנאי שמצלמים בלי פלאש ובודקים בכניסה מה מותר."
-   ],
-   "story": "הבניין הוקם ב-1936 כבית האספות של מחוז הסינצ'ו, מכסף שגייסו גופים מקומיים, ואירח נסיכים ופקידים יפנים, עם חדר ביליארד וחדר טלפון. אחרי המלחמה התגוררו בו, בזה אחר זה, ועדת ההשתלטות הסינית, יועצים צבאיים אמריקאים והמשטרה הצבאית. ב-1995 נערך בעיר פסטיבל זכוכית מוצלח, ובעקבותיו פינו את החיילים ופתחו כאן מוזיאון ב-1999.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 3,
+   "short": "Little diesel train to an old mining town",
+   "desc": "Half the point is the ride into the hills, ending at a short food street with a Japanese-era cinema, a suspension bridge and cartoon art. It is commercial, so skip it if you want a quiet village. As a half-day trip it is pleasant, with a Zhudong stop on the way.",
    "do": [
     {
-     "t": "הבניין מבחוץ",
-     "x": "לפני שנכנסים, להקיף את החזית ולחשוב על הנסיכים שעלו במדרגות."
+     "t": "The ride",
+     "x": "Take a window seat after Zhuzhong, where the line turns into the valley."
     },
     {
-     "t": "התצוגה",
-     "x": "לעבור על עבודות האמנים ולחפש איך אור משנה את הצבע בזכוכית."
+     "t": "Old cinema and police station",
+     "x": "The wooden cinema for forestry workers is now a restaurant. Climb behind the station to the hilltop police post."
     },
     {
-     "t": "הפארק",
-     "x": "אחר כך להסתובב בפארק סינצ'ו. סביב המוזיאון נטועים דובדבנים שתרמה משפחת האדריכל היפני של תחנת הרכבת."
+     "t": "Suspension bridge",
+     "x": "Cross it, come back along Zhongzheng Road and look for Liu Hsing-chin's Big Auntie cartoons."
     }
    ],
-   "tip": "אם את בעיר בסוף החורף, תסתכלי על עצי הדובדבן שבחוץ לפני שנכנסים.",
-   "best": "צהריים של יום חם או גשום. בסופי שבוע יש יותר משפחות בפארק.",
-   "crowd": "משפחות מקומיות ומטיילים טאיוואנים. מוזיאון שקט יחסית.",
-   "fame": 3,
-   "touristy": 2,
-   "category": "art",
-   "tags": [
-    "מוזיאון",
-    "גשם",
-    "אדריכלות יפנית"
-   ],
-   "coords": [
-    24.80131,
-    120.97816
-   ],
-   "address": "新竹市東區新竹公園內",
+   "eat": [],
+   "story": "The line was built after the war to carry timber, coal and limestone, reaching Neiwan in 1951. When mines and forests closed, the town nearly emptied. In 1999 a merchants' organiser asked local cartoonist Liu Hsing-chin to build tourism around his characters, which helped save both town and train.",
+   "best": "A weekday morning. Street and carriages are crowded at weekends.",
+   "tip": "When you change at Zhuzhong, check the return time. Trains run about once an hour beyond there.",
+   "skip": null,
+   "getThere": "TRA Neiwan Line from Hsinchu, usually changing at Zhuzhong (竹中). From HSR, take the Liujia line to Zhuzhong.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "Half a day",
+   "warn": "The line runs through a steep valley and sometimes stops in heavy rain or typhoons. Postpone on those days.",
    "sources": [
     {
-     "title": "新竹市立玻璃工藝博物館 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E5%B8%82%E7%AB%8B%E7%8E%BB%E7%92%83%E5%B7%A5%E8%97%9D%E5%8D%9A%E7%89%A9%E9%A4%A8",
+     "title": "內灣老街 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%85%A7%E7%81%A3%E8%80%81%E8%A1%97",
      "lang": "zh"
     },
     {
-     "title": "新竹市文化局 參觀資訊",
-     "url": "https://culture.hccg.gov.tw/ch/home.jsp?id=164&parentpath=0,145,146",
+     "title": "內灣線 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%85%A7%E7%81%A3%E7%B7%9A",
+     "lang": "zh"
+    },
+    {
+     "title": "劉興欽 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8A%89%E8%88%88%E6%AC%BD",
      "lang": "zh"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "נחמד וקטן, טוב לגשם.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת הרכבת של הסינצ'ו פחות מקילומטר מזרחה, ברגל או במונית קצרה, אל פארק סינצ'ו.",
-   "duration": "שעה",
-   "rain": true
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "hsinchu-beipu",
-   "name": {
-    "he": "בייפו, עיירת ההאקה",
-    "local": "北埔老街",
-    "en": "Beipu Old Street"
-   },
-   "summary": "סמטאות צפופות של עיירת מתיישבים, בית תה גדול של סוחר ותה טחון שמכינים לבד. זה היום ההאקאי הכי שלם.",
-   "body": [
-    "אם יש לך יום אחד להאקה, שימי אותו כאן. הבתים צפופים בכוונה, כי זה היה יישוב ספר שהיה צריך להגן על עצמו, ובתוך כמה מאות מטרים יש מקדש, מטה של חברת התיישבות, אחוזה משפחתית ובית של איל תה.",
-    "**תגיעי מחמישי עד ראשון**: בית ג'יאנג א-שין ובית התה 璞鈺, המקום ללֵי צָ'ה, סגורים בחלק מימי תחילת השבוע. מה שלא הייתי מפספסת: לטחון ==לֵי צָ'ה== בעצמך. כותשים תה, בוטנים ושומשום בקערת חרס עד שיוצאת משחה, ואז מוסיפים מים חמים.",
-    "את הלחמניות ועוגות הסוכר קונים תוך כדי הליכה. מסעדות ההאקה בנויות לשיתוף, אז עדיף להגיע אליהן בחבורה. בסתיו מייבשים באזור אפרסמונים ברוח ומוכרים אותם לאורך הרחוב."
-   ],
-   "story": "ב-1835 הורה פקיד צ'ינגי לאנשי האקה מקנטון ולאנשים מפוג'יאן להקים יחד חברת התיישבות חמושה, 金廣福, צירוף נדיר בתקופה ששתי הקבוצות נלחמו זו בזו. בראש ההאקה עמד ג'יאנג שיולואן. ההתפשטות להרים באה על חשבון בני הסאיסיאט, בקרבות עם הרוגים רבים. דורות אחר כך ג'יאנג א-שין בנה כאן בית מפואר לאירוח סוחרי תה זרים, ופשט רגל ב-1964.",
-   "do": [
-    {
-     "t": "מקדש צ'טיאן",
-     "x": "מתחילים בסוף הרחוב, אצל גואנין. לחפש את עמודי הדרקונים ואת עמודי האבן עם סיפורי כיבוד ההורים."
-    },
-    {
-     "t": "מטה ג'ינגואנגפו",
-     "x": "בית המטה של חברת ההתיישבות, עם לוחות הכניסה. משם ניהלו את משמרות הגבול."
-    },
-    {
-     "t": "אחוזת טיינשווי",
-     "x": "ממש ליד. גרים בה צאצאים ולכן רואים רק מבחוץ, ושווה להסתכל על שער הכניסה."
-    },
-    {
-     "t": "בית ג'יאנג א-שין",
-     "x": "בניין בסגנון בארוק עם חנות בקומת הקרקע. נכנסים רק בתיאום."
-    },
-    {
-     "t": "לֵי צָ'ה",
-     "x": "ב-璞鈺, רחוב מיאוצ'יאן 8, יושבים וכותשים."
-    }
-   ],
-   "tip": "ערכת הלֵי צָ'ה מתומחרת לזוג, ויש מינימום לאדם. שווה לבוא לכתוש יחד עם מישהי, למשל מחילופי שפות.",
-   "best": "חמישי או שישי בבוקר. בשבת ובראשון הכול פתוח, אבל הרחוב צפוף.",
-   "crowd": "הרבה משפחות טאיוואניות בסופי שבוע. יש חנויות מזכרות ומאפים, אבל אנשים עדיין גרים כאן.",
-   "fame": 4,
-   "touristy": 4,
-   "category": "village",
-   "tags": [
-    "האקה",
-    "תה",
-    "רחוב ישן",
-    "סדנה"
-   ],
-   "coords": [
+   "en": "Beipu Old Street",
+   "local": "北埔老街",
+   "he": "בייפו, עיירת ההאקה",
+   "ll": [
     24.70084,
     121.05782
    ],
+   "cat": "village",
+   "art": "food",
    "address": "新竹縣北埔鄉北埔街",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 100,
+   "fame": 4,
+   "fit": 5,
+   "rank": 4,
+   "short": "Hakka settler town with pounded tea",
+   "desc": "If you have one day for Hakka culture, spend it here. Houses are packed tight because this was a frontier settlement that had to defend itself. Within a few hundred metres are a temple, a settlement company office, a family mansion and a tea baron's house.",
+   "do": [
+    {
+     "t": "Citian Temple",
+     "x": "A Guanyin temple at the end of the street, with dragon columns and stone pillars telling stories of filial devotion."
+    },
+    {
+     "t": "Jinguangfu office",
+     "x": "Headquarters of the settlement company, which ran the frontier guard from here. Tianshui Hall next door is outside-view only."
+    },
+    {
+     "t": "Pound lei cha",
+     "x": "Grind tea, peanuts and sesame in a clay bowl into a paste, then add hot water. Try 璞鈺, 8 Miaoqian Street."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Lei cha",
+     "local": "擂茶",
+     "x": "璞鈺, NT$380 for two, minimum NT$150 each. 10:00-18:00, closed Tuesday and Wednesday."
+    },
+    {
+     "name": "Stuffed steamed bun",
+     "local": "菜包",
+     "x": "鄒記, 49 Zhongzheng Road, NT$40."
+    },
+    {
+     "name": "Brown sugar cake",
+     "local": "黑糖發糕",
+     "x": "溫記, 93 Nanxing Street, NT$30-40."
+    }
+   ],
+   "story": "In 1835 a Qing official told Hakka and Fujianese settlers to form an armed company together, rare when the two often fought each other. Its push into the hills cost the Saisiyat people their land in deadly battles. Much later, tea trader Jiang A-hsin built a grand house here and went bankrupt in 1964.",
+   "best": "Thursday or Friday morning. At weekends everything is open but the street is packed.",
+   "tip": "Come Thursday to Sunday. The tea house and Jiang A-hsin's house shut early in the week. The lei cha set is priced for two, so bring company.",
+   "skip": null,
+   "getThere": "Tourist Shuttle 5700 from Hsinchu HSR station or Zhubei to Beipu Old Street (北埔老街), every 60-90 minutes, about NT$80-90.",
+   "hours": "Jiang A-hsin house: Wednesday to Sunday 10:00-17:00",
+   "closed": "Jiang A-hsin house: Mondays and Tuesdays",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    },
+    {
+     "d": 2,
+     "part": true
+    },
+    {
+     "d": 3,
+     "part": true
+    }
+   ],
+   "price": "Street free; Jiang A-hsin house NT$100 (by arrangement)",
+   "time": "Half a day",
+   "warn": null,
    "sources": [
     {
      "title": "北埔老街 - Wikipedia",
@@ -470,622 +480,81 @@
      "lang": "zh"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "כפר, אוכל, היסטוריה וסדנה באותו מקום.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "access": "אוטובוס טאיוואן טוריסט שאטל 5700 (獅山線) מתחנת הרכבת המהירה של הסינצ'ו או מג'ובאיי, לתחנת 北埔老街. יוצא בערך כל שעה עד שעה וחצי, סביב NT$80-90.",
-   "eat": [
-    {
-     "he": "לֵי צָ'ה",
-     "local": "擂茶",
-     "x": "璞鈺, ערכה לזוג NT$380, מינימום NT$150 לאדם. 10:00-18:00, סגור בימי שלישי ורביעי."
-    },
-    {
-     "he": "לחמנייה מאודה ממולאת",
-     "local": "菜包",
-     "x": "鄒記 ברחוב ג'ונגג'נג 49, NT$40."
-    },
-    {
-     "he": "עוגת סוכר חום",
-     "local": "黑糖發糕",
-     "x": "אצל 溫記, רחוב נאנשינג 93, NT$30-40."
-    },
-    {
-     "he": "עוגיית בטטה",
-     "local": "番薯餅",
-     "x": "隆源 ברחוב ג'ונגג'נג 16, בערך NT$35, עד 21:00."
-    }
-   ],
-   "price": "הרחוב חינם. בית ג'יאנג א-שין NT$100",
-   "priceAmount": 100,
-   "hours": "בית ג'יאנג א-שין: רביעי עד ראשון 10:00-17:00",
-   "closed": "בית ג'יאנג א-שין: ימי שני ושלישי",
-   "duration": "חצי יום"
-  },
-  {
-   "id": "hsinchu-neiwan",
-   "name": {
-    "he": "נסיעה ברכבת לנייוואן",
-    "local": "內灣老街",
-    "en": "Neiwan Old Street"
-   },
-   "summary": "רכבת דיזל קטנה אל סוף הקו, עיירת כורים לשעבר עם בתי עץ, גשר תלוי ודמויות קומיקס ברחוב.",
-   "body": [
-    "חצי מהעניין הוא הדרך. **בג'וג'ונג מחליפים** לקטע הלא מחושמל, ורכבת דיזל יוצאת בערך פעם בשעה אל ההרים. בסוף הקו יש רחוב קצר של אוכל, קולנוע ישן מתקופת היפנים ותחנת משטרה קטנה על גבעה.",
-    "הרחוב ממוסחר, ואם את מחפשת כפר שקט, זה לא זה. כנסיעה של חצי יום זה נעים: אוכלים משהו האקאי, חוצים את ==הגשר התלוי==, מחפשים את ציורי 'דודה גדולה' של ליו שינגצ'ין וחוזרים. בסופי שבוע הרכבות ארוכות יותר ומלאות.",
-    "הייתי מצרפת עצירה בג'ודונג בדרך, לשוק או לארוחה, כדי שהיום לא יישען רק על הרחוב התיירותי. היא על אותו קו."
-   ],
-   "story": "הקו נבנה אחרי המלחמה בשביל עצים, פחם ואבן גיר, ונפתח עד נייוואן ב-1951. כשהמכרות והיערות נסגרו העיירה כמעט התרוקנה. ב-1999 פנה איש ארגון הסוחרים המקומי לקריקטוריסט ליו שינגצ'ין, שנולד באזור, והציע לבנות תיירות סביב הדמויות שלו. האיורים שלו על כפר האקאי הצילו את העיירה, וגם עזרו להשאיר את הרכבת בחיים.",
-   "do": [
-    {
-     "t": "הנסיעה",
-     "x": "לשבת ליד החלון בקטע שאחרי ג'וג'ונג, כשהקו נכנס לעמק."
-    },
-    {
-     "t": "קולנוע נייוואן",
-     "x": "להציץ בבניין העץ של בית הקולנוע, שהוקם לעובדי היערות והיום משמש כמסעדה."
-    },
-    {
-     "t": "תחנת המשטרה",
-     "x": "לעלות מאחורי התחנה. רכב משטרה לא יכול להגיע אליה, ומלפניה עץ אוסמנתוס בן מאה."
-    },
-    {
-     "t": "הגשר",
-     "x": "לחצות את הגשר התלוי ולחזור ברחוב ג'ונגג'נג."
-    }
-   ],
-   "tip": "כשמחליפים בג'וג'ונג, תבדקי מיד את שעת הרכבת חזרה. בקטע הזה יוצאת בערך אחת בשעה, ופספוס עולה בהמתנה ארוכה.",
-   "best": "בבוקר באמצע השבוע. בסופי שבוע הרחוב והקרונות עמוסים.",
-   "crowd": "משפחות טאיוואניות עם ילדים. דוכנים ומזכרות לאורך הרחוב הראשי.",
-   "fame": 4,
-   "touristy": 4,
-   "category": "village",
-   "tags": [
-    "רכבת",
-    "האקה",
-    "קומיקס",
-    "גשר"
-   ],
-   "coords": [
-    24.70554,
-    121.18136
-   ],
-   "address": "新竹縣橫山鄉內灣村中正路",
-   "sources": [
-    {
-     "title": "內灣老街 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E5%85%A7%E7%81%A3%E8%80%81%E8%A1%97",
-     "lang": "zh"
-    },
-    {
-     "title": "內灣線 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E5%85%A7%E7%81%A3%E7%B7%9A",
-     "lang": "zh"
-    },
-    {
-     "title": "劉興欽 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E5%8A%89%E8%88%88%E6%AC%BD",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "נסיעה נחמדה, רחוב די מסחרי.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת TRA מהסינצ'ו בקו נייוואן (內灣線), לרוב עם החלפה בתחנת ג'וג'ונג (竹中). מהרכבת המהירה נוסעים בקו ליוג'יה עד ג'וג'ונג.",
-   "duration": "חצי יום",
-   "safety": "הקו עובר בעמק תלול, ובגשם חזק או בטייפון התנועה בו נעצרת לפעמים. ביום כזה תדחי."
-  },
-  {
-   "id": "hsinchu-zhudong-market",
-   "name": {
-    "he": "שוק ההאקה של ג'ודונג",
-    "local": "竹東中央市場",
-    "en": "Zhudong Central Market"
-   },
-   "summary": "שוק בוקר גדול של תושבים, שנחשב לשוק ההאקה הגדול בטאיוואן. אטריות אורז, ירקות כבושים ואפס מופע לתיירים.",
-   "body": [
-    "כאן לא מציגים האקה לאורחים, כאן קונים ירקות. הדוכנים פרוסים סביב רחוב רנאיי, ו**עד 10:00** זה בשיאו. אחר הצהריים רובם כבר מקפלים, אז שווה להקדים ולהגיע.",
-    "לכי בלי רשימה. תסתכלי על חמוצים בצנצנות, ירקות מיובשים, נקניקים ומוצרי אורז, ושבי לאכול ==מִי טַאיְמוּ==, אטריות אורז קצרות ועבות. ארוחות האקה מלאות מוגשות בצלחות לשיתוף, אז למי שאוכלת לבד עדיפים הדוכנים.",
-    "אחרי השוק, חמש דקות הליכה מביאות אותך למתחם האמן שיאו רוסונג, בבתי מורים יפניים ישנים, עם בית תה. מצביעים, שואלים כמה (多少錢) ומחייכים, אנגלית לא תמיד תעבוד."
-   ],
-   "story": "ג'ודונג נקראה פעם 樹杞林, על שם יער של שיחים שגדלו כאן. היא התפרנסה מקמפור, ובהמשך מקידוחי נפט, ממלט, מזכוכית ומתחנת עצים, ונחשבה לאחד משלושת מרכזי היערנות הגדולים בטאיוואן. רוב התושבים הם צאצאי מהגרים האקה מקנטון, ולצדם בני טאיאל וסאיסיאט. השוק משרת את כל אלה, וגם את כפרי ההרים שמעליה.",
-   "do": [
-    {
-     "t": "סיבוב ראשון",
-     "x": "להקיף את רחוב רנאיי בלי לקנות, ולראות מה המקומיים מעמיסים."
-    },
-    {
-     "t": "אטריות",
-     "x": "לשבת אצל 李記 ולהזמין מִי טַאיְמוּ מוקפץ."
-    },
-    {
-     "t": "לדרך",
-     "x": "לקנות קצת חמוצים או ירקות מיובשים."
-    },
-    {
-     "t": "קפה",
-     "x": "ללכת אל מתחם שיאו רוסונג ברחוב סאנמין 60."
-    }
-   ],
-   "tip": "אם את רוצה צהריים של אוכל האקה מבושל, 新福, ברחוב שאנגחואה, סמטה 41 מספר 10, פתוח מ-10:30, וקציצות 'ראש אריה' שם סביב NT$160.",
-   "best": "בין 7:00 ל-10:00. ביום שני בבוקר דוכן האטריות פתוח רק 8:00-14:00.",
-   "crowd": "תושבים, סוחרים מהכפרים וקונים קבועים. כמעט אין תיירים.",
-   "fame": 2,
-   "touristy": 1,
-   "category": "food",
-   "tags": [
-    "שוק",
-    "בוקר",
-    "האקה",
-    "מקומיים"
-   ],
-   "coords": [
-    24.73757,
-    121.09129
-   ],
-   "address": "新竹縣竹東鎮仁愛路",
-   "sources": [
-    {
-     "title": "逛客家市場很有趣 竹東漫步",
-     "url": "https://ethnolab.tw/2023/09/strolling-in-the-hakka-market-in-zhudong/",
-     "lang": "zh"
-    },
-    {
-     "title": "竹東鎮 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E7%AB%B9%E6%9D%B1%E9%8E%AE",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "שוק אמיתי, אוכל זול, קל להגיע.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת בקו נייוואן לתחנת ג'ודונג (竹東), ומשם הליכה קצרה או מונית לשוק.",
-   "eat": [
-    {
-     "he": "אטריות אורז מוקפצות",
-     "local": "炒米苔目",
-     "x": "李記, רחוב רנאיי 312, בערך NT$60. 6:30-12:30 וגם 17:00-21:00."
-    },
-    {
-     "he": "קציצות ראש אריה",
-     "local": "獅子頭",
-     "x": "新福, אפשר עם אטריות רחבות או אורז מוקפץ. צלחת NT$160."
-    }
-   ],
-   "duration": "שעתיים",
-   "hidden": true
-  },
-  {
-   "id": "hsinchu-xinpu",
-   "name": {
-    "he": "שינפו: אפרסמונים ובתי אבות",
-    "local": "新埔味衛佳柿餅觀光農場",
-    "en": "Xinpu persimmon farm"
-   },
-   "summary": "בסתיו מייבשים כאן אפרסמונים במגשים ענקיים ברוח. בעיירה עצמה תשעה היכלי אבות של משפחות האקה.",
-   "body": [
-    "זו עיירה עונתית: **תבואי בין ספטמבר לדצמבר**. אז בחוות 味衛佳 נפרסים אינספור אפרסמונים על מגשים, שדות שלמים בכתום, והאור של אחר הצהריים עושה את רוב העבודה בצילום.",
-    "העבודה מעניינת יותר ממה שנדמה: מסירים את העוקץ, מקלפים, מעשנים קלות על פחם, מייבשים בשמש, ואז **מעסים** את הפרי. שווה לשאול איפה עושים את זה ולהסתכל כמה דקות.",
-    "אחר כך הייתי יורדת למרכז העיירה, אל רחובות הפינג, ג'ונגג'נג וצ'נגגונג, עם היכלי משפחות, חנות בדים ישנה וחנויות אטריות. כדאי לקנות חבילה קטנה ישר בחווה ולאכול אחד בעמידה, כשהוא עוד רך. את המונית חזרה תזמיני מראש."
-   ],
-   "story": "שינפו נקראה פעם 吧哩嘓, אדמת ציד של שבט מישור. מהגרים האקה מקנטון התיישבו בה במאה ה-18, והיא נהייתה מרכז סחר של אורז, סוכר, תה וקמפור. ב-1895 התנגדו תושביה ליפנים בקרבות קשים, והחיילים שרפו חלק מהרחוב. ליד העיירה עומד מקדש 'יִימִין', לזכר לוחמים האקה שנפלו בדיכוי מרד ב-1787, ואחד ממוקדי הזהות של ההאקה בצפון.",
-   "do": [
-    {
-     "t": "החווה",
-     "x": "להתחיל ביום שמש, בין מגשי הפרי. לא לגעת ולא לדרוך ביניהם."
-    },
-    {
-     "t": "השוק הציבורי",
-     "x": "בשוק הראשון של שינפו לטעום טופו פודינג."
-    },
-    {
-     "t": "היכלי המשפחות",
-     "x": "ברחוב הפינג למצוא את היכל משפחת ליו ואת מקדש משפחת ג'אנג."
-    },
-    {
-     "t": "קרטיב",
-     "x": "לסיים בקרטיב קומקוואט ברחוב צ'נגגונג."
-    }
-   ],
-   "tip": "ביום מעונן או גשום הפרי לא מפוזר בחוץ באותה צורה והתמונה חלשה. תבחרי יום יבש עם רוח.",
-   "best": "אוקטובר ונובמבר, ביום חול יבש. בסופי שבוע של העונה יש תור לצילום.",
-   "crowd": "בעונה מגיעים צלמים ומשפחות טאיוואניות. מחוץ לעונה כמעט רק תושבים.",
-   "fame": 2,
-   "touristy": 2,
-   "category": "village",
-   "tags": [
-    "אפרסמון",
-    "עונתי",
-    "צילום",
-    "האקה"
-   ],
-   "coords": [
-    24.84135,
-    121.07606
-   ],
-   "address": "新竹縣新埔鎮旱坑路一段53號",
-   "sources": [
-    {
-     "title": "新埔 秋冬限定的曬柿餅大景",
-     "url": "https://vocus.cc/article/689c82b8fd897800018ceeac",
-     "lang": "zh"
-    },
-    {
-     "title": "新埔鎮 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%9F%94%E9%8E%AE",
-     "lang": "zh"
-    },
-    {
-     "title": "褒忠亭義民廟 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E8%A4%92%E5%BF%A0%E4%BA%AD%E7%BE%A9%E6%B0%91%E5%BB%9F",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "כפר עונתי ופוטוגני, צריך להתאמץ קצת להגיע.",
-   "effort": "easy",
-   "months": [
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מג'ובאיי במונית לחווה, בדרך חאן-קנג. לעיירה נוסעים גם אוטובוסים של 金牌 ושל 捷乘.",
-   "eat": [
-    {
-     "he": "טופו פודינג",
-     "local": "豆花",
-     "x": "邱婆婆 בשוק הציבורי הראשון, 7:00-13:00, סגור בימי שני."
-    },
-    {
-     "he": "אטריות רחבות מוקפצות",
-     "local": "炒粄條",
-     "x": "泰平勝食, רחוב ג'ונגג'נג 212. סגור בימי שני ושלישי."
-    },
-    {
-     "he": "קרטיב קומקוואט",
-     "local": "金桔冰棒",
-     "x": "義順, רחוב צ'נגגונג 99, NT$13, 10:00-17:00."
-    }
-   ],
-   "hours": "החווה 9:00-17:00",
-   "duration": "חצי יום",
-   "hidden": true
-  },
-  {
-   "id": "hsinchu-hukou",
-   "name": {
-    "he": "הרחוב הישן של חוקואו",
-    "local": "湖口老街",
-    "en": "Hukou Old Street"
-   },
-   "summary": "רחוב לבנים אחיד עם קשתות רחבות, מקדש בקצה וכנסייה במקום שבו עמדה פעם תחנת הרכבת.",
-   "body": [
-    "חוקואו טובה למי שאוהבת רחוב יפה בלי תור. הוא בנוי בצורת L סביב מקדש סאנג'ואן: קטע קצר מצפון למקדש וקטע של כ-640 מטר מערבה. **הקשתות רחבות**, ארבעה-חמישה מטרים, ולכן אפשר ללכת בצל ובגשם קל.",
-    "הקישוט צנוע: לבנים אדומות, קשת אחת למטה ושלושה חלונות למעלה. לפי ההסבר המקובל זה הטעם ההאקאי. הייתי עוברת לאט מקצה לקצה, מציצה לכנסייה הקטנה ואוכלת משהו פשוט ליד המקדש.",
-    "זה יעד של שעה וחצי. כדאי לשלב אותו ביום של הסינצ'ו או בדרך מטאויואן. מי שמחפשת דוכנים ושוק תמצא כאן פחות. התושבים עדיין גרים כאן, אז דלת פתוחה היא לא בהכרח חנות."
-   ],
-   "story": "ב-1893 נפתחה כאן תחנה על מסילת הצפון, והמקום פרח כנקודת מסחר בין הרמה להרים. משפחת לואו וסוחרים אחרים בנו מ-1916 את 'הרחוב החדש'. ב-1929 החליטו היפנים שהשיפוע תלול מדי והזיזו את המסילה מערבה. התחנה נעלמה, הסוחרים הלכו אחריה, והרחוב נשאר כמו שהיה. על מקום התחנה עומדת היום כנסייה קתולית.",
-   "do": [
-    {
-     "t": "מקדש סאנג'ואן",
-     "x": "בפינת ה-L. מתפללים לשלושת שליטי השמיים, הארץ והמים, וגם ל'בוֹגוּנג', אל האדמה הוותיק של הכפר."
-    },
-    {
-     "t": "הרחוב הארוך",
-     "x": "ללכת מערבה מתחת לקשתות ולשים לב לחזיתות האחידות."
-    },
-    {
-     "t": "הכנסייה",
-     "x": "בניין שהיה פעם מקום התחנה. היום משמש תצוגה קהילתית."
-    },
-    {
-     "t": "חזרה",
-     "x": "לחזור במדרכה הנגדית, שמראה זווית אחרת של הקשתות."
-    }
-   ],
-   "tip": "אל תתבלבלי: תחנת הרכבת 'חוקואו' נמצאת בעיר החדשה, בערך 3 קילומטר מהרחוב הישן.",
-   "best": "בוקר או אחר צהריים מאוחר, כשהאור נופל באלכסון על הלבנים.",
-   "crowd": "מטיילים מקומיים בסופי שבוע, וביום חול כמעט רק תושבים.",
-   "fame": 2,
-   "touristy": 3,
-   "category": "village",
-   "tags": [
-    "רחוב ישן",
-    "לבנים",
-    "שקט"
-   ],
-   "coords": [
-    24.87723,
-    121.05832
-   ],
-   "address": "新竹縣湖口鄉湖口老街",
-   "sources": [
-    {
-     "title": "湖口老街 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E6%B9%96%E5%8F%A3%E8%80%81%E8%A1%97",
-     "lang": "zh"
-    },
-    {
-     "title": "湖口三元宮 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E6%B9%96%E5%8F%A3%E4%B8%89%E5%85%83%E5%AE%AE",
-     "lang": "zh"
-    },
-    {
-     "title": "湖口鄉 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E6%B9%96%E5%8F%A3%E9%84%89",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "יפה וקצר, פחות אוכל מבייפו.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת TRA לתחנת חוקואו (湖口) ומשם מונית קצרה, כ-3 קילומטר, אל הרחוב הישן.",
-   "duration": "שעה וחצי",
-   "hidden": true
-  },
-  {
-   "id": "miaoli-sanyi-woodcarving",
-   "name": {
-    "he": "מוזיאון גילוף העץ בסאניי",
-    "local": "三義木雕博物館",
-    "en": "Sanyi Wood Sculpture Museum"
-   },
-   "summary": "המוזיאון הציבורי היחיד בטאיוואן שמוקדש לגילוף עץ, בעיירה שחיה מזה.",
-   "body": [
-    "סאניי היא עיירת הגלפים, והמוזיאון נותן לך את ההקשר לפני שאת נכנסת לחנויות. התצוגה הולכת מתחילת הגילוף, דרך פיסול סיני לאורך התקופות, אל גילוף של העמים הילידים, רהיטים, עבודות מקדשים ואמנות עכשווית.",
-    "**הייתי מתמקדת בחלק של סאניי** ובחלק הילידי, ששם מרגישים את ההבדל בין מלאכה לאמנות. האגף השני, עם קירות בטון שנשאו את טביעת העץ של התבניות, זכה בפרס אדריכלות.",
-    "אחרי הביקור מסתובבים בין בתי המלאכה ומסתכלים על אנשים שעובדים עם אזמל. פסלים קטנים, מקלות אכילה וכפות עץ נכנסים לתיק. תשאלי מאיזה עץ עשוי הפריט, כי ריח וצבע משתנים מאוד."
-   ],
-   "story": "ב-1990 החליט המחוז לבנות בסאניי אולם תצוגה לקידום הגילוף, ובאותה שנה נבחרה העיירה במסגרת תוכנית 'מוזיאונים לייחוד מקומי'. המוזיאון נפתח ב-1995, וב-2003 נוסף לו אגף שני עם חדרי לימוד וספרייה. הוא פועל כיום תחת מחלקת התרבות והתיירות של מחוז מיאולי.",
-   "do": [
-    {
-     "t": "אגף ראשון",
-     "x": "להתחיל במקורות הגילוף ובפיסול הסיני לפי תקופות."
-    },
-    {
-     "t": "גילוף ילידי",
-     "x": "לעצור אצל העבודות האוסטרונזיות ולהשוות לפסלי המקדשים."
-    },
-    {
-     "t": "אגף שני",
-     "x": "לבדוק את התערוכה המתחלפת, ולהסתכל על הקירות."
-    },
-    {
-     "t": "בתי המלאכה",
-     "x": "לצאת אל הרחובות ולחפש סדנה פתוחה שרואים בה עבודה."
-    }
-   ],
-   "tip": "שאלי בכניסה על סדנת גילוף או עבודת עץ קטנה. זו הדרך להרגיש כמה העץ קשה.",
-   "best": "באמצע השבוע, בבוקר או אחר הצהריים. בסופי שבוע ובחגים יש יותר משפחות.",
-   "crowd": "משפחות ומטיילים טאיוואנים. חנויות הגילוף פונות בעיקר לקונים מקומיים.",
-   "fame": 3,
-   "touristy": 3,
-   "category": "art",
-   "tags": [
-    "מוזיאון",
-    "עץ",
-    "מלאכה",
-    "גשם"
-   ],
-   "coords": [
-    24.40593,
-    120.76103
-   ],
-   "address": "苗栗縣三義鄉廣盛村廣聲新城88號",
-   "sources": [
-    {
-     "title": "三義木雕博物館 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E7%BE%A9%E6%9C%A8%E9%9B%95%E5%8D%9A%E7%89%A9%E9%A4%A8",
-     "lang": "zh"
-    },
-    {
-     "title": "三義木雕博物館 - 博物之島",
-     "url": "https://museums.moc.gov.tw/MusData/Detail?museumsId=2a7db51e-939f-47fd-a4a4-9b0d0aea4427",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "מעניין אם את אוהבת אמנות ומלאכה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת TRA לתחנת סאניי (三義), ומשם מונית קצרה דרומה-מערבה, כ-2 קילומטר.",
-   "duration": "שעה וחצי עד שעתיים",
-   "rain": true
-  },
-  {
-   "id": "miaoli-shengxing",
-   "name": {
-    "he": "שנגשינג והגשר השבור",
-    "local": "勝興車站・龍騰斷橋",
-    "en": "Shengxing Station and Longteng Bridge"
-   },
-   "summary": "תחנת עץ ישנה בהרים, קשתות לבנים שרעידת אדמה קטעה, ורכבת פדלים חשמלית על המסילה שביניהן.",
-   "body": [
-    "זה הנוף של מיאולי שכולם מצלמים. תחנת שנגשינג, בגובה 402 מטר, היא **התחנה הגבוהה ביותר של רכבת טאיוואן**, ובניין העץ שלה עומד ליד שני רציפים ומנהרה. מסביב יש רחוב אוכל קטן.",
-    "הדרך הטובה לחבר הכול היא אופני המסילה של 舊山線. כל קרונית לארבעה, מי שנוהגת צריכה להיות בת 12 ומעלה, והנסיעה 70 עד 80 דקות. מסלולים A ו-C עולים NT$285 ומגיעים אל ==הגשר השבור==, ו-B זול יותר, NT$230, ועובר רק בשנגשינג ובמנהרה.",
-    "תזמיני מראש באתר oml-railbike.com: הכרטיסים נפתחים 60 יום קדימה, ו-A ו-C נגמרים הרבה. אם לא השגת מקום, התחנה והגשר שווים ביקור גם מהקרקע. רכבות נוסעים כבר לא עוברות כאן."
-   ],
-   "story": "הקו ההררי הישן היה הקטע התלול והקשה של מסילת אורך האי. גשר יוטנגפינג הושלם ב-1907 בלבנים שהובאו מטאיפיי ואבנים שעשו מסע ארוך בנהר ובים. רעידת 1935 שברה אותו, והיפנים בנו גשר חדש 80 מטר מערבה. רעידת 1999 חתכה עוד עמוד. ב-1998 נסגר הקו לתנועה רגילה, ומאז שנגשינג חיה מהמבקרים.",
-   "do": [
-    {
-     "t": "תחנת העץ",
-     "x": "לחפש את אבן הגובה ליד המסילה ולהציץ למנהרה, בת 726 מטר."
-    },
-    {
-     "t": "רכבת הפדלים",
-     "x": "להגיע לאסוף כרטיס 30 עד 40 דקות לפני היציאה."
-    },
-    {
-     "t": "הגשר",
-     "x": "בלונגטנג לראות את קשתות הלבנים מקרוב. היום תומכות בהן קורות פלדה."
-    },
-    {
-     "t": "הרחוב",
-     "x": "לאכול משהו ברחוב שנגשינג ולחזור."
-    }
-   ],
-   "tip": "מסלול C יוצא מתחנת לונגטנג ולא משנגשינג. תבדקי בכרטיס מאיפה יוצאים לפני שאת מזמינה מונית.",
-   "best": "יום חול, ביציאה של הבוקר. בסופי שבוע המקומות נתפסים מראש.",
-   "crowd": "טיולים מקומיים, זוגות ומשפחות. הרחוב ליד התחנה חי ממבקרים.",
-   "fame": 4,
-   "touristy": 4,
-   "category": "history",
-   "tags": [
-    "רכבת",
-    "גשר",
-    "נוף",
-    "צילום"
-   ],
-   "coords": [
-    24.38803,
-    120.78174
-   ],
-   "address": "苗栗縣三義鄉勝興村",
-   "sources": [
-    {
-     "title": "勝興車站 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E5%8B%9D%E8%88%88%E8%BB%8A%E7%AB%99",
-     "lang": "zh"
-    },
-    {
-     "title": "魚藤坪斷橋 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E9%AD%9A%E8%97%A4%E5%9D%AA%E6%96%B7%E6%A9%8B",
-     "lang": "zh"
-    },
-    {
-     "title": "舊山線鐵道自行車",
-     "url": "https://bobbytravel.tw/old-mountain-line-rail-bike/",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "היסטוריה ונוף בלי טיפוס.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת TRA לתחנת סאניי (三義) ומשם מונית לשנגשינג, כ-4 קילומטר. ללונגטנג עוד כמה קילומטרים, גם במונית.",
-   "price": "אופני מסילה NT$230 עד NT$285 למבוגרת",
-   "priceAmount": 230,
-   "duration": "חצי יום"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "miaoli-nanzhuang",
-   "name": {
-    "he": "נאנג'ואנג וסמטת האוסמנתוס",
-    "local": "南庄老街",
-    "en": "Nanzhuang Old Street"
-   },
-   "summary": "עיירת הרים של האקה, בתי עץ, תעלת כביסה שעדיין זורמת וסמטה שמריחה פרחי אוסמנתוס.",
-   "body": [
-    "נאנג'ואנג היא העיירה שאליה טאיוואנים נוסעים כשרוצים הרים בלי לטפס. הרחוב קצר ו**נסגר ברובו עד 17:00**, אז בואי בבוקר. הסמטה המפורסמת, 桂花巷, התחילה כשם של חנות אטריות בפינה, והשכונה אימצה אותו.",
-    "תאכלי לפי הסדר: כדורי אורז במרק אוסמנתוס, כופתת אורז האקאית 'סל חזירים', וטופו מיובש לדרך. אחר כך לכי לתעלה שבה כבסו פעם ואל הדואר הישן.",
-    "בסופי שבוע ובחגים צפוף מאוד והכניסה נתקעת בפקקים. ביום חול חלק מהדוכנים סגורים, אז חמישי ושישי הם פשרה טובה. ליד הנהר יש פארק מים וגשר תלוי, ומשהו מאוסמנתוס, כמו ריבה, טוב לקחת הביתה."
-   ],
-   "story": "העיירה גדלה סביב כריתת עצים ומכרות, בתקופה היפנית. ברעידת גואנדאושאן של 1935 היא נפגעה קשה, ואנשי התכנון היפנים בנו אותה מחדש, ולכן לאורך רחוב ג'ונגג'נג עומדים בתי עץ יפניים בני שתי קומות. כשהמכרות והיערות דעכו, צעירים עזבו, והשכונה חזרה לחיות סביב האוסמנתוס, פרח קטן שהאקה שמים בממתקים.",
-   "do": [
-    {
-     "t": "מקדש יונגצ'אנג",
-     "x": "להתחיל ליד המקדש המקומי ולרדת אל הסמטה."
-    },
-    {
-     "t": "תעלת הכביסה",
-     "x": "לחפש את 洗衫坑, תעלת מים שהנשים כבסו בה."
-    },
-    {
-     "t": "הסמטה",
-     "x": "לקנות משקה או ממתק אוסמנתוס ולהמשיך למעלה."
-    },
-    {
-     "t": "הדואר הישן",
-     "x": "לעבור בבניין העץ של הדואר. סגור בימי שלישי ורביעי."
-    }
-   ],
-   "tip": "לארוחת בוקר: 英姐 פתוח 6:00-14:00 וסגור בימי רביעי.",
-   "best": "חמישי או שישי בבוקר. שבת וראשון צפופים, ואחרי 17:00 הכול נסגר.",
-   "crowd": "הרבה מטיילים טאיוואנים בסופי שבוע. הרחוב חי מהם, וזה מורגש.",
-   "fame": 4,
-   "touristy": 4,
-   "category": "village",
-   "tags": [
-    "האקה",
-    "אוסמנתוס",
-    "אוכל",
-    "הרים"
-   ],
-   "coords": [
+   "en": "Nanzhuang Old Street",
+   "local": "南庄老街",
+   "he": "נאנג'ואנג וסמטת האוסמנתוס",
+   "ll": [
     24.59913,
     120.99923
    ],
+   "cat": "village",
+   "art": "food",
    "address": "苗栗縣南庄鄉文化路",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 5,
+   "rank": 5,
+   "short": "Hakka hill town scented with osmanthus",
+   "desc": "Where Taiwanese go when they want mountains without climbing: wooden houses, a washing channel that still flows and the Osmanthus Lane. The street is short and mostly shut by 17:00. Weekends jam up; weekdays have closed stalls, so Thursday or Friday is a good compromise.",
+   "do": [
+    {
+     "t": "Washing channel",
+     "x": "Start at Yongchang Temple, then find 洗衫坑, where women once did laundry."
+    },
+    {
+     "t": "Osmanthus Lane",
+     "x": "Buy an osmanthus drink or sweet; the lane took its name from a noodle shop on the corner."
+    },
+    {
+     "t": "Old post office",
+     "x": "A wooden building, closed Tuesday and Wednesday. There is a water park and suspension bridge by the river."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Osmanthus rice balls",
+     "local": "桂花湯圓",
+     "x": "桂花巷花茶湯圓, 9:00-17:30, weekends to 19:00."
+    },
+    {
+     "name": "Hakka rice dumpling",
+     "local": "豬籠粄",
+     "x": "楊媽媽, weekdays 11:00-17:30, weekends from 10:00."
+    },
+    {
+     "name": "Dried tofu",
+     "local": "豆干",
+     "x": "丈母娘豆干, daily 10:00-17:30."
+    }
+   ],
+   "story": "The town grew on logging and mining under Japanese rule. A 1935 earthquake hit it hard, and Japanese planners rebuilt it, leaving two-storey wooden houses along Zhongzheng Road. When mines and forests declined the young left, and the neighbourhood revived around osmanthus, which the Hakka put in sweets.",
+   "best": "Thursday or Friday morning. Saturday and Sunday are very crowded.",
+   "tip": "For breakfast, 英姐 opens 6:00-14:00 and closes Wednesdays. Osmanthus jam is a good thing to take home.",
+   "skip": null,
+   "getThere": "Taiwan Tourist Shuttle Nanzhuang Line 5805A to Nanzhuang stop (南庄站).",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "Half a day",
+   "warn": null,
    "sources": [
     {
      "title": "南庄老街 - Wikipedia",
@@ -1103,10 +572,22 @@
      "lang": "zh"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "כפר, אוכל והאקה בקצב רגוע.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "miaoli-shengxing",
+   "en": "Shengxing Station and Longteng Bridge",
+   "local": "勝興車站・龍騰斷橋",
+   "he": "שנגשינג והגשר השבור",
+   "ll": [
+    24.38803,
+    120.78174
+   ],
+   "cat": "history",
+   "art": "lake",
+   "address": "苗栗縣三義鄉勝興村",
    "months": [
     1,
     2,
@@ -1116,75 +597,885 @@
     11,
     12
    ],
-   "access": "אוטובוס טאיוואן טוריסט שאטל 南庄線 מספר 5805A, יורדים ב-南庄站.",
-   "eat": [
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 230,
+   "fame": 4,
+   "fit": 4,
+   "rank": 6,
+   "short": "Old mountain station, broken bridge, pedal cars",
+   "desc": "Shengxing is Taiwan Railway's highest station, at 402 metres, with a wooden building beside a tunnel and a small food street. Electric-assisted rail bikes on the old line connect it to Longteng's brick arches. Passenger trains no longer run, and both sights are worth it even without tickets.",
+   "do": [
     {
-     "he": "כדורי אורז במרק אוסמנתוס",
-     "local": "桂花湯圓",
-     "x": "桂花巷花茶湯圓, 9:00-17:30, בסופי שבוע עד 19:00."
+     "t": "Wooden station",
+     "x": "Find the altitude marker by the track and peer into the 726 metre tunnel."
     },
     {
-     "he": "כופתת אורז האקאית",
-     "local": "豬籠粄",
-     "x": "楊媽媽, בימי חול 11:00-17:30, בסופי שבוע מ-10:00."
+     "t": "Rail bikes",
+     "x": "Routes A and C cost NT$285 and reach the broken bridge; B is NT$230. Arrive 30-40 minutes early."
     },
     {
-     "he": "טופו מיובש",
-     "local": "豆干",
-     "x": "丈母娘豆干, כל יום 10:00-17:30."
+     "t": "Longteng Broken Bridge",
+     "x": "See the brick arches up close, now braced with steel beams."
     }
    ],
-   "duration": "חצי יום"
+   "eat": [],
+   "story": "This was the steepest, hardest stretch of the island's north-south railway. The Yutengping bridge, finished in 1907, was broken by the 1935 earthquake, and the Japanese built a new one 80 metres west. Another quake in 1999 cut a further pier. The line closed to regular traffic in 1998.",
+   "best": "A weekday, on a morning departure. Weekend places sell out in advance.",
+   "tip": "Book at oml-railbike.com, which opens 60 days ahead. Route C starts at Longteng station, so check before ordering a taxi.",
+   "skip": null,
+   "getThere": "TRA to Sanyi station (三義), then a taxi about 4 km to Shengxing. Longteng is a few kilometres further.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Rail bikes NT$230-285 per adult",
+   "time": "Half a day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "勝興車站 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8B%9D%E8%88%88%E8%BB%8A%E7%AB%99",
+     "lang": "zh"
+    },
+    {
+     "title": "魚藤坪斷橋 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%AD%9A%E8%97%A4%E5%9D%AA%E6%96%B7%E6%A9%8B",
+     "lang": "zh"
+    },
+    {
+     "title": "舊山線鐵道自行車",
+     "url": "https://bobbytravel.tw/old-mountain-line-rail-bike/",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "miaoli-dahu",
+   "en": "Dahu Strawberry Culture Hall",
+   "local": "大湖草莓文化館",
+   "he": "תותים בדאחו",
+   "ll": [
+    24.42862,
+    120.86777
+   ],
+   "cat": "food",
+   "art": "garden",
+   "address": "苗栗縣大湖鄉",
+   "months": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 7,
+   "short": "Strawberry valley, best in winter",
+   "desc": "Dahu is known as the strawberry kingdom. The culture hall is small, shared with a farmers' association winery, so the fun is tasting fresh berries, jam and drinks from the sellers and picking in a nearby field. Come in season, mainly winter and early spring, or skip it.",
+   "do": [
+    {
+     "t": "The exhibit",
+     "x": "Start with the small display on how strawberries came here."
+    },
+    {
+     "t": "Farmers' winery",
+     "x": "Taste strawberry products in the association's shop."
+    },
+    {
+     "t": "Pick your own",
+     "x": "Find a field nearby and ask the price by weight before you start."
+    }
+   ],
+   "eat": [],
+   "story": "The Atayal lived here first and named the place after a mountain pepper. In 1856 Wu Lichuan was stranded on a mountain, and his nephew, coming to help, saw a ringed valley with grass rippling like a lake, hence Big Lake. Strawberries arrived only in 1958.",
+   "best": "A weekday morning, December to March. In March check there is still fruit.",
+   "tip": "Do not buy a huge box, as berries do not survive long journeys. Jam packs better. Wear shoes that can get muddy.",
+   "skip": null,
+   "getThere": "Hsinchu Bus from Miaoli city to Dahu, about an hour, then a short taxi of about 2 km.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "大湖鄉 (台灣) - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%B9%96%E9%84%89_%28%E5%8F%B0%E7%81%A3%29",
+     "lang": "zh"
+    },
+    {
+     "title": "草莓文化館 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%8D%89%E8%8E%93%E6%96%87%E5%8C%96%E9%A4%A8",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "hsinchu-nanliao-harbor",
+   "en": "Nanliao Fishing Harbor",
+   "local": "新竹漁港（南寮漁港）",
+   "he": "נמל נאנליאו בשקיעה",
+   "ll": [
+    24.84766,
+    120.92198
+   ],
+   "cat": "night",
+   "art": "food",
+   "address": "新竹市北區南寮街",
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 8,
+   "short": "Sunset steps, fish market and container stalls",
+   "desc": "Where Hsinchu goes for the sea. It is not a pretty beach but a windy fishing harbour with open western sky, a fish market, fish-scale steps built from breakwaters and a market in shipping containers. Food there costs more, and simple eating is better by the City God Temple.",
+   "do": [
+    {
+     "t": "Fish market",
+     "x": "Browse fresh and dried fish in the covered hall."
+    },
+    {
+     "t": "Fish-scale steps",
+     "x": "Sit with a drink an hour before sunset. High tide brings the water closer."
+    },
+    {
+     "t": "Container market",
+     "x": "Drinks, ice cream or fried snacks outside as the lights come on. A 17 km bike path also starts here."
+    }
+   ],
+   "eat": [],
+   "story": "The old harbour opened in 1731 at a river mouth to the north and kept silting up. The new one opened in 1991 after ten years of work and still fights sand, so boats move only at certain hours. A 2016 Pokemon craze filled it until police stepped in.",
+   "best": "A weekday from 16:30 until after dark. Weekends are busy.",
+   "tip": "Check your way back before you go so you are not stuck after dark. Bring a coat on windy winter days.",
+   "skip": "Mondays, when the container market is closed.",
+   "getThere": "Bus along Dongda Road from central Hsinchu, or a taxi. About 5 km from the station.",
+   "hours": "Container market: weekdays 16:00-23:00, weekends 14:00-0:00",
+   "closed": "Container market: Mondays",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
+   "price": null,
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "新竹漁港 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E6%BC%81%E6%B8%AF",
+     "lang": "zh"
+    },
+    {
+     "title": "南寮漁港 - 輕旅行",
+     "url": "https://travel.yam.com/article/119496",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "hsinchu-glass-museum",
+   "en": "Glass Museum of Hsinchu City",
+   "local": "新竹市立玻璃工藝博物館",
+   "he": "מוזיאון הזכוכית",
+   "ll": [
+    24.80131,
+    120.97816
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "新竹市東區新竹公園內",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 9,
+   "short": "Small glass collection in a 1936 building",
+   "desc": "Hsinchu is known for its glass industry, and this small museum in the city park shows why, mostly through works by local artists. An hour is enough, and it suits a hot or rainy midday. Do not expect all-day glassblowing or a big shop. Exhibitions change.",
+   "do": [
+    {
+     "t": "The building",
+     "x": "Walk round the Japanese-era facade before going in. Princes once came up these steps."
+    },
+    {
+     "t": "The exhibition",
+     "x": "Look for how light changes colour in the glass. Check what photos are allowed, and skip the flash."
+    },
+    {
+     "t": "Hsinchu Park",
+     "x": "Wander afterwards past cherry trees donated by the family of the station's Japanese architect. There is also a city zoo."
+    }
+   ],
+   "eat": [],
+   "story": "Built in 1936 as Hsinchu's district assembly hall with locally raised money, it hosted Japanese princes and had a billiard room. After the war, Chinese officials, American military advisers and military police used it in turn. A successful 1995 glass festival led to its opening as a museum in 1999.",
+   "best": "A hot or rainy midday. Weekends bring more families to the park.",
+   "tip": "If you are in town at the end of winter, look at the cherry blossom outside before you go in.",
+   "skip": null,
+   "getThere": "Under 1 km east of Hsinchu TRA station, on foot or by short taxi, in Hsinchu Park.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "新竹市立玻璃工藝博物館 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E5%B8%82%E7%AB%8B%E7%8E%BB%E7%92%83%E5%B7%A5%E8%97%9D%E5%8D%9A%E7%89%A9%E9%A4%A8",
+     "lang": "zh"
+    },
+    {
+     "title": "新竹市文化局 參觀資訊",
+     "url": "https://culture.hccg.gov.tw/ch/home.jsp?id=164&parentpath=0,145,146",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "hsinchu-east-gate",
+   "en": "Hsinchu East Gate",
+   "local": "竹塹城迎曦門",
+   "he": "שער המזרח והחפיר",
+   "ll": [
+    24.80421,
+    120.97026
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "新竹市東區迎曦門",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 3,
+   "fit": 3,
+   "rank": 10,
+   "short": "Last gate of the old city wall",
+   "desc": "The only surviving gate of Hsinchu's city wall, on a roundabout with a sunken plaza below and the old moat turned into a water park nearby. It is a short stop, not half a day, and works well as the link between the station and your dinner.",
+   "do": [
+    {
+     "t": "The gate",
+     "x": "The characters above the arch mean welcoming the sunrise, as it faces east. Note the swallowtail roof."
+    },
+    {
+     "t": "The sunken plaza",
+     "x": "Go down to the light gallery that tells the story of the wall."
+    },
+    {
+     "t": "The moat park",
+     "x": "Walk along the water, with fish, grass and sometimes performances, then head towards the City God Temple."
+    }
+   ],
+   "eat": [],
+   "story": "The first wall was a fence of thorny bamboo, because Qing rulers feared revolts and would not allow stone. Local notables led by the scholar Zheng Yongxi won approval in 1827, and the wall was finished in 1829. The Japanese later tore it down for city planning.",
+   "best": "Dusk, when the lights come on and the heat drops. There is hardly any shade at summer midday.",
+   "tip": "This moat is one of only two left in Taiwan, so walk along it rather than just photographing the gate.",
+   "skip": null,
+   "getThere": "About 400 metres on foot from Hsinchu TRA station, straight along Zhongzheng Road.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "30 to 45 minutes",
+   "warn": null,
+   "sources": [
+    {
+     "title": "竹塹城 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%AB%B9%E5%A1%B9%E5%9F%8E",
+     "lang": "zh"
+    },
+    {
+     "title": "新竹東寧宮 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E6%9D%B1%E5%AF%A7%E5%AE%AE",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "miaoli-sanyi-woodcarving",
+   "en": "Sanyi Wood Sculpture Museum",
+   "local": "三義木雕博物館",
+   "he": "מוזיאון גילוף העץ בסאניי",
+   "ll": [
+    24.40593,
+    120.76103
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "苗栗縣三義鄉廣盛村廣聲新城88號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 11,
+   "short": "Taiwan's public museum of wood carving",
+   "desc": "Sanyi is a town that lives from carving, and this is the only public museum in Taiwan devoted to it. It runs from early carving through Chinese sculpture, indigenous work, furniture and temple pieces to contemporary art. See it before the shops.",
+   "do": [
+    {
+     "t": "Local and indigenous rooms",
+     "x": "Focus on the Sanyi section and the indigenous carving, and compare it with temple figures."
+    },
+    {
+     "t": "The second wing",
+     "x": "See the changing show and the prize-winning concrete walls printed with wood grain."
+    },
+    {
+     "t": "The workshops",
+     "x": "Walk the streets to find carvers at work. Small figures, chopsticks and spoons fit in your bag."
+    }
+   ],
+   "eat": [],
+   "story": "The county decided in 1990 to build a hall to promote carving, and Sanyi was picked that year for a programme of museums with local character. The museum opened in 1995 and gained a second wing with classrooms and a library in 2003.",
+   "best": "A weekday, morning or afternoon. Weekends and holidays bring more families.",
+   "tip": "Ask at the entrance about a small carving or woodwork workshop. It is the way to feel how hard wood is.",
+   "skip": null,
+   "getThere": "TRA to Sanyi station (三義), then a short taxi about 2 km south-west.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "三義木雕博物館 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E7%BE%A9%E6%9C%A8%E9%9B%95%E5%8D%9A%E7%89%A9%E9%A4%A8",
+     "lang": "zh"
+    },
+    {
+     "title": "三義木雕博物館 - 博物之島",
+     "url": "https://museums.moc.gov.tw/MusData/Detail?museumsId=2a7db51e-939f-47fd-a4a4-9b0d0aea4427",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "hsinchu-emei-maitreya",
+   "en": "Emei Lake and Maitreya Buddha",
+   "local": "峨眉湖・天恩彌勒佛院",
+   "he": "אגם א-מיי והבודהה הצוחק",
+   "ll": [
+    24.68191,
+    120.98528
+   ],
+   "cat": "photo",
+   "art": "lake",
+   "address": "新竹縣峨眉鄉湖光村快樂路1號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 2,
+   "rank": 12,
+   "short": "Giant laughing Buddha above a green lake",
+   "desc": "A bronze Maitreya, 72 metres with its base, grins over a small reservoir between hills. This is not an ancient Buddhist temple but a centre of the Maitreya Great Tao religious movement, so behave as a guest. It feels a bit like a park. If short of days, choose Beipu.",
+   "do": [
+    {
+     "t": "The statue",
+     "x": "Approach slowly and compare people with the size of its feet."
+    },
+    {
+     "t": "Great hall",
+     "x": "A 54 metre hall where people speak in whispers. A 2017 hall holds Maitreya, Guanyin and Guan Gong."
+    },
+    {
+     "t": "Suspension bridge",
+     "x": "Walk down to the lake, where one of five bridges remains."
+    }
+   ],
+   "eat": [],
+   "story": "The reservoir, built in the fifties, was the island's first waterworks designed and built entirely by locals. The movement moved here from Hsinchu in 2001. A committee rejected the statue in 1994 to protect the water, but the 600 tonnes of bronze were finished in 2006.",
+   "best": "A clear weekday morning. Fog spoils it more than cloud.",
+   "tip": "One taxi can combine the lake with Beipu, which lies in the same direction.",
+   "skip": null,
+   "getThere": "Taxi from Zhudong on the Neiwan Line or from Zhubei. Arrange the return too.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "天恩彌勒佛院 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%81%A9%E5%BD%8C%E5%8B%92%E4%BD%9B%E9%99%A2",
+     "lang": "zh"
+    },
+    {
+     "title": "峨眉湖 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B3%A8%E7%9C%89%E6%B9%96",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "hsinchu-hukou",
+   "en": "Hukou Old Street",
+   "local": "湖口老街",
+   "he": "הרחוב הישן של חוקואו",
+   "ll": [
+    24.87723,
+    121.05832
+   ],
+   "cat": "village",
+   "art": "food",
+   "address": "新竹縣湖口鄉湖口老街",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 2,
+   "fit": 3,
+   "rank": 13,
+   "short": "Red brick arcades and no queues",
+   "desc": "A uniform brick street in an L shape around Sanyuan Temple, the long arm running about 640 metres west. The deep arcades give shade and cover in light rain. It suits you if you like a handsome street without crowds, less so if you want stalls and a market.",
+   "do": [
+    {
+     "t": "Sanyuan Temple",
+     "x": "At the corner of the L, for the rulers of heaven, earth and water, and the village's old earth god."
+    },
+    {
+     "t": "The long arcade",
+     "x": "Walk west under the arches, then return on the other side for a different angle."
+    },
+    {
+     "t": "The church",
+     "x": "It stands where the railway station once was and now holds a community display."
+    }
+   ],
+   "eat": [],
+   "story": "A station opened here in 1893 and the place prospered as a trading point, with merchants building the new street from 1916. In 1929 the Japanese judged the gradient too steep and moved the line west. The traders followed, and the street stayed as it was.",
+   "best": "Morning or late afternoon, when light slants across the brick. It pairs well with Hsinchu city or the way from Taoyuan.",
+   "tip": "Hukou station is in the new town, about 3 km from the old street. People live here, so an open door is not always a shop.",
+   "skip": null,
+   "getThere": "TRA to Hukou station (湖口), then a short taxi of about 3 km to the old street.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "湖口老街 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B9%96%E5%8F%A3%E8%80%81%E8%A1%97",
+     "lang": "zh"
+    },
+    {
+     "title": "湖口三元宮 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B9%96%E5%8F%A3%E4%B8%89%E5%85%83%E5%AE%AE",
+     "lang": "zh"
+    },
+    {
+     "title": "湖口鄉 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B9%96%E5%8F%A3%E9%84%89",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "miaoli-hakka-museum",
+   "en": "Taiwan Hakka Museum",
+   "local": "臺灣客家文化館",
+   "he": "מוזיאון התרבות ההאקאית",
+   "ll": [
+    24.46286,
+    120.77075
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "苗栗縣銅鑼鄉九湖村銅科南路6號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 3,
+   "rank": 14,
+   "short": "National Hakka museum under grassy terraces",
+   "desc": "A large, modern, quiet display that pulls together what you saw in the Hakka towns: migration, language and food, with changing halls and a multimedia room. The building hides under artificial hills like terraced fields. Come after Beipu or Nanzhuang, and it suits rain or heat.",
+   "do": [
+    {
+     "t": "Permanent exhibition",
+     "x": "Start with the Hakka migrations and arrival in Taiwan. Hear how Hakka differs from Mandarin."
+    },
+    {
+     "t": "Changing halls",
+     "x": "See what is on in halls 1 to 5."
+    },
+    {
+     "t": "Outside",
+     "x": "Climb to the plaza and half-moon pond, a shape found in front of traditional Hakka houses."
+    }
+   ],
+   "eat": [],
+   "story": "Liu Yu-hsiung proposed the museum in 1990, but it opened only in May 2012. It belongs to the government's Hakka Affairs Council and is a centre for research and conservation. The architects wrapped it in an artificial hill, recalling how Hakka farmed slopes.",
+   "best": "A weekday afternoon. It is almost always quiet.",
+   "tip": "There is no easy public transport to the door. Ask your taxi from Tongluo to collect you at an agreed time.",
+   "skip": null,
+   "getThere": "TRA to Tongluo station (銅鑼), then a short taxi north to the industrial park.",
+   "hours": "Wednesday to Monday 9:00-17:00",
+   "closed": "Tuesdays",
+   "closedDays": [
+    {
+     "d": 2
+    }
+   ],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "臺灣客家文化館 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E5%AE%A2%E5%AE%B6%E6%96%87%E5%8C%96%E9%A4%A8",
+     "lang": "zh"
+    },
+    {
+     "title": "臺灣客家文化館 苗栗文化觀光旅遊網",
+     "url": "https://miaolitravel.net/article.aspx?sNo=04004907",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "hsinchu-zhudong-market",
+   "en": "Zhudong Central Market",
+   "local": "竹東中央市場",
+   "he": "שוק ההאקה של ג'ודונג",
+   "ll": [
+    24.73757,
+    121.09129
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "新竹縣竹東鎮仁愛路",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 5,
+   "rank": 15,
+   "short": "Locals' morning market with Hakka staples",
+   "desc": "Said to be Taiwan's biggest Hakka market, spread around Ren'ai Road, and nothing is staged for visitors. Look at pickles, dried vegetables, sausages and rice products, then sit down to noodles. Full Hakka meals are made for sharing, so the stalls suit you better alone.",
+   "do": [
+    {
+     "t": "One loop first",
+     "x": "Walk Ren'ai Road without buying and see what locals are loading up on."
+    },
+    {
+     "t": "Noodles",
+     "x": "Sit at 李記 and order stir-fried mi tai mu, short thick rice noodles."
+    },
+    {
+     "t": "Xiao Ru-song Art Park",
+     "x": "Five minutes away at 60 Sanmin Road: old Japanese teachers' houses honouring an artist, with a tea house."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Stir-fried mi tai mu",
+     "local": "炒米苔目",
+     "x": "李記, 312 Ren'ai Road, about NT$60. 6:30-12:30 and 17:00-21:00."
+    },
+    {
+     "name": "Lion's head meatballs",
+     "local": "獅子頭",
+     "x": "新福, Lane 41, No. 10 Shanghua Road, a plate NT$160."
+    }
+   ],
+   "story": "Once named after a forest of shrubs, Zhudong lived on camphor, later oil drilling, cement, glass and timber, and was one of Taiwan's three great forestry centres. Most residents descend from Hakka migrants from Guangdong, alongside Atayal and Saisiyat people, and the market serves the mountain villages too.",
+   "best": "7:00 to 10:00. Most stalls pack up by afternoon. On Monday the noodle stall opens only 8:00-14:00.",
+   "tip": "English will not always work: point, ask 多少錢 (how much) and smile. For a cooked Hakka lunch, 新福 opens from 10:30.",
+   "skip": null,
+   "getThere": "Neiwan Line to Zhudong station (竹東), then a short walk or taxi to the market.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "逛客家市場很有趣 竹東漫步",
+     "url": "https://ethnolab.tw/2023/09/strolling-in-the-hakka-market-in-zhudong/",
+     "lang": "zh"
+    },
+    {
+     "title": "竹東鎮 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%AB%B9%E6%9D%B1%E9%8E%AE",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "hsinchu-xinpu",
+   "en": "Xinpu persimmon farm",
+   "local": "新埔味衛佳柿餅觀光農場",
+   "he": "שינפו: אפרסמונים ובתי אבות",
+   "ll": [
+    24.84135,
+    121.07606
+   ],
+   "cat": "village",
+   "art": "garden",
+   "address": "新竹縣新埔鎮旱坑路一段53號",
+   "months": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 16,
+   "short": "Autumn persimmons drying in the wind",
+   "desc": "A seasonal trip: between September and December the 味衛佳 farm lays out fields of persimmons on giant trays, all orange. The town itself has nine Hakka family ancestral halls, an old fabric shop and noodle shops. Watch the peeling, light smoking, sun drying and massaging.",
+   "do": [
+    {
+     "t": "The farm",
+     "x": "Visit on a sunny day and ask where the fruit is worked. Do not touch or step between the trays."
+    },
+    {
+     "t": "Family halls",
+     "x": "On Heping Street find the Liu family hall and the Zhang family shrine."
+    },
+    {
+     "t": "Market and ice",
+     "x": "Try tofu pudding at the First Public Market and finish with a kumquat ice on Chenggong Street."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Tofu pudding",
+     "local": "豆花",
+     "x": "邱婆婆, First Public Market, 7:00-13:00, closed Mondays."
+    },
+    {
+     "name": "Fried flat noodles",
+     "local": "炒粄條",
+     "x": "泰平勝食, 212 Zhongzheng Road. Closed Monday and Tuesday."
+    },
+    {
+     "name": "Kumquat ice lolly",
+     "local": "金桔冰棒",
+     "x": "義順, 99 Chenggong Street, NT$13, 10:00-17:00."
+    }
+   ],
+   "story": "Hakka migrants settled this former plains-tribe hunting ground in the 18th century and it traded rice, sugar, tea and camphor. In 1895 residents fought the Japanese hard, and soldiers burned part of the street. Nearby Yimin Temple honours Hakka fighters who fell putting down a 1787 revolt.",
+   "best": "A dry weekday in October or November. In season, weekends mean queueing for photos.",
+   "tip": "Pick a dry, windy day, because fruit is not spread the same way in cloud or rain. Book your return taxi ahead.",
+   "skip": null,
+   "getThere": "Taxi from Zhubei to the farm on Hankeng Road. Jinpai and Jiecheng buses also run to the town.",
+   "hours": "Farm 9:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "Half a day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "新埔 秋冬限定的曬柿餅大景",
+     "url": "https://vocus.cc/article/689c82b8fd897800018ceeac",
+     "lang": "zh"
+    },
+    {
+     "title": "新埔鎮 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%9F%94%E9%8E%AE",
+     "lang": "zh"
+    },
+    {
+     "title": "褒忠亭義民廟 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%A4%92%E5%BF%A0%E4%BA%AD%E7%BE%A9%E6%B0%91%E5%BB%9F",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "miaoli-xiangtian",
-   "name": {
-    "he": "אגם שיאנגטיין והסאיסיאט",
-    "local": "向天湖",
-    "en": "Xiangtian Lake"
-   },
-   "summary": "אגן ירוק בגובה 738 מטר, הכפר הגדול של בני הסאיסיאט, ומוזיאון קטן על החגים שלהם.",
-   "body": [
-    "'אגם' הוא שם ישן: המים ברובם נעלמו, והקרקעית נהפכה לאדמה חקלאית, מוקפת טרסות, ארזים ובמבוק. בחורף ובאביב יש ערפל, וזה היופי.",
-    "הסיבה לבוא היא האנשים ולא המים. **מוזיאון הפולקלור של הסאיסיאט** ליד האגם מציג אריגה וטקסים. הכפר חי, אז תשאלי לפני שאת מצלמת אנשים או בתים, ותתייחסי לרחבת הטקס כמקום קדוש.",
-    "התחבורה היא הקושי: אוטובוס בין כפר דונגחה לנאנג'ואנג נוסע רק שלוש פעמים ביום. הייתי לוקחת מונית ומסכמת מראש שעת חזרה, ואם אפשר, מתחלקת בעלות. בלי עניין בתרבות, זה אגן שקט שאולי לא שווה את המחיר."
-   ],
-   "story": "הסאיסיאט הם אחת הקבוצות הילידיות הקטנות בטאיוואן, כמה אלפי איש בלבד, שחיים בהרים שבין הסינצ'ו למיאולי. אחת לשנתיים, סביב אמצע החודש הירחי העשירי, הם עורכים את 'טקס האנשים הנמוכים'. לפי המסורת, אנשים זעירים לימדו אותם חקלאות, והאבות הפילו אותם אל התהום אחרי עלבונות. הטקס מבקש את סליחתם, ועשר שנים פעם נערך טקס גדול.",
-   "do": [
-    {
-     "t": "שפת האגן",
-     "x": "להקיף בקצב איטי את השדה שהיה אגם."
-    },
-    {
-     "t": "המוזיאון",
-     "x": "להיכנס למוזיאון ולחפש את בדי האריגה באדום, שחור ולבן."
-    },
-    {
-     "t": "רחבת הטקס",
-     "x": "להסתכל מהצד, בלי להיכנס ובלי לצעוק."
-    },
-    {
-     "t": "אוכל",
-     "x": "לטעום משהו מקומי בדוכנים שליד החניון לפני שחוזרים."
-    }
-   ],
-   "tip": "הצבעים בבגדים אומרים משהו: אדום לרוחב לב, שחור לאזהרה מלב רע, לבן לטוהר. תחפשי אותם בתצוגה.",
-   "best": "בוקר של יום יבש. אחרי הצהריים האגן עלול להתכסות בערפל ולהחשיך מוקדם.",
-   "crowd": "מטיילים טאיוואנים מעטים ותושבי הכפר. בטקס עצמו מגיעים הרבה יותר, וצריך לכבד את הכללים.",
-   "fame": 2,
-   "touristy": 2,
-   "category": "village",
-   "tags": [
-    "ילידים",
-    "סאיסיאט",
-    "אגם",
-    "שקט"
-   ],
-   "coords": [
+   "en": "Xiangtian Lake",
+   "local": "向天湖",
+   "he": "אגם שיאנגטיין והסאיסיאט",
+   "ll": [
     24.5831,
     121.03406
    ],
+   "cat": "village",
+   "art": "lake",
    "address": "苗栗縣南庄鄉東河村向天湖",
+   "months": [
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 17,
+   "short": "Saisiyat village above a vanished lake",
+   "desc": "Mostly farmland now, this green basin at 738 metres is ringed by terraces, cedar and bamboo. The reason to come is the Saisiyat, whose largest village is here, with a small folklore museum. If their culture does not interest you, it may not be worth the taxi.",
+   "do": [
+    {
+     "t": "The old lake bed",
+     "x": "Walk slowly round the field. Winter and spring mist is the beauty of it."
+    },
+    {
+     "t": "Folklore museum",
+     "x": "Look for weaving in red, black and white: love, a warning against bad hearts, and purity."
+    },
+    {
+     "t": "Ritual ground",
+     "x": "It is sacred: watch from the side. Ask before photographing people or houses."
+    }
+   ],
+   "eat": [],
+   "story": "The Saisiyat number only a few thousand. Every two years they hold the Ritual of the Short People. Tradition says tiny people taught them farming, until the ancestors, after insults, made them fall into the abyss. The rite asks forgiveness, with a grand version every ten years.",
+   "best": "A dry morning. In the afternoon mist can cover the basin and it gets dark early.",
+   "tip": "Take a taxi, agree a return time in advance and split the fare if you can.",
+   "skip": null,
+   "getThere": "Taxi from Nanzhuang to Donghe village. A Miaoli Bus runs between village and town only three times a day.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "向天湖 客庄小旅行",
@@ -1202,312 +1493,22 @@
      "lang": "zh"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "מקום לא מוכר, אבל צריך מונית.",
-   "effort": "easy",
-   "months": [
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "access": "מנאנג'ואנג במונית אל דונגחה. יש אוטובוס של 苗栗客運 בין הכפר לעיירה רק שלוש פעמים ביום.",
-   "duration": "שעתיים",
-   "hidden": true
-  },
-  {
-   "id": "miaoli-baishatun",
-   "name": {
-    "he": "מקדש המאזו של באישאטון",
-    "local": "白沙屯拱天宮",
-    "en": "Baishatun Gongtian Temple"
-   },
-   "summary": "מקדש של אלת הים בכפר חוף, שממנו יוצאת אחת העליות לרגל הגדולות בטאיוואן.",
-   "body": [
-    "רוב השנה זה מקדש כפרי שקט, כעשר דקות הליכה מתחנת רכבת קטנה. פעם בשנה הוא נהיה מרכז של תנועה אדירה: מאזו יוצאת ברגל אל בייגאנג, בלי מסלול קבוע. **בשנת 2026 נרשמו יותר מ-460 אלף משתתפים**.",
-    "בקומה הראשונה יושבת 'האם הגדולה', פסל עם מפרקים שמלבישים בבגדים אמיתיים, ולידה זוג השומרים שרואים למרחוק ושומעים למרחוק, כאן בדמות פקידים ולא לוחמים. זה פרט שקל לפספס.",
-    "תאריך העלייה לרגל נקבע בטקס של הטלת קוביות עץ ב-15 בחודש ה-12 לפי הלוח הירחי. אם תרצי לראות את היציאה, תתכונני לקהל עצום ולרכבות מלאות. ביום רגיל אפשר לקנות קטורת או רק להסתכל מהצד, בלי לצלם מתפללים מקרוב."
-   ],
-   "story": "בכפר דייגים ומתיישבים מפוג'יאן שמרו את פסל המאזו בבתים, ומשפחה אחרת אירחה אותה כל שנה. ב-1863 גייסו כסף ובנו לה מקדש. את העלייה לבייגאנג עשו עוד לפני כן. הנושאים לא מחליטים על הדרך: מאמינים שהאלה מובילה את הכיסא, והוא פונה לאן שהיא רוצה, לפעמים אל בית או שדה. ב-2010 הוכר המסע כנכס תרבות לאומי.",
-   "do": [
-    {
-     "t": "האולם הראשי",
-     "x": "לראות את 'האם הגדולה' ואת שתי הדמויות שלצדה, השחורה והמאופרת."
-    },
-    {
-     "t": "הקומות העליונות",
-     "x": "לעלות אל אולם קיסר הירקן ואל אולם גואנין."
-    },
-    {
-     "t": "כבשן הנייר",
-     "x": "להסתכל על כבשן הנייר, שעובד בו שעות רבות ביום."
-    },
-    {
-     "t": "הכפר",
-     "x": "ללכת אל נמל הדייגים, קרוב מאוד."
-    }
-   ],
-   "tip": "ליד תחנת באישאטון יש אופניים חינם שתרם אחד המאמינים, אם את מעדיפה לא ללכת.",
-   "best": "יום חול רגיל לביקור שקט. בתקופת העלייה לרגל ובראש השנה הסיני הכביש ומעבר הרכבת פקוקים.",
-   "crowd": "מתפללים טאיוואנים. כמעט אין זרים מחוץ לעלייה לרגל, ובה מגיעים המונים.",
-   "fame": 4,
-   "touristy": 1,
-   "category": "history",
-   "tags": [
-    "מאזו",
-    "מקדש",
-    "עלייה לרגל",
-    "חוף"
-   ],
-   "coords": [
-    24.57145,
-    120.70921
-   ],
-   "address": "苗栗縣通霄鎮白東里8號",
-   "sources": [
-    {
-     "title": "白沙屯拱天宮 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E6%B2%99%E5%B1%AF%E6%8B%B1%E5%A4%A9%E5%AE%AE",
-     "lang": "zh"
-    },
-    {
-     "title": "白沙屯媽祖進香 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E6%B2%99%E5%B1%AF%E5%AA%BD%E7%A5%96%E9%80%B2%E9%A6%99",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "תרבות חיה, קל להגיע ברכבת.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת TRA בקו החוף לתחנת באישאטון (白沙屯), ומשם כ-800 מטר ברגל.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "duration": "שעה"
-  },
-  {
-   "id": "miaoli-dahu",
-   "name": {
-    "he": "תותים בדאחו",
-    "local": "大湖草莓文化館",
-    "en": "Dahu Strawberry Culture Hall"
-   },
-   "summary": "עמק שנקרא ממלכת התותים, עם מוזיאון קטן, יקב של אגודת החקלאים ושדות מסביב.",
-   "body": [
-    "בחורף דאחו אדומה. **עונת התותים היא בעיקר בחורף ובתחילת האביב**, וזו הסיבה לבוא. מתחם התרבות של התות יושב יחד עם יקב של אגודת החקלאים, עם תצוגה על איך הענף הגיע לכאן ודוכני תוצרת.",
-    "אל תבני על הבניין, הוא קטן. הכיף הוא להסתובב בין המוכרים, לטעום תותים טריים, ריבה ומשקה תות, ואולי לקטוף בשדה סמוך. תשאלי על המחיר לפי משקל לפני שאת מתחילה לקטוף.",
-    "בסופי שבוע בעונה צפוף, אז עדיף יום חול. מחוץ לעונה תדלגי. אם את באה במרץ, תוודאי שעדיין יש פרי, ואחרי גשם תנעלי משהו שלא אכפת לך ללכלך."
-   ],
-   "story": "לפני ההתיישבות הסינית חיו כאן בני טאיאל, וקראו למקום בשם של פלפל הרים. ב-1856 איש בשם וו ליצ'ואן נתקע בהר, ואחיינו שבא לעזור ראה למטה עמק מוקף הרים שעשבים גליים בו כמו אגם, ומזה השם 'אגם גדול'. התות הגיע רק ב-1958, כשלאי טיאנשוון הביא שתילים מחקלאי בלוג'ואו ליד טאיפיי וניסה אותם.",
-   "do": [
-    {
-     "t": "התצוגה",
-     "x": "להתחיל במוזיאון הקטן, על ההיסטוריה של התות."
-    },
-    {
-     "t": "היקב",
-     "x": "להציץ בחנות של אגודת החקלאים ולטעום מוצרי תות."
-    },
-    {
-     "t": "שדה",
-     "x": "למצוא שדה קטיף קרוב ולשאול את המחיר קודם."
-    },
-    {
-     "t": "מרכז העיירה",
-     "x": "לעבור בשוק ליד תחנת האוטובוס."
-    }
-   ],
-   "tip": "אל תקני ארגז ענק. תותים לא שורדים נסיעה ארוכה, ולמזוודה עדיף ריבה.",
-   "best": "בבוקר, בין דצמבר למרץ.",
-   "crowd": "משפחות טאיוואניות בסופי שבוע של החורף. בעונה זו תעשיית ביקורים שלמה.",
-   "fame": 4,
-   "touristy": 4,
-   "category": "food",
-   "tags": [
-    "תותים",
-    "עונתי",
-    "חורף",
-    "חקלאות"
-   ],
-   "coords": [
-    24.42862,
-    120.86777
-   ],
-   "address": "苗栗縣大湖鄉",
-   "sources": [
-    {
-     "title": "大湖鄉 (台灣) - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%B9%96%E9%84%89_%28%E5%8F%B0%E7%81%A3%29",
-     "lang": "zh"
-    },
-    {
-     "title": "草莓文化館 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E8%8D%89%E8%8E%93%E6%96%87%E5%8C%96%E9%A4%A8",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "טעים ועונתי, והדרך ארוכה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    12
-   ],
-   "access": "אוטובוס של 新竹客運 מהעיר מיאולי לדאחו, בערך שעה. משם מונית קצרה אל המתחם, כ-2 קילומטר.",
-   "duration": "שעתיים"
-  },
-  {
-   "id": "miaoli-hakka-museum",
-   "name": {
-    "he": "מוזיאון התרבות ההאקאית",
-    "local": "臺灣客家文化館",
-    "en": "Taiwan Hakka Museum"
-   },
-   "summary": "תצוגה לאומית גדולה ומודרנית על ההאקה, בבניין שנחבא מתחת לגבעות מלאכותיות כמו טרסות.",
-   "body": [
-    "אם את רוצה להבין את מה שראית בעיירות, כאן מסדרים את זה: תצוגת קבע, אולמות מתחלפים ואולם מולטימדיה, על יותר מ-11 הקטרים בתוך פארק תעשייה. זה נשמע לא מושך, ובפועל שקט ומרווח.",
-    "**פתוח רביעי עד שני, 9:00-17:00.** הייתי באה אחרי בייפו או נאנג'ואנג, כשכבר יש לך תמונות בראש, ואז ההסבר על שפה, מטבח ונדידה מתחבר למה שאכלת וראית.",
-    "הבניין שווה סיבוב בעצמו: גגות ירוקים, מים ושבילים שנראים כמו שדות מדורגים. ביום גשם או חום כבד זה הפתרון של האזור. בחלק על הניבים אפשר לשמוע כמה האקה שונה ממנדרינית. המקום מחוץ לעיירה, אז אל תדחסי לאותו יום עוד הרבה יעדים."
-   ],
-   "story": "ההצעה להקים אותו עלתה ב-1990 מצד ליו שיושיונג, והמתחם נפתח רק במאי 2012. הוא שייך למועצה לענייני ההאקה של הממשלה, ומשמש מרכז מחקר ושימור. האדריכלים עבדו עם פני השטח הגבעיים ועטפו את המבנה בגבעה מלאכותית, זכר לאופן שבו ההאקה עיבדו מדרונות.",
-   "do": [
-    {
-     "t": "תצוגת הקבע",
-     "x": "להתחיל בנדידה של ההאקה ובהגעה לטאיוואן."
-    },
-    {
-     "t": "אולם מתחלף",
-     "x": "לבדוק מה מוצג באולמות 1 עד 5."
-    },
-    {
-     "t": "בחוץ",
-     "x": "לעלות במדרגות אל הכיכר ואל בריכת חצי הירח, צורה שמופיעה מול בתי האקה מסורתיים."
-    },
-    {
-     "t": "גבעה",
-     "x": "להסתכל על הגג הירוק מלמעלה."
-    }
-   ],
-   "tip": "אין תחבורה נוחה עד הדלת. בקשי מנהג המונית מתחנת טונגלואו לחזור לאסוף אותך בשעה מוסכמת.",
-   "best": "אחר צהריים של יום חול. שקט כמעט תמיד.",
-   "crowd": "משפחות, תלמידים ומטיילים טאיוואנים. מעט זרים.",
-   "fame": 2,
-   "touristy": 2,
-   "category": "art",
-   "tags": [
-    "מוזיאון",
-    "האקה",
-    "גשם",
-    "אדריכלות"
-   ],
-   "coords": [
-    24.46286,
-    120.77075
-   ],
-   "address": "苗栗縣銅鑼鄉九湖村銅科南路6號",
-   "sources": [
-    {
-     "title": "臺灣客家文化館 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E5%AE%A2%E5%AE%B6%E6%96%87%E5%8C%96%E9%A4%A8",
-     "lang": "zh"
-    },
-    {
-     "title": "臺灣客家文化館 苗栗文化觀光旅遊網",
-     "url": "https://miaolitravel.net/article.aspx?sNo=04004907",
-     "lang": "zh"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "מסביר היטב את ההאקה, אבל מרוחק.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת TRA לתחנת טונגלואו (銅鑼) ומשם מונית קצרה צפונה, לפארק התעשייה.",
-   "hours": "רביעי עד שני 9:00-17:00",
-   "closed": "ימי שלישי",
-   "duration": "שעתיים",
-   "rain": true,
-   "hidden": true
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "hsinchu-black-bat",
-   "name": {
-    "he": "העטלפים השחורים ושכונות החיילים",
-    "local": "黑蝙蝠中隊文物陳列館・眷村博物館",
-    "en": "Black Bat Squadron and Military Village Museums"
-   },
-   "category": "art",
-   "coords": [
+   "en": "Black Bat Squadron and Military Village Museums",
+   "local": "黑蝙蝠中隊文物陳列館・眷村博物館",
+   "he": "העטלפים השחורים ושכונות החיילים",
+   "ll": [
     24.81188,
     120.96969
    ],
+   "cat": "art",
+   "art": "museum",
    "address": "新竹市北區",
-   "summary": "שני מוזיאונים קטנים בעיר הסינצ'ו: טייסת ריגול סודית מהמלחמה הקרה, והחיים בשכונות של משפחות החיילים.",
-   "body": [
-    "יש סיפורים שלא מלמדים בבית ספר. בהסינצ'ו ישבה טייסת שטסה בלילות, נמוך מאוד, מעל סין, בשביל האמריקאים. הסמל שלה ==עטלף שחור== מעל שבעה כוכבים.",
-    "האולם הקטן מציג מדים, תגים, דגמי מטוסים וחפצים של אנשי הצוות. אחריו שווה ללכת למוזיאון שכונות החיילים, כמה דקות הליכה משם, שבו שוחזרו בית וסמטה מתוך ציוד שתרמו התושבים, כולל דברים שנבנו מעודפי צבא.",
-    "שניהם צנועים. ההסברים בעיקר בסינית, אז תביאי אפליקציית תרגום.",
-    "זה לא מוזיאון של מטוסים אמיתיים, אז אל תצפי להאנגר. מה שנשאר איתך הם הפרטים הקטנים: מכתב, מדים, תמונה קבוצתית שחלק מהאנשים בה לא חזרו."
-   ],
-   "tip": "במוזיאון שכונות החיילים התצוגה המשוחזרת נמצאת בקומה השנייה, ושם גם קל יותר להבין בלי לקרוא.",
-   "tags": [
-    "המלחמה הקרה",
-    "מוזיאון",
-    "גשם"
-   ],
-   "story": "מ-1953 יצאו מכאן טיסות לילה לאסוף מידע אלקטרוני ולפזר כרוזים מעל סין, בחסות חברת כיסוי של ה-CIA. כדי לחמוק ממכ\"ם טסו לפעמים בגובה של עשרות מטרים. לפי המוזיאון אבדו 15 מטוסים ו-148 אנשי צוות. עשרות שנים המשפחות כמעט לא דיברו על זה.",
-   "do": [
-    {
-     "t": "סיפור התקופה",
-     "x": "מתחילים בציר הזמן, כדי להבין מי טס, בשביל מי ולמה."
-    },
-    {
-     "t": "דגמי המטוסים",
-     "x": "מחפשים את דגמי המפציצים והתובלה שהוסבו למשימות."
-    },
-    {
-     "t": "חיי הצוות",
-     "x": "המדים והחפצים האישיים. שם זה מפסיק להיות היסטוריה צבאית."
-    },
-    {
-     "t": "שכונת החיילים",
-     "x": "במוזיאון השני מציצים למטבח ולחדר המשוחזרים."
-    }
-   ],
-   "best": "יום חם או גשום, בשעות אחר הצהריים של אמצע השבוע.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "מעט מבקרים: חובבי היסטוריה, משפחות ותיקים.",
-   "fit": 3,
-   "fitWhy": "סיפור חזק בשני אולמות קטנים. מתאים אם היסטוריה של המאה ה-20 מעניינת אותך.",
    "months": [
     1,
     2,
@@ -1522,10 +1523,40 @@
     11,
     12
    ],
-   "access": "מתחנת הרכבת של הסינצ'ו במונית קצרה. האולם של הטייסת נמצא מול מחלקת התרבות העירונית (新竹市文化局).",
-   "duration": "שעה וחצי",
    "rain": true,
-   "hidden": true,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 3,
+   "rank": 18,
+   "short": "Cold War spy flyers and military village life",
+   "desc": "Two modest museums a few minutes apart. One covers a squadron that flew very low night missions over China for the Americans; the other rebuilds a home and alley from the soldiers' family villages. Text is mostly Chinese, so bring a translation app. There are no real aircraft.",
+   "do": [
+    {
+     "t": "The timeline",
+     "x": "Start here to see who flew, for whom and why."
+    },
+    {
+     "t": "Crew belongings",
+     "x": "Models of converted planes, uniforms, letters and group photos of men who did not all return."
+    },
+    {
+     "t": "Village museum",
+     "x": "On the second floor, peek into the rebuilt kitchen and room, partly made from army surplus."
+    }
+   ],
+   "eat": [],
+   "story": "From 1953 night flights left here to gather electronic intelligence and drop leaflets over China, behind a CIA front company. To dodge radar they sometimes flew tens of metres up. The museum says 15 aircraft and 148 crew were lost. Families barely spoke of it for decades.",
+   "best": "A weekday afternoon, especially when it is hot or raining.",
+   "tip": "Head to the second floor of the village museum, where the rebuilt rooms make sense without reading.",
+   "skip": null,
+   "getThere": "Short taxi from Hsinchu TRA station. The squadron hall is opposite the city Cultural Affairs Bureau (新竹市文化局).",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
    "sources": [
     {
      "title": "黑蝙蝠中隊文物陳列館 - Wikipedia",
@@ -1538,142 +1569,22 @@
      "lang": "zh"
     }
    ],
-   "effort": "easy",
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "hsinchu-nanliao-harbor",
-   "name": {
-    "he": "נמל נאנליאו בשקיעה",
-    "local": "新竹漁港（南寮漁港）",
-    "en": "Nanliao Fishing Harbor"
-   },
-   "category": "night",
-   "coords": [
-    24.84766,
-    120.92198
-   ],
-   "address": "新竹市北區南寮街",
-   "summary": "נמל דייגים במערב הסינצ'ו שנהפך לבילוי ערב: שוק דגים, שוק מכולות ומדרגות בטון שעליהן יושבים מול השקיעה.",
-   "body": [
-    "כשהסינצ'ו רוצה ים היא באה לכאן. לא חוף יפה, אלא נמל עם רוח, ריח של דגים ושמיים פתוחים למערב.",
-    "הלב הוא ==מדרגות דג הקשקשים== (魚鱗天梯), מדרגות שנבנו משוברי גלים. מתיישבים, קונים משהו לשתות ומחכים לשמש. אחר כך עוברים לשוק המכולות, שם מוכרים משקאות, גלידות, מטוגנים ואוכל יפני ואיטלקי.",
-    "המחירים בשוק המכולות לא של שוק רגיל, ואוכל פשוט טוב יותר ליד מקדש אל העיר. ביום רוחות חורפי תביאי מעיל, או תוותרי.",
-    "הייתי מגיעה שעה לפני השקיעה, עושה סיבוב בשוק הדגים, תופסת מקום על המדרגות ורק אחרי החשכה אוכלת. את הדרך חזרה תבדקי מראש, כדי לא להיתקע בנמל בלילה."
-   ],
-   "tip": "שוק המכולות סגור בימי שני. בימי חול הוא נפתח רק ב-16:00, ובסופי שבוע כבר ב-14:00.",
-   "tags": [
-    "שקיעה",
-    "ים",
-    "שוק ערב"
-   ],
-   "story": "כאן לא היה תמיד המקום. נמל ג'וצ'יאן הישן נפתח ב-1731 בשפך הנהר שמצפון, ונסתם שוב ושוב בחול. את הנמל החדש פתחו ב-1991, אחרי עשר שנות בנייה, וגם הוא ממשיך להילחם בסחף: הדייגים יוצאים ונכנסים רק בשעות מסוימות. ב-2016, בטירוף הפוקימון, התמלא הנמל בציידים עם טלפונים, עד שהמשטרה נאלצה להסדיר את הקהל.",
-   "do": [
-    {
-     "t": "שוק הדגים",
-     "x": "באולם המקורה עוברים בין הדוכנים של הדגים הטריים והמיובשים."
-    },
-    {
-     "t": "מדרגות הקשקשים",
-     "x": "מגיעים לקראת השקיעה. בגאות המים עולים קרוב והתמונה טובה יותר."
-    },
-    {
-     "t": "שוק המכולות",
-     "x": "משקה או משהו מטוגן בישיבה בחוץ, כשהאורות נדלקים."
-    },
-    {
-     "t": "שביל החוף",
-     "x": "מהנמל מתחיל שביל אופניים של 17 קילומטר. הולכים בו רק קצת."
-    }
-   ],
-   "best": "יום חול מ-16:30 עד אחרי החשכה. סופי שבוע עמוסים.",
-   "skip": "להגיע ביום שני: שוק המכולות סגור.",
-   "shot": "מתחתית מדרגות הקשקשים כלפי מעלה, או מהראש אל השמש.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "זוגות, משפחות וסטודנטים מהעיר. זרים מעטים.",
-   "fit": 3,
-   "fitWhy": "ערב נעים עם אוכל ושקיעה, פחות מעניין ביום.",
-   "months": [
-    3,
-    4,
-    5,
-    9,
-    10,
-    11
-   ],
-   "access": "אוטובוס ממרכז הסינצ'ו לאורך רחוב 東大路, או מונית. הנמל כ-5 קילומטר מתחנת הרכבת.",
-   "hours": "שוק המכולות: ימי חול 16:00-23:00, סופי שבוע 14:00-0:00",
-   "closed": "שוק המכולות: ימי שני",
-   "duration": "שעתיים-שלוש",
-   "sources": [
-    {
-     "title": "新竹漁港 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E6%BC%81%E6%B8%AF",
-     "lang": "zh"
-    },
-    {
-     "title": "南寮漁港 - 輕旅行",
-     "url": "https://travel.yam.com/article/119496",
-     "lang": "zh"
-    }
-   ],
-   "effort": "easy",
-   "checked": "2026-12-25"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "hsinchu-guansi-town",
-   "name": {
-    "he": "גואנשי, עיירה של מקדש וגשר אבן",
-    "local": "關西老街・太和宮・東安橋",
-    "en": "Guansi Old Town"
-   },
-   "category": "village",
-   "coords": [
+   "en": "Guansi Old Town",
+   "local": "關西老街・太和宮・東安橋",
+   "he": "גואנשי, עיירה של מקדש וגשר אבן",
+   "ll": [
     24.79096,
     121.17705
    ],
+   "cat": "village",
+   "art": "village",
    "address": "新竹縣關西鎮",
-   "summary": "עיירת האקה שקטה עם מקדש ותיק במרכז וגשר קשתות מאבן על נחל, שהופיע בסרטים טאיוואניים.",
-   "body": [
-    "גואנשי היא עיירה רגילה, וזה היתרון שלה. אין תור ואין רחוב מזכרות, יש מקדש, שוק קטן ואנשים שמדברים האקה.",
-    "מתחילים ב==מקדש טאי-הא== (太和宮) של שלושת שליטי השמיים, הארץ והמים, ומרימים את הראש לתקרת העץ המגולפת באולם הקדמי. משם הולכים אל ==גשר דונג-אן== (東安橋): חמש קשתות אבן, פארק לאורך הנחל ופסלי תאואים.",
-    "הגשר קטן ממה שהוא נראה בתמונות. כאן הייתי יושבת על האבנים עם משקה ולא ממהרת לשום מקום.",
-    "אוכל פשוט תמצאי סביב המקדש. זו עצירה של שעתיים, לא של יום, והיא טובה למי שכבר ראתה את בייפו ומחפשת עיירה שאף אחד לא סידר בשבילה."
-   ],
-   "tip": "מי שראתה את הסרט הטאיוואני Our Times (我的少女時代) מ-2015 תזהה את הגשר ואת פארק הנחל.",
-   "tags": [
-    "האקה",
-    "מקדש",
-    "גשר",
-    "סרטים"
-   ],
-   "story": "המתיישבים הראשונים כאן ב-1793 נטשו, כי בני הטאיאל שהאדמה הייתה שלהם לא קיבלו אותם. אחרים באו אחריהם, וב-1812 אספו כסף למקדש ששימש גם כמבצר. את הגשר בנו ב-1933 בשיתוף השלטון, נכבדים ותושבים, ושמות התורמים, אפילו של מי שנתן יואן אחד, חקוקים באבן בקצה המזרחי.",
-   "do": [
-    {
-     "t": "מקדש טאי-הא",
-     "x": "נכנסים לאולם הקדמי ומחפשים את כיפת העץ והתומכות, עבודה של בעלי מלאכה ידועים."
-    },
-    {
-     "t": "שומרי הדלתות",
-     "x": "מסתכלים על הציורים שעל הדלתות לפני שנכנסים פנימה."
-    },
-    {
-     "t": "גשר דונג-אן",
-     "x": "חוצים, ובקצה המזרחי מחפשים את לוח התורמים."
-    },
-    {
-     "t": "פארק הנחל",
-     "x": "יורדים אל המים ליד פסלי התאואים ומצלמים את הקשתות מלמטה."
-    }
-   ],
-   "best": "אחר הצהריים, כשהאור נופל על אבני הגשר.",
-   "shot": "מהגדה, נמוך, כשהקשתות משתקפות במים.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "תושבים ביום חול, ובסופי שבוע משפחות מהסינצ'ו.",
-   "fit": 3,
-   "fitWhy": "עיירה אמיתית ונקודת צילום יפה, בלי הרבה מעבר לזה.",
    "months": [
     1,
     2,
@@ -1684,11 +1595,40 @@
     11,
     12
    ],
-   "access": "מונית מג'ובאיי או מג'ודונג. הגשר והמקדש קרובים זה לזה.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "duration": "שעתיים",
-   "hidden": true,
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
+   "fit": 3,
+   "rank": 19,
+   "short": "Quiet Hakka town with a stone bridge",
+   "desc": "An ordinary town, and that is the point: no queues or souvenir street, just an old temple, a small market, people speaking Hakka and a five-arch stone bridge over a stream. A two-hour stop, good if you have done Beipu and want somewhere unarranged.",
+   "do": [
+    {
+     "t": "Taihe Temple",
+     "x": "Look at the door paintings, then the carved wooden ceiling in the front hall."
+    },
+    {
+     "t": "Dong'an Bridge",
+     "x": "Cross it and find the donors' plaque at the eastern end. It is smaller than in photos."
+    },
+    {
+     "t": "Stream park",
+     "x": "Go down by the water buffalo statues and see the arches from below."
+    }
+   ],
+   "eat": [],
+   "story": "The first settlers in 1793 gave up because the Atayal, whose land it was, would not accept them. Others followed and in 1812 funded a temple that doubled as a fort. The bridge of 1933 lists donors in stone, even one who gave a single yuan.",
+   "best": "Afternoon, when light falls on the bridge stones.",
+   "tip": "If you have seen the 2015 Taiwanese film Our Times (我的少女時代), you will recognise the bridge and park.",
+   "skip": null,
+   "getThere": "Taxi from Zhubei or Zhudong. The bridge and temple are close together.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "關西太和宮 - Wikipedia",
@@ -1701,325 +1641,22 @@
      "lang": "zh"
     }
    ],
-   "effort": "easy",
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "hsinchu-emei-maitreya",
-   "name": {
-    "he": "אגם א-מיי והבודהה הצוחק",
-    "local": "峨眉湖・天恩彌勒佛院",
-    "en": "Emei Lake and Maitreya Buddha"
-   },
-   "category": "photo",
-   "coords": [
-    24.68191,
-    120.98528
-   ],
-   "address": "新竹縣峨眉鄉湖光村快樂路1號",
-   "summary": "פסל ברונזה ענק של מאיטריה צוחק מעל אגם מים ירוק בין גבעות, בתוך מרכז של תנועה דתית טאיוואנית.",
-   "body": [
-    "את הבטן רואים מרחוק. הפסל בגובה **72 מטר** עם הבסיס, מחייך מעל המים, ואי אפשר להישאר רצינית מולו.",
-    "זה לא מקדש בודהיסטי עתיק אלא מרכז של ה-Maitreya Great Tao (彌勒大道), תנועה דתית שעברה לכאן מהסינצ'ו ב-2001. שווה לדעת את זה לפני שנכנסים, ולהתנהג כאורחת.",
-    "אחרי הפסל יורדים אל האגם, מאגר מים קטן עם גשר תלוי. הנוף רגוע, וזה כל מה שיש. בלי רכב זו נסיעה במונית, וכשהימים ספורים עדיף בייפו הקרובה.",
-    "יום מעונן לא הורס כאן הרבה, אבל ערפל כן. אם את רגישה למקומות דתיים חדשים שנראים קצת כמו פארק, תדעי שזו התחושה, ויש מי שאוהבת אותה ויש מי שפחות."
-   ],
-   "tip": "אפשר לחבר במונית אחת את האגם עם בייפו, שנמצאת באותו כיוון.",
-   "tags": [
-    "בודהה",
-    "אגם",
-    "נוף"
-   ],
-   "story": "המאגר נבנה בשנות החמישים, וזה היה מפעל המים הראשון באי שתוכנן ונבנה כולו בידי מקומיים. על הבנייה היה מאבק: ב-1994 ועדה ממשלתית דחתה את הבנייה כדי להגן על המים. הוא הושלם ב-2006, עם 600 טונות ברונזה על שלד פלדה, והאולם הגדול נחנך ב-2011.",
-   "do": [
-    {
-     "t": "הפסל",
-     "x": "מתקרבים לאט ומשווים את גודל האנשים לגודל כפות הרגליים."
-    },
-    {
-     "t": "האולם הגדול",
-     "x": "אולם בגובה 54 מטר. בפנים שקט ומדברים בלחש."
-    },
-    {
-     "t": "היכל מאיטריה",
-     "x": "מבנה נוסף מ-2017 עם דמויות של מאיטריה, גואנין וגואן-גונג."
-    },
-    {
-     "t": "גשר תלוי",
-     "x": "בצד האגם נשאר גשר תלוי אחד מתוך חמישה, סימאופו (細茅埔)."
-    }
-   ],
-   "best": "בוקר בהיר של יום חול.",
-   "shot": "מרחוק, כשגם האגם או הגבעות בפריים והפסל מקבל קנה מידה.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "מאמינים, משפחות ומטיילים טאיוואנים בסופי שבוע.",
-   "fit": 2,
-   "fitWhy": "מראה מרשים ומשונה, אבל דרך יקרה בשביל שעה.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "access": "מונית מג'ודונג (竹東) בקו נייוואן או מג'ובאיי. כדאי לסכם גם חזרה.",
-   "duration": "שעה וחצי",
-   "sources": [
-    {
-     "title": "天恩彌勒佛院 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%81%A9%E5%BD%8C%E5%8B%92%E4%BD%9B%E9%99%A2",
-     "lang": "zh"
-    },
-    {
-     "title": "峨眉湖 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E5%B3%A8%E7%9C%89%E6%B9%96",
-     "lang": "zh"
-    }
-   ],
-   "effort": "easy",
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "miaoli-gongguan-pottery",
-   "name": {
-    "he": "מוזיאון הקדרות בגונגגואן",
-    "local": "苗栗陶瓷博物館",
-    "en": "Miaoli Pottery Museum"
-   },
-   "category": "art",
-   "coords": [
-    24.48955,
-    120.82794
-   ],
-   "address": "苗栗縣公館鄉館南352號",
-   "summary": "קדרות של מיאולי בבסיס צבאי ישן, בחינם: כדי יין ענקיים, תנורים משוחזרים, ודוכני חקלאים בעיירה.",
-   "body": [
-    "לא כל קדרות בטאיוואן היא כוס תה עדינה. כאן רואים את הצד של מיאולי: ==כדי יין== גדולים, כלים דקורטיביים ותנורים ארוכים שבהם שרפו אותם.",
-    "האוסף מונה יותר מאלף פריטים, ובחוץ עומדים שחזורים של תנור וארובה. חצי שעה עד שעה מספיקות.",
-    "אחר כך ממשיכים לגונגגואן, עיירה שמגדלת תמרים אדומים וטארו. באגודת החקלאים מוכרים ==גלידת תמר אדום== או תות עץ, וזה הפינוק שהופך את הסיבוב ליום.",
-    "מה שעושה את הנסיעה שווה הוא השילוב: כדים ענקיים בתוך האולמות, ואז חקלאים עם דוכן בחוץ. כל אחד לבד זה מעט, ויחד זה כבר סיבוב נחמד."
-   ],
-   "tip": "בדוכנים בעיירה מוכרים קופסאות של אמלה (油甘), פרי קטן וחמוץ שמשאיר מתיקות בפה.",
-   "tags": [
-    "קרמיקה",
-    "מוזיאון",
-    "חינם",
-    "גשם"
-   ],
-   "story": "המתחם היה בסיס תחזוקה של הצבא. בסוף 2005 פתח כאן המחוז פארק קבלת פנים למטיילים, ובתוכו המוזיאון, סדנת קדרות ודוכני אוכל. מיאולי ייצרה במשך שנים קדרות שימושיות ודקורטיביות מאדמה מקומית, והתצוגה מנסה להציל את הסיפור הזה אחרי שרוב התנורים כבו.",
-   "do": [
-    {
-     "t": "אולם האקולוגיה",
-     "x": "מתחילים בתצוגה על התנורים של מיאולי ואיך עבדו."
-    },
-    {
-     "t": "הכדים",
-     "x": "מחפשים את כדי היין והפריטים הדקורטיביים הגדולים."
-    },
-    {
-     "t": "החצר",
-     "x": "מסתכלים על שחזור התנור ועל ארובת תנור ״שמונה הטריגרמות״."
-    },
-    {
-     "t": "העיירה",
-     "x": "נוסעים לאגודת החקלאים של גונגגואן לגלידה."
-    }
-   ],
-   "eat": [
-    {
-     "he": "גלידת תמר אדום",
-     "local": "紅棗霜淇淋",
-     "x": "באגודת החקלאים של גונגגואן, בערך NT$50. יש גם טעם תות עץ."
-    }
-   ],
-   "best": "צהריים של יום חם או גשום.",
-   "fame": 1,
-   "touristy": 1,
-   "crowd": "משפחות מהסביבה. ביום חול כמעט ריק.",
-   "fit": 3,
-   "fitWhy": "מלאכה ואוכל מקומי בלי קהל, אבל לא מוזיאון שנוסעים אליו במיוחד מטאיפיי.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת לתחנת מיאולי (苗栗), ומשם אוטובוס 5656 של 新竹客運 לתחנת 公館.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "duration": "שעה-שעתיים",
-   "rain": true,
-   "hidden": true,
-   "sources": [
-    {
-     "title": "苗栗陶瓷博物館 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E8%8B%97%E6%A0%97%E9%99%B6%E7%93%B7%E5%8D%9A%E7%89%A9%E9%A4%A8",
-     "lang": "zh"
-    },
-    {
-     "title": "公館一日遊 - 輕旅行",
-     "url": "https://travel.yam.com/article/115288",
-     "lang": "zh"
-    }
-   ],
-   "effort": "easy",
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "miaoli-yuanli-rush",
-   "name": {
-    "he": "בית אריגת הגומא ביואנלי",
-    "local": "藺草文化館",
-    "en": "Yuanli Rush Weaving Museum"
-   },
-   "category": "workshop",
-   "coords": [
-    24.417,
-    120.685
-   ],
-   "address": "苗栗縣苑裡鎮山腳里",
-   "summary": "מוזיאון קטן באסם אורז ישן על כובעים ומחצלות מגומא, עם אורגות שעובדות ואפשרות לנסות בעצמך.",
-   "body": [
-    "נשים מהאזור ארגו כאן כובעים דקים מגבעול משולש של גומא, וכובעים כאלה נמכרו ביפן, באמריקה ובאירופה. רוב העולם הכיר אותם בשם של דאג'יה השכנה, כי משם עשו את בדיקת היצוא.",
-    "במקום רואים את הצמח, את ההיסטוריה ואת התוצרת, ולעתים ==אורגות יושבות ועובדות==. אפשר להתנסות באריגה. את שאר היום תשאירי לקו החוף.",
-    "זה קטן וצנוע, ומחוץ לעיירה. אם אריגה וסלים לא מדברים אלייך, תדלגי בלב שלם.",
-    "אם קנית כאן משהו קטן, זה מסוג המזכרות שבאמת משתמשים בהן. תשאלי איך שומרים על גומא יבשה, כי לחות של קיץ לא עושה לה טוב."
-   ],
-   "tip": "ליד המבנה מגדלים חלקת גומא. כדאי להסתכל על הגבעול מקרוב לפני שנכנסים: החתך שלו משולש.",
-   "tags": [
-    "אריגה",
-    "מלאכה",
-    "סדנה",
-    "גשם"
-   ],
-   "story": "אריגת הגומא פרחה כאן בתקופת צ'ינג, ותחת היפנים נעשתה אחד מחמשת ענפי היצוא הגדולים של טאיוואן. אישה בשם הונג יאנג נחשבת למי שפתחה את הדרך, ופסל שלה עומד בכניסה. כשהענף דעך, אגודת החקלאים הפכה אסם מ-1969 למוזיאון, שנפתח ב-2005. ליד המבנה עדיין מגדלים את הצמח, כדי שגם הוא לא ייעלם.",
-   "do": [
-    {
-     "t": "חלקת הגומא",
-     "x": "מתחילים בחוץ, ליד הצמח ופסל הונג יאנג."
-    },
-    {
-     "t": "סיפור הענף",
-     "x": "בתצוגה מחפשים את הכובעים שיוצאו ואת תמונות האורגות."
-    },
-    {
-     "t": "לצפות באריגה",
-     "x": "אם יש אורגת, עומדים לידה ושואלים בעדינות."
-    },
-    {
-     "t": "לנסות",
-     "x": "שואלים בכניסה על התנסות באריגה. גם חתיכה קטנה מלמדת כמה זה קשה."
-    }
-   ],
-   "eat": [
-    {
-     "he": "מסעדת הקומה השנייה",
-     "local": "藺草文化館",
-     "x": "בקומה העליונה של המבנה פועלת מסעדה, נוח לצהריים."
-    }
-   ],
-   "best": "יום חול, כשיש זמן לדבר עם מי שאורגת.",
-   "fame": 1,
-   "touristy": 1,
-   "crowd": "קבוצות קטנות ומשפחות טאיוואניות. זרים כמעט לא.",
-   "fit": 3,
-   "fitWhy": "מלאכה שנעלמת, עם ידיים בעבודה. קטן ומרוחק.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת בקו החוף לתחנת יואנלי (苑裡), ומשם מונית קצרה לשכונת שאנג'יאו (山腳).",
-   "duration": "שעה-שעתיים",
-   "rain": true,
-   "hidden": true,
-   "sources": [
-    {
-     "title": "藺草文化館 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E8%97%BA%E8%8D%89%E6%96%87%E5%8C%96%E9%A4%A8",
-     "lang": "zh"
-    },
-    {
-     "title": "苑裡鎮 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E8%8B%91%E8%A3%A1%E9%8E%AE",
-     "lang": "zh"
-    }
-   ],
-   "effort": "easy",
-   "checked": "2026-12-25"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "miaoli-tongxiao-shrine",
-   "name": {
-    "he": "המקדש היפני של טונגשיאו",
-    "local": "通霄神社",
-    "en": "Tongxiao Shrine"
-   },
-   "category": "history",
-   "coords": [
+   "en": "Tongxiao Shrine",
+   "local": "通霄神社",
+   "he": "המקדש היפני של טונגשיאו",
+   "ll": [
     24.49255,
     120.68302
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "苗栗縣通霄鎮虎頭山",
-   "summary": "שערי טוריאי, פנסי אבן ובסיס של מקדש שינטו על גבעה קטנה מעל עיירת חוף, עם אולם שקיבל גג סיני.",
-   "body": [
-    "זה מקום שבו רואים שלטון מחליף שלטון. עולים בין ==פנסי אבן== ושני שערי טוריאי יפניים, ומגיעים לאולם עם לבנים אדומות, קצוות סנונית וסמל הרפובליקה על הגג.",
-    "על שערי הטוריאי והפנסים מחקו את שמות השנים היפניות, והמחיקות עדיין שם. מאחור, במעלה המדרגות, נשאר רק בסיס האבן של ההיכל הקדוש.",
-    "זה ביקור של חצי שעה. שווה אם את נוסעת בקו החוף אל המאזו של באישאטון, שלא רחוק משם.",
-    "אין כאן קופה או שלטים ארוכים, אז שווה לקרוא את הסיפור לפני שמגיעים. אני אוהבת מקומות כאלה, שבהם שכבות של שלטון יושבות אחת על השנייה בלי שמישהו ניסה לסדר אותן."
-   ],
-   "tip": "על פנסי האבן חקוקים שמות התורמים: סוכנים, אגודות ואפילו תלמידי בית ספר. מי שקוראת קאנג'י תמצא עניין.",
-   "tags": [
-    "מקדש יפני",
-    "היסטוריה",
-    "תצפית"
-   ],
-   "story": "המקדש נבנה ב-1937, בזמן שהיפנים רצו מקדש בכל עיירה. אחרי 1945 פירקו חלק מהמבנים, והאולם נהפך להיכל לחללים ולקוקסינגה. אחר כך ישבה בו משטרה צבאית ששמרה על החוף, ובמשך תקופה פעלה באחד החדרים קנטינה לחיילים. ב-2002 הוכרז מבנה היסטורי. ב-1999 רעידת האדמה הגדולה פגעה בו, והשיקום הסתיים ב-2005.",
-   "do": [
-    {
-     "t": "השער הראשון",
-     "x": "עוברים בטוריאי ומסתכלים איפה נמחקה הכתובת."
-    },
-    {
-     "t": "השביל",
-     "x": "שביל אבן עם פנסים משני הצדדים. נשארו 18."
-    },
-    {
-     "t": "האולם",
-     "x": "משווים את הגג הסיני לרצפה ולמבנה היפניים."
-    },
-    {
-     "t": "בסיס ההיכל",
-     "x": "עולים במדרגות אל משטח האבן ומסתכלים על העיירה והים."
-    }
-   ],
-   "best": "אחר הצהריים, כשהאור נמוך על הפנסים.",
-   "shot": "מתחת לטוריאי, לאורך שורת הפנסים.",
-   "fame": 1,
-   "touristy": 1,
-   "crowd": "שכנים וצלמים בודדים.",
-   "fit": 2,
-   "fitWhy": "פינה היסטורית קטנה, טובה רק כתוספת לדרך.",
    "months": [
     1,
     2,
@@ -2029,11 +1666,40 @@
     11,
     12
    ],
-   "access": "רכבת בקו החוף לתחנת טונגשיאו (通霄), ומשם הליכה או מונית קצרה לגבעת חוטואו (虎頭山).",
-   "price": "חינם",
-   "priceAmount": 0,
-   "duration": "חצי שעה",
-   "hidden": true,
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 1,
+   "fit": 2,
+   "rank": 20,
+   "short": "Shinto shrine remains with a Chinese roof",
+   "desc": "Stone lanterns and two torii lead up a small hill above a coast town to a hall with red brick, swallowtail ridges and the Republic's emblem. You can watch one rule replace another. A half-hour visit, worth it on the way to Baishatun. Read the story first; signs are few.",
+   "do": [
+    {
+     "t": "Torii and path",
+     "x": "See where Japanese era dates were scraped off; 18 stone lanterns remain."
+    },
+    {
+     "t": "The hall",
+     "x": "Compare the Chinese roof with the Japanese floor and structure."
+    },
+    {
+     "t": "Sanctuary base",
+     "x": "Climb to the stone platform and look over the town and sea."
+    }
+   ],
+   "eat": [],
+   "story": "Built in 1937, when Japan wanted a shrine in every town. After 1945 parts were dismantled and the hall became a shrine to the war dead and Koxinga. Military police guarding the coast moved in, and one room served as a canteen. Quake damage from 1999 was repaired by 2005.",
+   "best": "Afternoon, when the light is low on the lanterns.",
+   "tip": "Donors' names are carved on the lanterns, from agents and associations to schoolchildren, if you read Chinese characters.",
+   "skip": null,
+   "getThere": "Coast line train to Tongxiao station (通霄), then walk or take a short taxi to Hutou Hill (虎頭山).",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "Half an hour",
+   "warn": null,
    "sources": [
     {
      "title": "通霄神社 - Wikipedia",
@@ -2046,15 +1712,180 @@
      "lang": "zh"
     }
    ],
-   "effort": "easy",
-   "checked": "2026-12-25"
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "miaoli-gongguan-pottery",
+   "en": "Miaoli Pottery Museum",
+   "local": "苗栗陶瓷博物館",
+   "he": "מוזיאון הקדרות בגונגגואן",
+   "ll": [
+    24.48955,
+    120.82794
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "苗栗縣公館鄉館南352號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": true,
+   "fame": 1,
+   "fit": 3,
+   "rank": 21,
+   "short": "Free museum of giant wine jars",
+   "desc": "Not delicate teacups: this shows Miaoli's side of pottery, with big wine jars, decorative pieces and reconstructed long kilns, on a former army base. Allow half an hour to an hour, then carry on to Gongguan town for farmers' stalls and red date ice cream.",
+   "do": [
+    {
+     "t": "Kiln exhibit",
+     "x": "Start with how Miaoli's kilns worked."
+    },
+    {
+     "t": "Jars and yard",
+     "x": "Find the large wine jars, then the rebuilt kiln and the eight-trigrams chimney."
+    },
+    {
+     "t": "Gongguan town",
+     "x": "Go to the farmers' association for ice cream. The town grows red dates and taro."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Red date soft serve",
+     "local": "紅棗霜淇淋",
+     "x": "Gongguan Farmers' Association, about NT$50. Mulberry too."
+    }
+   ],
+   "story": "The site was an army maintenance base. At the end of 2005 the county opened a visitor park here with the museum, a pottery workshop and food stalls. Miaoli made useful and decorative ware from local clay for years, and the display tries to save that story now most kilns are cold.",
+   "best": "Midday on a hot or rainy day.",
+   "tip": "Town stalls sell boxes of amla (油甘), a small sour fruit that leaves a sweet aftertaste.",
+   "skip": null,
+   "getThere": "Train to Miaoli station (苗栗), then Hsinchu Bus 5656 to Gongguan (公館).",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "苗栗陶瓷博物館 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%8B%97%E6%A0%97%E9%99%B6%E7%93%B7%E5%8D%9A%E7%89%A9%E9%A4%A8",
+     "lang": "zh"
+    },
+    {
+     "title": "公館一日遊 - 輕旅行",
+     "url": "https://travel.yam.com/article/115288",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "miaoli-yuanli-rush",
+   "en": "Yuanli Rush Weaving Museum",
+   "local": "藺草文化館",
+   "he": "בית אריגת הגומא ביואנלי",
+   "ll": [
+    24.417,
+    120.685
+   ],
+   "cat": "workshop",
+   "art": "museum",
+   "address": "苗栗縣苑裡鎮山腳里",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 1,
+   "fit": 3,
+   "rank": 22,
+   "short": "Rush hat weaving in an old granary",
+   "desc": "A small museum in an old rice barn about fine hats and mats woven from triangular rush stems, once sold in Japan, America and Europe. Weavers are sometimes at work and you can try. It is out of town, so skip it if weaving and baskets leave you cold.",
+   "do": [
+    {
+     "t": "Rush plot",
+     "x": "See the plant outside, with its triangular stem, and the statue of Hong Yang."
+    },
+    {
+     "t": "Export story",
+     "x": "Look for the exported hats and photos of the weavers."
+    },
+    {
+     "t": "Watch and try",
+     "x": "Stand by a weaver if one is there, ask gently, and ask at the entrance about trying."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Upstairs restaurant",
+     "local": "藺草文化館",
+     "x": "A restaurant on the top floor, handy for lunch."
+    }
+   ],
+   "story": "Rush weaving flourished in Qing times and under Japan became one of Taiwan's five great exports; the world knew the hats by neighbouring Dajia, where they were inspected. Hong Yang is credited with leading the way. As the trade faded, farmers turned a 1969 barn into a museum, opened 2005.",
+   "best": "A weekday, with time to talk to a weaver. Leave the rest of the day for the coast line.",
+   "tip": "Anything small you buy is useful; ask how to keep rush dry, as summer damp harms it.",
+   "skip": null,
+   "getThere": "Coast line train to Yuanli station (苑裡), then a short taxi to Shanjiao (山腳).",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "藺草文化館 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%97%BA%E8%8D%89%E6%96%87%E5%8C%96%E9%A4%A8",
+     "lang": "zh"
+    },
+    {
+     "title": "苑裡鎮 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%8B%91%E8%A3%A1%E9%8E%AE",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   }
  ],
  "routes": [
   {
    "id": "hsinchu-city-day",
-   "title": "יום בעיר הסינצ'ו",
-   "summary": "מוזיאון קטן, שער ישן וערב של אוכל מול המקדש.",
+   "title": "A day in Hsinchu city",
+   "summary": "A small museum, an old gate and dinner facing the temple.",
    "months": [
     1,
     2,
@@ -2066,81 +1897,20 @@
    ],
    "days": [
     {
-     "title": "זכוכית, חפיר ודוכנים",
-     "main": "hsinchu-chenghuang",
-     "also": [
+     "title": "Glass, moat and stalls",
+     "text": "Start in the afternoon at the Glass Museum, walk about a kilometre to the East Gate and moat, then another half kilometre to the City God Temple for the evening. It is flat all the way.",
+     "stops": [
+      "hsinchu-chenghuang",
       "hsinchu-glass-museum",
       "hsinchu-east-gate"
-     ],
-     "text": "מתחילים אחר הצהריים במוזיאון הזכוכית, הולכים כקילומטר אל שער המזרח והחפיר, ובערב ממשיכים כחצי קילומטר אל המקדש. כל הדרך שטוחה."
-    }
-   ]
-  },
-  {
-   "id": "hsinchu-hakka-2",
-   "title": "יומיים של האקה",
-   "summary": "יום בבייפו ויום ברכבת לנייוואן עם עצירה בשוק.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "days": [
-    {
-     "title": "בייפו",
-     "main": "hsinchu-beipu",
-     "also": [],
-     "text": "קו 5700 מהרכבת המהירה. מקדש, מטה ההתיישבות, אחוזת הקשתות ולֵי צָ'ה. עדיף חמישי או שישי."
-    },
-    {
-     "title": "שוק ורכבת",
-     "main": "hsinchu-neiwan",
-     "also": [
-      "hsinchu-zhudong-market"
-     ],
-     "text": "יוצאים מוקדם לג'ודונג, אוכלים אטריות בשוק לפני 10:00, ואז ממשיכים ברכבת לנייוואן וחוזרים אחר הצהריים."
-    }
-   ]
-  },
-  {
-   "id": "miaoli-mountain-2",
-   "title": "יומיים במיאולי",
-   "summary": "מסילה ישנה וגילוף עץ, ואחר כך עיירת הרים וכפר ילידי.",
-   "months": [
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "days": [
-    {
-     "title": "סאניי",
-     "main": "miaoli-shengxing",
-     "also": [
-      "miaoli-sanyi-woodcarving"
-     ],
-     "text": "אופני מסילה בבוקר, עם כרטיס שהוזמן מראש, ואחר הצהריים מוזיאון העץ. שתי הנקודות במרחק כמה דקות במונית."
-    },
-    {
-     "title": "נאנג'ואנג",
-     "main": "miaoli-nanzhuang",
-     "also": [
-      "miaoli-xiangtian"
-     ],
-     "text": "רחוב ואוכל בבוקר, ואז מונית אל אגם שיאנגטיין. מסכמים עם הנהג שעת חזרה, כי האוטובוס נדיר."
+     ]
     }
    ]
   },
   {
    "id": "miaoli-rain",
-   "title": "יום גשום: שני מוזיאונים",
-   "summary": "האקה וגילוף עץ, עם גג מעל הראש.",
+   "title": "Rainy day, two museums",
+   "summary": "Hakka culture and wood carving, with a roof overhead.",
    "months": [
     1,
     2,
@@ -2157,19 +1927,19 @@
    ],
    "days": [
     {
-     "title": "טונגלואו וסאניי",
-     "main": "miaoli-hakka-museum",
-     "also": [
+     "title": "Tongluo and Sanyi",
+     "text": "Not on Tuesday, when the Hakka museum is closed. Train to Tongluo, two hours in the museum, then a taxi or one train stop to Sanyi for the wood museum.",
+     "stops": [
+      "miaoli-hakka-museum",
       "miaoli-sanyi-woodcarving"
-     ],
-     "text": "לא ביום שלישי, כשמוזיאון ההאקה סגור. רכבת לטונגלואו, שעתיים במוזיאון, ואז מונית או רכבת תחנה אחת לסאניי ולמוזיאון העץ."
+     ]
     }
    ]
   },
   {
    "id": "hsinchu-city-evening",
-   "title": "עטלפים ושקיעה",
-   "summary": "אחר צהריים של היסטוריה בעיר וערב בנמל. לא ביום שני.",
+   "title": "Black bats and sunset",
+   "summary": "An afternoon of city history and an evening at the harbour. Not Mondays.",
    "months": [
     3,
     4,
@@ -2179,12 +1949,74 @@
    ],
    "days": [
     {
-     "title": "מוזיאונים ואז ים",
-     "main": "hsinchu-black-bat",
-     "also": [
+     "title": "Museums then sea",
+     "text": "See the two small museums in the afternoon, then take a bus or taxi about 5 km to Nanliao for the fish-scale steps and the container market.",
+     "stops": [
+      "hsinchu-black-bat",
       "hsinchu-nanliao-harbor"
-     ],
-     "text": "אחר הצהריים שני המוזיאונים הקטנים, ואז אוטובוס או מונית לנאנליאו, כ-5 קילומטר, למדרגות הקשקשים ולשוק המכולות."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hsinchu-hakka-2",
+   "title": "Two Hakka days",
+   "summary": "One day in Beipu, one by train to Neiwan with a market stop.",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Beipu",
+     "text": "Take bus 5700 from the high-speed station. See the temple, settlement office and Tianshui Hall, then pound lei cha. Thursday or Friday is best.",
+     "stops": [
+      "hsinchu-beipu"
+     ]
+    },
+    {
+     "title": "Market and train",
+     "text": "Set out early for Zhudong and eat noodles at the market before 10:00. Then ride the train on to Neiwan and come back in the afternoon.",
+     "stops": [
+      "hsinchu-neiwan",
+      "hsinchu-zhudong-market"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "miaoli-mountain-2",
+   "title": "Two days in Miaoli",
+   "summary": "Old railway and wood carving, then a hill town and an indigenous village.",
+   "months": [
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Sanyi",
+     "text": "Ride the rail bikes in the morning, with a ticket booked ahead, then see the wood museum in the afternoon. The two are a few minutes apart by taxi.",
+     "stops": [
+      "miaoli-shengxing",
+      "miaoli-sanyi-woodcarving"
+     ]
+    },
+    {
+     "title": "Nanzhuang",
+     "text": "Spend the morning on the old street eating, then taxi to Xiangtian Lake. Agree a return time with the driver, because the bus is rare.",
+     "stops": [
+      "miaoli-nanzhuang",
+      "miaoli-xiangtian"
+     ]
     }
    ]
   }

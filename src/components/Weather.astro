@@ -1,4 +1,0 @@
----
-import {MONTHS,LEVEL_HE} from '../lib/weather.mjs';const {scores}=Astro.props;
----
-<ol class="wx" aria-label="ציון מזג אוויר לכל חודש">{scores.map((s,i)=><li class={s} data-m={i+1}><b>{MONTHS[i]}</b>{LEVEL_HE[s]}</li>)}</ol>

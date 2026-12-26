@@ -1,14 +1,27 @@
-import fs from 'fs';import path from 'path';import crypto from 'crypto';
-const D='dist';const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
-const pages=['/','/emergency/','/first-month/','/mine/','/todo/','/search/','/calendar/'];const all=walk(D).map(f=>'/'+path.relative(D,f).replaceAll('\\','/'));const need=new Set();
-const refs=t=>[...t.matchAll(/\/_astro\/[\w.@-]+\.(?:js|css|woff2)/g)].map(m=>m[0]);const q=pages.map(p=>D+p+'index.html');while(q.length){const f=q.pop();if(!fs.existsSync(f))continue;const t=fs.readFileSync(f,'utf8');const base=[...refs(t)];if(f.includes('_astro'))for(const m of t.matchAll(/["']\.\/([\w.@-]+\.js)["']/g))base.push('/_astro/'+m[1]);for(const r of base)if(!need.has(r)&&!/maplibre/i.test(r)){if(r.endsWith('.woff2')&&!/hebrew|latin-[47]00|latin-600/.test(r))continue;need.add(r);if(!r.endsWith('.woff2'))q.push(D+r)}}
-const list=[...pages,...[...need].filter(r=>fs.existsSync(D+r)&&fs.statSync(D+r).size<400000),'/data/places.json','/icon.svg','/manifest.webmanifest'];
-const v=crypto.createHash('sha1').update(all.map(f=>f+fs.statSync(D+f).size).join()).update(list.map(p=>fs.readFileSync(p.endsWith('/')?D+p+'index.html':D+p)).join('')).digest('hex').slice(0,10);
-fs.writeFileSync(D+'/sw.js',`const V='fsk-${v}',P=${JSON.stringify(list)};
-self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(P)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('fsk-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
-const put=(r,s)=>{if(s.ok&&s.type==='basic'){const c=s.clone();caches.open(V).then(x=>x.put(r,c))}return s};
-self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==location.origin||u.pathname.startsWith('/api/'))return;
-if(u.pathname.startsWith('/_astro/')){e.respondWith(caches.match(r).then(h=>h||fetch(r).then(s=>put(r,s))));return}
-e.respondWith(fetch(r).then(s=>put(r,s)).catch(()=>caches.match(r,{ignoreSearch:true}).then(h=>h||(r.mode==='navigate'?caches.match('/emergency/'):Response.error()))))});`);
-console.log('service worker:',list.length,'files,',all.length,'files in site');
+// Writes dist/sw.js after every build. It keeps the app working without a network.
+//   nk-shell-<version>  the main screens and their data, replaced on every update
+//   nk-pages            every page she opened, saved or put in a trip; survives updates
+//   nk-assets           scripts, styles and fonts, named by content, so old saved pages keep working
+//   nk-map-<region>     street maps she asked to keep
+import fs from 'fs';import crypto from 'crypto';const D='dist';
+const pages=['/','/explore/','/map/','/saved/','/trip/','/todo/','/emergency/','/search/','/settings/','/living/','/kr/','/calendar/','/offline/'];const data=['/data/places.json','/data/search.json','/data/calendar.json','/map/style.json','/boot.js','/icon.svg','/icon-180.png','/manifest.webmanifest','/maps/kr.webp'];
+const refs=(t,js)=>[...t.matchAll(/\/_astro\/[\w.@-]+\.(?:js|mjs|css|woff2)/g)].map(m=>m[0]).concat(js?[...t.matchAll(/["'`(]\.\/([\w.@-]+\.(?:js|css|woff2))/g)].map(m=>'/_astro/'+m[1]):[]);
+const need=new Set(['/ml/maplibre-gl-worker.mjs']),q=[...pages.map(p=>D+p+'index.html')];while(q.length){const f=q.pop();const t=fs.readFileSync(f,'utf8');for(const r of refs(t,f.includes('/_astro/')))if(!need.has(r)&&fs.existsSync(D+r)){if(r.endsWith('.woff2')&&!/latin-wght/.test(r))continue;need.add(r);if(!r.endsWith('.woff2'))q.push(D+r)}}
+const shell=[...pages,...data],assets=[...need];const h=crypto.createHash('sha1');for(const p of [...shell,...assets].sort())h.update(p).update(fs.readFileSync(D+(p.endsWith('/')?p+'index.html':p)));const v=h.digest('hex').slice(0,10);
+fs.writeFileSync(D+'/sw.js',`const S='nk-shell-${v}',PG='nk-pages',AS='nk-assets',P=${JSON.stringify(shell)},A=${JSON.stringify(assets)};
+const fresh=u=>fetch(new Request(u,{cache:'reload'}));
+const fill=async(c,L)=>{const x=await caches.open(c);const q=[...L];const one=async()=>{while(q.length){const u=q.pop();if(c===AS&&await x.match(u))continue;const r=await fresh(u);if(!r.ok)throw Error(u);await x.put(u,r)}};await Promise.all([one(),one(),one(),one(),one(),one()])};
+self.addEventListener('install',e=>e.waitUntil(Promise.all([fill(S,P),fill(AS,A)]).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('fsk-')||(k.startsWith('nk-shell-')&&k!==S))await caches.delete(k);const g=await caches.open(PG);for(const p of P)await g.delete(p,{ignoreSearch:true});await self.clients.claim()})()));
+const refs=(t,js)=>[...t.matchAll(/\\/(?:_astro|maps)\\/[\\w.@-]+\\.(?:js|css|woff2|webp)/g)].map(m=>m[0]).concat(js?[...t.matchAll(/["'\`(]\\.\\/([\\w.@-]+\\.(?:js|css))/g)].map(m=>'/_astro/'+m[1]):[]);
+// a page is only useful offline together with everything it loads
+const keep=async(u,seen)=>{const as=u.startsWith('/_astro/')||u.startsWith('/maps/');if(seen.has(u))return;seen.add(u);const c=await caches.open(as?AS:PG);let r=as&&await caches.match(u);if(!r){r=await fetch(u);if(!r.ok)return;await c.put(u,r.clone())}if(/\\.(woff2|webp)$/.test(u))return;const t=await r.clone().text();await Promise.all(refs(t,as).filter(x=>!/\\.woff2$/.test(x)||/latin-wght/.test(x)).map(x=>keep(x,seen)))};
+self.addEventListener('message',e=>{const L=e.data&&e.data.keep;if(!Array.isArray(L))return;const all=new Set;for(const u of L){if(typeof u!=='string'||!/^\\/(?!\\/)/.test(u))continue;all.add(u);const m=u.match(/^\\/(kr|jp|tw)\\/[\\w-]+\\//);if(m)all.add(m[0])}const seen=new Set(P);e.waitUntil((async()=>{for(const u of all)if(!P.includes(u))await keep(u,seen).catch(()=>{});for(const c of await self.clients.matchAll())c.postMessage({kept:[...all]})})())});
+const store=(c,k,r)=>{if(r.ok&&r.type==='basic'&&!r.redirected){const x=r.clone();caches.open(c).then(o=>o.put(k,x))}return r};
+const slow=(p,ms)=>Promise.race([p,new Promise((_,n)=>setTimeout(()=>n(Error('slow')),ms))]);
+const page=async(r,u)=>{const k=u.pathname,own=P.includes(k)?S:PG;const old=await (await caches.open(own)).match(k,{ignoreSearch:true});const net=fetch(r).then(x=>store(own,k,x));net.catch(()=>{});try{return await(old?slow(net,3500):net)}catch{return old||(r.mode==='navigate'?await caches.match('/offline/'):Response.error())}};
+const tile=async(r,u)=>{const m=u.pathname.match(/\\/planet\\/[^/]+\\/(\\d+)\\/(\\d+)\\/(\\d+)\\.pbf$/),f=u.pathname.startsWith('/fonts/');if(f){const h=await caches.match(r.url);if(h)return h}try{const x=await fetch(r);if(f&&x.ok){const c=x.clone();caches.open('nk-fonts').then(o=>o.put(r.url,c))}return x}catch(e){const h=m?await caches.match('/offline-tile/'+m[1]+'/'+m[2]+'/'+m[3]):u.pathname==='/planet'?await caches.match('/offline-tile/json'):null;return h||(m?new Response(new Uint8Array(),{status:200,headers:{'content-type':'application/x-protobuf'}}):Response.error())}};
+self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);if(u.hostname==='tiles.openfreemap.org'){e.respondWith(tile(r,u));return}if(u.origin!==location.origin||u.pathname.startsWith('/api/'))return;
+if(/^\\/(_astro|ml|maps)\\//.test(u.pathname)){e.respondWith(caches.match(u.pathname).then(h=>h||fetch(r).then(x=>store(AS,u.pathname,x))));return}e.respondWith(page(r,u))});
+`);
+const size=[...shell,...assets].reduce((s,p)=>s+fs.statSync(D+(p.endsWith('/')?p+'index.html':p)).size,0);console.log(`offline: ${shell.length+assets.length} files, ${(size/1e6).toFixed(1)} MB before compression, version ${v}`);

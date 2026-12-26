@@ -1,162 +1,756 @@
 {
  "id": "nikko-kawagoe",
- "vibe": "מקדשים מוזהבים בהרים, ערי סוחרים ישנות, אונסן מהביל ומחצבה ענקית מתחת לאדמה",
- "intro": [
-  "מצפון לטוקיו נפרשים ארבעה או חמישה עולמות שונים, וכל אחד הוא טיול בפני עצמו. ניקו זה מקדשים עמוסי זהב בתוך יער, קאוואגואה וסווארה הן ערי סוחרים מתקופת אדו, קוסאטסו זה אדים וגופרית בהרים, ובאוטסונומיה יורדים מתחת לאדמה ואוכלים גיוזה. אפשר להגיע לכולם ברכבת, לפעמים עם אוטובוס בסוף.",
-  "אל תנסי לקשור את כולם למסלול אחד. המקומות רחוקים זה מזה, והקווים יוצאים כמו אצבעות מטוקיו. בחרי שניים או שלושה טיולים. אם יש לך לילה, תשקיעי אותו בניקו, ואם את רוצה אונסן, בקוסאטסו.",
-  "אוקטובר ונובמבר יפים ועמוסים. החורף יבש, קר ושקט, ויש בו אורות באשיקאגה."
+ "c": "jp",
+ "area": "tokyo",
+ "en": "North of Tokyo: Nikko and Kawagoe",
+ "local": "日光・川越・益子",
+ "he": "צפונה מטוקיו: ניקו וקוואגואה",
+ "pin": [
+  36.55,
+  139.6
  ],
- "forYou": {
-  "score": 4,
-  "why": "היסטוריה, ערים ישנות ואוכל, ברוב המקומות בהליכה קלה. פחות נוח לכיס: כמעט כל יום כאן מתחיל בנסיעת רכבת ארוכה ולא זולה."
- },
- "climate": {
-  "station": "אוטסונומיה",
-  "url": "https://en.wikipedia.org/wiki/Utsunomiya",
-  "months": [
-   [
-    8.6,
-    61,
-    37.5
-   ],
-   [
-    9.7,
-    59,
-    38.5
-   ],
-   [
-    13.4,
-    60,
-    87.7
-   ],
-   [
-    18.8,
-    64,
-    121.5
-   ],
-   [
-    23.3,
-    69,
-    149.2
-   ],
-   [
-    25.9,
-    76,
-    175.2
-   ],
-   [
-    29.5,
-    79,
-    215.4
-   ],
-   [
-    30.9,
-    78,
-    198.5
-   ],
-   [
-    27,
-    77,
-    217.2
-   ],
-   [
-    21.4,
-    74,
-    174.4
-   ],
-   [
-    15.9,
-    71,
-    71.1
-   ],
-   [
-    10.8,
-    66,
-    38.5
-   ]
+ "tagline": "Gilded shrines, old merchant towns, hot springs and a giant underground quarry",
+ "intro": "North of Tokyo lie several separate worlds: Nikko's forest shrines, the Edo-period towns of Kawagoe and Sawara, steaming Kusatsu and the Oya quarry. All are reachable by train, sometimes with a bus at the end. Pick two or three.",
+ "weather": "April, May and November are easiest; June to September is humid and rainy. October is lovely but crowded. Winter is dry, much colder in the mountains.",
+ "climate": [
+  [
+   8.6,
+   61,
+   37.5
   ],
-  "note": "אפריל, מאי ונובמבר הכי נוחים. יוני עד ספטמבר לחים וגשומים. בחורף יבש, ובהרים של ניקו וקוסאטסו קר בהרבה מהנתונים של העיר."
+  [
+   9.7,
+   59,
+   38.5
+  ],
+  [
+   13.4,
+   60,
+   87.7
+  ],
+  [
+   18.8,
+   64,
+   121.5
+  ],
+  [
+   23.3,
+   69,
+   149.2
+  ],
+  [
+   25.9,
+   76,
+   175.2
+  ],
+  [
+   29.5,
+   79,
+   215.4
+  ],
+  [
+   30.9,
+   78,
+   198.5
+  ],
+  [
+   27,
+   77,
+   217.2
+  ],
+  [
+   21.4,
+   74,
+   174.4
+  ],
+  [
+   15.9,
+   71,
+   71.1
+  ],
+  [
+   10.8,
+   66,
+   38.5
+  ]
+ ],
+ "station": {
+  "name": "אוטסונומיה",
+  "url": "https://en.wikipedia.org/wiki/Utsunomiya"
  },
- "gettingThere": [
+ "getThere": [
   {
-   "from": "סיאול",
-   "how": "טיסה מאינצ'ון לטוקיו. משדה האנדה לניפורי כ-55 דקות ברכבת, ומנאריטה כשעה ו-20."
+   "from": "Seoul",
+   "how": "Fly from Incheon to Tokyo. By train to Nippori it takes about 55 minutes from Haneda and about 1 hour 20 from Narita."
   },
   {
-   "from": "טוקיו",
-   "how": "לניקו: אקספרס של טובו מאסאקוסה, כשעה ו-50 דקות. לקאוואגואה: קו טובו טוג'ו מאיקבוקורו, כ-30 דקות."
+   "from": "Tokyo",
+   "how": "For Nikko, the Tobu express from Asakusa takes about 1 hour 50. For Kawagoe, the Tobu Tojo line from Ikebukuro takes about 30 minutes."
   },
   {
-   "from": "טוקיו, ליעדים הרחוקים",
-   "how": "לאשיקאגה דרך אויאמה ובקו ריומו. למיטו בקו JR מאואנו. לקוסאטסו באקספרס JR ואז באוטובוס."
+   "from": "Tokyo, farther places",
+   "how": "Ashikaga via Oyama and the Ryomo line. Mito on the JR line from Ueno. Kusatsu by JR express, then bus."
   }
  ],
- "gettingAround": "כל טיול יוצא מקו אחר, ולכן לרוב חוזרים דרך טוקיו או מחליפים בצומת. בתוך ניקו ואוטסונומיה נוסעים באוטובוס, וכרטיס יומי משתלם אם יש שתי נסיעות או יותר. מחוץ לטוקיו הרכבות והאוטובוסים פחות תכופים, אז תבדקי את השעה האחרונה לפני שיוצאים.",
+ "getAround": "Each trip uses a different line, so you often return through Tokyo. In Nikko and Utsunomiya a bus day pass pays off from two rides. Outside Tokyo services are less frequent, so check the last one before setting out.",
  "stay": [
   {
-   "area": "ליד תחנת טובו ניקו",
-   "why": "מאפשר להגיע למקדשים בפתיחה ולעלות לאגם ביום השני. בערב שקט וחשוך, אז עדיף לינה קרובה לתחנה."
+   "area": "Near Tobu-Nikko Station",
+   "why": "Reach the shrines at opening and the lake on day two. Evenings are dark and quiet, so sleep close to the station."
   },
   {
-   "area": "סביב תחנת אוטסונומיה",
-   "why": "עיר גדולה, גיוזה בערב, ויציאה נוחה לאויה. אזור מואר ופעיל."
+   "area": "Around Utsunomiya Station",
+   "why": "A big, well-lit, lively city with gyoza in the evening and an easy run out to Oya."
   },
   {
-   "area": "מרכז קוסאטסו",
-   "why": "במרחק הליכה מהיובטאקה, כדי שלא תצטרכי אוטובוס בלילה."
+   "area": "Central Kusatsu",
+   "why": "Walking distance to the hot water field, so you need no bus at night."
   }
  ],
  "food": [
   {
-   "he": "גיוזה של אוטסונומיה",
+   "name": "Utsunomiya gyoza",
    "local": "宇都宮餃子",
-   "text": "כופתאות מטוגנות שהעיר מזוהה איתן. במרכז העיר, בקיראסה (来らっせ本店), אפשר לטעום בדרך חזרה מאויה."
+   "text": "The fried dumplings the city is known for. Sample several at Kirasse on your way back from Oya."
   },
   {
-   "he": "אוניגירי צלוי",
+   "name": "Grilled onigiri",
    "local": "焼きおにぎり",
-   "text": "בקאוואגואה אצל נקאיצ'י, עם פתיתי דג, ¥300. נמכר משישי עד שני ובחגים."
+   "text": "At Nakaichi in Kawagoe with fish flakes, ¥300. Sold Friday to Monday and holidays."
   },
   {
-   "he": "צ'יפס בטטה",
+   "name": "Sweet potato chips",
    "local": "おさつチップス",
-   "text": "החטיף של קאוואגואה, עם רוטב לבחירה."
+   "text": "Kawagoe's snack, with your choice of dip."
   },
   {
-   "he": "אונסן מנג'ו",
+   "name": "Onsen manju",
    "local": "温泉まんじゅう",
-   "text": "לחמנייה מתוקה מאודה. בקוסאטסו אוכלים אותה חמה ברחוב."
+   "text": "A sweet steamed bun, eaten hot in the street in Kusatsu."
   }
  ],
- "meet": [],
  "places": [
   {
+   "id": "tokyo-nikko-toshogu",
+   "en": "Nikko Toshogu",
+   "local": "日光東照宮",
+   "he": "מקדש טושוגו בניקו",
+   "ll": [
+    36.75764,
+    139.59911
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "栃木県日光市山内2301",
+   "months": [
+    4,
+    5,
+    6,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 1600,
+   "fame": 5,
+   "fit": 4,
+   "rank": 1,
+   "short": "Gold and carvings in a cedar forest",
+   "desc": "The most famous sight up north, and rightly. Gold, lacquer and carvings crowd together, unlike Kyoto's quiet temples. If you want Zen simplicity it will feel busy; if you love hunting details, allow two hours. Skip the separately ticketed treasure house and museum first time.",
+   "do": [
+    {
+     "t": "Stables",
+     "x": "The three monkeys are one panel of eight. Read them in order as a monkey's life."
+    },
+    {
+     "t": "Yomeimon Gate",
+     "x": "Read the carvings from bottom to top. Its nickname means you could look till dark."
+    },
+    {
+     "t": "Sleeping cat",
+     "x": "A small carving over a passage in the eastern corridor, easy to walk under."
+    }
+   ],
+   "eat": [],
+   "story": "Tokugawa Ieyasu, who unified Japan and began 260 years of shogun rule, asked before dying in 1616 for a small shrine at Nikko. He was moved here in 1617. His grandson Iemitsu rebuilt it lavishly between 1634 and 1636.",
+   "best": "At 9:00 opening, midweek. Weekends and October to November leaves mean queues at the gates.",
+   "tip": "Take a morning train in winter: it shuts early. The 9.2 metre stone torii at the entrance came all the way from Kyushu.",
+   "skip": "Cramming in the lake and Kegon Falls the same day. Sleep in Nikko if you want them.",
+   "getThere": "Tobu express from Asakusa to Tobu-Nikko, about 1 hour 50, over ¥3,000 each way. Then about 10 minutes by bus to 表参道.",
+   "hours": "April-October 9:00-17:00, November-March 9:00-16:00, last entry 30 minutes before",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥1,600 per adult",
+   "time": "a day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "日光東照宮: 拝観時間・料金",
+     "url": "https://www.toshogu.jp/pages/25/",
+     "lang": "ja"
+    },
+    {
+     "title": "MATCHA: 日光東照宮へのアクセス",
+     "url": "https://matcha-jp.com/jp/22315",
+     "lang": "ja"
+    },
+    {
+     "title": "MATCHA: 日光東照宮の拝観料",
+     "url": "https://matcha-jp.com/jp/27310",
+     "lang": "ja"
+    },
+    {
+     "title": "日光東照宮 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E6%9D%B1%E7%85%A7%E5%AE%AE",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://www.toshogu.jp/pages/25/",
+    "title": "日光東照宮: 拝観時間・料金"
+   }
+  },
+  {
+   "id": "kusatsu-yubatake",
+   "en": "Kusatsu Onsen",
+   "local": "草津温泉",
+   "he": "קוסאטסו אונסן",
+   "ll": [
+    36.62294,
+    138.59673
+   ],
+   "cat": "night",
+   "art": "spring",
+   "address": "群馬県吾妻郡草津町草津",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 700,
+   "fame": 5,
+   "fit": 3,
+   "rank": 2,
+   "short": "Steaming hot spring town worth a night",
+   "desc": "At 1,100 metres, the town centres on the Yubatake, wooden channels of steaming water smelling of sulphur, with people strolling in cotton kimono. Worth a night even if baths are not your priority. Loveliest in the evening, and especially with winter snow.",
+   "do": [
+    {
+     "t": "Yumomi show",
+     "x": "At Netsu-no-Yu, singers stir the water with long boards to cool it."
+    },
+    {
+     "t": "Sainokawara",
+     "x": "Hot streams run between stones, with a big open-air bath at the end, ¥800."
+    },
+    {
+     "t": "Gozanoyu bath",
+     "x": "By the square, ¥900. No swimwear. Water is very acidic: remove silver, and do not shave just before."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Onsen manju",
+     "local": "温泉まんじゅう",
+     "x": "Bean-paste bun; Kusatsu says steaming it in spring water began here."
+    }
+   ],
+   "story": "The springs give over 32,000 litres a minute, Japan's largest natural flow. Too hot to bathe in, and cold water would dilute the minerals, hence the boards. A German doctor, Baelz, praised the place in the 19th century. Artist Taro Okamoto designed the square in 1975.",
+   "best": "A weekday with a night's stay. It calms once day visitors leave.",
+   "tip": "Show tickets are sold on the spot from 30 minutes before, cash or PayPay. Book lodging early, near the centre, for winter and weekends.",
+   "skip": "A day return from Tokyo. Most of it goes on train and bus.",
+   "getThere": "JR express to Naganohara-Kusatsuguchi (長野原草津口), then the 25 to 30 minute JR bus, ¥780, to Kusatsu terminal.",
+   "hours": "Show, December-February: 10:00, 10:30, 11:00, 15:30, 16:00, 16:30. Rest of year, mornings start 9:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Show ¥700, bathing ¥800-1,200",
+   "time": "overnight",
+   "warn": null,
+   "sources": [
+    {
+     "title": "草津温泉: 初めての巡り方",
+     "url": "https://travel.ava-intel.com/feature/domestic/gunma/kusatsuonsen-first-visit/",
+     "lang": "ja"
+    },
+    {
+     "title": "草津温泉 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E6%B4%A5%E6%B8%A9%E6%B3%89",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "tomioka-silk",
+   "en": "Tomioka Silk Mill",
+   "local": "富岡製糸場",
+   "he": "מפעל המשי בטומיאוקה",
+   "ll": [
+    36.25544,
+    138.88764
+   ],
+   "cat": "history",
+   "art": "museum",
+   "address": "群馬県富岡市富岡1-1",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 3,
+   "short": "Red-brick mill where Japan's silk industry began",
+   "desc": "Japan's first modern silk-reeling mill, from 1872, and a World Heritage site: long brick halls in timber frames, big windows, rows of machines. Not a palace. The story makes it, so take any guide or audio on offer, or you will finish in half an hour.",
+   "do": [
+    {
+     "t": "East cocoon warehouse",
+     "x": "Start with the display on how a cocoon becomes thread. There is a shop."
+    },
+    {
+     "t": "Reeling hall",
+     "x": "Look up at the roof beams and windows that lit the work."
+    },
+    {
+     "t": "West warehouse",
+     "x": "Read about the workers' lives, including Sundays off, new then."
+    }
+   ],
+   "eat": [],
+   "story": "The government hired Frenchman Paul Brunat to build a model mill. Nobody would work there, because rumour said the French drank women's blood. It was red wine. The Japanese manager, Odaka, sent his own daughter as the first worker. The mill ran until 1987.",
+   "best": "Weekday mornings. Groups come at weekends.",
+   "tip": "It takes a full day from Tokyo, so combine it with Kusatsu or Takasaki. Joshu-Tomioka's new brick station is worth a glance.",
+   "skip": "Coming with no explanation at all. The buildings alone say little.",
+   "getThere": "Train to Takasaki, then the Joshin line (上信電鉄) to Joshu-Tomioka (上州富岡) and about 15 minutes' walk.",
+   "hours": "9:00-17:00, last entry 16:30",
+   "closed": "29-31 December and occasional maintenance",
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "富岡製糸場 公式",
+     "url": "https://www.tomioka-silk.jp/_tomioka-silk-mill/",
+     "lang": "ja"
+    },
+    {
+     "title": "富岡製糸場 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B2%A1%E8%A3%BD%E7%B3%B8%E5%A0%B4",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "omiya-railway",
+   "en": "The Railway Museum",
+   "local": "鉄道博物館",
+   "he": "מוזיאון הרכבות באומיה",
+   "ll": [
+    35.92173,
+    139.61786
+   ],
+   "cat": "games",
+   "art": "train",
+   "address": "埼玉県さいたま市大宮区大成町3-47",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 1600,
+   "fame": 4,
+   "fit": 3,
+   "rank": 4,
+   "short": "Real trains, simulators and tiny railways",
+   "desc": "Dozens of real carriages and locomotives in one hall, half an hour from Tokyo. Climb aboard and trace travel from steam to shinkansen, with old uniforms, tickets and retro posters. It wins over people who do not care for trains, and is ideal in rain or humidity.",
+   "do": [
+    {
+     "t": "Rolling stock hall",
+     "x": "Start at the steam engine and move through the years."
+    },
+    {
+     "t": "Driving simulator",
+     "x": "Find where to register and do it early; queues form."
+    },
+    {
+     "t": "Diorama",
+     "x": "Miniature trains running through a model city."
+    }
+   ],
+   "eat": [],
+   "story": "It opened on 14 October 2007, Japan's Railway Day, as JR East's 20th birthday present to itself, replacing Tokyo's old transport museum. It sits at the Omiya junction where old carriages were once scrapped, and its rails still connect to the live network.",
+   "best": "A weekday other than Tuesday. Holidays and weekends are full of children.",
+   "tip": "Buy online or at a convenience store by the day before and save. Finishing early? The JR Kawagoe line goes to Kawagoe for dinner.",
+   "skip": "Buying at the desk on the day. It costs more.",
+   "getThere": "Train to Omiya, then the New Shuttle (ニューシャトル) to 鉄道博物館 station, by the entrance.",
+   "hours": "10:00-17:00, last entry 16:30",
+   "closed": "Tuesdays (not in school holidays) and year end",
+   "closedDays": [
+    {
+     "d": 2
+    }
+   ],
+   "price": "¥1,600, advance ¥1,500",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "ウォーカープラス: 鉄道博物館",
+     "url": "https://summer.walkerplus.com/odekake/detail/ar0311s03564/data.html",
+     "lang": "ja"
+    },
+    {
+     "title": "鉄道博物館 (さいたま市) - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%89%84%E9%81%93%E5%8D%9A%E7%89%A9%E9%A4%A8_(%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82)",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "mito-kairakuen",
+   "en": "Kairakuen",
+   "local": "偕楽園",
+   "he": "גן קאיראקואן במיטו",
+   "ll": [
+    36.37514,
+    140.45354
+   ],
+   "cat": "festival",
+   "art": "night",
+   "address": "茨城県水戸市",
+   "months": [
+    2,
+    3,
+    4,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 320,
+   "fame": 4,
+   "fit": 3,
+   "rank": 5,
+   "short": "Great garden at its best in plum blossom",
+   "desc": "One of Japan's three great gardens: a plum orchard, a bamboo grove and a wooden house above a lake. Go for the plum blossom; the 2027 festival runs 11 February to 22 March. Otherwise it is pleasant but not worth a special journey.",
+   "do": [
+    {
+     "t": "Plum orchard",
+     "x": "Walk slowly; varieties bloom at different times. Bring a snack for a bench."
+    },
+    {
+     "t": "Bamboo grove",
+     "x": "Drop to the shaded path, which is quieter."
+    },
+    {
+     "t": "Kobuntei house",
+     "x": "¥230 extra, from 9:00. See the lake from the top floor. No tripods."
+    }
+   ],
+   "eat": [],
+   "story": "Tokugawa Nariaki, lord of Mito, founded a tough school for warriors and then wanted them somewhere to rest. In 1833 he planned this garden above Lake Senba and opened it to commoners too. The name comes from Mencius, on a ruler enjoying life with his people.",
+   "best": "Before 9:00 on a weekday outside the festival: free and quiet. Festival weekends are packed.",
+   "tip": "Check bloom status before buying a train ticket. Since November 2026 you enter by a temporary gate about 50 metres north of the East Gate.",
+   "skip": "Coming in summer. Without blossom it is a nice but faraway garden.",
+   "getThere": "JR from Ueno to Mito, then a local bus to the garden.",
+   "hours": "7:00-18:00 from October to mid-February, otherwise 6:00-19:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥320 (free before 9:00; ¥550 with Kobuntei), festival ¥500 with no free hours",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "イバトコ: 偕楽園の入園料",
+     "url": "https://ibatoco.jp/events/kairakuen-guide/",
+     "lang": "ja"
+    },
+    {
+     "title": "偕楽園 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%81%95%E6%A5%BD%E5%9C%92",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "ashikaga-flower",
+   "en": "Ashikaga Flower Park",
+   "local": "あしかがフラワーパーク",
+   "he": "פארק הפרחים אשיקאגה",
+   "ll": [
+    36.31381,
+    139.51984
+   ],
+   "cat": "photo",
+   "art": "garden",
+   "address": "栃木県足利市迫間町607",
+   "months": [
+    1,
+    2,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 1500,
+   "fame": 4,
+   "fit": 4,
+   "rank": 6,
+   "short": "Giant wisteria in spring, lights in winter",
+   "desc": "Two reasons to come: huge wisteria over a century old, with purple roofs of blossom and a white tunnel, from about mid-April to mid-May; or the winter illuminations, from October to 14 February 2027, reflected in the ponds. Skip summer and early autumn.",
+   "do": [
+    {
+     "t": "Arrive in daylight",
+     "x": "Walk a loop and note the ponds, then return for reflections."
+    },
+    {
+     "t": "Wisteria trellis",
+     "x": "Stand beneath it. In winter it is recreated in purple lights."
+    },
+    {
+     "t": "Hillside view",
+     "x": "See the whole garden from the slope."
+    }
+   ],
+   "eat": [],
+   "story": "It began with a wisteria planted in a yard in the twenties. In 1996, as the city grew, four giant trees were trucked about 20 km here, a first in Japan. Kazuko Tsukamoto, the country's first woman certified as a tree doctor, dared to do it.",
+   "best": "A weekday, half an hour before lights-on, around 16:30 November to early January, otherwise 17:00. Dress warmly. Wisteria peak is very busy.",
+   "tip": "Top up your travel card for the return in advance, as the little station fills. Winter tickets are ¥1,450 pre-bought at 7-Eleven.",
+   "skip": "Driving at weekends. Traffic jams around are long.",
+   "getThere": "From Tokyo to Oyama, then the JR Ryomo line to Ashikaga Flower Park station, three minutes from the entrance.",
+   "hours": "Illumination season to 14 February 2027: 15:30-20:30, weekends to 21:00. Until 3 January closes half an hour later",
+   "closed": "31 December",
+   "closedDays": [],
+   "price": "¥1,500 winter evenings",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "鉄道チャンネル: 光の花の庭2026",
+     "url": "https://tetsudo-ch.com/13040873.html",
+     "lang": "ja"
+    },
+    {
+     "title": "あしかがフラワーパーク - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%97%E3%81%8B%E3%81%8C%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AF",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "utsunomiya-oya",
+   "en": "Oya History Museum",
+   "local": "大谷資料館",
+   "he": "מחצבת אויה התת-קרקעית",
+   "ll": [
+    36.59996,
+    139.82475
+   ],
+   "cat": "photo",
+   "art": "museum",
+   "address": "栃木県宇都宮市大谷町",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 1000,
+   "fame": 4,
+   "fit": 5,
+   "rank": 7,
+   "short": "Vast underground stone quarry, always cool",
+   "desc": "Steps lead down into a stadium-sized cavern averaging 30 metres deep, about 8 degrees all year, so bring a coat even in August. Straight walls still show tool marks. Above ground are sheer stone cliffs and old houses of the same stone.",
+   "do": [
+    {
+     "t": "Top of the stairs",
+     "x": "Pause to take in the scale before going down."
+    },
+    {
+     "t": "Walls",
+     "x": "Spot the difference between hand and machine cutting."
+    },
+    {
+     "t": "Lit openings",
+     "x": "Wander between shafts of light. No tripods or selfie sticks."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Utsunomiya gyoza",
+     "local": "宇都宮餃子",
+     "x": "At Kirasse in town, the combined bus ticket gets you a drink."
+    }
+   ],
+   "story": "This soft greenish volcanic tuff has been quarried since the ancient tomb period. These caverns were worked from 1919 to 1986, hid a wartime fighter plane factory and later stored old government rice. Scenes from Kenshin and the series VIVANT were shot here.",
+   "best": "Weekday mornings. Summer and weekends are busier, so it also suits rainy or scorching days.",
+   "tip": "A ¥2,200 day pass covers bus, quarry and Oya-ji. Winter weekday buses back leave 16:35 and 17:30. The exhibit room is shut until about spring 2027.",
+   "skip": "If you have a pushchair or struggle with stairs. There is no wheelchair access.",
+   "getThere": "Kanto bus from JR Utsunomiya west exit, stand 6, about 30 minutes, ¥530, to 資料館入口, then 5 minutes' walk.",
+   "hours": "April-November 9:00-17:00, December-March 9:30-16:30, entry until 30 minutes before",
+   "closed": "Tuesdays December to March, and 26 December to 3 January",
+   "closedDays": [
+    {
+     "d": 2,
+     "m": [
+      12,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "price": "¥1,000, cash",
+   "time": "40 to 60 minutes",
+   "warn": null,
+   "sources": [
+    {
+     "title": "大谷資料館 参觀指南 (watabi)",
+     "url": "https://watabi.org/articles/oya-history-museum-guide",
+     "lang": "zh"
+    },
+    {
+     "title": "大谷資料館 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B0%B7%E8%B3%87%E6%96%99%E9%A4%A8",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
    "id": "tokyo-kawagoe",
-   "name": {
-    "he": "קאוואגואה",
-    "local": "川越",
-    "en": "Kawagoe"
-   },
-   "summary": "עיר עם רחוב של מחסנים שחורים ישנים, מגדל פעמון, סמטת ממתקים והרבה בטטה. טיול יום קל.",
-   "body": [
-    "קוראים לה אדו הקטנה, כי רחוב המחסנים השחורים שלה נראה כמו שטוקיו נראתה פעם. זה טיול היום הכי קל מהעיר: חצי שעה ברכבת, הכול שטוח, ואוכלים תוך כדי הליכה. זה גם לא סוד, ובשבת הרחוב הראשי נהיה צפוף מאוד.",
-    "הייתי הולכת בסדר הזה: מתחילים ברחוב טאישו רומן, משם לרחוב המחסנים, אחר כך לסמטת הממתקים, ואם נשאר כוח, למקדש קיטאין. ==האוניגירי הצלוי של נקאיצ'י== נמכר **רק בשישי עד שני ובחגים**, מ-12:00 ועד שנגמר, אז תבחרי את היום לפיו.",
-    "מי שאוהבת פסטיבלים תמצא באולם הפסטיבל (川越まつり会館) את עגלות התהלוכה, ובימי ראשון וחגים גם נגינה חיה.",
-    "היתרון כאן הוא שלא צריך לתכנן הרבה. קונים משהו קטן, נכנסים לחנות, עוצרים מול בית ישן וממשיכים. אחרי ארבע או חמש שעות ראית את העיקר, ואפשר לחזור לטוקיו לארוחת ערב."
-   ],
-   "tip": "אם את באה מאיקבוקורו, תרדי בתחנת קאוואגואה ותחזרי מהון-קאוואגואה, כך שלא עוברים באותו רחוב פעמיים.",
-   "category": "village",
-   "tags": [
-    "אדו הקטנה",
-    "בטטה",
-    "טיול יום",
-    "פסטיבל"
-   ],
-   "coords": [
+   "en": "Kawagoe",
+   "local": "川越",
+   "he": "קאוואגואה",
+   "ll": [
     35.92345,
     139.48331
    ],
+   "cat": "village",
+   "art": "village",
    "address": "埼玉県川越市幸町",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 5,
+   "rank": 8,
+   "short": "Black storehouse street and sweet potato snacks",
+   "desc": "Called Little Edo because its street of black storehouses looks as Tokyo once did. The easiest day out from the city: half an hour by train, all flat, and you eat as you walk. No secret, so the main street is very crowded on Saturdays.",
+   "do": [
+    {
+     "t": "Taisho Roman street",
+     "x": "Start among early 20th-century fronts. In spring hundreds of carp streamers hang overhead."
+    },
+    {
+     "t": "Bell tower and sweets alley",
+     "x": "Toki no Kane rings four times a day. Then Kashiya Yokocho's cheap old-style sweets."
+    },
+    {
+     "t": "Kitain Temple",
+     "x": "538 stone disciples of Buddha, each face different, and rooms moved from Edo Castle."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Grilled onigiri",
+     "local": "ねこまんま焼きおにぎり",
+     "x": "Nakaichi, ¥300, Friday to Monday and holidays, from 12:00 until sold out."
+    },
+    {
+     "name": "Sweet potato chips",
+     "local": "おさつチップス",
+     "x": "Osatsu-an's crisp slices with dips."
+    }
+   ],
+   "story": "For centuries this castle town guarded Edo from the north and sent rice, cloth and sweet potatoes there by river. After a great fire in 1893, merchants rebuilt with thick-walled, fireproof plaster storehouses. About twenty still stand.",
+   "best": "Friday or Monday around noon: onigiri on sale and smaller crowds than at weekends.",
+   "tip": "From Ikebukuro, get off at Kawagoe and go home from Hon-Kawagoe so you do not retrace streets. The Festival Museum shows parade floats.",
+   "skip": "Coming late in the afternoon for food. The onigiri may be gone.",
+   "getThere": "Tobu Tojo line express from Ikebukuro, about 30 minutes. Or Seibu-Shinjuku to Hon-Kawagoe, about 45 minutes.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "a day",
+   "warn": null,
    "sources": [
     {
      "title": "西武鉄道: 川越",
@@ -184,195 +778,67 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "אוכל תוך כדי שיטוט ברחוב ישן, בטיול יום קצר וזול מטוקיו.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת איקבוקורו ברכבת אקספרס של קו טובו טוג'ו, כ-30 דקות. אפשר גם מתחנת סייבו-שינג'וקו להון-קאוואגואה, כ-45 דקות.",
-   "duration": "יום",
-   "story": "במשך מאות שנים קאוואגואה הייתה עיר טירה ששמרה על אדו מצפון ושלחה אליה בנהר אורז, בד ובטטות. כשבטטה צלויה נהפכה ללהיט בבירה, הבטטה של קאוואגואה נהייתה שם דבר. ב-1893 שריפה גדולה החריבה את המרכז, והסוחרים בנו מחדש מחסנים עם קירות טיח עבים שאש לא חודרת. בערך עשרים מהם עדיין עומדים.",
-   "do": [
-    {
-     "t": "טאישו רומן",
-     "x": "להתחיל ברחוב הזה, עם חזיתות מתחילת המאה ה-20. באביב תלויים מעליו מאות דגלי קרפיון."
-    },
-    {
-     "t": "מגדל הפעמון",
-     "x": "טוקי נו קאנה (時の鐘) מצלצל ארבע פעמים ביום. שווה לכוון להיות לידו כשזה קורה."
-    },
-    {
-     "t": "קאשייה יוקוצ'ו",
-     "x": "סמטה (菓子屋横丁) של ממתקים זולים, מהסוג שיפנים מבוגרים זוכרים מהילדות."
-    },
-    {
-     "t": "קיטאין",
-     "x": "538 פסלי אבן של תלמידי בודהה, לכל אחד פרצוף אחר, וחדרים שהועברו מטירת אדו אחרי שריפה ב-1638."
-    }
-   ],
-   "eat": [
-    {
-     "he": "אוניגירי צלוי",
-     "local": "ねこまんま焼きおにぎり",
-     "x": "אצל נקאיצ'י (中市本店), עם קצואובושי או פתיתי סרדין. ¥300."
-    },
-    {
-     "he": "צ'יפס בטטה",
-     "local": "おさつチップス",
-     "x": "אצל אוסאטסו-אן (おさつ庵), פרוסות פריכות עם רטבים לבחירה."
-    }
-   ],
-   "best": "יום שישי או שני סביב 12:00: יש אוניגירי ופחות אנשים מאשר בסופי שבוע.",
-   "skip": "להגיע אחר הצהריים המאוחרים בשביל האוכל. האוניגירי כבר עלול להיגמר.",
-   "shot": "מגדל הפעמון מתוך רחוב המחסנים, מוקדם, לפני שהרחוב מתמלא.",
-   "fame": 4,
-   "touristy": 4,
-   "crowd": "יותר משבעה מיליון מבקרים בשנה: משפחות וזוגות מטוקיו, והרבה תיירים זרים. בסופי שבוע הולכים בטור."
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "tokyo-nikko-toshogu",
-   "name": {
-    "he": "מקדש טושוגו בניקו",
-    "local": "日光東照宮",
-    "en": "Nikko Toshogu"
-   },
-   "summary": "מקדש עמוס גילופים וצבע בהרים של ניקו, שמוקדש לשוגון הראשון של תקופת אדו. טיול יום ארוך מטוקיו.",
-   "body": [
-    "זה המקום הכי מפורסם בצפון, ובצדק. בתוך יער ארזים עומדים מבנים מכוסים זהב, לכה וגילופים, בצפיפות שלא תראי במקדשים השקטים של קיוטו. מי שמחפשת זן ופשטות תרגיש כאן עומס. מי שאוהבת לחפש פרטים תוכל להסתובב שעתיים.",
-    "הדרך היא חלק גדול מהיום. אקספרס של טובו יוצא מאסאקוסה ומגיע לתחנת טובו ניקו בלי החלפות, אחרי כשעה ו-50 דקות, ומשם אוטובוס קצר. הכרטיס, **¥1,600** למבוגרת, כולל את השער הגדול ואת ==החתול הישן==. את בית האוצר והמוזיאון משלמים בנפרד, ובביקור ראשון הייתי מוותרת עליהם.",
-    "בתוך המתחם עוברים בין חצרות ומדרגות, ולמעלה מחכות עוד מדרגות. יש ליד גם מקדש בודהיסטי ומקדש שינטו נוסף, וביחד הם אתר מורשת אחד. לא חייבים את שלושתם: טושוגו הוא העיקר."
+   "id": "nikko-kegon",
+   "en": "Kegon Falls and Lake Chuzenji",
+   "local": "華厳滝・中禅寺湖",
+   "he": "מפל קגון ואגם צ'וזנג'י",
+   "ll": [
+    36.73792,
+    139.50197
    ],
-   "tip": "בין נובמבר למרץ סוגרים ב-16:00, והקופה נסגרת חצי שעה קודם. בחורף קחי רכבת של בוקר.",
-   "category": "history",
-   "tags": [
-    "טיול יום",
-    "שוגונים",
-    "אונסק\"ו",
-    "גילופים"
-   ],
-   "coords": [
-    36.75764,
-    139.59911
-   ],
-   "address": "栃木県日光市山内2301",
-   "sources": [
-    {
-     "title": "日光東照宮: 拝観時間・料金",
-     "url": "https://www.toshogu.jp/pages/25/",
-     "lang": "ja"
-    },
-    {
-     "title": "MATCHA: 日光東照宮へのアクセス",
-     "url": "https://matcha-jp.com/jp/22315",
-     "lang": "ja"
-    },
-    {
-     "title": "MATCHA: 日光東照宮の拝観料",
-     "url": "https://matcha-jp.com/jp/27310",
-     "lang": "ja"
-    },
-    {
-     "title": "日光東照宮 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E6%9D%B1%E7%85%A7%E5%AE%AE",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-26",
-   "fit": 4,
-   "fitWhy": "היסטוריה ופרטים בשפע, אם את אוהבת את זה. היום ארוך והרכבת לא זולה.",
-   "effort": "medium",
+   "cat": "photo",
+   "art": "lake",
+   "address": "栃木県日光市中宮祠",
    "months": [
     4,
     5,
     6,
+    9,
     10,
-    11
+    11,
+    1,
+    2
    ],
-   "access": "רכבת אקספרס של טובו מאסאקוסה לטובו ניקו, כשעה ו-50 דקות, מעל ¥3,000 לכיוון. משם אוטובוס כ-10 דקות לתחנת 表参道.",
-   "price": "¥1,600 למבוגרת",
-   "priceAmount": 1600,
-   "hours": "אפריל-אוקטובר 9:00-17:00, נובמבר-מרץ 9:00-16:00, כניסה עד חצי שעה לפני",
-   "duration": "יום",
-   "story": "טוקוגאווה איאיאסו, שאיחד את יפן ופתח 260 שנות שלטון של שוגונים, ביקש לפני מותו ב-1616 שיקימו לו בניקו מקדש קטן, כדי שישמור משם על המזרח. ב-1617 העבירו אותו לכאן. נכדו אימיצו לא הסתפק בקטן: בין 1634 ל-1636 בנה הכול מחדש בפאר שרואים היום, עם נגרים שהובאו מאדו, מקיוטו ומאוסקה.",
-   "do": [
-    {
-     "t": "שער האבן",
-     "x": "בכניסה עומד טורי אבן בגובה 9.2 מטרים, מתנה של אדון מפוקואוקה. את 15 האבנים שלו הביאו מקיושו בים, בנהרות וביבשה."
-    },
-    {
-     "t": "אורוות הסוס",
-     "x": "שלושת הקופים הם רק לוח אחד מתוך שמונה. קראי את כולם לפי הסדר: זה סיפור חיים שלם של קוף."
-    },
-    {
-     "t": "שער יומיימון",
-     "x": "לעמוד מולו ולעבור על הגילופים מלמטה למעלה. ביפן יש לו כינוי, השער של עד הערב, כי אפשר להסתכל עליו עד שמחשיך."
-    },
-    {
-     "t": "החתול הישן",
-     "x": "גילוף קטן מעל מעבר במסדרון המזרחי. קל לעבור מתחתיו בלי לשים לב."
-    }
-   ],
-   "best": "מיד עם הפתיחה ב-9:00, באמצע השבוע. בסופי שבוע ובשלכת של אוקטובר ונובמבר יש תורים מול השערים.",
-   "skip": "לדחוס את האגם ואת מפל קגון לאותו יום. אם את רוצה אותם, תישני בניקו לילה, כי כביש הפיתולים נתקע בעונת השלכת.",
-   "shot": "שער יומיימון מלמטה, מהמדרגות, כשהשמש כבר מעל העצים והזהב מואר.",
-   "fame": 5,
-   "touristy": 4,
-   "crowd": "תיירים זרים, קבוצות יפניות ותלמידים בטיולים שנתיים. בשיא העונה מתקדמים בחצרות בקצב של תור."
-  },
-  {
-   "summary": "אגם הרים ומפל של 97 מטרים שנשפך ממנו. חצי שעה של הליכה קלה ונוף גדול, במרחק אוטובוס ארוך מתחנת ניקו.",
-   "body": [
-    "כאן ניקו מפסיקה להיות מקדשים ונהיית הרים. האוטובוס מטפס כ-50 דקות בכביש פיתולים, ויורדים ליד האגם, חמש דקות הליכה מהמפל. אין צורך במסלול הליכה: מסתכלים על המפל, יורדים במעלית, ומטיילים קצת על שפת המים.",
-    "יש מרפסת תצפית חינמית למעלה, אבל **המעלית (¥600 הלוך ושוב)** היא מה ששווה את הנסיעה: למטה עומדים מול בריכת המפל ומרגישים את הרסס. אחרי המעלית יש עוד כ-70 מדרגות.",
-    "השלכת, בערך מאמצע אוקטובר עד תחילת נובמבר, היא הזמן היפה והגרוע ביותר: הכביש פקוק והתור למעלית ארוך. בחורף שקט, ולפעמים יש קרח על הסלע. כרטיס אוטובוס חופשי ליומיים עולה ¥2,300, פחות מהלוך ושוב רגיל.",
-    "אם בכל זאת משלבים אותו ביום אחד עם המקדשים, הייתי הופכת את הסדר: קודם עולים למפל, ורק אם נשאר זמן עוצרים במקדשים בדרך למטה. ככה לא נתקעים למעלה עם האוטובוס האחרון ועם קופת מעלית שנסגרת. קחי שכבה נוספת, האגם גבוה וקריר יותר מהעיר, וגם בסתיו הרוח מהמים מורגשת."
-   ],
-   "story": "לפני כ-20 אלף שנה התפרץ הר ננטאי, חסם את העמק ויצר את האגם. הנזיר שודו טיפס על ההר ב-782 והקים על שפתו מקום תרגול. בסוף המאה ה-19 גילו את המקום הדיפלומטים, ומדינות אירופה בנו כאן בתי קיץ לשגרירים כדי לברוח מהחום של טוקיו. הנוסעת הבריטית איזבלה בירד כתבה ב-1878 על ההר שמשתקף במים.",
-   "do": [
-    {
-     "t": "תצפית עליונה",
-     "x": "מתחילים בחינם, מלמעלה, כדי לראות את כל הגובה."
-    },
-    {
-     "t": "המעלית",
-     "x": "יורדים בתוך הסלע למרפסת מול תחתית המפל."
-    },
-    {
-     "t": "שפת האגם",
-     "x": "הולכים לאורך המים מול הר ננטאי. לא צריך להקיף: ההיקף הוא 25 קילומטרים."
-    },
-    {
-     "t": "וילות השגרירויות",
-     "x": "אם יש זמן, בתי הקיץ של איטליה ובריטניה פתוחים כפארקים. יש גם רציף סירות."
-    }
-   ],
-   "best": "מוקדם, באמצע השבוע, לפני שהאוטובוסים מתמלאים.",
-   "skip": "להגיע באוקטובר בסופי שבוע בלי מרווח לחזרה. הירידה יכולה להיתקע.",
-   "shot": "מהמרפסת התחתונה, לאורך, כדי להכניס את כל המים והסלע.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 600,
    "fame": 4,
-   "touristy": 3,
-   "crowd": "משפחות יפניות ומטיילים בסתיו, וגם תיירים זרים שהמשיכו מהמקדשים. בחורף כמעט ריק.",
-   "category": "photo",
-   "tags": [
-    "מפל",
-    "אגם",
-    "שלכת",
-    "טיול יום"
+   "fit": 3,
+   "rank": 9,
+   "short": "A 97 metre waterfall and mountain lake",
+   "desc": "Here Nikko turns from shrines into mountains. The bus winds up for about 50 minutes and drops you by Lake Chuzenji, five minutes from the falls. No hiking needed: see the falls, ride the lift down and stroll the shore. Take an extra layer.",
+   "do": [
+    {
+     "t": "Top deck, then lift",
+     "x": "See the full height free, then descend to the pool. About 70 more steps follow the lift."
+    },
+    {
+     "t": "Lake shore",
+     "x": "Walk facing Mount Nantai. The full loop is 25 km, so do not."
+    },
+    {
+     "t": "Embassy villas",
+     "x": "The Italian and British summer houses are open as parks. There is a boat pier too."
+    }
    ],
-   "coords": [
-    36.73792,
-    139.50197
-   ],
-   "address": "栃木県日光市中宮祠",
+   "eat": [],
+   "story": "Mount Nantai erupted about 20,000 years ago, dammed the valley and made the lake. The monk Shodo climbed the peak in 782. In the late 19th century European states built ambassadors' summer houses here, and traveller Isabella Bird wrote about it in 1878.",
+   "best": "Early and midweek, before buses fill. Leaves from mid-October to early November are beautiful but jammed.",
+   "tip": "Pairing it with the shrines? Come up here first. A two-day bus pass is ¥2,300. The falls are dam-controlled and thin in dry spells.",
+   "skip": "October weekends without slack for the return. The road down can gridlock.",
+   "getThere": "Tobu bus from JR Nikko or Tobu-Nikko to Chuzenji Onsen (中禅寺温泉), about 50 minutes, then 5 minutes' walk.",
+   "hours": "Lift: March-November 8:00-17:00, December-February 9:00-16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Lift ¥600 return",
+   "time": "half a day with travel",
+   "warn": null,
    "sources": [
     {
      "title": "日光さんぽ: 華厳の滝",
@@ -390,509 +856,157 @@
      "lang": "ja"
     }
    ],
-   "fit": 3,
-   "fitWhy": "נוף גדול בלי מאמץ, בתמורה לנסיעה ארוכה ולא זולה.",
-   "effort": "easy",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    1,
-    2
-   ],
-   "access": "מתחנות JR ניקו או טובו ניקו באוטובוס טובו לתחנת צ'וזנג'י אונסן (中禅寺温泉), כ-50 דקות, ומשם 5 דקות ברגל.",
-   "price": "מעלית ¥600 הלוך ושוב",
-   "priceAmount": 600,
-   "hours": "מעלית: מרץ-נובמבר 8:00-17:00, דצמבר-פברואר 9:00-16:30",
-   "duration": "חצי יום עם הנסיעה",
-   "tip": "המים במפל נשלטים בסכר, ובתקופות יובש הזרם דק מאוד. אחרי תקופה גשומה הוא מרשים בהרבה.",
-   "id": "nikko-kegon",
-   "name": {
-    "he": "מפל קגון ואגם צ'וזנג'י",
-    "local": "華厳滝・中禅寺湖",
-    "en": "Kegon Falls and Lake Chuzenji"
-   },
-   "checked": "2026-12-25"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "summary": "ארמון קיץ מעץ עם 106 חדרים, קילומטר מהגשר האדום של ניקו. שקט, תחת גג, וכמעט בלי הקבוצות של טושוגו.",
-   "body": [
-    "רוב מי שמגיע לניקו לא שומע עליו, וזה חבל. אחרי הצבעים של טושוגו זה ההפך הגמור: מסדרונות ארוכים, מחצלות טאטאמי, דלתות מצוירות וגנים שרואים מתוך החדרים. זה המקום להבין איך נראים חיים קיסריים מבפנים, בלי חבלים בכל מטר ובלי דוחק.",
-    "הכניסה **¥600**. שימי לב איפה נגמר חדר ישן ומתחיל אגף חדש: התקרות, הנורות והרצפות משתנות. ==זה בניין שהורכב מכמה בתים מתקופות שונות== וחובר במסדרונות תחת גג אחד.",
-    "**סגור בימי שלישי**, חוץ מתקופות העומס באביב, באמצע אוגוסט, בשלכת ובתחילת ינואר.",
-    "בחדרים אין כמעט רהיטים, וזה חלק מהעניין. היופי נמצא בפרטים הקטנים: ידיות הדלתות, העץ בתקרה, הציורים על המחיצות והדרך שבה פתחי החדרים ממסגרים את הגן. אם אהבת את החלקים השקטים בארמונות של סיאול, תאהבי גם את זה.",
-    "מי שמתעניינת בסיפורים על המשפחה הקיסרית תמצא כאן תשובות בכל חדר: איפה קיבלו אורחים, איפה אכלו, איפה ישבו המשרתים ואיפה נחו כשאף אחד לא ראה."
+   "id": "ikaho-stone-steps",
+   "en": "Ikaho Onsen Stone Steps",
+   "local": "伊香保温泉 石段街",
+   "he": "איקאהו אונסן ומדרגות האבן",
+   "ll": [
+    36.49767,
+    138.9164
    ],
-   "story": "ב-1899 נבנה כאן בית קיץ ליורש העצר יושיהיטו, לימים הקיסר טאישו, שהיה חולני מילדות. במקום לבנות הכול מאפס, פירקו בטוקיו חלק מאחוזה מתקופת אדו, הביאו אותו לכאן וחיברו לבית של בנקאי מקומי. ב-1944 פונה לכאן מהפצצות ילד בכיתה ה', שלימים היה הקיסר אקיהיטו. ב-2011 הוא חזר והראה לאשתו איפה גר.",
-   "do": [
-    {
-     "t": "אגף הקבלה",
-     "x": "להתחיל בחדרי הקהל מתקופת טאישו, שבהם השתמשו בחומרים היקרים ביותר."
-    },
-    {
-     "t": "חדרי הקיסר",
-     "x": "החלק הישן ביותר, שהגיע מטוקיו. חפשי את חדר הלימוד ואת הנוף לגן."
-    },
-    {
-     "t": "אגף הקיסרית",
-     "x": "הבית המקורי של הבנקאי, בקנה מידה ביתי יותר."
-    },
-    {
-     "t": "הגן",
-     "x": "לסיים בסיבוב קצר בחוץ ולהסתכל על הגגות המחוברים."
-    }
-   ],
-   "best": "אחרי טושוגו, בצהריים המאוחרים, או ביום גשום. בשלכת הגן עמוס יותר.",
-   "shot": "מתוך חדר טאטאמי החוצה, כשמסגרת הדלתות תוחמת את הגן.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "בעיקר מבקרים יפנים שאוהבים אדריכלות וגנים, וזוגות. רוב קבוצות התיירים נשארות בטושוגו.",
-   "category": "history",
-   "tags": [
-    "ארמון",
-    "גשם",
-    "גן",
-    "שקט"
-   ],
-   "coords": [
-    36.75254,
-    139.59134
-   ],
-   "address": "栃木県日光市",
-   "sources": [
-    {
-     "title": "日光田母沢御用邸記念公園: 公園概要",
-     "url": "https://www.park-tochigi.com/tamozawa/overview",
-     "lang": "ja"
-    },
-    {
-     "title": "日光田母沢御用邸記念公園: アクセス",
-     "url": "https://www.park-tochigi.com/tamozawa/access",
-     "lang": "ja"
-    },
-    {
-     "title": "日光田母沢御用邸記念公園 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E7%94%B0%E6%AF%8D%E6%B2%A2%E5%BE%A1%E7%94%A8%E9%82%B8%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
-     "lang": "ja"
-    }
-   ],
-   "fit": 5,
-   "fitWhy": "היסטוריה מבפנים, בשקט, בזול ותחת גג. זה בדיוק בשבילך אם ארמונות מסקרנים אותך.",
-   "effort": "easy",
+   "cat": "village",
+   "art": "spring",
+   "address": "群馬県渋川市伊香保町伊香保",
    "months": [
     1,
     2,
     3,
     4,
     5,
-    6,
-    9,
     10,
     11,
     12
    ],
-   "access": "מתחנת טובו ניקו באוטובוס טובו לכיוון צ'וזנג'י אונסן, יומוטו אונסן או קיוטאקי, ויורדים בתחנת 日光田母沢御用邸記念公園, דקה מהשער.",
-   "price": "¥600 למבוגר",
-   "priceAmount": 600,
-   "hours": "אפריל-אוקטובר 9:00-17:00 (כניסה עד 16:00), נובמבר-מרץ 9:00-16:30 (עד 15:45)",
-   "closed": "ימי שלישי (אם חג, למחרת) וסוף השנה",
-   "duration": "שעה",
-   "rain": true,
-   "hidden": true,
-   "tip": "בתקופות מסוימות יש סיורים מודרכים שעולים לחדר התצפית בקומה השלישית, שבדרך כלל סגור.",
-   "id": "nikko-tamozawa",
-   "name": {
-    "he": "וילת הקיסר בטאמוזאווה",
-    "local": "日光田母沢御用邸記念公園",
-    "en": "Tamozawa Imperial Villa"
-   },
-   "checked": "2026-12-25"
-  },
-  {
-   "summary": "עיירת מרחצאות בגובה 1,100 מטרים, עם שדה מים רותחים באמצע הכיכר. לילה אחד של אדים, מופע ישן ומנג'ו חם.",
-   "body": [
-    "גם אם מרחצאות לא בראש הרשימה שלך, העיירה הזאת שווה לילה. באמצע עומד ה**יובטאקה**, תעלות עץ שמים מהבילים זורמים בהן וריח גופרית באוויר, וסביבו רחובות שמסתובבים בהם בקימונו כותנה. בערב זה הכי יפה.",
-    "את ==מופע היומומי== (湯もみ) רואים בבניין נצו-נו-יו (熱乃湯): מערבבים את המים בקרשים ארוכים ושרים. הכרטיס ¥700.",
-    "רוצה להיכנס למים? בגוזאנויו שליד הכיכר הכניסה ¥900, ובבריכה הפתוחה בסאינוקאווארה ¥800. נכנסים בלי בגד ים, נשים וגברים בנפרד. המים חומציים מאוד, אז עדיף לא מיד אחרי גילוח, ותורידי תכשיטי כסף לפני.",
-    "ההוצאה כאן תלויה בכמה מרחצאות את רוצה. מופע אחד, בריכה אחת וטיול בכיכר זה ערב מלא. את הלינה תזמיני מוקדם, במיוחד לסופי שבוע ולחורף, ותבחרי משהו קרוב למרכז כדי לחזור ברגל אחרי הרחצה.",
-    "בחורף יש שלג ואדים, וזה יפה במיוחד."
-   ],
-   "story": "המעיינות כאן מוציאים יותר מ-32 אלף ליטר בדקה, השפיעה הטבעית הגדולה ביפן. הם יוצאים מהאדמה חמים מדי לרחצה, ואם מוסיפים מים קרים מאבדים את המינרלים. לכן המציאו את הקרשים: מערבבים ושרים עד שהמים מתקררים. במאה ה-19 רופא גרמני בשם בלץ התלהב מהמקום. את הכיכר שלמסביב ליובטאקה עיצב ב-1975 האמן טארו אוקאמוטו.",
-   "do": [
-    {
-     "t": "סיבוב ביובטאקה",
-     "x": "להקיף את התעלות ולראות איפה אוספים את אבקת הגופרית (湯の花)."
-    },
-    {
-     "t": "מופע בנצו-נו-יו",
-     "x": "לראות איך השירה והקרשים מקררים את המים."
-    },
-    {
-     "t": "רחוב סאינוקאווארה",
-     "x": "להמשיך לפארק שבו נחלים חמים יוצאים מבין האבנים, ובסופו הבריכה הפתוחה."
-    },
-    {
-     "t": "חזרה בלילה",
-     "x": "לעבור שוב בכיכר אחרי החשכה, כשהאדים מוארים."
-    }
-   ],
-   "eat": [
-    {
-     "he": "אונסן מנג'ו",
-     "local": "温泉まんじゅう",
-     "x": "לחמנייה מאודה במילוי ממרח שעועית. קוסאטסו מתגאה שהתחילו לאדות אותה כאן במי המעיינות."
-    }
-   ],
-   "best": "יום חול, ולישון לילה. אחרי שהמבקרים של היום נוסעים, העיירה נרגעת.",
-   "skip": "להגיע ולחזור באותו יום מטוקיו. רוב היום ילך על רכבת ואוטובוס.",
-   "shot": "מקצה היובטאקה בשעה הכחולה, עם האדים מוארים מלמטה.",
-   "fame": 5,
-   "touristy": 3,
-   "crowd": "בעיקר יפנים: זוגות, חבורות סטודנטים ומשפחות. בחגים ובחורף הכיכר והמרחצאות מלאים.",
-   "category": "night",
-   "tags": [
-    "אונסן",
-    "מופע",
-    "ערב",
-    "הרים"
-   ],
-   "coords": [
-    36.62294,
-    138.59673
-   ],
-   "address": "群馬県吾妻郡草津町草津",
-   "sources": [
-    {
-     "title": "草津温泉: 初めての巡り方",
-     "url": "https://travel.ava-intel.com/feature/domestic/gunma/kusatsuonsen-first-visit/",
-     "lang": "ja"
-    },
-    {
-     "title": "草津温泉 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E6%B4%A5%E6%B8%A9%E6%B3%89",
-     "lang": "ja"
-    }
-   ],
-   "fit": 3,
-   "fitWhy": "ערב של אדים ומופע מסורתי. קחי בחשבון שזה רחוק ודורש לינה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת אקספרס JR לנגאנוהארה-קוסאטסוגוצ'י (長野原草津口), ומשם אוטובוס JR של 25-30 דקות (¥780) לתחנה המרכזית של קוסאטסו.",
-   "price": "מופע ¥700, רחצה ¥800-1,200",
-   "priceAmount": 700,
-   "hours": "מופע בדצמבר-פברואר: 10:00, 10:30, 11:00, 15:30, 16:00, 16:30. בשאר השנה הבוקר מתחיל ב-9:30",
-   "duration": "לילה",
-   "tip": "כרטיס למופע לא מזמינים מראש: קונים במקום, מחצי שעה לפני, במזומן או ב-PayPay.",
-   "id": "kusatsu-yubatake",
-   "name": {
-    "he": "קוסאטסו אונסן",
-    "local": "草津温泉",
-    "en": "Kusatsu Onsen"
-   },
-   "checked": "2026-12-25"
-  },
-  {
-   "summary": "המפעל המודרני הראשון לחוטי משי ביפן, מלבנים אדומות, מ-1872. סיפור של נשים צעירות שבנו תעשייה. אתר מורשת עולמית.",
-   "body": [
-    "אל תצפי לארמון. אלה אולמות ארוכים של לבנים בתוך מסגרות עץ, חלונות גדולים ושורות של מכונות. מה שהופך את זה לביקור טוב הוא הסיפור, ולכן אם יש הדרכה או שמע, קחי. בלי זה תסיימי בחצי שעה ותשאלי בשביל מה נסעת.",
-    "רואים את מחסן הפקעות המזרחי, עם חנות ותצוגה, את המחסן המערבי עם חדרי התצוגה, ואת ==אולם הטווייה==, האולם הארוך שבו עבדו.",
-    "מי שמגיעה מטוקיו צריכה להחליף לרכבת מקומית קטנה, קו ג'ושין, ולכן זה יום שלם. הייתי מצרפת את זה בדרך לקוסאטסו או ליום שבו ממילא את באזור טאקאסאקי.",
-    "העובדות הראשונות היו נשים צעירות, וזה הסיפור שכדאי לחפש בתצוגה. חלקן היו בנות למשפחות סמוראים שאיבדו את מעמדן, למדו כאן מקצוע מצרפתיות, וחזרו לבתים שלהן כדי ללמד אחרות. אחת מהן, ואדה איי, כתבה יומן שמוכר ביפן עד היום."
-   ],
-   "story": "כשיפן נפתחה לעולם, המשי היה הייצוא שהכניס כסף, אבל האיכות נפלה. הממשלה הביאה את הצרפתי פול ברונה והקימה מפעל מופת. אף אחת לא רצתה לבוא: רצה שמועה שהצרפתים שותים דם של פועלות. הם שתו יין אדום. כדי להפריך את זה שלח המנהל היפני, אודאקה, את בתו להיות הפועלת הראשונה. המפעל עבד עד 1987.",
-   "do": [
-    {
-     "t": "מחסן מזרחי",
-     "x": "להתחיל בתצוגה כדי להבין את הדרך מפקעת לחוט."
-    },
-    {
-     "t": "אולם הטווייה",
-     "x": "להסתכל למעלה על קורות הגג ועל החלונות שנתנו אור לעבודה."
-    },
-    {
-     "t": "מחסן מערבי",
-     "x": "לקרוא על חיי הפועלות: שבוע עבודה עם יום ראשון חופשי, מה שהיה חדשני אז."
-    }
-   ],
-   "best": "בבוקר של יום חול. בסופי שבוע מגיעות קבוצות.",
-   "skip": "לבוא בלי שום הסבר. הבניינים לבדם לא מספרים הרבה.",
-   "shot": "חזית הלבנים של מחסן הפקעות, מהחצר, באור אחר הצהריים.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
    "fame": 4,
-   "touristy": 3,
-   "crowd": "קבוצות מאורגנות של יפנים מבוגרים, תלמידים ומשפחות. מעט תיירים זרים.",
-   "category": "history",
-   "tags": [
-    "אונסק\"ו",
-    "משי",
-    "נשים",
-    "תעשייה"
-   ],
-   "coords": [
-    36.25544,
-    138.88764
-   ],
-   "address": "群馬県富岡市富岡1-1",
-   "sources": [
-    {
-     "title": "富岡製糸場 公式",
-     "url": "https://www.tomioka-silk.jp/_tomioka-silk-mill/",
-     "lang": "ja"
-    },
-    {
-     "title": "富岡製糸場 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B2%A1%E8%A3%BD%E7%B3%B8%E5%A0%B4",
-     "lang": "ja"
-    }
-   ],
    "fit": 3,
-   "fitWhy": "סיפור על נשים ותעשייה, למי שלא אכפת לה לנסוע ולקרוא קצת בתצוגה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "לטאקאסאקי ברכבת, ומשם קו ג'ושין (上信電鉄) לתחנת ג'ושו-טומיאוקה (上州富岡), וממנה כרבע שעה ברגל.",
-   "hours": "9:00-17:00, כניסה עד 16:30",
-   "closed": "29-31 בדצמבר, וסגירות תחזוקה מדי פעם",
-   "duration": "שעה וחצי",
-   "tip": "תחנת ג'ושו-טומיאוקה עצמה שווה מבט: בניין לבנים חדש שעוצב בהשראת המפעל.",
-   "id": "tomioka-silk",
-   "name": {
-    "he": "מפעל המשי בטומיאוקה",
-    "local": "富岡製糸場",
-    "en": "Tomioka Silk Mill"
-   },
-   "checked": "2026-12-25"
-  },
-  {
-   "summary": "אחד משלושת הגנים הגדולים של יפן, ידוע בעצי השזיף שפורחים בסוף החורף. זול, ומחוץ לפסטיבל חינם בבוקר מוקדם.",
-   "body": [
-    "זה גן פתוח ורחב עם מטע שזיפים, חורשת במבוק ובית עץ שמשקיף על אגם. ב**פריחת השזיפים** הוא במיטבו, ובשאר השנה נעים אבל לא מצדיק נסיעה מיוחדת. ב-2027 הפסטיבל מתקיים מ-11 בפברואר עד 22 במרץ.",
-    "מחוץ לפסטיבל הכניסה ¥320, ו==לפני 9:00 היא חינם==. בזמן הפסטיבל המחיר ¥500 ואין שעות חינם.",
-    "את בית קובונטיי (好文亭) משלמים בנפרד, ¥230, והוא פותח רק ב-9:00. מנובמבר 2026 השער המזרחי בשיפוץ, ונכנסים משער זמני כ-50 מטרים צפונה ממנו.",
-    "התזמון הוא הכול. בתחילת פברואר פורחים רק חלק מהעצים, ובאמצע מרץ חלקם כבר נשרו, אז אם אפשר תבדקי את מצב הפריחה באתר לפני שקונים כרטיס רכבת. זה יום שלם מטוקיו, ואני לא הייתי מוסיפה לו עוד עיר.",
-    "תביאי משהו לאכול ולשתות ושבי על ספסל מול העצים, כמו שעושים היפנים."
-   ],
-   "story": "נאריאקי טוקוגאווה, אדון מיטו, הקים בית ספר קשוח ללוחמים, ואז רצה להם מקום לנוח. ב-1833 תכנן גן מעל אגם סנבה, ופתח אותו גם לפשוטי העם. את השם לקח ממשפט של הפילוסוף הסיני מנציוס על שליט שנהנה יחד עם עמו. הבית בגן נשרף בהפצצה ב-1945, שוחזר, ונשרף שוב מברק ב-1969, שנה אחרי שלא אושר תקציב לכליא ברק.",
+   "rank": 10,
+   "short": "Stone stairway town with golden hot water",
+   "desc": "One street climbing 365 stone steps, lined with inns, souvenir shops, shooting galleries and eateries, the hot water running beneath. You can climb in stages with plenty of reasons to stop. If you want no stairs at all, think twice: the steps are the point.",
    "do": [
     {
-     "t": "מטע השזיפים",
-     "x": "לעבור לאט בין העצים. זנים שונים פורחים בזמנים שונים."
+     "t": "Climb slowly",
+     "x": "Stop at shops and shooting galleries on the way up."
     },
     {
-     "t": "חורשת הבמבוק",
-     "x": "לרדת לשביל המוצל, שם שקט יותר."
+     "t": "Bathe at Ishidan-no-Yu",
+     "x": "Public bath just above the bottom, on the right. Wash thoroughly first."
     },
     {
-     "t": "קובונטיי",
-     "x": "לעלות לקומה העליונה ולהסתכל על האגם. אסור להכניס חצובה."
+     "t": "Shrine and source",
+     "x": "From the top a short path leads to where the water emerges."
     }
    ],
-   "best": "לפני 9:00 באמצע השבוע, מחוץ לפסטיבל: חינם ושקט. בסופי שבוע של פסטיבל השזיפים עמוס.",
-   "skip": "לנסוע לכאן בקיץ. בלי הפריחה זה גן נחמד ורחוק.",
-   "shot": "מהקומה העליונה של קובונטיי, או ענף שזיף קרוב כשהאגם מטושטש מאחור.",
-   "fame": 4,
-   "touristy": 2,
-   "crowd": "בעיקר יפנים, הרבה מבוגרים ותושבי המחוז. בפסטיבל השזיפים מגיעים גם אוטובוסים.",
-   "category": "festival",
-   "tags": [
-    "גן",
-    "שזיפים",
-    "פסטיבל",
-    "חינם בבוקר"
+   "eat": [],
+   "story": "Ikaho appears in nine poems of the ancient Manyoshu. By the usual account, after the Takeda clan's 1575 defeat at Nagashino it served to heal wounded warriors, and vassal Sanada Masayuki laid out the slope so gravity fed every inn from the source.",
+   "best": "A weekday afternoon, coming down as the lanterns light. Weekends and holidays are crowded.",
+   "tip": "Check the last bus. Staying here is pricey; you can sleep in Takasaki and come up for a few hours.",
+   "skip": null,
+   "getThere": "Kan-etsu bus from JR Shibukawa to Ikaho, 25 minutes. Get off at 石段街口 and walk 2 minutes.",
+   "hours": "Bathhouse 10:00-20:00",
+   "closed": "Ishidan-no-Yu bathhouse: second and fourth Tuesdays",
+   "closedDays": [
+    {
+     "d": 2,
+     "n": [
+      2,
+      4
+     ],
+     "part": true
+    }
    ],
-   "coords": [
-    36.37514,
-    140.45354
-   ],
-   "address": "茨城県水戸市",
+   "price": "Bath ¥800 for non-residents",
+   "time": "half a day",
+   "warn": null,
    "sources": [
     {
-     "title": "イバトコ: 偕楽園の入園料",
-     "url": "https://ibatoco.jp/events/kairakuen-guide/",
+     "title": "るるぶ: 伊香保温泉浴場 石段の湯",
+     "url": "https://rurubu.jp/andmore/spot/80007811",
      "lang": "ja"
     },
     {
-     "title": "偕楽園 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%81%95%E6%A5%BD%E5%9C%92",
+     "title": "伊香保温泉 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%A6%99%E4%BF%9D%E6%B8%A9%E6%B3%89",
      "lang": "ja"
     }
    ],
-   "fit": 3,
-   "fitWhy": "פריחה וגנים. מחוץ לעונת השזיפים זה פחות שווה לך את הדרך.",
-   "effort": "easy",
-   "months": [
-    2,
-    3,
-    4,
-    10,
-    11
-   ],
-   "access": "רכבת JR מתחנת אואנו בטוקיו למיטו, ומתחנת מיטו אוטובוס מקומי לגן.",
-   "price": "¥320, בפסטיבל ¥500",
-   "priceAmount": 320,
-   "hours": "7:00-18:00 מאוקטובר עד אמצע פברואר, 6:00-19:00 בשאר השנה",
-   "duration": "שעתיים",
-   "tip": "אם קונים גם את קובונטיי מחוץ לפסטיבל, הכול יחד ¥550.",
-   "id": "mito-kairakuen",
-   "name": {
-    "he": "גן קאיראקואן במיטו",
-    "local": "偕楽園",
-    "en": "Kairakuen"
-   },
-   "checked": "2026-12-25"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "summary": "ויסטריה ענקית בת יותר ממאה שנה באביב, ומיליוני אורות בחורף. תחנת רכבת שלוש דקות מהשער.",
-   "body": [
-    "יש שתי סיבות לבוא. באביב, בערך מאמצע אפריל עד אמצע מאי, פורחת הוויסטריה: גגות שלמים של אשכולות סגולים, ומנהרה לבנה. בחורף, ==מאוקטובר עד 14 בפברואר 2027==, הגן נדלק כולו, והאורות משתקפים בבריכות.",
-    "בחורף הכניסה בערב **¥1,500**, ובקנייה מראש ב-7-Eleven ¥1,450. האורות נדלקים בסביבות 16:30 מנובמבר עד תחילת ינואר, ו-17:00 בשאר התקופה. סגור ב-31 בדצמבר.",
-    "בסופי שבוע תבואי ברכבת. בסוף הערב התחנה הקטנה מתמלאת, אז תטעיני מראש את כרטיס הנסיעה גם לדרך חזרה ואל תצאי ברגע האחרון.",
-    "בין לבין, בקיץ ובתחילת הסתיו, הייתי מוותרת. בחרי אחת משתי העונות. בחורף תתלבשי טוב: את עומדת בחוץ בערב, ליד מים. ומי שבאה בשביל הוויסטריה צריכה לעקוב אחרי מצב הפריחה, כי השיא קצר ומשתנה משנה לשנה.",
-    "אם את רוצה תמונות בלי המון ראשים, תתחילי מהקצה הרחוק מהכניסה ותתקדמי חזרה לכיוון השער."
-   ],
-   "story": "הכול התחיל מוויסטריה שאביו של בעל קרקעות שתל בפינת החצר בשנות ה-20. כשהעיר גדלה, ב-1996, העבירו את ארבעת העצים הענקיים כ-20 קילומטרים בטריילר לאתר הנוכחי. אף אחד ביפן לא עשה דבר כזה קודם. מי שהעזה היא קונאמי צוקמוטו, האישה הראשונה במדינה שהוסמכה כרופאת עצים. העצים קלטו, והסיפור נהפך לספר ילדים.",
-   "do": [
-    {
-     "t": "לפני החשכה",
-     "x": "להגיע כשעוד אור, ללכת סיבוב ולסמן לעצמך את הבריכות."
-    },
-    {
-     "t": "הוויסטריה",
-     "x": "לעמוד מתחת לפרגולה הגדולה. בחורף משחזרים אותה באורות סגולים."
-    },
-    {
-     "t": "המים",
-     "x": "כשנדלק, לחזור לבריכות בשביל ההשתקפות."
-    },
-    {
-     "t": "העלייה",
-     "x": "מהמדרון רואים את כל הגן מלמעלה."
-    }
-   ],
-   "best": "יום חול, להגיע כחצי שעה לפני הדלקת האורות. סופי שבוע ובעיקר שיא הוויסטריה עמוסים מאוד.",
-   "skip": "לבוא ברכב בסופי שבוע. הפקקים מסביב ארוכים.",
-   "shot": "בריכה עם השתקפות, בעשרים הדקות שבהן השמיים עדיין כחולים והאורות כבר דולקים.",
-   "fame": 4,
-   "touristy": 4,
-   "crowd": "זוגות, משפחות ואוטובוסים מטוקיו, ובאביב הרבה תיירים זרים.",
-   "category": "photo",
-   "tags": [
-    "פרחים",
-    "אורות",
-    "ערב",
-    "חורף"
-   ],
-   "coords": [
-    36.31381,
-    139.51984
-   ],
-   "address": "栃木県足利市迫間町607",
-   "sources": [
-    {
-     "title": "鉄道チャンネル: 光の花の庭2026",
-     "url": "https://tetsudo-ch.com/13040873.html",
-     "lang": "ja"
-    },
-    {
-     "title": "あしかがフラワーパーク - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%97%E3%81%8B%E3%81%8C%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AF",
-     "lang": "ja"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "ערב של פרחים או אורות, הרבה מה לצלם, ורכבת כמעט עד השער.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "מטוקיו לאויאמה (小山) ומשם קו JR ריומו לתחנת אשיקאגה פלאוור פארק, שלוש דקות מהכניסה.",
-   "price": "¥1,500 בערב בחורף",
-   "priceAmount": 1500,
-   "hours": "עונת האורות (עד 14 בפברואר 2027): 15:30-20:30, בסופי שבוע עד 21:00. עד 3 בינואר סוגרים חצי שעה מאוחר יותר",
-   "closed": "31 בדצמבר",
-   "duration": "שעתיים עד שלוש",
-   "tip": "את כל התאורה מתכננים ומקימים עובדי הפארק בעצמם. שווה להסתכל על הקטע של ארבע העונות, שיש בו גם הקרנות.",
-   "id": "ashikaga-flower",
-   "name": {
-    "he": "פארק הפרחים אשיקאגה",
-    "local": "あしかがフラワーパーク",
-    "en": "Ashikaga Flower Park"
-   },
-   "checked": "2026-12-25"
-  },
-  {
-   "summary": "האוניברסיטה של מזרח יפן בימי הביניים: גג קש, גן שקט ומקדש לקונפוציוס. זול וקטן, משתלב עם פארק הפרחים.",
-   "body": [
-    "זה לא מקום גדול או נוצץ, וזה היתרון שלו. אולם עם גג קש עבה, חדרי טאטאמי פתוחים לגן, ושער שממנו נכנסים כמו תלמיד. אפשר לשבת על המרפסת ולהבין איך למדו כאן: בלי כיתות מסודרות, כל אחד בקצב שלו.",
-    "הכניסה **¥480**, ומאוקטובר עד מרץ סוגרים כבר ב-16:30, אז לא משאירים את זה לסוף היום.",
-    "בחורף זה צמד טוב: כאן בצהריים, ואחר כך נסיעה קצרה ברכבת אל האורות של פארק הפרחים. תבדקי את שעת הרכבת מראש כי הקו לא תכוף כמו בטוקיו.",
-    "הייתי באה עם סבלנות לקרוא שלטים. בלי ההקשר רואים בית עם גג יפה, ועם ההקשר מבינים כמה רחוק הגיעה ההשפעה של המקום. גם הסיפור של הספרייה יפה: כשבית הספר נסגר ב-1872 תושבים נלחמו שהספרים יישארו בעיר, והם עדיין כאן."
-   ],
-   "story": "לא ברור מי ייסד אותו, אבל ב-1432 שליט המחוז, אואסוגי נוריזאנה, הקים אותו מחדש. הלימוד היה בחינם, התלמידים קיבלו מעמד של נזירים, ישנו בבתי איכרים בסביבה וגידלו לעצמם ירקות. לומדים הגיעו אפילו מאוקינאווה, בעיקר בשביל תורת הניחוש, ויצאו לייעץ לאדוני מלחמה. המיסיונר פרנסיסקו חאווייר כתב שזו האקדמיה הגדולה והמפורסמת ביפן.",
-   "do": [
-    {
-     "t": "השער",
-     "x": "להיכנס דרך השער הישן, שעליו כתוב שם בית הספר."
-    },
-    {
-     "t": "אולם קונפוציוס",
-     "x": "מקדש לחכם הסיני, שנשאר עומד גם כשרוב המבנים פורקו."
-    },
-    {
-     "t": "האולם הגדול",
-     "x": "חולצים נעליים ונכנסים. שוחזר ב-1990 אחרי שבע שנות חפירות."
-    },
-    {
-     "t": "הגן",
-     "x": "לסיים בשקט ליד הבריכה."
-    }
-   ],
-   "best": "בצהריים באמצע השבוע, כשכמעט אין אף אחד.",
-   "shot": "גג הקש מהגן, עם הבריכה בקדמה.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "יפנים שבאים להתפלל להצלחה בבחינות, חובבי היסטוריה ומשפחות מהאזור.",
-   "category": "history",
-   "tags": [
-    "קונפוציוס",
-    "גג קש",
-    "שקט",
-    "זול"
-   ],
-   "coords": [
+   "id": "ashikaga-gakko",
+   "en": "Ashikaga Gakko",
+   "local": "足利学校",
+   "he": "בית הספר העתיק של אשיקאגה",
+   "ll": [
     36.33592,
     139.45367
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "栃木県足利市昌平町2338",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 480,
+   "fame": 3,
+   "fit": 4,
+   "rank": 11,
+   "short": "Medieval school with a thatched hall",
+   "desc": "Eastern Japan's university of the middle ages, small and unshowy: a thatched hall, tatami rooms open to the garden and a shrine to Confucius. Sit on the veranda and picture students each learning at their own pace. Read the signs, or it is just a pretty roof.",
+   "do": [
+    {
+     "t": "Old gate and temple",
+     "x": "Enter like a student, past the school's name, to the Confucius hall."
+    },
+    {
+     "t": "Great hall",
+     "x": "Shoes off. It was rebuilt in 1990 after seven years of excavation."
+    },
+    {
+     "t": "Garden",
+     "x": "Finish quietly by the pond."
+    }
+   ],
+   "eat": [],
+   "story": "Its founder is unclear, but the provincial ruler Uesugi Norizane revived it in 1432. Study was free, and students took monks' status, lodged with farmers and grew vegetables. Many became advisers to warlords. Francis Xavier called it Japan's largest and most famous academy.",
+   "best": "Weekday lunchtime, when almost nobody is there.",
+   "tip": "It shuts on the third Wednesday of the month, whatever the holidays. In winter it pairs well with the flower park lights.",
+   "skip": null,
+   "getThere": "JR to Ashikaga (足利), then about 10 minutes on foot. Tobu's Ashikagashi Station is a little farther.",
+   "hours": "October-March 9:00-16:30, April-September 9:00-17:00",
+   "closed": "Third Wednesday of each month, and 29-31 December",
+   "closedDays": [
+    {
+     "d": 3,
+     "n": [
+      3
+     ]
+    }
+   ],
+   "price": "¥480",
+   "time": "1 hour",
+   "warn": null,
    "sources": [
     {
      "title": "栃ナビ: 史跡足利学校",
@@ -905,498 +1019,65 @@
      "lang": "ja"
     }
    ],
-   "fit": 4,
-   "fitWhy": "היסטוריה שקטה וזולה, בלי הליכה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת JR לתחנת אשיקאגה (足利), ומשם כעשר דקות ברגל. אפשר גם מתחנת אשיקאגאשי של קו טובו, קצת יותר רחוק.",
-   "price": "¥480",
-   "priceAmount": 480,
-   "hours": "אוקטובר-מרץ 9:00-16:30, אפריל-ספטמבר 9:00-17:00",
-   "closed": "יום רביעי השלישי בכל חודש, 29-31 בדצמבר",
-   "duration": "שעה",
-   "hidden": true,
-   "tip": "==הסגירה החודשית היא ביום רביעי השלישי==, לא לפי לוח החגים. שווה לסמן את זה ביומן לפני שבונים יום שלם באשיקאגה.",
-   "id": "ashikaga-gakko",
-   "name": {
-    "he": "בית הספר העתיק של אשיקאגה",
-    "local": "足利学校",
-    "en": "Ashikaga Gakko"
-   },
-   "checked": "2026-12-25"
-  },
-  {
-   "summary": "אולם אבן ענק מתחת לאדמה, בעומק ממוצע של 30 מטרים. קר, חשוך ומואר היטב, וצולמו בו סרטים וקליפים.",
-   "body": [
-    "יורדים במדרגות ופתאום את בתוך חלל בגודל של איצטדיון, עם קירות ישרים שסימני הכלים עוד עליהם. זה אחד המקומות היחידים באזור שלא אכפת להם מה מזג האוויר. ==בפנים בערך 8 מעלות כל השנה==, אז גם באוגוסט קחי מעיל.",
-    "הכניסה **¥1,000**, במזומן בקופה. מדצמבר עד מרץ המחצבה סגורה בימי שלישי. חדר התצוגה שמעל הקרקע סגור עד אביב 2027 בערך, והמחצבה פתוחה.",
-    "משתלם להגיע עם כרטיס יומי משולב (¥2,200) שכולל אוטובוס, את המחצבה ואת מקדש אויה. לא בחמישי, כי המקדש סגור.",
-    "האזור שמעל האדמה נראה אחרת מכל מקום ביפן: מצוקי אבן ישרים, עצים שצומחים עליהם ובתים ישנים בנויים מאותה אבן. אם יש לך עוד זמן אחרי המחצבה, שווה להסתובב קצת בין המצוקים לפני שחוזרים לאוטובוס. את הביקור הזה הייתי שומרת ליום גשום או לוהט."
-   ],
-   "story": "את האבן הירקרקה הזאת, טוף געשי רך, חוצבים כאן כבר מתקופת הקבורות העתיקות. במערות האלה עבדו מ-1919 עד 1986. במלחמת העולם השנייה הפך החלל למפעל סודי לייצור מטוסי קרב, ואחר כך אחסנה בו הממשלה אורז ישן, כי הטמפרטורה לא זזה. היום מופיעים כאן מוזיקאים, וכאן צולמו סצנות של קנשין ושל הסדרה VIVANT.",
-   "do": [
-    {
-     "t": "הירידה",
-     "x": "לעצור בראש המדרגות ולהבין את הגודל לפני שיורדים."
-    },
-    {
-     "t": "הקירות",
-     "x": "לחפש את ההבדל בין חציבה ידנית לחציבה במכונה."
-    },
-    {
-     "t": "החללים המוארים",
-     "x": "ללכת בין פתחי האור. אסור חצובה או מקל סלפי."
-    }
-   ],
-   "eat": [
-    {
-     "he": "גיוזה של אוטסונומיה",
-     "local": "宇都宮餃子",
-     "x": "בדרך חזרה, בעיר. בקיראסה (来らっせ本店) כרטיס האוטובוס המשולב מזכה במשקה."
-    }
-   ],
-   "best": "יום חול בבוקר. בסופי שבוע ובקיץ, כשכולם בורחים מהחום, יש יותר אנשים.",
-   "skip": "להגיע בעגלה או עם קושי במדרגות: אין גישה לכיסאות גלגלים.",
-   "shot": "קורת אור שנכנסת מלמעלה, עם אדם קטן בפריים כדי להראות את הגודל.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "זוגות וצעירים יפנים שבאים לצלם, משפחות, ומעט תיירים זרים.",
-   "category": "photo",
-   "tags": [
-    "תת קרקעי",
-    "גשם",
-    "קריר",
-    "לוקיישן"
-   ],
-   "coords": [
-    36.59996,
-    139.82475
-   ],
-   "address": "栃木県宇都宮市大谷町",
-   "sources": [
-    {
-     "title": "大谷資料館 参觀指南 (watabi)",
-     "url": "https://watabi.org/articles/oya-history-museum-guide",
-     "lang": "zh"
-    },
-    {
-     "title": "大谷資料館 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B0%B7%E8%B3%87%E6%96%99%E9%A4%A8",
-     "lang": "ja"
-    }
-   ],
-   "fit": 5,
-   "fitWhy": "חלל ענק ומוזר שלא דומה לשום דבר אחר, וטוב לך גם בגשם ובחום.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מיציאה מערבית של תחנת JR אוטסונומיה, רציף 6, אוטובוס קאנטו לכיוון אויה-טטאיווה, כ-30 דקות (¥530) לתחנת 資料館入口, ועוד 5 דקות ברגל.",
-   "price": "¥1,000",
-   "priceAmount": 1000,
-   "hours": "אפריל-נובמבר 9:00-17:00, דצמבר-מרץ 9:30-16:30, כניסה עד חצי שעה לפני",
-   "closed": "בחורף ימי שלישי, ו-26.12 עד 3.1",
-   "duration": "40 דקות עד שעה",
-   "rain": true,
-   "tip": "בחורף האוטובוס חזרה בימי חול יוצא ב-16:35 וב-17:30. אם פספסת את הראשון, מחכים כמעט שעה.",
-   "id": "utsunomiya-oya",
-   "name": {
-    "he": "מחצבת אויה התת-קרקעית",
-    "local": "大谷資料館",
-    "en": "Oya History Museum"
-   },
-   "checked": "2026-12-25"
-  },
-  {
-   "summary": "מקדש תחת מצוק, עם בודהות שנחצבו ישר בסלע לפני כאלף שנה. עשר דקות מהמחצבה ושקט הרבה יותר.",
-   "body": [
-    "הגג של המקדש הוא בעצם המצוק. נכנסים, ומולך **קאנון עם אלף ידיים** בגובה של כארבעה מטרים, מגולפת בקיר. לידה עוד שלוש קבוצות של בודהות. אסור לצלם בפנים, וזה גורם לאנשים להסתכל באמת.",
-    "==תסתכלי על הידיים==: יש 42 ראשיות, ופעם היו גם קטנות רבות מחימר שנשרו עם הזמן.",
-    "אם את קונה את הכרטיס היומי המשולב, הכניסה כלולה. אחרי זה הולכים לפסל השלום, קאנון בגובה 26 מטרים שנחצב בסלע בזמן המודרני ועומד בחוץ. זה ביקור קצר, שמתאים כתוספת למחצבה.",
-    "מה שמיוחד כאן הוא הקרבה. הפסלים אינם מאחורי זכוכית במוזיאון אלא בסלע שבו נוצרו, ועם הראש למעלה רואים איך המקדש נבנה סביבם. זה מקום שקט, אז מדברים בלחש ומורידים כובע. מי שאוהבת אמנות בודהיסטית מגיונגג'ו תמצא כאן משהו קרוב ברוחו, ובקנה מידה שאפשר לתפוס."
-   ],
-   "story": "אנשים חיו תחת המצוק הזה הרבה לפני הבודהיזם: בחפירות נמצא כאן שלד של גבר צעיר, קבור בתנוחה מקופלת, מלפני כ-11 אלף שנה. המסורת מייחסת את הקאנון לנזיר קוקאי ב-810. החוקרים אומרים שהפסלים נחצבו בין המאה העשירית למאה ה-13. הם לא היו אפורים: את הסלע גילפו, כיסו בחימר, צבעו והזהיבו.",
-   "do": [
-    {
-     "t": "אולם הקאנון",
-     "x": "לעמוד מול הפסל ולחפש שאריות של צבע וזהב."
-    },
-    {
-     "t": "שאר הבודהות",
-     "x": "להמשיך לאורך הקיר ולהשוות: חלקם שמורים, חלקם כמעט נמחקו."
-    },
-    {
-     "t": "פסל השלום",
-     "x": "לצאת לפארק אויה הסמוך ולהרים את הראש."
-    }
-   ],
-   "best": "מיד אחרי המחצבה, ביום שאינו חמישי.",
-   "shot": "בפנים אסור. בחוץ, קאנון השלום עם המצוק מסביב.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "עולי רגל במסלול 33 מקדשי קאנון של אזור קאנטו, שזה התחנה ה-19 בו, ומבקרים מהמחצבה.",
-   "category": "history",
-   "tags": [
-    "מקדש",
-    "מערה",
-    "פסלים",
-    "עתיק"
-   ],
-   "coords": [
-    36.59642,
-    139.8209
-   ],
-   "address": "栃木県宇都宮市大谷町",
-   "sources": [
-    {
-     "title": "大谷寺 (宇都宮市) - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B0%B7%E5%AF%BA_(%E5%AE%87%E9%83%BD%E5%AE%AE%E5%B8%82)",
-     "lang": "ja"
-    },
-    {
-     "title": "大谷磨崖仏 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B0%B7%E7%A3%A8%E5%B4%96%E4%BB%8F",
-     "lang": "ja"
-    },
-    {
-     "title": "大谷資料館 参觀指南 (watabi)",
-     "url": "https://watabi.org/articles/oya-history-museum-guide",
-     "lang": "zh"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "פסלים עתיקים בתוך הסלע שבו נחצבו, בביקור קצר ושקט.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "כעשר דקות ברגל ממוזיאון המחצבה. מתחנת אוטסונומיה באוטובוס קאנטו לכיוון אויה.",
-   "closed": "ימי חמישי, ו-26-31 בדצמבר",
-   "duration": "40 דקות",
-   "hidden": true,
-   "tip": "בחורף תעשי קודם את המקדש אם את מגיעה מאוחר: הוא מפסיק לקבל מבקרים ב-16:10.",
-   "id": "utsunomiya-oyaji",
-   "name": {
-    "he": "מקדש אויה במערה",
-    "local": "大谷寺",
-    "en": "Oya-ji"
-   },
-   "checked": "2026-12-25"
-  },
-  {
-   "summary": "בתי סוחרים מעץ לאורך נהר עם ערבות, וסירה שטוחה שעוברת ביניהם. רגוע בהרבה מקאוואגואה.",
-   "body": [
-    "אם קאוואגואה עמוסה לך מדי, זו התשובה. נהר אונו (小野川) חוצה את המרכז, משני צדיו ערבות ובתים ישנים, וחלק מהם עדיין חנויות של משפחות. הכול שטוח וקטן, ושעתיים מספיקות בנחת.",
-    "**הסירה** (¥1,300, בערך חצי שעה) יוצאת ממדרגות המזח מול ביתו הישן של אינו טאדאטאקה, בין 10:00 ל-16:30. ==בחורף שמים בסירה קוטאצו==, שולחן נמוך עם חימום ושמיכה.",
-    "ההגעה מטוקיו ארוכה יחסית, בקו JR נאריטה. ביולי ובאוקטובר יש כאן פסטיבל עגלות גדול, ואז זה מקום אחר לגמרי.",
-    "אין כאן רשימה של אתרים שחייבים לסמן. הולכים לאורך המים, חוצים גשר, נכנסים לבית קפה בבניין ישן ומסתכלים על הסירות. זה מקום טוב ליום שבו נמאס לך מתורים. אם את אוהבת לצלם חזיתות עץ בלי עשרים אנשים בפריים, זה המקום באזור. בסוף ההליכה אפשר לחזור לגשר ולראות את המים נשפכים עוד פעם."
-   ],
-   "story": "כשהשוגונים הסיטו את נהר טונה מזרחה, סווארה נהפכה לנמל נהרות: אורז וסחורות מהצפון עצרו כאן בדרך לאדו. באמצע תקופת אדו היו בה 35 מבשלות סאקה, ושרו עליה שמי שרוצה לראות את אדו שיבוא לסווארה. לאורך הגדות בנו מדרגות אבן להורדת מטענים, שקוראים להן דאשי, ומהן עולים היום לסירה.",
-   "do": [
-    {
-     "t": "גשר טויוהאשי",
-     "x": "ליד המזח. כל חצי שעה נשפכים ממנו מים לנהר, בצליל שנבחר לאחד מ-100 צלילי יפן."
-    },
-    {
-     "t": "שיט",
-     "x": "חצי שעה בגובה המים, מתחת לענפים."
-    },
-    {
-     "t": "רחוב קטורי",
-     "x": "להמשיך ברחוב הראשי בין חנויות וחזיתות ישנות."
-    },
-    {
-     "t": "מבשלת טוקון",
-     "x": "מבשלת סאקה ותיקה (東薫酒造) ממש קרוב."
-    }
-   ],
-   "best": "באמצע השבוע, באביב או בסתיו, חוץ מימי הפסטיבל.",
-   "shot": "מגשר על הנהר, לאורך התעלה, כשסירה מתקרבת.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "טיולי יום של יפנים, רבים מבוגרים. ביום חול הרחובות כמעט ריקים.",
-   "category": "village",
-   "tags": [
-    "תעלה",
-    "שיט",
-    "אדו",
-    "פסטיבל"
-   ],
-   "coords": [
-    35.88922,
-    140.49754
-   ],
-   "address": "千葉県香取市佐原",
-   "sources": [
-    {
-     "title": "まるごとe! ちば: 小江戸さわら舟めぐり",
-     "url": "https://maruchiba.jp/spot/detail_12514.html",
-     "lang": "ja"
-    },
-    {
-     "title": "佐原の町並み - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%8E%9F%E3%81%AE%E7%94%BA%E4%B8%A6%E3%81%BF",
-     "lang": "ja"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "עיירה ישנה בקצב שלך: שקטה, שטוחה ועם שיט קצר.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    10,
-    11,
-    12
-   ],
-   "access": "קו JR נאריטה לתחנת סווארה (佐原), ומשם כרבע שעה ברגל אל התעלה.",
-   "price": "שיט ¥1,300",
-   "priceAmount": 1300,
-   "hours": "שיט 10:00-16:30, משתנה לפי עונה",
-   "duration": "חצי יום",
-   "tip": "ימי המנוחה של הסירה לא קבועים. אם השיט הוא הסיבה לנסיעה, תתקשרי או תבדקי באתר באותו בוקר.",
-   "id": "sawara-town",
-   "name": {
-    "he": "סווארה, העיר על התעלה",
-    "local": "佐原の町並み",
-    "en": "Sawara Old Town"
-   },
-   "checked": "2026-12-25"
-  },
-  {
-   "summary": "הסיפור של סוחר שפרש בגיל 50, למד אסטרונומיה ומיפה את כל יפן ברגל. מוזיאון קטן מול ביתו, על התעלה בסווארה.",
-   "body": [
-    "זה מוזיאון קטן, ומספיקה שעה. הוא טוב ביום גשום ומשלים את הסיור בסווארה: קודם הבית הישן בצד אחד של הנהר, ואז המוזיאון בצד השני, במבנה חדש שנראה כמו מחסן ישן.",
-    "==תעצרי מול ההשוואה שבה המפה שלו ותצלום לוויין מתחלפים==. זה הרגע שבו מבינים מה הוא עשה עם חבלים, מצפן ומדידת כוכבים.",
-    "יש כאן גם מכשירי המדידה המקוריים, מכתבים ומחברות שהעתיק ביד בזמן שלמד. 2,345 פריטים מהאוסף הוכרזו יחד כאוצר לאומי. הייתי נותנת קדימות לסרטון ולמפות הגדולות, ולא מנסה לקרוא כל מסמך. אם את אוהבת מפות, את תישארי כאן יותר משתכננת.",
-    "יש כאן גם סיפור על התחלה מאוחרת: אדם שעשה את הדבר הגדול של חייו אחרי שסיים את הקריירה הראשונה. חלק מההסברים ביפנית, אז תפתחי אפליקציית תרגום עם מצלמה ותצלמי רק את מה שמעניין אותך."
-   ],
-   "story": "טאדאטאקה ניהל בסווארה עסק משפחתי והציל אותו. כשפרש, בגיל 50, עבר לאדו ונהיה תלמיד של אסטרונום צעיר ממנו. הוא רצה לדעת את גודל כדור הארץ, ובשביל זה היה צריך למדוד מרחק ארוך צפונה. הוא קיבל אישור למדוד את חופי הוקאידו, ומשם המשיך: 17 שנים של מדידות ברחבי יפן.",
-   "do": [
-    {
-     "t": "הדיוקן",
-     "x": "בכניסה: מצויר כסמוראי עם שתי חרבות, אף על פי שהיה סוחר."
-    },
-    {
-     "t": "המפות",
-     "x": "לחפש את האזור שבו את גרה או טיילת, ולראות כמה קרוב זה לקו החוף של היום."
-    },
-    {
-     "t": "המכשירים",
-     "x": "לראות במה מדדו זוויות ומרחקים."
-    },
-    {
-     "t": "הבית הישן",
-     "x": "לחצות את הנהר ולהיכנס לבית ולמחסן."
-    }
-   ],
-   "best": "ביום גשום, או בין שיט לארוחה.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "תלמידים, גמלאים וחובבי מפות. כל ילד יפני לומד עליו, ומעט זרים שמעו.",
-   "category": "art",
-   "tags": [
-    "מוזיאון",
-    "מפות",
-    "גשם",
-    "קטן"
-   ],
-   "coords": [
-    35.88839,
-    140.49717
-   ],
-   "address": "千葉県香取市佐原",
-   "sources": [
-    {
-     "title": "伊能忠敬記念館 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%83%BD%E5%BF%A0%E6%95%AC%E8%A8%98%E5%BF%B5%E9%A4%A8",
-     "lang": "ja"
-    },
-    {
-     "title": "まるごとe! ちば: 舟めぐりと周辺",
-     "url": "https://maruchiba.jp/spot/detail_12514.html",
-     "lang": "ja"
-    }
-   ],
-   "fit": 3,
-   "fitWhy": "אם מפות וסיפורים על אנשים עקשנים מדברים אלייך, תיהני כאן.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "בסווארה, ליד תעלת אונו, כרבע שעה ברגל מתחנת JR סווארה.",
-   "duration": "שעה",
-   "rain": true,
-   "hidden": true,
-   "tip": "הבית הישן של אינו עומד ממש מול המזח של הסירות, כך שקל לתזמן ביקור לפני ההפלגה.",
-   "id": "sawara-ino",
-   "name": {
-    "he": "מוזיאון אינו טאדאטאקה",
-    "local": "伊能忠敬記念館",
-    "en": "Ino Tadataka Museum"
-   },
-   "checked": "2026-12-25"
-  },
-  {
-   "summary": "עשרות קרונות וקטרים אמיתיים באולם אחד, סימולטורים ורכבות זעירות. חצי שעה מטוקיו ומצוין ביום גשם או חום.",
-   "body": [
-    "גם מי שלא מתלהבת מרכבות נדבקת כאן. עולים לקרונות, יושבים על הספסלים, ורואים איך השתנתה הדרך של יפנים לנסוע, מקטר קיטור עד שינקנסן. יש **סימולטור נהיגה** ואזורים אינטראקטיביים, וזה הצד של המקום שמרגיש כמו לונה פארק.",
-    "הכניסה **¥1,600**. ==סגור בימי שלישי== חוץ מחופשות בית ספר.",
-    "שעתיים שלוש זה מספיק. אם את רוצה לנסות את הפעילויות, תגשי אליהן בתחילת הביקור כי יש להן תורים והרשמה.",
-    "יש כאן גם זווית יפנית מאוד: תחנות, מדים, כרטיסים ישנים ופוסטרים של נסיעות מפעם. מי שאוהבת עיצוב רטרו תצלם לא מעט. ביום קיץ לח זה מקלט ממוזג טוב, וביום גשום בטוקיו זה תחליף מצוין לטיול בחוץ. אם נשאר לך כוח בסוף, תחזרי לקרון שהכי אהבת."
-   ],
-   "story": "המוזיאון נפתח ב-14 באוקטובר 2007, יום הרכבת ביפן, כמתנת יום הולדת 20 של חברת JR מזרח לעצמה. הוא החליף את מוזיאון התחבורה הישן בטוקיו. בחרו באומיה, צומת רכבות ותיק, על שטח שבו פירקו פעם קרונות ישנים, והפסים שבאולם עדיין מחוברים לרשת האמיתית, כך שאפשר להכניס ולהוציא רכבות.",
-   "do": [
-    {
-     "t": "אולם הקרונות",
-     "x": "להתחיל בקטר הקיטור ולהתקדם לפי השנים."
-    },
-    {
-     "t": "סימולטור",
-     "x": "לבדוק בכניסה איפה נרשמים, ולעשות את זה מוקדם."
-    },
-    {
-     "t": "הדיורמה",
-     "x": "רכבות זעירות שנוסעות בעיר מוקטנת."
-    },
-    {
-     "t": "הפסקת צהריים",
-     "x": "לאכול משהו באזור הקרונות שבחוץ, ולתת לרגליים לנוח לפני הסיבוב האחרון."
-    }
-   ],
-   "best": "יום חול שאינו שלישי. בחופשות ובסופי שבוע עמוס בילדים.",
-   "skip": "לקנות בקופה ביום עצמו. עד היום שלפני, באתר או בחנות נוחות, זה ¥1,500.",
-   "shot": "מהגלריה העליונה, על כל שורות הקרונות.",
-   "fame": 4,
-   "touristy": 2,
-   "crowd": "משפחות יפניות עם ילדים, חובבי רכבות, ומעט תיירים.",
-   "category": "games",
-   "tags": [
-    "רכבת",
-    "גשם",
-    "סימולטור",
-    "מוזיאון"
-   ],
-   "coords": [
-    35.92173,
-    139.61786
-   ],
-   "address": "埼玉県さいたま市大宮区大成町3-47",
-   "sources": [
-    {
-     "title": "ウォーカープラス: 鉄道博物館",
-     "url": "https://summer.walkerplus.com/odekake/detail/ar0311s03564/data.html",
-     "lang": "ja"
-    },
-    {
-     "title": "鉄道博物館 (さいたま市) - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E9%89%84%E9%81%93%E5%8D%9A%E7%89%A9%E9%A4%A8_(%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82)",
-     "lang": "ja"
-    }
-   ],
-   "fit": 3,
-   "fitWhy": "סימולטורים ועיצוב רטרו תחת גג. אם רכבות משעממות אותך, תוותרי.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת לאומיה, ומשם הרכבת הקטנה ניו שאטל (ニューシャトル) לתחנת 鉄道博物館, שנמצאת ליד הכניסה.",
-   "price": "¥1,600, מראש ¥1,500",
-   "priceAmount": 1600,
-   "hours": "10:00-17:00, כניסה עד 16:30",
-   "closed": "ימי שלישי (לא בחופשות) וסוף השנה",
-   "duration": "2-3 שעות",
-   "rain": true,
-   "tip": "קו JR קאוואגואה יוצא מאומיה, אז אם סיימת מוקדם אפשר להמשיך משם לארוחת ערב בקאוואגואה.",
-   "id": "omiya-railway",
-   "name": {
-    "he": "מוזיאון הרכבות באומיה",
-    "local": "鉄道博物館",
-    "en": "The Railway Museum"
-   },
-   "checked": "2026-12-25"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "mashiko-pottery",
-   "name": {
-    "he": "מאשיקו, עיירת הקדרות",
-    "local": "益子町",
-    "en": "Mashiko pottery town"
-   },
-   "summary": "עיירה של תנורים וחנויות כלים, עם שיעורי קדרות בכמה סדנאות. יום אחד עם ידיים בבוץ ותיק כבד בדרך חזרה.",
-   "body": [
-    "מאשיקו היא המקום ליום שבו נמאס לך להסתכל ובא לך לעשות משהו. בעיירה פועלות כמה סדנאות שמלמדות קדרות למבקרים, ושיעור אורך **בין 40 דקות לשעתיים**. המחיר, שעות הפתיחה וימי הסגירה שונים מסדנה לסדנה, אז בוחרים אחת ומזמינים אצלה.",
-    "החומר המקומי חולי ומחוספס, והכלים יוצאים עבים וכבדים, בגלזורות שחורות, חומות ודבשיות. זה לא חרסינה עדינה. זה הסגנון של קערה שאוכלים ממנה אורז כל יום ולא מפחדים עליה.",
-    "הייתי מחלקת את היום ככה: סדנה בבוקר, כשיש ריכוז, ואחר כך שיטוט בין החנויות בלי למהר. ==כוס אחת מקדר צעיר== היא מזכרת טובה יותר מכל מגנט, ותחשבי איך היא תיכנס למזוודה לפני שאת קונה צלחת הגשה ענקית.",
-    "כלי שאת מכינה לא חוזר איתך באותו יום, כי הוא צריך להתייבש ולעבור שריפה. לפני שמתחילים, תשאלי כמה עולה המשלוח."
-   ],
-   "tip": "אם אין לך כתובת ביפן, תשאלי מראש אם הסדנה שולחת לחו\"ל. אם לא, תיהני מהשיעור ותקני כלי מוכן בחנות.",
-   "category": "workshop",
-   "tags": [
-    "קרמיקה",
-    "סדנה",
-    "אומנות עממית"
-   ],
-   "coords": [
+   "en": "Mashiko pottery town",
+   "local": "益子町",
+   "he": "מאשיקו, עיירת הקדרות",
+   "ll": [
     36.46429,
     140.10393
    ],
+   "cat": "workshop",
+   "art": "museum",
    "address": "栃木県芳賀郡益子町",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 12,
+   "short": "Make your own pot in a kiln town",
+   "desc": "A day for doing instead of looking. Several studios teach visitors, with lessons of 40 minutes to two hours; prices, hours and closing days differ, so pick one and book. The sandy local clay makes thick, heavy everyday ware in black, brown and honey glazes.",
+   "do": [
+    {
+     "t": "Choose a studio",
+     "x": "Check what each offers: wheel, hand-building or painting."
+    },
+    {
+     "t": "Make a piece",
+     "x": "Something small and simple comes out best first time."
+    },
+    {
+     "t": "Browse shops",
+     "x": "Feel weights and compare glazes. A young potter's cup beats a magnet."
+    }
+   ],
+   "eat": [],
+   "story": "Keisaburo Otsuka built a kiln here in the mid 19th century, and plain household ware followed. The turning point was potter Shoji Hamada moving here with the Mingei movement, which saw beauty in everyday things. British potter Bernard Leach visited repeatedly, carrying the name to England.",
+   "best": "Midweek in spring or autumn.",
+   "tip": "Your pot must dry and be fired, so it stays behind. Ask shipping costs first, and whether they send abroad if you lack a Japanese address.",
+   "skip": null,
+   "getThere": "Kanto Bus from Utsunomiya Station's west exit to Mashiko, about 70 minutes.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "a day",
+   "warn": null,
    "sources": [
     {
      "title": "とちぎ旅ネット: 益子焼陶芸体験",
@@ -1409,10 +1090,93 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "קצב איטי, ידיים בבוץ ומזכרת שמשתמשים בה.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "takasaki-daruma",
+   "en": "Shorinzan Daruma Temple",
+   "local": "少林山達磨寺",
+   "he": "מקדש הדארומה שורינזאן",
+   "ll": [
+    36.32991,
+    138.95736
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "群馬県高崎市鼻高町296",
+   "months": [
+    1,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 13,
+   "short": "Hillside temple where wishing dolls began",
+   "desc": "A daruma is the round, scowling red doll: paint one eye when you set a goal, the other when you reach it. This Zen temple sees itself as their birthplace, and the grounds are free. A quiet slope with steps on ordinary days.",
+   "do": [
+    {
+     "t": "Daruma hall",
+     "x": "Compare dolls from across Japan and abroad."
+    },
+    {
+     "t": "Senshintei",
+     "x": "The small house where German architect Bruno Taut lived over two years after leaving Nazi Germany."
+    },
+    {
+     "t": "Choose a doll",
+     "x": "Ask which eye comes first and settle your goal."
+    }
+   ],
+   "eat": [],
+   "story": "In a long famine in the late 18th century, the ninth abbot taught farmers to make papier-mache dolls from a daruma charm picture, to sell in winter. The doll is Bodhidharma, the monk said to have faced a wall for years, so it rights itself.",
+   "best": "An ordinary weekday for calm, or the morning of the big fair on 6-7 January.",
+   "tip": "Pick a size you can carry by hand, since it travels home with you. The thatched Kannon hall is about 320 years old.",
+   "skip": null,
+   "getThere": "Gururin bus, Shorinzan line, from Takasaki Station's west exit, about 32 minutes. Or about 18 minutes' walk from Gumma-Yawata.",
+   "hours": "9:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Grounds free",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "るるぶ: 少林山達磨寺",
+     "url": "https://rurubu.jp/andmore/spot/80007590",
+     "lang": "ja"
+    },
+    {
+     "title": "達磨寺 (高崎市) - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%81%94%E7%A3%A8%E5%AF%BA_(%E9%AB%98%E5%B4%8E%E5%B8%82)",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "sawara-town",
+   "en": "Sawara Old Town",
+   "local": "佐原の町並み",
+   "he": "סווארה, העיר על התעלה",
+   "ll": [
+    35.88922,
+    140.49754
+   ],
+   "cat": "village",
+   "art": "village",
+   "address": "千葉県香取市佐原",
    "months": [
     3,
     4,
@@ -1422,72 +1186,69 @@
     11,
     12
    ],
-   "access": "מהיציאה המערבית של תחנת אוטסונומיה באוטובוס של קאנטו באס למאשיקו, כ-70 דקות.",
-   "story": "קדרות התחילה כאן באמצע המאה ה-19, כשאוטסוקה קיסאבורו, שלמד את המלאכה בקאסאמה הסמוכה, בנה תנור. במשך שנים ייצרו במאשיקו כלי בית פשוטים. המפנה הגיע כשהקדר האמאדה שוג'י עבר לגור כאן והביא את תנועת המינגיי, שראתה יופי בחפצים של יום יום. חברו הבריטי ברנרד ליץ' ביקר שוב ושוב, ושם העיירה הגיע עד אנגליה. אחרי האמאדה נהרו לכאן צעירים שרצו להיות קדרים, ורבים נשארו.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 1300,
+   "fame": 3,
+   "fit": 4,
+   "rank": 14,
+   "short": "Calm willow canal town with boat rides",
+   "desc": "If Kawagoe is too crowded, this is the answer. The Ono River runs between willows and old wooden merchant houses, some still family shops. Flat and small, two easy hours. No checklist: cross a bridge, stop at a cafe, watch the boats.",
    "do": [
     {
-     "t": "לבחור סדנה",
-     "x": "יש כמה מקומות. תבדקי מה מציעים: אובניים, בנייה ביד או ציור על כלי מוכן."
+     "t": "Toyohashi Bridge",
+     "x": "Every half hour water spills from it, one of Japan's chosen 100 sounds."
     },
     {
-     "t": "לעשות כלי",
-     "x": "כלי קטן ופשוט יוצא טוב יותר מניסיון ראשון שאפתני."
+     "t": "Boat ride",
+     "x": "About half an hour under the branches, with a heated table in winter."
     },
     {
-     "t": "לשוטט בחנויות",
-     "x": "להרים, להרגיש את המשקל ולהשוות גלזורות לפני שקונים."
+     "t": "Katori street and brewery",
+     "x": "Old shopfronts and the Tokun sake brewery close by."
     }
    ],
-   "best": "באמצע השבוע, באביב או בסתיו.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "בעיקר יפנים: משפחות, זוגות וחובבי כלים. ביום חול שקט, ובזמן יריד הקדרות צפוף הרבה יותר.",
-   "duration": "יום",
-   "hidden": true,
-   "rain": true
+   "eat": [],
+   "story": "When the shoguns diverted the Tone River east, Sawara became a river port where rice and goods from the north stopped on the way to Edo. By mid-Edo it had 35 sake breweries. Boats now leave from the old stone cargo steps, called dashi.",
+   "best": "Midweek in spring or autumn. July and October bring a big float festival and a very different town.",
+   "tip": "The boat's rest days are irregular. If it is why you are going, phone or check the website that morning.",
+   "skip": null,
+   "getThere": "JR Narita line to Sawara (佐原), then about 15 minutes' walk to the canal. A fairly long trip from Tokyo.",
+   "hours": "Boat 10:00-16:30, varies by season",
+   "closed": null,
+   "closedDays": [],
+   "price": "Boat ¥1,300",
+   "time": "half a day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "まるごとe! ちば: 小江戸さわら舟めぐり",
+     "url": "https://maruchiba.jp/spot/detail_12514.html",
+     "lang": "ja"
+    },
+    {
+     "title": "佐原の町並み - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%8E%9F%E3%81%AE%E7%94%BA%E4%B8%A6%E3%81%BF",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "utsunomiya-gyoza",
-   "name": {
-    "he": "קיראסה, אולם הגיוזה של אוטסונומיה",
-    "local": "来らっせ本店",
-    "en": "Kirasse Gyoza Hall"
-   },
-   "summary": "אולם מרתף שבו חנויות גיוזה של אוטסונומיה מוכרות זו לצד זו. הדרך לטעום כמה בארוחה אחת בלי לעמוד בכמה תורים.",
-   "body": [
-    "אוטסונומיה לוקחת גיוזה ברצינות, והאולם הזה הוא קיצור הדרך. הוא במרתף של בניין מגה דונקי במרכז העיר, ומפעילה אותו אגודת הגיוזה המקומית. **חמש חנויות קבועות** מוכרות כאן: קוראן, מינמין, מנמן, סאצוקי וריומון. דוכן מתחלף מביא בכל יום מנות מעוד חברים באגודה, ויש יותר משלושים כאלה.",
-    "השיטה פשוטה: מזמינים צלחת קטנה מכמה מקומות, יושבים, ומשווים. ==מינמין מול חנות שלא שמעת עליה== זה ניסוי טוב להתחלה. יש מי שאוהבת עטיפה דקה ופריכה ויש מי שמעדיפה מילוי עסיסי, וכאן מגלים את זה מהר.",
-    "הגיוזה המטוגנת היא הבסיס, ואם יש גם מבושלת במרק, קחי צלחת אחת להשוואה. בפינת המזכרות מוכרים גיוזה קפואה, שזה נחמד רק אם יש לך מקפיא קרוב.",
-    "זה לא מקום יפה. זה מקום לאכול בו, וטוב שכך. אחרי מחצבת אויה הקרה, צלחות חמות הן בדיוק מה שצריך."
-   ],
-   "tip": "מי שמגיעה בקבוצה מאורגנת יכולה להירשם לשיעור קיפול גיוזה. הוא מתחיל מ-¥2,500 לאדם, דורש חמישה אנשים והזמנה חמישה ימים מראש.",
-   "category": "food",
-   "tags": [
-    "גיוזה",
-    "אוכל מקומי",
-    "מרתף"
-   ],
-   "coords": [
+   "en": "Kirasse Gyoza Hall",
+   "local": "来らっせ本店",
+   "he": "קיראסה, אולם הגיוזה של אוטסונומיה",
+   "ll": [
     36.56078,
     139.88523
    ],
+   "cat": "food",
+   "art": "food",
    "address": "栃木県宇都宮市馬場通り2-3-12",
-   "sources": [
-    {
-     "title": "るるぶ: 来らっせ本店",
-     "url": "https://rurubu.jp/andmore/spot/80006451",
-     "lang": "ja"
-    },
-    {
-     "title": "日本の餃子 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E9%A4%83%E5%AD%90",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "אוכל זול בלי טקס: טועמים מכמה חנויות בשולחן אחד.",
-   "effort": "easy",
    "months": [
     1,
     2,
@@ -1502,56 +1263,111 @@
     11,
     12
    ],
-   "access": "כעשר דקות הליכה מתחנת טובו אוטסונומיה. מתחנת JR אוטסונומיה נוסעים באוטובוס למרכז העיר.",
-   "story": "גיוזה הגיעה ליפן מסין, אבל היפנים הפכו את הסדר: בסין הכופתה המבושלת היא העיקר, וביפן שולטת המטוגנת, בעטיפה דקה ועם שום. לפי אחד ההסברים, שנמצאים במחלוקת, חיילים ומתיישבים שחזרו ממנצ'וריה אחרי מלחמת העולם השנייה הביאו איתם את הטעם. אוטסונומיה היא אחת הערים שאימצו את הסיפור והפכו את המנה לסמל שלהן.",
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 5,
+   "rank": 15,
+   "short": "Several gyoza shops in one basement",
+   "desc": "A basement hall under the Mega Don Quijote building, run by the local gyoza association. Five permanent shops, Koran, Minmin, Menmen, Satsuki and Ryumon, sit side by side, and a rotating stall brings other members' dumplings daily. Plain surroundings, made for eating.",
    "do": [
     {
-     "t": "להקיף את האולם",
-     "x": "לראות מה כל אחת מהחמש מוכרת ומה מגיש היום הדוכן המתחלף."
+     "t": "Look around",
+     "x": "See what the five sell and today's rotating stall."
     },
     {
-     "t": "להזמין בקטן",
-     "x": "צלחת אחת משתי חנויות, ורק אז להחליט על סיבוב שני."
+     "t": "Order small",
+     "x": "One plate from two shops before deciding on round two."
     },
     {
-     "t": "להשוות",
-     "x": "אותו רוטב לכולן בביס הראשון, כדי לטעום את ההבדל בעטיפה ובמילוי."
+     "t": "Compare",
+     "x": "Same sauce on the first bite, to judge wrapper and filling."
     }
    ],
-   "best": "לפני 12:00 או באמצע אחר הצהריים.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "מטיילים יפנים, משפחות ותושבים. בסופי שבוע יש תור בצהריים, אבל הוא זז.",
-   "hours": "11:00-20:00 (הזמנה אחרונה), סופי שבוע וחגים עד 20:30",
-   "rain": true
+   "eat": [],
+   "story": "Gyoza came from China, but Japan flipped the order: boiled dumplings lead there, fried thin-skinned garlicky ones here. One disputed explanation says soldiers and settlers returning from Manchuria after the Second World War brought the taste, and Utsunomiya adopted the story.",
+   "best": "Before 12:00 or mid-afternoon. Ideal after the chilly Oya quarry.",
+   "tip": "Organised groups of five or more can book a folding class five days ahead, from ¥2,500 each.",
+   "skip": null,
+   "getThere": "About 10 minutes' walk from Tobu-Utsunomiya Station. From JR Utsunomiya, take a bus into the centre.",
+   "hours": "11:00-20:00 (last order), weekends and holidays to 20:30",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "about an hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "るるぶ: 来らっせ本店",
+     "url": "https://rurubu.jp/andmore/spot/80006451",
+     "lang": "ja"
+    },
+    {
+     "title": "日本の餃子 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E9%A4%83%E5%AD%90",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "chichibu-nagatoro",
-   "name": {
-    "he": "נאגאטורו ומקדש צ'יצ'יבו",
-    "local": "長瀞岩畳・秩父神社",
-    "en": "Nagatoro and Chichibu Shrine"
-   },
-   "summary": "מדפי סלע שטוחים על נהר, שלוש דקות מתחנה קטנה, ומקדש צבעוני בעיר השכנה. יום של טבע בלי טיפוס.",
-   "body": [
-    "נאגאטורו היא עיירה של כשש אלף איש, ומה שמביא אליה הוא איוואדאטאמי (岩畳), 'מחצלות הסלע': משטחי אבן רחבים על שפת נהר האראקאווה, **שלוש דקות הליכה מהתחנה**. לא צריך לעשות כאן כלום מלבד לשבת ולראות סירות עוברות.",
-    "מי שרוצה על המים יכולה לעלות על שיט הנהר, כ-20 דקות, ב-¥2,000 (¥2,200 בתקופות העמוסות). הוא פועל מ-10 במרץ עד 4 בדצמבר, ובינואר ופברואר מחליפה אותו סירה עם שולחן מחומם (קוטאצו). הסירות לא יוצאות כשהנהר גבוה, נמוך או סוער.",
-    "כעשר דקות מהתחנה נמצא מקדש הודוסאן ורכבל קטן להר, ובדרך אליו ==הקקיגורי של אזאמי==, קרח גרוס מקרח טבעי. החנות סגורה בימי חמישי, ולא זולה.",
-    "את מקדש צ'יצ'יבו עושים באותו יום, כי הוא על אותה רכבת. זה מקדש קטן יחסית, עמוס גילופי עץ צבועים. הייתי הולכת למקדש בבוקר ומסיימת על הסלעים."
-   ],
-   "tip": "מקדש צ'יצ'יבו מפורסם בפסטיבל הלילה של תחילת דצמבר, עם עגלות ענקיות מוארות. מי שמגיעה אז צריכה לחזור מוקדם או להזמין לינה הרבה מראש.",
-   "category": "village",
-   "tags": [
-    "נהר",
-    "מקדש",
-    "קקיגורי",
-    "יום טבע"
-   ],
-   "coords": [
+   "en": "Nagatoro and Chichibu Shrine",
+   "local": "長瀞岩畳・秩父神社",
+   "he": "נאגאטורו ומקדש צ'יצ'יבו",
+   "ll": [
     36.09468,
     139.11578
    ],
+   "cat": "village",
+   "art": "palace",
    "address": "埼玉県秩父郡長瀞町長瀞",
+   "months": [
+    1,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 16,
+   "short": "Riverside rock shelves and a painted shrine",
+   "desc": "Iwadatami, the rock mats, are broad stone shelves on the Arakawa River, three minutes from a small station in Nagatoro. Sit and watch boats pass. Add Chichibu Shrine, small and thick with painted carvings, on the same railway. Nature without climbing.",
+   "do": [
+    {
+     "t": "Shrine first",
+     "x": "Find the tiger with her cub and the chained dragon."
+    },
+    {
+     "t": "Sit on the rocks",
+     "x": "Walk along Iwadatami until you find your corner."
+    },
+    {
+     "t": "Boat or shaved ice",
+     "x": "20 minute cruise ¥2,000, busy periods ¥2,200. Or Azami's kakigori, closed Thursdays."
+    }
+   ],
+   "eat": [],
+   "story": "The shrine traces itself to the legendary emperor Sujin's reign. In medieval times it merged with North Star worship. The present building was ordered by Tokugawa Ieyasu, with carvings attributed to the legendary Hidari Jingoro. Its night festival is on the UNESCO heritage list.",
+   "best": "A weekday in spring or autumn. November weekends and hot summer days fill the station street.",
+   "tip": "Boats run 10 March to 4 December, but not on a high, low or rough river. December's night festival is packed: book lodging far ahead.",
+   "skip": null,
+   "getThere": "Express from Ikebukuro to Seibu-Chichibu, about 80 minutes, then the Chichibu Railway to Nagatoro, about half an hour.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "a day",
+   "warn": null,
    "sources": [
     {
      "title": "JAL OnTrip: 長瀞モデルコース",
@@ -1569,71 +1385,70 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "נהר, סלעים ומקדש מגולף בלי טיפוס. נסיעה ארוכה ששווה לך יום שלם.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "omiya-bonsai",
+   "en": "Omiya Bonsai Village",
+   "local": "大宮盆栽美術館・盆栽村",
+   "he": "כפר הבונסאי של אומיה",
+   "ll": [
+    35.92855,
+    139.63354
+   ],
+   "cat": "art",
+   "art": "village",
+   "address": "埼玉県さいたま市北区土呂町2-24-3",
    "months": [
-    1,
     3,
     4,
     5,
+    6,
     10,
     11,
     12
    ],
-   "access": "מאיקבוקורו באקספרס לסייבו-צ'יצ'יבו, כ-80 דקות, ומשם ברכבת צ'יצ'יבו לנאגאטורו, כחצי שעה.",
-   "story": "מקדש צ'יצ'יבו מספר שראשיתו בימי הקיסר האגדי סוג'ין, כשמושל האזור הראשון התפלל כאן לאביו הקדמון, אל החוכמה. בימי הביניים התחבר לפולחן כוכב הצפון ובמשך שנים נקרא מיוקן. המבנה שעומד היום נבנה בפקודת טוקוגאווה איאיאסו, ובגילופים שלו יש נמר ששומר על ילדים ודרקון קשור בשלשלת, המיוחסים לאמן האגדי הידארי ג'ינגורו. פסטיבל הלילה שלו רשום באונסק\"ו כמורשת תרבותית.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 17,
+   "short": "Bonsai masterpieces and nurseries near Tokyo",
+   "desc": "A neighbourhood that bonsai growers built, with a city museum showing trees as artworks, some older than your grandmother. It asks nothing of you: a train, a flat walk, two quiet hours. Several nurseries still work in Bonsai-cho.",
    "do": [
     {
-     "t": "להתחיל במקדש",
-     "x": "לחפש את הנמר עם הגור ואת הדרקון הקשור מסביב לאולם."
+     "t": "Museum",
+     "x": "Each tree has a front. Stand before one and find it."
     },
     {
-     "t": "לרכבת לנאגאטורו",
-     "x": "תחנה קטנה, ורחוב חנויות שיורד לנהר."
+     "t": "Museum garden",
+     "x": "Move slowly among the outdoor trees."
     },
     {
-     "t": "לשבת על הסלעים",
-     "x": "ללכת לאורך איוואדאטאמי עד שמוצאים פינה."
-    },
-    {
-     "t": "שיט או קקיגורי",
-     "x": "לבחור לפי מזג האוויר. את השיט קונים ביום עצמו, בלי הזמנה."
+     "t": "Bonsai-cho",
+     "x": "Enter an open nursery quietly, touch nothing and ask before photos."
     }
    ],
-   "best": "יום חול בסתיו או באביב. בסופי שבוע של נובמבר וביום חם בקיץ הרחוב מהתחנה מתמלא.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "מטיילי יום מטוקיו, משפחות וזוגות. זרים מעטים.",
-   "duration": "יום"
-  },
-  {
-   "id": "omiya-bonsai",
-   "name": {
-    "he": "כפר הבונסאי של אומיה",
-    "local": "大宮盆栽美術館・盆栽村",
-    "en": "Omiya Bonsai Village"
-   },
-   "summary": "שכונה שמגדלי בונסאי בנו לעצמם, עם מוזיאון עירוני לעצים בני דורות. שעתיים שקטות, חצי שעה מטוקיו.",
-   "body": [
-    "זה אחד הטיולים הקטנים שאני הכי אוהבת להציע, כי הוא לא דורש כלום: רכבת, הליכה שטוחה ועצים זעירים שחלקם מבוגרים יותר מסבתא שלך. **מוזיאון הבונסאי העירוני** מציג אותם כמו יצירות אמנות, ולידו שכונת בונסאיצ'ו, שבה עדיין פועלות כמה משתלות.",
-    "במוזיאון כדאי לעמוד מול עץ אחד כמה דקות ולחפש את ה'חזית' שלו: לכל בונסאי יש צד שממנו הוא אמור להיראות. אחרי שלושה או ארבעה עצים מתחילים לראות את זה לבד, ואז זה נהיה מעניין באמת.",
-    "אחר כך יוצאים לרחובות. הם רחבים, ישרים ומלאים עצי דובדבן ומייפל, ==ומשתלה אחת פתוחה== שווה יותר מעוד אולם תצוגה. נכנסים בשקט, לא נוגעים, ושואלים לפני שמצלמים, כי אלה עסקים פרטיים ועצים יקרים מאוד.",
-    "המוזיאון **סגור בימי חמישי** (אלא אם זה חג) ובראש השנה. אפשר לחבר את הביקור למוזיאון הרכבות של אומיה, שילוב קצת מוזר שעובד."
+   "eat": [],
+   "story": "The 1923 earthquake damaged Tokyo's bonsai nurseries, and owners sought good soil, clean water and soot-free air here. Members had to keep at least ten trees, build single-storey houses, use hedges instead of walls and leave their gates open.",
+   "best": "Spring or autumn mornings, when street maples and cherries add colour.",
+   "tip": "In winter the museum shuts earlier, so see it before the nurseries. It combines oddly but well with the Railway Museum.",
+   "skip": null,
+   "getThere": "One stop from Omiya on the JR Utsunomiya line to Toro (土呂), then a short walk.",
+   "hours": "9:00-16:30, November to February until 16:00",
+   "closed": "Museum: Thursdays (except holidays) and year end",
+   "closedDays": [
+    {
+     "d": 4,
+     "part": true
+    }
    ],
-   "tip": "מנובמבר עד פברואר המוזיאון נסגר ב-16:00 ולא ב-16:30, אז בחורף תתחילי ממנו ורק אחר כך תסתובבי בין המשתלות.",
-   "category": "art",
-   "tags": [
-    "בונסאי",
-    "שכונה שקטה",
-    "אמנות"
-   ],
-   "coords": [
-    35.92855,
-    139.63354
-   ],
-   "address": "埼玉県さいたま市北区土呂町2-24-3",
+   "price": null,
+   "time": "2 to 3 hours",
+   "warn": null,
    "sources": [
     {
      "title": "さいたま市: 大宮盆栽美術館",
@@ -1646,211 +1461,259 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "שקט ואמנות בשכונה שמעטים מגיעים אליה. אם עצים לא מדברים אלייך, תוותרי.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת אומיה תחנה אחת בקו JR אוטסונומיה לתחנת טורו (土呂), ומשם הליכה קצרה.",
-   "story": "ברעידת האדמה הגדולה של 1923 נפגעו משתלות הבונסאי בטוקיו, ובעליהן חיפשו אדמה טובה, מים נקיים ואוויר בלי פיח. הם מצאו אותם כאן, בחורשות שמחוץ לאומיה, ובנו כפר מאפס. כדי להצטרף היה צריך להסכים לתנאים: להחזיק לפחות עשרה עצים, לבנות בית בקומה אחת, לגדר בצמחים ולא בחומה ולהשאיר את השער פתוח. עד היום הרחובות נראים כאילו מישהו עדיין שומר על הכללים.",
-   "do": [
-    {
-     "t": "המוזיאון",
-     "x": "להתחיל בתצוגה כדי ללמוד איך מסתכלים על עץ כזה."
-    },
-    {
-     "t": "הגן",
-     "x": "לעבור לאט בין העצים שבחוץ ולחפש את החזית של כל אחד."
-    },
-    {
-     "t": "בונסאיצ'ו",
-     "x": "ללכת ברחובות השכונה ולהיכנס למשתלה שהשער שלה פתוח."
-    }
-   ],
-   "best": "בבוקר, באביב או בסתיו, כשהמייפל והדובדבן ברחובות מוסיפים צבע.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "גמלאים יפנים, חובבי בונסאי מחו\"ל ומעט משפחות. שקט גם בסופי שבוע.",
-   "hours": "9:00-16:30, מנובמבר עד פברואר עד 16:00",
-   "closed": "ימי חמישי (חוץ מחגים) וסוף השנה",
-   "duration": "2-3 שעות",
-   "hidden": true
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "takasaki-daruma",
-   "name": {
-    "he": "מקדש הדארומה שורינזאן",
-    "local": "少林山達磨寺",
-    "en": "Shorinzan Daruma Temple"
-   },
-   "summary": "מקדש זן על גבעה, שנחשב למקום הולדתן של בובות הדארומה, עם אולם מלא בובות. קונים אחת, מציירים עין ומבקשים משאלה.",
-   "body": [
-    "דארומה היא הבובה האדומה, העגולה והזעופה שרואים בכל יפן: מציירים לה עין אחת כשמציבים מטרה ואת השנייה כשמשיגים אותה. המקדש הזה בטאקאסאקי רואה את עצמו כמקום שממנו זה התחיל, **והכניסה לשטח חופשית**.",
-    "באולם הדארומה (達磨堂) יש אוסף בובות מכל יפן ומחו\"ל, וכדאי להתעכב על ההבדלים ביניהן: יש עם זקן עבה, יש בצבעים אחרים, יש כאלה שבקושי מזהים. ליד המדפים מבינים כמה גרסאות יש לאותה בובה.",
-    "בשטח יש גם אולם קאנון עם גג קש בן כ-320 שנה, ובית קטן בשם סנשינטיי (洗心亭), ==שבו גר האדריכל הגרמני ברונו טאוט== יותר משנתיים אחרי שעזב את גרמניה הנאצית.",
-    "**ב-6 וב-7 בינואר** יש כאן יריד דארומה גדול. זה הזמן הכי חי והכי צפוף. ביום רגיל זה מקדש שקט על מדרון, עם מדרגות בדרך למעלה, ומי שמחפשת שקט תבוא ביום כזה."
+   "id": "nikko-tamozawa",
+   "en": "Tamozawa Imperial Villa",
+   "local": "日光田母沢御用邸記念公園",
+   "he": "וילת הקיסר בטאמוזאווה",
+   "ll": [
+    36.75254,
+    139.59134
    ],
-   "tip": "תבחרי גודל שאפשר לשאת ביד, כי היא צריכה לנסוע איתך הביתה.",
-   "category": "history",
-   "tags": [
-    "דארומה",
-    "מקדש זן",
-    "מסורת"
-   ],
-   "coords": [
-    36.32991,
-    138.95736
-   ],
-   "address": "群馬県高崎市鼻高町296",
-   "sources": [
-    {
-     "title": "るるぶ: 少林山達磨寺",
-     "url": "https://rurubu.jp/andmore/spot/80007590",
-     "lang": "ja"
-    },
-    {
-     "title": "達磨寺 (高崎市) - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E9%81%94%E7%A3%A8%E5%AF%BA_(%E9%AB%98%E5%B4%8E%E5%B8%82)",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "מנהג שאפשר לקחת הביתה ומקדש בלי תיירים. הוא רחוק, אז עדיף לשלב עם טומיאוקה או אונסן.",
-   "effort": "easy",
-   "months": [
-    1,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "מהיציאה המערבית של תחנת טאקאסאקי באוטובוס גורורין, קו שורינזאן, כ-32 דקות. מתחנת גונמה-יאווטה כ-18 דקות הליכה.",
-   "story": "בסוף המאה ה-18 היכה באזור רעב גדול, שנמשך כמה שנים. האב התשיעי של המקדש לימד את האיכרים להכין בובות מעיסת נייר לפי ציור דארומה שנהגו לחלק כקמע, כדי שיהיה להם מה למכור בחורף. הבובה מייצגת את בודהידהרמה, הנזיר שהביא את הזן לסין ושלפי האגדה ישב מול קיר שנים, ולכן היא עגולה וקמה תמיד כשמפילים אותה. מכאן צמח יריד הדארומה של טאקאסאקי.",
-   "do": [
-    {
-     "t": "לעלות למקדש",
-     "x": "מדרגות במדרון עד האולם הראשי, בקצב שנוח לך."
-    },
-    {
-     "t": "אולם הדארומה",
-     "x": "להשוות בין בובות ממקומות שונים."
-    },
-    {
-     "t": "סנשינטיי",
-     "x": "לחפש את הבית הקטן של טאוט בתוך השטח."
-    },
-    {
-     "t": "לבחור בובה",
-     "x": "לבקש הסבר איזו עין מציירים קודם, ולחשוב על מטרה לפני שקונים."
-    }
-   ],
-   "best": "יום חול רגיל לשקט, או 6-7 בינואר ליריד, ואז להגיע בבוקר.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "תושבי האזור ומתפללים יפנים. ביריד של ינואר המקום מלא לגמרי.",
-   "price": "הכניסה לשטח חופשית",
-   "hours": "9:00-17:00",
-   "duration": "שעה וחצי",
-   "hidden": true
-  },
-  {
-   "id": "ikaho-stone-steps",
-   "name": {
-    "he": "איקאהו אונסן ומדרגות האבן",
-    "local": "伊香保温泉 石段街",
-    "en": "Ikaho Onsen Stone Steps"
-   },
-   "summary": "עיירת מעיינות שבנויה סביב 365 מדרגות אבן, עם חנויות, דוכני ירי ובית מרחץ ציבורי. ערב של פעם בהרים.",
-   "body": [
-    "איקאהו היא רחוב אחד שעולה: **365 מדרגות אבן**, ומשני הצדדים פונדקים, חנויות מזכרות, דוכני ירי ובתי אוכל. מתחת למדרגות זורמים המים החמים ומתחלקים לפונדקים. בראש המדרגות יש מקדש קטן, ומעליו שביל קצר אל המקור.",
-    "זה טיפוס, אבל אפשר לעשות אותו בקטעים, כי בכל כמה מדרגות יש סיבה לעצור. מי שלא רוצה מדרגות בכלל שתחשוב פעמיים לפני שהיא באה, כי המדרגות הן כל העניין.",
-    "==איסידאן נו יו== הוא בית המרחץ העירוני, קצת מעל תחילת המדרגות מצד ימין, בבניין בסגנון מחסן. מחיר למבוגרת מחוץ לעיר ¥800, וסגור בימי שלישי השני והרביעי בחודש. נהוג להיכנס למים עירומים, בחדרים נפרדים, אחרי שטיפה יסודית.",
-    "המים כאן בגוון חום-זהוב, והמקומיים קוראים להם מי הזהב. הייתי מגיעה אחר הצהריים, מתרחצת, ויורדת כשהפנסים נדלקים."
-   ],
-   "tip": "אם לא תספיקי לחזור באותו יום, לינה כאן יקרה יחסית. אפשרות זולה יותר היא לישון בטאקאסאקי ולעלות לאיקאהו לכמה שעות.",
-   "category": "village",
-   "tags": [
-    "אונסן",
-    "מדרגות",
-    "עיירה ישנה"
-   ],
-   "coords": [
-    36.49767,
-    138.9164
-   ],
-   "address": "群馬県渋川市伊香保町伊香保",
-   "sources": [
-    {
-     "title": "るるぶ: 伊香保温泉浴場 石段の湯",
-     "url": "https://rurubu.jp/andmore/spot/80007811",
-     "lang": "ja"
-    },
-    {
-     "title": "伊香保温泉 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%A6%99%E4%BF%9D%E6%B8%A9%E6%B3%89",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "עיירה עם אופי ומרחץ זול, אם מדרגות ודרך ארוכה לא מפריעות לך.",
-   "effort": "easy",
+   "cat": "history",
+   "art": "palace",
+   "address": "栃木県日光市",
    "months": [
     1,
     2,
     3,
     4,
     5,
+    6,
+    9,
     10,
     11,
     12
    ],
-   "access": "מתחנת JR שיבוקאווה באוטובוס של קאנאצו לאיקאהו, 25 דקות. יורדים ב-石段街口 והולכים שתי דקות.",
-   "story": "שמה של איקאהו מופיע כבר בתשעה שירים באנתולוגיה הקדומה מאניושו. המדרגות עצמן קשורות למלחמה: לפי ההסבר המקובל, אחרי התבוסה הגדולה של שבט טאקדה בקרב נאגאשינו ב-1575 שימש המקום לריפוי לוחמים פצועים, וסנאדה מסאיוקי, וסאל של טאקדה קאטסויורי, ארגן את הבנייה במדרון כך שכל פונדק יקבל מים מהמקור. אתגר הנדסי שעובד בזכות כוח הכבידה.",
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 600,
+   "fame": 2,
+   "fit": 5,
+   "rank": 18,
+   "short": "Quiet 106-room wooden imperial summer palace",
+   "desc": "The opposite of Toshogu's colour: long corridors, tatami, painted doors and gardens framed by the rooms, almost free of tour groups. It is a kilometre from Nikko's red bridge, and a visit keeps you under a roof. Several buildings from different eras are joined into one, so watch ceilings and floors change.",
    "do": [
     {
-     "t": "לעלות לאט",
-     "x": "מתחתית המדרגות, עם עצירות בחנויות ובדוכני הירי."
+     "t": "Reception wing",
+     "x": "Taisho-era audience rooms with the most expensive materials."
     },
     {
-     "t": "להתרחץ",
-     "x": "באיסידאן נו יו, עם מגבת קטנה."
+     "t": "Emperor's rooms",
+     "x": "The oldest part, moved from Tokyo. Find the study and garden view."
     },
     {
-     "t": "עד המקדש",
-     "x": "בראש המדרגות, ומשם שביל קצר למקום שבו המים יוצאים."
-    },
-    {
-     "t": "לרדת בערב",
-     "x": "לאכול מנג'ו חם ולרדת לאוטובוס."
+     "t": "Garden",
+     "x": "Finish outside looking at the joined roofs."
     }
    ],
-   "best": "יום חול אחר הצהריים. בסופי שבוע ובחגים המדרגות צפופות. לבדוק את האוטובוס האחרון.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "זוגות, משפחות וקבוצות יפניות. מעט תיירים זרים.",
-   "price": "מרחץ ¥800",
-   "hours": "10:00-20:00",
-   "closed": "ימי שלישי השני והרביעי בחודש",
-   "duration": "חצי יום"
+   "eat": [],
+   "story": "It was built in 1899 for the sickly crown prince, later Emperor Taisho, using part of an Edo-period mansion dismantled in Tokyo and a local banker's house. In 1944 a schoolboy was evacuated here: the future Emperor Akihito, who returned with his wife in 2011.",
+   "best": "Late lunchtime after Toshogu, or a rainy day.",
+   "tip": "At certain times guided tours go up to the usually closed third-floor viewing room.",
+   "skip": null,
+   "getThere": "Tobu bus from Tobu-Nikko towards Chuzenji Onsen, Yumoto Onsen or Kiyotaki to 日光田母沢御用邸記念公園, a minute from the gate.",
+   "hours": "April-October 9:00-17:00 (entry until 16:00), November-March 9:00-16:30 (until 15:45)",
+   "closed": "Tuesdays (next day if a holiday) except busy spring, mid-August, autumn and early January; also year end",
+   "closedDays": [
+    {
+     "d": 2
+    }
+   ],
+   "price": "¥600 per adult",
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "日光田母沢御用邸記念公園: 公園概要",
+     "url": "https://www.park-tochigi.com/tamozawa/overview",
+     "lang": "ja"
+    },
+    {
+     "title": "日光田母沢御用邸記念公園: アクセス",
+     "url": "https://www.park-tochigi.com/tamozawa/access",
+     "lang": "ja"
+    },
+    {
+     "title": "日光田母沢御用邸記念公園 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E7%94%B0%E6%AF%8D%E6%B2%A2%E5%BE%A1%E7%94%A8%E9%82%B8%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "sawara-ino",
+   "en": "Ino Tadataka Museum",
+   "local": "伊能忠敬記念館",
+   "he": "מוזיאון אינו טאדאטאקה",
+   "ll": [
+    35.88839,
+    140.49717
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "千葉県香取市佐原",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 3,
+   "rank": 19,
+   "short": "The retiree who mapped Japan on foot",
+   "desc": "A small museum across the canal from Ino Tadataka's house, in a new building styled as a storehouse. It shows his instruments, letters, notebooks and maps, with 2,345 items together a National Treasure. An hour is enough, though map lovers stay longer. Good in rain.",
+   "do": [
+    {
+     "t": "Map and satellite",
+     "x": "Watch his map swap with a satellite image."
+    },
+    {
+     "t": "Big maps",
+     "x": "Find somewhere you have travelled and compare the coastline."
+    },
+    {
+     "t": "Old house",
+     "x": "Cross the river to see his home and storehouse."
+    }
+   ],
+   "eat": [],
+   "story": "Ino ran and rescued a family business in Sawara, retired at 50, moved to Edo and studied under a younger astronomer. Wanting to know the size of the Earth, he got permission to survey Hokkaido's coast, then carried on for 17 years across Japan.",
+   "best": "A rainy day, or between the boat and a meal.",
+   "tip": "The old house faces the boat pier, so visit before you sail. Some labels are Japanese only; a camera translation app helps.",
+   "skip": null,
+   "getThere": "Beside the Ono canal in Sawara, about 15 minutes on foot from JR Sawara Station.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "伊能忠敬記念館 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%83%BD%E5%BF%A0%E6%95%AC%E8%A8%98%E5%BF%B5%E9%A4%A8",
+     "lang": "ja"
+    },
+    {
+     "title": "まるごとe! ちば: 舟めぐりと周辺",
+     "url": "https://maruchiba.jp/spot/detail_12514.html",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "utsunomiya-oyaji",
+   "en": "Oya-ji",
+   "local": "大谷寺",
+   "he": "מקדש אויה במערה",
+   "ll": [
+    36.59642,
+    139.8209
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "栃木県宇都宮市大谷町",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 20,
+   "short": "Buddhas carved into a cliff temple",
+   "desc": "The cliff is the temple roof. Inside stands a thousand-armed Kannon about four metres high, carved in the rock, with three more groups of Buddhas, not behind museum glass. Photos are banned, so people really look. A short, quiet add-on to the quarry.",
+   "do": [
+    {
+     "t": "Kannon hall",
+     "x": "Look for the 42 main arms and traces of colour and gold."
+    },
+    {
+     "t": "Other Buddhas",
+     "x": "Follow the wall: some well kept, others nearly gone."
+    },
+    {
+     "t": "Peace Kannon",
+     "x": "Outside in the park, a modern figure 26 metres high."
+    }
+   ],
+   "eat": [],
+   "story": "A young man buried curled up here about 11,000 years ago shows people lived under this cliff long before Buddhism. Tradition credits the Kannon to the monk Kukai in 810; scholars date the carvings to the 10th to 13th centuries. They were once painted and gilded.",
+   "best": "Straight after the quarry, on any day but Thursday.",
+   "tip": "Arriving late in winter? Come here first, as entry stops at 16:10. Speak quietly and take off your hat. The combined day pass includes entry.",
+   "skip": null,
+   "getThere": "About 10 minutes on foot from the quarry museum. From Utsunomiya Station, Kanto bus towards Oya.",
+   "hours": null,
+   "closed": "Thursdays, and 26-31 December",
+   "closedDays": [
+    {
+     "d": 4
+    }
+   ],
+   "price": null,
+   "time": "40 minutes",
+   "warn": null,
+   "sources": [
+    {
+     "title": "大谷寺 (宇都宮市) - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B0%B7%E5%AF%BA_(%E5%AE%87%E9%83%BD%E5%AE%AE%E5%B8%82)",
+     "lang": "ja"
+    },
+    {
+     "title": "大谷磨崖仏 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B0%B7%E7%A3%A8%E5%B4%96%E4%BB%8F",
+     "lang": "ja"
+    },
+    {
+     "title": "大谷資料館 参觀指南 (watabi)",
+     "url": "https://watabi.org/articles/oya-history-museum-guide",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   }
  ],
  "routes": [
   {
    "id": "nikko-one-day",
-   "title": "ניקו ביום אחד",
-   "summary": "טושוגו בבוקר ווילת הקיסר אחר הצהריים.",
+   "title": "Nikko in one day",
+   "summary": "Toshogu in the morning, the imperial villa in the afternoon.",
    "months": [
     1,
     3,
@@ -1864,48 +1727,19 @@
    ],
    "days": [
     {
-     "title": "זהב ואז עץ",
-     "main": "tokyo-nikko-toshogu",
-     "also": [
+     "title": "Gold, then wood",
+     "text": "Take a morning train from Asakusa and a bus to the shrines for two hours at Toshogu. Continue about a kilometre west to the villa. Back to Tokyo towards evening. Avoid Tuesday, when the villa usually shuts.",
+     "stops": [
+      "tokyo-nikko-toshogu",
       "nikko-tamozawa"
-     ],
-     "text": "רכבת בוקר מאסאקוסה, אוטובוס למקדשים ושעתיים בטושוגו. משם ממשיכים מערבה לווילה, כקילומטר, ברגל או באוטובוס. חוזרים לטוקיו לקראת ערב. לא ביום שלישי, אז הווילה סגורה ברוב השנה."
-    }
-   ]
-  },
-  {
-   "id": "nikko-two-days",
-   "title": "יומיים בניקו",
-   "summary": "מקדשים ביום הראשון, אגם ומפל ביום השני.",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "days": [
-    {
-     "title": "המקדשים",
-     "main": "tokyo-nikko-toshogu",
-     "also": [
-      "nikko-tamozawa"
-     ],
-     "text": "מגיעים מוקדם, טושוגו והווילה בקצב רגוע, ולנים ליד התחנה. לא ביום שלישי."
-    },
-    {
-     "title": "למעלה לאגם",
-     "main": "nikko-kegon",
-     "text": "אוטובוס של כ-50 דקות לצ'וזנג'י. מפל, מעלית והליכה על שפת האגם, וחוזרים לרכבת אחר הצהריים.",
-     "also": []
+     ]
     }
    ]
   },
   {
    "id": "ashikaga-winter",
-   "title": "אשיקאגה: לימוד ואורות",
-   "summary": "בית ספר עתיק בצהריים, גן מואר בערב.",
+   "title": "Ashikaga: school and lights",
+   "summary": "An old school at lunchtime, a lit garden in the evening.",
    "months": [
     1,
     2,
@@ -1917,19 +1751,19 @@
    ],
    "days": [
     {
-     "title": "אשיקאגה",
-     "main": "ashikaga-flower",
-     "also": [
+     "title": "Ashikaga",
+     "text": "Start at the school around 13:00 and stay an hour. Then ride the Ryomo line from Ashikaga Station to the flower park, arriving while it is still light. Not on the third Wednesday of the month.",
+     "stops": [
+      "ashikaga-flower",
       "ashikaga-gakko"
-     ],
-     "text": "מתחילים בבית הספר סביב 13:00 ונשארים שעה. אחר כך ברכבת בקו ריומו מתחנת אשיקאגה לתחנת פארק הפרחים. מגיעים כשעוד אור. לא ביום רביעי השלישי בחודש."
+     ]
     }
    ]
   },
   {
    "id": "oya-rain",
-   "title": "יום גשום או לוהט: אויה",
-   "summary": "מחצבה קרירה, מקדש תחת מצוק וגיוזה.",
+   "title": "Rain or heat: Oya",
+   "summary": "A cool quarry, a cliff temple and gyoza.",
    "months": [
     1,
     2,
@@ -1946,19 +1780,19 @@
    ],
    "days": [
     {
-     "title": "מתחת לסלע",
-     "main": "utsunomiya-oya",
-     "also": [
+     "title": "Under the rock",
+     "text": "Bus from Utsunomiya, spend an hour in the quarry wearing a coat, walk 10 minutes to the temple, then head back for gyoza. Not Thursday, nor Tuesday in winter.",
+     "stops": [
+      "utsunomiya-oya",
       "utsunomiya-oyaji"
-     ],
-     "text": "אוטובוס מאוטסונומיה, שעה במחצבה עם מעיל, עשר דקות ברגל למקדש, וחזרה לגיוזה בעיר. לא בחמישי, ובחורף גם לא בשלישי."
+     ]
     }
    ]
   },
   {
    "id": "gunma-steps-daruma",
-   "title": "גונמה: דארומה ומדרגות",
-   "summary": "בובת משאלות בבוקר ומרחץ בהרים אחר הצהריים.",
+   "title": "Gunma: daruma and steps",
+   "summary": "A wishing doll in the morning, a mountain bath after.",
    "months": [
     3,
     4,
@@ -1968,12 +1802,42 @@
    ],
    "days": [
     {
-     "title": "מטאקאסאקי להרים",
-     "main": "takasaki-daruma",
-     "also": [
+     "title": "Takasaki to the mountains",
+     "text": "Take the morning bus from Takasaki to the daruma temple for 90 minutes, then train to Shibukawa and bus to Ikaho for steps and a bath. Catch the last bus. Skip second and fourth Tuesdays.",
+     "stops": [
+      "takasaki-daruma",
       "ikaho-stone-steps"
-     ],
-     "text": "בבוקר אוטובוס מטאקאסאקי למקדש הדארומה, ושעה וחצי שם. אחר כך ברכבת לשיבוקאווה ובאוטובוס לאיקאהו. מדרגות, מרחץ, וחוזרים לפני האוטובוס האחרון. לא בשלישי השני או הרביעי בחודש."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nikko-two-days",
+   "title": "Two days in Nikko",
+   "summary": "Shrines on day one, lake and waterfall on day two.",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "The shrines",
+     "text": "Arrive early and take Toshogu and the villa at an easy pace, then sleep near the station. Do not choose a Tuesday.",
+     "stops": [
+      "tokyo-nikko-toshogu",
+      "nikko-tamozawa"
+     ]
+    },
+    {
+     "title": "Up to the lake",
+     "text": "Ride the bus about 50 minutes to Chuzenji for the falls, the lift and a lakeside walk, then return for an afternoon train.",
+     "stops": [
+      "nikko-kegon"
+     ]
     }
    ]
   }

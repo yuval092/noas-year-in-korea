@@ -1,166 +1,206 @@
 {
  "id": "seoul-west",
- "vibe": "שווקים של שכונה, מוזיאונים גדולים, מסגריות עם גלריות, איים ופארקים על ההאן וערבים בסמטאות",
- "intro": [
-  "מערב ומרכז סיאול הם החלק שבו העיר חיה את היומיום שלה. יש כאן שווקים שקונים בהם ארוחת ערב, שכונות על מדרונות, מסגד על גבעה, רובע של מסגריות שאמנים נכנסו אליו, קמפוסים, ושניים מהמוזיאונים שהכי שווה להכיר בארץ. האוכל זול כשמתרחקים מהרחובות המצטלמים, והסאבוויי מגיע כמעט לכל מקום.",
-  "יונגסאן והאנאם הם לימים של מוזיאון. הפג'ונג, מאנגוון ויונאם לימים איטיים של שוק וקפה. לאורך ההאן יש אי שהפך לגן והר אשפה שהפך לשדה עשב. יואידו, אי המשרדים, מעניין בעיקר באביב או כשיורד גשם.",
-  "המרחקים גדולים, ומעבר מקצה לקצה אוכל זמן וכוח. תבחרי צד אחד ביום, עם דבר מרכזי אחד, ואת הערב תשאירי לשוק, לנהר או לסמטה עם בירה. לגנגנאם ולג'מסיל יש עמוד נפרד."
+ "c": "kr",
+ "area": "seoul",
+ "en": "West Seoul",
+ "local": "마포·용산·을지로",
+ "he": "מערב סיאול: הונגדה, יונגסאן ואולג'ירו",
+ "pin": [
+  37.52,
+  126.92
  ],
- "forYou": {
-  "score": 4,
-  "why": "אוכל, שווקים, אמנות, היסטוריה מודרנית ופינות שקטות על הנהר, רובן בהליכות קצרות. ארמונות וסמטאות האנוק נמצאים באזור ההיסטורי, והמרחקים כאן גדולים."
- },
- "climate": {
-  "station": "סיאול",
-  "url": "https://en.wikipedia.org/wiki/Seoul",
-  "months": [
-   [
-    2.1,
-    56,
-    17
-   ],
-   [
-    5.1,
-    55,
-    28
-   ],
-   [
-    11,
-    55,
-    37
-   ],
-   [
-    17.9,
-    55,
-    73
-   ],
-   [
-    23.6,
-    60,
-    104
-   ],
-   [
-    27.6,
-    66,
-    130
-   ],
-   [
-    29,
-    76,
-    414
-   ],
-   [
-    30,
-    74,
-    348
-   ],
-   [
-    26.2,
-    66,
-    142
-   ],
-   [
-    20.2,
-    62,
-    52
-   ],
-   [
-    11.9,
-    60,
-    51
-   ],
-   [
-    4.2,
-    58,
-    23
-   ]
+ "tagline": "Local markets, big museums, river parks, metalwork alleys and late nights",
+ "intro": "West and central Seoul is where the city lives its daily life: dinner markets, hillside neighbourhoods, campuses, metal workshops turned art quarter and two of Korea's most worthwhile museums. Food is cheap away from the photogenic streets.",
+ "weather": "April, May, October and early November are easiest. July and August are very humid and rainy, so save them for museums and malls. January is cold.",
+ "climate": [
+  [
+   2.1,
+   56,
+   17
   ],
-  "note": "אפריל, מאי, אוקטובר ותחילת נובמבר הכי נוחים. יולי ואוגוסט חמים, לחים וגשומים מאוד, אז תשמרי אותם למוזיאונים ולקניונים. בינואר קר ויבש."
+  [
+   5.1,
+   55,
+   28
+  ],
+  [
+   11,
+   55,
+   37
+  ],
+  [
+   17.9,
+   55,
+   73
+  ],
+  [
+   23.6,
+   60,
+   104
+  ],
+  [
+   27.6,
+   66,
+   130
+  ],
+  [
+   29,
+   76,
+   414
+  ],
+  [
+   30,
+   74,
+   348
+  ],
+  [
+   26.2,
+   66,
+   142
+  ],
+  [
+   20.2,
+   62,
+   52
+  ],
+  [
+   11.9,
+   60,
+   51
+  ],
+  [
+   4.2,
+   58,
+   23
+  ]
+ ],
+ "station": {
+  "name": "סיאול",
+  "url": "https://en.wikipedia.org/wiki/Seoul"
  },
- "gettingThere": [
+ "getThere": [
   {
-   "from": "סיאול",
-   "how": "הכול בתוך העיר. קו 2 עובר בהונגדה, בהפג'ונג, בשינצ'ון ובמונלה, קו 6 במאנגוון, באיטאוון ובהאנגאנגג'ין, וקו 9 ביואידו, בסאניודו, בנוריאנגג'ין ובמאגוק."
+   "from": "Seoul",
+   "how": "Line 2 serves Hongdae, Hapjeong, Sinchon and Mullae; line 6 Mangwon, Itaewon and Hangangjin; line 9 Yeouido, Seonyudo, Noryangjin and Magok."
   }
  ],
- "gettingAround": "סאבוויי ואוטובוסים. למדרונות כמו האבאנגצ'ון קחי מיניבוס שכונתי. למפות השתמשי ב-Naver Map, שעובד באנגלית. בתוך כל שכונה הולכים ברגל.",
+ "getAround": "Subway and buses, plus local minibuses for slopes such as Haebangchon. Walk within each neighbourhood. Distances across the area are long, so pick one side a day with one main thing.",
  "stay": [
   {
-   "area": "מאנגוון, הפג'ונג והונגדה",
-   "why": "צעיר, הרבה קפה ואוכל זול, וקרוב לשוק ולנהר. בהונגדה רועש בלילה, אז עדיף חדר ברחוב צדדי ומואר ליד תחנה, לא מעל בר."
+   "area": "Mangwon, Hapjeong and Hongdae",
+   "why": "Young, with cheap food and cafes near the market and river. Hongdae is noisy, so choose a lit side street by a station, not above a bar."
   },
   {
-   "area": "יונגסאן, סביב תחנות קו 6",
-   "why": "מרכזי ושקט יותר, ונוח למוזיאון ולשוק יונגמון. לפני שאת סוגרת, תבדקי שהחדר לא נמצא בראש עלייה תלולה."
+   "area": "Yongsan, near line 6 stations",
+   "why": "Central and quieter, handy for the museum and Yongmun Market. Before booking, check the room isn't at the top of a steep hill."
   }
  ],
  "food": [
   {
-   "he": "מול-טוק ועוגת דגים",
+   "name": "Mul-tteok and fishcake",
    "local": "물떡 · 어묵",
-   "text": "מקלות עוגת אורז ודג שמתבשלים בציר. אוכלים בעמידה ליד הדוכן, למשל בשוק יונגמון."
+   "text": "Skewers of rice cake and fishcake simmered in broth. Eat standing at a stall, for example in Yongmun Market."
   },
   {
-   "he": "מרק דם קרוש",
+   "name": "Clotted blood soup",
    "local": "선지해장국",
-   "text": "מרק חריף ומחמם עם קוביות דם שור קרוש, אוכלים אותו בבוקר אחרי ערב ארוך. בשוק יונגמון מגישים אותו מ-1948."
+   "text": "Spicy, warming soup with cubes of ox blood, a morning-after dish. Yongmun Market has served it since 1948."
   },
   {
-   "he": "מרק סונדה",
+   "name": "Sundae soup",
    "local": "순대국",
-   "text": "מרק עם נקניק דם ממולא. מנה זולה ומשביעה של שווקים."
+   "text": "Soup with stuffed blood sausage. A cheap, filling market dish."
   },
   {
-   "he": "נוגארי ובירה",
+   "name": "Nogari and beer",
    "local": "노가리",
-   "text": "דג קטן מיובש וקלוי, מלווה לבירה קרה בסמטאות אולג'ירו."
+   "text": "Small dried, grilled fish with cold beer in the Euljiro alleys."
   },
   {
-   "he": "סלט חלזון ים",
+   "name": "Sea snail salad",
    "local": "골뱅이무침",
-   "text": "חלזונות ים ברוטב חריף וחמוץ, המנה של סמטת החלזונות באולג'ירו. מתאים לשיתוף."
+   "text": "Sea snails in a spicy, sour sauce, the dish of Euljiro's snail alley. Good to share."
   },
   {
-   "he": "סשימי משוק הדגים",
+   "name": "Fish market sashimi",
    "local": "회",
-   "text": "בוחרים בדוכן בנוריאנגג'ין ואוכלים במסעדה בשוק או בחדר. תחליטי כמה להוציא עוד לפני השקילה."
-  }
- ],
- "meet": [
-  {
-   "title": "סדנה במונלה",
-   "text": "בכפר האמנים יש סדנאות עץ, כסף, קוסמטיקה ותפירה בשיעור חד פעמי, בתשלום. קבוצה קטנה סביב שולחן היא דרך קלה להתחיל שיחה.",
-   "url": "https://mediahub.seoul.go.kr/archives/2013479"
+   "text": "Choose at a Noryangjin stall, eat at a market restaurant or your room. Decide your spend before weighing."
   }
  ],
  "places": [
   {
    "id": "seoul-national-museum",
-   "name": {
-    "he": "המוזיאון הלאומי של קוריאה",
-    "local": "국립중앙박물관",
-    "en": "National Museum of Korea"
-   },
-   "summary": "האוסף הגדול בקוריאה. לא חייבים להקדיש לו יום שלם: בוחרים שני נושאים ויוצאים. ב-2027 צפויה להתחיל גבייה בכניסה.",
-   "body": [
-    "אם את רוצה להבין את הארמונות והמקדשים שתראי בהמשך, זה המקום להתחיל. נכון לסוף 2026 התצוגה הקבועה בחינם. הממשלה מתכננת **לגבות כניסה מ-2027**, כנראה עד ₩10,000, והמועד והמחיר עוד לא נסגרו.",
-    "אל תנסי לראות הכול, הרגליים ייגמרו לפני הסקרנות. שני נושאים, למשל שילה והקרמיקה, ואת השאר לפעם אחרת.",
-    "ביום גשום או לוהט זה אחד הפתרונות הכי טובים בסיאול: הכול מקורה וממוזג. על תערוכות מיוחדות משלמים בנפרד, אז תציצי מה מוצג ותחליטי.",
-    "כאן הסדר ההיסטורי מסתדר בראש. אחרי ביקור אחד השמות שילה, באקג'ה, גוריו וג'וסון מפסיקים להתבלבל, וכל שלט בארמון או במקדש נהיה מובן יותר. הייתי מבקרת כאן לפני הטיולים לקיונגג'ו ולבויאו."
-   ],
-   "tip": "תאכלי לפני הכניסה, ותתחילי מהקומה של הנושא שהכי מעניין אותך, כל עוד יש לך כוח לקרוא את ההסברים.",
-   "category": "art",
-   "tags": [
-    "מוזיאון",
-    "גשם",
-    "היסטוריה",
-    "ערב פתוח"
-   ],
-   "coords": [
+   "en": "National Museum of Korea",
+   "local": "국립중앙박물관",
+   "he": "המוזיאון הלאומי של קוריאה",
+   "ll": [
     37.52396,
     126.98031
    ],
+   "cat": "art",
+   "art": "museum",
    "address": "서울특별시 용산구 서빙고로 137",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 5,
+   "fit": 5,
+   "rank": 1,
+   "short": "Korea's largest collection, take it slowly",
+   "desc": "Start here to make sense of the palaces and temples you will see later; Silla, Baekje, Goryeo and Joseon stop blurring together. It is all indoors, so it suits rainy or hot days. Choose two themes, not everything. Special exhibitions cost extra.",
+   "do": [
+    {
+     "t": "Silla gold",
+     "x": "Crowns and jewellery from the Gyeongju tombs, worth seeing before you go there."
+    },
+    {
+     "t": "Goryeo celadon",
+     "x": "Look closely at the inlaid decoration on the greenish wares."
+    },
+    {
+     "t": "The garden",
+     "x": "Stone pagodas and a pond, open 7:00-22:00 even without going in."
+    }
+   ],
+   "eat": [],
+   "story": "Founded in 1909 in Changgyeonggung Palace, the museum kept moving: to Busan in the Korean War, then palaces, then the former Japanese government building until its demolition. Only in 2005 did it get its present home, on land returned from the American base in Yongsan.",
+   "best": "Wednesday or Saturday afternoon, when it stays open late (last entry 20:30). School holidays and weekends are full.",
+   "tip": "Eat before you go in and start on the floor that interests you most, while you still have energy to read.",
+   "skip": "Starting at the first hall and working through in order. After an hour you will be done in.",
+   "getThere": "Subway to Ichon Station (이촌), then walk to the museum.",
+   "hours": "9:30-17:30; Wednesday and Saturday until 21:00",
+   "closed": "1 January, Seollal, Chuseok, and the first Monday of March, June, September and December",
+   "closedDays": [
+    {
+     "d": 1,
+     "n": [
+      1
+     ],
+     "m": [
+      3,
+      6,
+      9,
+      12
+     ]
+    }
+   ],
+   "price": "Permanent exhibition free as of late 2026; a fee is planned from 2027, date and price unconfirmed",
+   "time": "3 hours",
+   "warn": null,
    "sources": [
     {
      "title": "국립중앙박물관 관람안내",
@@ -178,183 +218,68 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-26",
-   "fit": 5,
-   "fitWhy": "היסטוריה ואמנות, אפשר לשבת כשרוצים, ופתוח בערב פעמיים בשבוע.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי לתחנת איצ'ון (이촌), שממנה הולכים ברגל אל המוזיאון.",
-   "price": "התצוגה הקבועה חינם (נכון לסוף 2026). ב-2027 מתוכנן תשלום, המועד והמחיר טרם נקבעו",
-   "hours": "9:30-17:30, ברביעי ובשבת עד 21:00",
-   "closed": "1 בינואר, סולאל, צ'וסוק, ויום שני הראשון של מרץ, יוני, ספטמבר ודצמבר",
-   "duration": "3 שעות",
-   "rain": true,
-   "story": "המוזיאון התחיל ב-1909 בארמון צ'אנגגיונג, ומאז עבר דירה שוב ושוב. במלחמת קוריאה פונה לבוסאן, אחר כך ישב בארמונות, ומ-1986 בבניין הממשל היפני לשעבר. כשהוחלט להרוס את הבניין ב-1995, האוסף נדד שוב. רק ב-2005 הוא קיבל את הבית הנוכחי, על קרקע שהוחזרה מהבסיס האמריקאי ביונגסאן.",
-   "do": [
-    {
-     "t": "לבחור מראש",
-     "x": "להחליט בכניסה על שני אולמות ולא לסטות."
-    },
-    {
-     "t": "שילה",
-     "x": "כתרי הזהב והתכשיטים מקברי קיונגג'ו, טוב לראות לפני שנוסעים לשם."
-    },
-    {
-     "t": "קרמיקה",
-     "x": "כלי הסלאדון הירקרק של גוריו. להסתכל מקרוב על העיטורים המשובצים."
-    },
-    {
-     "t": "הגן",
-     "x": "בחוץ יש פגודות אבן ובריכה. הוא פתוח 7:00-22:00 גם בלי להיכנס."
-    }
-   ],
-   "best": "רביעי או שבת אחר הצהריים, כשפתוח עד 21:00 (כניסה אחרונה 20:30). בחופשות בתי הספר ובסופי שבוע מלא.",
-   "skip": "להתחיל מהאולם הראשון ולהתקדם לפי הסדר. אחרי שעה תהיי גמורה.",
-   "shot": "מהרחבה הגדולה בין שני האגפים, שממסגרת את מגדל נאמסאן.",
-   "fame": 5,
-   "touristy": 2,
-   "crowd": "בעיקר קוריאנים: כיתות, משפחות וזוגות. זרים יש, אבל הבניין גדול ובולע את כולם."
-  },
-  {
-   "summary": "מוזיאון ענק וחינמי על מלחמות קוריאה, עם טנקים ומטוסים בחצר ורוב התצוגה תחת גג.",
-   "body": [
-    "השם מטעה: זו לא אנדרטה אלא מוזיאון גדול, **בכניסה חופשית**. אם את רוצה להבין למה יש בקוריאה גבול סגור ושירות צבאי, זה המקום. חלק ניכר מהתצוגה עוסק במלחמת קוריאה, ואחריה הרבה דברים בעיר נראים אחרת.",
-    "הוא גדול מדי לפעם אחת. הייתי הולכת ישר לאולמות של מלחמת קוריאה, מסיימת בחוץ בין המטוסים, ומדלגת בלי רגשי אשם על מה שקדם למאה ה-20 אם כבר היית במוזיאון הלאומי. מי שציוד צבאי משעמם אותה תמצא כאן בעיקר את הסיפור של אזרחים, פליטים וחלוקה.",
-    "מתחנת סאמגאקג'י זו הליכה של כמה דקות, והמוזיאון הלאומי באותו רובע. שני מוזיאונים ביום אחד זה הרבה, אז תבחרי.",
-    "מה שכן שווה תשומת לב הם התצלומים והחפצים הקטנים של אנשים רגילים מתקופת המלחמה, כי הם מסבירים את הדור של הסבים והסבתות של החברים הקוריאנים שלך. מי שמתכננת סיור ל-DMZ תרוויח הרבה אם תבוא לכאן קודם."
-   ],
-   "story": "המבנה עומד על הקרקע שבה ישב בעבר מטה צבא היבשה, ונפתח לקהל ב-1994. במסדרונות שמשני צדי הבניין חקוקים שמותיהם של יותר מ-200,000 חיילים קוריאנים וחיילי או״ם שנפלו. בחצר עומד פסל האחים, שנעשה כסמל לחלוקה ולפיוס, ואנשים נעצרים לידו גם בלי לדעת את הסיפור.",
-   "do": [
-    {
-     "t": "פסל הכניסה והדגלים",
-     "x": "ברחבה עומדים פסלי חיילים מסתערים ודגלי המדינות שלחמו במלחמת קוריאה."
-    },
-    {
-     "t": "מסדרונות השמות",
-     "x": "לפני שנכנסים, ללכת לאורך לוחות השמות שבאגפים. זה החלק השקט של המקום."
-    },
-    {
-     "t": "אולמות מלחמת קוריאה",
-     "x": "הם מתחילים בקומה 2 וממשיכים בקומה 3, שם גם חלקן של מדינות האו״ם. כאן שווה להשקיע את רוב הזמן."
-    },
-    {
-     "t": "ספינת הצב",
-     "x": "באולם המרכזי יש שחזור של 거북선, ספינת הקרב המשוריינת מהמלחמה מול יפן."
-    },
-    {
-     "t": "החצר",
-     "x": "לסיום, טנקים, טילים ומטוסי תובלה על הדשא, ולידם פסל האחים."
-    }
-   ],
-   "best": "בבוקר, עם ראש רענן. ביום שני סגור, ואם חג נופל על שני הוא נסגר ביום החול הראשון שאחריו.",
-   "skip": "לנסות לעבור על כל ששת אולמות התצוגה. אחרי שעתיים כבר לא קוראים כלום.",
-   "shot": "מהרחבה שלפני הכניסה, כששלט האבן בחזית ומגדל נאמסאן מאחור.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "משפחות קוריאניות, ילדים בקבוצות ותיירים זרים. הוא גדול, ולכן גם ביום עמוס יש פינות ריקות.",
-   "tip": "אם את רוצה הדרכה, הזמיני מראש באתר הרשמי. בלי מדריך, תתחילי מהאולם של 1950 ולא לפי סדר הבניין.",
-   "category": "history",
-   "tags": [
-    "מלחמת קוריאה",
-    "מוזיאון",
-    "חינם",
-    "גשם"
-   ],
-   "coords": [
-    37.53597,
-    126.97729
-   ],
-   "address": "서울특별시 용산구 이태원로 29",
-   "sources": [
-    {
-     "title": "전쟁기념관",
-     "url": "https://www.warmemo.or.kr/front/main.do",
-     "lang": "ko"
-    },
-    {
-     "title": "외국인 친구와 꼭 가봐야 할 서울 명소, 전쟁기념관",
-     "url": "https://mediahub.seoul.go.kr/archives/2017190",
-     "lang": "ko"
-    },
-    {
-     "title": "6월 호국보훈의 달, 전쟁기념관",
-     "url": "https://mediahub.seoul.go.kr/archives/2018506",
-     "lang": "ko"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "היסטוריה מודרנית, חינם ומתאים לגשם. נושא כבד.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי קו 4 או 6 לתחנת סאמגאקג'י (삼각지), יציאה 12, כ-3 עד 5 דקות ברגל.",
-   "price": "חינם, חוץ מחלק מהתערוכות המיוחדות",
-   "priceAmount": 0,
-   "hours": "9:30-18:00, עדיף להיכנס עד 17:00",
-   "closed": "ימי שני",
-   "duration": "שעתיים-שלוש",
-   "rain": true,
-   "id": "seoul-war-memorial",
-   "name": {
-    "he": "אנדרטת המלחמה",
-    "local": "전쟁기념관",
-    "en": "War Memorial of Korea"
-   },
-   "checked": "2026-12-26"
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://www.museum.go.kr/MUSEUM/contents/M0101000000.do?menuId=tour-guidance",
+    "title": "국립중앙박물관 관람안내"
+   }
   },
   {
    "id": "seoul-hongdae-busking",
-   "name": {
-    "he": "ערב בהונגדה",
-    "local": "홍대 거리",
-    "en": "Hongdae busking and coin karaoke"
-   },
-   "summary": "ערב של הופעות רחוב ברחוב האדום של הונגדה, ואחר כך שיר או שניים בתא קריוקי קטן. זול ואפשר לגמרי לבד.",
-   "body": [
-    "להופעות רחוב לכי לקטעים R1 ו-R2 של הרחוב האדום (레드로드), ליד יציאה 9. אין תוכנית קבועה שאפשר לסמוך עליה, אז עוברים בין המעגלים ונעצרים איפה שטוב.",
-    "אחר כך ==קריוקי מטבעות (코인노래방)==: תא קטן, משלמים לפי שירים, **מ-₩500 לשיר**. זה נוח לבוא אליו לבד, בלי חדר גדול ובלי שעה מינימום. בהונגדה זה יקר יותר מבשכונות רגילות.",
-    "אם רועש לך מדי, תברחי ליונאם, כמה דקות צפונה.",
-    "מה לצפות: הרבה להקות ריקוד שמבצעות כוריאוגרפיות של קיי-פופ, כמה זמרים עם גיטרה וקהל שמקיף אותם במעגל. אין כרטיס ואין חובה לשלם. מחוץ לרחוב יש חנויות בגדים זולות, ביתני צילום ומדבקות ואוכל רחוב, כך שקל להעביר שם שלוש שעות בלי להחליט כלום.",
-    "את האוכל עדיף לסגור בסמטאות הצדדיות, שם זול ורגוע יותר מברחוב הראשי. בחורף ובגשם יש פחות הופעות, ואז הערב הופך לקריוקי וקניות."
-   ],
-   "tip": "תתחילי בהופעות ותשאירי את הקריוקי לסוף. כך את לא תקועה בתא בזמן שבחוץ קורה משהו, ומגיעה אליו כשכבר בא לך לשיר.",
-   "category": "night",
-   "tags": [
-    "קיי-פופ",
-    "הופעות רחוב",
-    "קריוקי",
-    "חיי לילה"
-   ],
-   "coords": [
+   "en": "Hongdae busking and coin karaoke",
+   "local": "홍대 거리",
+   "he": "ערב בהונגדה",
+   "ll": [
     37.55672,
     126.92456
    ],
+   "cat": "night",
+   "art": "city",
    "address": "서울특별시 마포구 서교동 348-24",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 2,
+   "short": "Street shows, then solo coin karaoke",
+   "desc": "Dance crews doing K-pop routines and singers with guitars draw circles of people, with no ticket or payment required. Cheap clothes shops, photo booths and street food make three hours easy. Winter and rain mean fewer performers, so switch to karaoke and shopping.",
+   "do": [
+    {
+     "t": "Red Road R1 and R2",
+     "x": "Near exit 9. No reliable programme, so drift between circles and watch a full set."
+    },
+    {
+     "t": "Coin karaoke",
+     "x": "Find a 코인노래방, take a free booth and pay by the song. Fine alone."
+    },
+    {
+     "t": "Street art",
+     "x": "Look at the walls on the way from exit 7."
+    }
+   ],
+   "eat": [],
+   "story": "The area was once called Jandari. The name Hongdae, short for Hongik art university, stuck after the station opened in 1984. Odd cafes came in the early nineties, then live clubs that grew Korea's indie scene, with bands like Crying Nut.",
+   "best": "A weekday evening: less crush, better view. Friday and Saturday have more shows and far more people.",
+   "tip": "Watch the shows first and leave karaoke for last. Eat in the side alleys, and head north to Yeonnam if it gets too loud.",
+   "skip": null,
+   "getThere": "Line 2, Gyeongui-Jungang line or airport train to Hongik University (홍대입구), exit 9, about 220 metres.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Coin karaoke from ₩500 a song; more expensive here than in ordinary areas",
+   "time": "2 to 3 hours",
+   "warn": "Crowded at night. Keep your bag in front and check when the last train leaves.",
    "sources": [
     {
      "title": "홍대 레드로드 R1",
@@ -372,115 +297,113 @@
      "lang": "en"
     }
    ],
-   "checked": "2026-12-26",
-   "fit": 4,
-   "fitWhy": "קיי-פופ, מוזיקה ברחוב ושיר משלך, בלי לשלם הרבה.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://korean.visitseoul.net/attractions/HONGDAE-R1/KOPidz0r2",
+    "title": "홍대 레드로드 R1"
+   }
+  },
+  {
+   "id": "seoul-war-memorial",
+   "en": "War Memorial of Korea",
+   "local": "전쟁기념관",
+   "he": "אנדרטת המלחמה",
+   "ll": [
+    37.53597,
+    126.97729
+   ],
+   "cat": "history",
+   "art": "museum",
+   "address": "서울특별시 용산구 이태원로 29",
    "months": [
+    1,
+    2,
     3,
     4,
     5,
     6,
+    7,
+    8,
     9,
     10,
-    11
+    11,
+    12
    ],
-   "access": "סאבוויי קו 2, קו גיונגוי-ג'ונגאנג או רכבת שדה התעופה לתחנת הונגדה (홍대입구), יציאה 9, כ-220 מטר.",
-   "price": "שיר בקריוקי מטבעות החל מ-₩500",
-   "duration": "שעתיים-שלוש",
-   "safety": "בלילה צפוף. שמרי את התיק מקדימה ותבדקי מתי יוצאת הרכבת האחרונה.",
-   "story": "לאזור קראו פעם ג'אנדארי. השם 'הונגדה', קיצור של אוניברסיטת הונגיק לאמנות, נדבק רק אחרי שנפתחה התחנה ב-1984. בתחילת שנות ה-90 נפתחו כאן בתי קפה משונים, ובאמצע העשור מועדוני הופעות חיות שבהם צמחה סצנת האינדי הקוריאנית, עם להקות כמו Crying Nut. הופעות הרחוב של היום הן הנכדות של המועדונים האלה.",
+   "rain": true,
+   "quiet": false,
+   "free": true,
+   "fame": 4,
+   "fit": 4,
+   "rank": 3,
+   "short": "Huge free museum of Korea's wars",
+   "desc": "Despite the name it is a big free museum, and the place to grasp why Korea has a closed border and military service. Go straight to the Korean War halls. The photos and small belongings of ordinary people explain your Korean friends' grandparents. Good before a DMZ tour.",
    "do": [
     {
-     "t": "הרחוב האדום",
-     "x": "מסלול של כשני קילומטרים מתחנת הונגדה לתחנת סאנגסו. מתחילים ב-R1 ו-R2."
+     "t": "Korean War halls",
+     "x": "Floors 2 and 3, including the UN nations' part. Spend most of your time here."
     },
     {
-     "t": "להישאר למעגל אחד",
-     "x": "לבחור להקת ריקוד או זמר ולראות סט שלם."
+     "t": "Turtle ship",
+     "x": "A reconstruction of the armoured 거북선 from the war with Japan, in the central hall."
     },
     {
-     "t": "אמנות רחוב",
-     "x": "בדרך מיציאה 7 אפשר להציץ בקירות."
-    },
-    {
-     "t": "קריוקי",
-     "x": "מחפשים 코인노래방 בנייבר מאפ, נכנסים לתא פנוי, משלמים ובוחרים בשלט. שטרות קטנים עוזרים."
+     "t": "The yard",
+     "x": "Tanks, missiles and transport planes, plus the Statue of Brothers."
     }
    ],
-   "best": "ערב חול: פחות דוחק ורואים טוב. בשישי ובשבת יש יותר הופעות וגם הרבה יותר אנשים.",
-   "shot": "מקצה המעגל, כשאורות החנויות מאחורי הרוקדים. אל תקרבי מצלמה לפנים.",
-   "fame": 4,
-   "touristy": 4,
-   "crowd": "סטודנטים, בני נוער והמון תיירים. ברחוב הראשי זה כבר מקום תיירותי לכל דבר."
+   "eat": [],
+   "story": "It stands on the former army headquarters and opened in 1994. Corridors on both sides carry the names of over 200,000 fallen Korean and UN soldiers. The Statue of Brothers in the yard stands for division and reconciliation.",
+   "best": "A morning, with a fresh head. If a holiday falls on Monday it closes the next working day.",
+   "tip": "Book a guide ahead on the official site. Without one, start at the 1950 hall, not in building order.",
+   "skip": "All six exhibition halls. After two hours you stop reading anything.",
+   "getThere": "Line 4 or 6 to Samgakji (삼각지), exit 12, about 3 to 5 minutes' walk.",
+   "hours": "9:30-18:00, best to enter by 17:00",
+   "closed": "Mondays",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "Free, except some special exhibitions",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "전쟁기념관",
+     "url": "https://www.warmemo.or.kr/front/main.do",
+     "lang": "ko"
+    },
+    {
+     "title": "외국인 친구와 꼭 가봐야 할 서울 명소, 전쟁기념관",
+     "url": "https://mediahub.seoul.go.kr/archives/2017190",
+     "lang": "ko"
+    },
+    {
+     "title": "6월 호국보훈의 달, 전쟁기념관",
+     "url": "https://mediahub.seoul.go.kr/archives/2018506",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://www.warmemo.or.kr/front/main.do",
+    "title": "전쟁기념관"
+   }
   },
   {
-   "summary": "המסגד הראשון של קוריאה, על גבעה באיטאוון, ומסביבו מסעדות חלאל ומכולות מכל העולם.",
-   "body": [
-    "איטאוון היא השכונה שבה סיאול נשמעת בהרבה שפות. החלק שהייתי הולכת אליו הוא הרחוב שעולה אל המסגד: חנויות חלאל, ספרים בערבית, מאפים, ומעל הכול שני צריחים.",
-    "באים לשעה-שעתיים ולארוחה. **לבוש צנוע**, כתפיים וברכיים מכוסות. המסגד הוא מקום תפילה פעיל ולא אטרקציה, אז מסתכלים, שותקים ולא מצלמים מתפללים. ביום שישי בצהריים יש תפילת השבוע, ואז עדיף לאכול קודם ולהגיע אחר כך.",
-    "מי שמחפשת את איטאוון של מועדונים תמצא אותה למטה, ליד התחנה, בערבי סוף השבוע.",
-    "מה שמייחד את הרחוב הוא שזו לא תפאורה. אנשים עושים כאן קניות לשבוע, נפגשים אחרי התפילה ומדברים בהרבה שפות. אם את רוצה לאכול משהו מוכר מהבית, זה אחד המקומות הנוחים בסיאול, ואם את רוצה משהו חדש, יש כאן מטבחים של כמה ארצות זו ליד זו.",
-    "זה גם מקום להכיר צד של קוריאה שלא מופיע בדרמות: קהילה קטנה של מוסלמים, רובם זרים ומיעוטם קוריאנים."
-   ],
-   "story": "השם איטאוון בא מתחנת דרכים של תקופת ג'וסון, שבה נוסעים מהבירה דרומה לנו ואכלו. אחרי המלחמה קם לידה בסיס אמריקאי, והשכונה הפכה לשער של קוריאה לעולם. המסגד נפתח ב-1976. באוקטובר 2022, בערב האלווין, נמחצו למוות 159 בני אדם בסמטה תלולה ליד התחנה. לקוריאנים זה עדיין פצע פתוח.",
-   "do": [
-    {
-     "t": "לעלות מהתחנה",
-     "x": "מיציאה 3 עולים ברגל לרחוב אוסאדאן (우사단로). העלייה קצרה אבל תלולה."
-    },
-    {
-     "t": "בגדים בשער",
-     "x": "אם הגעת בלבוש חשוף, בחדר ההלבשה שליד עמדת השומר אפשר לשאול חצאית או כיסוי ראש."
-    },
-    {
-     "t": "החצר והחזית",
-     "x": "עומדים בחצר, מול הכתובת בערבית והצריחים, ומשקיפים על גגות השכונה."
-    },
-    {
-     "t": "מכולות ברחוב",
-     "x": "לרדת לאט ולהציץ במכולות החלאל. יש בהן תבלינים ומוצרים שקשה למצוא בקוריאה."
-    }
-   ],
-   "eat": [
-    {
-     "he": "ארוחה חלאל",
-     "local": "할랄 음식",
-     "x": "ברחוב שמתחת למסגד יש מסעדות חלאל, מאפים וקצביות. בוחרים לפי מה שנראה מלא."
-    }
-   ],
-   "best": "אחר צהריים באמצע השבוע. בסופי שבוע בערב איטאוון למטה צפופה.",
-   "skip": "להגיע רק בשביל תמונה בתוך אולם התפילה. באים בשביל הרחוב, החצר והאוכל.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "מתפללים זרים וקוריאנים, תושבי השכונה ותיירים.",
-   "tip": "קחי צעיף בתיק. הוא חוסך את ההשאלה בשער ומתאים גם למקדשים.",
-   "category": "food",
-   "tags": [
-    "חלאל",
-    "מסגד",
-    "שכונה רב תרבותית"
-   ],
-   "coords": [
+   "id": "seoul-itaewon-mosque",
+   "en": "Seoul Central Mosque and Itaewon",
+   "local": "서울중앙성원 · 이태원",
+   "he": "המסגד המרכזי ואיטאוון",
+   "ll": [
     37.53343,
     126.99752
    ],
+   "cat": "food",
+   "art": "village",
    "address": "서울특별시 용산구 우사단로10길 39",
-   "sources": [
-    {
-     "title": "서울중앙성원 안내, 한국이슬람교",
-     "url": "https://www.koreaislam.org/seoul-muslim-info%EC%84%9C%EC%9A%B8%EC%A4%91%EC%95%99%EC%84%B1%EC%9B%90%EC%95%88%EB%82%B4/",
-     "lang": "ko"
-    },
-    {
-     "title": "서울중앙성원, 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%A4%91%EC%95%99%EC%84%B1%EC%9B%90",
-     "lang": "ko"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "אוכל אחר לגמרי ופינה שלא דומה לשאר העיר.",
-   "effort": "easy",
    "months": [
     1,
     2,
@@ -493,67 +416,125 @@
     11,
     12
    ],
-   "access": "סאבוויי קו 6 לתחנת איטאוון (이태원), יציאה 3, ומשם ברגל בעלייה לרחוב אוסאדאן.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "duration": "שעתיים",
-   "safety": "בלילות עמוסים תתרחקי מסמטאות צרות ומשופעות שמתמלאות באנשים.",
-   "id": "seoul-itaewon-mosque",
-   "name": {
-    "he": "המסגד המרכזי ואיטאוון",
-    "local": "서울중앙성원 · 이태원",
-    "en": "Seoul Central Mosque and Itaewon"
-   },
-   "checked": "2026-12-26"
-  },
-  {
-   "summary": "כלבו ענק עם מפל, גן מקורה תחת גג זכוכית וחנויות פופ-אפ, על האי של הפרלמנט.",
-   "body": [
-    "זה כלבו, ואת לא חייבת לקנות בו כלום. באים בשביל המקום: **גן מקורה בקומה החמישית**, מפל של 12 מטר, וחנויות פופ-אפ שמתחלפות, הרבה פעמים סביב להקות, דמויות ומותגים צעירים.",
-    "קומות המזון הן המקום לאכול, אבל המחירים של כלבו. הייתי לוקחת שם דבר אחד טוב, ואת הארוחה הגדולה עושה בחוץ.",
-    "באפריל יש סיבה נוספת לבוא ליואידו: שדרת הדובדבנים יונג'ונג-רו (윤중로) שמאחורי הפרלמנט. לכי ביום חול בבוקר, קטע אחד בלבד, ואחר כך תיכנסי לכאן לנוח. בלי הפריחה זו שדרה רגילה.",
-    "בקומות התחתונות יש הרבה מותגים קוריאניים צעירים שקשה למצוא בכלבו רגיל, ושם אפשר לראות מה לובשים עכשיו בסיאול. מדידה בלי לקנות היא לגמרי בסדר.",
-    "יש גם חלל תערוכות, ALT.1, בתשלום נפרד."
-   ],
-   "story": "עד המאה ה-20 יואידו היה אי חולי כמעט ריק. ב-1916 נבנה כאן שדה תעופה, והבסיס האווירי נשאר עד 1971. ב-1968 פוצצו אי קטן שכן, באמסום, ובנו מאבניו סוללה מסביב ליואידו. על הקרקע החדשה קמו דירות ומגדלים, וב-1975 עבר לכאן הפרלמנט. הקומה שאת עומדת בה נמצאת על מה שהיה פעם חול ושיטפונות.",
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 4,
+   "fit": 4,
+   "rank": 4,
+   "short": "Korea's first mosque and halal street",
+   "desc": "The street climbing to the mosque has halal shops, Arabic books and bakeries, and cuisines from several countries side by side. People really shop and meet here. It shows a small, mostly foreign Muslim community that dramas don't. The mosque is an active place of prayer.",
    "do": [
     {
-     "t": "המפל",
-     "x": "להתחיל בקומה 1, ליד גן המפל שיורד מקומה 3."
+     "t": "Walk up Usadan-ro",
+     "x": "From exit 3. The climb is short but steep."
     },
     {
-     "t": "פופ-אפים",
-     "x": "לבדוק את לוח החנויות הזמניות. כשיש להקה או דמות שאת אוהבת, זה הדבר המרכזי כאן."
+     "t": "Courtyard view",
+     "x": "Take in the Arabic inscription and minarets, then look over the rooftops."
     },
     {
-     "t": "Sounds Forest",
-     "x": "בקומה 5 יש כ-3,300 מ״ר של עצים וספסלים תחת גג זכוכית בגובה של כ-20 מטר. מקום לשבת בלי להזמין."
-    },
-    {
-     "t": "הנהר",
-     "x": "אם מזג האוויר טוב, לסיים בפארק ההאן של יואידו עם משהו מחנות נוחות."
+     "t": "Halal grocers",
+     "x": "Come down slowly and browse spices and goods hard to find in Korea."
     }
    ],
-   "best": "יום חול בבוקר, כשהוא נפתח. בסופי שבוע ובשבוע הפריחה הוא עמוס מאוד.",
-   "skip": "לעמוד שעה בתור לפופ-אפ שלא מעניין אותך רק כי יש תור.",
-   "shot": "מקומה גבוהה אל הגן, עם קורות הגג והאור מלמעלה.",
-   "fame": 4,
-   "touristy": 2,
-   "crowd": "בעיקר קוריאנים, הרבה צעירים בסופי שבוע ומשפחות. תיירים זרים יש, אבל הם לא הרוב.",
-   "tip": "ימי הסגירה משתנים מחודש לחודש, אז לפני שאת נוסעת תבדקי באתר ehyundai.com שלא סוגרים ביום שבחרת.",
-   "category": "shop",
-   "tags": [
-    "קניות",
-    "גן מקורה",
-    "פופ-אפ",
-    "קיי-פופ",
-    "גשם"
+   "eat": [
+    {
+     "name": "Halal meal",
+     "local": "할랄 음식",
+     "x": "Restaurants and bakeries below the mosque. Choose a full one."
+    }
    ],
-   "coords": [
+   "story": "Itaewon takes its name from a Joseon road station where southbound travellers rested. An American base made it Korea's window on the world, and the mosque opened in 1976. At Halloween 2022, 159 people were crushed to death in a steep alley near the station.",
+   "best": "A weekday afternoon. Friday noon is weekly prayer, so eat first. Lower Itaewon is packed on weekend evenings.",
+   "tip": "Cover shoulders and knees and carry a scarf. You can borrow a skirt or headscarf by the guard post. Never photograph worshippers.",
+   "skip": "Coming only for a photo inside the prayer hall. Come for the street, courtyard and food.",
+   "getThere": "Line 6 to Itaewon (이태원), exit 3, then walk uphill to 우사단로.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "2 hours",
+   "warn": "On busy nights, stay out of narrow sloping alleys that fill with people.",
+   "sources": [
+    {
+     "title": "서울중앙성원 안내, 한국이슬람교",
+     "url": "https://www.koreaislam.org/seoul-muslim-info%EC%84%9C%EC%9A%B8%EC%A4%91%EC%95%99%EC%84%B1%EC%9B%90%EC%95%88%EB%82%B4/",
+     "lang": "ko"
+    },
+    {
+     "title": "서울중앙성원, 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%A4%91%EC%95%99%EC%84%B1%EC%9B%90",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.halal-navi.com/blog/en/itaewon-halal-food-seoul-central-mosque-guide-2026/",
+    "title": "Itaewon Halal Food and Seoul Central Mosque Guide (2026)"
+   }
+  },
+  {
+   "id": "seoul-hyundai-yeouido",
+   "en": "The Hyundai Seoul",
+   "local": "더현대 서울 · 여의도",
+   "he": "דה יונדאי סיאול ויואידו",
+   "ll": [
     37.52596,
     126.92842
    ],
+   "cat": "shop",
+   "art": "food",
    "address": "서울특별시 영등포구 여의대로 108",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 5,
+   "short": "Department store with waterfall and garden",
+   "desc": "You need not buy anything. Come for a fifth-floor indoor garden, a 12 metre waterfall and changing pop-ups around bands, characters and young brands. Lower floors carry Korean labels that show what Seoul is wearing. Food floors are good but charge department store prices.",
+   "do": [
+    {
+     "t": "Sounds Forest",
+     "x": "About 3,300 square metres of trees and benches under a glass roof on floor 5."
+    },
+    {
+     "t": "Pop-up schedule",
+     "x": "Check it; a band or character you like makes it the main event."
+    },
+    {
+     "t": "Han River after",
+     "x": "In good weather, finish in Yeouido Hangang Park with convenience store food."
+    }
+   ],
+   "eat": [],
+   "story": "Yeouido was a nearly empty sandy island. It had an airfield from 1916 to 1971. In 1968 a neighbouring islet was blown up to build an embankment, flats and towers followed, and parliament moved here in 1975. You are standing on former flood sand.",
+   "best": "A weekday morning at opening. Weekends and blossom week are very crowded.",
+   "tip": "Closing days change monthly, so check ehyundai.com first. ALT.1 exhibition space costs extra. In April, add the cherry avenue Yunjung-ro (윤중로).",
+   "skip": "Queuing an hour for a pop-up you don't care about just because there is a queue.",
+   "getThere": "Line 5 or 9 to Yeouido (여의도), then the underground moving walkway towards the IFC complex next door.",
+   "hours": "Monday to Thursday 10:30-20:00; Friday to Sunday 10:30-20:30; restaurants until 22:00",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "더현대 서울, 대한민국 구석구석",
@@ -571,870 +552,77 @@
      "lang": "ko"
     }
    ],
-   "fit": 3,
-   "fitWhy": "קניות, פופ-אפים ומקלט ממזג אוויר. פחות מעניין אם קניונים משעממים אותך.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי קו 5 או 9 לתחנת יואידו (여의도) והליכה לכיוון מתחם IFC הסמוך, שאליו יש מסוע תת קרקעי מהתחנה.",
-   "hours": "שני-חמישי 10:30-20:00, שישי-ראשון 10:30-20:30. מסעדות עד 22:00",
-   "duration": "שעתיים",
-   "rain": true,
-   "id": "seoul-hyundai-yeouido",
-   "name": {
-    "he": "דה יונדאי סיאול ויואידו",
-    "local": "더현대 서울 · 여의도",
-    "en": "The Hyundai Seoul"
-   },
-   "checked": "2026-12-26"
-  },
-  {
-   "id": "seoul-mangwon-market",
-   "name": {
-    "he": "שוק מאנגוון והנהר",
-    "local": "망원시장 · 망원한강공원",
-    "en": "Mangwon Market and Hangang Park"
-   },
-   "summary": "שוק שכונתי שקונים בו אוכל ולוקחים אותו לגדות נהר ההאן. ארוחה ושקיעה באותו אחר צהריים, בלי לשלם על שולחן.",
-   "body": [
-    "זה שוק של שכונה, וזה מה שטוב בו. אנשים קונים בו ירקות לארוחת ערב, ובין הדוכנים יש מספיק אוכל מוכן כדי להרכיב ארוחה. לכל חנות יש ימים ושעות משלה, אבל בדרך כלל השוק חי **10:00-21:00**, אבל חלק מהדוכנים נסגרים מוקדם יותר.",
-    "מה שהופך את זה לאחר צהריים ולא לקניות הוא הסוף: ==לוקחים הכול לפארק ההאן של מאנגוון== ויושבים מול המים עד שהשמש יורדת.",
-    "אם יורד גשם או שקר מדי, אוכלים ליד הדוכן ושומרים את הנהר ליום אחר. בקיץ מגיעים רק לקראת ערב.",
-    "אם את גרה במאפו, זה יכול להפוך לשוק הקבוע שלך: ירקות, תוספות מוכנות ומשהו חם לדרך.",
-    "השוק טוב גם בחורף, כשמשהו חם מהדוכן הוא סיבה מספיקה, ואת הנהר אפשר להשלים באביב."
-   ],
-   "tip": "קחי משהו לשבת עליו ושקית לאשפה, ותקני את האוכל החם אחרון כדי שיגיע חם לנהר.",
-   "category": "food",
-   "tags": [
-    "שוק",
-    "אוכל רחוב",
-    "שקיעה",
-    "נהר ההאן"
-   ],
-   "coords": [
-    37.55662,
-    126.90605
-   ],
-   "address": "서울특별시 마포구 포은로6길 27",
-   "sources": [
-    {
-     "title": "VisitSeoul: 망원시장",
-     "url": "https://korean.visitseoul.net/shopping/%EB%A7%9D%EC%9B%90%EC%8B%9C%EC%9E%A5_/37950",
-     "lang": "ko"
-    },
-    {
-     "title": "망원시장에서 배 채웠다면, 근처 가볼 만한 곳",
-     "url": "https://mediahub.seoul.go.kr/archives/2012523",
-     "lang": "ko"
-    },
-    {
-     "title": "서울 '먹세권' 망원동에서 즐기는 만원의 행복",
-     "url": "https://mediahub.seoul.go.kr/archives/1190786",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-26",
-   "fit": 5,
-   "fitWhy": "אוכל זול, שוק אמיתי ושקיעה, בהליכה קצרה.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "סאבוויי קו 6 לתחנת מאנגוון (망원), יציאה 2, כחמש דקות ברגל לשוק. מהשוק לפארק אפשר ללכת, או לקחת אוטובוס מאפו 16 או 7011 לאזור ביתן מאנגוון.",
-   "hours": "10:00-21:00, משתנה בין חנויות",
-   "duration": "3 שעות",
-   "story": "ליד השוק, על גבעה מעל הנהר, עמד ביתן שהנסיך היו-ריונג, אחיו של המלך סג'ונג, בנה ב-1424. שנה אחר כך, בזמן בצורת, המלך יצא לבדוק את מצב החקלאים, עלה לביתן, ובדיוק אז התחיל לרדת גשם. הוא שמח כל כך שקרא לו 'ביתן הגשם המשמח'. השם המאוחר, מאנגוון, פירושו להביט רחוק, והוא נתן לשכונה את שמה.",
-   "do": [
-    {
-     "t": "סיבוב בלי לקנות",
-     "x": "עוברים את השוק מקצה לקצה ומסמנים איפה יש תור."
-    },
-    {
-     "t": "שניים או שלושה דוכנים",
-     "x": "משהו מטוגן, משהו חריף, משהו מתוק, בכמויות קטנות."
-    },
-    {
-     "t": "ביתן מאנגוון",
-     "x": "בדרך לנהר אפשר לעבור ליד 망원정, כעשר דקות מהשוק."
-    },
-    {
-     "t": "ספינות המלחמה",
-     "x": "בתוך פארק ההאן יש אתר קטן של חיל הים (₩3,000, סגור ביום שני). רק אם ספינות מעניינות אותך."
-    },
-    {
-     "t": "דשא ושקיעה",
-     "x": "יושבים על הגדה עם מה שקנית."
-    }
-   ],
-   "best": "כשעתיים לפני השקיעה. בסופי שבוע המעברים צרים ומלאים.",
-   "skip": "לקנות בדוכן הראשון כמות של ארוחה שלמה. אחר כך לא נשאר מקום למה שמעניין יותר.",
-   "shot": "מהגדה מערבה, כשהשמש נמוכה מעל הנהר.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "תושבי השכונה בקניות, צעירים קוריאנים שבאים לאכול, ויותר ויותר תיירים. עדיין שוק עובד."
-  },
-  {
-   "summary": "פס ירוק ושטוח על מסילה ישנה ליד הונגדה, עם סמטאות של בתי קפה משני הצדדים.",
-   "body": [
-    "קוריאנים קוראים לקטע הזה יונטרל פארק, בדיחה על סנטרל פארק. בפועל זה פס דשא ארוך וצר שאנשים יושבים בו עם קפה, ומסביבו בתים נמוכים שהפכו למאפיות, חנויות קטנות וברים. **אין כניסה ואין שעות**, וההליכה שטוחה לגמרי.",
-    "זה מקום ליום שבו אין לך כוח לאתר. תלכי מתחנת הונגדה צפונה, תסטי לסמטה כשמשהו נראה טוב, ותשבי. האוכל והקפה ברחוב הראשי של הפארק עולים יותר מבסמטה השנייה והשלישית.",
-    "בערבים חמים הדשא מתמלא ונהיה רועש. אם בא לך שקט, תגיעי בבוקר באמצע השבוע.",
-    "אפשר להביא ספר, לקנות מאפה ולשבת, או לעבור בין חנויות של כלי כתיבה, בגדים ומזכרות שמעצבים צעירים מוכרים.",
-    "בסתיו עצי הגינקו מצהיבים, ואז זו ההליכה היפה ביותר כאן."
-   ],
-   "story": "ב-1906 נפתחה כאן מסילת גיונגוי, קו שנועד להוביל משא צבאי צפונה עד סינאויג'ו, על גבול סין. כשהרכבת ירדה מתחת לאדמה, בתחילת שנות ה-2000, נשארה רצועה צרה וארוכה, ובמקום למכור אותה לבנייה עשו ממנה פארק. הוא הושלם ב-2016 ואורכו 6.3 קילומטר. את השם של סמטת דאנגדאנג (땡땡거리) נתנו פעמוני האזהרה של הרכבת.",
-   "do": [
-    {
-     "t": "קטע יונאם",
-     "x": "יוצאים ביציאה 3 של תחנת הונגדה והולכים עם הפארק צפונה."
-    },
-    {
-     "t": "סמטאות הצד",
-     "x": "כל כמה דקות לפנות ימינה או שמאלה ולעשות לולאה. שם החנויות הקטנות."
-    },
-    {
-     "t": "רחוב הספרים",
-     "x": "מצד יציאה 6 יש כ-250 מטר של ביתני ספרים בצורת קרונות ורציף משוחזר. הביתנים סגורים בדרך כלל ביום שני."
-    },
-    {
-     "t": "דאנגדאנג",
-     "x": "מתחת לגשר וואו, פסלים שמזכירים את הרכבת שעברה בין הבתים."
-    }
-   ],
-   "best": "אחרי הצהריים באפריל, במאי או באוקטובר. בסופי שבוע בערב צפוף ורועש.",
-   "skip": "לנסות ללכת את כל 6.3 הקילומטרים. הקטע של יונאם ועוד קצת מספיק.",
-   "shot": "באמצע השביל לקראת שקיעה, כשהאור עובר בין העצים.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "בעיקר צעירים קוריאנים, זוגות ואנשים עם כלבים, ועוד תיירים שמגיעים מהונגדה.",
-   "tip": "אם את רוצה לפגוש אנשים, זו שכונה טובה לקבוע בה אחרי ערב חילופי שפות: קל למצוא אותה ואפשר לשבת בחוץ.",
-   "category": "cafe",
-   "tags": [
-    "בתי קפה",
-    "הליכה שטוחה",
-    "ספרים",
-    "פארק"
-   ],
-   "coords": [
-    37.56217,
-    126.92265
-   ],
-   "address": "서울특별시 마포구 연남동 경의선숲길",
-   "sources": [
-    {
-     "title": "'경의선숲길 산책' 연트럴파크로 초대합니다",
-     "url": "https://mediahub.seoul.go.kr/archives/1093110",
-     "lang": "ko"
-    },
-    {
-     "title": "경의선 책거리",
-     "url": "https://mediahub.seoul.go.kr/archives/2000521",
-     "lang": "ko"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "בתי קפה והליכה קלה, כמעט בחינם.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "סאבוויי קו 2, קו גיונגוי-ג'ונגאנג או רכבת שדה התעופה לתחנת הונגדה (홍대입구), יציאה 3. לרחוב הספרים יציאה 6.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "duration": "שעתיים",
-   "id": "seoul-yeonnam-forest",
-   "name": {
-    "he": "יונאם ופארק מסילת הרכבת",
-    "local": "연남동 경의선숲길",
-    "en": "Yeonnam-dong Gyeongui Line Forest Park"
-   },
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "seoul-noryangjin",
-   "name": {
-    "he": "שוק הדגים נוריאנגג'ין",
-    "local": "노량진수산시장",
-    "en": "Noryangjin Fisheries Wholesale Market"
-   },
-   "summary": "שוק דגים ענק ליד תחנת רכבת. בוחרים דג בדוכן, ואוכלים אותו נקי וחתוך במסעדה בשוק או בבית.",
-   "body": [
-    "זה שוק סיטונאי שגם אנשים פרטיים קונים בו. הרצפה רטובה, אז כדאי לבוא בנעליים שלא מפחדות ממים. משלמים פעמיים: קודם בדוכן על הדג, ואחר כך במסעדה על השולחן, **בערך ₩4,000 לאדם** ועד ₩6,000 אם לא מזמינים מרק.",
-    "למי שמגיעה לבד זה מקום שדורש קצת תכנון. אם יש לך חברה או שתיים מערב חילופי שפות, זה הזמן: מגש משותף ושולחן אחד יוצאים זולים יותר לכל אחת.",
-    "ואם דג נא לא מדבר אלייך, תזמיני את מרק הדגים החריף ותיהני מהמראה.",
-    "אפשר גם רק להסתובב, בחינם, וזה עדיין מעניין. המוכרים רגילים לזרים, ואפשר להראות מספר בטלפון. כדאי להסכים על המחיר הסופי לפני שהדג יוצא מהמים."
-   ],
-   "tip": "תגידי מחיר, לא משקל: למשל ₩20,000 למנה לאדם אחד. כך אין הפתעה בסוף.",
-   "category": "food",
-   "tags": [
-    "דגים",
-    "סשימי",
-    "שוק",
-    "גשם"
-   ],
-   "coords": [
-    37.5134,
-    126.9401
-   ],
-   "address": "서울특별시 동작구 노들로 674",
-   "sources": [
-    {
-     "title": "노량진수산시장 이용 팁",
-     "url": "https://www.esquirekorea.co.kr/article/1908321",
-     "lang": "ko"
-    },
-    {
-     "title": "노량진수산시장",
-     "url": "https://namu.wiki/w/%EB%85%B8%EB%9F%89%EC%A7%84%EC%88%98%EC%82%B0%EC%8B%9C%EC%9E%A5",
-     "lang": "ko"
-    },
-    {
-     "title": "수산시장 나들이",
-     "url": "https://mediahub.seoul.go.kr/archives/2008840",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "אוכל ים ישר מהדוכן, אבל לאחת זה יקר יחסית ודורש ערנות.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי קו 1 לתחנת נוריאנגג'ין (노량진), יציאה 9, כ-150 מטר. בקו 9 יוצאים ביציאה 7 והולכים ישר כ-70 מטר.",
-   "duration": "שעה וחצי",
-   "rain": true,
-   "story": "השוק נפתח ב-1927 ליד תחנת סיאול, ועבר לנוריאנגג'ין ב-1971. ב-2016 נחנך בניין חדש, אבל חלק מהסוחרים סירבו לעבור בגלל שכירות גבוהה ודוכנים קטנים, והמשיכו למכור בישן. אחרי שנים של משפטים ופינויים בכוח הישן נהרס. את המכירות הפומביות כאן פותחים באמצע הלילה, עוד לפני שהעיר קמה.",
-   "do": [
-    {
-     "t": "לבדוק מחירים",
-     "x": "לפני היציאה, באתר השוק או באפליקציה 인어교주해적단."
-    },
-    {
-     "t": "סיבוב בין הבריכות",
-     "x": "לראות מה קוריאנים אוכלים מהים, ולבקש רשות לפני שמצלמים מוכרים."
-    },
-    {
-     "t": "לקנות",
-     "x": "מגש קטן של סשימי. מסתכלים על המשקל ומוודאים שהדג שנבחר הוא זה שנחתך."
-    },
-    {
-     "t": "לשבת",
-     "x": "ב'צ'וג'אנג-ג'יפ' (초장집), שמגישה רטבים, עלים ושולחן."
-    },
-    {
-     "t": "או לקחת הביתה",
-     "x": "לבקש אריזה ולאכול בחדר, זה זול יותר מהשולחן."
-    }
-   ],
-   "eat": [
-    {
-     "he": "סשימי",
-     "local": "회",
-     "x": "בוחרים בדוכן, ואוכלים במסעדה בשוק."
-    },
-    {
-     "he": "מרק דגים חריף",
-     "local": "매운탕",
-     "x": "מבשלים במסעדה למעלה. כשמזמינים אותו דמי השולחן עשויים להיות נמוכים יותר."
-    }
-   ],
-   "best": "לקראת ערב ביום חול. בסופי שבוע ובחגים עמוס.",
-   "skip": "סרטנים גדולים ודג שלם כשאוכלים לבד. יוצא יקר ונשאר חצי.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "קונים קוריאנים, מסעדנים והרבה תיירים. מוכרים קוראים לעוברים, ואפשר לחייך ולהמשיך."
-  },
-  {
-   "id": "seoul-haebangchon",
-   "name": {
-    "he": "האבאנגצ'ון ושוק שינהאנג",
-    "local": "해방촌 신흥시장",
-    "en": "Haebangchon Sinheung Market"
-   },
-   "summary": "שכונה על המדרון מתחת לנאמסאן, עם שוק ישן שהתמלא בבתי קפה, בסדנאות ובחנות ספרים. באים לקראת שקיעה.",
-   "body": [
-    "שוק שינהאנג הוא שוק קטן בלב השכונה, תחת גג זכוכית בצורת ענן שזכה בפרס אדריכלות של סיאול ב-2024. מתחתיו חיות יחד שתי תקופות: בית קפה, בר יין וחנות ספרים עצמאית של צעירים, ולידם מסעדת מרק אורז ומסבאה משנות ה-80 וחנות כלי חרס מ-1967.",
-    "השכונה בנויה על שיפוע, ולכן **עולים במיניבוס ויורדים ברגל**.",
-    "אל תתקעי בבית קפה אחד. הסמטאות, המדרגות והמבט על העיר הם הסיבה שבאים, וגם שלט הניאון האדום עם השנה 1953.",
-    "בתים נמוכים, מדרגות, חוטי חשמל ומגדל נאמסאן מעל הראש. יש כאן גם הרבה זרים שגרים, ולכן אנגלית מסתדרת יחסית בקלות. זה מקום טוב לאחר צהריים איטי לבד, עם קפה וספר, או לפגישה ראשונה עם מישהי חדשה.",
-    "בקיץ העליות מעייפות, ובחורף המדרגות עלולות להיות חלקות, אז בימים כאלה המיניבוס בשני הכיוונים."
-   ],
-   "tip": "אם את באה מצד הואם-דונג, אל תטפסי 108 מדרגות: המעלית המשופעת לידן עושה את העבודה.",
-   "category": "village",
-   "tags": [
-    "שכונה",
-    "שקיעה",
-    "בתי קפה",
-    "ספרים"
-   ],
-   "coords": [
-    37.54515,
-    126.98498
-   ],
-   "address": "서울특별시 용산구 신흥로 95-9",
-   "sources": [
-    {
-     "title": "해방촌 신흥시장",
-     "url": "https://mediahub.seoul.go.kr/archives/2019761",
-     "lang": "ko"
-    },
-    {
-     "title": "남산 아래 첫 마을 '해방촌' 나들이 코스",
-     "url": "https://mediahub.seoul.go.kr/archives/2001492",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "פינה עם היסטוריה, קפה ונוף. יש שיפועים, אז עולים במיניבוס.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "סאבוויי קו 6 לתחנת נוקסאפיונג (녹사평), לכיוון יציאה 2, ומשם מיניבוס יונגסאן 02 לתחנת צומת האבאנגצ'ון (해방촌오거리).",
-   "duration": "3 שעות",
-   "story": "פירוש השם הוא 'כפר השחרור'. בתקופה היפנית היה כאן מטווח צבאי. אחרי 1945 התיישבו על המדרון אנשים שחזרו מחו״ל ופליטים מהצפון, ואחריהם פליטי המלחמה, ובנו צריפים בלי שאיש הרשה להם. הרומן הקוריאני הידוע 'כדור תועה' (오발탄) מתרחש כאן, בין משפחות שלא מצליחות להתאושש.",
-   "do": [
-    {
-     "t": "לעלות במיניבוס",
-     "x": "יונגסאן 02 עד צומת האבאנגצ'ון."
-    },
-    {
-     "t": "שוק שינהאנג",
-     "x": "סיבוב בין הדוכנים הוותיקים לחנויות החדשות, ואז לגג."
-    },
-    {
-     "t": "כנסיית האבאנג",
-     "x": "ליד השוק, משנת 1947, עם צריח שרואים מהסמטה."
-    },
-    {
-     "t": "108 המדרגות",
-     "x": "נבנו ב-1943 כדרך למקדש שינטו."
-    }
-   ],
-   "eat": [
-    {
-     "he": "מרק אורז",
-     "local": "국밥",
-     "x": "במסעדה הוותיקה שבשוק שינהאנג. מנה חמה ופשוטה."
-    }
-   ],
-   "best": "אחר צהריים עד שקיעה. שעות החנויות משתנות, ובבוקר הרבה סגור.",
-   "shot": "מגג שוק שינהאנג או מראש המדרגות, בשקיעה.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "קוריאנים צעירים בדייטים, זרים שגרים בשכונה ותושבים ותיקים."
-  },
-  {
-   "id": "seoul-euljiro-alleys",
-   "name": {
-    "he": "סמטאות אולג'ירו בערב",
-    "local": "을지로 노가리골목",
-    "en": "Euljiro Alleys"
-   },
-   "summary": "רובע של בתי מלאכה ישנים שבערב מוציא שולחנות לסמטה. בירה קרה, דג מיובש וניאון.",
-   "body": [
-    "ביום זה אזור של בעלי מלאכה, ואחרי שהתריסים יורדים חלק מהסמטאות הופכות למסבאה פתוחה. לכן **כדאי להגיע לפני החשכה**, להסתובב עם אור, ואז לשבת.",
-    "'היפ-ג'ירו' הוא הכינוי לבתי הקפה, ברי היין והחנויות שנכנסו לבניינים הישנים. ==הכניסות קטנות ונמצאות בקומה שנייה או שלישית==, בלי חלון ראווה.",
-    "אם את לבד, בר יין או קפה נוח יותר משולחן בסמטה, שמיועד בדרך כלל לקבוצה. בחורף ובקיץ עוברים פנימה.",
-    "שווה להבין את הקצב: בצהריים תראי בעיקר חנויות ציוד, מלגזות קטנות ואנשים עם ארגזים, ושום דבר לא נראה כמו יעד. אחרי שהתריסים נסגרים מופיעים הציורים שעליהם והשולחנות יוצאים. כוס אחת ושיטוט קצר מספיקים לערב, ואת השנייה אפשר להשאיר לפעם אחרת."
-   ],
-   "tip": "תאכלי ארוחת ערב לפני. הנוגארי הוא ליווי לבירה, לא ארוחה.",
-   "category": "night",
-   "tags": [
-    "בירה",
-    "ניאון",
-    "חיי לילה",
-    "סמטאות"
-   ],
-   "coords": [
-    37.56621,
-    126.99127
-   ],
-   "address": "서울특별시 중구 을지로13길 15",
-   "sources": [
-    {
-     "title": "서울의 이색 골목길 3",
-     "url": "https://mediahub.seoul.go.kr/archives/2018994",
-     "lang": "ko"
-    },
-    {
-     "title": "‘노가리 골목’ 떠났던 을지OB베어, 을지로3가 돌아온다",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20240215500071",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "בירה וניאון בין בתי מלאכה, לערב אחד.",
-   "effort": "easy",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10
-   ],
-   "access": "סאבוויי קו 2 או 3 לתחנת אולג'ירו 3-גה (을지로3가). הסמטאות בהליכה קצרה מהתחנה.",
-   "duration": "שעתיים-שלוש",
-   "safety": "ערב של שתייה: תשמרי על הכוס, ותדעי מראש מתי יוצאת הרכבת האחרונה.",
-   "story": "על הגבעה הנמוכה כאן היה פעם חימר בצבע נחושת, ובתקופת ג'וסון התרכזו בה מרפאות ובתי מרקחת. היפנים קראו לרחוב 'שדרת הזהב'. ב-1946 הוא קיבל את שמו הנוכחי, על שם המצביא אולג'י מונדוק. אחרי המלחמה קמו פה צריפים ואחריהם בתי דפוס ומסגריות, והפועלים שסיימו משמרת הם שהולידו את תרבות הבירה בסמטה.",
-   "do": [
-    {
-     "t": "סיבוב באור יום",
-     "x": "לראות את המלאכות והשלטים לפני שהחנויות נסגרות."
-    },
-    {
-     "t": "סמטת הנוגארי",
-     "x": "כוס בירה ודג מיובש. סיאול הכריזה עליה ב-2015 כמורשת לעתיד."
-    },
-    {
-     "t": "סמטת החלזונות",
-     "x": "골뱅이 골목, מתמחה בזה מסוף שנות ה-60. מנה לשיתוף."
-    },
-    {
-     "t": "לחפש קומה שנייה",
-     "x": "להרים את הראש ולחפש שלטים קטנים ליד חדרי מדרגות."
-    }
-   ],
-   "eat": [
-    {
-     "he": "נוגארי ובירה",
-     "local": "노가리",
-     "x": "בסמטת הנוגארי, לצד כוס קרה."
-    },
-    {
-     "he": "סלט חלזון ים",
-     "local": "골뱅이무침",
-     "x": "בסמטת החלזונות, חריף וחמוץ."
-    }
-   ],
-   "best": "אביב וסתיו, מהשעה שבה נסגרים בתי המלאכה. אור יום בתחילת הביקור וניאון בסופו.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "עובדי משרדים קוריאנים אחרי העבודה, צעירים שבאים בגלל 'היפ-ג'ירו' ותיירים."
-  },
-  {
-   "id": "seoul-mullae-village",
-   "name": {
-    "he": "כפר האמנים של מונלה",
-    "local": "문래창작촌",
-    "en": "Mullae Art Village"
-   },
-   "summary": "סמטאות של בתי מלאכה לברזל שאמנים נכנסו ביניהן. ציורי קיר, פסלים, גלריות בחינם וסדנאות, דקה מהסאבוויי.",
-   "body": [
-    "את הולכת בין תריסים, מכונות ושבבי מתכת, ופתאום יש פסל מחלקי ברזל או קיר מצויר. בתי המלאכה עובדים והגלריות ביניהם, וזה מה שמבדיל את המקום מכל 'כפר אמנים' מסודר. **הסיבוב בחוץ בחינם**.",
-    "יש כאן גם סדנאות חד פעמיות של עץ, כסף, קוסמטיקה ותפירה, בתשלום. זו דרך טובה להעביר אחר צהריים ולדבר עם מישהו.",
-    "אנשים עובדים בסמטאות, ויש אפילו שלט שמזכיר את זה. אל תצלמי פנים ואל תיכנסי לבית מלאכה בלי לשאול. על הגלריות לא צריך להתכונן: נכנסים, מסתכלים ויוצאים.",
-    "זה מקום לצלמות: חלודה, צבע, ניצוצות ושלטים ישנים, בלי שורה של חנויות מזכרות. אין כניסה, אין מפה שחייבים, ולפעמים סמטה שלמה סגורה בתריסים. שעתיים מספיקות, כולל קפה. מי שמצפה לגלריה גדולה ומלוטשת תתאכזב, ומי שאוהבת לגלות דברים תרצה לחזור בעונה אחרת."
-   ],
-   "tip": "תנעלי נעליים סגורות, כי על הרצפה ליד בתי המלאכה יש לפעמים מתכת.",
-   "category": "art",
-   "tags": [
-    "גלריות",
-    "אמנות רחוב",
-    "סדנאות",
-    "צילום"
-   ],
-   "coords": [
-    37.51419,
-    126.89743
-   ],
-   "address": "서울특별시 영등포구 도림로128가길 13-8",
-   "sources": [
-    {
-     "title": "아는 사람만 간다는 명소 '문래창작촌'",
-     "url": "https://mediahub.seoul.go.kr/archives/2013479",
-     "lang": "ko"
-    },
-    {
-     "title": "이래서 문래 문래 하는구나 '문래창작촌'",
-     "url": "https://mediahub.seoul.go.kr/archives/2007319",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-26",
-   "fit": 4,
-   "fitWhy": "צילום, אמנות ושכונה עם אופי, בקצב איטי ובחינם.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "סאבוויי קו 2 לתחנת מונלה (문래), יציאה 7, והולכים ישר בערך 200 מטר.",
-   "duration": "שעתיים",
-   "hidden": true,
-   "story": "בתקופת הכיבוש היפני קמו כאן מפעלי טקסטיל. בשנות ה-70 זה היה ריכוז של מסגריות ובתי מלאכה לפלדה שייצרו חלקים למכונות. מסוף שנות ה-90 חלקים זולים מסין סגרו רבים מהם. אל החללים שהתפנו נכנסו אמנים שחיפשו שכירות נמוכה, ומאז רתכים וציירים חולקים את אותן סמטאות.",
-   "do": [
-    {
-     "t": "שלט שביל הגלריות",
-     "x": "ביציאה 7, משמאל לסניף הדואר, לחפש את השלט הצהוב 갤러리문래 골목 숲길."
-    },
-    {
-     "t": "Artfield",
-     "x": "גלריה בכניסה חופשית, פתוחה 11:00-20:00."
-    },
-    {
-     "t": "מרכז סולסול",
-     "x": "ב-술술센터 יש גלריה חינמית בקומת המרתף. סגור בימי ראשון ושני."
-    },
-    {
-     "t": "קירות ודלתות",
-     "x": "להסתובב לאט בין הסמטאות. הציורים ליד דלתות הברזל החלודות הם הצילום של המקום."
-    },
-    {
-     "t": "קפה",
-     "x": "לשבת באחד המקומות הקטנים שבין הסדנאות."
-    }
-   ],
-   "best": "יום חול או שבת אחר הצהריים, כשהגלריות פתוחות. בימי ראשון ושני חלק סגור.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "קוריאנים צעירים עם מצלמות, אנשי בתי המלאכה ומעט זרים. שקט יחסית."
-  },
-  {
-   "id": "seoul-yongmun-market",
-   "name": {
-    "he": "שוק יונגמון",
-    "local": "용문전통시장",
-    "en": "Yongmun Traditional Market"
-   },
-   "summary": "השוק עם הכי הרבה חנויות ביונגסאן, שלוש דקות מהסאבוויי. מקום לאכול בו כמו השכנים.",
-   "body": [
-    "יש בו יותר מ-150 חנויות, ולתיירים אין הרבה סיבות להגיע אליו, וזה היתרון. מה שעושה אותו טוב הוא הקונים: אנשים מהשכונה שבאים לקנות תוספות ולאכול משהו בדרך.",
-    "תסתכלי איפה עומדים בתור ותצטרפי. **עדיף שתי מנות קטנות בשני מקומות** מאשר מנה גדולה באחד.",
-    "בגשם השוק פחות נוח בקטעים שאינם מקורים.",
-    "כאן אף אחד לא עושה הצגה לתיירים. המחירים והמנות מותאמים למי שגרה ליד, והמוכרים לא קוראים לעוברים בכל שפה. זה מקום לתרגל את הקוריאנית שלך על הזמנה פשוטה, להצביע כשצריך ולחייך. לחצי יום הוא קטן מדי, אבל כארוחה לפני המוזיאון הלאומי הוא מצוין."
-   ],
-   "tip": "כדאי להביא מזומן קטן לדוכנים, ולדעת לומר '하나 주세요' (האנה ג'וסיו, אחד בבקשה).",
-   "category": "food",
-   "tags": [
-    "שוק",
-    "מקומיים",
-    "מרק",
-    "זול"
-   ],
-   "coords": [
-    37.53637,
-    126.96078
-   ],
-   "address": "서울특별시 용산구 효창원로42길 38-14",
-   "sources": [
-    {
-     "title": "용산구 '용문전통시장'이 인기인 이유는?",
-     "url": "https://mediahub.seoul.go.kr/archives/2007745",
-     "lang": "ko"
-    },
-    {
-     "title": "지금 효창공원을 꼭 가야 하는 이유는?",
-     "url": "https://mediahub.seoul.go.kr/archives/2017320",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "אוכל שכונתי זול בלי תיירים. קטן מכדי למלא חצי יום.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי קו 6 או קו גיונגוי-ג'ונגאנג לתחנת הוצ'אנג פארק (효창공원앞), יציאה 3, כשלוש דקות ברגל.",
-   "duration": "שעה וחצי",
-   "hidden": true,
-   "story": "ב-1948, שלוש שנים אחרי השחרור מיפן ושנתיים לפני המלחמה, נפתחה כאן צ'אנגסונג-אוק, שמגישה מרק דם שור קרוש. המנה הזו היא אוכל של פועלים: זול, חם ומחזיק עד הצהריים. העירייה הכריזה על המקום 'מורשת לעתיד', תואר שסיאול נותנת לעסקים ולמקומות שהיא רוצה שיישארו.",
-   "do": [
-    {
-     "t": "אומוק בכניסה",
-     "x": "להתחיל בבוסאן אומוק (부산어묵) ולאכול בעמידה."
-    },
-    {
-     "t": "מנה אמיתית",
-     "x": "לבחור בין צ'אנגסונג-אוק לבין איג'ו סונדה-גוק (이조순대국)."
-    },
-    {
-     "t": "תוספות לבית",
-     "x": "באונמי באנצ'אן (은미반찬) קונים תוספות לכמה ימים, אם יש לך מקרר."
-    },
-    {
-     "t": "פארק הוצ'אנג",
-     "x": "אחרי האוכל, הליכה קצרה ושטוחה ל-효창공원, שעל שמו התחנה."
-    }
-   ],
-   "eat": [
-    {
-     "he": "מול-טוק ואומוק",
-     "local": "물떡 · 어묵",
-     "x": "מקלות אורז ודג שמתבשלים בציר, בדוכן בוסאן אומוק."
-    },
-    {
-     "he": "מרק דם קרוש",
-     "local": "선지해장국",
-     "x": "בצ'אנגסונג-אוק, שפועלת מ-1948."
-    },
-    {
-     "he": "מרק סונדה",
-     "local": "순대국",
-     "x": "באיג'ו סונדה-גוק, אם דם קרוש לא בשבילך."
-    }
-   ],
-   "best": "באמצע הבוקר או אחר הצהריים, מחוץ לשעת ארוחת הצהריים.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "כמעט רק אנשי השכונה. אל תצפי לתפריט באנגלית."
-  },
-  {
-   "id": "seoul-gyeomjae-museum",
-   "name": {
-    "he": "מוזיאון גיומג'ה וגבעת גונגסאן",
-    "local": "겸재정선미술관 · 양천향교 · 궁산",
-    "en": "Gyeomjae Jeongseon Art Museum"
-   },
-   "summary": "היכרות עם גיומג'ה, שצייר את ההאן ואת ההרים: מוזיאון קטן, ומולו גבעה עם ביתן שממנו רואים את הנהר. זול, שקט ורחוק מהתיירים.",
-   "body": [
-    "מוזיאון קטן לצייר אחד, בשכונת מגורים ליד ההאן. בקומה הראשונה מוצג מה שקשור לנפת יאנגצ'ון הישנה, בשנייה חדר הזיכרון ונופים מפורסמים מרחבי הארץ, ולמעלה קפה. **₩1,000**, ובשבת השנייה והרביעית בחודש בחינם.",
-    "אחרי התערוכה חוצים את הכביש לפארק גבעת גונגסאן ועולים לביתן סואקרו (소악루). ==משם רואים את הנהר שהוא עצמו צייר==, ובביתן מוצגות שתיים מעבודותיו. זו גבעה ולא הר, אבל תלכי לאט.",
-    "זה אחר צהריים רגוע למי שרוצה אמנות והיסטוריה בלי תור. הוא בקצה העיר, אז אל תצרפי אליו משהו בצד השני.",
-    "כאן התמונה והמקום נפגשים. במוזיאון גדול את רואה ציור נוף וממשיכה הלאה, וכאן את יוצאת, מטפסת כמה דקות ומחפשת בעצמך את קו ההרים. העיר השתנתה לגמרי, עם גשרים ומגדלים, וההשוואה היא החלק המעניין. זה מתאים ליום שבו בא לך להיות לבד ובשקט."
-   ],
-   "tip": "עלי לביתן בסוף, לקראת ערב, כשהאור על הנהר רך יותר.",
-   "category": "history",
-   "tags": [
-    "אמנות",
-    "ג'וסון",
-    "תצפית",
-    "נהר ההאן"
-   ],
-   "coords": [
-    37.57225,
-    126.8384
-   ],
-   "address": "서울특별시 강서구 가양동 겸재정선미술관",
-   "sources": [
-    {
-     "title": "겸재 정선을 만나다, 겸재정선미술관 나들이",
-     "url": "https://mediahub.seoul.go.kr/archives/2017979",
-     "lang": "ko"
-    },
-    {
-     "title": "'겸재정선미술관' 새단장",
-     "url": "https://mediahub.seoul.go.kr/archives/2007331",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "היסטוריה ונוף במקום שמעטים מגיעים אליו, אבל הוא בקצה העיר.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי קו 9 לתחנת יאנגצ'ון היאנגיו (양천향교), יציאה 1, או קו 5 לתחנת בלסאן (발산), יציאה 3, ומשם מיניבוס שכונתי גאנגסו 06 עד המוזיאון.",
-   "price": "₩1,000, חינם בשבת השנייה והרביעית בחודש",
-   "priceAmount": 1000,
-   "closed": "ימי שני",
-   "duration": "שעתיים",
-   "rain": true,
-   "hidden": true,
-   "story": "ג'אונג סון (1676 עד 1759), שמוכר בשם העט גיומג'ה, יצא לטייל בהרי הגומגאנג ובנופים אחרים וצייר מה שראה. זה נשמע מובן מאליו, אבל עד אז ציירים בקוריאה הרבו לצייר נופים אידיאליים בסגנון סיני. הגישה שלו, 'הנוף האמיתי' (진경산수), שינתה את הציור הקוריאני. כאן, ביאנגצ'ון, הוא כיהן כראש הנפה וצייר את הנהר.",
-   "do": [
-    {
-     "t": "חדר הזיכרון",
-     "x": "בקומה 2, להתעכב על ציורי הנהר ולזכור פרט או שניים."
-    },
-    {
-     "t": "לנסות לצייר",
-     "x": "יש פינה להתנסות בציור נוף וספרייה קטנה."
-    },
-    {
-     "t": "בית הספר הקונפוציאני",
-     "x": "בדרך לגבעה עוברים ליד 양천향교."
-    },
-    {
-     "t": "ביתן סואקרו",
-     "x": "לעלות בסוף ולהשוות בין הציורים למה שרואים."
-    }
-   ],
-   "best": "אחרי הצהריים באמצע השבוע, או שבת שנייה או רביעית כשהכניסה חינם.",
-   "shot": "מהביתן אל הנהר, עם קצה הגג במסגרת.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "תושבי השכונה, משפחות וחובבי אמנות. תיירים זרים כמעט לא מגיעים."
-  },
-  {
-   "id": "seoul-hikr-ground",
-   "name": {
-    "he": "הייקר גראונד",
-    "local": "하이커 그라운드",
-    "en": "HiKR Ground"
-   },
-   "summary": "מרכז חינמי של לשכת התיירות עם אולפנים לצילום קליפ קיי-פופ משלך, מול נחל צ'ונגגייצ'ון.",
-   "body": [
-    "בניין של לשכת התיירות הקוריאנית, והסיבה לבוא היא **הקומה השנייה**: תפאורות כמו קרון רכבת תחתית, מכבסת מטבעות וחללית, ==בוחרים תאורה ומוזיקה ומצלמים קליפ משלך==, בחינם. תבואי עם טלפון טעון ובגד שאת אוהבת.",
-    "זה מוקד הקיי-פופ הקל ביותר לעשות לבד, בלי כרטיס ובלי הזמנה. מצד שני, זה מרכז תיירות ולא מקום של מעריצים, ואין כאן אידולים.",
-    "זו עצירה טובה כשאת באזור ג'ונגגאק, במיוחד כשיורד גשם או כשקר. אם באה לבקר אותך חברה מהארץ, זה מקום שקל להביא אליו, כי לא צריך לדעת קוריאנית ולא צריך להזמין. מי שקיי-פופ לא מעניין אותה יכולה לדלג בלב שקט ולעלות רק לטרקלין."
-   ],
-   "tip": "אירוע גדול יכול לתפוס את הבניין. לוח האירועים הוא הדבר היחיד שכדאי לבדוק לפני הנסיעה.",
-   "category": "kpop",
-   "tags": [
-    "קיי-פופ",
-    "צילום",
-    "חינם",
-    "גשם"
-   ],
-   "coords": [
-    37.56853,
-    126.98156
-   ],
-   "address": "서울특별시 중구 청계천로 40",
-   "sources": [
-    {
-     "title": "청계천에 불시착한 K-컬처 우주선, 하이커 그라운드",
-     "url": "https://mediahub.seoul.go.kr/archives/2017923",
-     "lang": "ko"
-    },
-    {
-     "title": "청계천 걷다가 만난 K-드라마 속 세상, 하이커 그라운드",
-     "url": "https://mediahub.seoul.go.kr/archives/2019588",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "קיי-פופ שעושים בעצמך, בחינם ומתאים לגשם.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי קו 1 לתחנת ג'ונגגאק (종각), יציאה 5, כ-220 מטר ברגל.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "משלישי עד ראשון מ-10:00, ועדיף לסיים עד 19:00",
-   "closed": "ימי שני",
-   "duration": "שעה וחצי",
-   "rain": true,
-   "story": "הבניין שייך ללשכת התיירות הקוריאנית, והשם הוא משחק על המילה מטייל. הוא עומד מול נחל צ'ונגגייצ'ון, שבמשך עשרות שנים היה קבור מתחת לכביש מהיר ונחשף מחדש בשנות ה-2000. אם תרדי אליו אחרי הביקור, את הולכת במקום שבו עברו פעם מכוניות.",
-   "do": [
-    {
-     "t": "קיר המסכים",
-     "x": "בקומה 1, מסך ענק בכניסה."
-    },
-    {
-     "t": "קליפ בקומה 2",
-     "x": "לבחור תפאורה, תאורה ומוזיקה ולצלם."
-    },
-    {
-     "t": "תערוכות",
-     "x": "בקומות 3 ו-4, מתחלפות כל כמה זמן."
-    },
-    {
-     "t": "טרקלין בקומה 5",
-     "x": "לשבת רגע מול הנחל, עם מבט מלמעלה."
-    },
-    {
-     "t": "צ'ונגגייצ'ון",
-     "x": "לרדת לטיילת השטוחה. משם כקילומטר לסמטאות אולג'ירו."
-    }
-   ],
-   "best": "יום חול קרוב לפתיחה. בסופי שבוע אחר הצהריים יש תור בתפאורות הפופולריות.",
-   "shot": "בתוך קרון הרכבת. תעמידי את הטלפון על משהו, או תציעי למי שבתור לצלם זו את זו.",
-   "fame": 2,
-   "touristy": 4,
-   "crowd": "בעיקר תיירים זרים וחובבי קיי-פופ צעירים."
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=130324b5-7cce-4aab-9a49-88a67db3331a",
+    "title": "더현대 서울, 대한민국 구석구석"
+   }
   },
   {
    "id": "seoul-leeum",
-   "name": {
-    "he": "מוזיאון ליאום",
-    "local": "리움미술관",
-    "en": "Leeum Museum of Art"
-   },
-   "category": "art",
-   "coords": [
+   "en": "Leeum Museum of Art",
+   "local": "리움미술관",
+   "he": "מוזיאון ליאום",
+   "ll": [
     37.53835,
     126.99899
    ],
+   "cat": "art",
+   "art": "museum",
    "address": "서울특별시 용산구 이태원로55길 60-16",
-   "tags": [
-    "אמנות",
-    "אדריכלות",
-    "האנאם",
-    "גשם"
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
    ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 6,
+   "short": "Samsung family art, old and new",
+   "desc": "If you visit one private museum in Seoul, start here. M1 holds traditional Korean art and M2 modern and contemporary work, including Rothko, Warhol, Yves Klein and Hirst. Even art sceptics enjoy the buildings by three famous architects and a sunken garden.",
+   "do": [
+    {
+     "t": "M1 from the top",
+     "x": "Start upstairs and work down without missing the ceramics."
+    },
+    {
+     "t": "M2 and garden",
+     "x": "See the contemporary art and the sunken garden behind glass."
+    },
+    {
+     "t": "The plaza",
+     "x": "Step out and view all three buildings together."
+    }
+   ],
+   "eat": [],
+   "story": "It grew from the collection of Lee Byung-chul, Samsung's founder. Opened in 2004, its name joins Lee with the ending of museum. The family commissioned Swiss architect Mario Botta, France's Jean Nouvel and the Dutch Rem Koolhaas, giving one hill three signatures.",
+   "best": "Near opening on a weekday.",
+   "tip": "Book online from 14 days ahead; don't rely on desk tickets at weekends. Check prices first. For cheap coffee, go down to Itaewon.",
+   "skip": "Coming in uncomfortable shoes: it is uphill from the station.",
+   "getThere": "Line 6 to Hangangjin (한강진), exit 1, then 5 to 10 minutes uphill.",
+   "hours": "10:00-18:00, tickets until 17:30",
+   "closed": "Mondays, 1 January, and Seollal and Chuseok days",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "Traditional art permanent show free; changing exhibitions charged (as of late 2026)",
+   "time": "2 to 3 hours",
+   "warn": null,
    "sources": [
     {
      "title": "리움미술관 방문안내",
@@ -1452,501 +640,166 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-26",
-   "summary": "אוסף משפחת סאמסונג בהאנאם: קרמיקה ואמנות עתיקה בבניין אחד, אמנות עכשווית בשני.",
-   "body": [
-    "אם יש לך מקום למוזיאון פרטי אחד בסיאול, הייתי מתחילה בזה. שני עולמות זה ליד זה: **אמנות קוריאנית מסורתית** ב-M1, ו-M2 עם אמנות מודרנית ועכשווית, ובה שמות כמו רות'קו, וורהול, איב קליין והירסט. אפשר לעבור מכלי חרס בן מאות שנים לבד צבע ענק בתוך דקה.",
-    "גם מי שלא מתלהבת מאמנות נהנית מהבניינים: שלושה אדריכלים מפורסמים, כל אחד בסגנון שלו, ומדרגות ואור שמצטלמים מעצמם. בקומה התחתונה של M2 יש גינה שקועה וקיר אבנים שנחצבו מאדמת האתר.",
-    "האנאם סביב המוזיאון היא שכונה של שגרירויות, גלריות ובוטיקים יקרים. לקפה זול תרדי לאיטאוון. את המחיר והתצוגות הנוכחיות בודקים באתר הרשמי לפני שמזמינים, כי תערוכות מתחלפות והמחיר משתנה איתן."
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://www.leeumhoam.org/leeum/info/visit",
+    "title": "리움미술관 방문안내"
+   }
+  },
+  {
+   "id": "seoul-noryangjin",
+   "en": "Noryangjin Fisheries Wholesale Market",
+   "local": "노량진수산시장",
+   "he": "שוק הדגים נוריאנגג'ין",
+   "ll": [
+    37.5134,
+    126.9401
    ],
-   "story": "הכול התחיל מהאוסף הפרטי של לי ביונג-צ'ול, מייסד קבוצת סאמסונג, שאסף אמנות קוריאנית עתיקה. המוזיאון נפתח ב-2004, ושמו חיבור של שם המשפחה Lee עם הסיומת של museum. המשפחה הזמינה שלושה: מאריו בוטה השוויצרי, ז'אן נובל הצרפתי ורם קולהאס ההולנדי. כך קיבלה גבעה אחת בהאנאם שלוש חתימות שונות, ואפשר לראות איפה אחת נגמרת והשנייה מתחילה.",
-   "do": [
-    {
-     "t": "להזמין",
-     "x": "אפשר להזמין באתר החל מ-14 יום לפני הביקור."
-    },
-    {
-     "t": "M1 מלמעלה",
-     "x": "להתחיל בקומה העליונה של האמנות המסורתית ולרדת במדרגות, בלי לדלג על הקרמיקה."
-    },
-    {
-     "t": "אגף M2",
-     "x": "לעבור לאמנות העכשווית, ולחפש את הגינה השקועה מעבר לזכוכית."
-    },
-    {
-     "t": "החוץ",
-     "x": "לצאת לרחבה ולהסתכל על שלושת הבניינים יחד."
-    }
+   "cat": "food",
+   "art": "food",
+   "address": "서울특별시 동작구 노들로 674",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12
    ],
-   "best": "קרוב לפתיחה, באמצע השבוע.",
-   "skip": "להגיע בנעליים לא נוחות: מהתחנה עולים בגבעה.",
-   "shot": "גרם המדרגות העגול ב-M1, מלמטה למעלה, במקום שמותר לצלם.",
+   "rain": true,
+   "quiet": false,
+   "free": false,
    "fame": 4,
-   "touristy": 2,
-   "crowd": "חובבי אמנות קוריאנים, זוגות וזרים שגרים בעיר. בתערוכה מדוברת הכרטיסים נחטפים.",
-   "tip": "לפעמים יש כרטיסים בקופה, אבל בסופי שבוע עדיף לא לסמוך על זה.",
-   "fit": 4,
-   "fitWhy": "אמנות ברמה גבוהה בקצב שלך. בתשלום, וזה מורגש.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי קו 6 לתחנת האנגאנגג'ין (한강진), יציאה 1, ואז 5-10 דקות בעלייה.",
-   "price": "התצוגה הקבועה של האמנות המסורתית חינם, תערוכות מתחלפות בתשלום (נכון לסוף 2026)",
-   "hours": "10:00-18:00, מכירת כרטיסים עד 17:30",
-   "closed": "ימי שני, 1 בינואר, ויום החג עצמו בסולאל ובצ'וסוק",
-   "duration": "שעתיים-שלוש",
-   "rain": true,
-   "hidden": false
-  },
-  {
-   "id": "seoul-botanic-park",
-   "name": {
-    "he": "הגן הבוטני של סיאול",
-    "local": "서울식물원",
-    "en": "Seoul Botanic Park"
-   },
-   "category": "photo",
-   "coords": [
-    37.56883,
-    126.83563
-   ],
-   "address": "서울특별시 강서구 마곡동로 161",
-   "tags": [
-    "חממה",
-    "טבע",
-    "מאגוק",
-    "חורף"
-   ],
-   "sources": [
-    {
-     "title": "서울식물원 안내 (내 손안에 서울)",
-     "url": "https://mediahub.seoul.go.kr/archives/2019755",
-     "lang": "ko"
-    },
-    {
-     "title": "서울식물원 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/서울식물원",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "summary": "חממה ענקית עם יער טרופי וגן ים תיכוני, ומסביבה פארק ואגם. חמים כשבחוץ קפוא.",
-   "body": [
-    "בינואר, כשהאף כבר לא מורגש, נכנסים לחממה ומוצאים בננות, מנגו, עצי קפה ובאובב. **₩5,000 למבוגרת**. יש שני אגפים, טרופי וים תיכוני, וכל אגף מציג צמחים של ערים באקלים הזה. ומי יודע, אולי ליד עץ רימון ורוזמרין תרגישי רגע בבית.",
-    "מחוץ לחממה יש גנים נושאיים, ועוד שטחים פתוחים כל השנה: יער פתוח, אגם ואזור ביצה. אפשר לעשות רק אותם, לשבת ולקרוא.",
-    "זה רחוק מהמרכז, בקצה המערבי בדרך לשדה התעופה גימפו, אז אל תדחסי אותו ליום עמוס. הוא עובד טוב כחצי יום רגוע, במיוחד כשקר או יורד גשם. ביום קיץ לוהט החממה הטרופית היא בדיוק מה שלא בא לך."
-   ],
-   "story": "מאגוק הייתה אחד השטחים הגדולים האחרונים בסיאול שעוד לא נבנו. כשבנו בה רובע חדש, העירייה הקצתה בתוכו כחצי קמ״ר לגן, בהשראת Eden Project באנגליה והגנים הבוטניים של סינגפור. הוא נפתח רשמית ב-1 במאי 2019, כפארק וגן בוטני יחד. בחממה עצמה מציגים צמחים לפי ערים בעולם שיש בהן אקלים דומה.",
-   "do": [
-    {
-     "t": "חממה טרופית",
-     "x": "להתחיל בחום, ולחפש את חבצלת המים הענקית של האמזונס."
-    },
-    {
-     "t": "אגף ים תיכוני",
-     "x": "באובב, דקלים ורימונים. ללכת לאט."
-    },
-    {
-     "t": "גנים נושאיים",
-     "x": "כשנעים בחוץ, לעבור ביניהם."
-    },
-    {
-     "t": "אגם",
-     "x": "לשבת מול המים לפני שחוזרים לתחנה."
-    }
-   ],
-   "best": "יום חול בחורף או באביב. בסופי שבוע יש תור לחממה.",
-   "shot": "בתוך החממה, מלמעלה, כשגג הזכוכית והדקלים בפריים.",
-   "fame": 3,
-   "touristy": 1,
-   "crowd": "משפחות וזוגות מסיאול. כמעט אין תיירים זרים.",
-   "tip": "בחורף תלבשי שכבות שאפשר להוריד. בחוץ מתחת לאפס, ובפנים חם ולח.",
    "fit": 3,
-   "fitWhy": "מפלט ירוק וזול מהחורף. רחוק קצת.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי קו 9 או רכבת שדה התעופה לתחנת מאגוקנארו (마곡나루), ומשם הליכה קצרה.",
-   "price": "₩5,000 למבוגרת. השטחים הפתוחים חינם",
-   "priceAmount": 5000,
-   "hours": "חממה וגנים: 9:30-18:00, כניסה עד 17:00 (מרץ-אוקטובר)",
-   "closed": "חממה וגנים: ימי שני",
-   "duration": "שלוש שעות",
-   "rain": true,
-   "hidden": false
-  },
-  {
-   "id": "seoul-haneul-park",
-   "name": {
-    "he": "פארק השמיים",
-    "local": "하늘공원",
-    "en": "Haneul Park"
-   },
-   "category": "photo",
-   "coords": [
-    37.56806,
-    126.88498
-   ],
-   "address": "서울특별시 마포구 하늘공원로 95",
-   "tags": [
-    "שקיעה",
-    "עשב כסף",
-    "תצפית",
-    "סתיו"
-   ],
-   "sources": [
-    {
-     "title": "월드컵공원 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/월드컵공원",
-     "lang": "ko"
-    },
-    {
-     "title": "World Cup Park - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/World_Cup_Park",
-     "lang": "en"
-    }
-   ],
-   "checked": "2026-12-25",
-   "summary": "מישור של עשב כסף גבוה על הר שהיה פעם מזבלה, עם נוף לנהר. בסתיו כל סיאול עולה לכאן.",
-   "body": [
-    "קשה להאמין, אבל את עומדת על עשרות מטרים של אשפה. היום יש למעלה שבילים בין עשב כסף גבוה מראשך, טורבינות רוח ותצפיות אל ההאן. **בסתיו העשב מלבין** וזה הזמן. בשאר השנה זה פארק נחמד ושקט, לא סיבה לחצות את העיר.",
-    "העלייה היא העניין: **291 מדרגות**, בזיגזג ובקצב שלך, עם עצירות. זו לא הליכה קצרה, אז ביום עייף תוותרי או תבדקי בכניסה אם פועלת הסעה.",
-    "למעלה אין צל כמעט, ובערב נושבת רוח. מגיעים שעה וחצי לפני השקיעה, מסתובבים, ומחכים שהשמש תעבור דרך העשב. כאן הייתי יושבת שעה בלי לפתוח את הטלפון, ואז מצלמת שלושים תמונות."
-   ],
-   "story": "זה היה האי נאנג'ידו, ששמו מדבר על סחלבים. מ-1978 עד 1993 נשפכה בו כל האשפה של סיאול, עד שנערם הר בגובה של כ-90 מטר. לקראת מונדיאל 2002 ייצבו את ההר, כיסו אותו ופתחו חמישה פארקים. פארק השמיים הוא הגבוה שבהם, בגובה 98 מטר.",
+   "rank": 7,
+   "short": "Pick a fish, eat it upstairs",
+   "desc": "A wholesale fish market where the public buys too. You pay twice: the stall for the fish, then a restaurant for the table, about ₩4,000 a head, up to ₩6,000 without soup. Better with friends from a language exchange. Just looking is free.",
    "do": [
     {
-     "t": "מדרגות",
-     "x": "לעלות בנחת ולהסתכל אחורה בכל מנוחה."
+     "t": "Check prices first",
+     "x": "Use the market website or the app 인어교주해적단."
     },
     {
-     "t": "שבילי העשב",
-     "x": "להיכנס פנימה ולא להישאר בשביל המרכזי."
+     "t": "Buy a small platter",
+     "x": "Watch the scale and make sure your chosen fish is the one cut."
     },
     {
-     "t": "תצפיות",
-     "x": "ללכת לשולי המישור אל הנהר."
-    },
-    {
-     "t": "שקיעה",
-     "x": "להישאר עד שהשמש נמוכה, ולרדת לפני חושך מלא."
+     "t": "Sit or take away",
+     "x": "A 초장집 provides sauces, leaves and a table. Takeaway is cheaper."
     }
    ],
-   "best": "אוקטובר ותחילת נובמבר, יום חול, לקראת שקיעה. בסופי שבוע של השיא צפוף מאוד.",
-   "skip": "לעלות בצהרי קיץ. אין איפה להתחבא מהשמש.",
-   "shot": "מתוך העשב, בגובה נמוך, כשהשמש מאחוריו.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "קוריאנים: זוגות, משפחות וצלמים. זרים מעטים.",
-   "tip": "לא לבלבל עם פארק השקיעה (노을공원) השכן. עשב הכסף והמדרגות הם בפארק השמיים.",
-   "fit": 3,
-   "fitWhy": "יפה מאוד בסתיו, אבל יש מדרגות.",
-   "effort": "medium",
-   "months": [
-    4,
-    5,
-    9,
-    10,
-    11
+   "eat": [
+    {
+     "name": "Sashimi",
+     "local": "회",
+     "x": "Choose at a stall and eat at a market restaurant."
+    },
+    {
+     "name": "Spicy fish soup",
+     "local": "매운탕",
+     "x": "Cooked upstairs; ordering it can lower the table fee."
+    }
    ],
-   "access": "סאבוויי קו 6 לתחנת אצטדיון המונדיאל (월드컵경기장), ואז כקילומטר וחצי ברגל, כולל העלייה.",
-   "duration": "שעתיים",
-   "rain": false,
-   "hidden": false
-  },
-  {
-   "id": "seoul-seonyudo",
-   "name": {
-    "he": "פארק האי סאניו",
-    "local": "선유도공원",
-    "en": "Seonyudo Park"
-   },
-   "category": "photo",
-   "coords": [
-    37.54342,
-    126.90032
-   ],
-   "address": "서울특별시 영등포구 선유로 343",
-   "tags": [
-    "אי",
-    "ההאן",
-    "אדריכלות",
-    "שקט"
-   ],
+   "story": "It opened near Seoul Station in 1927 and moved here in 1971. A new building opened in 2016, but some traders refused to move over high rent and small stalls. After years of lawsuits and forced evictions, the old building was demolished.",
+   "best": "Towards evening on a weekday. Weekends and holidays are busy.",
+   "tip": "Name a price, not a weight, such as ₩20,000 for one person, and agree it before the fish leaves the water.",
+   "skip": "Big crabs and whole fish when alone. It is expensive and half is left.",
+   "getThere": "Line 1 to Noryangjin (노량진), exit 9, about 150 metres. On line 9 use exit 7, straight on 70 metres.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": "Floors are wet, so wear shoes that can cope with water.",
    "sources": [
     {
-     "title": "선유도공원 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/선유도공원",
+     "title": "노량진수산시장 이용 팁",
+     "url": "https://www.esquirekorea.co.kr/article/1908321",
      "lang": "ko"
     },
     {
-     "title": "여름에는 한강! 선유도공원 (내 손안에 서울)",
-     "url": "https://mediahub.seoul.go.kr/archives/2005106",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "summary": "מתקן טיהור מים ישן על אי בנהר, שהפך לגינות בין עמודי בטון וקיסוס. שטוח, שקט ומצטלם.",
-   "body": [
-    "זה הפארק שאדריכלים וזוגות בצילומי חתונה אוהבים, ומסיבה טובה. במקום להרוס את מתקן המים, השאירו את הבריכות, התעלות והעמודים ושתלו בתוכם. יוצאים עם תחושה של חורבה מטופחת.",
-    "**שטוח וקטן**, בערך 110 דונם, אז שעה וחצי מספיקות כולל ישיבה. יש גן עמודים ירוקים, גן של צמחי מים, אמפיתיאטרון קטן ופינות של במבוק. ההאן מסביב מכל צד, ובערב רואים את הגשרים נדלקים.",
-    "זה בילוי שמתאים ליום שבו לא בא לך כלום. תביאי משהו לאכול מהבית או מהמכולת, שבי על קצה האי ותקראי. בחורף הצמחים ישנים ונשאר הבטון, שזה יפה למי שאוהבת אפור."
-   ],
-   "story": "פעם הייתה כאן גבעה בשם סאניובונג, שנחשבה יפה במיוחד. בתקופה היפנית חצבו ממנה אבן נגד שיטפונות ולסלילת דרכים, ובניית הגשר בשנות ה-60 מחקה אותה לגמרי. מ-1978 עד 2000 פעל כאן מתקן מים לדרום-מערב העיר, וב-2002 נפתח הפארק, שהנושא שלו מים.",
-   "do": [
-    {
-     "t": "גשר ההולכים",
-     "x": "להיכנס דרכו ולעצור באמצע מול הנהר."
-    },
-    {
-     "t": "גן העמודים",
-     "x": "עמודי בטון של מאגר ישן, עטופים בצמחים."
-    },
-    {
-     "t": "גן הזמן",
-     "x": "המקום שבו נשמרו הכי הרבה מהמבנים המקוריים."
-    },
-    {
-     "t": "שפת האי",
-     "x": "לשבת מול המים עד שמחשיך."
-    }
-   ],
-   "best": "באביב או בסתיו, מאחר הצהריים ועד שהאורות נדלקים.",
-   "skip": "לבוא בצהרי אוגוסט, כשהבטון מחזיר חום.",
-   "shot": "בין העמודים, כשהאור נכנס בזווית.",
-   "fame": 3,
-   "touristy": 1,
-   "crowd": "תושבים, צלמים וזוגות. שקט ביום חול.",
-   "tip": "אם גשר ההולכים סגור לעבודות, מגיעים באוטובוס דרך הגשר הגדול, 양화대교.",
-   "fit": 4,
-   "fitWhy": "מקום שקט ומיוחד, בהליכה קלה לגמרי.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "סאבוויי קו 9 לתחנת סאניודו (선유도), ומשם כקילומטר ברגל אל גשר ההולכים.",
-   "duration": "שעה וחצי",
-   "rain": false,
-   "hidden": true
-  },
-  {
-   "id": "seoul-yanghwajin",
-   "name": {
-    "he": "בית הקברות יאנגהווג'ין",
-    "local": "양화진외국인선교사묘원",
-    "en": "Yanghwajin Foreign Missionary Cemetery"
-   },
-   "category": "history",
-   "coords": [
-    37.54665,
-    126.91078
-   ],
-   "address": "서울특별시 마포구 양화진길 46",
-   "tags": [
-    "היסטוריה",
-    "זרים",
-    "הפג'ונג",
-    "מעט מוכר"
-   ],
-   "sources": [
-    {
-     "title": "양화진외국인선교사묘원 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/양화진외국인선교사묘원",
+     "title": "노량진수산시장",
+     "url": "https://namu.wiki/w/%EB%85%B8%EB%9F%89%EC%A7%84%EC%88%98%EC%82%B0%EC%8B%9C%EC%9E%A5",
      "lang": "ko"
     },
     {
-     "title": "Yanghwajin Foreign Missionary Cemetery - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Yanghwajin_Foreign_Missionary_Cemetery",
-     "lang": "en"
-    }
-   ],
-   "checked": "2026-12-25",
-   "summary": "קברי זרים שחיו ומתו בקוריאה מסוף המאה ה-19, על גבעה מעל ההאן, דקות מרעש הפג'ונג.",
-   "body": [
-    "כמה דקות מתחנת הפג'ונג העמוסה יש גבעה שקטה עם מצבות באנגלית ובקוריאנית. כאן קבורים מורים, רופאים, עיתונאים ומיסיונרים ממדינות רבות, ורבים מהם עם ילדיהם.",
-    "זה לא אתר לבילוי, וזה בדיוק הערך: חצי שעה שבה מבינים איך קוריאה של סוף ג'וסון נפתחה לעולם, דרך אנשים פרטיים. על כמה מהמצבות עדיין רואים פגיעות ממלחמת קוריאה.",
-    "מי שחיה כזרה בסיאול תמצא כאן משהו קטן לחשוב עליו: מה גורם לאדם לבחור להישאר. ממשיכים ברגל אל שפת הנהר, או חוזרים לקפה בהפג'ונג. מתנהגים כמו בכל בית קברות, בשקט, ולא מתיישבים על מצבות."
-   ],
-   "story": "ב-1890 מת המיסיונר האמריקאי ג'ון הירון, ולזרים לא היה אז היכן להיקבר, כי אסור היה לקבור אותם בתוך העיר. ממשלת ג'וסון הקצתה גבעה ליד מעבורת יאנגהווה. נקברו כאן בין היתר ארנסט בת'ל, עיתונאי בריטי שעיתונו נלחם למען קוריאה, ובני משפחת אנדרווד, שייסדה את מה שהיום אוניברסיטת יונסיי.",
-   "do": [
-    {
-     "t": "שער הכניסה",
-     "x": "לבדוק את שעות הכניסה ואת הכללים בשלט."
-    },
-    {
-     "t": "בת'ל",
-     "x": "לחפש את מצבתו של העיתונאי הבריטי."
-    },
-    {
-     "t": "אנדרווד",
-     "x": "חלקת המשפחה, כמה דורות זה ליד זה."
-    },
-    {
-     "t": "אל הנהר",
-     "x": "לרדת אל אתר ג'אמדובונג הסמוך (잠두봉) ולראות את ההאן."
-    }
-   ],
-   "best": "בבוקר, בשקט. ביום ראשון פועלת כאן כנסייה ויש תנועה.",
-   "skip": "להגיע עם ציפייה לאטרקציה. אם היסטוריה שקטה לא מדברת אלייך, דלגי.",
-   "shot": "שורת המצבות עם העצים, בלי אנשים אחרים בפריים.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "מבקרים נוצרים קוריאנים, תלמידים וזרים בודדים.",
-   "tip": "יש במקום מרכז הסברה קטן. אם הוא פתוח, מתחילים בו ואז יוצאים למצבות.",
-   "fit": 3,
-   "fitWhy": "פינה היסטורית שקטה ומרגשת, לא לכל מצב רוח.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "סאבוויי קו 2 או 6 לתחנת הפג'ונג (합정), ומשם כחצי קילומטר ברגל לכיוון הנהר.",
-   "duration": "חצי שעה עד שעה",
-   "rain": false,
-   "hidden": true
-  },
-  {
-   "id": "seoul-ewha",
-   "name": {
-    "he": "אוניברסיטת איוואה והרחובות שסביבה",
-    "local": "이화여자대학교",
-    "en": "Ewha Womans University"
-   },
-   "category": "shop",
-   "coords": [
-    37.5618,
-    126.9465
-   ],
-   "address": "서울특별시 서대문구 이화여대길 52",
-   "tags": [
-    "קמפוס",
-    "נשים",
-    "קניות",
-    "היסטוריה"
-   ],
-   "sources": [
-    {
-     "title": "이화여자대학교 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/이화여자대학교",
+     "title": "수산시장 나들이",
+     "url": "https://mediahub.seoul.go.kr/archives/2008840",
      "lang": "ko"
-    },
-    {
-     "title": "Ewha Womans University - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Ewha_Womans_University",
-     "lang": "en"
     }
    ],
-   "checked": "2026-12-25",
-   "summary": "קמפוס של אוניברסיטת נשים ותיקה, שהתחילה מתלמידה אחת, ורחוב חנויות קטנות בדרך אליו.",
-   "body": [
-    "שני דברים בטיול אחד. מתחנת איוואה יורדים אל הרחוב שמוביל לשער, עם חנויות קטנות של בגדים, אביזרים וטיפוח ואוכל במחיר של סטודנטיות. ואז נכנסים לקמפוס, והרעש נחתך.",
-    "בקמפוס מטפסים בעדינות בין בנייני אבן ישנים ומדשאות, ובאביב הפריחה עושה את שלה. הוא פתוח להליכה, אבל לומדים שם: לא נכנסים לכיתות, לא מצלמים סטודנטיות בלי לשאול, ומכבדים שלטים. בתקופות של בחינות ושל קבלה ללימודים יש לפעמים הגבלות.",
-    "למה זה מעניין אותך: זה מקום שבו נשים קוריאניות למדו כשכמעט לא היה להן איפה. ואם את מחפשת אזור שנוח להסתובב בו לבד בערב מוקדם, זה אחד מהם."
-   ],
-   "story": "ב-31 במאי 1886 פתחה המיסיונרית מרי סקרנטון בית ספר לבנות, עם תלמידה אחת. שנה אחר כך העניק לו המלך גוג'ונג עצמו את השם איוואה, פריחת האגס, שמופיע עד היום בסמל. ב-1945 זה היה המוסד הראשון בקוריאה שקיבל מעמד של אוניברסיטה.",
-   "do": [
-    {
-     "t": "רחוב השער",
-     "x": "לעבור בין החנויות ולהשוות לפני שקונים."
-    },
-    {
-     "t": "השער",
-     "x": "להיכנס ולהתקדם אל המדשאות והבניינים הישנים."
-    },
-    {
-     "t": "סמל האגס",
-     "x": "לחפש את פריחת האגס על שלטים ושערים."
-    },
-    {
-     "t": "אל שינצ'ון",
-     "x": "לסיים בהליכה של כקילומטר אל רובע הסטודנטים שינצ'ון לארוחה."
-    }
-   ],
-   "best": "בזמן סמסטר, אחרי הצהריים. באפריל הקמפוס פורח.",
-   "skip": "לבוא בשביל קניות גדולות. חלק מהחנויות נסגרו עם השנים, ויש לזה מקומות טובים יותר.",
-   "shot": "בנייני האבן המכוסים בקיסוס, מהמדשאה.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "סטודנטיות, תושבות ותיירים מאסיה.",
-   "tip": "אם את שוקלת קורס קוריאנית, אזור שינצ'ון הסמוך מלא סטודנטים זרים, וזה מקום טוב לשמוע על חילופי שפות.",
-   "fit": 3,
-   "fitWhy": "הליכה נעימה, קצת היסטוריה של נשים וקניות זולות.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "סאבוויי קו 2 לתחנת איוואה (이대), ומשם כחצי קילומטר ברגל אל השער.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "duration": "שעה-שעתיים",
-   "rain": false,
-   "hidden": false
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "seoul-yeouido-hangang",
-   "name": {
-    "he": "פארק ההאן ביואידו",
-    "local": "여의도한강공원",
-    "en": "Yeouido Hangang Park"
-   },
-   "summary": "המדשאה של סיאול: ראמיון ממכונה על שפת הנהר, משלוח עוף למחצלת ופריחת דובדבן באפריל. ערב זול שהוא בילוי שלם.",
-   "body": [
-    "זה לא מקום שמסתובבים בו אלא מקום שיושבים בו. מגיעים אחר הצהריים, פורשים מחצלת, ונשארים עד שהגשרים נדלקים.",
-    "הטקס המקומי הוא **ראמיון ההאן**: קונים חבילה וקערה בחנות הנוחות, ומבשלים על מכשיר אוטומטי שעומד בחוץ. בחנות CU שבמזח אוטובוס הנהר יש מכשירים כאלה. זה סתם ראמיון, ועדיין מול המים הוא טעים בצורה לא הוגנת.",
-    "אסור לבשל על אש פתוחה, אבל אוכל קנוי ומשלוחים מותרים. אוהלי צל מותרים רק ממרץ עד נובמבר (לפי כללי 2026), באזורים ובשעות שמסומנים, ולפחות צד אחד נשאר פתוח.",
-    "באפריל נוסף הרחוב שמקיף את האי, יונג'ונג-רו (윤중로), עם עצי דובדבן ופסטיבל אביב. אז יפה וצפוף באותה מידה."
-   ],
-   "tip": "מחצלת שווה להביא מהבית, כי ביום יפה כולם מחפשים אחת. את הזבל לוקחים לפחים המסודרים ליד היציאות ולא משאירים על הדשא.",
-   "category": "photo",
-   "tags": [
-    "נהר ההאן",
-    "פיקניק",
-    "פריחה",
-    "ראמיון"
-   ],
-   "coords": [
+   "en": "Yeouido Hangang Park",
+   "local": "여의도한강공원",
+   "he": "פארק ההאן ביואידו",
+   "ll": [
     37.5274,
     126.93203
    ],
+   "cat": "photo",
+   "art": "garden",
    "address": "서울특별시 영등포구 여의도한강공원",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 4,
+   "fit": 4,
+   "rank": 8,
+   "short": "Riverside lawn for ramyeon and chicken",
+   "desc": "A place to sit, not to tour: arrive in the afternoon, spread a mat and stay until the bridges light up. Make Han River ramyeon or have fried chicken delivered. A cheap evening that is a whole outing. April adds cherry blossom and crowds.",
+   "do": [
+    {
+     "t": "Cook ramyeon",
+     "x": "Buy noodles and bowl; use the outdoor machine, as at the CU on the river bus pier."
+    },
+    {
+     "t": "Chicken delivery",
+     "x": "Agree a pick-up point near the entrance with the rider."
+    },
+    {
+     "t": "Blossom road",
+     "x": "In April walk Yunjung-ro (윤중로), closed to cars during the festival."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Han River ramyeon",
+     "local": "한강라면",
+     "x": "Cook it yourself on the machine by the pier shop."
+    },
+    {
+     "name": "Delivered fried chicken",
+     "local": "치킨 배달",
+     "x": "Share it between two or take the rest home."
+    }
+   ],
+   "story": "Yeouido was a low sandy island and from 1916 an airfield, used by the air force until 1971. In 1968 the islet beside it was blown up and its stone used for a flood embankment. The park is the strip left between towers and water.",
+   "best": "A weekday towards sunset. Spring and autumn weekends fill the lawn; in blossom week even leaving the station is hard.",
+   "tip": "Bring your own mat, and take rubbish to the bins near the exits.",
+   "skip": null,
+   "getThere": "Line 5 to Yeouinaru (여의나루). The park adjoins the exits.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "2 to 4 hours",
+   "warn": "No open flames. Shade tents only March to November (2026 rules), in marked areas and hours, one side open.",
    "sources": [
     {
      "title": "한강공원 그늘막 설치 허용구역 운영 안내(2026.3. - 2026.11.)",
@@ -1974,15 +827,557 @@
      "lang": "ko"
     },
     {
-     "title": "כללי השהייה בגדות ההאן (한강 이용수칙)",
+     "title": "한강 이용수칙",
      "url": "https://www.inamhub.com/2026/07/hangang-bamping-rules-2026.html",
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-26",
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://hangang.seoul.go.kr/www/bbsPost/17/632/detail.do?mid=604",
+    "title": "한강공원 그늘막 설치 허용구역 운영 안내(2026.3. - 2026.11.)"
+   }
+  },
+  {
+   "id": "seoul-ewha",
+   "en": "Ewha Womans University",
+   "local": "이화여자대학교",
+   "he": "אוניברסיטת איוואה והרחובות שסביבה",
+   "ll": [
+    37.5618,
+    126.9465
+   ],
+   "cat": "shop",
+   "art": "food",
+   "address": "서울특별시 서대문구 이화여대길 52",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 3,
+   "fit": 3,
+   "rank": 9,
+   "short": "Historic women's university and shopping street",
+   "desc": "Walk down a student street of cheap food, clothes and skincare to the gate, then the noise drops among old stone buildings and lawns. Korean women studied here when they had almost nowhere else. A comfortable area to roam alone early evening.",
+   "do": [
+    {
+     "t": "Gate street",
+     "x": "Browse the small shops and compare before buying."
+    },
+    {
+     "t": "Old buildings",
+     "x": "Stroll the lawns. Look for the pear blossom emblem on signs and gates."
+    },
+    {
+     "t": "On to Sinchon",
+     "x": "Walk about a kilometre to the student quarter for dinner."
+    }
+   ],
+   "eat": [],
+   "story": "Missionary Mary Scranton opened a girls' school on 31 May 1886 with a single pupil. The next year King Gojong himself named it Ewha, pear blossom, still the emblem. In 1945 it became the first institution in Korea to gain university status.",
+   "best": "A term-time afternoon. The campus blooms in April.",
+   "tip": "Don't enter classrooms or photograph students without asking. Exam and admission periods can bring restrictions.",
+   "skip": "Coming for serious shopping. Some shops have closed and there are better places.",
+   "getThere": "Line 2 to Ewha (이대), then about half a kilometre to the gate.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "이화여자대학교 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/이화여자대학교",
+     "lang": "ko"
+    },
+    {
+     "title": "Ewha Womans University - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ewha_Womans_University",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "seoul-haneul-park",
+   "en": "Haneul Park",
+   "local": "하늘공원",
+   "he": "פארק השמיים",
+   "ll": [
+    37.56806,
+    126.88498
+   ],
+   "cat": "photo",
+   "art": "garden",
+   "address": "서울특별시 마포구 하늘공원로 95",
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 10,
+   "short": "Silver grass on a former rubbish mountain",
+   "desc": "Paths run through silver grass taller than you, with wind turbines and river lookouts, all on tens of metres of old rubbish. Autumn, when the grass turns white, is the time. The rest of the year it is pleasant but not worth crossing town.",
+   "do": [
+    {
+     "t": "Climb the steps",
+     "x": "291 zigzag steps at your own pace, looking back at each rest."
+    },
+    {
+     "t": "Into the grass",
+     "x": "Leave the central path and head to the river edge."
+    },
+    {
+     "t": "Sunset",
+     "x": "Stay for the low sun through the grass, and leave before full dark."
+    }
+   ],
+   "eat": [],
+   "story": "This was Nanjido, an island whose name speaks of orchids. From 1978 to 1993 all Seoul's rubbish went here, piling about 90 metres high. Before the 2002 World Cup it was stabilised, covered and made into five parks; this is the highest.",
+   "best": "A weekday in October or early November, towards sunset. Peak weekends are packed.",
+   "tip": "Don't confuse it with neighbouring Noeul Park. If tired, check at the entrance whether a shuttle is running.",
+   "skip": "Climbing at midday in summer. There is nowhere to hide from the sun.",
+   "getThere": "Line 6 to World Cup Stadium (월드컵경기장), then about 1.5 kilometres on foot including the climb.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": "Almost no shade at the top, and evenings are windy.",
+   "sources": [
+    {
+     "title": "월드컵공원 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/월드컵공원",
+     "lang": "ko"
+    },
+    {
+     "title": "World Cup Park - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/World_Cup_Park",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "seoul-seonyudo",
+   "en": "Seonyudo Park",
+   "local": "선유도공원",
+   "he": "פארק האי סאניו",
+   "ll": [
+    37.54342,
+    126.90032
+   ],
+   "cat": "photo",
+   "art": "garden",
+   "address": "서울특별시 영등포구 선유로 343",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
    "fit": 4,
-   "fitWhy": "אוכל זול בחוץ והרבה אווירה, בלי שום מאמץ. בקיץ רק בערב.",
-   "effort": "easy",
+   "rank": 11,
+   "short": "River island park in old waterworks",
+   "desc": "Instead of demolishing a water treatment plant, the city kept its basins, channels and columns and planted inside them. Flat and small, with green columns, water plants and bamboo, and bridges lighting up at dusk. Bring food and a book for a do-nothing day.",
+   "do": [
+    {
+     "t": "Footbridge entry",
+     "x": "Stop halfway to look at the river."
+    },
+    {
+     "t": "Column and time gardens",
+     "x": "Vine-wrapped pillars, and the most original structures."
+    },
+    {
+     "t": "Island edge",
+     "x": "Sit facing the water until dark."
+    }
+   ],
+   "eat": [],
+   "story": "A beautiful hill called Seonyubong once stood here. It was quarried in colonial times and erased when the bridge was built in the sixties. A water plant ran from 1978 to 2000, and the park, themed on water, opened in 2002.",
+   "best": "Spring or autumn, afternoon until the lights come on. Winter leaves bare concrete, good if you like grey.",
+   "tip": "If the footbridge is closed for works, take a bus over Yanghwa Bridge (양화대교).",
+   "skip": "Coming at midday in August, when the concrete throws back heat.",
+   "getThere": "Line 9 to Seonyudo (선유도), then about a kilometre to the footbridge.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "선유도공원 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/선유도공원",
+     "lang": "ko"
+    },
+    {
+     "title": "여름에는 한강! 선유도공원 (내 손안에 서울)",
+     "url": "https://mediahub.seoul.go.kr/archives/2005106",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "seoul-botanic-park",
+   "en": "Seoul Botanic Park",
+   "local": "서울식물원",
+   "he": "הגן הבוטני של סיאול",
+   "ll": [
+    37.56883,
+    126.83563
+   ],
+   "cat": "photo",
+   "art": "garden",
+   "address": "서울특별시 강서구 마곡동로 161",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 5000,
+   "fame": 3,
+   "fit": 3,
+   "rank": 12,
+   "short": "Warm giant glasshouse on frozen days",
+   "desc": "Bananas, mangoes, coffee and baobab grow in tropical and Mediterranean wings, and a pomegranate and rosemary may feel a bit like home. Outside are themed gardens, a lake and wetland. Far out near Gimpo, so make it a relaxed half day.",
+   "do": [
+    {
+     "t": "Tropical wing",
+     "x": "Start in the warmth and look for the giant Amazon water lily."
+    },
+    {
+     "t": "Mediterranean wing",
+     "x": "Baobab, palms and pomegranates. Go slowly."
+    },
+    {
+     "t": "Lake and gardens",
+     "x": "Free open areas, lovely for sitting and reading in mild weather."
+    }
+   ],
+   "eat": [],
+   "story": "Magok was one of the last large unbuilt areas in Seoul. When a new district went up, about half a square kilometre was set aside, inspired by England's Eden Project and Singapore's gardens. It opened officially on 1 May 2019.",
+   "best": "A winter or spring weekday. Weekends bring a queue for the glasshouse. On hot summer days, skip it.",
+   "tip": "In winter wear layers you can remove: below zero outside, hot and humid inside.",
+   "skip": null,
+   "getThere": "Line 9 or airport train to Magongnaru (마곡나루), then a short walk.",
+   "hours": "Glasshouse and gardens: 9:30-18:00, entry until 17:00 (March to October)",
+   "closed": "Glasshouse and gardens: Mondays",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
+   "price": "₩5,000 per adult; open areas free",
+   "time": "3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "서울식물원 안내 (내 손안에 서울)",
+     "url": "https://mediahub.seoul.go.kr/archives/2019755",
+     "lang": "ko"
+    },
+    {
+     "title": "서울식물원 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/서울식물원",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "seoul-mangwon-market",
+   "en": "Mangwon Market and Hangang Park",
+   "local": "망원시장 · 망원한강공원",
+   "he": "שוק מאנגוון והנהר",
+   "ll": [
+    37.55662,
+    126.90605
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "서울특별시 마포구 포은로6길 27",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 5,
+   "rank": 13,
+   "short": "Market food eaten beside the Han",
+   "desc": "A neighbourhood market with enough ready food to build a meal. Carry it to Mangwon Hangang Park and sit by the water until sunset, without paying for a table. If it rains or freezes, eat at the stall. If you live in Mapo, it could become your regular.",
+   "do": [
+    {
+     "t": "Scout first",
+     "x": "Walk end to end, noting queues, then pick two or three small things."
+    },
+    {
+     "t": "Sunset on the bank",
+     "x": "Sit on the grass by the river with what you bought."
+    },
+    {
+     "t": "Warship site",
+     "x": "A small navy attraction in the park, ₩3,000, closed Mondays. Only if ships interest you."
+    }
+   ],
+   "eat": [],
+   "story": "Prince Hyoryeong built a pavilion on a hill here in 1424. A year later, during drought, his brother King Sejong climbed it and rain began, so he named it the pavilion of joyful rain. The later name, Mangwon, means looking far and named the neighbourhood.",
+   "best": "About two hours before sunset. At weekends the aisles are narrow and full.",
+   "tip": "Bring something to sit on and a rubbish bag, and buy hot food last so it arrives warm.",
+   "skip": "A full meal's worth at the first stall, leaving no room for the better things.",
+   "getThere": "Line 6 to Mangwon (망원), exit 2, five minutes' walk. To the park, walk or take Mapo 16 or 7011.",
+   "hours": "10:00-21:00, varies by shop",
+   "closed": "Warship site only: Mondays",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
+   "price": null,
+   "time": "3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "VisitSeoul: 망원시장",
+     "url": "https://korean.visitseoul.net/shopping/%EB%A7%9D%EC%9B%90%EC%8B%9C%EC%9E%A5_/37950",
+     "lang": "ko"
+    },
+    {
+     "title": "망원시장에서 배 채웠다면, 근처 가볼 만한 곳",
+     "url": "https://mediahub.seoul.go.kr/archives/2012523",
+     "lang": "ko"
+    },
+    {
+     "title": "서울 '먹세권' 망원동에서 즐기는 만원의 행복",
+     "url": "https://mediahub.seoul.go.kr/archives/1190786",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://korean.visitseoul.net/shopping/%EB%A7%9D%EC%9B%90%EC%8B%9C%EC%9E%A5_/37950",
+    "title": "VisitSeoul: 망원시장"
+   }
+  },
+  {
+   "id": "seoul-yeonnam-forest",
+   "en": "Yeonnam-dong Gyeongui Line Forest Park",
+   "local": "연남동 경의선숲길",
+   "he": "יונאם ופארק מסילת הרכבת",
+   "ll": [
+    37.56217,
+    126.92265
+   ],
+   "cat": "cafe",
+   "art": "cafe",
+   "address": "서울특별시 마포구 연남동 경의선숲길",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 3,
+   "fit": 4,
+   "rank": 14,
+   "short": "Flat green strip with cafe lanes",
+   "desc": "Nicknamed Yeontral Park after Central Park, it is a long, narrow lawn on an old railway, flanked by low houses turned bakeries, shops and bars. Good when you have no energy for sights. Bring a book, buy a pastry, sit. No entry fee or hours.",
+   "do": [
+    {
+     "t": "Side lanes",
+     "x": "Loop off left and right every few minutes to find small shops."
+    },
+    {
+     "t": "Book Street",
+     "x": "From exit 6, about 250 metres of carriage-shaped book booths, usually closed Mondays."
+    },
+    {
+     "t": "Ttaengttaeng alley",
+     "x": "Under Wau bridge, sculptures recall the train that ran between the houses."
+    }
+   ],
+   "eat": [],
+   "story": "The Gyeongui railway opened here in 1906 to carry military freight north to Sinuiju on the Chinese border. When trains went underground in the early 2000s, the strip became a park instead of building land, finished in 2016 at 6.3 kilometres.",
+   "best": "An April, May or October afternoon; autumn ginkgos are loveliest. Weekend and warm evenings are crowded and loud.",
+   "tip": "Food and coffee cost less in the second and third lanes. It is an easy spot to meet people and sit outside.",
+   "skip": "Walking all 6.3 kilometres. The Yeonnam stretch and a bit more is enough.",
+   "getThere": "Line 2, Gyeongui-Jungang line or airport train to Hongik University (홍대입구), exit 3.",
+   "hours": null,
+   "closed": "Book Street booths: usually Mondays",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
+   "price": "Free",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "'경의선숲길 산책' 연트럴파크로 초대합니다",
+     "url": "https://mediahub.seoul.go.kr/archives/1093110",
+     "lang": "ko"
+    },
+    {
+     "title": "경의선 책거리",
+     "url": "https://mediahub.seoul.go.kr/archives/2000521",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "seoul-haebangchon",
+   "en": "Haebangchon Sinheung Market",
+   "local": "해방촌 신흥시장",
+   "he": "האבאנגצ'ון ושוק שינהאנג",
+   "ll": [
+    37.54515,
+    126.98498
+   ],
+   "cat": "village",
+   "art": "food",
+   "address": "서울특별시 용산구 신흥로 95-9",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 15,
+   "short": "Hillside quarter with a revived old market",
+   "desc": "Low houses, steps and Namsan Tower overhead, with many foreign residents so English goes further. Sinheung Market mixes young cafes, a wine bar and bookshop with veteran eateries under an award-winning cloud-shaped glass roof. Great for a slow solo afternoon.",
+   "do": [
+    {
+     "t": "Ride up, walk down",
+     "x": "Take minibus Yongsan 02 to Haebangchon five-way junction, then explore the lanes."
+    },
+    {
+     "t": "Sinheung Market",
+     "x": "Wander old and new stalls, then head to the rooftop."
+    },
+    {
+     "t": "Church and steps",
+     "x": "See the 1947 church spire and the 108 steps, built in 1943 towards a Shinto shrine."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Gukbap",
+     "local": "국밥",
+     "x": "Hot, simple rice soup at the veteran restaurant in the market."
+    }
+   ],
+   "story": "The name means liberation village. A military firing range in colonial times, the slope filled after 1945 with returnees from abroad and Northern refugees, then war refugees, who built shacks without permission. The well-known novel Obaltan is set here.",
+   "best": "Afternoon to sunset. Shop hours vary and much is shut in the morning.",
+   "tip": "Coming from the Huam-dong side, skip climbing the 108 steps: the inclined lift beside them does the work.",
+   "skip": null,
+   "getThere": "Line 6 to Noksapyeong (녹사평), towards exit 2, then minibus Yongsan 02 to 해방촌오거리.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "3 hours",
+   "warn": "Steps can be slippery in winter; in cold or summer heat take the minibus both ways.",
+   "sources": [
+    {
+     "title": "해방촌 신흥시장",
+     "url": "https://mediahub.seoul.go.kr/archives/2019761",
+     "lang": "ko"
+    },
+    {
+     "title": "남산 아래 첫 마을 '해방촌' 나들이 코스",
+     "url": "https://mediahub.seoul.go.kr/archives/2001492",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "seoul-euljiro-alleys",
+   "en": "Euljiro Alleys",
+   "local": "을지로 노가리골목",
+   "he": "סמטאות אולג'ירו בערב",
+   "ll": [
+    37.56621,
+    126.99127
+   ],
+   "cat": "night",
+   "art": "village",
+   "address": "서울특별시 중구 을지로13길 15",
    "months": [
     4,
     5,
@@ -1990,178 +1385,79 @@
     9,
     10
    ],
-   "access": "סאבוויי קו 5 לתחנת יואינארו (여의나루), והפארק צמוד ליציאות.",
-   "story": "יואידו היה אי נמוך וחולי, ומ-1916 שדה תעופה, ששימש את חיל האוויר עד 1971. ב-1968 פוצצו את האי הקטן שליד, באמסום, ומהאבנים בנו סוללה סביב יואידו נגד שיטפונות. על האדמה שהתקבלה קם רובע של פרלמנט, בנקים ומגדלים, והפארק הוא הרצועה שנשארה בינם לבין המים.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 16,
+   "short": "Workshop lanes that become open-air bars",
+   "desc": "By day, tool shops and small forklifts; after the shutters drop, some alleys fill with tables. Hip-jiro cafes and wine bars hide on second and third floors. Alone, a bar is easier than an alley table meant for groups.",
    "do": [
     {
-     "t": "חנות הנוחות",
-     "x": "קונים ראמיון, קערה ותוספות, ומבשלים על המכשיר שבחוץ."
+     "t": "Daylight walk",
+     "x": "Arrive before dark to see the trades and signs, then the painted shutters."
     },
     {
-     "t": "מחצלת על הדשא",
-     "x": "בוחרים מקום עם גב לעיר ופנים לנהר."
+     "t": "Nogari alley",
+     "x": "Beer and dried fish. Seoul named it future heritage in 2015."
     },
     {
-     "t": "משלוח לפארק",
-     "x": "עוף מטוגן הוא הבחירה הקבועה. מסכימים עם השליח על נקודת איסוף ליד הכניסה."
-    },
-    {
-     "t": "יונג'ונג-רו באפריל",
-     "x": "הולכים מתחת לדובדבנים. בזמן הפסטיבל הרחוב סגור לרכבים."
+     "t": "Upstairs bars",
+     "x": "Look up for small signs beside stairwells."
     }
    ],
-   "best": "יום חול לקראת שקיעה. בסופי שבוע של אביב וסתיו הדשא מלא, ובשבוע הפריחה קשה גם לצאת מהתחנה.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "זוגות, קבוצות של סטודנטים ומשפחות מהעיר, ויותר ויותר תיירים. הרעש הוא חלק מהעניין.",
    "eat": [
     {
-     "he": "ראמיון ההאן",
-     "local": "한강라면",
-     "x": "מבשלים לבד במכשיר ליד חנות הנוחות שבמזח."
+     "name": "Nogari and beer",
+     "local": "노가리",
+     "x": "In Nogari alley, with a cold glass."
     },
     {
-     "he": "עוף מטוגן במשלוח",
-     "local": "치킨 배달",
-     "x": "מזמינים לנקודת איסוף ליד הפארק. נוח לחלוק בשתיים או לקחת את השאר הביתה."
+     "name": "Sea snail salad",
+     "local": "골뱅이무침",
+     "x": "In the snail alley, going since the late sixties. Share it."
     }
    ],
-   "price": "חינם",
-   "priceAmount": 0,
-   "duration": "2-4 שעות",
-   "shot": "בשקיעה, עם הגשר והמגדלים מעבר למים."
-  },
-  {
-   "id": "seoul-sealala-jjimjilbang",
-   "name": {
-    "he": "ג'ימג'ילבאנג סיללה במונלה",
-    "local": "씨랄라 찜질방 · 사우나",
-    "en": "Sealala Jjimjilbang and Sauna"
-   },
-   "summary": "בית מרחץ וחדרי חום במרתף ליד תחנת מונלה: תנור חימר, חדר פחם, חדר קרח ורצפה לשכב עליה. התרופה ליום קפוא.",
-   "body": [
-    "הרבה ג'ימג'ילבאנגים מפורסמים בסיאול נסגרו בשנות הקורונה, כולל דראגון היל ביונגסאן שעדיין מופיע במדריכים. סיללה עדיין פועל, גם בחורף 2026-2027.",
-    "איך זה עובד: מקבלים מפתח ללוקר, מתקלחים ונכנסים לבריכות בצד הנשים **בלי בגדים**, ואז לובשים את חליפת החום ועולים לאזור המשותף. משלמים על אוכל עם המפתח ומסדרים הכול ביציאה.",
-    "**₩10,000 כניסה ועוד ₩5,000 על החליפה.** זה לא מקום ללון בו: הוא נסגר בערב, ויש מגבלה של 12 שעות. זה מקום שכונתי ולא ספא מעוצב, וזה בסדר גמור.",
-    "למי שזו הפעם הראשונה: אף אחת לא מסתכלת עלייך, וכולן עסוקות בקרצוף. אחרי עשר דקות זה מרגיש הכי רגיל בעולם, ואחרי שעה של רצפה חמה יהיה לך קשה לקום."
-   ],
-   "tip": "אותו בניין הוא גם פארק מים, שבסופי שבוע מושך משפחות. אם את רוצה שקט, בואי באמצע השבוע.",
-   "category": "meet",
-   "tags": [
-    "בית מרחץ",
-    "חימום",
-    "חורף",
-    "מקומיים"
-   ],
-   "coords": [
-    37.51874,
-    126.89558
-   ],
-   "address": "서울특별시 영등포구 문래로 164 지하2층",
+   "story": "The low hill had copper-coloured clay, and Joseon clinics and pharmacies gathered here. The Japanese called the street Golden Avenue; it took the name of general Eulji Mundeok in 1946. Print and metal workshops followed, and their workers started the alley beer culture.",
+   "best": "Spring and autumn, from the time workshops close: daylight first, neon after.",
+   "tip": "Eat dinner first. Nogari goes with beer and is not a meal. In summer and winter, move indoors.",
+   "skip": null,
+   "getThere": "Line 2 or 3 to Euljiro 3-ga (을지로3가). The alleys are a short walk.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 to 3 hours",
+   "warn": "It is a drinking evening: watch your glass and know the last train time.",
    "sources": [
     {
-     "title": "씨랄라 이용안내",
-     "url": "https://www.sealala.com/guide/",
+     "title": "서울의 이색 골목길 3",
+     "url": "https://mediahub.seoul.go.kr/archives/2018994",
      "lang": "ko"
     },
     {
-     "title": "씨랄라 찜질스파",
-     "url": "https://www.sealala.com/sealala/spa/",
-     "lang": "ko"
-    },
-    {
-     "title": "문래 놀거리 5곳",
-     "url": "https://www.yugacrew.com/crewletter/mullae-things-to-do",
+     "title": "‘노가리 골목’ 떠났던 을지OB베어, 을지로3가 돌아온다",
+     "url": "https://www.seoul.co.kr/news/newsView.php?id=20240215500071",
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "מוסד קוריאני אמיתי, זול וחם, ומתאים ליום שאין בו כוח לכלום.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי קו 2 לתחנת מונלה (문래), כ-300 מטר ברגל. הכניסה בקומת מרתף 2.",
-   "story": "הג'ימג'ילבאנג הוא המשך מודרני של תנורי הפחם והחימר, שבהם ישבו להזיע אחרי עבודה קשה. היום הולכים אליו כדי לנוח, לאכול ולנמנם על הרצפה בבגדים זהים, ומנהלים, סבתות וזוגות נראים בדיוק אותו דבר. את המגבת המקופלת כמו ראש של כבשה כנראה כבר ראית בדרמות.",
-   "do": [
-    {
-     "t": "בריכות",
-     "x": "בצד הנשים יש בריכות, סאונה יבשה ולחה ואמבטיות ישיבה."
-    },
-    {
-     "t": "תנור החימר",
-     "x": "מתחילים בחום ביניים ורק אז נכנסים לחדר הלוהט. כמה דקות מספיקות."
-    },
-    {
-     "t": "חדר הקרח",
-     "x": "יוצאים אליו בין חדר לחדר."
-    },
-    {
-     "t": "ביצה ומשקה אורז",
-     "x": "ביצים קשות ומשקה אורז מתוק הם הנשנוש הקבוע של בתי המרחץ."
-    }
-   ],
-   "best": "בצהריים באמצע השבוע. בסופי שבוע עמוס.",
-   "fame": 1,
-   "touristy": 1,
-   "crowd": "תושבי השכונה ומשפחות. כמעט אין תיירים, ולכן השילוט וההסברים בקוריאנית.",
-   "price": "₩10,000 ועוד ₩5,000 לחליפה",
-   "priceAmount": 15000,
-   "hours": "בחורף 2026-27: 7:00-20:30, שבת וראשון עד 21:30",
-   "closed": "ימי שלישי (בחורף 2026-2027)",
-   "duration": "3-4 שעות",
-   "rain": true,
-   "hidden": true
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "seoul-daerim-chinatown",
-   "name": {
-    "he": "דארים: שוק ורחוב של הקוריאנים מסין",
-    "local": "대림중앙시장 · 대림동 차이나타운",
-    "en": "Daerim Central Market"
-   },
-   "summary": "רחוב ושוק שבהם רוב השלטים בסינית: אטריות ינביאן, שיפודי כבש, טופו בעשר צורות ומאפים בגודל של כף יד ויותר.",
-   "body": [
-    "זו לא צ'יינה טאון עם שער צבעוני. זו שכונה של **קוריאנים מסין**, רבים מהם ממחוז ינביאן, שחיים וקונים כאן. מי שאוהבת שווקים אמיתיים תמצא כאן את אחד המעניינים בעיר.",
-    "מהתחנה לשוק הולכים כחצי קילומטר ברחוב עמוס דוכנים וכדים ענקיים לצליית בטטות. בתוך השוק יש ירקות שלא רואים בסופר קוריאני, ביצי ברווז, נקניק דם עבה ודוכני טופו.",
-    "בסרט הפשע 'The Outlaws' (범죄도시) השכונה נראית מאיימת, ומאז דבק בה שם לא טוב. ביום היא שוק רגיל והומה. בלילה הייתי נשארת ברחוב הראשי והולכת הביתה לא מאוחר.",
-    "באים רעבים, ואוכלים בשניים או שלושה סבבים קטנים ולא בארוחה אחת גדולה. מאפה מדוכן, אחר כך קערה, ובדרך החוצה משהו מתוק לקחת."
+   "id": "seoul-mullae-village",
+   "en": "Mullae Art Village",
+   "local": "문래창작촌",
+   "he": "כפר האמנים של מונלה",
+   "ll": [
+    37.51419,
+    126.89743
    ],
-   "tip": "ברוב המסעדות תמונות ומחירים מודבקים על החלון, אז אפשר לבחור מבחוץ ולהצביע. כדאי לשאול כמה חריף לפני שמזמינים משהו עם 'מאלה'.",
-   "category": "food",
-   "tags": [
-    "אוכל סיני",
-    "שוק",
-    "אטריות",
-    "מהגרים"
-   ],
-   "coords": [
-    37.49264,
-    126.89656
-   ],
-   "address": "서울특별시 영등포구 디지털로37나길 21",
-   "sources": [
-    {
-     "title": "대림중앙시장, 내 손안에 서울",
-     "url": "https://mediahub.seoul.go.kr/archives/2013410",
-     "lang": "ko"
-    },
-    {
-     "title": "대림2동 중국촌, 대한민국 구석구석",
-     "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=fe51822d-9396-437a-ad4e-fdded083feeb",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "אוכל זול ואחר לגמרי, שוק חי ושכונה שתיירים כמעט לא מגיעים אליה.",
-   "effort": "easy",
+   "cat": "art",
+   "art": "village",
+   "address": "서울특별시 영등포구 도림로128가길 13-8",
    "months": [
     3,
     4,
@@ -2169,82 +1465,288 @@
     6,
     9,
     10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 17,
+   "short": "Metal workshops with galleries between",
+   "desc": "Working ironworks, shutters and metal shavings, then a sculpture from scrap or a painted wall. Walking round is free; one-off craft classes cost money. Great for photos, with no souvenir rows. If you want a large polished gallery, you will be disappointed.",
+   "do": [
+    {
+     "t": "Follow the yellow sign",
+     "x": "Left of the post office at exit 7: 갤러리문래 골목 숲길."
+    },
+    {
+     "t": "Free galleries",
+     "x": "Artfield is open 11:00-20:00; 술술센터 has a basement gallery, closed Sunday and Monday."
+    },
+    {
+     "t": "Walls and doors",
+     "x": "Wander slowly; murals beside rusty iron doors are the classic shot."
+    }
+   ],
+   "eat": [],
+   "story": "Textile factories stood here in colonial times. By the seventies it was full of metalworks making machine parts, until cheap Chinese parts closed many from the late nineties. Artists seeking low rent moved into the empty spaces, and welders and painters now share the alleys.",
+   "best": "A weekday or Saturday afternoon, with galleries open. Some close Sunday and Monday.",
+   "tip": "Wear closed shoes, as there is sometimes metal on the ground. Ask before entering a workshop and don't photograph faces.",
+   "skip": null,
+   "getThere": "Line 2 to Mullae (문래), exit 7, straight on about 200 metres.",
+   "hours": null,
+   "closed": "Some galleries: Sundays and Mondays",
+   "closedDays": [
+    {
+     "d": 0,
+     "part": true
+    },
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "아는 사람만 간다는 명소 '문래창작촌'",
+     "url": "https://mediahub.seoul.go.kr/archives/2013479",
+     "lang": "ko"
+    },
+    {
+     "title": "이래서 문래 문래 하는구나 '문래창작촌'",
+     "url": "https://mediahub.seoul.go.kr/archives/2007319",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://mediahub.seoul.go.kr/archives/2013479",
+    "title": "모든 풍경이 예술이 된다! 아는 사람만 간다는 명소 '문래창작촌'"
+   }
+  },
+  {
+   "id": "seoul-sillim-sundae",
+   "en": "Sillim Sundae Town",
+   "local": "신림동 순대타운",
+   "he": "עיר הסונדה בשילים",
+   "ll": [
+    37.48321,
+    126.92888
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "서울특별시 관악구 신림로59길 14",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
     11,
     12
    ],
-   "access": "סאבוויי קו 2 או 7 לתחנת דארים (대림), יציאה 11 או 12, והשוק בסמטה פנימית, כחצי קילומטר.",
-   "story": "החל משנות ה-2000, קוריאנים אתניים מסין, נכדים ונינים של מי שהיגרו צפונה, חזרו לעבוד בדרום קוריאה והתיישבו באזור הזה, שהיה זול וקרוב לאזורי התעשייה. ברחוב שומעים קוריאנית, סינית ומבטא של צפון המדינה. מה שהם בישלו לעצמם, אטריות קרות בסגנון ינביאן ושיפודים בכמון, הפך לאופנה בכל קוריאה.",
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 18,
+   "short": "A building of sizzling sundae counters",
+   "desc": "Floors of counters with iron griddles, where a cook fries blood sausage, innards, noodles and cabbage in front of you. No design, and since the pandemic it is quieter with some stalls shut, but it shows what a cheap Seoul evening looks like.",
    "do": [
     {
-     "t": "הרחוב מהתחנה",
-     "x": "הולכים לאט ומציצים בדוכנים לפני שבוחרים."
+     "t": "Choose a floor",
+     "x": "Walk the counters and sit where there are people."
     },
     {
-     "t": "דוכני הטופו",
-     "x": "טופו טרי, מטוגן, מעושן ויבש, חלקו נעשה בחנות."
+     "t": "Wrap in perilla",
+     "x": "Sundae and a little sauce in a leaf (깻잎), one bite."
     },
     {
-     "t": "נקניק דם",
-     "x": "גרסה עבה עם ירקות ואורז דביק, בסגנון הצפון."
-    },
-    {
-     "t": "קערת אטריות",
-     "x": "לבחור מסעדה אחת עם תמונות בחלון ולשבת."
+     "t": "Fried rice",
+     "x": "Some places fry rice on the griddle at the end."
     }
    ],
-   "best": "שבת או ראשון בצהריים, כשהרחוב הכי חי. השוק סגור ביום שלישי השני בחודש.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "בעיקר תושבים וסינים-קוריאנים שמגיעים בסופי שבוע מכל האזור, וקוריאנים שבאים לאכול.",
    "eat": [
     {
-     "he": "אטריות קרות בגריל",
-     "local": "냉면구이",
-     "x": "אטריות צלויות עם ביצה ורוטב חריף-מתוק. נשנוש רחוב שקשה למצוא בשוק רגיל."
+     "name": "White sundae",
+     "local": "백순대",
+     "x": "No gochujang; with innards, noodles and vegetables, dipped in house sauce."
     },
     {
-     "he": "שיפודי כבש",
-     "local": "양꼬치",
-     "x": "עם כמון ושבבי פלפל, בהרבה מסעדות ברחוב."
-    },
-    {
-     "he": "אטריות מאלה",
-     "local": "마라면",
-     "x": "חריף ומקהה את הלשון. לא להתחיל ברמה הגבוהה."
+     "name": "Red stir-fried sundae",
+     "local": "볶음순대",
+     "x": "The same ingredients with spicy sauce."
     }
    ],
-   "hours": "השוק: 8:00-20:30",
-   "closed": "יום שלישי השני בחודש",
-   "duration": "שעתיים",
-   "hidden": true
+   "story": "Stir-fried sundae sold from single stalls in Sillim market in the seventies caught on with students and state exam candidates. In 1992 traders moved into a purpose-built block. One version says the white style began when visitors asked for sauce on the side.",
+   "best": "Dinner, ideally on a cold evening. Weekday lunchtime is nearly empty.",
+   "tip": "Portions include innards. If that is not for you, say 곱창 빼주세요 (no innards) first.",
+   "skip": null,
+   "getThere": "Line 2 to Sillim (신림), exit 3 or 4, about 150 metres.",
+   "hours": "12:00-24:00",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "신림동 순대마을, 관악구청",
+     "url": "https://www.gwanak.go.kr/site/gwanak/08/10805070100002017011211.jsp",
+     "lang": "ko"
+    },
+    {
+     "title": "신림동 순대타운, 이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2114629",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "seoul-yanghwajin",
+   "en": "Yanghwajin Foreign Missionary Cemetery",
+   "local": "양화진외국인선교사묘원",
+   "he": "בית הקברות יאנגהווג'ין",
+   "ll": [
+    37.54665,
+    126.91078
+   ],
+   "cat": "history",
+   "art": "museum",
+   "address": "서울특별시 마포구 양화진길 46",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 3,
+   "rank": 19,
+   "short": "Quiet foreigners' cemetery above the Han",
+   "desc": "Minutes from busy Hapjeong, teachers, doctors, journalists and missionaries lie here, many with their children. Half an hour shows how late Joseon Korea opened through private people, and may make you think about why a foreigner stays. Some stones bear war damage.",
+   "do": [
+    {
+     "t": "Bethell's grave",
+     "x": "Find the British journalist's stone."
+    },
+    {
+     "t": "Underwood plot",
+     "x": "Several generations of the family lie together."
+    },
+    {
+     "t": "Down to the river",
+     "x": "Walk to the nearby Jamdubong site (잠두봉) for the Han."
+    }
+   ],
+   "eat": [],
+   "story": "When American missionary John Heron died in 1890, foreigners had nowhere to be buried, as burial inside the city was banned. The government gave this hill. Bethell, whose newspaper fought for Korea, and the Underwoods, founders of today's Yonsei University, lie here.",
+   "best": "A quiet morning. On Sundays the church here brings activity.",
+   "tip": "Start at the small information centre if open. Read the entry rules, keep quiet and don't sit on graves.",
+   "skip": "If quiet history doesn't speak to you. This is no attraction.",
+   "getThere": "Line 2 or 6 to Hapjeong (합정), then about half a kilometre towards the river.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "30 to 60 minutes",
+   "warn": null,
+   "sources": [
+    {
+     "title": "양화진외국인선교사묘원 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/양화진외국인선교사묘원",
+     "lang": "ko"
+    },
+    {
+     "title": "Yanghwajin Foreign Missionary Cemetery - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Yanghwajin_Foreign_Missionary_Cemetery",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "seoul-oil-tank-park",
-   "name": {
-    "he": "מאגרי הנפט שהפכו לפארק תרבות",
-    "local": "문화비축기지",
-    "en": "Oil Tank Culture Park"
-   },
-   "summary": "חמישה מכלי דלק ענקיים בגבעה ליד אצטדיון המונדיאל, שהפכו לאולמות, לחללי תצוגה ולבית קפה. אדריכלות, שקט וחינם.",
-   "body": [
-    "במשך עשרות שנים היה אסור להתקרב למקום. היום נכנסים בין קירות בטון ופלדה חלודה אל תוך המכלים, שכל אחד מהם טופל אחרת: באחד זכוכית וגג שקוף, באחר במה, ובאחר השאירו את הפנים כמעט כמו שהיו.",
-    "אין כאן אוסף קבוע גדול. באים בשביל **המבנים עצמם**, ומה שמוצג בתוכם משתנה. אם יש אירוע בחצר, זה בונוס. אם אין, זו הליכה שקטה עם תמונות טובות.",
-    "בסוף יושבים ב-T6, מכל חדש שבנו מהפלדה שפורקה מהאחרים, עם פינת קריאה ובית קפה. הייתי שומרת לו שעה וספר. ייתכן שחלק מהמכלים יהיו סגורים בגלל אירוע.",
-    "בחורף הפלדה והבטון קרים, והרוח בגבעה לא עוזרת. באביב ובסתיו, כשהעצים סביב המכלים צבעוניים, זה הזמן היפה לבוא."
-   ],
-   "tip": "מתחנת המונדיאל, יציאה 2, יש שביל עץ נגיש על הגבעה שמגיע לשער האחורי בלי לחצות כביש. יפה יותר מהמדרכה.",
-   "category": "art",
-   "tags": [
-    "אדריכלות",
-    "תעשייה",
-    "צילום",
-    "חינם"
-   ],
-   "coords": [
+   "en": "Oil Tank Culture Park",
+   "local": "문화비축기지",
+   "he": "מאגרי הנפט שהפכו לפארק תרבות",
+   "ll": [
     37.57103,
     126.89416
    ],
+   "cat": "art",
+   "art": "garden",
    "address": "서울특별시 마포구 증산로 87",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
+   "fit": 3,
+   "rank": 20,
+   "short": "Old oil tanks turned cultural spaces",
+   "desc": "Five huge fuel tanks, off limits for decades, now hold halls, exhibitions and a cafe, each treated differently. There is no big permanent collection, so come for the architecture and quiet. T6, built from dismantled steel, is the spot to read.",
+   "do": [
+    {
+     "t": "T1 and T2",
+     "x": "A glass pavilion, then a hall and open stage."
+    },
+    {
+     "t": "Tank T3",
+     "x": "Preserved almost as it was."
+    },
+    {
+     "t": "Tank T6",
+     "x": "A small library, roof and Tank 6 cafe."
+    }
+   ],
+   "eat": [],
+   "story": "After the 1973 oil crisis, the government built five tanks here between 1976 and 1978, holding about a month of Seoul's fuel. Cleared for safety before the 2002 World Cup, they stood empty over a decade until residents' ideas made a park, opened in 2017.",
+   "best": "A weekday afternoon in spring or autumn. Winter is cold and windy. Weekends can bring markets and events.",
+   "tip": "From exit 2 of World Cup station, an accessible wooden path reaches the back gate without crossing a road. Some tanks close for events.",
+   "skip": null,
+   "getThere": "Line 6 to World Cup Stadium (월드컵경기장), exit 2 or 3, about 14 minutes on foot.",
+   "hours": "Tanks 10:00-18:00, cafe until 19:00; park always open",
+   "closed": "Tanks: Mondays",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
+   "price": "Park free",
+   "time": "1.5 hours",
+   "warn": null,
    "sources": [
     {
      "title": "혼놀하기 좋은 문화비축기지, 내 손안에 서울",
@@ -2262,10 +1764,22 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "אמנות וצילום בקצב איטי. פחות בשבילך אם את רוצה תצוגה עשירה.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "seoul-yeonhui-dong",
+   "en": "Yeonhui-dong",
+   "local": "연희동",
+   "he": "יונהי-דונג",
+   "ll": [
+    37.56727,
+    126.92999
+   ],
+   "cat": "cafe",
+   "art": "cafe",
+   "address": "서울특별시 서대문구 연희맛로",
    "months": [
     3,
     4,
@@ -2275,65 +1789,49 @@
     10,
     11
    ],
-   "access": "סאבוויי קו 6 לתחנת אצטדיון המונדיאל (월드컵경기장), יציאה 2 או 3, כ-14 דקות ברגל.",
-   "story": "אחרי משבר הנפט של 1973 פחדה הממשלה להישאר בלי דלק, ובין 1976 ל-1978 בנתה כאן בסתר היחסי של הגבעות חמישה מכלים, שהחזיקו כ-69 מיליון ליטר, בערך צריכה של חודש לסיאול. לקראת מונדיאל 2002, כשאצטדיון קם ממול, פינו אותם מטעמי בטיחות. הם עמדו ריקים יותר מעשור, עד שתחרות רעיונות של תושבים הפכה אותם לפארק, שנפתח ב-2017.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 21,
+   "short": "Low houses, old bakeries, small shops",
+   "desc": "Across the tracks from noisy Yeonnam, almost without towers: cafes, a pottery studio, notebook shops and galleries in private houses, plus Chinese restaurants, some pricey. No single sight. Walk, step into what appeals and sit by a window with a book.",
    "do": [
     {
-     "t": "החצר",
-     "x": "מתחילים ברחבה הגדולה ומזהים את המכלים סביבה."
+     "t": "Food street",
+     "x": "Start on Yeonhui-mat-ro around the Saruga (사러가) shopping centre."
     },
     {
-     "t": "T1 ו-T2",
-     "x": "ביתן הזכוכית, ומעל המכל השני אולם ובמה פתוחה."
+     "t": "Old bakery",
+     "x": "Peter Pan (피터팬제과점) has been baking near the centre for decades."
     },
     {
-     "t": "מכל T3",
-     "x": "המכל שנשמר כמעט כמו שהיה."
-    },
-    {
-     "t": "מכל T6",
-     "x": "ספרייה קטנה, גג ובית קפה טנק 6."
+     "t": "Paper and objects",
+     "x": "Lanes off Yeonhui-ro 11 have stationery, postcards and ceramics."
     }
    ],
-   "best": "יום חול אחר הצהריים. בסופי שבוע יש לפעמים שווקים ואירועים והחצר מתמלאת.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "משפחות, צלמים וקוריאנים מהשכונות הסמוכות. ביום חול כמעט ריק.",
-   "price": "הכניסה לפארק חינם",
-   "priceAmount": 0,
-   "hours": "המכלים: 10:00-18:00, בית הקפה עד 19:00, הפארק פתוח תמיד",
-   "closed": "המכלים: ימי שני",
-   "duration": "שעה וחצי",
-   "hidden": true,
-   "shot": "בפתח המכלים, כשקיר הפלדה החלוד ממסגר את השמיים."
-  },
-  {
-   "id": "seoul-yeonhui-dong",
-   "name": {
-    "he": "יונהי-דונג",
-    "local": "연희동",
-    "en": "Yeonhui-dong"
-   },
-   "summary": "שכונה של בתים נמוכים עם חצרות, מאפיות ותיקות, מסעדות סיניות וחנויות קטנות. מה שיונאם הייתה לפני התורים.",
-   "body": [
-    "ליד יונאם הרועשת, מעבר למסילה, יושבת שכונה שכמעט אין בה מגדלים. ברחובות של בתים פרטיים מתחבאים בתי קפה, סטודיו לקרמיקה, חנויות מחברות וגלריות.",
-    "מתחילים ליד מרכז הקניות סארוגה (사러가), שסביבו רוב האוכל, ברחוב שנקרא **יונהי-מאט-רו**, 'דרך הטעם של יונהי'. השכונה ידועה במסעדות סיניות, בחלקן יקרות, ובמאפיות ותיקות.",
-    "אין כאן אתר אחד לסמן. הולכים, נכנסים למה שמושך, ויושבים. חנויות רבות נפתחות רק ב-12:00 וחלקן סגורות בתחילת השבוע, אז עדיף להגיע אחרי הצהריים, מרביעי והלאה.",
-    "אם יש לך מחשב או ספר, זו שכונה טובה לבלות בה אחר צהריים שלם ליד חלון. אף אחד לא ממהר כאן."
+   "eat": [],
+   "story": "The name comes from Yeonhui Palace, a small Joseon palace that did not survive. Today's district appeared in the late sixties as roads brought large private houses. Professors, foreigners and politicians lived here, and young cafes arrived in the last decade.",
+   "best": "Thursday or Friday afternoon. Many shops open only at 12:00 and some close early in the week.",
+   "tip": "A green path behind neighbouring Yonsei University blooms from mid-March with forsythia, then cherry and lilac.",
+   "skip": null,
+   "getThere": "About 1.5 kilometres from Hongik University (홍대입구) on foot through Yeonnam, or bus to 사러가쇼핑.",
+   "hours": null,
+   "closed": "Some shops close early in the week",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    },
+    {
+     "d": 2,
+     "part": true
+    }
    ],
-   "tip": "מאחורי אוניברסיטת יונסיי, שגובלת בשכונה, יש שביל ירוק: מאמצע מרץ פורחים בו פורסיתיה, ואחריה דובדבן ולילך.",
-   "category": "cafe",
-   "tags": [
-    "בתי קפה",
-    "מאפיות",
-    "שכונה",
-    "חנויות קטנות"
-   ],
-   "coords": [
-    37.56727,
-    126.92999
-   ],
-   "address": "서울특별시 서대문구 연희맛로",
+   "price": null,
+   "time": "2 to 3 hours",
+   "warn": null,
    "sources": [
     {
      "title": "연희동 골목길, 서울사랑",
@@ -2346,89 +1844,22 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "קפה, מאפה ושיטוט בלי המון. ליום שבו לא בא לך 'לראות משהו'.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "כקילומטר וחצי מתחנת אוניברסיטת הונגיק (홍대입구), ברגל דרך יונאם או באוטובוס לתחנה 사러가쇼핑.",
-   "story": "השם בא מארמון יונהי, ארמון קטן של תקופת ג'וסון שעמד באזור ולא שרד. השכונה של היום נולדה בסוף שנות ה-60, כשנסללו הכבישים והמישור התמלא בתים פרטיים גדולים. בגלל האוניברסיטאות שליד גרו כאן מרצים, זרים ופוליטיקאים, ומשנות ה-2010 נכנסו לבתים בתי קפה ומסעדות צעירות.",
-   "do": [
-    {
-     "t": "רחוב האוכל",
-     "x": "מתחילים סביב סארוגה ובוחרים לפי הריח."
-    },
-    {
-     "t": "מאפייה ותיקה",
-     "x": "פיטר פן (피터팬제과점) פועלת עשרות שנים ליד המרכז."
-    },
-    {
-     "t": "חנויות נייר וחפצים",
-     "x": "בסמטאות של יונהי-רו 11 יש חנויות כלי כתיבה, גלויות וקרמיקה."
-    },
-    {
-     "t": "הדרך ליונאם",
-     "x": "חוזרים ברגל, עם עצירה לקינוח בדרך."
-    }
-   ],
-   "best": "יום חמישי או שישי אחר הצהריים.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "תושבים, סטודנטים וזוגות קוריאנים. תיירים מעטים.",
-   "duration": "2-3 שעות",
-   "hidden": true
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "seoul-sillim-sundae",
-   "name": {
-    "he": "עיר הסונדה בשילים",
-    "local": "신림동 순대타운",
-    "en": "Sillim Sundae Town"
-   },
-   "summary": "בניין שלם של דוכני סונדה על פלטות ברזל. מזמינים את הגרסה הלבנה, טובלים ברוטב ועוטפים בעלה פרילה.",
-   "body": [
-    "ככה אוכלים כאן סטודנטים: קומות על גבי קומות של דלפקים עם פלטה במרכז, ובכל פינה סיר רוטב. המוכרת מטגנת מולך נקניק סונדה, קרביים, אטריות וכרוב.",
-    "להזמין **באק-סונדה (백순대)**, הגרסה הלבנה בלי גוצ'וג'אנג. טובלים ברוטב של המקום או מניחים על עלה פרילה (깻잎) וסוגרים. מי שרוצה חריף תזמין את הגרסה האדומה.",
-    "אל תצפי לעיצוב. הקורונה פגעה במקום, והוא שקט יותר מבימי הזוהר, עם חלק מהדוכנים סגורים. עדיין אין דרך טובה יותר להבין איך נראה ערב זול בסיאול.",
-    "באים לארוחה אחת ארוכה. יושבים על שרפרף ליד הפלטה, הריח של שמן שומשום נדבק לבגדים, והמוכרת בדרך כלל מראה איך עוטפים אם רואה שאת מהססת. הייתי שומרת את זה לערב קר."
+   "id": "seoul-yongmun-market",
+   "en": "Yongmun Traditional Market",
+   "local": "용문전통시장",
+   "he": "שוק יונגמון",
+   "ll": [
+    37.53637,
+    126.96078
    ],
-   "tip": "במנה יש קרביים ולא רק נקניק. אם זה לא בשבילך, תגידי מראש 곱창 빼주세요 (בלי קרביים).",
-   "category": "food",
-   "tags": [
-    "סונדה",
-    "אוכל רחוב",
-    "סטודנטים",
-    "ערב"
-   ],
-   "coords": [
-    37.48321,
-    126.92888
-   ],
-   "address": "서울특별시 관악구 신림로59길 14",
-   "sources": [
-    {
-     "title": "신림동 순대마을, 관악구청",
-     "url": "https://www.gwanak.go.kr/site/gwanak/08/10805070100002017011211.jsp",
-     "lang": "ko"
-    },
-    {
-     "title": "신림동 순대타운, 이투데이",
-     "url": "https://www.etoday.co.kr/news/view/2114629",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "אוכל שכונתי משביע וזול, למי שאוכלת הכול. האולם פשוט מאוד.",
-   "effort": "easy",
+   "cat": "food",
+   "art": "food",
+   "address": "서울특별시 용산구 효창원로42길 38-14",
    "months": [
     1,
     2,
@@ -2443,52 +1874,418 @@
     11,
     12
    ],
-   "access": "סאבוויי קו 2 לתחנת שילים (신림), יציאה 3 או 4, כ-150 מטר.",
-   "story": "בשנות ה-70 התחילו למכור סונדה מוקפצת בשוק של שילים, בדוכנים בודדים. השכונה הייתה מלאה סטודנטים ונבחנים למבחני מדינה, והמנה הזולה תפסה. ב-1992 עברו הסוחרים מהשוק לבניין ייעודי. לפי אחת הגרסאות, הסונדה הלבנה נולדה כשמטיילים ביקשו את הרוטב בצד, וזה נשאר.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 22,
+   "short": "Local market for eating like neighbours",
+   "desc": "Over 150 shops, the most of any Yongsan market, and little reason for tourists, which is the point. Neighbours come for side dishes and a bite, at local prices. Good for practising simple Korean orders, and an excellent meal before the National Museum.",
    "do": [
     {
-     "t": "לבחור קומה",
-     "x": "עוברים בין הדלפקים ויושבים איפה שיש אנשים."
+     "t": "Fishcake first",
+     "x": "Start standing at 부산어묵, then join a queue for a second small dish."
     },
     {
-     "t": "באק-סונדה",
-     "x": "מזמינים, ומחכים שהמוכרת תגיד שמוכן."
+     "t": "Side dishes home",
+     "x": "은미반찬 sells a few days' worth, if you have a fridge."
     },
     {
-     "t": "עלה פרילה",
-     "x": "חתיכת סונדה, קצת רוטב, סוגרים בביס אחד."
-    },
-    {
-     "t": "אורז מוקפץ",
-     "x": "חלק מהמקומות מטגנים אורז על הפלטה בסוף."
+     "t": "Hyochang Park",
+     "x": "After eating, take a short flat walk to 효창공원."
     }
    ],
-   "best": "ארוחת ערב. בצהריים של יום חול כמעט ריק.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "מבוגרים שאוכלים כאן שנים, סטודנטים ותושבים. תיירים נדירים.",
    "eat": [
     {
-     "he": "סונדה לבנה",
-     "local": "백순대",
-     "x": "עם קרביים, אטריות וירקות, נטבלת ברוטב של הבית."
+     "name": "Mul-tteok and fishcake",
+     "local": "물떡 · 어묵",
+     "x": "Skewers in broth at Busan Eomuk."
     },
     {
-     "he": "סונדה מוקפצת אדומה",
-     "local": "볶음순대",
-     "x": "אותם מרכיבים עם רוטב חריף."
+     "name": "Clotted blood soup",
+     "local": "선지해장국",
+     "x": "At 창성옥, going since 1948."
+    },
+    {
+     "name": "Sundae soup",
+     "local": "순대국",
+     "x": "At 이조순대국, if blood curd isn't for you."
     }
    ],
-   "hours": "12:00-24:00",
-   "duration": "שעה",
-   "rain": true
+   "story": "Changseongok opened here in 1948, between liberation and war, serving ox blood soup, a worker's meal: cheap, hot and lasting until noon. The city has designated the place a future heritage, a title for businesses and places it wants to keep.",
+   "best": "Mid-morning or afternoon, outside the lunch rush. Uncovered stretches are less pleasant in rain.",
+   "tip": "Bring small cash and learn 하나 주세요 (hana juseyo, one please). Two small dishes at two stalls beat one big one.",
+   "skip": null,
+   "getThere": "Line 6 or Gyeongui-Jungang line to Hyochang Park (효창공원앞), exit 3, about three minutes.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "용산구 '용문전통시장'이 인기인 이유는?",
+     "url": "https://mediahub.seoul.go.kr/archives/2007745",
+     "lang": "ko"
+    },
+    {
+     "title": "지금 효창공원을 꼭 가야 하는 이유는?",
+     "url": "https://mediahub.seoul.go.kr/archives/2017320",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "seoul-gyeomjae-museum",
+   "en": "Gyeomjae Jeongseon Art Museum",
+   "local": "겸재정선미술관 · 양천향교 · 궁산",
+   "he": "מוזיאון גיומג'ה וגבעת גונגסאן",
+   "ll": [
+    37.57225,
+    126.8384
+   ],
+   "cat": "history",
+   "art": "museum",
+   "address": "서울특별시 강서구 가양동 겸재정선미술관",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 1000,
+   "fame": 2,
+   "fit": 3,
+   "rank": 23,
+   "short": "Landscape painter's museum and river view",
+   "desc": "A small museum for one painter in a residential area near the Han, then a short climb to a pavilion where you see the river he painted. Comparing his views with today's bridges and towers is the fun. Calm, cheap and far out.",
+   "do": [
+    {
+     "t": "Memorial room",
+     "x": "Second floor: study the river paintings and remember a detail or two."
+    },
+    {
+     "t": "Try painting",
+     "x": "There is a landscape corner and a small library."
+    },
+    {
+     "t": "Soaklu pavilion",
+     "x": "Climb to 소악루, past Yangcheon Confucian school, and compare paintings with the view."
+    }
+   ],
+   "eat": [],
+   "story": "Jeong Seon (1676-1759), pen name Gyeomjae, travelled the Geumgang mountains and painted what he saw, when Korean painters often drew idealised Chinese-style scenery. His true-view approach changed Korean painting. He served as magistrate here and painted the river.",
+   "best": "A weekday afternoon, or a second or fourth Saturday when entry is free.",
+   "tip": "Go up to the pavilion last, towards evening, when the light on the river is softer. Don't pair it with something across town.",
+   "skip": null,
+   "getThere": "Line 9 to Yangcheon Hyanggyo (양천향교), exit 1, or line 5 to Balsan (발산), exit 3, plus minibus Gangseo 06.",
+   "hours": null,
+   "closed": "Mondays",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "₩1,000; free on the second and fourth Saturdays",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "겸재 정선을 만나다, 겸재정선미술관 나들이",
+     "url": "https://mediahub.seoul.go.kr/archives/2017979",
+     "lang": "ko"
+    },
+    {
+     "title": "'겸재정선미술관' 새단장",
+     "url": "https://mediahub.seoul.go.kr/archives/2007331",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "seoul-hikr-ground",
+   "en": "HiKR Ground",
+   "local": "하이커 그라운드",
+   "he": "הייקר גראונד",
+   "ll": [
+    37.56853,
+    126.98156
+   ],
+   "cat": "kpop",
+   "art": "city",
+   "address": "서울특별시 중구 청계천로 40",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": true,
+   "fame": 2,
+   "fit": 4,
+   "rank": 24,
+   "short": "Free sets to film your K-pop video",
+   "desc": "A Korea Tourism Organization building whose second floor has sets like a subway car, a laundromat and a spaceship. Choose lighting and music and film your own clip, free. Easy to do alone or with a visiting friend. No idols; skip if K-pop bores you.",
+   "do": [
+    {
+     "t": "Make a clip",
+     "x": "Floor 2. Arrive with a charged phone and clothes you like."
+    },
+    {
+     "t": "Exhibitions",
+     "x": "Floors 3 and 4, changing now and then."
+    },
+    {
+     "t": "Lounge and stream",
+     "x": "Sit on floor 5 over Cheonggyecheon, then walk down to it."
+    }
+   ],
+   "eat": [],
+   "story": "The name plays on the word hiker. It faces Cheonggyecheon, a stream buried under a highway for decades and uncovered in the 2000s, so walking down there puts you where cars once drove.",
+   "best": "A weekday near opening. Weekend afternoons have queues for popular sets.",
+   "tip": "A big event can take over the building, so check the events calendar first. Euljiro alleys are about a kilometre away.",
+   "skip": null,
+   "getThere": "Line 1 to Jonggak (종각), exit 5, about 220 metres.",
+   "hours": "Tuesday to Sunday from 10:00; aim to finish by 19:00",
+   "closed": "Mondays",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "Free",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "청계천에 불시착한 K-컬처 우주선, 하이커 그라운드",
+     "url": "https://mediahub.seoul.go.kr/archives/2017923",
+     "lang": "ko"
+    },
+    {
+     "title": "청계천 걷다가 만난 K-드라마 속 세상, 하이커 그라운드",
+     "url": "https://mediahub.seoul.go.kr/archives/2019588",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "seoul-daerim-chinatown",
+   "en": "Daerim Central Market",
+   "local": "대림중앙시장 · 대림동 차이나타운",
+   "he": "דארים: שוק ורחוב של הקוריאנים מסין",
+   "ll": [
+    37.49264,
+    126.89656
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "서울특별시 영등포구 디지털로37나길 21",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 5,
+   "rank": 25,
+   "short": "Korean-Chinese market street, mostly Chinese signs",
+   "desc": "No colourful gate: this is a neighbourhood of Koreans from China, many from Yanbian. Expect tofu stalls, duck eggs, fat blood sausage, unfamiliar vegetables and lamb skewers. One of the city's most interesting real markets. Eat in two or three small rounds.",
+   "do": [
+    {
+     "t": "Station street",
+     "x": "Stroll the half kilometre of stalls and sweet potato roasting jars."
+    },
+    {
+     "t": "Tofu stalls",
+     "x": "Fresh, fried, smoked and dried, some made in the shop."
+    },
+    {
+     "t": "Noodle bowl",
+     "x": "Pick a restaurant with pictures in the window and sit."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Grilled cold noodles",
+     "local": "냉면구이",
+     "x": "Griddled with egg and sweet-spicy sauce, rare elsewhere."
+    },
+    {
+     "name": "Lamb skewers",
+     "local": "양꼬치",
+     "x": "With cumin and chilli, in many places."
+    },
+    {
+     "name": "Mala noodles",
+     "local": "마라면",
+     "x": "Numbingly spicy. Don't start at the top level."
+    }
+   ],
+   "story": "From the 2000s, ethnic Koreans from China, descendants of migrants north, came to work and settled in this cheap area near industry. You hear Korean, Chinese and northern accents. Their Yanbian cold noodles and cumin skewers became a national fashion.",
+   "best": "Weekend midday, when the street is liveliest.",
+   "tip": "Most restaurants post photos and prices on the window, so point from outside. Ask about heat before ordering mala.",
+   "skip": null,
+   "getThere": "Line 2 or 7 to Daerim (대림), exit 11 or 12. The market is down an inner lane, about half a kilometre.",
+   "hours": "Market: 8:00-20:30",
+   "closed": "Second Tuesday of the month",
+   "closedDays": [
+    {
+     "d": 2,
+     "part": true,
+     "n": [
+      2
+     ]
+    }
+   ],
+   "price": null,
+   "time": "2 hours",
+   "warn": "A crime film gave the area a bad name. By day it is an ordinary busy market; at night stick to the main street and leave early.",
+   "sources": [
+    {
+     "title": "대림중앙시장, 내 손안에 서울",
+     "url": "https://mediahub.seoul.go.kr/archives/2013410",
+     "lang": "ko"
+    },
+    {
+     "title": "대림2동 중국촌, 대한민국 구석구석",
+     "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=fe51822d-9396-437a-ad4e-fdded083feeb",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "seoul-sealala-jjimjilbang",
+   "en": "Sealala Jjimjilbang and Sauna",
+   "local": "씨랄라 찜질방 · 사우나",
+   "he": "ג'ימג'ילבאנג סיללה במונלה",
+   "ll": [
+    37.51874,
+    126.89558
+   ],
+   "cat": "meet",
+   "art": "spring",
+   "address": "서울특별시 영등포구 문래로 164 지하2층",
+   "months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 15000,
+   "fame": 1,
+   "fit": 4,
+   "rank": 26,
+   "short": "Neighbourhood bathhouse for freezing days",
+   "desc": "Many famous bathhouses closed in the pandemic, including Dragon Hill, still listed in guidebooks. This local one still runs: clay kiln, charcoal and ice rooms and a warm floor. You bathe naked on the women's side, then wear a uniform in the shared area.",
+   "do": [
+    {
+     "t": "Baths",
+     "x": "Pools, dry and steam saunas and sit-down baths on the women's side."
+    },
+    {
+     "t": "Clay kiln",
+     "x": "Warm up at medium heat first; a few minutes in the hot room is enough."
+    },
+    {
+     "t": "Eggs and rice drink",
+     "x": "The classic bathhouse snack. Cool off in the ice room between rooms."
+    }
+   ],
+   "eat": [],
+   "story": "The jjimjilbang descends from charcoal and clay kilns where people sweated after hard work. Now people rest, eat and doze on the floor in identical clothes, so managers, grandmothers and couples look alike. You may know the sheep-head towel from dramas.",
+   "best": "Weekday midday. Weekends are busy, and families come for the water park in the same building.",
+   "tip": "Your locker key pays for food, settled on leaving. No overnight stays, and there is a 12-hour limit.",
+   "skip": null,
+   "getThere": "Line 2 to Mullae (문래), about 300 metres. Entrance on basement level 2.",
+   "hours": "Winter 2026-27: 7:00-20:30; weekends to 21:30",
+   "closed": "Tuesdays (winter 2026-2027)",
+   "closedDays": [
+    {
+     "d": 2,
+     "m": [
+      12,
+      1,
+      2
+     ]
+    }
+   ],
+   "price": "₩10,000 plus ₩5,000 for the uniform",
+   "time": "3 to 4 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "씨랄라 이용안내",
+     "url": "https://www.sealala.com/guide/",
+     "lang": "ko"
+    },
+    {
+     "title": "씨랄라 찜질스파",
+     "url": "https://www.sealala.com/sealala/spa/",
+     "lang": "ko"
+    },
+    {
+     "title": "문래 놀거리 5곳",
+     "url": "https://www.yugacrew.com/crewletter/mullae-things-to-do",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   }
  ],
  "routes": [
   {
    "id": "seoul-west-one-day",
-   "title": "יום ביונגסאן: שוק, מוזיאון ושכונה",
-   "summary": "אוכל בבוקר, המוזיאון הלאומי בצהריים ושכונה על המדרון לקראת ערב.",
+   "title": "A Yongsan day",
+   "summary": "Market breakfast, National Museum, then a hillside neighbourhood towards evening.",
    "months": [
     3,
     4,
@@ -2500,53 +2297,20 @@
    ],
    "days": [
     {
-     "title": "יונגמון, המוזיאון והאבאנגצ'ון",
-     "main": "seoul-national-museum",
-     "also": [
+     "title": "Yongmun, museum, Haebangchon",
+     "text": "Eat at Yongmun Market, then take the subway or a short taxi two kilometres east to the museum. See two or three halls and rest. Towards sunset ride a minibus to Haebangchon, three kilometres north, for the Sinheung Market rooftop.",
+     "stops": [
+      "seoul-national-museum",
       "seoul-yongmun-market",
       "seoul-haebangchon"
-     ],
-     "text": "מתחילים בארוחה בשוק יונגמון, ואז המוזיאון, כשני קילומטרים מזרחה, בסאבוויי או במונית קצרה. שניים או שלושה אולמות ומנוחה. לקראת שקיעה מיניבוס להאבאנגצ'ון, כשלושה קילומטרים צפונה, וגג שוק שינהאנג."
-    }
-   ]
-  },
-  {
-   "id": "seoul-west-two-days",
-   "title": "יומיים: שקיעות, ברזל ודגים",
-   "summary": "יום של שוק ונהר ויום של גלריות וסשימי. לא בימי ראשון או שני, שאז חלק מהמקומות סגורים.",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "days": [
-    {
-     "title": "מאנגוון עד הלילה",
-     "main": "seoul-mangwon-market",
-     "also": [
-      "seoul-yeonnam-forest",
-      "seoul-hongdae-busking"
-     ],
-     "text": "מתחילים בקפה ביונאם, אחר הצהריים קונים אוכל בשוק מאנגוון, כקילומטר וחצי משם, ויושבים מול ההאן עד השקיעה. אם נשאר כוח, נסיעה קצרה להונגדה להופעות רחוב ולקריוקי."
-    },
-    {
-     "title": "מונלה ונוריאנגג'ין",
-     "main": "seoul-mullae-village",
-     "also": [
-      "seoul-noryangjin"
-     ],
-     "text": "מגיעים למונלה אחרי 11:00, כשהגלריות נפתחות. לקראת ערב נוסעים בסאבוויי כארבעה קילומטרים מזרחה לשוק הדגים, ואוכלים שם או לוקחים לחדר."
+     ]
     }
    ]
   },
   {
    "id": "seoul-west-rainy",
-   "title": "יום גשם או חום",
-   "summary": "הכול מתחת לגג, בחינם ברובו: היסטוריה מודרנית ואז כלבו עם גן.",
+   "title": "Rain or heat day",
+   "summary": "All under cover: modern history, then a store with a garden.",
    "months": [
     1,
     2,
@@ -2557,19 +2321,94 @@
    ],
    "days": [
     {
-     "title": "מוזיאון וכלבו",
-     "main": "seoul-war-memorial",
-     "also": [
+     "title": "Museum and department store",
+     "text": "Not Monday. Visit the War Memorial in the morning, then ride about five kilometres to Yeouido for lunch on the food floor, the waterfall, the indoor garden and any pop-up that interests you.",
+     "stops": [
+      "seoul-war-memorial",
       "seoul-hyundai-yeouido"
-     ],
-     "text": "לא ביום שני. בבוקר אנדרטת המלחמה, ליד תחנת סאמגאקג'י. אחרי שעתיים-שלוש נוסעים בסאבוויי, בערך חמישה קילומטרים, ליואידו: צהריים בקומת המזון, מפל וגן מקורה, ופופ-אפ אם יש משהו שמעניין אותך."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seoul-west-winter",
+   "title": "A cold day",
+   "summary": "Tropical glasshouse in the morning, then a campus and shopping street.",
+   "months": [
+    1,
+    2,
+    12
+   ],
+   "days": [
+    {
+     "title": "Magok and Ewha",
+     "text": "Not Monday. Spend the morning in the glasshouse, then ride half an hour or more to Ewha for student food, small shops and a short campus stroll if it isn't too freezing.",
+     "stops": [
+      "seoul-botanic-park",
+      "seoul-ewha"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seoul-west-south-river",
+   "title": "Winter day: noodles then heat",
+   "summary": "Lunch in Daerim, then a bathhouse two stops away.",
+   "months": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Daerim and Mullae",
+     "text": "Have lunch and browse the Daerim market, then ride line 2 two stops, about three kilometres, to Mullae and stay in the hot rooms until closing. Not Tuesday, when Sealala shuts in winter.",
+     "stops": [
+      "seoul-daerim-chinatown",
+      "seoul-sealala-jjimjilbang"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seoul-west-two-days",
+   "title": "Two days: sunsets, steel, fish",
+   "summary": "Market and river, then galleries and sashimi. Avoid Sunday and Monday.",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Mangwon into the night",
+     "text": "Start with coffee in Yeonnam. In the afternoon buy food at Mangwon Market, about 1.5 kilometres away, and watch sunset by the Han. With energy left, hop to Hongdae for busking and karaoke.",
+     "stops": [
+      "seoul-mangwon-market",
+      "seoul-yeonnam-forest",
+      "seoul-hongdae-busking"
+     ]
+    },
+    {
+     "title": "Mullae and Noryangjin",
+     "text": "Reach Mullae after 11:00, when galleries open. Towards evening take the subway about four kilometres east to the fish market, and eat there or carry it back to your room.",
+     "stops": [
+      "seoul-mullae-village",
+      "seoul-noryangjin"
+     ]
     }
    ]
   },
   {
    "id": "seoul-west-three-days",
-   "title": "שלושה ימים במערב",
-   "summary": "מוזיאון והאנאם, שוק ונהר, ואי עם גן. לא להתחיל ביום שני.",
+   "title": "Three days in the west",
+   "summary": "Museum and Hannam, market and river, island park. Don't start Monday.",
    "months": [
     4,
     5,
@@ -2578,71 +2417,29 @@
    ],
    "days": [
     {
-     "title": "יונגסאן והאנאם",
-     "main": "seoul-leeum",
-     "also": [
+     "title": "Yongsan and Hannam",
+     "text": "Leeum in the morning, then under a kilometre to Itaewon, on foot or one stop on line 6, to see the mosque and eat below it. Friday noon is busy with worshippers.",
+     "stops": [
+      "seoul-leeum",
       "seoul-itaewon-mosque"
-     ],
-     "text": "בבוקר ליאום, ואז פחות מקילומטר לאיטאוון, ברגל או בתחנה אחת בקו 6: עולים אל המסגד ואוכלים ברחוב שמתחתיו. ביום שישי בצהריים המסגד עמוס במתפללים."
+     ]
     },
     {
-     "title": "הפג'ונג ומאנגוון",
-     "main": "seoul-mangwon-market",
-     "also": [
+     "title": "Hapjeong and Mangwon",
+     "text": "Start quietly at the Yanghwajin cemetery, walk about 1.5 kilometres to Mangwon Market and eat on the river bank. Add coffee in Yeonnam on the way back if you have energy.",
+     "stops": [
+      "seoul-mangwon-market",
       "seoul-yanghwajin",
       "seoul-yeonnam-forest"
-     ],
-     "text": "מתחילים בשקט בבית הקברות בהפג'ונג, ממשיכים לשוק מאנגוון, כקילומטר וחצי, ואוכלים על הגדה. אם נשאר כוח, קפה ביונאם בדרך חזרה."
+     ]
     },
     {
-     "title": "סאניודו ומונלה",
-     "main": "seoul-seonyudo",
-     "also": [
+     "title": "Seonyudo and Mullae",
+     "text": "Have lunch in the Mullae alleys and see the galleries, then head three or four kilometres north to the island and stay until the bridges light up.",
+     "stops": [
+      "seoul-seonyudo",
       "seoul-mullae-village"
-     ],
-     "text": "צהריים בסמטאות מונלה ובגלריות, ואחר כך שלושה-ארבעה קילומטרים צפונה לאי, להישאר בו עד שהגשרים נדלקים."
-    }
-   ]
-  },
-  {
-   "id": "seoul-west-winter",
-   "title": "יום קר",
-   "summary": "חממה טרופית בבוקר ואחר כך קמפוס ורחוב חנויות.",
-   "months": [
-    1,
-    2,
-    12
-   ],
-   "days": [
-    {
-     "title": "מאגוק ואיוואה",
-     "main": "seoul-botanic-park",
-     "also": [
-      "seoul-ewha"
-     ],
-     "text": "לא ביום שני. בבוקר החממה, ואז נסיעה בסאבוויי, כחצי שעה ומעלה, לאיוואה: אוכל של סטודנטיות, חנויות קטנות וסיבוב קצר בקמפוס אם לא קפוא מדי."
-    }
-   ]
-  },
-  {
-   "id": "seoul-west-south-river",
-   "title": "יום חורף: אטריות ואז חום",
-   "summary": "ארוחה בדארים ואחר הצהריים בג'ימג'ילבאנג, שתי תחנות משם.",
-   "months": [
-    1,
-    2,
-    3,
-    11,
-    12
-   ],
-   "days": [
-    {
-     "title": "דארים ומונלה",
-     "main": "seoul-daerim-chinatown",
-     "also": [
-      "seoul-sealala-jjimjilbang"
-     ],
-     "text": "צהריים בדארים ושיטוט בשוק. אחר כך קו 2, שתי תחנות, למונלה, בערך שלושה קילומטרים, ושם חדרי חום עד הסגירה. לא ביום שלישי, כשסיללה סגור בחורף."
+     ]
     }
    ]
   }
@@ -2662,11 +2459,6 @@
    "title": "서울의 이색 골목길 3",
    "url": "https://mediahub.seoul.go.kr/archives/2018994",
    "lang": "ko"
-  },
-  {
-   "title": "How to use Naver Map in Korea",
-   "url": "https://realkoreatrip.com/how-to-use-naver-map-korea/",
-   "lang": "en"
   },
   {
    "title": "국립중앙박물관 유료화 (2027년 예산안)",

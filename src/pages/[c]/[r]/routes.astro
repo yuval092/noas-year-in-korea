@@ -1,0 +1,5 @@
+---
+import Base from '../../../layouts/Base.astro';import Row from '../../../components/Row.astro';import {regions,place} from '../../../lib/data.mjs';
+export const getStaticPaths=()=>regions.map(r=>({params:{c:r.c,r:r.id},props:{r}}));const {r}=Astro.props;const G=[...new Set(r.routes.map(t=>t.days.length))].sort();const N=['','One day','Two days','Three days','Four days','Five days'];
+---
+<Base title={`Routes in ${r.en}`} tab="explore" back={{href:r.url,label:r.en}}><h1>Ready-made routes</h1><p class="nm"><span>{r.en}</span></p><p class="lead">One main thing a day, short walks, no car. Copy any of them into a trip and change it.</p>{G.map(n=><section class="sec"><h2>{N[n]}</h2><ul class="list pics">{r.routes.filter(t=>t.days.length===n).map(t=><li><Row href={`/routes/${r.id}/${t.id}/`} art={place(t.days[0].stops[0]).art} t={t.title} s={t.summary} c={r.c}/></li>)}</ul></section>)}</Base>

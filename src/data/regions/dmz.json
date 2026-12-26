@@ -1,148 +1,186 @@
 {
  "id": "dmz",
- "vibe": "מנהרה מתחת לגבול, קפה מול צפון קוריאה וקניון בזלת: טיולי יום מסיאול עם דרכון בתיק",
- "intro": [
-  "ה-DMZ הוא רצועת החיץ בין שתי הקוריאות, ומה שאפשר לבקר בו תלוי בכללים. בפאג'ו יש מנהרה ותצפית בשאטל, רכבל אל בסיס צבאי ישן ותצפית איחוד שלא דורשת תעודה. בגימפו שותים קפה מול הצפון. בצ'ורוון יש שלד של בניין מהמלחמה וקניון בזלת, ביונצ'ון מוזיאון ומפל ליד קו הרכבת, ובקצה המזרחי, ביאנגגו, כפר בתוך אגן הרים.",
-  "לפני שמתכננים בודקים ימי סגירה: הסיור בפאג'ו ויאנגגו סגורים בשני, ורוב צ'ורוון בשלישי. הביקורים בפנמונג'ום לא פתוחים לציבור. אתרי צ'ורוון שמעבר לקו הפיקוח, כמו המנהרה השנייה, דורשים רכב פרטי. תצפית האיחוד של גוסונג, רחוק על החוף המזרחי, מחוץ לאזור הזה, וגם אליה נכנסים רק ברכב.",
-  "אני הייתי מתחילה בפאג'ו, ומוסיפה את צ'ורוון רק אם את עדיין סקרנית ולא מפריע לך לשלם על מוניות. יום טוב אחד כאן מספיק להרבה אנשים. ובחורף יש סיבה אחרת לבוא: העגורים בשדות של צ'ורוון."
+ "c": "kr",
+ "area": "seoul",
+ "en": "The DMZ",
+ "local": "파주·철원·연천",
+ "he": "אזור הגבול (DMZ)",
+ "pin": [
+  38.05,
+  127
  ],
- "forYou": {
-  "score": 3,
-  "why": "היסטוריה חזקה ומוזיאונים בלי הרבה הליכה. פחות יתאים אם את מחפשת אוכל, שווקים או קניות, ובצ'ורוון, ביונצ'ון וביאנגגו תצטרכי מוניות."
- },
- "climate": {
-  "station": "פאג'ו",
-  "url": "https://en.wikipedia.org/wiki/Paju",
-  "months": [
-   [
-    1.8,
-    65.2,
-    17.4
-   ],
-   [
-    5.2,
-    62.7,
-    27.9
-   ],
-   [
-    11.2,
-    62.2,
-    31.5
-   ],
-   [
-    17.9,
-    63,
-    74.2
-   ],
-   [
-    23.8,
-    69.6,
-    102
-   ],
-   [
-    27.5,
-    75,
-    107.4
-   ],
-   [
-    28.8,
-    84.1,
-    395.2
-   ],
-   [
-    29.9,
-    83.5,
-    282.9
-   ],
-   [
-    26.1,
-    79.4,
-    134.5
-   ],
-   [
-    20.3,
-    74.8,
-    50.1
-   ],
-   [
-    11.6,
-    71.4,
-    52.7
-   ],
-   [
-    3.2,
-    68.1,
-    20
-   ]
+ "tagline": "Day trips to the border: tunnel, lookouts, canyon and war ruins",
+ "intro": "The DMZ is the buffer strip between the two Koreas, and rules decide what you can see. Start in Paju, about a train and taxi from Seoul, and add Cheorwon only if still curious. One good day is enough for many.",
+ "weather": "April, May and October are best. July and August are very wet. December to February is cold at open lookouts, but brings cranes.",
+ "climate": [
+  [
+   1.8,
+   65.2,
+   17.4
   ],
-  "note": "אפריל, מאי ואוקטובר הכי נוחים. יולי ואוגוסט לחים וגשומים מאוד. דצמבר עד פברואר קרים, ובתצפיות פתוחות זה מורגש."
+  [
+   5.2,
+   62.7,
+   27.9
+  ],
+  [
+   11.2,
+   62.2,
+   31.5
+  ],
+  [
+   17.9,
+   63,
+   74.2
+  ],
+  [
+   23.8,
+   69.6,
+   102
+  ],
+  [
+   27.5,
+   75,
+   107.4
+  ],
+  [
+   28.8,
+   84.1,
+   395.2
+  ],
+  [
+   29.9,
+   83.5,
+   282.9
+  ],
+  [
+   26.1,
+   79.4,
+   134.5
+  ],
+  [
+   20.3,
+   74.8,
+   50.1
+  ],
+  [
+   11.6,
+   71.4,
+   52.7
+  ],
+  [
+   3.2,
+   68.1,
+   20
+  ]
+ ],
+ "station": {
+  "name": "פאג'ו",
+  "url": "https://en.wikipedia.org/wiki/Paju"
  },
- "gettingThere": [
+ "getThere": [
   {
-   "from": "סיאול",
-   "how": "לפאג'ו: ברכבת עד מונסאן ומשם מונית לאימג'ינגאק, או סיור מאורגן. לתצפית אודוסאן: אוטובוס 2200 מהאפג'ונג. לאגיבונג: רכבת גימפו ואוטובוס 7. ליונצ'ון: קו 1 לתחנות ג'ונגוק ויונצ'ון."
+   "from": "Seoul",
+   "how": "To Paju: train to Munsan then taxi to Imjingak, or a tour. Odusan: bus 2200 from Hapjeong. Aegibong: Gimpo train and bus 7. Yeoncheon: Line 1 to Jeongok or Yeoncheon."
   },
   {
-   "from": "סיאול",
-   "how": "לצ'ורוון: אוטובוס מטרמינל מזרח סיאול (동서울) לדונגסונג, שעה ו-40 דקות, ₩12,300. בחזרה יש בימי חול יציאות רבות, האחרונה בסביבות 20:00. ליאנגגו: אוטובוס בין-עירוני לטרמינל העיירה."
+   "from": "Seoul",
+   "how": "To Cheorwon: bus from Dong Seoul terminal (동서울) to Dongsong, 1 hour 40 minutes, ₩12,300, many weekday returns until about 20:00. Yanggu: intercity bus."
   }
  ],
- "gettingAround": "באימג'ינגאק הכול במקום אחד: שאטל למנהרה וגונדולה לקמפ גריבס. בצ'ורוון, ביונצ'ון וביאנגגו האתרים מפוזרים ומחברים ביניהם במוניות. ביונצ'ון פעל ב-2026 גם אוטובוס סיורים מתחנת יונצ'ון, מרביעי עד ראשון. קחי דרכון לכל יום באזור.",
+ "getAround": "Imjingak has shuttle and gondola in one place. Elsewhere sights are scattered and linked by taxi. Yeoncheon ran a Wednesday to Sunday tour bus in 2026. Carry your passport. Panmunjom is closed to the public.",
  "stay": [
   {
-   "area": "לישון בסיאול",
-   "why": "האזור עובד טוב כטיולי יום. ככה את לא תקועה בערב בעיירה שקטה בלי תחבורה, וחוזרת למקום שאת מכירה."
+   "area": "Sleep in Seoul",
+   "why": "The area works as day trips. You avoid an evening stuck in a quiet town without transport."
   }
  ],
  "food": [
   {
-   "he": "טופו מסויה ג'אנגדן",
+   "name": "Jangdan bean tofu",
    "local": "파주 장단콩 두부",
-   "text": "טופו מזן הסויה של אזור אימג'ין, שלפי המסורת הוגש לשולחן המלך. חפשי בפאג'ו מסעדות שמתמחות בה. באמצע נובמבר יש פסטיבל באימג'ינגאק."
+   "text": "Tofu from Imjin area soybeans, said to have gone to the royal table. Seek specialists in Paju; festival mid November."
   },
   {
-   "he": "מאקגוקסו של צ'ורוון",
+   "name": "Cheorwon makguksu",
    "local": "철원 막국수",
-   "text": "אטריות כוסמת קרות. 철원막국수 בשינצ'ורוון הוא מקום ותיק שתמיד יש בו אנשים."
+   "text": "Cold buckwheat noodles. 철원막국수 in Sincheorwon is a long-running, always busy place."
   },
   {
-   "he": "תבשיל דגים חריף מהאנטאן",
+   "name": "Hantan spicy fish stew",
    "local": "한탄강 매운탕",
-   "text": "נזיד לוהט מדגי נהר, מנה מקומית בצ'ורוון. מתאים ליום קר, ועדיף לחלוק."
+   "text": "A fiery stew of river fish, a Cheorwon dish. Good on cold days and best shared."
   },
   {
-   "he": "אורז אודה של צ'ורוון",
+   "name": "Cheorwon Odae rice",
    "local": "철원 오대쌀",
-   "text": "זן האורז שצ'ורוון מתגאה בו, עם פסטיבל משלו. כשאת אוכלת ארוחה קוריאנית בעיירה, האורז עצמו שווה תשומת לב."
+   "text": "The county's proud rice variety, with its own festival. Notice it with any Korean meal in town."
   }
  ],
- "meet": [],
  "places": [
   {
    "id": "paju-dmz-tour",
-   "name": {
-    "he": "מנהרת החדירה השלישית ותצפית דורה",
-    "local": "제3땅굴·도라전망대",
-    "en": "Third Tunnel and Dora Observatory"
-   },
-   "summary": "סיור השלום של פאג'ו: יוצאים מאימג'ינגאק בשאטל אל מנהרה מתחת לגבול ואל תצפית לצד הצפוני. הדרך הישירה לראות את ה-DMZ.",
-   "body": [
-    "אם באים לאזור פעם אחת, זה הסיור. הוא נותן את שני הדברים שקשה לקבל אחרת: לרדת אל מנהרה שנחפרה מתחת לגבול, ולהסתכל מלמעלה אל הצד השני. את הכרטיס קונים לבד, בלי חברת תיירות, ונוסעים בשאטל של פאג'ו, בלי מדריך ובלוח זמנים קבוע. אם זה מעייף אותך, תצפית אודוסאן קלה בהרבה. **בלי דרכון או תעודת זר מקורית לא תעלי**, וצילום בטלפון לא עוזר. **מ-1 בינואר 2027 המחיר ₩12,000**, כולל האוטובוס.",
-    "לגבי פנמונג'ום (JSA), המקום עם הצריפים הכחולים: ==אין היום סיור אזרחי רגיל לשם==. הביקורים לציבור הופסקו ביולי 2023, ובנובמבר 2026 עדיין לא חזרו. מה שפועל הם ביקורים מיוחדים לאורחים רשמיים בלבד. אל תשלמי על סיור שהשם שלו מרמז שתגיעי לצריפים, בלי לקרוא בדיוק לאן הוא נוסע. אם חשוב לך הסבר באנגלית, סיור מאורגן מסיאול עם מדריך הוא החלופה."
-   ],
-   "tip": "לפאג'ו יש גם אתר הזמנות. ביטול עד יומיים לפני הביקור מזכה בהחזר מלא, יום לפני בקנס של 10%, וביום עצמו אין החזר.",
-   "category": "history",
-   "tags": [
-    "DMZ",
-    "סיור",
-    "דרכון",
-    "יום שלם"
-   ],
-   "coords": [
+   "en": "Third Tunnel and Dora Observatory",
+   "local": "제3땅굴·도라전망대",
+   "he": "מנהרת החדירה השלישית ותצפית דורה",
+   "ll": [
     37.88952,
     126.74038
    ],
+   "cat": "history",
+   "art": "mountain",
    "address": "경기도 파주시 문산읍 임진각관광지",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 12000,
+   "fame": 5,
+   "fit": 4,
+   "rank": 1,
+   "short": "Border tunnel and lookout by shuttle",
+   "desc": "If you visit the DMZ once, make it this. From Imjingak a shuttle takes you down a tunnel dug under the border and up to Dora Observatory. You buy your own ticket, with no guide and a fixed timetable. For English explanations, take a guided tour from Seoul instead.",
+   "do": [
+    {
+     "t": "Ticket office",
+     "x": "Show your passport at Imjingak and ask what time your shuttle leaves."
+    },
+    {
+     "t": "Third Tunnel",
+     "x": "A steep way down and back. If slopes are hard, ask about the monorail or wait above."
+    },
+    {
+     "t": "Dora Observatory",
+     "x": "Look over the DMZ toward the Kaesong area. Linger at the binoculars on a clear day."
+    }
+   ],
+   "eat": [],
+   "story": "In 1974 a defector, Kim Bu-seong, reported a tunnel being dug under the DMZ. Drilling began the next year and found nothing. Before dawn one day in June 1978 a borehole blew out water, and that October they reached the tunnel, the third of four discovered.",
+   "best": "A weekday except Monday, at the ticket office by 9:00. Tickets are limited and often sell out early.",
+   "tip": "Bring your original passport or foreigner card; a phone photo will not do. Cancel two days ahead for a full refund.",
+   "skip": "Tours that sell you the name JSA or Panmunjom. There are no regular civilian visits there, so read exactly where the tour goes.",
+   "getThere": "Train from Seoul to Munsan, then a taxi about 6 kilometres to Imjingak. Guided tours also run from Seoul.",
+   "hours": "Ticket sales 9:00-14:30",
+   "closed": "Mondays, midweek public holidays, 1 January and Chuseok day",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "₩12,000 from 1 January 2027, bus included",
+   "time": "Half a day",
+   "warn": null,
    "sources": [
     {
      "title": "Paju DMZ Visitor Guide",
@@ -180,10 +218,25 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-26",
-   "fit": 4,
-   "fitWhy": "המקום המרכזי באזור. יש במנהרה הליכה עם עלייה.",
-   "effort": "medium",
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://dmz.paju.go.kr:8443/Eng/E40000/E40100/html",
+    "title": "Paju DMZ Tour Guide: fees"
+   }
+  },
+  {
+   "id": "paju-odusan",
+   "en": "Odusan Unification Observatory",
+   "local": "오두산통일전망대",
+   "he": "תצפית האיחוד באודוסאן",
+   "ll": [
+    37.77314,
+    126.67725
+   ],
+   "cat": "history",
+   "art": "museum",
+   "address": "경기도 파주시 탄현면 필승로 369",
    "months": [
     1,
     2,
@@ -196,60 +249,123 @@
     11,
     12
    ],
-   "access": "מסיאול עד מונסאן ומשם מונית לאימג'ינגאק, בערך 6 קילומטר. יש גם סיורים מאורגנים מסיאול.",
-   "closed": "ימי שני, ימי חג שחלים באמצע השבוע, 1 בינואר ויום הצ'וסוק",
-   "hours": "מכירת כרטיסים 9:00-14:30",
-   "duration": "חצי יום",
-   "price": "₩12,000 מ-1 בינואר 2027",
-   "priceAmount": 12000,
-   "story": "ב-1974 עבר דרומה קים בו-סונג, ודיווח שמתחת ל-DMZ חופרים מנהרה. שנה אחרי זה התחילו לקדוח באזור מונסאן ולא מצאו כלום. ביוני 1978, לפנות בוקר, אחד מחורי הקידוח התפוצץ והתיז מים. באוקטובר אותה שנה הגיעו אל המנהרה עצמה. זו השלישית מבין ארבע שהתגלו, והקרבה שלה לסיאול היא מה שהפך אותה למפורסמת.",
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 2,
+   "short": "Easiest view of North Korea from Seoul",
+   "desc": "A lookout on a hill where the Han and Imjin rivers meet, outside the control line, so no passport, booking or tour. Below are floors about life in the North and separated families, which makes it work under grey skies too. Good if you only have an afternoon. Do not expect tunnel drama.",
    "do": [
     {
-     "t": "קופה באימג'ינגאק",
-     "x": "הציגי דרכון ושאלי באיזו שעה השאטל שלך יוצא."
+     "t": "Go up first",
+     "x": "The round viewing hall on floors 3 and 4, while the air is clear."
     },
     {
-     "t": "המנהרה השלישית",
-     "x": "יורדים ועולים בשיפוע, אז זה החלק הפיזי של היום. אם קשה לך בעליות, שאלי בקופה על מונורייל או חכי למעלה."
+     "t": "Outdoor binoculars",
+     "x": "Find houses and fields on the opposite bank."
     },
     {
-     "t": "תצפית דורה",
-     "x": "מלמעלה רואים את ה-DMZ ואת האזור של קסונג בצד הצפוני. ביום צלול קחי לך זמן ליד המשקפות."
+     "t": "Life in the North",
+     "x": "Try the experience room on floor 1 and the films on floor 2."
     }
    ],
-   "best": "יום חול מלבד שני, ליד הקופה כבר ב-9:00. הכרטיסים מוגבלים ולא פעם נגמרים לפני שעת הסגירה.",
-   "skip": "סיור שמוכר לך את השם JSA או פנמונג'ום בלי לפרט שזה רק מבט מרחוק או אולם המחשה.",
-   "shot": "בתצפית דורה יש הגבלות צילום. לפני שמרימים טלפון תקראי את השלטים ותשמעי לחיילים.",
-   "fame": 5,
-   "touristy": 5,
-   "crowd": "קבוצות תיירים זרים באוטובוסים מסיאול לצד משפחות קוריאניות. בגלל המכסה היומית התור נבנה מהבוקר."
+   "eat": [
+    {
+     "name": "Top floor cafe",
+     "local": "카페",
+     "x": "Coffee with the view on floor 4. There is a basement restaurant too."
+    }
+   ],
+   "story": "A Baekje kingdom fortress already stood on this hill, since whoever holds the meeting of two rivers sees everyone coming. The observatory opened in 1992 and had drawn 16 million visitors by 2010. Outside is an altar where people with family in the North bow toward home.",
+   "best": "A clear weekday morning, after rain or on a windy day. Weekends are crowded.",
+   "tip": "Ask the last shuttle time down as you go up. For a Monday visit, check the website that it is open.",
+   "skip": "A hazy day if you came for the view. Only the exhibits remain.",
+   "getThere": "Bus 2200 from Hapjeong Station (합정) in Seoul to the Unification Hill area (통일동산) in Paju, then a shuttle up.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "About 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "위키백과: 오두산 통일전망대",
+     "url": "https://ko.wikipedia.org/wiki/오두산_통일전망대",
+     "lang": "ko"
+    },
+    {
+     "title": "오두산통일전망대 여행 가이드",
+     "url": "https://kr.trip.com/moments/poi-odusan-unification-observation-deck-61229490/",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "paju-imjingak-gondola",
-   "name": {
-    "he": "אימג'ינגאק וגונדולת השלום",
-    "local": "임진각 평화곤돌라",
-    "en": "Imjingak Peace Gondola"
-   },
-   "summary": "רכבל מעל נהר אימג'ין אל תוך אזור הפיקוח האזרחי, בלי אישור מראש. חוצים לצד השני, ונשארים גם לאתרים שלמטה.",
-   "body": [
-    "אימג'ינגאק הוא המקום הכי צפוני שאפשר פשוט להגיע אליו, ולכן כמעט כל יום בפאג'ו מתחיל בו. הגונדולה עוברת מעל נהר אימג'ין, בגובה של עד 58 מטר, אל הצד שבתוך אזור הפיקוח. לא נרשמים ימים מראש: קונים כרטיס, ממלאים בתחנה התחייבות עם שם, תאריך לידה וטלפון, מציגים דרכון ועולים. הנסיעה נמשכת בערך שש דקות.",
-    "**תא רגיל עולה ₩12,000, ותא עם רצפת זכוכית ₩15,000**. אני הייתי לוקחת רגיל, הנוף מהחלונות מספיק.",
-    "זה הפתרון ליום שבו אזלו כרטיסי המנהרה, או שאין לך כוח לתורים ולעליות. את המתחם שלמטה אפשר לראות בלי כרטיס ובלי דרכון, וחצי שעה שם עושה יותר סדר בראש מעוד תצפית. ברחבה רואים משפחות בטיול ליד גדרות ומזבח געגועים, והערבוב הזה שווה את הביקור."
-   ],
-   "tip": "כרטיס משולב עם קמפ גריבס עולה ₩13,000 בתא רגיל, תוספת של ₩1,000 בלבד. בצד השני יש מעט צל.",
-   "category": "photo",
-   "tags": [
-    "רכבל",
-    "נוף",
-    "דרכון",
-    "בלי הרשמה"
-   ],
-   "coords": [
+   "en": "Imjingak Peace Gondola",
+   "local": "임진각 평화곤돌라",
+   "he": "אימג'ינגאק וגונדולת השלום",
+   "ll": [
     37.89154,
     126.74026
    ],
+   "cat": "photo",
+   "art": "mountain",
    "address": "경기도 파주시 문산읍 임진각 평화곤돌라",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 12000,
+   "fame": 4,
+   "fit": 4,
+   "rank": 3,
+   "short": "Cable car across the river, no booking",
+   "desc": "Imjingak is the furthest north you can simply turn up. A gondola crosses the Imjin River into the civilian control zone in about six minutes, up to 58 metres high. It is the answer when tunnel tickets are gone or you have no energy for queues and slopes.",
+   "do": [
+    {
+     "t": "Grounds below",
+     "x": "See the Freedom Bridge behind the memorial altar, and the old bridge piers. No ticket needed."
+    },
+    {
+     "t": "Sign and ride",
+     "x": "Buy a ticket, fill in a security form with your details and show photo ID."
+    },
+    {
+     "t": "DMZ station roof",
+     "x": "Since June 2026 a room here recreates Panmunjom while the real one stays closed."
+    }
+   ],
+   "eat": [],
+   "story": "The wooden Freedom Bridge beside the plaza got its name in 1953, when 12,773 Korean and UN prisoners of war crossed back south over it. Beside it stand piers of a bombed railway bridge. In 1998 the founder of Hyundai crossed the river northwards with a herd of cattle.",
+   "best": "A weekday morning. Weekends and holidays run an hour later but bring more families.",
+   "tip": "Bring your passport. A combined ticket with Camp Greaves is ₩13,000, only ₩1,000 more, and the standard cabin is enough.",
+   "skip": null,
+   "getThere": "Train from Seoul to Munsan, then a taxi about 6 kilometres to Imjingak. The gondola leaves from the grounds.",
+   "hours": "Weekdays 9:00-18:00, weekends and holidays 9:00-19:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₩12,000 standard cabin, ₩15,000 glass floor",
+   "time": "1 to 2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "50년간 베일에 싸였던 미군기지, 이젠 곤돌라 타고 간다",
@@ -267,152 +383,72 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "קל, קצר ונותן הרבה בלי ללכת.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "gimpo-aegibong",
+   "en": "Aegibong Peace Ecopark",
+   "local": "애기봉평화생태공원",
+   "he": "פארק השלום אגיבונג",
+   "ll": [
+    37.7531,
+    126.59405
+   ],
+   "cat": "photo",
+   "art": "museum",
+   "address": "경기도 김포시 월곶면 평화공원로 289",
    "months": [
-    1,
-    2,
     3,
     4,
     5,
     6,
-    7,
-    8,
     9,
     10,
-    11,
-    12
+    11
    ],
-   "access": "מסיאול עד מונסאן ומשם מונית לאימג'ינגאק, בערך 6 קילומטר. הגונדולה יוצאת מהמתחם עצמו.",
-   "duration": "שעה עד שעתיים",
-   "price": "₩12,000 תא רגיל, ₩15,000 תא עם רצפת זכוכית",
-   "priceAmount": 12000,
-   "hours": "ימי חול 9:00-18:00, סופי שבוע וחגים 9:00-19:00",
-   "story": "ליד הרחבה עומד גשר עץ שנקרא גשר החופש. ב-1953, עם סיום המלחמה, חזרו דרכו דרומה 12,773 שבויים קוריאנים ושבויי כוחות האו\"ם, ומאז זה שמו. לידו עומדים עמודי גשר רכבת שנהרס בהפצצות. ב-1998 חצה את הנהר בגשר טונגיל מייסד יונדאי עם עדר פרות בדרכו צפונה.",
-   "do": [
-    {
-     "t": "המתחם שלמטה",
-     "x": "לכי אל גשר החופש, מאחורי מזבח הזיכרון (망배단), ואל עמודי הגשר הישן."
-    },
-    {
-     "t": "תחנת הגונדולה",
-     "x": "ממלאים טופס ביטחוני ומציגים תעודה עם תמונה. המכירה נסגרת חצי שעה לפני סוף ההפעלה."
-    },
-    {
-     "t": "בצד הצפוני",
-     "x": "בתחנת DMZ עלי לגג: מיוני 2026 יש שם אולם שממחיש את פנמונג'ום, תחליף קטן כל עוד ה-JSA סגור."
-    }
-   ],
-   "best": "בבוקר, באמצע השבוע. בסופי שבוע ובחגים פתוח שעה יותר, אבל יש יותר משפחות.",
-   "shot": "מהקרון, לכיוון עמודי הגשר הישן על הנהר. אור אחר הצהריים המאוחר נוח לצילום המים.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 3000,
    "fame": 4,
-   "touristy": 4,
-   "crowd": "משפחות קוריאניות, מבוגרים שמשפחתם באה מהצפון ואוטובוסים של תיירים. בחגים המזבח הוא מקום לטקסי זיכרון."
-  },
-  {
-   "id": "paju-odusan",
-   "name": {
-    "he": "תצפית האיחוד באודוסאן",
-    "local": "오두산통일전망대",
-    "en": "Odusan Unification Observatory"
-   },
-   "category": "history",
-   "coords": [
-    37.77314,
-    126.67725
-   ],
-   "address": "경기도 파주시 탄현면 필승로 369",
-   "sources": [
-    {
-     "title": "위키백과: 오두산 통일전망대",
-     "url": "https://ko.wikipedia.org/wiki/오두산_통일전망대",
-     "lang": "ko"
-    },
-    {
-     "title": "오두산통일전망대 여행 가이드",
-     "url": "https://kr.trip.com/moments/poi-odusan-unification-observation-deck-61229490/",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "summary": "תצפית על מפגש נהרות ההאן והאימג'ין אל צפון קוריאה, עם תצוגות על החיים בצפון. בלי דרכון ובלי סיור.",
-   "body": [
-    "זו הדרך הקלה ביותר מסיאול לראות את צפון קוריאה. הבניין עומד על גבעה במקום שבו נהר ההאן ונהר האימג'ין נפגשים, מחוץ לקו הפיקוח, ולכן **לא צריך דרכון, הרשמה או סיור**. בקומות השלישית והרביעית יש אולם תצפית עגול, ובחוץ משקפות. ביום צלול רואים כפרים בצד השני ואפילו את ההר שמעל קסונג.",
-    "מתחת לתצפית יש כמה קומות של תצוגות: איך חיים בצפון, אולם התנסות, סרטים, ופינה על משפחות שהופרדו. בגלל זה הוא עובד גם כשהשמיים אפורים.",
-    "אם יש לך רק אחר צהריים אחד ולא בוקר שלם לתורים של המנהרה, זה מה שהייתי עושה. אם את מתכננת להגיע ביום שני, תבדקי קודם באתר התצפית שהיא פתוחה. אל תצפי לדרמה של מנהרה. זה מקום של הסברה ותצוגות, והכוח שלו הוא שהצד השני ממש מולך."
-   ],
-   "story": "על הגבעה הזאת עמד כבר בתקופת ממלכת באקג'ה מבצר, כי מי שיושב במפגש שני הנהרות רואה כל מי שמתקרב. התצפית נפתחה ב-1992, ועד 2010 ביקרו בה 16 מיליון איש. בחוץ יש מזבח שבו אנשים שמשפחתם נשארה בצפון משתחווים לעבר בית שאין להם דרך להגיע אליו.",
+   "fit": 4,
+   "rank": 4,
+   "short": "Coffee looking across at North Korea",
+   "desc": "A lookout over the river mouth to North Korean villages, famous in Korea for its Starbucks, open since November 2024. It is lighter than a Paju tour: air, view and coffee. There is also an exhibition hall, a nature trail and a 112 metre suspension bridge with a way round.",
    "do": [
     {
-     "t": "אולם התצפית",
-     "x": "עלי קודם למעלה, לקומות 3 ו-4, כל עוד האוויר צלול."
+     "t": "Shuttle up",
+     "x": "Show your booking and passport, then ride about ten minutes to the exhibition hall."
     },
     {
-     "t": "המשקפות בחוץ",
-     "x": "חפשי את הבתים והשדות בגדה שממול, ואת הכפר אמסיל שבצד הצפוני."
+     "t": "Jogang Observatory",
+     "x": "Look across the river toward the Kaesong area (조강전망대)."
     },
     {
-     "t": "תצוגות הקומות התחתונות",
-     "x": "בקומה 1 חדר התנסות בחיי היומיום בצפון, ובקומה 2 סרטים ותצוגת איחוד."
-    },
-    {
-     "t": "החצר",
-     "x": "עברי ליד מזבח הזיכרון ושרידי המבצר לפני שאת יורדת אל השאטל."
+     "t": "Peace bell",
+     "x": "Cast from collected metals, including bullet casings."
     }
    ],
    "eat": [
     {
-     "he": "קפה בקומה העליונה",
-     "local": "카페",
-     "x": "בית קפה בקומה 4, מול הנוף. בקומת המרתף יש גם מסעדה וחנות מוצרים מצפון קוריאה."
+     "name": "Starbucks Aegibong",
+     "local": "스타벅스",
+     "x": "Open 10:00-16:30 to park ticket holders. Small, so no window guarantee."
     }
    ],
-   "best": "בוקר צלול של יום חול, אחרי גשם או ביום רוח כשהאוויר נקי. בסופי שבוע יש תור לחניה ועומס.",
-   "skip": "לבוא ביום אובך בשביל הנוף. אז נשארות רק התצוגות.",
-   "shot": "מהרחבה אל מפגש הנהרות, כשהמים רחבים והגדה הצפונית ברקע.",
-   "tip": "מהתחנה למטה עולה שאטל אל התצפית. בררי את שעת הירידה האחרונה כבר כשאת עולה.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "משפחות קוריאניות, קבוצות בתי ספר, מבוגרים עם שורשים בצפון ותיירים זרים שבאים ליום קצר מסיאול.",
-   "fit": 4,
-   "fitWhy": "קל, מקורה ברובו וקרוב לסיאול.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "אוטובוס 2200 מתחנת האפג'ונג (합정) בסיאול לאזור תונגיל דונגסאן (통일동산) בפאג'ו, ומשם שאטל לגבעה.",
-   "duration": "שעתיים",
-   "rain": true,
-   "tags": [
-    "תצפית",
-    "צפון קוריאה",
-    "בלי דרכון"
-   ]
-  },
-  {
-   "id": "gimpo-aegibong",
-   "name": {
-    "he": "פארק השלום אגיבונג",
-    "local": "애기봉평화생태공원",
-    "en": "Aegibong Peace Ecopark"
-   },
-   "category": "photo",
-   "coords": [
-    37.7531,
-    126.59405
-   ],
-   "address": "경기도 김포시 월곶면 평화공원로 289",
+   "story": "Legend says Aegi was an entertainer at a governor's court who fled the Manchu invasion with her lover, a governor of Pyongan. He was taken north, and she climbed the hill daily to look until she died. President Park named the hill in 1966, likening her to northern refugees.",
+   "best": "A clear weekday. For an unhurried coffee, enter no later than the 13:30 slot.",
+   "tip": "Book on aegibong.or.kr and bring your passport. Being 30 minutes late counts as a no-show. Check your return bus.",
+   "skip": "Going at a weekend without a booking. Walk-up tickets exist only if there are cancellations.",
+   "getThere": "Gimpo Goldline train to Sau (사우) or Unyang (운양), then bus 7 to Aegibong.",
+   "hours": "9:30-17:30, seven entry slots; shuttle from 10:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₩3,000, credit card only",
+   "time": "About 2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "김포 애기봉평화생태공원 안내 (2026.11)",
@@ -430,49 +466,22 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
-   "summary": "תצפית מעל שפך הנהר אל כפרים בצפון קוריאה, עם בית קפה של סטארבקס שקוריאנים נוסעים אליו במיוחד.",
-   "body": [
-    "אגיבונג בגימפו הפך לשם שכולם בקוריאה שמעו, בעיקר בגלל ==קפה מול צפון קוריאה==. סטארבקס נפתח כאן בנובמבר 2024, ממנו ומהתצפית רואים את הגדה הצפונית מעבר למים. זה פחות כבד מסיור בפאג'ו ויותר יום של אוויר, נוף וקפה.",
-    "**מזמינים מראש באתר aegibong.or.kr, ומביאים דרכון**. הכניסה ₩3,000, בכרטיס אשראי בלבד, והפארק פתוח 9:30-17:30 בשבעה סבבי כניסה. השאטל פועל מ-10:00. איחור של חצי שעה נחשב אי הגעה. כרטיס במקום יש רק אם נשארו ביטולים, אז אל תסמכי על זה.",
-    "יש גם אולם תצוגה, שביל טבע וגשר תלוי באורך 112 מטר, עם דרך עוקפת למי שלא אוהבת גשרים זזים. תקציבי כשעתיים. ביום מאובק או מעונן הראות נחלשת מאוד. כאן הייתי יושבת עם הקפה מול המים עד שמבקשים ממני לזוז."
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "cheorwon-labor-party",
+   "en": "Cheorwon Labor Party Building",
+   "local": "철원 노동당사",
+   "he": "בניין מפלגת העבודה בצ'ורוון",
+   "ll": [
+    38.25519,
+    127.20192
    ],
-   "story": "לפי האגדה, אגי הייתה קיסאנג, אמנית בידור בחצר המושל, שברחה מהפלישה המנצ'ורית עם אהובה, מושל פיונגאן. הוא נתפס ונלקח צפונה, והיא עלתה יום יום לגבעה להסתכל לשם עד שמתה. ב-1966 נתן הנשיא פארק לגבעה את שמה, כשהשווה את אגי לפליטים מהצפון. מ-1954, ובהפסקות במשך עשרות שנים, הדליקו כאן אורות חג שנראו מעבר לגבול.",
-   "do": [
-    {
-     "t": "מקופה לשאטל",
-     "x": "מציגים הזמנה ודרכון, ומשם שאטל של כעשר דקות אל אולם התצוגה."
-    },
-    {
-     "t": "תצפית ג'וגאנג",
-     "x": "בתצפית 조강전망대 מסתכלים אל אזור קסונג שמעבר לנהר."
-    },
-    {
-     "t": "פעמון השלום",
-     "x": "פעמון שנוצק ממתכות שנאספו, ביניהן תרמילי כדורים."
-    },
-    {
-     "t": "הגשר והשביל",
-     "x": "בדרך חזרה עברי בגשר התלוי, או בדרך העוקפת."
-    }
-   ],
-   "eat": [
-    {
-     "he": "סטארבקס אגיבונג",
-     "local": "스타벅스",
-     "x": "פתוח 10:00-16:30, רק למי שקנתה כרטיס לפארק. המקום קטן, אז אל תבני על שולחן בחלון."
-    }
-   ],
-   "best": "יום חול צלול. אם את רוצה קפה בנחת, היכנסי לכל המאוחר בסבב של 13:30.",
-   "skip": "לנסוע בלי הזמנה בסוף שבוע.",
-   "shot": "מהתצפית אל שפך הנהר. אל תצלמי מתקנים צבאיים, זה אסור.",
-   "tip": "האוטובוסים מהרכבת לא תכופים. בדקי את שעת החזרה לפני שאת עולה לפארק.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "הרבה קוריאנים מאזור סיאול, זוגות ומשפחות שבאים לקפה ולנוף, ולצידם תיירים זרים. בסופי שבוע מלא.",
-   "fit": 4,
-   "fitWhy": "נוף, קפה וסיפור בלי סיור. דורש הזמנה.",
-   "effort": "easy",
+   "cat": "history",
+   "art": "museum",
+   "address": "강원특별자치도 철원군 철원읍 금강산로 265",
    "months": [
     3,
     4,
@@ -482,43 +491,44 @@
     10,
     11
    ],
-   "access": "קו הרכבת של גימפו (Goldline) לתחנת סאו (사우) או אוניאנג (운양), ומשם אוטובוס 7 עד אגיבונג.",
-   "price": "₩3,000, כרטיס אשראי בלבד",
-   "priceAmount": 3000,
-   "hours": "9:30-17:30",
-   "duration": "שעתיים",
-   "tags": [
-    "תצפית",
-    "בתי קפה",
-    "הזמנה מראש"
-   ]
-  },
-  {
-   "id": "cheorwon-labor-party",
-   "name": {
-    "he": "בניין מפלגת העבודה בצ'ורוון",
-    "local": "철원 노동당사",
-    "en": "Cheorwon Labor Party Building"
-   },
-   "summary": "שלד של בניין משרדים שנבנה תחת שלטון צפון קוריאה אחרי 1945 ונשאר עומד. חינם, ומגיעים אליו בלי סיור.",
-   "body": [
-    "אם יש בצ'ורוון תמונה אחת שקוריאנים מזהים, זה השלד הזה. שלוש קומות של קירות אפורים עם חלונות ריקים, על גבעה קטנה, ובקומות העליונות נשארה בעיקר המסגרת. הוא מחוץ לקו הפיקוח האזרחי, כלומר **באים לבד, בלי הרשמה ובלי תעודה**, וזה נדיר באתרי מלחמה כאן.",
-    "הביקור קצר ופתוח, בלי אולמות ובלי מוזיאון. לכן אל תבני עליו יום, אלא תחברי אותו לפארק ההיסטוריה ולמונורייל שמעבר לדרך, ושלושתם ממלאים אחר צהריים אחד.",
-    "מה שעושה את המקום הוא דווקא ההסבר שעל השלט, כי בלעדיו זה נראה כמו עוד חורבה. תקראי אותו לפני שאת מצלמת, ואז תסתכלי שוב על הבניין. אנשים נכלאו ומתו כאן, וזה לא מקום לסלפי מחייך."
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 3,
+   "fit": 4,
+   "rank": 5,
+   "short": "Bombed-out shell of a North Korean headquarters",
+   "desc": "The war image of Cheorwon that Koreans recognise: three storeys of grey walls and empty windows on a low hill. It is outside the control zone, so you just turn up, with no ID. The visit is short and open air, so pair it with the history park and monorail across the road.",
+   "do": [
+    {
+     "t": "Read the sign",
+     "x": "Start with the explanation by the entrance, also in English."
+    },
+    {
+     "t": "Walk around",
+     "x": "Compare the preserved ground floor with the skeleton above."
+    },
+    {
+     "t": "Face the front",
+     "x": "The symmetry and hilltop site were meant to impress from below."
+    }
    ],
-   "tip": "בדקי אם יש באותה עונה הקרנת אמנות על הקירות. בסתיו 2026 הייתה כזאת לתקופה מוגבלת.",
-   "category": "history",
-   "tags": [
-    "זיכרון",
-    "חינם",
-    "בלי הרשמה",
-    "צילום"
+   "eat": [],
+   "story": "North Korea's Workers' Party built this headquarters in 1946, when Cheorwon was on its side. According to the sign, money and labour were forced from residents, while only party members built the interior, to keep it secret. People were interrogated and tortured here.",
+   "best": "A weekday morning or afternoon with no groups.",
+   "tip": "Check for wall art projections. There was a limited run in autumn 2026.",
+   "skip": null,
+   "getThere": "Bus from Dong Seoul terminal (동서울) to Dongsong, 1 hour 40 minutes, ₩12,300, then a taxi about 6 kilometres north.",
+   "hours": null,
+   "closed": "Tuesdays",
+   "closedDays": [
+    {
+     "d": 2
+    }
    ],
-   "coords": [
-    38.25519,
-    127.20192
-   ],
-   "address": "강원특별자치도 철원군 철원읍 금강산로 265",
+   "price": "Free",
+   "time": "30 minutes",
+   "warn": null,
    "sources": [
     {
      "title": "철원군 문화관광: 봄·가을여행",
@@ -541,71 +551,66 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "היסטוריה מוחשית, חינם וקלה.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "מטרמינל מזרח סיאול (동서울) אוטובוס לדונגסונג, שעה ו-40 דקות, ₩12,300. משם מונית, בערך 6 קילומטר בקו אווירי צפונה.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "closed": "ימי שלישי",
-   "duration": "חצי שעה",
-   "story": "מפלגת העבודה של צפון קוריאה בנתה את המטה הזה ב-1946, כשצ'ורוון הייתה בצד שלה. לפי השלט, הכסף והעבודה נגבו בכפייה מהתושבים, ואת פנים הבניין בנו רק חברי מפלגה כדי לשמור סוד. כאן נחקרו ועונו אנשים. מולו צולם הקליפ של סאו טאיג'י והנערים לשיר על איחוד.",
-   "do": [
-    {
-     "t": "השלט",
-     "x": "התחילי בהסבר שליד הכניסה, הוא כתוב גם באנגלית."
-    },
-    {
-     "t": "הקפה מסביב",
-     "x": "לכי סביב המבנה והשווי בין הקומה התחתונה, שנשמרה, לבין השלד שמעליה."
-    },
-    {
-     "t": "החזית",
-     "x": "עמדי מול המדרגות. הסימטריה והמיקום על הגבעה תוכננו להרשים מי שמגיע מלמטה."
-    }
-   ],
-   "best": "בוקר או אחר צהריים של יום חול, כשאין קבוצות. בימי שלישי סגור, כמו הפארק והמונורייל שלידו.",
-   "shot": "מלמטה, מול החזית, כשהשמש נמוכה ומדגישה את החלונות הריקים.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "משפחות קוריאניות, תלמידים וחובבי היסטוריה שמגיעים ברכב. מעט מאוד זרים."
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "cheorwon-goseokjeong",
-   "name": {
-    "he": "גוסוקג'ונג",
-    "local": "고석정",
-    "en": "Goseokjeong"
-   },
-   "summary": "סלע גבוה באמצע נהר האנטאן, עם אגדה על שודד מפורסם ולידו גן פרחים עונתי. עצירה קלה.",
-   "body": [
-    "גוסוקג'ונג הוא הגלויה של צ'ורוון: צוק אבן בודד שעולה מתוך מים ירוקים, קירות קניון משני הצדדים וביתן על הגדה. יורדים מעט, מסתכלים, ואפשר לשבת. אין מסלול ואין טיפוס.",
-    "**ביום שלישי סגור**. לדעתי הוא שווה נסיעה מיוחדת רק בעונת הפרחים, כשהגן הגדול שלאורך הנהר פתוח. בסתיו 2026 פרחו בו קוסמוס, זיניות וכרבולות עד סוף אוקטובר. מחוץ לעונה זו עצירה של חצי שעה בדרך בין אתרי המלחמה לבין הגשרים שעל הנהר.",
-    "יש כאן מרכז מידע לתיירות (033-450-5558). אני הייתי נותנת לו את מקום הקינוח של היום, לא את המנה העיקרית."
-   ],
-   "tip": "בלי רכב, שאלי במרכז המידע לתיירות איך מזמינים מונית ומה פתוח באותו יום.",
-   "category": "photo",
-   "tags": [
-    "נהר",
-    "פרחים",
-    "סתיו",
-    "קל"
-   ],
-   "coords": [
+   "en": "Goseokjeong",
+   "local": "고석정",
+   "he": "גוסוקג'ונג",
+   "ll": [
     38.1849,
     127.28786
    ],
+   "cat": "photo",
+   "art": "mountain",
    "address": "강원특별자치도 철원군 동송읍 태봉로 1825",
+   "months": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 6,
+   "short": "Lone river rock with a bandit legend",
+   "desc": "Cheorwon's postcard: a single stone crag rising from green water, canyon walls on both sides and a pavilion on the bank. A short way down, no trail, no climb. It deserves a special trip only in flower season, when the big riverside garden opens. Otherwise make it a half-hour stop.",
+   "do": [
+    {
+     "t": "The pavilion",
+     "x": "Start here to see the whole rock."
+    },
+    {
+     "t": "Down to water",
+     "x": "Look up from the bank for the hollow in the legend."
+    },
+    {
+     "t": "Flower garden",
+     "x": "In season. Autumn 2026 had cosmos, zinnias and celosia until late October."
+    }
+   ],
+   "eat": [],
+   "story": "Old records say King Jinpyeong of Silla and a Goryeo king stopped here. Koreans link it with Im Kkeok-jeong, born into the despised butcher class, who led a bandit gang in the fifteen-fifties and was executed in 1562. Legend says he hid in a large hole in the rock.",
+   "best": "An autumn weekday before sunset, when the light is soft. Flowering weekends are crowded.",
+   "tip": "Without a car, ask the tourist information centre (033-450-5558) how to call a taxi and what is open.",
+   "skip": null,
+   "getThere": "Bus from Dong Seoul terminal (동서울) to Dongsong, 1 hour 40 minutes, ₩12,300, then a taxi, about 7 kilometres.",
+   "hours": null,
+   "closed": "Tuesdays",
+   "closedDays": [
+    {
+     "d": 2
+    }
+   ],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
    "sources": [
     {
      "title": "철원군 문화관광: 봄·가을여행",
@@ -633,172 +638,22 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "יפה וקל, בעיקר בעונת הפרחים.",
-   "effort": "easy",
-   "months": [
-    5,
-    6,
-    9,
-    10
-   ],
-   "access": "מטרמינל מזרח סיאול (동서울) אוטובוס לדונגסונג, שעה ו-40 דקות, ₩12,300. משם מונית, בערך 7 קילומטר בקו אווירי.",
-   "closed": "ימי שלישי",
-   "duration": "שעה",
-   "story": "לפי רישומים ישנים, המלך ג'ינפיונג משילה ומלך מקוריו עצרו כאן. אבל מי שקוריאנים קושרים למקום הוא אים קוק-ג'ונג (임꺽정), בן למעמד הקצבים הבזוי, שהפך בשנות החמישים של המאה ה-16 לראש כנופיה ונתפס והוצא להורג ב-1562. לפי האגדה הוא הסתתר בחור גדול שבסלע.",
-   "do": [
-    {
-     "t": "הביתן",
-     "x": "התחילי בביתן שעל הגדה, משם רואים את הסלע כולו."
-    },
-    {
-     "t": "אל המים",
-     "x": "רדי לגדה והסתכלי על הסלע מלמטה. חפשי בו את הפתח שהאגדה מדברת עליו."
-    },
-    {
-     "t": "גן הפרחים",
-     "x": "בעונה, המשיכי לערוגות שלאורך הנהר לפני שאת מזמינה מונית."
-    }
-   ],
-   "best": "סתיו, ביום חול, בשעה שלפני השקיעה כשהאור על הסלע רך. בסופי שבוע של פריחה צפוף.",
-   "shot": "מהגדה למעלה, כשהסלע במרכז והמים משני צדיו.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "אוטובוסים של מטיילים קוריאנים ומשפחות, בעיקר בעונת הפרחים. בחורף כמעט ריק."
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "yanggu-punchbowl",
-   "name": {
-    "he": "פאנצ'בול ותצפית אולג'י",
-    "local": "양구 펀치볼 을지전망대",
-    "en": "Punchbowl and Eulji Observatory"
-   },
-   "category": "village",
-   "coords": [
-    38.29007,
-    128.14561
+   "id": "yeoncheon-jeongok",
+   "en": "Jeongok Prehistory Museum",
+   "local": "전곡선사박물관",
+   "he": "מוזיאון הפרהיסטוריה ג'ונגוק",
+   "ll": [
+    38.01157,
+    127.06385
    ],
-   "address": "강원특별자치도 양구군 해안면 해안서화로 35",
-   "sources": [
-    {
-     "title": "양구 안보관광 통합예약",
-     "url": "https://stour.ticketplay.zone/portal/F30000/F30200/html",
-     "lang": "ko"
-    },
-    {
-     "title": "펀치볼 안보관광지 (문화관광해설사 예약)",
-     "url": "https://www.kctg.or.kr/tour/touristSiteView.do?tourist_cd=TOURIST_ID00010051",
-     "lang": "ko"
-    },
-    {
-     "title": "Wikipedia: Punchbowl",
-     "url": "https://en.wikipedia.org/wiki/Punchbowl_(Korean_War)",
-     "lang": "en"
-    }
-   ],
-   "checked": "2026-12-25",
-   "summary": "כפר חקלאי בתוך אגן עגול לגמרי ליד הגבול, עם תצפית על צפון קוריאה מהרכס שמעליו. רחוק, ולמי שרוצה כפר.",
-   "body": [
-    "בקצה המזרחי של אזור הגבול יש כפר שלם. כפר ההאאן יושב באמצע אגן עגול שהרים סוגרים מכל צד, ומלמעלה הוא נראה כמו קערה. התצפית על הרכס פונה צפונה, ומאחוריה נוף האגן, שלדעתי הוא הסיבה האמיתית לבוא.",
-    "נרשמים בבית האיחוד של יאנגגו (양구통일관) עם תעודה. **ארבעה סבבים ביום: 9:30, 11:10, 13:30 ו-15:10**, וההרשמה נסגרת 20 דקות לפני כל אחד. התצפית עולה ₩4,000, ובית האיחוד ומוזיאון המלחמה שלידו חינם. מנהרת החדירה הרביעית שבסביבה סגורה זמנית.",
-    "==זה קשה בלי רכב==: העלייה לתצפית היא ברכב, ומספר הרכבים לכל סבב מוגבל. זה יום ארוך ויקר, אז באים בשביל נוף האגן והכפר, ועדיף עם שותפה למונית. התקשרי ל-033-480-7251 לפני שאת מזמינה מונית. אני הייתי נוסעת רק אם הכפר עצמו מסקרן אותך, ולא בשביל לסמן עוד תצפית."
-   ],
-   "story": "את הכינוי פאנצ'בול, קערת הפונץ', נתן כתב מלחמה שראה את האגן מלמעלה. בסוף הקיץ של 1951 לחמו על הרכסים שמסביב חיילי מארינס אמריקאים ודרום קוריאנים. ב-1956 התחילו ליישב כאן מחדש עקורים, מאה משפחות בכל פעם, והם אלה שהפכו את שדה הקרב לכפר חקלאי.",
-   "do": [
-    {
-     "t": "בית האיחוד",
-     "x": "מגיעים לפחות חצי שעה לפני סגירת ההרשמה, ממלאים התחייבות ומציגים דרכון."
-    },
-    {
-     "t": "מוזיאון המלחמה",
-     "x": "בזמן ההמתנה היכנסי למוזיאון המלחמה הצמוד, בלי תשלום."
-    },
-    {
-     "t": "תצפית אולג'י",
-     "x": "מאחורי חלון זכוכית גדול מסתכלים צפונה. אסור לצלם לכיוון הצפון."
-    },
-    {
-     "t": "הצד הדרומי",
-     "x": "צאי לצד האחורי והסתכלי למטה אל האגן כולו, עם השדות והבתים."
-    }
-   ],
-   "best": "יום צלול של אביב או סתיו, בסבב של 11:10. בימי שני וב-1 בינואר סגור, ובסולאל ובצ'וסוק סגור בבוקר.",
-   "skip": "להגיע על אופניים או אופנוע, לא מכניסים אותם.",
-   "shot": "מהצד הדרומי של התצפית אל האגן. זה הכיוון שבו מותר לצלם.",
-   "tip": "סגרי עם נהג מונית מהעיירה יאנגגו נסיעה הלוך ושוב עם המתנה, ושאלי אותו מראש אם הוא נכנס לאזור הפיקוח.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "קוריאנים שמגיעים ברכב או באוטובוס מאורגן, ביניהם משפחות של חיילים. כמעט אין זרים.",
-   "fit": 3,
-   "fitWhy": "כפר ונוף מיוחדים, אבל ההגעה מסובכת ויקרה.",
-   "effort": "medium",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10
-   ],
-   "access": "אוטובוס בין-עירוני לטרמינל יאנגגו, ומשם מונית להאאן. לתצפית עולים ברכב בלבד, אז זו מונית לכל היום.",
-   "price": "₩4,000 לתצפית",
-   "priceAmount": 4000,
-   "hours": "סבבים 9:30, 11:10, 13:30, 15:10",
-   "closed": "ימי שני ו-1 בינואר",
-   "duration": "חצי יום",
-   "tags": [
-    "כפר",
-    "תצפית",
-    "דרכון"
-   ]
-  },
-  {
-   "id": "paju-camp-greaves",
-   "name": {
-    "he": "קמפ גריבס",
-    "local": "캠프그리브스",
-    "en": "Camp Greaves"
-   },
-   "summary": "בסיס אמריקאי ישן ליד ה-DMZ שהפך לתערוכות, אמנות ובית קפה בתוך מבנים צבאיים. פחות עמוס מהמנהרה.",
-   "body": [
-    "למי שאוהבת מוזיאונים יותר מתצפיות, זה המקום הטוב באזור. כעשרה מבנים של בסיס צבאי, בערך שני קילומטרים מהגבול הדרומי של ה-DMZ, הפכו לתערוכות, לאמנות ולבית קפה. הקצב כאן רגוע, ואין מדריך שמזרז אותך.",
-    "ברכב פרטי אי אפשר לחצות את גשר טונגיל, ולכן ==מגיעים בגונדולה==, וזה כבר חלק מהכיף. קחי דרכון.",
-    "הביקור עובד גם ביום גשום או קפוא, כי רוב מה שיש לראות נמצא בתוך מבנים. הייתי נותנת לו שעה וחצי ולא דוחסת אותו בסוף יום של תורים, כי המכתבים והחפצים דורשים קריאה. **פתוח שלישי עד ראשון, 9:00-17:00, מכירה עד 16:00**. ביוני 2026 נוספה גם פינת צילום בנושא פנמונג'ום."
-   ],
-   "tip": "התחילי בבונקרים ובגלריה והשאירי את הקפה לסוף, ותבדקי מתי יורדת הגונדולה האחרונה.",
-   "category": "art",
-   "tags": [
-    "תערוכות",
-    "זיכרון",
-    "בתי קפה",
-    "דרכון"
-   ],
-   "coords": [
-    37.89842,
-    126.73169
-   ],
-   "address": "경기도 파주시 군내면 캠프그리브스",
-   "sources": [
-    {
-     "title": "50년간 베일에 싸였던 미군기지, 이젠 곤돌라 타고 간다",
-     "url": "https://www.heraldk.com/article/2026083018223392914",
-     "lang": "ko"
-    },
-    {
-     "title": "파주 임진각 곤돌라와 DMZ 안내",
-     "url": "https://www.trvlogue.com/ko/paju-imjingak-gondola-dmz",
-     "lang": "ko"
-    },
-    {
-     "title": "위키백과: 캠프 그리브스",
-     "url": "https://ko.wikipedia.org/wiki/캠프_그리브스",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "היסטוריה ואמנות במקום אחד, בקצב רגוע.",
-   "effort": "easy",
+   "cat": "art",
+   "art": "museum",
+   "address": "경기도 연천군 전곡읍 평화로443번길 2",
    "months": [
     1,
     2,
@@ -813,243 +668,44 @@
     11,
     12
    ],
-   "access": "מונית ממונסאן לאימג'ינגאק ומשם בגונדולת השלום אל הצד השני של הנהר.",
-   "duration": "שעה וחצי",
    "rain": true,
-   "hidden": true,
-   "price": "₩13,000 כרטיס משולב עם גונדולה (תא רגיל)",
-   "priceAmount": 13000,
-   "hours": "9:00-17:00, מכירה עד 16:00",
-   "closed": "ימי שני",
-   "story": "חיילים אמריקאים גרו כאן מ-1953 עד 2004, דורות של צעירים שהוצבו כמה דקות מהקו. ב-2007 הוחזר השטח לקוריאה. במקום להרוס, השאירו את הצריפים, את הבונקרים ואת אולם הקולנוע, והמוסך לרכבים הפך לבית קפה. מי שהולכת היום בין המבנים רואה איך נראו החיים של מי ששמר על הקו.",
-   "do": [
-    {
-     "t": "הגלריה",
-     "x": "באולם שהיה פעם באולינג מוצגים תמונות, מכתבים וחפצים מהמלחמה."
-    },
-    {
-     "t": "בונקרי התחמושת",
-     "x": "שניים מהם הפכו לאמנות: באחד עבודת מדיה ובשני מיצב."
-    },
-    {
-     "t": "משרד הפלוגה והקולנוע",
-     "x": "במשרד שוחזרו חדרי המבצעים והקשר, ובאולם הקולנוע נפתחה ביולי 2026 תצוגה נוספת."
-    }
-   ],
-   "eat": [
-    {
-     "he": "קפה גריבס",
-     "local": "카페 그리브스",
-     "x": "בית קפה בתוך מוסך הרכבים הישן של הבסיס. טוב לסוף הביקור."
-    }
-   ],
-   "best": "יום חול אחרי הצהריים, כשאת כבר בצד השני ויש זמן. בימי שני סגור, גם כשהגונדולה פועלת.",
-   "shot": "בגן שבבסיס, בסתיו, כשפורחת שם חרצית בר מול המבנים הצבאיים.",
+   "quiet": true,
+   "free": true,
    "fame": 3,
-   "touristy": 3,
-   "crowd": "חלק קטן ממי שמגיע לאימג'ינגאק ממשיך לכאן: זוגות, משפחות וחובבי צילום. בדרך כלל שקט."
-  },
-  {
-   "id": "cheorwon-soisan-monorail",
-   "name": {
-    "he": "המונורייל לסואיסאן ופארק ההיסטוריה",
-    "local": "소이산 모노레일·철원역사문화공원",
-    "en": "Soisan Monorail and History Park"
-   },
-   "summary": "רכבת קטנה שעולה לגבעה עם תצפית אל ה-DMZ, ולמטה שחזור של צ'ורוון הישנה. נוף בלי טיפוס.",
-   "body": [
-    "זו הדרך לקבל תצפית על המישור של צ'ורוון ועל ה-DMZ בלי לטפס. קרון קטן עולה אל גבעת סואיסאן, ולמטה יש שחזור של מרכז העיירה כפי שנראה לפני המלחמה. מתאים בדיוק למי שרוצה נוף ולא רוצה הליכה.",
-    "**המונורייל עולה ₩7,000 והפארק ₩3,000**, בכרטיסים נפרדים, אז אפשר לבחור אחד. אני הייתי משלמת על המונורייל רק ביום עם ראות טובה. ביום אפור או אובך תסתפקי בפארק ובבניין המפלגה. הקרון איטי, וכל השכר הוא למעלה.",
-    "אפשר להזמין מראש באינטרנט, בחיפוש 소이산모노레일, או לקנות בקופה. קרונות יוצאים כל עשר עד חמש עשרה דקות, ובעומס כל חמש. בחורף תתלבשי חם, כי למעלה עומדים בחוץ ברוח."
-   ],
-   "tip": "בסוף הירידה הזמיני מונית מיד אם את ממשיכה לנהר, כי באזור לא תמיד עוברת אחת.",
-   "category": "photo",
-   "tags": [
-    "מונורייל",
-    "תצפית",
-    "DMZ"
-   ],
-   "coords": [
-    38.25406,
-    127.19183
-   ],
-   "address": "강원특별자치도 철원군 철원읍 금강산로 262",
-   "sources": [
-    {
-     "title": "철원군 문화관광: 봄·가을여행",
-     "url": "https://www.cwg.go.kr/tour/contents.do?key=1809",
-     "lang": "ko"
-    },
-    {
-     "title": "가을 여행객 잡는다, 철원 꽃밭·인제 단풍",
-     "url": "https://news.mtn.co.kr/news-detail/2026092811552654556",
-     "lang": "ko"
-    },
-    {
-     "title": "동송-동서울 시외버스 시간표",
-     "url": "https://transportation.asamaru.net/%EC%8B%9C%EC%99%B8%EB%B2%84%EC%8A%A4/%EC%8B%9C%EA%B0%84%ED%91%9C/%EB%8F%99%EC%86%A1%EC%8B%9C%EC%99%B8%EB%B2%84%EC%8A%A4%EA%B3%B5%EC%9A%A9%ED%84%B0%EB%AF%B8%EB%84%90/%EC%B6%9C%EB%B0%9C/%EB%8F%99%EC%84%9C%EC%9A%B8%EC%A2%85%ED%95%A9%ED%84%B0%EB%AF%B8%EB%84%90/%EB%8F%84%EC%B0%A9/",
-     "lang": "ko"
-    },
-    {
-     "title": "위키백과: 철원 노동당사",
-     "url": "https://ko.wikipedia.org/wiki/철원_노동당사",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "תצפית טובה בלי מאמץ, במחיר סביר.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "מטרמינל מזרח סיאול (동서울) אוטובוס לדונגסונג, שעה ו-40 דקות, ₩12,300. משם מונית, בערך 6 קילומטר בקו אווירי. תחנת העלייה מול בניין המפלגה.",
-   "price": "₩7,000 למונורייל, ₩3,000 לפארק",
-   "priceAmount": 10000,
-   "hours": "מרץ עד נובמבר 9:00-18:00, דצמבר עד פברואר 9:00-17:00",
-   "closed": "ימי שלישי",
-   "duration": "שעה וחצי",
-   "story": "העיירה שלמטה הייתה מרכז של ממש. תחת שלטון צפון קוריאה ישבה כאן, עד דצמבר 1946, אפילו בירת מחוז גאנגוון. המלחמה מחקה כמעט הכול, ומבניין המפלגה נשאר שלד. מה שנראה היום כשדות שקטים היה פעם רחובות, וזה מה שהפארק מנסה להחזיר לעין.",
-   "do": [
-    {
-     "t": "הפארק קודם",
-     "x": "עברי ברחוב המשוחזר לפני העלייה, כדי שתדעי מה לחפש מלמעלה."
-    },
-    {
-     "t": "העלייה",
-     "x": "תחנת המונורייל נמצאת מול בניין המפלגה. שבי בצד שפונה אל המישור."
-    },
-    {
-     "t": "התצפית",
-     "x": "למעלה חפשי את השדות הגדולים שנמשכים צפונה, ואחר כך את השלד האפור של בניין המפלגה למטה."
-    }
-   ],
-   "best": "יום צלול של סתיו, כשהשדות צהובים והראות רחוקה. בשלישי סגור.",
-   "skip": "לעלות ביום אובך. הנוף הוא כל העניין, ובלעדיו זו נסיעה ברכבת קטנה.",
-   "shot": "מהתצפית אל המישור, עם אור אחר צהריים שבא מהצד.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "בעיקר קוריאנים שמטיילים ברכב, הרבה משפחות ומבוגרים. בסופי שבוע של סתיו יש המתנה."
-  },
-  {
-   "id": "cheorwon-jusangjeolli",
-   "name": {
-    "he": "שביל המצוק של האנטאן",
-    "local": "철원 한탄강 주상절리길",
-    "en": "Cheorwon Hantangang Cliff Trail"
-   },
-   "summary": "שביל קרשים צמוד לקיר הקניון, מעל נהר האנטאן ועמודי הבזלת. שטוח יחסית, אבל ארוך.",
-   "body": [
-    "זה הנוף הכי חזק בצ'ורוון, בתנאי שבא לך ללכת. שביל ברוחב מטר וחצי תלוי לאורך קיר הקניון, מעל נהר האנטאן, לאורך 3.6 קילומטר. אין טיפוס של ממש, אבל זו שעה וחצי בערך, כלומר הליכה ארוכה. אם זה יותר מדי, אפשר להסתפק בגשר שביל החלב.",
-    "**הכניסה ₩10,000, וחצי מזה חוזר בשוברים של צ'ורוון**. בקיץ פתוח 9:00-18:00 עם כניסה אחרונה ב-16:00. בחורף, בערך מ-20 בנובמבר עד סוף פברואר, 9:00-17:00 וכניסה אחרונה ב-15:00.",
-    "יש שתי כניסות, סונדאם (순담) ודורוני (드르니), והליכה בכיוון אחד משאירה אותך רחוק מנקודת ההתחלה. בלי רכב תסגרי מראש מונית שתחכה בקצה השני. על השביל את בתוך הקניון ולא רק מעליו. ביום עם קרח או אחרי גשם חזק הייתי מוותרת."
-   ],
-   "tip": "נעליים סגורות עם אחיזה ובקבוק מים. תבדקי לפני הכניסה איך את חוזרת מהקצה השני.",
-   "category": "photo",
-   "tags": [
-    "קניון",
-    "בזלת",
-    "הליכה",
-    "שוברים"
-   ],
-   "coords": [
-    38.17243,
-    127.29597
-   ],
-   "address": "강원특별자치도 철원군 갈말읍 군탄리 산78-2",
-   "sources": [
-    {
-     "title": "철원군 문화관광: 봄·가을여행",
-     "url": "https://www.cwg.go.kr/tour/contents.do?key=1809",
-     "lang": "ko"
-    },
-    {
-     "title": "가을 여행객 잡는다, 철원 꽃밭·인제 단풍",
-     "url": "https://news.mtn.co.kr/news-detail/2026092811552654556",
-     "lang": "ko"
-    },
-    {
-     "title": "동송-동서울 시외버스 시간표",
-     "url": "https://transportation.asamaru.net/%EC%8B%9C%EC%99%B8%EB%B2%84%EC%8A%A4/%EC%8B%9C%EA%B0%84%ED%91%9C/%EB%8F%99%EC%86%A1%EC%8B%9C%EC%99%B8%EB%B2%84%EC%8A%A4%EA%B3%B5%EC%9A%A9%ED%84%B0%EB%AF%B8%EB%84%90/%EC%B6%9C%EB%B0%9C/%EB%8F%99%EC%84%9C%EC%9A%B8%EC%A2%85%ED%95%A9%ED%84%B0%EB%AF%B8%EB%84%90/%EB%8F%84%EC%B0%A9/",
-     "lang": "ko"
-    },
-    {
-     "title": "위키백과: 임진강",
-     "url": "https://ko.wikipedia.org/wiki/임진강",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
    "fit": 3,
-   "fitWhy": "נוף חזק, אבל זו הליכה ארוכה.",
-   "effort": "medium",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11
-   ],
-   "access": "מטרמינל מזרח סיאול (동서울) אוטובוס לדונגסונג, שעה ו-40 דקות, ₩12,300. משם מונית, לכניסת סונדאם, בערך 8 קילומטר בקו אווירי.",
-   "price": "₩10,000, חצי חוזר בשוברים",
-   "priceAmount": 10000,
-   "hours": "קיץ 9:00-18:00, חורף 9:00-17:00",
-   "closed": "ימי שלישי, 1 בינואר, סולאל וצ'וסוק",
-   "duration": "שעה וחצי עד שעתיים",
-   "story": "הקיר שלצידו הולכים הוא לבה. היא לא פרצה מהר געש גבוה אלא עלתה דרך סדקים בקרקע, בעיקר באזור גבעת אורי, שנמצאת היום בצפון קוריאה, מילאה את העמק ויצרה מישור. הנהר חתך אותו מחדש, והבזלת שהתקררה נסדקה לעמודים. מה שזרם משם לא עצר בגבול.",
+   "rank": 7,
+   "short": "Hand axes that changed Asian prehistory",
+   "desc": "The easiest place to reach on this list: Line 1 and a short ride, no passport, form or tour. Indoors are stone tools found nearby, reconstructions of early humans and hands-on corners, much of it visual. It is the one to choose on wet, freezing or roasting days.",
    "do": [
     {
-     "t": "כניסת סונדאם",
-     "x": "קני כרטיס, קחי את השוברים ושמרי אותם בכיס נפרד."
+     "t": "Hand axes",
+     "x": "Start here. They are worked on both sides, which made the find important."
     },
     {
-     "t": "על השביל",
-     "x": "הסתכלי לא רק למטה: עמודי הבזלת הכי ברורים בקיר שממול."
+     "t": "Early humans",
+     "x": "See the life-size reconstructions, then try the activity corners."
     },
     {
-     "t": "יציאה בדורוני",
-     "x": "בסוף מחכה המונית שתיאמת. את השוברים הוציאי על ארוחה לפני שאת עוזבת את צ'ורוון."
+     "t": "Dig site",
+     "x": "Go outside to where the tools were found, weather permitting."
     }
    ],
-   "best": "יום יבש של סתיו או אביב, בבוקר. בקיץ בצהריים הקניון לוהט, ובימי שלישי סגור.",
-   "skip": "ללכת הלוך וחזור. זה מכפיל את המרחק ולא מוסיף הרבה.",
-   "shot": "בעיקולים, כשהשביל עצמו נכנס לפריים ומראה את גובה הקיר.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "קבוצות מטיילים קוריאניות בבגדי הליכה מלאים, בעיקר בסופי שבוע. בימי חול אפשר לעצור בנחת."
-  },
-  {
-   "id": "yeoncheon-jeongok",
-   "name": {
-    "he": "מוזיאון הפרהיסטוריה ג'ונגוק",
-    "local": "전곡선사박물관",
-    "en": "Jeongok Prehistory Museum"
-   },
-   "summary": "כאן נמצאו אבני יד ששינו את מה שחשבו על אסיה הקדומה. מוזיאון מקורה, קרוב לסאבוויי.",
-   "body": [
-    "**זה האתר הכי קל להגעה ברשימה**: קו 1 של הסאבוויי עד תחנת ג'ונגוק ומשם נסיעה קצרה. בלי דרכון, בלי טופס, בלי סיור. **הכניסה חינם, והמוזיאון סגור בימי שני**.",
-    "בפנים יש את כלי האבן שנמצאו בסביבה, שחזורים של בני אדם קדומים ותצוגות שאפשר לגעת ולהתנסות בהן. זה מוזיאון שעובד גם למי שלא קוראת כל שלט, כי חלק גדול ממנו ויזואלי.",
-    "ביום גשום, קפוא או לוהט, כשתצפיות לא שוות כלום, הייתי בוחרת בו. תני לו לפחות שעה וחצי, ואם מזג האוויר מאפשר, צאי גם לאתר החפירה שמסביב."
+   "eat": [],
+   "story": "In 1978 Greg Bowen, an American soldier working as a weather forecaster at a base in Dongducheon, noticed odd stones on the riverbank and sent them to a Korean professor. They were hand axes of a type known from Europe and Africa, the first found in Northeast Asia.",
+   "best": "A weekday other than Monday.",
+   "tip": "Adding Jaein Falls? Do the falls in the morning and finish here, indoors and near the train.",
+   "skip": "Festival week in early May if you want quiet. It and weekends are full of children.",
+   "getThere": "Line 1 to Jeongok Station (전곡), then a short taxi of about 1.5 kilometres.",
+   "hours": "10:00-18:00, last entry 17:30",
+   "closed": "Mondays (unless a holiday), 1 January, Seollal and Chuseok days",
+   "closedDays": [
+    {
+     "d": 1
+    }
    ],
-   "tip": "אם את מוסיפה את מפל ג'איין, התחילי בו בבוקר וסיימי במוזיאון שמקורה וקרוב לרכבת.",
-   "category": "art",
-   "tags": [
-    "מוזיאון",
-    "פרהיסטוריה",
-    "רכבת תחתית",
-    "גשם"
-   ],
-   "coords": [
-    38.01157,
-    127.06385
-   ],
-   "address": "경기도 연천군 전곡읍 평화로443번길 2",
+   "price": "Free",
+   "time": "1.5 hours",
+   "warn": null,
    "sources": [
     {
      "title": "경기도 최북단 접경지 연천",
@@ -1072,77 +728,64 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "מוזיאון טוב ונגיש, לא סיבה לנסיעה לבדו.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "קו 1 של הסאבוויי לתחנת ג'ונגוק (전곡), ומשם מונית קצרה, בערך 1.5 קילומטר בקו אווירי.",
-   "duration": "שעה וחצי",
-   "rain": true,
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "10:00-18:00, כניסה אחרונה 17:30",
-   "closed": "ימי שני (חוץ משני שהוא חג), 1 בינואר ויום החג עצמו בסולאל ובצ'וסוק",
-   "story": "ב-1978 יצא חייל אמריקאי בשם גרג בואן, ששירת כחזאי בבסיס בדונגדוצ'ון, לבלות על גדת הנהר ושם לב לאבנים מוזרות. הוא אסף אותן ושלח לפרופסור קוריאני. התברר שאלה אבני יד מסוג שהכירו מאירופה ומאפריקה, הראשונות שנמצאו בצפון מזרח אסיה. המוזיאון עצמו נפתח באפריל 2011.",
-   "do": [
-    {
-     "t": "אבני היד",
-     "x": "התחילי מהן. שימי לב שהן מעובדות משני הצדדים, זה מה שעשה את התגלית לחשובה."
-    },
-    {
-     "t": "בני האדם הקדומים",
-     "x": "עברי לאורך השחזורים בגודל טבעי ואחר כך לפינות ההתנסות."
-    },
-    {
-     "t": "אתר החפירה",
-     "x": "בסוף צאי החוצה אל המקום שבו נמצאו הכלים, ליד המוזיאון."
-    }
-   ],
-   "best": "יום חול מלבד שני. בסופי שבוע ובתחילת מאי, בזמן הפסטיבל, מלא ילדים.",
-   "skip": "את שבוע הפסטיבל, אם באת בשביל לראות את התצוגה בשקט.",
-   "fame": 3,
-   "touristy": 1,
-   "crowd": "משפחות קוריאניות עם ילדים וקבוצות בתי ספר. תיירים זרים כמעט לא מגיעים."
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "yeoncheon-jaein-falls",
-   "name": {
-    "he": "מפל ג'איין",
-    "local": "재인폭포",
-    "en": "Jaein Falls"
-   },
-   "summary": "מפל של 18 מטר שנופל מקיר של עמודי בזלת לבריכה, חלק מהגאופארק של אונסק\"ו לאורך נהר האנטאן.",
-   "body": [
-    "אם את רוצה את הבזלת של האנטאן בלי להגיע עד צ'ורוון, זה המקום. המים נופלים בערך 18 מטר לאורך קיר של עמודים, והאזור הוכר ביולי 2020 כחלק מהגאופארק העולמי של אונסק\"ו.",
-    "**הכניסה ₩5,000, ו-₩3,000 מתוכם חוזרים בשוברים מקומיים**. שאטל חשמלי עולה ₩2,000 הלוך ושוב, ובהליכה זה בערך 20 דקות. האתר פתוח 9:00-18:00, הכניסה והמדרגות אל המפל נסגרות ב-17:00, והשאטל האחרון ב-16:30.",
-    "בלי רכב הדרך הגמישה היא מונית מתחנת ג'ונגוק. **סכמי עם הנהג על החזרה** או שמרי את המספר שלו. אני לא הייתי נוסעת מסיאול רק בשביל המפל, אבל יחד עם מוזיאון ג'ונגוק יוצא יום רגוע. אחרי תקופה יבשה הזרם חלש, ואחרי גשמי הקיץ הוא חזק, אבל אז חם ולח. מה שמבדיל אותו ממפל רגיל הוא הקיר, אז גם זרם דק מספיק."
-   ],
-   "tip": "שמרי את שוברי ה-₩3,000 להוצאה באזור באותו יום, אחרת הם יישארו בארנק.",
-   "category": "photo",
-   "tags": [
-    "מפל",
-    "בזלת",
-    "גאופארק"
-   ],
-   "coords": [
+   "en": "Jaein Falls",
+   "local": "재인폭포",
+   "he": "מפל ג'איין",
+   "ll": [
     38.06907,
     127.13484
    ],
+   "cat": "photo",
+   "art": "lake",
    "address": "경기도 연천군 연천읍 부곡리 192 재인폭포",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 5000,
+   "fame": 3,
+   "fit": 3,
+   "rank": 8,
+   "short": "Waterfall dropping over basalt columns",
+   "desc": "Water falls about 18 metres down a wall of columns into a pool, part of the Hantan River UNESCO Global Geopark. It gives you the basalt without going to Cheorwon. The wall is the point, so even a thin flow will do. Not worth a trip from Seoul by itself.",
+   "do": [
+    {
+     "t": "Get there",
+     "x": "Walk in, about 20 minutes, and take the electric shuttle back."
+    },
+    {
+     "t": "Column wall",
+     "x": "Look for six-sided columns on both sides of the water."
+    },
+    {
+     "t": "Steps down",
+     "x": "Go if open, and stay on the paths, as protected species live here."
+    }
+   ],
+   "eat": [],
+   "story": "The name means tightrope walker's falls. Legend says an official who wanted the walker's wife made him cross a rope over the gorge and cut it midway. She pretended to give in, bit off the official's nose and took her own life. The lava is about 270,000 years old.",
+   "best": "An autumn weekday before noon. After summer rains the flow is strong, but steps may close.",
+   "tip": "Agree your return with the taxi driver or keep the number. Spend the vouchers locally that day.",
+   "skip": null,
+   "getThere": "Line 1 to Jeongok, then a taxi about 8 kilometres. In 2026 a tour bus from Yeoncheon Station also stopped here Thursday to Sunday, ₩10,000.",
+   "hours": "9:00-18:00; entry and steps close 17:00, last shuttle 16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "₩5,000 (₩3,000 back in vouchers), shuttle ₩2,000 return",
+   "time": "1 hour",
+   "warn": null,
    "sources": [
     {
      "title": "경기도 최북단 접경지 연천",
@@ -1165,10 +808,101 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "yanggu-park-sookeun",
+   "en": "Park Soo-keun Museum",
+   "local": "박수근미술관",
+   "he": "מוזיאון פארק סו-קון",
+   "ll": [
+    38.09635,
+    127.98144
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "강원특별자치도 양구군 양구읍 박수근로 265-15",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 6000,
+   "fame": 3,
    "fit": 3,
-   "fitWhy": "טבע יפה בהליכה קלה, תלוי במונית.",
-   "effort": "easy",
+   "rank": 9,
+   "short": "Painter of everyday Korea, in his village",
+   "desc": "Park Soo-keun painted ordinary people of fifties Korea, mothers carrying babies, market sellers, resting old men, on surfaces rough as stone. The museum has drawings, prints, watercolours and personal things, not many famous oils. In Yanggu, put it first. It is good in rain or snow.",
+   "do": [
+    {
+     "t": "Permanent display",
+     "x": "Start with drawings and prints and notice how few lines make a figure."
+    },
+    {
+     "t": "His things",
+     "x": "Find the glasses, postcards and the children's book he wrote and illustrated."
+    },
+    {
+     "t": "The building",
+     "x": "Walk around it. It stands where he was born."
+    }
+   ],
+   "eat": [],
+   "story": "Born here in 1914 with no money for study, Park taught himself after seeing a print of Millet's Angelus. Old stone pagodas and statues inspired his texture. He died in 1965, and in 2007 a painting of women washing sold for over 4.5 billion won.",
+   "best": "Morning, before heading back.",
+   "tip": "Spend the ₩3,000 voucher on a meal in town before your bus.",
+   "skip": null,
+   "getThere": "Intercity bus to Yanggu terminal (양구), then a short taxi.",
+   "hours": "10:00-18:00",
+   "closed": "Mondays",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "₩6,000, ₩3,000 back as a voucher",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "위키백과: 박수근미술관",
+     "url": "https://ko.wikipedia.org/wiki/박수근미술관",
+     "lang": "ko"
+    },
+    {
+     "title": "박수근미술관 안내 (발품뉴스)",
+     "url": "https://www.balpumnews.com/travel/park-soo-keun-museum",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "yanggu-punchbowl",
+   "en": "Punchbowl and Eulji Observatory",
+   "local": "양구 펀치볼 을지전망대",
+   "he": "פאנצ'בול ותצפית אולג'י",
+   "ll": [
+    38.29007,
+    128.14561
+   ],
+   "cat": "village",
+   "art": "lake",
+   "address": "강원특별자치도 양구군 해안면 해안서화로 35",
    "months": [
     4,
     5,
@@ -1176,139 +910,216 @@
     9,
     10
    ],
-   "access": "קו 1 לתחנת ג'ונגוק ומשם מונית, בערך 8 קילומטר בקו אווירי. ב-2026 המפל היה גם במסלולי אוטובוס הסיורים מתחנת יונצ'ון, מחמישי עד ראשון, ₩10,000.",
-   "duration": "שעה",
-   "price": "₩5,000 (₩3,000 חוזרים בשוברים), שאטל ₩2,000 הלוך ושוב",
-   "priceAmount": 5000,
-   "hours": "9:00-18:00, כניסה עד 17:00",
-   "story": "השם פירושו מפל הלוליין. לפי האגדה, פקיד מקומי חשק באשתו של לוליין, מתח חבל מעל התהום, ציווה עליו ללכת עליו וחתך את החבל באמצע. האישה העמידה פנים שהיא נענית לפקיד, נשכה את אפו ושמה קץ לחייה. הסלע עצמו צעיר במונחים של גאולוגיה, לבה מלפני כ-270 אלף שנה.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 4000,
+   "fame": 3,
+   "fit": 3,
+   "rank": 10,
+   "short": "Farm village inside a round mountain basin",
+   "desc": "Far out at the eastern end of the border zone, Haean village sits in a basin walled by mountains, like a bowl from above. Eulji Observatory on the ridge looks north, but the basin view behind is the real reason to come. Hard without a car, so go if the village intrigues you.",
    "do": [
     {
-     "t": "הדרך אל המפל",
-     "x": "בחרי בין שאטל להליכה. הליכה הלוך ושאטל חזור זה איזון טוב."
+     "t": "Register",
+     "x": "At 양구통일관, arrive 30 minutes before registration closes, sign a pledge and show your passport."
     },
     {
-     "t": "קיר העמודים",
-     "x": "עמדי מול המפל וחפשי את העמודים המשושים משני צדי המים."
+     "t": "War museum",
+     "x": "Visit free, next door, while you wait."
     },
     {
-     "t": "המדרגות",
-     "x": "רדי אל המפל אם הן פתוחות. נשארים בשבילים, כי חיים כאן מינים מוגנים."
+     "t": "Eulji Observatory",
+     "x": "Look north through glass, no photos that way. Then see the basin from the back."
     }
    ],
-   "best": "סתיו, ביום חול, עד הצהריים. אחרי גשם חזק המדרגות עלולות להיסגר.",
-   "shot": "מול המפל, מעט מהצד, כדי שקיר העמודים ימלא את הפריים.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "משפחות וזוגות קוריאנים ברכב, בעיקר בסופי שבוע ובשלכת. זרים מעטים."
-  },
-  {
-   "id": "paju-munsan-market",
-   "name": {
-    "he": "שוק מונסאן והאוטובוס ל-DMZ",
-    "local": "문산자유시장",
-    "en": "Munsan Jayu Market DMZ Tour"
-   },
-   "summary": "קונים בשוק עירוני בפאג'ו ומקבלים מקום באוטובוס למנהרה, לתצפית ולכפר שמעבר לקו, עם מדריך.",
-   "body": [
-    "זו הדרך הזולה לעשות את אזור הגבול, אם הימים מתאימים לך. **בעונת 2026, קנייה של ₩15,000 ומעלה בשוק זיכתה בנסיעה באוטובוס**, בימי רביעי ושבת, ממרץ עד נובמבר. האוטובוס עובר במנהרה השלישית, בתצפית דורה ובכפר טונגיל, ומדריך תרבות מלווה את הקבוצה.",
-    "ההבדל מהשאטל הרגיל הוא בדיוק המדריך והכפר. מי שמטיילת לבד ורוצה להבין מה היא רואה מקבלת כאן הרבה, ובכסף שממילא הולך על אוכל. תקני דברים שאת באמת צריכה לשבוע ולא מזכרות, ואז הנסיעה יוצאת כמעט מתנה.",
-    "התוכנית פורסמה לשנת 2026. לפני שאת נוסעת במיוחד ב-2027 תוודאי שהיא חודשה. אם לא, אותם אתרים עצמם מחכים לך בשאטל מאימג'ינגאק, רק בלי ההסברים ובלי הביקור בכפר."
+   "eat": [],
+   "story": "A war correspondent who saw the basin from above nicknamed it the Punchbowl. In late summer 1951 American and South Korean marines fought on the ridges around it. From 1956 displaced people resettled here, a hundred families at a time, and turned the battlefield into farmland.",
+   "best": "A clear spring or autumn day, on the 11:10 slot. Closed mornings at Seollal and Chuseok.",
+   "tip": "Call 033-480-7251 before booking a taxi, agree a round trip with waiting and ask if the driver enters the control zone.",
+   "skip": "Arriving by bicycle or motorbike, which are not admitted. The Fourth Tunnel nearby is temporarily closed.",
+   "getThere": "Intercity bus to Yanggu terminal, then a taxi to Haean. You can go up only by vehicle, so hire a taxi for the day.",
+   "hours": "Entry slots 9:30, 11:10, 13:30, 15:10; registration closes 20 minutes before",
+   "closed": "Mondays and 1 January",
+   "closedDays": [
+    {
+     "d": 1
+    }
    ],
-   "tip": "אם רביעי ושבת לא מסתדרים לך, לכי על השאטל הרגיל מאימג'ינגאק ואל תשני בשביל זה את כל השבוע.",
-   "category": "shop",
-   "tags": [
-    "שוק",
-    "DMZ",
-    "עם מדריך",
-    "תקציב"
-   ],
-   "coords": [
-    37.85391,
-    126.7872
-   ],
-   "address": "경기도 파주시 문산읍 문산자유시장",
+   "price": "₩4,000 observatory; Unification Hall and museum free",
+   "time": "Half a day",
+   "warn": null,
    "sources": [
     {
-     "title": "Paju City traditional market projects (Asiae)",
-     "url": "https://view.asiae.co.kr/en/article/2026022608325752955",
+     "title": "양구 안보관광 통합예약",
+     "url": "https://stour.ticketplay.zone/portal/F30000/F30200/html",
+     "lang": "ko"
+    },
+    {
+     "title": "펀치볼 안보관광지 (문화관광해설사 예약)",
+     "url": "https://www.kctg.or.kr/tour/touristSiteView.do?tourist_cd=TOURIST_ID00010051",
+     "lang": "ko"
+    },
+    {
+     "title": "Wikipedia: Punchbowl",
+     "url": "https://en.wikipedia.org/wiki/Punchbowl_(Korean_War)",
      "lang": "en"
-    },
-    {
-     "title": "이데일리: 문산자유시장 DMZ 관광",
-     "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02414086625933576",
-     "lang": "ko"
-    },
-    {
-     "title": "위키백과: 임진강",
-     "url": "https://ko.wikipedia.org/wiki/임진강",
-     "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "שוק, היסטוריה ומדריך במחיר של קניות. רק בימים מסוימים.",
-   "effort": "medium",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "paju-camp-greaves",
+   "en": "Camp Greaves",
+   "local": "캠프그리브스",
+   "he": "קמפ גריבס",
+   "ll": [
+    37.89842,
+    126.73169
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "경기도 파주시 군내면 캠프그리브스",
    "months": [
+    1,
+    2,
     3,
     4,
     5,
     6,
+    7,
+    8,
     9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 13000,
+   "fame": 3,
+   "fit": 4,
+   "rank": 11,
+   "short": "Old US base turned art and exhibits",
+   "desc": "The best place here if you prefer museums to lookouts. About ten buildings of an army base, roughly two kilometres from the DMZ's southern edge, now hold exhibitions, art and a cafe. No guide hurries you, and being mostly indoors it works on wet or freezing days.",
+   "do": [
+    {
+     "t": "The gallery",
+     "x": "A former bowling hall shows photos, letters and war objects."
+    },
+    {
+     "t": "Ammunition bunkers",
+     "x": "Two became art: a media work and an installation."
+    },
+    {
+     "t": "Company office",
+     "x": "Restored operations and radio rooms; the cinema gained a new display in July 2026."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Cafe Greaves",
+     "local": "카페 그리브스",
+     "x": "In the old vehicle garage. A good finish."
+    }
+   ],
+   "story": "American soldiers lived here from 1953 to 2004, generations of young people posted minutes from the line. The land returned to Korea in 2007. Instead of demolishing it, they kept the huts, bunkers and cinema, and turned the vehicle garage into a cafe.",
+   "best": "A weekday afternoon, once you are across and have time.",
+   "tip": "Bring your passport. See the bunkers and gallery first, save coffee for last and check the last gondola down.",
+   "skip": null,
+   "getThere": "Taxi from Munsan to Imjingak, then the Peace Gondola across the river. Private cars cannot cross Tongil Bridge.",
+   "hours": "9:00-17:00, sales until 16:00",
+   "closed": "Mondays",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "₩13,000 combined with standard gondola",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "50년간 베일에 싸였던 미군기지, 이젠 곤돌라 타고 간다",
+     "url": "https://www.heraldk.com/article/2026083018223392914",
+     "lang": "ko"
+    },
+    {
+     "title": "파주 임진각 곤돌라와 DMZ 안내",
+     "url": "https://www.trvlogue.com/ko/paju-imjingak-gondola-dmz",
+     "lang": "ko"
+    },
+    {
+     "title": "위키백과: 캠프 그리브스",
+     "url": "https://ko.wikipedia.org/wiki/캠프_그리브스",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "cheorwon-jusangjeolli",
+   "en": "Cheorwon Hantangang Cliff Trail",
+   "local": "철원 한탄강 주상절리길",
+   "he": "שביל המצוק של האנטאן",
+   "ll": [
+    38.17243,
+    127.29597
+   ],
+   "cat": "photo",
+   "art": "sea",
+   "address": "강원특별자치도 철원군 갈말읍 군탄리 산78-2",
+   "months": [
+    3,
+    4,
+    5,
     10,
     11
    ],
-   "access": "עד תחנת מונסאן ומשם לשוק בעיירה. האוטובוס של הסיור יוצא מהשוק.",
-   "price": "קנייה בשוק מ-₩15,000",
-   "priceAmount": 15000,
-   "duration": "חצי יום",
-   "hidden": true,
-   "story": "מונסאן היא עיירת הסף של הגבול. לנהר שלידה קוראים אימג'ין (臨津), בערך 'ליד המעבורת'. אחרי המלחמה נשארה העיירה התחנה הגדולה האחרונה לפני הקו, ומי שעובר צפונה מכאן צריך להראות תעודה. גם האוטובוס מהשוק עובר את הנקודה הזאת. לכן שוק רגיל של עיירה הוא גם נקודת יציאה נוחה אל מה שמעבר לקו.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 10000,
+   "fame": 3,
+   "fit": 3,
+   "rank": 12,
+   "short": "Cliffside boardwalk above a basalt canyon",
+   "desc": "Cheorwon's most powerful scenery, if you feel like walking. A 1.5 metre walkway hangs along the canyon wall above the Hantan River for 3.6 kilometres, with no real climbing, about an hour and a half. If that is too much, settle for the Milky Way Bridge.",
    "do": [
     {
-     "t": "להירשם",
-     "x": "בשוק 문산자유시장 בררי איפה נרשמים, כמה קבלות נספרות ומתי האוטובוס יוצא."
+     "t": "Sundam entrance",
+     "x": "Buy your ticket and keep the vouchers in a separate pocket."
     },
     {
-     "t": "לקנות",
-     "x": "הגיעי לסכום המינימום עם אוכל לבית. שמרי את הקבלה והחזיקי את הדרכון לידה."
+     "t": "Look across",
+     "x": "The basalt columns show clearest on the opposite wall."
     },
     {
-     "t": "לעלות על האוטובוס",
-     "x": "בנסיעה הקשיבי למדריך ושאלי על כפר טונגיל (통일촌), שנמצא בתוך אזור הפיקוח האזרחי."
+     "t": "Exit at Deureuni",
+     "x": "Meet your booked taxi and spend the vouchers on a meal."
     }
    ],
-   "best": "רביעי או שבת בין מרץ לנובמבר. רביעי נוח יותר אם את לא רוצה את עומס סוף השבוע ברכבת ובאתרים.",
-   "skip": "להגיע בלי דרכון ולסמוך על צילום. גם עם קבלה מהשוק לא תעברי את הקו.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "בעיקר תושבים שקונים בשוק וקוריאנים שבאים במיוחד לסיבוב. זרים מעטים מכירים את הדרך הזאת."
-  },
-  {
-   "id": "cheorwon-eunhasu",
-   "name": {
-    "he": "גשר שביל החלב ומגדל הלפיד",
-    "local": "은하수교·횃불전망대",
-    "en": "Eunhasu Bridge and Torch Observatory"
-   },
-   "summary": "גשר הולכי רגל חינמי מעל קניון האנטאן, ולידו מגדל תצפית בתשלום. קצר, פתוח ונוח לצילום.",
-   "body": [
-    "זו הגרסה הקצרה של קניון האנטאן. גשר גבוה חוצה את הנהר, עומדים באמצע, מסתכלים על הבזלת וחוזרים. **הגשר חינם וסגור בימי שלישי**, ותכנני להגיע בין 9:00 ל-17:00. למי שמחפשת את הנוף בלי שעה וחצי של שביל, זה מספיק.",
-    "בצד עומד מגדל הלפיד (횃불전망대). הכניסה אליו עולה בין ₩6,000 ל-₩10,000, וחלק מהסכום חוזר בשוברים מקומיים. הכרטיסים נמכרים מ-9:00, עד 17:00 בקיץ או 16:30 בחורף. אני הייתי מחליטה במקום: אם רואים רחוק, אפשר לעלות. אם מעונן, תשאירי את הכסף לארוחה.",
-    "אפשר להתחבר ממנו לגוסוקג'ונג, שנמצא באותו אזור של נהר ליד דונגסונג. קחי מונית ביניהם. זו גם האפשרות הטובה למי שמגיעה לצ'ורוון עם חברה שלא אוהבת ללכת, או ביום קצר של חורף."
+   "eat": [],
+   "story": "The wall beside you is lava. It did not burst from a tall volcano but rose through cracks, mainly near a hill now in North Korea, filled the valley and made a plain. The river cut through it again, and the cooled basalt split into columns.",
+   "best": "A dry autumn or spring morning. Summer noon in the canyon is scorching.",
+   "tip": "Book a taxi to wait at the far end. Wear grippy shoes, carry water and skip it in ice or after heavy rain.",
+   "skip": "Walking it both ways, which doubles the distance for little gain.",
+   "getThere": "Bus from Dong Seoul terminal (동서울) to Dongsong, 1 hour 40 minutes, ₩12,300, then a taxi to the Sundam entrance (순담), about 8 kilometres.",
+   "hours": "Summer 9:00-18:00, last entry 16:00; about 20 November to February 9:00-17:00, last entry 15:00",
+   "closed": "Tuesdays, 1 January, Seollal and Chuseok",
+   "closedDays": [
+    {
+     "d": 2
+    }
    ],
-   "tip": "בחורף קחי כפפות וכובע, ובקיץ מים. בשני המקרים אין איפה להסתתר על הגשר.",
-   "category": "photo",
-   "tags": [
-    "גשר",
-    "קניון",
-    "חינם"
-   ],
-   "coords": [
-    38.20052,
-    127.27823
-   ],
-   "address": "강원특별자치도 철원군 동송읍 장흥리 2581",
+   "price": "₩10,000, half back in Cheorwon vouchers",
+   "time": "1.5 to 2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "철원군 문화관광: 봄·가을여행",
@@ -1331,338 +1142,73 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "קל וחינמי, ביקור קצר.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "מטרמינל מזרח סיאול (동서울) אוטובוס לדונגסונג, שעה ו-40 דקות, ₩12,300. משם מונית, בערך 5 קילומטר בקו אווירי.",
-   "price": "הגשר חינם",
-   "priceAmount": 0,
-   "closed": "ימי שלישי",
-   "duration": "שעה",
-   "hidden": true,
-   "story": "מתחת לרגליים עובר עמק שנוצר פעמיים. קודם זרם כאן נהר, אחר כך לבה ששפעה מסדקים בצפון מילאה אותו וכיסתה הכול, ואז המים התחילו לחצוב מחדש. לכן הקניון צר ועמוק באמצע מישור שטוח, ומלמעלה לא רואים אותו עד שמגיעים ממש לשפה.",
-   "do": [
-    {
-     "t": "אמצע הגשר",
-     "x": "עצרי שם והסתכלי לשני הכיוונים, במעלה הנהר ובמורד."
-    },
-    {
-     "t": "הקירות",
-     "x": "חפשי את השכבות ואת העמודים בסלע הכהה מעל קו המים."
-    },
-    {
-     "t": "המגדל",
-     "x": "רק ביום צלול. שאלי בקופה כמה מהכרטיס חוזר בשוברים ואיפה הם מתקבלים."
-    }
-   ],
-   "best": "יום צלול, בקיץ לקראת ערב. בימי שלישי סגור.",
-   "shot": "מאמצע הגשר לאורך הנהר ולא ישר למטה, כך שני קירות הבזלת נכנסים לתמונה.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "מטיילים קוריאנים ברכב שעוצרים לחצי שעה. כמעט אין זרים."
-  },
-  {
-   "id": "cheorwon-dopiansa",
-   "name": {
-    "he": "מקדש דופיאנסה",
-    "local": "도피안사",
-    "en": "Dopiansa Temple"
-   },
-   "category": "history",
-   "coords": [
-    38.24026,
-    127.21838
-   ],
-   "address": "강원특별자치도 철원군 동송읍 관우리",
-   "sources": [
-    {
-     "title": "위키백과: 철원 도피안사 철조비로자나불좌상",
-     "url": "https://ko.wikipedia.org/wiki/철원_도피안사_철조비로자나불좌상",
-     "lang": "ko"
-    },
-    {
-     "title": "가을빛 물드는 철원 (톱스타뉴스)",
-     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16216308",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "summary": "מקדש קטן ליד דונגסונג עם בודהה מברזל משנת 865 ופגודת אבן. עצירה שקטה בין אתרי המלחמה.",
-   "body": [
-    "אחרי שלד של בניין ומונורייל מעל ה-DMZ, זה המקום להוריד את הדופק. מקדש קטן, כמה אולמות וחצר, ובאולם המרכזי פסל שבשבילו כדאי לבוא. זה לא מקדש גדול בסגנון של קיונגג'ו, ומי שמחפשת מתחם ענק תתאכזב.",
-    "הבודהה עשוי ברזל ולא ברונזה או אבן, וגם הבסיס שעליו הוא יושב מברזל, דבר נדיר. **הוא אוצר לאומי**, ולמרות זאת אין סביבו המון. בעבר הגישה הייתה מוגבלת, והיום באים בחופשיות.",
-    "בלי רכב זו מונית קצרה מדונגסונג, ולכן קל לשבץ אותו בתחילת היום או לסופו. תני לו חצי שעה עד ארבעים דקות. אם את כבר שילמת על מונית לחצי יום, בקשי מהנהג לעצור כאן בדרך. ולפני שאת ממשיכה, שבי כמה דקות בחצר."
-   ],
-   "story": "לפי המסורת, ב-865 יצק הנזיר דוסון את הבודהה כדי להציב אותו במקדש אחר בצ'ורוון. בדרך עצרו לנוח, והפסל נעלם. מצאו אותו יושב בנקודה הזאת, ולכן בנו כאן את המקדש וקראו לו על שם ההגעה אל הגדה האחרת, כלומר אל המנוחה. על גב הפסל חרוטה שנת היצירה.",
-   "do": [
-    {
-     "t": "הפגודה",
-     "x": "עצרי בחצר ליד פגודת האבן בת שלוש הקומות, בגובה של כארבעה מטרים."
-    },
-    {
-     "t": "אולם הבודהה",
-     "x": "באולם דג'וקגוואנג (대적광전) יושב הבודהה מברזל, בגובה 91 סנטימטר. חולצים נעליים ונכנסים בשקט."
-    },
-    {
-     "t": "הידיים",
-     "x": "שימי לב לידיים: האצבע של שמאל עטופה ביד ימין, הסימן של הבודהה הקוסמי ויירוצ'אנה."
-    }
-   ],
-   "best": "בשעות שקטות של אמצע השבוע, כשאין בחצר אף אחד.",
-   "skip": "לצלם את הפסל מקרוב בזמן שמישהו מתפלל לידו.",
-   "tip": "בקשי מנהג המונית לחכות, או צלמי את שלט תחנת האוטובוס 도피안사 ובדקי את השעות לפני שאת נכנסת.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "מתפללים מהסביבה ומטיילים קוריאנים שעוברים בדרך. זרים כמעט לא מגיעים.",
-   "fit": 4,
-   "fitWhy": "היסטוריה ושקט, קטן וקל.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "אוטובוס מטרמינל מזרח סיאול (동서울) לדונגסונג, ומשם מונית צפונה, בערך 4 קילומטר בקו אווירי.",
-   "duration": "חצי שעה",
-   "hidden": true,
-   "tags": [
-    "מקדש",
-    "אוצר לאומי",
-    "שקט"
-   ]
-  },
-  {
-   "id": "yeoncheon-horogoru",
-   "name": {
-    "he": "מבצר הורוגורו",
-    "local": "호로고루",
-    "en": "Horogoru Fortress"
-   },
-   "summary": "שרידי מבצר מתקופת גוגוריו על מצוק בזלת מעל נהר אימג'ין. מקום פתוח ושקט עם שקיעה וחמניות.",
-   "body": [
-    "זה מקום למי שאוהבת שדות, נהר ושקט יותר מאתרים מסודרים. על משולש של צוק מעל נהר אימג'ין יושב מבצר עתיק, ומה שנשאר ממנו הוא חלקי חומה מאבן ומרחב ירוק. אין שערים ואין ארמונות, אז אל תצפי להם. **הכניסה חינם והאתר פתוח תמיד**, ויש בית למדריכי מורשת.",
-    "זה גם המקום הכי קשה להגעה ברשימה. ב-2026 אוטובוס הסיורים של יונצ'ון עצר כאן בימי רביעי, ביציאה מתחנת יונצ'ון, ב-₩10,000 שחצי מהם חוזרים בכסף מקומי. ==זו הדרך הנוחה להגיע==, ובהזמנה מראש. בלי האוטובוס זו מונית של קרוב לעשרים קילומטר לכל כיוון. כדאי להתחלק בה עם עוד שתיים, למשל חברות ממפגש חילופי שפות. אין בדרך מה לקנות, אז קחי אוכל ומים.",
-    "בשאר השנה, בלי החמניות, זה מקום של רוח, עשב ונהר. יש מי שזה בדיוק מה שהיא צריכה אחרי חודש בסיאול, ויש מי שתגיד שנסעה שעות בשביל גבעה. אני בצד של הראשונות, בתנאי שהשמיים נקיים."
-   ],
-   "tip": "במונית, תגיעי שעה לפני השקיעה ותסגרי את הנסיעה חזרה לפני שהנהג עוזב.",
-   "category": "village",
-   "tags": [
-    "גוגוריו",
-    "חמניות",
-    "שקיעה",
-    "נהר"
-   ],
-   "coords": [
-    37.9834,
-    126.8627
-   ],
-   "address": "경기도 연천군 장남면 호로고루",
-   "sources": [
-    {
-     "title": "경기도 최북단 접경지 연천",
-     "url": "https://www.kyeongin.com/article/1772942",
-     "lang": "ko"
-    },
-    {
-     "title": "2026년 연천 시티투어 버스 운행",
-     "url": "https://www.heraldk.com/article/2026022618132325815",
-     "lang": "ko"
-    },
-    {
-     "title": "위키백과: 연천 호로고루",
-     "url": "https://ko.wikipedia.org/wiki/연천_호로고루",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 2,
-   "fitWhy": "שקט ויפה, אבל ההגעה לבד מוגבלת או יקרה.",
-   "effort": "easy",
-   "months": [
-    4,
-    5,
-    9,
-    10
-   ],
-   "access": "ב-2026: אוטובוס הסיורים של יונצ'ון מתחנת יונצ'ון (קו 1), בימי רביעי, בהזמנה מראש. אחרת מונית מתחנת ג'ונגוק, בערך 19 קילומטר בקו אווירי.",
-   "duration": "שעה",
-   "hidden": true,
-   "safety": "אזור מרוחק. סגרי את המונית חזרה לפני שאת יוצאת, ואל תסתמכי על מציאת אחת במקום.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "story": "לפני כאלף וחמש מאות שנה, בתקופת שלוש הממלכות של קוריאה, נהר אימג'ין היה קו גבול, וגוגוריו מהצפון החזיקה כאן מבצר. צוקי הבזלת שימשו כחומה טבעית משני צדדים, ואת הצד השלישי סגרו באבן. הנהר הזה חוזר להיות קו הפרדה גם היום, קצת מכאן.",
-   "do": [
-    {
-     "t": "החומה המזרחית",
-     "x": "התחילי בה. זה החלק הגבוה והשמור, ושם רואים איך נסגר הצד היחיד שאין בו צוק."
-    },
-    {
-     "t": "הקצה המערבי",
-     "x": "לכי אל נקודת הפיקוד הישנה בקצה והסתכלי אל הנהר."
-    },
-    {
-     "t": "המדריך",
-     "x": "אם יש מישהו בבית מדריכי המורשת, בקשי הסבר קצר."
-    }
-   ],
-   "best": "אביב, או סוף אוגוסט ותחילת ספטמבר כשפורחות החמניות, לקראת ערב. בפסטיבל מלא, ובקיץ אין צל.",
-   "shot": "מהחומה אל החמניות עם הנהר מאחור, בשעה שלפני השקיעה.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "תושבי הסביבה וצלמים קוריאנים, ובעונת החמניות משפחות. רוב השנה כמעט ריק."
-  },
-  {
-   "id": "yanggu-park-sookeun",
-   "name": {
-    "he": "מוזיאון פארק סו-קון",
-    "local": "박수근미술관",
-    "en": "Park Soo-keun Museum"
-   },
-   "category": "art",
-   "coords": [
-    38.09635,
-    127.98144
-   ],
-   "address": "강원특별자치도 양구군 양구읍 박수근로 265-15",
-   "sources": [
-    {
-     "title": "위키백과: 박수근미술관",
-     "url": "https://ko.wikipedia.org/wiki/박수근미술관",
-     "lang": "ko"
-    },
-    {
-     "title": "박수근미술관 안내 (발품뉴스)",
-     "url": "https://www.balpumnews.com/travel/park-soo-keun-museum",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "summary": "מוזיאון קטן בכפר הולדתו של אחד הציירים האהובים בקוריאה, שצייר נשים בשוק, כובסות ועצים חשופים.",
-   "body": [
-    "אם את ביאנגגו, זה הדבר שהייתי שמה ראשון. פארק סו-קון צייר את האנשים הפשוטים של קוריאה של שנות החמישים: אימהות עם תינוק על הגב, מוכרות בשוק, זקנים יושבים. המשטח של הציורים מחוספס כמו אבן, ואחרי שמבינים את זה רואים אותו אחרת.",
-    "במוזיאון יש רישומים, הדפסים, צבעי מים, חפצים אישיים כמו משקפיים ומכתבים, ועבודות של אמנים שתרמו לזכרו. אל תצפי לאוסף גדול של ציורי השמן המפורסמים, הם שווים הון.",
-    "**הכניסה ₩6,000, וחצי חוזר בשובר של יאנגגו**. פתוח 10:00-18:00, סגור בימי שני. זה ביקור טוב ליום של גשם או שלג, ואם את אוהבת אמנות זו סיבה מספיקה לעלות לכאן גם בלי התצפית. החיסרון הוא המרחק מסיאול, ולדעתי הביקור מצדיק את הדרך בעיקר בשילוב עם האגן בהאאן, או כשאת ממילא בצפון גאנגוון."
-   ],
-   "story": "פארק נולד כאן ב-1914. לא היה לו כסף ללמוד, והוא לימד את עצמו, אחרי שראה הדפס של \"אנגלוס\" של מילה ורצה להיות צייר כזה. את המרקם שלו פיתח בהשראת פגודות ופסלי אבן ישנים. הוא מת ב-1965, וב-2007 נמכר ציור כובסות שלו ביותר מ-4.5 מיליארד וון.",
-   "do": [
-    {
-     "t": "התצוגה הקבועה",
-     "x": "התחילי ברישומים ובהדפסים ושימי לב כמה מעט קווים יש בכל דמות."
-    },
-    {
-     "t": "החפצים",
-     "x": "חפשי את המשקפיים, הגלויות וספר הילדים שכתב ואייר בעצמו."
-    },
-    {
-     "t": "המבנה",
-     "x": "צאי החוצה ולכי סביב המוזיאון, שנבנה על אתר הבית שבו נולד."
-    }
-   ],
-   "best": "בבוקר, לפני שיוצאים לדרך חזרה. בימי שני סגור.",
-   "tip": "את שובר ה-₩3,000 הוציאי בעיירה על ארוחה לפני האוטובוס חזרה.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "חובבי אמנות, משפחות ובתי ספר מקוריאה. שקט ברוב הימים.",
-   "fit": 3,
-   "fitWhy": "אמנות טובה ושקטה, אבל רחוק מסיאול.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "אוטובוס בין-עירוני לטרמינל יאנגגו (양구), ומשם מונית קצרה אל המוזיאון.",
-   "price": "₩6,000, מתוכם ₩3,000 בשובר",
-   "priceAmount": 6000,
-   "hours": "10:00-18:00",
-   "closed": "ימי שני",
-   "duration": "שעה וחצי",
-   "rain": true,
-   "hidden": true,
-   "tags": [
-    "אמנות",
-    "גשם"
-   ]
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "cheorwon-cranes",
-   "name": {
-    "he": "תצפית העגורים בצ'ורוון",
-    "local": "철원 DMZ 두루미 탐조",
-    "en": "Cheorwon DMZ Crane Watching"
-   },
-   "summary": "בחורף עגורים לבנים ואפורים נוחתים בשדות האורז שליד הגבול. סיור מקומי לוקח אותך אליהם, לאזור שאסור להסתובב בו לבד.",
-   "body": [
-    "צ'ורוון היא מקום החורף הגדול של העגורים בקוריאה. הם אוכלים את גרגרי האורז שנשארו אחרי הקציר, בקבוצות משפחתיות קטנות, וההורים לא זזים מהגוזל של השנה.",
-    "**יוצאים בסיור מ-DMZ두루미평화타운 בשעה 10:00 או 14:00**, בערך שעתיים, ולא בימי שלישי. אי אפשר להיכנס לבד לאזור הפיקוח האזרחי. נרשמים במקום, משעה לפני היציאה.",
-    "זה יום קר, שטוח ושקט, בלי הליכה כמעט. אם את אוהבת בעלי חיים ופחות גני חיות, זה בדיוק ההפך: הציפורים רחוקות, בחרו לבוא לכאן בעצמן, ועושות מה שבא להן. אני הייתי באה עם תרמוס ובלי ציפייה לתקריב. בלי עדשה ארוכה לא תקבלי צילום מקרוב."
-   ],
-   "story": "המלחמה והגבול שבאו אחריה השאירו כאן רצועה של שדות ובוץ שכמעט לא בונים בה, ודווקא זה הפך אותה למקלט. העגור אדום הכתר נחשב בקוריאה סמל לאריכות ימים, ותמצאי עגור גם על מטבע ה-₩500 שבכיס שלך. הם מגיעים בסוף אוקטובר ונשארים עד אמצע מרץ.",
-   "do": [
-    {
-     "t": "הרשמה",
-     "x": "מגיעים למרכז שעה לפני היציאה ונרשמים בדלפק. אין הזמנה בטלפון או באינטרנט."
-    },
-    {
-     "t": "הסיור",
-     "x": "נוסעים בקבוצה אל השדות, עם עצירה ליד תחנת הרכבת הישנה וולג'ונג-רי."
-    },
-    {
-     "t": "שקט",
-     "x": "נשארים קרוב לקבוצה, בלי צעקות ובלי לרוץ לעבר הציפורים."
-    },
-    {
-     "t": "שוברים",
-     "x": "חלק מהמחיר חוזר בשוברים של צ'ורוון. ממשים אותם באוכל לפני שעוזבים."
-    }
-   ],
-   "best": "יום חול בדצמבר עד פברואר, בסיבוב של 10:00, כשיש לך מרווח לחזרה. בגלל פעילות צבאית יכולים לבטל בלי הודעה.",
-   "skip": "לנסוע בלי להתקשר קודם (033-452-9987), או לבקש מישהו שיתקשר בשבילך.",
-   "shot": "עגורים בתעופה על רקע ההרים. עדשת זום עוזרת מאוד.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "צלמי טבע קוריאנים עם עדשות ענק, משפחות ומעט זרים.",
-   "eat": [
-    {
-     "he": "אורז אודה של צ'ורוון",
-     "local": "철원 오대쌀",
-     "x": "האורז שהעגורים מלקטים את שאריותיו. אוכלים אותו בכל ארוחה פשוטה בדונגסונג."
-    }
-   ],
-   "tip": "קחי דרכון, כפפות ומשהו חם לשתות. אם משלבים עם אתרים אחרים, זכרי שגם רובם סגורים בימי שלישי.",
-   "category": "animals",
-   "tags": [
-    "עגורים",
-    "חורף",
-    "DMZ",
-    "טבע"
-   ],
-   "coords": [
+   "en": "Cheorwon DMZ Crane Watching",
+   "local": "철원 DMZ 두루미 탐조",
+   "he": "תצפית העגורים בצ'ורוון",
+   "ll": [
     38.26737,
     127.27857
    ],
+   "cat": "animals",
+   "art": "garden",
    "address": "강원특별자치도 철원군 동송읍 양지2길 15-19",
+   "months": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 15000,
+   "fame": 3,
+   "fit": 4,
+   "rank": 13,
+   "short": "Winter cranes on border rice fields",
+   "desc": "Cheorwon is Korea's great winter home for cranes, which glean leftover rice in small family groups. You cannot enter the control zone alone, so join the local tour. It is cold, flat and quiet with hardly any walking. The birds stay far off, so expect no close-ups without a long lens.",
+   "do": [
+    {
+     "t": "Register",
+     "x": "At DMZ두루미평화타운, from an hour before. No phone or online booking."
+    },
+    {
+     "t": "Ride the fields",
+     "x": "The group tour stops by the old Woljeong-ri station."
+    },
+    {
+     "t": "Stay quiet",
+     "x": "Keep close to the group and never run at the birds."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Cheorwon Odae rice",
+     "local": "철원 오대쌀",
+     "x": "The cranes glean its leftovers. Try it with any simple Dongsong meal."
+    }
+   ],
+   "story": "War and then the border left a strip of fields and mud where hardly anything is built, and that made it a refuge. Koreans treat the red-crowned crane as a symbol of long life, and you will find a crane on the ₩500 coin in your pocket.",
+   "best": "A December to February weekday, 10:00 tour. Cranes stay late October to mid March. Military activity can cancel without notice.",
+   "tip": "Bring your passport, gloves and a flask. Call 033-452-9987 first, or ask someone to call for you.",
+   "skip": "Going without calling ahead.",
+   "getThere": "Bus from Dong Seoul terminal (동서울) to Dongsong, 1 hour 40 minutes, ₩12,300, then a taxi to Yangji village (양지리).",
+   "hours": "Departures 10:00 and 14:00",
+   "closed": "Tuesdays",
+   "closedDays": [
+    {
+     "d": 2
+    }
+   ],
+   "price": "₩15,000, partly returned in vouchers",
+   "time": "About 2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "DMZ두루미평화타운: 시설이용안내",
@@ -1680,30 +1226,408 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "בעלי חיים בטבע, בשקט ובלי הליכה. רק להגיע לשם זה מאמץ.",
-   "effort": "easy",
-   "months": [
-    11,
-    12,
-    1,
-    2
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "yeoncheon-horogoru",
+   "en": "Horogoru Fortress",
+   "local": "호로고루",
+   "he": "מבצר הורוגורו",
+   "ll": [
+    37.9834,
+    126.8627
    ],
-   "access": "אוטובוס מטרמינל מזרח סיאול (동서울) לדונגסונג, שעה ו-40 דקות, ₩12,300, ומשם מונית לכפר יאנגג'י (양지리).",
-   "price": "₩15,000, חלק חוזר בשוברים",
-   "priceAmount": 15000,
-   "hours": "יציאות ב-10:00 וב-14:00",
-   "closed": "ימי שלישי",
-   "duration": "שעתיים",
-   "hidden": true
+   "cat": "village",
+   "art": "palace",
+   "address": "경기도 연천군 장남면 호로고루",
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
+   "fit": 2,
+   "rank": 14,
+   "short": "Ancient fortress ruins above the river",
+   "desc": "For people who like fields, river and quiet more than organised sights. Parts of a stone wall and open grass sit on a basalt triangle above the Imjin, with no gates or palaces. It is the hardest place here to reach, so go on a clear day.",
+   "do": [
+    {
+     "t": "East wall",
+     "x": "The highest, best kept part, closing the one side without a cliff."
+    },
+    {
+     "t": "Western tip",
+     "x": "Walk to the old command point and look at the river."
+    },
+    {
+     "t": "Heritage guides",
+     "x": "If someone is at the guides' house, ask for a short explanation."
+    }
+   ],
+   "eat": [],
+   "story": "About 1,500 years ago, in Korea's Three Kingdoms period, the Imjin was a border and Goguryeo from the north held a fort here. Basalt cliffs walled two sides, and stone closed the third. The river has become a dividing line again not far from here.",
+   "best": "Spring, or late August to early September for sunflowers, toward evening. Summer has no shade and festival days are packed.",
+   "tip": "The bus was ₩10,000, half back in local money. Bring food and water, and share a taxi if you can.",
+   "skip": null,
+   "getThere": "In 2026 the Yeoncheon tour bus from Yeoncheon Station stopped here on Wednesdays, booked ahead. Otherwise a taxi from Jeongok, about 19 kilometres.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, always open",
+   "time": "1 hour",
+   "warn": "It is remote. Arrange your taxi back before setting out and do not count on finding one there.",
+   "sources": [
+    {
+     "title": "경기도 최북단 접경지 연천",
+     "url": "https://www.kyeongin.com/article/1772942",
+     "lang": "ko"
+    },
+    {
+     "title": "2026년 연천 시티투어 버스 운행",
+     "url": "https://www.heraldk.com/article/2026022618132325815",
+     "lang": "ko"
+    },
+    {
+     "title": "위키백과: 연천 호로고루",
+     "url": "https://ko.wikipedia.org/wiki/연천_호로고루",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "cheorwon-dopiansa",
+   "en": "Dopiansa Temple",
+   "local": "도피안사",
+   "he": "מקדש דופיאנסה",
+   "ll": [
+    38.24026,
+    127.21838
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "강원특별자치도 철원군 동송읍 관우리",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 15,
+   "short": "Quiet temple with a rare iron Buddha",
+   "desc": "A small temple near Dongsong, a calm break between war sites. In the main hall sits an iron Buddha from 865 on an iron base, which is rare, and a National Treasure with no crowd around it. If you expect a huge complex like in Gyeongju, you will be disappointed.",
+   "do": [
+    {
+     "t": "The pagoda",
+     "x": "A three-storey stone pagoda about four metres high stands in the yard."
+    },
+    {
+     "t": "Buddha hall",
+     "x": "The 91 centimetre figure sits in 대적광전. Shoes off, enter quietly."
+    },
+    {
+     "t": "Its hands",
+     "x": "The left index finger wrapped in the right hand marks the cosmic Buddha Vairocana."
+    }
+   ],
+   "eat": [],
+   "story": "By tradition the monk Doseon cast the Buddha in 865 for another temple in Cheorwon. During a rest on the way it vanished, and was found sitting on this spot. So the temple was built here, named for reaching the other shore, meaning rest.",
+   "best": "A quiet midweek hour with the yard empty.",
+   "tip": "Ask your taxi to wait, or photograph the 도피안사 bus stop sign and check times before going in.",
+   "skip": "Close-up photos of the statue while someone is praying beside it.",
+   "getThere": "Bus from Dong Seoul terminal (동서울) to Dongsong, then a taxi about 4 kilometres north.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "30 to 40 minutes",
+   "warn": null,
+   "sources": [
+    {
+     "title": "위키백과: 철원 도피안사 철조비로자나불좌상",
+     "url": "https://ko.wikipedia.org/wiki/철원_도피안사_철조비로자나불좌상",
+     "lang": "ko"
+    },
+    {
+     "title": "가을빛 물드는 철원 (톱스타뉴스)",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16216308",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "cheorwon-soisan-monorail",
+   "en": "Soisan Monorail and History Park",
+   "local": "소이산 모노레일·철원역사문화공원",
+   "he": "המונורייל לסואיסאן ופארק ההיסטוריה",
+   "ll": [
+    38.25406,
+    127.19183
+   ],
+   "cat": "photo",
+   "art": "mountain",
+   "address": "강원특별자치도 철원군 철원읍 금강산로 262",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 10000,
+   "fame": 2,
+   "fit": 4,
+   "rank": 16,
+   "short": "Ride up for DMZ views without climbing",
+   "desc": "A small car climbs Soisan hill for a view over the Cheorwon plain and the DMZ, and below is a recreation of the town centre as it looked before the war. Ideal if you want views without walking. Tickets are separate, so you can do just one.",
+   "do": [
+    {
+     "t": "Park first",
+     "x": "Walk the rebuilt street so you know what to look for from above."
+    },
+    {
+     "t": "Ride up",
+     "x": "The station faces the Labor Party building. Sit on the plain side."
+    },
+    {
+     "t": "The view",
+     "x": "Find the fields running north, then the grey shell below."
+    }
+   ],
+   "eat": [],
+   "story": "The town below was once a real centre. Under North Korean rule it was even the capital of Gangwon Province until December 1946. The war wiped out almost everything, leaving the Labor Party building a shell. The quiet fields you see were once streets.",
+   "best": "A clear autumn day, with yellow fields and a long view.",
+   "tip": "Book online (소이산모노레일) or at the desk, dress warmly in winter and call a taxi as soon as you are down.",
+   "skip": "Riding up on a hazy day. The view is the whole point.",
+   "getThere": "Bus from Dong Seoul terminal (동서울) to Dongsong, 1 hour 40 minutes, ₩12,300, then a taxi about 6 kilometres. The station is opposite the Labor Party building.",
+   "hours": "9:00-18:00 March to November, 9:00-17:00 December to February",
+   "closed": "Tuesdays",
+   "closedDays": [
+    {
+     "d": 2
+    }
+   ],
+   "price": "Monorail ₩7,000, park ₩3,000",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "철원군 문화관광: 봄·가을여행",
+     "url": "https://www.cwg.go.kr/tour/contents.do?key=1809",
+     "lang": "ko"
+    },
+    {
+     "title": "가을 여행객 잡는다, 철원 꽃밭·인제 단풍",
+     "url": "https://news.mtn.co.kr/news-detail/2026092811552654556",
+     "lang": "ko"
+    },
+    {
+     "title": "동송-동서울 시외버스 시간표",
+     "url": "https://transportation.asamaru.net/%EC%8B%9C%EC%99%B8%EB%B2%84%EC%8A%A4/%EC%8B%9C%EA%B0%84%ED%91%9C/%EB%8F%99%EC%86%A1%EC%8B%9C%EC%99%B8%EB%B2%84%EC%8A%A4%EA%B3%B5%EC%9A%A9%ED%84%B0%EB%AF%B8%EB%84%90/%EC%B6%9C%EB%B0%9C/%EB%8F%99%EC%84%9C%EC%9A%B8%EC%A2%85%ED%95%A9%ED%84%B0%EB%AF%B8%EB%84%90/%EB%8F%84%EC%B0%A9/",
+     "lang": "ko"
+    },
+    {
+     "title": "위키백과: 철원 노동당사",
+     "url": "https://ko.wikipedia.org/wiki/철원_노동당사",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "paju-munsan-market",
+   "en": "Munsan Jayu Market DMZ Tour",
+   "local": "문산자유시장",
+   "he": "שוק מונסאן והאוטובוס ל-DMZ",
+   "ll": [
+    37.85391,
+    126.7872
+   ],
+   "cat": "shop",
+   "art": "food",
+   "address": "경기도 파주시 문산읍 문산자유시장",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 15000,
+   "fame": 2,
+   "fit": 4,
+   "rank": 17,
+   "short": "Shop at market, ride the DMZ bus",
+   "desc": "A cheap way to see the border if the days suit. In the 2026 season, spending ₩15,000 or more at this market earned a bus seat to the Third Tunnel, Dora Observatory and Unification Village, with a culture guide. The guide and village set it apart from the shuttle.",
+   "do": [
+    {
+     "t": "Register",
+     "x": "Ask at 문산자유시장 where to sign up, which receipts count and when the bus leaves."
+    },
+    {
+     "t": "Shop",
+     "x": "Reach the minimum with food you need, keeping receipt and passport together."
+    },
+    {
+     "t": "Ride and ask",
+     "x": "Listen to the guide and ask about Unification Village (통일촌)."
+    }
+   ],
+   "eat": [],
+   "story": "Munsan is the threshold town of the border. The river beside it, the Imjin, means roughly by the ferry crossing. After the war the town remained the last big stop before the line, so an ordinary town market makes a handy starting point for what lies beyond.",
+   "best": "Wednesday or Saturday, March to November. Wednesday avoids weekend crowds.",
+   "tip": "The programme was announced for 2026. Confirm it was renewed before making a special trip in 2027.",
+   "skip": "Coming without your passport. A photo will not get you across, even with a receipt.",
+   "getThere": "Train to Munsan Station, then on to the market in town. The tour bus leaves from the market.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Market purchase from ₩15,000",
+   "time": "Half a day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "Paju City traditional market projects (Asiae)",
+     "url": "https://view.asiae.co.kr/en/article/2026022608325752955",
+     "lang": "en"
+    },
+    {
+     "title": "이데일리: 문산자유시장 DMZ 관광",
+     "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02414086625933576",
+     "lang": "ko"
+    },
+    {
+     "title": "위키백과: 임진강",
+     "url": "https://ko.wikipedia.org/wiki/임진강",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "cheorwon-eunhasu",
+   "en": "Eunhasu Bridge and Torch Observatory",
+   "local": "은하수교·횃불전망대",
+   "he": "גשר שביל החלב ומגדל הלפיד",
+   "ll": [
+    38.20052,
+    127.27823
+   ],
+   "cat": "photo",
+   "art": "lake",
+   "address": "강원특별자치도 철원군 동송읍 장흥리 2581",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
+   "fit": 3,
+   "rank": 18,
+   "short": "Free footbridge over the basalt canyon",
+   "desc": "The short version of the Hantan canyon: walk to the middle of a high bridge, look at the basalt and come back. Good for views without a long trail, a friend who dislikes walking or a short winter day. A paid Torch Observatory tower stands beside it.",
+   "do": [
+    {
+     "t": "Mid-bridge",
+     "x": "Stop and look both upstream and down."
+    },
+    {
+     "t": "Canyon walls",
+     "x": "Find layers and columns in the dark rock above the water."
+    },
+    {
+     "t": "The tower",
+     "x": "Clear days only. Ask how much comes back in vouchers."
+    }
+   ],
+   "eat": [],
+   "story": "The valley below formed twice. A river ran here first, then lava from cracks in the north filled and covered it, and the water began carving again. So the canyon is narrow and deep within a flat plain, invisible until you reach the edge.",
+   "best": "A clear day; in summer, toward evening.",
+   "tip": "Plan on 9:00-17:00 and dress for an exposed bridge. Pay for the tower only on a clear day.",
+   "skip": null,
+   "getThere": "Bus from Dong Seoul terminal (동서울) to Dongsong, 1 hour 40 minutes, ₩12,300, then a taxi, about 5 kilometres.",
+   "hours": null,
+   "closed": "Tuesdays",
+   "closedDays": [
+    {
+     "d": 2
+    }
+   ],
+   "price": "Bridge free; tower ₩6,000 to ₩10,000, partly returned in vouchers",
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "철원군 문화관광: 봄·가을여행",
+     "url": "https://www.cwg.go.kr/tour/contents.do?key=1809",
+     "lang": "ko"
+    },
+    {
+     "title": "가을 여행객 잡는다, 철원 꽃밭·인제 단풍",
+     "url": "https://news.mtn.co.kr/news-detail/2026092811552654556",
+     "lang": "ko"
+    },
+    {
+     "title": "동송-동서울 시외버스 시간표",
+     "url": "https://transportation.asamaru.net/%EC%8B%9C%EC%99%B8%EB%B2%84%EC%8A%A4/%EC%8B%9C%EA%B0%84%ED%91%9C/%EB%8F%99%EC%86%A1%EC%8B%9C%EC%99%B8%EB%B2%84%EC%8A%A4%EA%B3%B5%EC%9A%A9%ED%84%B0%EB%AF%B8%EB%84%90/%EC%B6%9C%EB%B0%9C/%EB%8F%99%EC%84%9C%EC%9A%B8%EC%A2%85%ED%95%A9%ED%84%B0%EB%AF%B8%EB%84%90/%EB%8F%84%EC%B0%A9/",
+     "lang": "ko"
+    },
+    {
+     "title": "위키백과: 임진강",
+     "url": "https://ko.wikipedia.org/wiki/임진강",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   }
  ],
  "routes": [
   {
    "id": "paju-one-day",
-   "title": "יום בפאג'ו",
-   "summary": "המנהרה והתצפית בבוקר, ואם נשאר כוח גונדולה וקמפ גריבס. הכול יוצא מאימג'ינגאק.",
+   "title": "A day in Paju",
+   "summary": "Tunnel and lookout first, then gondola and Camp Greaves. All from Imjingak.",
    "months": [
     3,
     4,
@@ -1715,50 +1639,20 @@
    ],
    "days": [
     {
-     "title": "אימג'ינגאק",
-     "main": "paju-dmz-tour",
-     "also": [
+     "title": "Imjingak",
+     "text": "Come Tuesday to Friday with your passport. Reach the ticket office at 9:00 and buy the tour ticket first. Fit the gondola and old base around it. If tickets are gone, go straight to the gondola.",
+     "stops": [
+      "paju-dmz-tour",
       "paju-imjingak-gondola",
       "paju-camp-greaves"
-     ],
-     "text": "בואי ביום שלישי עד שישי, עם דרכון. תגיעי לקופה ב-9:00 ותקני קודם את כרטיס הסיור. לפני היציאה ואחרי החזרה יש את הגונדולה ואת הבסיס הישן. אם הכרטיסים אזלו, עברי ישר לגונדולה."
-    }
-   ]
-  },
-  {
-   "id": "paju-yeoncheon-two-days",
-   "title": "יומיים: פאג'ו ויונצ'ון",
-   "summary": "יום אחד על הגבול בפאג'ו, ויום שני רגוע של מוזיאון ומפל ליד קו 1. חוזרים לישון בסיאול.",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10
-   ],
-   "days": [
-    {
-     "title": "פאג'ו",
-     "main": "paju-dmz-tour",
-     "also": [
-      "paju-imjingak-gondola"
-     ],
-     "text": "בואי ביום חול שאינו שני. הסיור קודם, כי הכרטיסים מוגבלים, והגונדולה אחריו. חוזרים לסיאול דרך מונסאן."
-    },
-    {
-     "title": "יונצ'ון",
-     "main": "yeoncheon-jeongok",
-     "also": [
-      "yeoncheon-jaein-falls"
-     ],
-     "text": "לא ביום שני. קו 1 עד ג'ונגוק, מונית למפל ג'איין, בערך 8 קילומטר בקו אווירי, וחזרה אל המוזיאון שליד התחנה. ביום גשום ותרי על המפל."
+     ]
     }
    ]
   },
   {
    "id": "cheorwon-one-day",
-   "title": "יום בצ'ורוון",
-   "summary": "בניין המפלגה, מונורייל לתצפית, בודהה מברזל ובסוף גוסוקג'ונג על הנהר. לא ביום שלישי.",
+   "title": "A day in Cheorwon",
+   "summary": "War ruin, monorail, iron Buddha, then the river rock. Not on Tuesdays.",
    "months": [
     5,
     6,
@@ -1767,21 +1661,21 @@
    ],
    "days": [
     {
-     "title": "צ'ורוון",
-     "main": "cheorwon-soisan-monorail",
-     "also": [
+     "title": "Cheorwon",
+     "text": "Start at the Labor Party building, cross to the history park and ride the monorail opposite. Then taxi to Dopiansa, about 3 kilometres, and on to Goseokjeong, about 9 kilometres. Keep one driver for the whole afternoon.",
+     "stops": [
+      "cheorwon-soisan-monorail",
       "cheorwon-labor-party",
       "cheorwon-dopiansa",
       "cheorwon-goseokjeong"
-     ],
-     "text": "התחילי בבניין המפלגה, עברי לפארק ועלי במונורייל שמולו. אחר כך מונית לדופיאנסה, בערך 3 קילומטר בקו אווירי, ומשם לגוסוקג'ונג, בערך 9 קילומטר. סכמי עם נהג אחד לכל אחר הצהריים."
+     ]
     }
    ]
   },
   {
    "id": "paju-rainy",
-   "title": "יום גשום או קפוא",
-   "summary": "תצוגות ומבנים מקורים בשני צדי פאג'ו, בלי להיות תלויה במזג האוויר.",
+   "title": "Wet or freezing day",
+   "summary": "Indoor exhibits on both sides of Paju, whatever the weather does.",
    "months": [
     1,
     2,
@@ -1791,19 +1685,19 @@
    ],
    "days": [
     {
-     "title": "פאג'ו בפנים",
-     "main": "paju-camp-greaves",
-     "also": [
+     "title": "Paju indoors",
+     "text": "Not on a Monday. Go to Munsan in the morning, taxi to Imjingak and take the gondola to Camp Greaves. In the afternoon taxi to Odusan, about 14 kilometres, and return on bus 2200. Check the gondola runs in strong wind.",
+     "stops": [
+      "paju-camp-greaves",
       "paju-odusan"
-     ],
-     "text": "לא ביום שני. בבוקר מונסאן, מונית לאימג'ינגאק וגונדולה לקמפ גריבס. אחר הצהריים מונית לתצפית אודוסאן, בערך 14 קילומטר בקו אווירי, וחזרה לסיאול באוטובוס 2200. ברוח חזקה ודאי שהגונדולה פועלת."
+     ]
     }
    ]
   },
   {
    "id": "cheorwon-winter",
-   "title": "חורף בצ'ורוון: עגורים",
-   "summary": "עגורים בשדות בבוקר, שלד מהמלחמה אחר הצהריים. לא ביום שלישי.",
+   "title": "Cheorwon winter: cranes",
+   "summary": "Cranes in the morning, a war ruin after. Not on Tuesdays.",
    "months": [
     12,
     1,
@@ -1811,12 +1705,42 @@
    ],
    "days": [
     {
-     "title": "ציפורים והיסטוריה",
-     "main": "cheorwon-cranes",
-     "also": [
+     "title": "Birds and history",
+     "text": "Take an early bus from Dong Seoul to Dongsong and a taxi to Yangji-ri to catch the 10:00 tour. After a hot lunch, taxi to the Labor Party building, then head back. Two sights are enough in the cold.",
+     "stops": [
+      "cheorwon-cranes",
       "cheorwon-labor-party"
-     ],
-     "text": "אוטובוס מוקדם מטרמינל מזרח סיאול לדונגסונג ומונית ליאנגג'י, בשביל לתפוס את הסיבוב של 10:00. אחרי ארוחת צהריים חמה מונית לבניין מפלגת העבודה, וחוזרים לסיאול. שני אתרים מספיקים, כי בקור הכול לוקח יותר זמן."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paju-yeoncheon-two-days",
+   "title": "Two days: Paju and Yeoncheon",
+   "summary": "The border one day, a museum and waterfall the next. Sleep in Seoul.",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "days": [
+    {
+     "title": "Paju",
+     "text": "Come on a weekday other than Monday. Do the shuttle tour first, since tickets are limited, then ride the gondola. Return to Seoul through Munsan.",
+     "stops": [
+      "paju-dmz-tour",
+      "paju-imjingak-gondola"
+     ]
+    },
+    {
+     "title": "Yeoncheon",
+     "text": "Not on a Monday. Take Line 1 to Jeongok, a taxi to Jaein Falls, about 8 kilometres, then return to the museum near the station. On a rainy day drop the falls.",
+     "stops": [
+      "yeoncheon-jeongok",
+      "yeoncheon-jaein-falls"
+     ]
     }
    ]
   }

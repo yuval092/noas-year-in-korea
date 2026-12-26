@@ -1,0 +1,4 @@
+---
+import {LEVEL,bloom} from '../lib/months.mjs';
+---
+<p class="key">{Object.entries(LEVEL).map(([k,n])=><span><Fragment set:html={bloom(k)}/>{n}</span>)}</p>

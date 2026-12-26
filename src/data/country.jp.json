@@ -1,964 +1,1030 @@
 {
  "id": "jp",
- "tagline": "27 אזורים, טיסה קצרה מסיאול: בוחרים אחד או שניים ולא רצים",
- "intro": [
-  "ביפן יש כאן 27 אזורים, ובטיול של 5 עד 12 ימים תבחרי אחד או שניים. הכלל: קודם העונה, אחר כך הטיסה. נוחתים קרוב, ישנים לפחות 3 לילות בכל בסיס, ואם שני אזורים מחוברים ברכבת אפשר לטוס חזרה מעיר אחרת. מאינצ'ון טסים ישר לטוקיו, אוסקה, פוקואוקה, נגויה, סאפורו ואוקינאווה, וגם להירושימה, מצויאמה (שיקוקו) וקגושימה.",
-  "**טיול ראשון:** קיוטו ואוסקה, עם יום בנארה. **טיול שני:** צפון קיושו, או קנזאווה והאלפים, או מזרח ומערב טוקיו עם יום בקמקורה. **טיול מחוץ למסלול:** טוהוקו, שיקוקו או סאנין.",
-  "באביב ובסתיו כמעט הכול פתוח בפנייך, ואז גם עמוס ויקר יותר. בחורף לכי על הוקאידו לשלג, או על קיושו לימים מתונים יותר. ביולי ובאוגוסט ==הוקאידו== היא הבחירה הנוחה, כי בשאר הארץ חם ולח מאוד. ביוני יורד גשם ברוב יפן, ובספטמבר יש טייפונים, בעיקר בדרום. משבוע הזהב, מאובון ומסוף השנה עדיף להתרחק."
+ "tagline": "27 regions a short flight away: pick one or two",
+ "intro": "There are 27 regions here; on a 5 to 12 day trip, pick one or two. Choose the season first, then the flight. Land close and sleep at least 3 nights in each base.",
+ "best": "Best in October, with April close behind. August is the hardest: heat, Obon crowds and prices.",
+ "months": [
+  {
+   "m": 1,
+   "headline": "Cold and clear",
+   "text": "Tokyo and Kansai are cold and mostly dry; Hokkaido and the Alps lie under deep snow. After week one, temples calm down. Eat ramen and hotpot, see Shirakawa-go.",
+   "avoid": null
+  },
+  {
+   "m": 2,
+   "headline": "Snow north, lanterns south",
+   "text": "Snow and lantern festivals, crab season in Hokkaido, milder Kyushu, plum in Mito and Yokohama. Most festivals end before your 2027 landing, but plum blossom waits.",
+   "avoid": "Sapporo in festival week without booking"
+  },
+  {
+   "m": 3,
+   "headline": "Plum, then cherry",
+   "text": "The weather softens and cherry usually starts in the south late in the month. Omizutori in Nara fills the first fortnight. Kyushu and the Seto Inland Sea suit walking.",
+   "avoid": null
+  },
+  {
+   "m": 4,
+   "headline": "Mild spring, many people",
+   "text": "Great walking weather. Lowland cherry comes early, Tohoku and the mountains later. Strawberries, and float festivals in Inuyama and Takayama. Golden Week starts on the 29th.",
+   "avoid": "29 April onwards"
+  },
+  {
+   "m": 5,
+   "headline": "Wait out Golden Week",
+   "text": "After 5 May it is green, comfortable and calmer. Mid-month brings Sanja in Asakusa and Aoi in Kyoto. Good for fresh Uji tea, villages and Shikoku's islands.",
+   "avoid": "1-5 May"
+  },
+  {
+   "m": 6,
+   "headline": "Rain almost everywhere",
+   "text": "Rainy season and rising humidity, though Hokkaido barely feels it. In Kanazawa or Kamakura, temple hydrangeas are lovely, and museums and covered markets save the day.",
+   "avoid": null
+  },
+  {
+   "m": 7,
+   "headline": "Hokkaido, no contest",
+   "text": "The south and centre are very hot and humid. Hokkaido is cooler, with melon, corn, dairy and Furano lavender, usually peaking mid-month. Kyoto's Gion festival comes with heavy heat.",
+   "avoid": "Walking Kyoto at midday"
+  },
+  {
+   "m": 8,
+   "headline": "Heat, Obon and prices",
+   "text": "The hardest month in Tokyo, Kansai and Kyushu. Hokkaido is easiest. Tohoku's big festivals come early, though it is hot there too. Book everything early for Obon.",
+   "avoid": "Moving between cities during Obon"
+  },
+  {
+   "m": 9,
+   "headline": "Southern heat and typhoons",
+   "text": "Still summer down south, and typhoons can disrupt flights and trains. Hokkaido is pleasant with autumn harvest, and Owara in Toyama opens the month. Flexible tickets pay off.",
+   "avoid": null
+  },
+  {
+   "m": 10,
+   "headline": "The best autumn month",
+   "text": "Dry, comfortable air, pears, chestnuts and sanma fish. Festivals in Nagasaki, Kawagoe, Takayama and Kurama. Leaves start turning in Hokkaido, Tohoku and the mountains.",
+   "avoid": null
+  },
+  {
+   "m": 11,
+   "headline": "Autumn colour in Kyoto, Nara",
+   "text": "Cool days, and temple colour usually peaks in the second half. Sleep in Osaka to dodge Kyoto crowds. Karatsu Kunchi comes early; Izumo welcomes the gods.",
+   "avoid": "Famous Kyoto temples, weekend middays"
+  },
+  {
+   "m": 12,
+   "headline": "Winter lights and hot food",
+   "text": "Cold and clear in Tokyo and Kansai, milder in Okinawa and southern Kyushu. Chichibu's night festival comes early. Mid-month is calm; much closes towards New Year.",
+   "avoid": "29 December to 3 January"
+  }
  ],
  "around": [
   {
-   "title": "טיסות מסיאול",
-   "text": "מאינצ'ון יש ישירות לטוקיו, אוסקה, פוקואוקה, נגויה, קובה, אוקינאווה, סאפורו, הקודאטה, הירושימה, מצויאמה, שיזואוקה, אואיטה וקגושימה. לסנדאי מתחילים ב-8 בינואר 2027, בימי רביעי, שישי וראשון. לאוסקה טסים גם מגימפו. לערים קטנות אחרות תבדקי שהטיסה באמת ישירה.",
+   "title": "Flights from Seoul",
+   "text": "Incheon flies direct to many cities, including Tokyo, Osaka, Fukuoka, Sapporo and Okinawa. Sendai starts 8 January 2027, Wednesdays, Fridays and Sundays. Gimpo serves Osaka too. Confirm smaller routes are direct.",
    "url": "https://www.g-enews.com/article/Industry/2026/10/202610231428446345ea14faf6f5_1"
   },
   {
-   "title": "טיסות מבוסאן",
-   "text": "מבוסאן טסים לפוקואוקה, אוסקה, טוקיו וסאפורו, ויש גם קווים לנגויה ולאוקינאווה. לפוקואוקה זה בערך שעה. אם את כבר בדרום קוריאה, זה חוסך לך חזרה לאינצ'ון.",
+   "title": "Flights from Busan",
+   "text": "Busan flies to Fukuoka, Osaka, Tokyo and Sapporo, plus Nagoya and Okinawa. Fukuoka is about an hour. If you are already in southern Korea, you skip the trip back to Incheon.",
    "url": "https://www.koreanair.com/flights/ko/flights-from-busan-to-japan"
   },
   {
-   "title": "מעבורת בוסאן - פוקואוקה",
-   "text": "פועלת: ה-New Camellia יוצאת מבוסאן ב-22:30 ומגיעה להאקאטה ב-7:30 בבוקר. בכיוון ההפוך 12:30-18:30. יש ימים בלי הפלגה, ויש תוספת דלק משתנה. הסירה המהירה Queen Beetle כבר לא קיימת.",
+   "title": "Busan to Fukuoka ferry",
+   "text": "The New Camellia leaves Busan at 22:30, reaching Hakata at 7:30. Return is 12:30-18:30. Some days have no sailing, and fuel surcharges vary. The fast Queen Beetle is gone.",
    "url": "https://portai.jp/hakata-busan-ferry-guide/"
   },
   {
-   "title": "כרטיסי רכבת אזוריים",
-   "text": "מחירי מבוגר מאוקטובר 2026: קנסאי-הירושימה ¥17,000 ל-5 ימים, צפון קיושו ¥15,000 ל-3, כל קיושו ¥22,000 ל-3, JR East ¥35,000 ל-5, והוקוריקו (טוקיו-אוסקה דרך קנזאווה) ¥35,000 ל-7. קני רק אם הנסיעות שלך עולות יותר, ובדקי את מפת הכיסוי.",
+   "title": "Regional rail passes",
+   "text": "Adult prices from October 2026: Kansai-Hiroshima ¥17,000 (5 days), Northern Kyushu ¥15,000 (3), All Kyushu ¥22,000 (3), JR East ¥35,000 (5), Hokuriku Arch ¥35,000 (7). Buy only if your fares cost more.",
    "url": "https://thejapanode.com/guides/japan-regional-jr-passes"
   },
   {
-   "title": "כרטיס רכבות ארצי (JR Pass)",
-   "text": "ברוב המקרים לא משתלם לטיול באזור אחד. **באתר הרשמי הוא עולה ¥50,000 ל-7 ימים**, ואצל סוכנים ¥53,000 מאז אוקטובר 2026. אם קונים, אז רק באתר הרשמי. לפני כן תחברי את מחירי הנסיעות שלך, ותבדקי כרטיס אזורי.",
+   "title": "The national JR Pass",
+   "text": "Usually not worth it for one region. Seven days costs ¥50,000 on the official site and ¥53,000 through agents since October 2026. Add up fares, compare regional passes, and buy only on the official site.",
    "url": "https://www.japanprep.com/tools/jr-pass-calculator/"
   },
   {
-   "title": "אוטובוסי לילה",
-   "text": "בין ערים גדולות אוטובוס לילה חוסך גם לילה בלינה, והוא בדרך כלל זול בהרבה מהשינקנסן. יש אוטובוסים ושורות לנשים בלבד, אז חפשי 女性専用 בהזמנה. לשבוע הזהב, לאובון ולסוף השנה תזמיני הרבה מראש."
+   "title": "Night buses",
+   "text": "Between big cities a night bus saves a night's lodging and usually costs far less than the Shinkansen. There are women-only buses and rows. Book well ahead for holidays.",
+   "url": null
   },
   {
-   "title": "מזוודות ולוקרים",
-   "text": "שירותי שליחת מזוודות (宅急便) מעבירים תיק מהמלון או מהשדה לבסיס הבא, בדרך כלל ביום למחרת. שאלי בדלפק הקבלה. כך אפשר לעשות לילה בכפר או באונסן עם תיק קטן. בתחנות גדולות יש לוקרים, והם מתמלאים בעונות העמוסות."
+   "title": "Luggage forwarding and lockers",
+   "text": "Courier services send bags from hotel or airport to your next base, usually next day. Ask at reception, then take a small bag overnight. Station lockers fill in busy seasons.",
+   "url": null
   }
  ],
  "practical": [
   {
-   "title": "כניסה עם דרכון ישראלי",
-   "text": "ישראלים פטורים מוויזה לביקור תיירות קצר. מערכת אישור הנסיעה JESTA מתוכננת להתחיל רק ב-2028, אז בשנה שלך היא לא צפויה. לפני שאת מזמינה, בדקי מול שגרירות יפן את אורך השהייה ותנאי הדרכון, וגם שהסטטוס שלך בקוריאה מאפשר לצאת ולחזור.",
+   "title": "Entering on an Israeli passport",
+   "text": "Short tourist visits are visa-free. JESTA travel authorisation is not expected until 2028. Before booking, check permitted stay and passport terms with the Japanese embassy, and your Korean re-entry status.",
    "url": "https://www.israel.emb-japan.go.jp/itpr_en/visa.html"
   },
   {
    "title": "Visit Japan Web",
-   "text": "אתר רשמי שבו ממלאים מראש את פרטי ההגירה והמכס ומקבלים קוד QR. לא חובה, אבל חוסך טפסים בנחיתה. תמלאי לפני הטיסה ותשמרי צילום מסך."
+   "text": "An official site where you pre-fill immigration and customs details and get a QR code. Optional, but saves forms on landing. Do it before flying and keep a screenshot.",
+   "url": null
   },
   {
-   "title": "פטור ממס בקניות",
-   "text": "מאז 1 בנובמבר 2026 משלמים בחנות את המחיר עם המס, ומקבלים אותו בחזרה אחרי היציאה מיפן. **סורקים דרכון בעמדת המס באולם היוצאים לפני שמוסרים מזוודות**, אז השאירי את הקניות בהישג יד. צריך לצאת מיפן בתוך 90 יום מהקנייה, ולרשום לאן להחזיר את הכסף.",
+   "title": "Tax-free shopping",
+   "text": "Since 1 November 2026 you pay tax in shops and claim it back on leaving. Scan your passport at the departure-hall tax kiosk before checking bags, and keep goods handy. Leave within 90 days.",
    "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html"
   },
   {
-   "title": "מס יציאה ומחירי תיירים",
-   "text": "מיולי 2026 מס היציאה הוא ¥3,000, ובדרך כלל הוא כבר בתוך מחיר הכרטיס. בטירת הימג'י מי שאינו תושב העיר משלם ¥2,500 מאז מרץ 2026. גם מס הלינה בקיוטו עלה. בדקי מחיר עדכני באתר של כל מקום.",
+   "title": "Departure tax and tourist prices",
+   "text": "From July 2026 departure tax is ¥3,000, usually inside your ticket. Himeji Castle charges non-residents ¥2,500, and Kyoto's lodging tax rose. Check current prices.",
    "url": "https://travel.watch.impress.co.jp/docs/news/2109928.html"
   },
   {
-   "title": "כסף ואינטרנט",
-   "text": "קחי כרטיס אשראי בינלאומי וגם ין במזומן, כי בדוכנים, במקדשים ובמסעדות זעירות לא תמיד מקבלים כרטיס. כספומטים בחנויות 7-Eleven מקבלים בדרך כלל כרטיסים זרים. eSIM שמפעילים לפני הטיסה חוסך תור בשדה."
+   "title": "Cash, cards and internet",
+   "text": "Carry an international card and yen, as stalls, temples and tiny restaurants may not take cards. 7-Eleven ATMs usually accept foreign cards. Activate an eSIM before flying.",
+   "url": null
   },
   {
-   "title": "אונסן וקעקועים",
-   "text": "רוחצים היטב לפני שנכנסים, בלי בגד ים ובלי להכניס מגבת למים, ובדרך כלל בנפרד לנשים ולגברים. הרבה מרחצאות לא מכניסים קעקועים. אם יש לך, חפשי タトゥーOK, מדבקה מכסה לקעקוע קטן, או מרחץ פרטי (貸切風呂)."
+   "title": "Onsen and tattoos",
+   "text": "Wash well first, no swimsuit, towel out of the water, usually separate sexes. Many baths refuse tattoos. Look for tattoo-friendly places, cover stickers or a private bath.",
+   "url": null
   },
   {
-   "title": "נימוסים ושפה",
-   "text": "ברכבת מדברים בשקט ולא בטלפון. מורידים נעליים איפה שיש מדרגה או מדף. לא משאירים טיפ. במקדשים בדקי שלטים לפני שאת מצלמת בפנים. אנגלית לא תמיד עוזרת, אז הורידי תרגום ליפנית שעובד בלי אינטרנט."
+   "title": "Manners and language",
+   "text": "Speak quietly on trains, no phone calls. Shoes off at steps or shelves. No tipping. Check signs before photos in temples. Download offline Japanese translation.",
+   "url": null
   }
  ],
  "holidays": [
   {
-   "name": "יום ייסוד המדינה",
+   "name": "National Foundation Day",
    "local": "建国記念の日",
-   "date": "11 בפברואר 2027",
+   "date": "11 February 2027",
    "month": 2,
-   "confirmed": true,
-   "text": "יום חופש ביפן, שנופל ביום האחרון של פסטיבל השלג בסאפורו. ב-2027 זה עוד לפני הנחיתה שלך.",
+   "text": "A day off on the last day of Sapporo's Snow Festival. It comes before you land.",
    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
   },
   {
-   "name": "יום הולדת הקיסר",
+   "name": "Emperor's Birthday",
    "local": "天皇誕生日",
-   "date": "23 בפברואר 2027",
+   "date": "23 February 2027",
    "month": 2,
-   "confirmed": true,
-   "text": "חופש באמצע השבוע. אתרים מבוקשים יהיו מלאים יותר, והשאר פועל כמעט כרגיל.",
+   "text": "A midweek holiday. Popular sights get busier; most else runs normally.",
    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
   },
   {
-   "name": "יום השוויון האביבי",
+   "name": "Spring Equinox holiday",
    "local": "春分の日",
-   "date": "21-22 במרץ 2027",
+   "date": "21-22 March 2027",
    "month": 3,
-   "confirmed": true,
-   "text": "21 ביום ראשון ו-22 יום חופש חלופי, כלומר סוף שבוע ארוך ממש לפני הדובדבנים. תזמיני לינה מוקדם.",
+   "text": "A long weekend just before cherry blossom. Book your bed early.",
    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
   },
   {
-   "name": "שבוע הזהב",
+   "name": "Golden Week",
    "local": "ゴールデンウィーク",
-   "date": "29 באפריל, ו-1 עד 5 במאי 2027",
+   "date": "29 April and 1-5 May 2027",
    "month": 5,
-   "confirmed": true,
-   "text": "כל יפן בדרכים. 29 באפריל חג, 1-2 סוף שבוע, 3-5 חגים. רכבות ולינה מתמלאות ומתייקרות. אם אפשר, אל תטוסי ליפן בשבוע הזה.",
+   "text": "All Japan travels, and trains and lodging fill and cost more. Skip this week if you can.",
    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
   },
   {
-   "name": "יום הים",
+   "name": "Marine Day",
    "local": "海の日",
-   "date": "19 ביולי 2027",
+   "date": "19 July 2027",
    "month": 7,
-   "confirmed": true,
-   "text": "סוף שבוע ארוך בתחילת חופשת הקיץ. בקיוטו זו גם תקופת גיון מאטסורי, אז העומס כפול.",
+   "text": "A long weekend as summer holidays start. Kyoto also has Gion Matsuri, so crowds double.",
    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
   },
   {
-   "name": "יום ההרים ואובון",
+   "name": "Mountain Day and Obon",
    "local": "山の日・お盆",
-   "date": "11 באוגוסט 2027, ואובון באמצע אוגוסט",
+   "date": "11 August 2027, Obon mid-August",
    "month": 8,
-   "confirmed": false,
-   "text": "רק ה-11 הוא חג רשמי. באובון הרבה יפנים נוסעים לעיר של המשפחה, רכבות בין ערים מתמלאות וחלק מהעסקים הקטנים סוגרים. תזמיני מושב מראש או תדחי.",
+   "text": "Only the 11th is official. Many travel to family, trains fill and small businesses close. Reserve seats or postpone.",
    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
   },
   {
-   "name": "חגי ספטמבר",
+   "name": "September holidays",
    "local": "敬老の日・秋分の日",
-   "date": "20 ו-23 בספטמבר 2027",
+   "date": "20 and 23 September 2027",
    "month": 9,
-   "confirmed": true,
-   "text": "שני חגים באותו שבוע, והרבה אנשים לוקחים חופש ביניהם. בדקי מחירי לינה לפני שאת סוגרת תאריכים.",
+   "text": "Two holidays in one week, and many take the days between. Check lodging prices before fixing dates.",
    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
   },
   {
-   "name": "יום הספורט",
+   "name": "Sports Day",
    "local": "スポーツの日",
-   "date": "11 באוקטובר 2027",
+   "date": "11 October 2027",
    "month": 10,
-   "confirmed": true,
-   "text": "סוף שבוע ארוך בעונה נעימה. טאקאיאמה, שהפסטיבל שלה ב-9-10, צפויה להיות מלאה מאוד.",
+   "text": "A mild-season long weekend. Takayama, with its 9-10 October festival, should be very full.",
    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
   },
   {
-   "name": "יום התרבות ויום העבודה",
+   "name": "Culture Day and Labour Thanksgiving",
    "local": "文化の日・勤労感謝の日",
-   "date": "3 ו-23 בנובמבר 2027",
+   "date": "3 and 23 November 2027",
    "month": 11,
-   "confirmed": true,
-   "text": "עונת השלכת. בימי החג קיוטו ונארה צפופות, אז תגיעי למקדשים מוקדם בבוקר.",
+   "text": "Autumn leaf season. Kyoto and Nara are crowded on these days, so reach temples early.",
    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
   },
   {
-   "name": "ראש השנה היפני",
+   "name": "Japanese New Year",
    "local": "お正月",
-   "date": "סוף דצמבר 2027 עד תחילת ינואר 2028",
+   "date": "Late December 2027 to early January 2028",
    "month": 12,
-   "confirmed": false,
-   "text": "הרבה מוזיאונים, חנויות ומסעדות סוגרים לכמה ימים, ומקדשים מתמלאים. אם את ביפן אז, תבדקי שעות לכל מקום."
+   "text": "Many museums, shops and restaurants close for days and shrines fill. Check hours everywhere.",
+   "url": null
   }
  ],
  "festivals": [
   {
    "id": "nara-wakakusa-yamayaki",
-   "name": "שריפת ההר ווקאקוסה",
+   "name": "Wakakusa Mountain Burning",
+   "where": "Nara",
+   "when": "Fourth Saturday of January. 2027 is before you land; January 2028 should be the 22nd",
+   "text": "The grass on Wakakusa hill above Nara is set alight and seen from far off in the dark. Check again before January 2028.",
+   "tip": "Watch from an open spot in town and dress very warmly.",
    "local": "若草山焼き",
    "en": "Wakakusa Yamayaki",
-   "where": "נארה",
-   "region": "nara-koya",
    "months": [
     1
    ],
-   "when": "23 בינואר 2027. לינואר 2028 עוד אין תאריך",
-   "confirmed2027": true,
    "type": "fire",
-   "text": "מציתים את העשב על גבעת ווקאקוסה שמעל נארה, ורואים את זה מרחוק בחושך. תבחרי נקודת תצפית בשטח פתוח בעיר, ותתלבשי חם מאוד. ב-2027 זה לפני הנחיתה שלך, אז תבדקי שוב לקראת ינואר 2028.",
+   "region": "nara-koya",
    "url": "https://www.tabix.co.jp/domestic/special/festival/"
   },
   {
    "id": "shirakawago-lightup",
-   "name": "תאורת החורף בשיראקאווה-גו",
+   "name": "Shirakawa-go Winter Light-up",
+   "where": "Shirakawa-go, Gifu",
+   "when": "A winter event. The 2027 dates, 11-31 January, are before you land",
+   "text": "Snowy thatched houses lit at night, 17:30-19:30, by advance booking only. Without a car, take a tour bus. The snowy village by day is also worth it.",
+   "tip": "Book lodging, parking or a tour; there are no tickets on the day.",
    "local": "白川郷ライトアップ",
    "en": "Shirakawa-go Light-up",
-   "where": "שיראקאווה-גו, גיפו",
-   "region": "japan-alps",
    "months": [
     1
    ],
-   "when": "11, 17, 24 ו-31 בינואר 2027, 17:30-19:30",
-   "confirmed2027": true,
    "type": "lights",
-   "text": "בתי קש מושלגים מוארים בחושך. הכניסה רק בהזמנה מראש: לינה בכפר, חניה או אוטובוס מאורגן, ובלי כרטיסים ביום עצמו. בלי רכב, אוטובוס מאורגן הוא הדרך, כי התחבורה הרגילה נגמרת לפני האורות. אם לא השגת, הכפר בשלג ביום רגיל שווה גם הוא. התאריכים של 2027 הם לפני שאת נוחתת.",
+   "region": "japan-alps",
    "url": "https://activityjapan.com/feature/shirakawago-illumination/"
   },
   {
    "id": "kobe-luminarie",
-   "name": "תאורות לומינארייה בקובה",
+   "name": "Kobe Luminarie",
+   "where": "Kobe",
+   "when": "Winter. The 2027 run, 29 January to 7 February, precedes your landing",
+   "text": "Light installations commemorating the earthquake. Part of Meriken Park charges: weekdays ¥500 in advance, ¥1,000 on the day, more at weekends.",
+   "tip": "Go midweek if you can.",
    "local": "神戸ルミナリエ",
    "en": "Kobe Luminarie",
-   "where": "קובה",
-   "region": "kobe-himeji",
    "months": [
     1,
     2
    ],
-   "when": "29 בינואר עד 7 בפברואר 2027",
-   "confirmed2027": true,
    "type": "lights",
-   "text": "מיצבי אור בפארק מריקן, בהיגאשי-יואנצ'י וברובע הזרים הישן, לזכר רעידת האדמה. חלק מפארק מריקן בתשלום: בימי חול ¥500 בקנייה מראש ו-¥1,000 ביום עצמו, בסופי שבוע יקר יותר. אם אפשר, בואי באמצע השבוע. ב-2027 זה לפני הנחיתה שלך.",
+   "region": "kobe-himeji",
    "url": "https://www.zaikei.co.jp/releases/3454628/"
   },
   {
    "id": "mito-plum",
-   "name": "פסטיבל השזיפים במיטו",
+   "name": "Mito Plum Festival",
+   "where": "Kairakuen Garden, Mito",
+   "when": "11 February to 22 March 2027",
+   "text": "A large plum grove in Kairakuen Garden, a day trip from Tokyo. Festival entry is ¥500. Bring a snack and sit among the trees.",
+   "tip": "Check the bloom before buying a train ticket; early February is patchy.",
    "local": "水戸の梅まつり",
    "en": "Mito Plum Festival",
-   "where": "גן קאיראקואן, מיטו",
-   "region": "nikko-kawagoe",
    "months": [
     2,
     3
    ],
-   "when": "11 בפברואר עד 22 במרץ 2027",
-   "confirmed2027": true,
    "type": "flowers",
-   "text": "מטע שזיפים גדול בגן קאיראקואן, יום טיול מטוקיו. הכניסה בזמן הפסטיבל ¥500. בתחילת פברואר פורחים רק חלק מהעצים, אז בדקי את מצב הפריחה לפני שאת קונה כרטיס רכבת. קחי משהו לאכול ושבי מול העצים.",
+   "region": "nikko-kawagoe",
    "url": "https://ibatoco.jp/events/kairakuen-guide/"
   },
   {
    "id": "sapporo-snow-festival",
-   "name": "פסטיבל השלג של סאפורו",
+   "name": "Sapporo Snow Festival",
+   "where": "Sapporo",
+   "when": "Early February. The 2027 edition, 4-11 February, ends before you land",
+   "text": "Huge snow and ice sculptures in central Sapporo, during Hokkaido's priciest, busiest winter week. See it by day and again lit at night.",
+   "tip": "Book lodging far ahead. Non-slip shoes matter more than your coat.",
    "local": "さっぽろ雪まつり",
    "en": "Sapporo Snow Festival",
-   "where": "סאפורו",
-   "region": "hokkaido",
    "months": [
     2
    ],
-   "when": "4-11 בפברואר 2027",
-   "confirmed2027": true,
    "type": "snow",
-   "text": "פסלי שלג וקרח ענקיים במרכז סאפורו. זה השבוע היקר והצפוף של החורף בהוקאידו, ולינה סוגרים הרבה מראש. ב-2027 הוא נגמר לפני שאת נוחתת. לכי פעם ביום ופעם בערב כשמדליקים אורות. נעליים שלא מחליקות חשובות יותר מהמעיל.",
+   "region": "hokkaido",
    "url": "https://watabi.org/articles/japan-festivals-2027"
   },
   {
    "id": "otaru-snow-light-path",
-   "name": "שביל אור השלג של אוטארו",
+   "name": "Otaru Snow Light Path",
+   "where": "Otaru, near Sapporo",
+   "when": "Winter. The 2027 dates, 6-13 February, are before you land",
+   "text": "Candles and lanterns in the snow in a port town, 17:00-21:00. Far quieter and more intimate than Sapporo, for a short, slow walk.",
+   "tip": "Arrive in the afternoon and eat something hot.",
    "local": "小樽雪あかりの路",
    "en": "Otaru Snow Light Path",
-   "where": "אוטארו, ליד סאפורו",
-   "region": "hokkaido",
    "months": [
     2
    ],
-   "when": "6-13 בפברואר 2027, בשעות 17:00-21:00",
-   "confirmed2027": true,
    "type": "lights",
-   "text": "נרות ופנסים בתוך השלג בעיר הנמל אוטארו. הרבה יותר שקט ואינטימי מסאפורו, ומתאים להליכה קצרה ואיטית. תגיעי אחר הצהריים, תאכלי משהו חם, ותלכי כשנהיה קר מדי. ב-2027 זה לפני הנחיתה שלך.",
+   "region": "hokkaido",
    "url": "https://tripguidespot.com/hokkaido-winter-events-calendar/"
   },
   {
    "id": "nagasaki-lantern-festival",
-   "name": "פסטיבל הפנסים של נגסאקי",
+   "name": "Nagasaki Lantern Festival",
+   "where": "Nagasaki",
+   "when": "17 days from the first Friday of February. 5-21 February 2027; the last day is your landing day",
+   "text": "Chinese lanterns fill the city for Lunar New Year, for over two weeks. Come hungry to Chinatown and head out after dark.",
+   "tip": "A weekday evening avoids weekend crowds.",
    "local": "長崎ランタンフェスティバル",
    "en": "Nagasaki Lantern Festival",
-   "where": "נגסאקי",
-   "region": "kyushu-north",
    "months": [
     2
    ],
-   "when": "5-21 בפברואר 2027",
-   "confirmed2027": true,
    "type": "lights",
-   "text": "העיר מתמלאת פנסים סיניים לכבוד ראש השנה הירחי. זה נמשך יותר משבועיים, אז אפשר לבחור ערב חול ולחמוק מסופי השבוע. תבואי רעבה לרובע הסיני, ותצאי אחרי רדת החשכה. ב-2027 היום האחרון הוא יום הנחיתה שלך.",
+   "region": "kyushu-north",
    "url": "https://www.tabix.co.jp/domestic/special/festival/"
   },
   {
    "id": "yokote-kamakura",
-   "name": "בקתות השלג של יוקוטה",
+   "name": "Yokote Kamakura Snow Festival",
+   "where": "Yokote, Akita",
+   "when": "Mid-February. The 2027 edition, 12-13 February, ends before you land",
+   "text": "Lit round snow huts in a small town's streets, where children invite you in to warm your hands and taste something sweet.",
+   "tip": "Come towards evening in non-slip shoes and book a bed early.",
    "local": "横手のかまくら",
    "en": "Yokote Kamakura Snow Festival",
-   "where": "יוקוטה, אקיטה",
-   "region": "tohoku",
    "months": [
     2
    ],
-   "when": "12-13 בפברואר 2027",
-   "confirmed2027": true,
    "type": "snow",
-   "text": "בקתות שלג עגולות ומוארות ברחובות עיר קטנה, וילדים שמזמינים פנימה לחמם ידיים ולטעום משהו מתוק. שקט ונמוך קצב לעומת סאפורו. בואי לפנות ערב, עם נעליים שלא מחליקות, וסגרי לינה מוקדם. התאריך של 2027 הוא לפני הנחיתה שלך.",
+   "region": "tohoku",
    "url": "https://watabi.org/articles/japan-festivals-2027"
   },
   {
    "id": "yame-bonbori",
-   "name": "פסטיבל בובות היִנָה ביאמה",
+   "name": "Yame Bonbori Festival",
+   "where": "Yame, Fukuoka",
+   "when": "Usually mid-February to mid-March",
+   "text": "Merchant houses and shops display Girls' Day dolls, with a weekend market. Entry is free, and this is a tea town, so stop for a cup.",
+   "tip": "Start at the information centre and ask for a doll map.",
    "local": "雛の里・八女ぼんぼりまつり",
    "en": "Yame Bonbori Festival",
-   "where": "יאמה פוקושימה, ליד פוקואוקה",
-   "region": "kyushu-north",
    "months": [
     2,
     3
    ],
-   "when": "בדרך כלל מאמצע פברואר עד אמצע מרץ",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "בבתי הסוחרים הלבנים ובחנויות מציגים בובות חג הבנות, ובסופי שבוע יש שוק. הכניסה חופשית. עיירת תה, אז עצרי לשתות. התחילי במרכז המידע ובקשי מפה של הבובות.",
+   "region": "kyushu-north",
    "url": "https://www.crossroadfukuoka.jp/event/12915"
   },
   {
    "id": "sankeien-plum",
-   "name": "פריחת השזיפים בגן סאנקייאן",
+   "name": "Sankeien Plum Blossom Viewing",
+   "where": "Yokohama",
+   "when": "Usually February",
+   "text": "A large garden with old Japanese houses, a pagoda and teahouses, plus plum blossom. Much calmer than Kyoto.",
+   "tip": "Take the bus from Yokohama to the Sankeien entrance stop; check return times.",
    "local": "三溪園 観梅会",
    "en": "Sankeien Plum Blossom Viewing",
-   "where": "יוקוהמה",
-   "region": "kamakura-yokohama",
    "months": [
     2
    ],
-   "when": "בדרך כלל בפברואר",
-   "confirmed2027": false,
    "type": "flowers",
-   "text": "גן גדול עם בתים יפניים ישנים, פגודה ובתי תה, ובפברואר גם שזיפים. רגוע בהרבה מקיוטו. מגיעים באוטובוס מיוקוהמה לתחנת 三溪園入口 והולכים קצת. בדקי את שעת האוטובוס חזרה.",
+   "region": "kamakura-yokohama",
    "url": "https://sp.jorudan.co.jp/hanami/news/jrd_260129_2.html"
   },
   {
    "id": "konomiya-hadaka",
-   "name": "פסטיבל הגברים בקונומיה",
+   "name": "Konomiya Naked Festival",
+   "where": "Inazawa, near Nagoya",
+   "when": "19 February 2027, two days before you land",
+   "text": "Thousands of nearly naked men push through the cold towards one man who is meant to take away their bad luck. You watch.",
+   "tip": "Come early, dress warmly and stand at the crowd's edge.",
    "local": "国府宮はだか祭",
    "en": "Konomiya Hadaka Matsuri",
-   "where": "אינאזאווה, ליד נגויה",
-   "region": "nagoya-ise",
    "months": [
     2
    ],
-   "when": "19 בפברואר 2027",
-   "confirmed2027": true,
    "type": "culture",
-   "text": "אחד הפסטיבלים המשונים ביפן: אלפי גברים כמעט עירומים נדחקים בקור אל איש אחד שאמור לקחת מהם את המזל הרע. את צופה מהצד. תגיעי מוקדם, עמדי בקצה הקהל ולא באמצע, ותתלבשי חם. ב-2027 זה יומיים לפני שאת נוחתת.",
+   "region": "nagoya-ise",
    "url": "https://watabi.org/articles/japan-festivals-2027"
   },
   {
    "id": "nara-omizutori",
-   "name": "טקס שוני-אה בטודאיג'י (אומיזוטורי)",
+   "name": "Omizutori (Shuni-e), Todaiji",
+   "where": "Nara",
+   "when": "1-14 March 2027",
+   "text": "An ancient Buddhist rite at Todaiji Temple, with huge torches carried at night along the balcony of Nigatsudo Hall. Trains run back to Kyoto or Osaka.",
+   "tip": "Pick a weekday, come early and bring layers.",
    "local": "東大寺修二会・お水取り",
    "en": "Omizutori (Shuni-e), Todaiji",
-   "where": "נארה",
-   "region": "nara-koya",
    "months": [
     3
    ],
-   "when": "1-14 במרץ 2027",
-   "confirmed2027": true,
    "type": "temple",
-   "text": "טקס בודהיסטי עתיק במקדש טודאיג'י, שבו נושאים בלילה לפידים גדולים על המרפסת של אולם ניגאטסו. תבואי מוקדם כדי לתפוס מקום, תבחרי ערב חול, ותביאי שכבות. אחרי זה יש רכבת חזרה לקיוטו או לאוסקה.",
+   "region": "nara-koya",
    "url": "https://watabi.org/articles/japan-festivals-2027"
   },
   {
    "id": "inuyama-festival",
-   "name": "פסטיבל אינויאמה",
+   "name": "Inuyama Festival",
+   "where": "Inuyama, near Nagoya",
+   "when": "Usually the first April weekend; by that rule 3-4 April 2027",
+   "text": "Tall floats with mechanical puppets move through the streets below the castle, usually in cherry season. An easy train day from Nagoya.",
+   "tip": "Stay for the evening, when lanterns are lit on the floats.",
    "local": "犬山祭",
    "en": "Inuyama Festival",
-   "where": "אינויאמה, ליד נגויה",
-   "region": "nagoya-ise",
    "months": [
     4
    ],
-   "when": "בדרך כלל בסוף השבוע הראשון של אפריל. ב-2027 לפי הכלל: 3-4 באפריל",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "עגלות תהלוכה גבוהות עם בובות מכניות ברחובות העיר שמתחת לטירה, בדרך כלל בעונת הדובדבן. בערב מדליקים פנסים על העגלות, וזה הזמן להישאר. יום קל מנגויה ברכבת.",
+   "region": "nagoya-ise",
    "url": "https://watabi.org/articles/japan-festivals-2027"
   },
   {
    "id": "takayama-spring-festival",
-   "name": "פסטיבל האביב של טאקאיאמה",
+   "name": "Takayama Spring Festival",
+   "where": "Takayama",
+   "when": "14-15 April 2027",
+   "text": "Decorated floats fill the old town's streets at one of Japan's best-known festivals. The town is small and beds vanish months ahead.",
+   "tip": "No room? Sleep in Toyama or Nagoya and come for the day.",
    "local": "春の高山祭",
    "en": "Takayama Spring Festival",
-   "where": "טאקאיאמה",
-   "region": "japan-alps",
    "months": [
     4
    ],
-   "when": "14-15 באפריל 2027",
-   "confirmed2027": true,
    "type": "culture",
-   "text": "עגלות תהלוכה מקושטות ברחובות העיר הישנה. זה אחד הפסטיבלים המוכרים ביפן והעיר קטנה, אז לינה נגמרת חודשים מראש. אם אין חדר, אפשר לישון בטויאמה או בנגויה ולבוא ליום ארוך.",
+   "region": "japan-alps",
    "url": "https://watabi.org/articles/japan-festivals-2027"
   },
   {
    "id": "nagahama-hikiyama",
-   "name": "חג העגלות של נגהאמה",
+   "name": "Nagahama Hikiyama Festival",
+   "where": "Nagahama, Shiga",
+   "when": "Usually 13-16 April",
+   "text": "Splendid festival floats in a town on Lake Biwa. Combine it with the old Kurokabe streets.",
+   "tip": "Wrong dates? The float museum shows them all year.",
    "local": "長浜曳山祭",
    "en": "Nagahama Hikiyama Festival",
-   "where": "נגהאמה, שיגה",
-   "region": "kyoto-biwa",
    "months": [
     4
    ],
-   "when": "בדרך כלל 13 עד 16 באפריל",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "עגלות חג מפוארות בעיירה על אגם ביווה. שלבי את זה עם רחובות קורוקאבה הישנים. אם את לא מסתדרת עם התאריכים, במוזיאון העגלות רואים אותן כל השנה.",
+   "region": "kyoto-biwa",
    "url": "https://ja.wikipedia.org/wiki/長浜曳山祭"
   },
   {
+   "id": "hirosaki-sakura",
+   "name": "Hirosaki Cherry Blossom Festival",
+   "local": "弘前さくらまつり",
+   "en": "Hirosaki Cherry Blossom Festival",
+   "where": "Hirosaki, Aomori",
+   "region": "tohoku",
+   "months": [
+    4,
+    5
+   ],
+   "type": "spring",
+   "when": "Usually mid or late April to 5 May",
+   "text": "Cherry trees ring the castle moats, and fallen petals turn the water pink. A good second blossom after Tokyo.",
+   "tip": "Dates move with the bloom. Check before booking.",
+   "url": "https://media.jreast.co.jp/articles/5510"
+  },
+  {
    "id": "asakusa-sanja",
-   "name": "סאנג'ה מאטסורי",
+   "name": "Sanja Matsuri",
+   "where": "Asakusa, Tokyo",
+   "when": "14-16 May 2027",
+   "text": "Heavy portable shrines are carried with shouts through Asakusa. Very noisy and crowded; if crowds tire you, see Asakusa another day.",
+   "tip": "Come in the morning, wait on a side street, eat from stalls.",
    "local": "三社祭",
    "en": "Sanja Matsuri",
-   "where": "אסאקוסה, טוקיו",
-   "region": "tokyo-east",
    "months": [
     5
    ],
-   "when": "14-16 במאי 2027",
-   "confirmed2027": true,
    "type": "culture",
-   "text": "אפריונים כבדים (מיקושי) נישאים בצעקות ברחובות אסאקוסה. רועש וצפוף מאוד. בואי בבוקר, עמדי ברחוב צדדי ולא ליד שער המקדש, ואכלי מהדוכנים. אם קהל מעייף אותך, בחרי יום אחר לאסאקוסה.",
+   "region": "tokyo-east",
    "url": "https://watabi.org/articles/japan-festivals-2027"
   },
   {
    "id": "kyoto-aoi-matsuri",
-   "name": "אאוי מאטסורי",
+   "name": "Aoi Matsuri",
+   "where": "Kyoto",
+   "when": "15 May every year",
+   "text": "A slow, calm procession in old court dress from the Imperial Palace to the Kamo shrines.",
+   "tip": "Wait in shade along the route. If it rains, check for postponement.",
    "local": "葵祭",
    "en": "Aoi Matsuri",
-   "where": "קיוטו",
-   "region": "kyoto",
    "months": [
     5
    ],
-   "when": "15 במאי, קבוע כל שנה",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "תהלוכה בתלבושות חצר עתיקות בין ארמון הקיסר למקדשי קאמו. רגועה ואיטית, בלי הרעש של קיץ. תמצאי מקום בצל לאורך המסלול ותחכי שם, במקום לרדוף אחרי התהלוכה. אם יורד גשם בדקי אם דחו.",
+   "region": "kyoto",
    "url": "https://watabi.org/articles/japan-festivals-2027"
   },
   {
    "id": "naha-hari",
-   "name": "מרוץ סירות הדרקון בנאהה",
+   "name": "Naha Dragon Boat Festival",
+   "where": "Naha Port",
+   "when": "Usually 3-5 May, as in 2026",
+   "text": "Dragon boat races in the harbour with food stalls and trucks. In 2026 you could try a ride for ¥300 on 4 May.",
+   "tip": "It falls in Golden Week, so book flights and beds early.",
    "local": "那覇ハーリー",
    "en": "Naha Hari Boat Festival",
-   "where": "נמל נאהה",
-   "region": "okinawa",
    "months": [
     5
    ],
-   "when": "בדרך כלל 3 עד 5 במאי (כך היה ב-2026)",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "מרוצי סירות דרקון בנמל, עם דוכני אוכל ומשאיות מזון. ב-2026 היו גם שיט התנסות ב-¥300 ב-4 במאי, והמרוצים המסורתיים ב-5. זה בתוך שבוע הזהב, אז טיסה ולינה מזמינים מוקדם.",
+   "region": "okinawa",
    "url": "https://www.city.naha.okinawa.jp/_res/projects/default_project/_page_/001/011/789/20260428-1_haifusiryou.pdf"
   },
   {
+   "id": "kanda-matsuri",
+   "name": "Kanda Matsuri",
+   "local": "神田祭",
+   "en": "Kanda Festival",
+   "where": "Kanda, Tokyo",
+   "region": "tokyo-east",
+   "months": [
+    5
+   ],
+   "type": "religious",
+   "when": "Mid-May, in full only in odd years",
+   "text": "One of Tokyo's great festivals, with a long procession and many portable shrines. 2027 is a full year.",
+   "tip": "Same weekend as Sanja in 2027. Pick one day for each.",
+   "url": "https://watabi.org/articles/kanda-matsuri-guide"
+  },
+  {
+   "id": "nikko-toshogu-spring",
+   "name": "Nikko Toshogu Spring Festival",
+   "local": "日光東照宮春季例大祭",
+   "en": "Toshogu Grand Spring Festival",
+   "where": "Nikko, Tochigi",
+   "region": "nikko-kawagoe",
+   "months": [
+    5
+   ],
+   "type": "religious",
+   "when": "17-18 May every year",
+   "text": "Horseback archery, then a procession of about a thousand people dressed as warriors and attendants.",
+   "tip": "The procession is on the 18th. Arrive early.",
+   "url": "https://rurubu.jp/andmore/spot/20002129"
+  },
+  {
    "id": "kanazawa-hyakumangoku",
-   "name": "פסטיבל היאקומנגוקו",
+   "name": "Kanazawa Hyakumangoku Festival",
+   "where": "Kanazawa",
+   "when": "Usually early June",
+   "text": "Kanazawa's big celebration of the Maeda family's rule, with a procession in historical costume.",
+   "tip": "Book early. See Omicho Market and the old quarters another day.",
    "local": "金沢百万石まつり",
    "en": "Kanazawa Hyakumangoku Festival",
-   "where": "קנזאווה",
-   "region": "kanazawa",
    "months": [
     6
    ],
-   "when": "בדרך כלל בתחילת יוני",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "החגיגה הגדולה של קנזאווה, לזכר תקופת השלטון של משפחת מאדה, עם תהלוכה בתלבושות היסטוריות. תזמיני לינה מוקדם. את שוק אומיצ'ו והרבעים הישנים עדיף לעשות ביום אחר, כשפחות צפוף.",
+   "region": "kanazawa",
    "url": "https://www.tabix.co.jp/domestic/special/festival/"
   },
   {
    "id": "kyoto-gion-matsuri",
-   "name": "גיון מאטסורי",
+   "name": "Gion Matsuri",
+   "where": "Kyoto",
+   "when": "1-31 July 2027, processions on the 17th and 24th",
+   "text": "A month of rites around processions of tall wooden floats. The evenings before, with stalls and lit floats, are nicer than the day itself.",
+   "tip": "The heat is harsh; skip it guilt-free if you cannot bear it.",
    "local": "祇園祭",
    "en": "Gion Matsuri",
-   "where": "קיוטו",
-   "region": "kyoto",
    "months": [
     7
    ],
-   "when": "1-31 ביולי 2027, תהלוכות ב-17 וב-24",
-   "confirmed2027": true,
    "type": "culture",
-   "text": "חודש שלם של טקסים, ובמרכזו תהלוכות של עגלות עץ גבוהות. הערבים שלפני התהלוכה נחמדים יותר מהיום עצמו: דוכנים ועגלות מוארות. החום בקיוטו אז קשה, אז אם את לא סובלת אותו, תוותרי בלי רגשות אשם.",
+   "region": "kyoto",
    "url": "https://activityjapan.com/feature/summer-festival/"
   },
   {
    "id": "hakata-yamakasa",
-   "name": "האקאטה גיון יאמאקאסה",
+   "name": "Hakata Gion Yamakasa",
+   "where": "Fukuoka",
+   "when": "Usually 1-15 July",
+   "text": "Teams of men run through the streets carrying heavy decorated floats while water is thrown on them. It peaks before dawn on the last day.",
+   "tip": "In the heat, see the displayed floats on earlier days.",
    "local": "博多祇園山笠",
    "en": "Hakata Gion Yamakasa",
-   "where": "פוקואוקה",
-   "region": "kyushu-north",
    "months": [
     7
    ],
-   "when": "בדרך כלל 1-15 ביולי",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "קבוצות גברים רצות ברחובות עם עגלות קישוט כבדות, ומתיזים עליהן מים. השיא לפנות בוקר ביום האחרון. בימים שלפני כן אפשר לראות בנחת את העגלות המוצגות בעיר, וזה מתאים יותר לחום.",
+   "region": "kyushu-north",
    "url": "https://activityjapan.com/feature/summer-festival/"
   },
   {
    "id": "osaka-tenjin-matsuri",
-   "name": "טנג'ין מאטסורי",
+   "name": "Tenjin Matsuri",
+   "where": "Osaka",
+   "when": "Usually 24-25 July",
+   "text": "A procession, lit boats on the river and evening fireworks. The banks are packed and the air is sticky.",
+   "tip": "Choose your spot and way home in advance; consider leaving early.",
    "local": "天神祭",
    "en": "Tenjin Matsuri",
-   "where": "אוסקה",
-   "region": "osaka",
    "months": [
     7
    ],
-   "when": "בדרך כלל 24-25 ביולי",
-   "confirmed2027": false,
    "type": "fire",
-   "text": "תהלוכה, סירות מוארות על הנהר וזיקוקים בערב. הגדות צפופות מאוד והאוויר דביק. תקבעי מראש איפה את עומדת ואיך את חוזרת, ותשקלי לעזוב לפני הסוף.",
+   "region": "osaka",
    "url": "https://watabi.org/articles/japan-festivals-2027"
   },
   {
    "id": "sawara-taisai",
-   "name": "פסטיבל העגלות של סווארה",
+   "name": "Sawara Grand Festival",
+   "where": "Sawara, Chiba",
+   "when": "Usually July and October",
+   "text": "Large floats pass along the canal and between wooden merchant houses. Normally quiet, the town gets very crowded now.",
+   "tip": "It is a long trip on the JR Narita line, so leave early.",
    "local": "佐原の大祭",
    "en": "Sawara Grand Festival",
-   "where": "סווארה, צ'יבה",
-   "region": "nikko-kawagoe",
    "months": [
     7,
     10
    ],
-   "when": "בדרך כלל ביולי ובאוקטובר",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "עגלות גדולות עוברות לאורך התעלה ובין בתי העץ של עיירת סוחרים. ביום רגיל המקום שקט, ובימי הפסטיבל צפוף מאוד. ההגעה מטוקיו ארוכה יחסית, בקו JR נאריטה, אז צאי מוקדם.",
+   "region": "nikko-kawagoe",
    "url": "https://maruchiba.jp/spot/detail_12514.html"
   },
   {
+   "id": "nachi-fire",
+   "name": "Nachi Fire Festival",
+   "local": "那智の扇祭り",
+   "en": "Nachi Fan Festival",
+   "where": "Nachikatsuura, Wakayama",
+   "region": "koya-kumano",
+   "months": [
+    7
+   ],
+   "type": "fire",
+   "when": "14 July every year",
+   "text": "Huge flaming torches meet tall fan shrines on the stone steps near Japan's famous waterfall.",
+   "tip": "Small mountain site. Take an early bus.",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00216.html"
+  },
+  {
    "id": "aomori-nebuta",
-   "name": "נבוטה באאומורי",
+   "name": "Aomori Nebuta Festival",
+   "where": "Aomori",
+   "when": "Usually 2-7 August",
+   "text": "Giant lit paper figures parade with drums and dancers. Over a million people come and beds vanish very early.",
+   "tip": "Missed it? The Wa Rasse museum by the station shows floats all year.",
    "local": "青森ねぶた祭",
    "en": "Aomori Nebuta Festival",
-   "where": "אאומורי",
-   "region": "tohoku",
    "months": [
     8
    ],
-   "when": "בדרך כלל 2-7 באוגוסט",
-   "confirmed2027": false,
    "type": "lights",
-   "text": "דמויות ענק מוארות מנייר עוברות ברחובות בליווי תופים ורקדנים. מגיעים יותר ממיליון איש ולינה נגמרת מוקדם מאוד. אם לא הסתדר, במוזיאון ואראסה ליד התחנה רואים עגלות כאלה כל השנה.",
+   "region": "tohoku",
    "url": "https://activityjapan.com/feature/summer-festival/"
   },
   {
    "id": "sendai-tanabata",
-   "name": "טנאבאטה בסנדאי",
+   "name": "Sendai Tanabata Festival",
+   "where": "Sendai",
+   "when": "Usually 6-8 August",
+   "text": "Long colourful paper decorations hang over shopping streets. Flat, easy and mostly under cover, so it is among the comfortable summer festivals.",
+   "tip": "Come in the morning, before the squeeze and heat.",
    "local": "仙台七夕まつり",
    "en": "Sendai Tanabata Festival",
-   "where": "סנדאי",
-   "region": "tohoku",
    "months": [
     8
    ],
-   "when": "בדרך כלל 6-8 באוגוסט",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "קישוטי נייר ארוכים וצבעוניים תלויים מעל רחובות הקניות. קל, שטוח וברובו בצל של קירוי, אז זה מהפסטיבלים הנוחים בקיץ. בואי בבוקר, לפני הדוחק והחום.",
+   "region": "tohoku",
    "url": "https://activityjapan.com/feature/summer-festival/"
   },
   {
    "id": "tokushima-awa-odori",
-   "name": "אוואה אודורי",
+   "name": "Awa Odori",
+   "where": "Tokushima, Shikoku",
+   "when": "Usually 11-15 August",
+   "text": "Dance troupes fill the streets with shamisen and drums, and the crowd gets swept along. It lands on Obon, so transport and beds fill.",
+   "tip": "Bring water and a fan. Street viewing needs no seat.",
    "local": "阿波おどり",
    "en": "Awa Odori",
-   "where": "טוקושימה, שיקוקו",
-   "region": "shikoku",
    "months": [
     8
    ],
-   "when": "בדרך כלל 11-15 באוגוסט",
-   "confirmed2027": false,
    "type": "music",
-   "text": "קבוצות רוקדות ברחובות עם שמיסן ותופים, והקהל נסחף. זה בדיוק על אובון, אז לינה ותחבורה מתמלאות. חם ולח, קחי מים ומניפה. אפשר לראות ברחובות בלי לקנות מושב.",
+   "region": "shikoku",
    "url": "https://activityjapan.com/feature/summer-festival/"
   },
   {
    "id": "shuzenji-summer",
-   "name": "החג הגדול של שוזנג'י",
+   "name": "Shuzenji Summer Festival",
+   "where": "Shuzenji, Izu",
+   "when": "Usually 20-21 August",
+   "text": "A small hot spring town's riverside festival with stalls and fireworks, far more local than the famous ones. Very humid time.",
+   "tip": "Check the last bus and train beforehand.",
    "local": "修禅寺温泉の夏祭り",
    "en": "Shuzenji Onsen Summer Festival",
-   "where": "שוזנג'י, איזו",
-   "region": "fuji-hakone",
    "months": [
     8
    ],
-   "when": "בדרך כלל 20-21 באוגוסט",
-   "confirmed2027": false,
    "type": "fire",
-   "text": "חג של עיירת אונסן קטנה לאורך הנהר, עם דוכנים וזיקוקים. קטן ומקומי בהרבה מהפסטיבלים המפורסמים. זה גם הזמן הכי לח, ובדקי מראש את האוטובוס והרכבת האחרונים.",
+   "region": "fuji-hakone",
    "url": "https://ja.wikipedia.org/wiki/%E4%BF%AE%E5%96%84%E5%AF%BA%E6%B8%A9%E6%B3%89"
   },
   {
    "id": "koenji-awa-odori",
-   "name": "אוואה אודורי בקואנג'י",
+   "name": "Koenji Awa Odori",
+   "where": "Koenji, Tokyo",
+   "when": "Usually the last weekend of August",
+   "text": "Dancers and drummers fill the streets around Koenji station. It is hot and crowded.",
+   "tip": "Come early with water and stand near your route back to the station.",
    "local": "東京高円寺阿波おどり",
    "en": "Tokyo Koenji Awa Odori",
-   "where": "קואנג'י, טוקיו",
-   "region": "tokyo-west",
    "months": [
     8
    ],
-   "when": "בדרך כלל בסוף השבוע האחרון של אוגוסט",
-   "confirmed2027": false,
    "type": "music",
-   "text": "להקות ריקוד ותופים ברחובות שליד תחנת קואנג'י. חם וצפוף, אז בואי מוקדם, קחי מים ותעמדי קרוב לדרך חזרה לתחנה.",
+   "region": "tokyo-west",
    "url": "https://www.nta.co.jp/media/tripa/articles/EQRDR"
   },
   {
+   "id": "nagaoka-fireworks",
+   "name": "Nagaoka Fireworks",
+   "local": "長岡まつり大花火大会",
+   "en": "Nagaoka Grand Fireworks",
+   "where": "Nagaoka, Niigata",
+   "region": "niigata-sado",
+   "months": [
+    8
+   ],
+   "type": "summer",
+   "when": "2-3 August every year",
+   "text": "Some of Japan's grandest fireworks over the Shinano River, with a message of remembrance and recovery.",
+   "tip": "Paid seats go by lottery. Plan months ahead.",
+   "url": "https://hanabi.walkerplus.com/detail/ar0415e00665/"
+  },
+  {
+   "id": "akita-kanto",
+   "name": "Akita Kanto Festival",
+   "local": "秋田竿燈まつり",
+   "en": "Akita Pole Lantern Festival",
+   "where": "Akita",
+   "region": "tohoku",
+   "months": [
+    8
+   ],
+   "type": "summer",
+   "when": "3-6 August every year",
+   "text": "Performers balance tall bamboo poles hung with lanterns on their palms, foreheads and hips.",
+   "tip": "Pairs with Nebuta in Aomori. Book beds very early.",
+   "url": "https://www.tohokukanko.jp/festivals/detail_10031.html"
+  },
+  {
+   "id": "kochi-yosakoi",
+   "name": "Yosakoi Festival",
+   "local": "よさこい祭り",
+   "en": "Kochi Yosakoi Festival",
+   "where": "Kochi, Shikoku",
+   "region": "shikoku",
+   "months": [
+    8
+   ],
+   "type": "music",
+   "when": "9-12 August every year",
+   "text": "Teams in bright costumes dance through the city with wooden clappers. Loud, joyful and very hot.",
+   "tip": "The 9th is the opening eve. Dancing days are the 10th and 11th.",
+   "url": "https://www.walkerplus.com/article/1424814/"
+  },
+  {
    "id": "toyama-owara-kaze-no-bon",
-   "name": "אוווארה קאזה נו בון",
+   "name": "Owara Kaze no Bon",
+   "where": "Yatsuo, Toyama",
+   "when": "1-3 September 2027",
+   "text": "Slow dances through a small town, with straw hats hiding the dancers' faces. Very unlike the noisy festivals.",
+   "tip": "Check the last train to Toyama before you set out.",
    "local": "おわら風の盆",
    "en": "Owara Kaze no Bon",
-   "where": "יאטסואו, טויאמה",
-   "region": "kanazawa",
    "months": [
     9
    ],
-   "when": "1-3 בספטמבר 2027",
-   "confirmed2027": true,
    "type": "music",
-   "text": "ריקודים איטיים ברחובות עיירה קטנה, עם כובעי קש שמסתירים את הפנים. זה שונה מאוד מהפסטיבלים הרועשים. הגישה והחזרה עמוסות, אז בדקי את הרכבת האחרונה לטויאמה לפני שאת יוצאת.",
+   "region": "kanazawa",
    "url": "https://activityjapan.com/feature/summer-festival/"
   },
   {
+   "id": "kishiwada-danjiri",
+   "name": "Kishiwada Danjiri Festival",
+   "local": "岸和田だんじり祭",
+   "en": "Kishiwada Float Festival",
+   "where": "Kishiwada, Osaka",
+   "region": "osaka",
+   "months": [
+    9
+   ],
+   "type": "culture",
+   "when": "The weekend before Respect for the Aged Day",
+   "text": "Heavy wooden floats are pulled at a run and swung round street corners while carpenters dance on top.",
+   "tip": "Stand well back at corners, or watch from a paid seat.",
+   "url": "https://www.inyourpocket.com/osaka/kishiwada-danjiri-matsuri_31754e"
+  },
+  {
    "id": "nagasaki-kunchi",
-   "name": "נגסאקי קונצ'י",
+   "name": "Nagasaki Kunchi",
+   "where": "Nagasaki",
+   "when": "7-9 October every year",
+   "text": "Suwa Shrine's festival, with Chinese and European influences from open-port days. Main venue seats sell ahead.",
+   "tip": "Groups also perform in the streets, free to watch.",
    "local": "長崎くんち",
    "en": "Nagasaki Kunchi",
-   "where": "נגסאקי",
-   "region": "kyushu-north",
    "months": [
     10
    ],
-   "when": "7-9 באוקטובר, קבוע כל שנה",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "הפסטיבל של מקדש סווה, עם מופעים שמושפעים מסין ומאירופה, זכר לימי הנמל הפתוח. מושבים במקומות הראשיים נמכרים מראש, אבל קבוצות מופיעות גם ברחובות העיר, ושם אפשר לראות בלי כרטיס.",
+   "region": "kyushu-north",
    "url": "https://watabi.org/articles/japan-festivals-2027"
   },
   {
    "id": "takayama-autumn",
-   "name": "פסטיבל הסתיו של טאקאיאמה",
+   "name": "Takayama Autumn Festival",
+   "where": "Takayama",
+   "when": "9-10 October every year",
+   "text": "Decorated floats in the old town in mild weather. In 2027 it lands on a long weekend.",
+   "tip": "Book a room months ahead, or day-trip from another city.",
    "local": "秋の高山祭",
    "en": "Takayama Autumn Festival",
-   "where": "טאקאיאמה",
-   "region": "japan-alps",
    "months": [
     10
    ],
-   "when": "9-10 באוקטובר, קבוע כל שנה",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "עגלות מקושטות ברחובות העיר הישנה, בעונה נעימה. ב-2027 זה נופל בסוף שבוע ארוך, אז חדר בעיר צריך לסגור חודשים מראש או לבוא ליום מעיר אחרת.",
+   "region": "japan-alps",
    "url": "https://watabi.org/articles/japan-festivals-2027"
   },
   {
    "id": "kawagoe-festival",
-   "name": "פסטיבל קאוואגואה",
+   "name": "Kawagoe Festival",
+   "where": "Kawagoe, near Tokyo",
+   "when": "Usually third October weekend; by that rule 16-17 October 2027",
+   "text": "Tall floats carrying musicians move between old storehouses. An easy day trip from Tokyo, with sweet potato treats.",
+   "tip": "Arrive before noon and leave before the station jams.",
    "local": "川越まつり",
    "en": "Kawagoe Festival",
-   "where": "קאוואגואה, ליד טוקיו",
-   "region": "nikko-kawagoe",
    "months": [
     10
    ],
-   "when": "בדרך כלל בסוף השבוע השלישי של אוקטובר. ב-2027 לפי הכלל: 16-17",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "עגלות גבוהות עם נגנים בין בתי המחסן הישנים של קאוואגואה. יום טיול קל מטוקיו. תגיעי לפני הצהריים, תאכלי מתוקים מבטטה, ותצאי לפני שהתחנה נסתמת.",
+   "region": "nikko-kawagoe",
    "url": "https://watabi.org/articles/japan-festivals-2027"
   },
   {
    "id": "kurama-fire",
-   "name": "פסטיבל האש של קוראמה",
+   "name": "Kurama Fire Festival",
+   "where": "Kurama, north Kyoto",
+   "when": "22 October every year",
+   "text": "Huge torches are carried through a mountain village at night. The street is narrow, crowds are directed and the train queue home is long.",
+   "tip": "Too much? Jidai Matsuri, a costume parade, is in town that day.",
    "local": "鞍馬の火祭",
    "en": "Kurama Fire Festival",
-   "where": "קוראמה, צפון קיוטו",
-   "region": "kyoto-north",
    "months": [
     10
    ],
-   "when": "22 באוקטובר, קבוע כל שנה",
-   "confirmed2027": false,
    "type": "fire",
-   "text": "לפידי ענק נישאים בערב בכפר ההררי קוראמה. הרחוב צר והקהל מוכוון לפי הוראות, וההמתנה לרכבת חזרה ארוכה. אם זה נשמע לך הרבה, באותו יום יש בעיר את ג'ידאי מאטסורי, תהלוכה בתלבושות.",
+   "region": "kyoto-north",
    "url": "https://watabi.org/articles/japan-festivals-2027"
   },
   {
    "id": "jimbocho-books",
-   "name": "יריד הספרים הישנים בג'ימבוצ'ו",
+   "name": "Kanda Used Book Festival",
+   "where": "Jimbocho, Tokyo",
+   "when": "Usually autumn",
+   "text": "Once a year the district's bookshops set up street stalls. Fun even without reading Japanese: posters, postcards, old art and photo books.",
+   "tip": "Add a plate of curry, a local speciality.",
    "local": "神田古本まつり",
    "en": "Kanda Used Book Festival",
-   "where": "ג'ימבוצ'ו, טוקיו",
-   "region": "tokyo-east",
    "months": [
     10,
     11
    ],
-   "when": "בדרך כלל בסתיו",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "פעם בשנה חנויות הספרים של הרובע מוציאות דוכנים לרחוב. נעים לשוטט גם בלי לקרוא יפנית: כרזות, גלויות, ספרי צילום ואמנות ישנים. שלבי עם צלחת קארי, שהרובע ידוע בו.",
+   "region": "tokyo-east",
    "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA"
   },
   {
    "id": "saijo-sake-matsuri",
-   "name": "פסטיבל הסאקה של סאיג'ו",
+   "name": "Saijo Sake Festival",
+   "where": "Saijo, Hiroshima",
+   "when": "Usually the second weekend of October",
+   "text": "The brewery street by the station closes to traffic and fills with stalls and shows. Very crowded.",
+   "tip": "To see the breweries quietly, come another week.",
    "local": "西条酒まつり",
    "en": "Saijo Sake Festival",
-   "where": "סאיג'ו, הירושימה",
-   "region": "hiroshima-okayama",
    "months": [
     10
    ],
-   "when": "בדרך כלל בסוף השבוע השני של אוקטובר",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "רחוב המבשלות שליד התחנה נסגר לתנועה ומתמלא בדוכנים והופעות. צפוף מאוד. אם בא לך לראות את המבשלות בשקט, בואי בשבוע אחר.",
+   "region": "hiroshima-okayama",
    "url": "http://www.sakematsuri.com/"
   },
   {
+   "id": "kyoto-jidai",
+   "name": "Jidai Matsuri",
+   "local": "時代祭",
+   "en": "Festival of the Ages",
+   "where": "Kyoto",
+   "region": "kyoto",
+   "months": [
+    10
+   ],
+   "type": "culture",
+   "when": "22 October every year, later if it rains",
+   "text": "A long costume parade through Kyoto's history, from the Imperial Palace to Heian Shrine.",
+   "tip": "Kurama's fire festival is that evening, but choose one if tired.",
+   "url": "https://ja.kyoto.travel/event/major/jidai/"
+  },
+  {
    "id": "karatsu-kunchi",
-   "name": "קראצו קונצ'י",
+   "name": "Karatsu Kunchi",
+   "where": "Karatsu, near Fukuoka",
+   "when": "Usually 2-4 November",
+   "text": "Giant floats shaped like helmets, fish and animals are hauled to rhythmic shouts. A day trip from Fukuoka by train.",
+   "tip": "3 November is a national holiday, so probably the busiest day.",
    "local": "唐津くんち",
    "en": "Karatsu Kunchi",
-   "where": "קראצו, ליד פוקואוקה",
-   "region": "kyushu-north",
    "months": [
     11
    ],
-   "when": "בדרך כלל 2-4 בנובמבר",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "עגלות ענקיות בצורת קסדות, דגים וחיות, שנגררות ברחובות בקריאות קצב. אפשר לעשות את זה כיום מפוקואוקה ברכבת. ב-3 בנובמבר יש חג לאומי, אז הוא כנראה הצפוף מכולם.",
+   "region": "kyushu-north",
    "url": "https://www.tabix.co.jp/domestic/special/festival/"
   },
   {
    "id": "izumo-kamiari",
-   "name": "חודש האלים באיזומו",
+   "name": "Kamiari Festival, Izumo Taisha",
+   "where": "Izumo, Shimane",
+   "when": "Gods welcomed 7 November 2027 at 19:00, farewell on the 14th",
+   "text": "Tradition says Japan's gods gather here, greeted with fire on Inasa beach and a procession to the shrine. Cold, with no seats.",
+   "tip": "Arrive around 17:00. No flash photography.",
    "local": "出雲大社 神在祭",
    "en": "Kamiari Festival, Izumo Taisha",
-   "where": "איזומו, שימאנה",
-   "region": "sanin",
    "months": [
     11
    ],
-   "when": "קבלת האלים ב-7 בנובמבר 2027 ב-19:00, והפרידה ב-14",
-   "confirmed2027": true,
    "type": "temple",
-   "text": "לפי המסורת האלים מכל יפן מתכנסים באיזומו, ומקבלים את פניהם באש בחוף אינאסה ובתהלוכה למקדש. קר ואין מקומות ישיבה, אז תגיעי בסביבות 17:00. אסור לצלם עם פלאש.",
+   "region": "sanin",
    "url": "https://watabi.org/articles/izumo-kamiarizuki-guide"
   },
   {
    "id": "takachiho-kagura",
-   "name": "ריקודי הקגורה בטקאצ'יהו",
+   "name": "Takachiho Night Kagura",
+   "where": "Takachiho, Miyazaki",
+   "when": "Every evening all year, in a hall by the shrine",
+   "text": "Masked dances about the sun goddess who hid in a cave. The evening show presents four of 33 pieces.",
+   "tip": "It is in the mountains, so book a bed in town first.",
    "local": "高千穂の夜神楽",
    "en": "Takachiho Yokagura",
-   "where": "טקאצ'יהו, מיאזאקי",
-   "region": "kyushu-south",
    "months": [
     11,
     12
    ],
-   "when": "בכל ערב בשנה באולם שליד המקדש",
-   "confirmed2027": false,
    "type": "temple",
-   "text": "ריקודי מסכות על אלת השמש שהסתתרה במערה. בהופעה הערבית רואים ארבעה מתוך 33 קטעים. זה בהרים, אז סגרי לינה בעיירה לפני שאת הולכת על זה.",
+   "region": "kyushu-south",
    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%8D%83%E7%A9%82%E3%81%AE%E5%A4%9C%E7%A5%9E%E6%A5%BD"
   },
   {
    "id": "chichibu-night-festival",
-   "name": "פסטיבל הלילה של צ'יצ'יבו",
+   "name": "Chichibu Night Festival",
+   "where": "Chichibu, Saitama",
+   "when": "2-3 December every year",
+   "text": "Lantern-lit floats and winter fireworks in a mountain town. The evening of the 3rd is the main and busiest one.",
+   "tip": "Plan your way back to Tokyo, expect long queues and dress warmly.",
    "local": "秩父夜祭",
    "en": "Chichibu Night Festival",
-   "where": "צ'יצ'יבו, סאיטאמה",
-   "region": "nikko-kawagoe",
    "months": [
     12
    ],
-   "when": "2-3 בדצמבר, קבוע כל שנה",
-   "confirmed2027": false,
    "type": "lights",
-   "text": "עגלות מוארות בפנסים וזיקוקי חורף בעיירה בהרים. הערב של ה-3 הוא העיקרי וגם הצפוף. בדקי מראש איך את חוזרת לטוקיו, כי התור לרכבת ארוך, ותתלבשי חם.",
+   "region": "nikko-kawagoe",
    "url": "https://watabi.org/articles/japan-festivals-2027"
   },
   {
    "id": "kitano-tenjin-market",
-   "name": "יריד טנג'ין בקיטאנו",
+   "name": "Tenjin Market at Kitano Tenmangu",
+   "where": "Kyoto",
+   "when": "The 25th of every month; December and January are biggest",
+   "text": "Stalls of antiques, old crockery, used clothes and food around the shrine, one of Kyoto's two great markets. Good for souvenirs.",
+   "tip": "In December and January go in the morning.",
    "local": "北野天満宮 天神市",
    "en": "Tenjin-san Market, Kitano Tenmangu",
-   "where": "קיוטו",
-   "region": "kyoto-north",
    "months": [
     12,
     1
    ],
-   "when": "ב-25 בכל חודש. היריד של דצמבר ושל ינואר הם הגדולים",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "דוכנים של עתיקות, כלים ישנים, בגדים משומשים ואוכל סביב מקדש קיטאנו. אחד משני הירידים הגדולים של קיוטו. ב-25 בדצמבר ובינואר צפוף במיוחד, אז בואי בבוקר. מקום טוב למזכרות בתקציב קטן.",
+   "region": "kyoto-north",
    "url": "https://ja.kyoto.travel/event/single.php?event_id=9232"
-  }
- ],
- "months": [
-  {
-   "m": 1,
-   "headline": "קר, בהיר וזול יחסית אחרי החגים",
-   "text": "בטוקיו ובקנסאי קר ולרוב יבש, ובהוקאידו ובאלפים יש שלג עמוק. אחרי השבוע הראשון המקדשים רגועים. זמן טוב לראמן ולתבשילי סיר, לבתים המושלגים של שיראקאווה-גו ולשריפת ההר בנארה.",
-   "go": [
-    "japan-alps",
-    "nara-koya",
-    "hokkaido",
-    "kyushu-north"
-   ]
-  },
-  {
-   "m": 2,
-   "headline": "שלג בצפון, פנסים בדרום",
-   "text": "פסטיבל השלג בסאפורו, אור הנרות באוטארו, פנסי נגסאקי ובקתות השלג ביוקוטה. בהוקאידו זו עונת הסרטנים, ובקיושו קר פחות. שזיפים פורחים במיטו וביוקוהמה. ב-2027 רוב פסטיבלי השלג והפנסים קודמים לנחיתה שלך, אבל השזיפים עוד מחכים.",
-   "go": [
-    "hokkaido",
-    "kyushu-north",
-    "tohoku",
-    "nikko-kawagoe",
-    "kamakura-yokohama"
-   ],
-   "avoid": "לינה בסאפורו בשבוע הפסטיבל בלי הזמנה מוקדמת"
-  },
-  {
-   "m": 3,
-   "headline": "שזיפים ואחר כך דובדבנים",
-   "text": "מזג האוויר מתרכך, ובדרך כלל בסוף החודש הדובדבנים מתחילים מהדרום. אומיזוטורי בנארה בשבועיים הראשונים. המחירים עולים ככל שהפריחה מתקרבת. קיושו והחוף של ים סטו נעימים להליכה.",
-   "go": [
-    "nara-koya",
-    "kyushu-south",
-    "kobe-himeji",
-    "hiroshima-okayama",
-    "nikko-kawagoe"
-   ]
-  },
-  {
-   "m": 4,
-   "headline": "אביב נעים, הרבה אנשים",
-   "text": "אחד החודשים הנוחים להליכה. הדובדבנים באזורים הנמוכים בתחילת החודש, ובטוהוקו ובהרים מאוחר יותר. יש תותים, ופסטיבלי עגלות באינויאמה ובטאקאיאמה. מ-29 מתחיל שבוע הזהב.",
-   "go": [
-    "kyoto",
-    "japan-alps",
-    "nagoya-ise",
-    "hiroshima-okayama",
-    "tohoku"
-   ],
-   "avoid": "29 באפריל והלאה"
-  },
-  {
-   "m": 5,
-   "headline": "תחכי שיעבור שבוע הזהב",
-   "text": "אחרי ה-5 במאי מזג האוויר מצוין, ירוק ולא חם מדי, והמחירים נרגעים. סאנג'ה באסאקוסה ואאוי בקיוטו באמצע החודש. זמן טוב לתה טרי באוג'י, לכפרים ולאיים של שיקוקו.",
-   "go": [
-    "tokyo-east",
-    "kyoto-biwa",
-    "kanazawa",
-    "nikko-kawagoe",
-    "shikoku"
-   ],
-   "avoid": "1-5 במאי"
-  },
-  {
-   "m": 6,
-   "headline": "גשם כמעט בכל מקום",
-   "text": "עונת הגשמים ברוב יפן, עם לחות שעולה. הוקאידו כמעט לא מושפעת ונעימה. אם את בכל זאת בקנזאווה או בקמקורה, ההורטנזיות במקדשים יפות, ומוזיאונים ושווקים מקורים מצילים את היום.",
-   "go": [
-    "hokkaido",
-    "kanazawa",
-    "kamakura-yokohama",
-    "tokyo-west"
-   ]
-  },
-  {
-   "m": 7,
-   "headline": "הוקאידו, בלי להתלבט",
-   "text": "בדרום ובמרכז חם ולח מאוד. בהוקאידו קריר יותר, זו עונה של מלון, תירס וחלב, והלבנדר בפורנו בשיא, בדרך כלל באמצע החודש. מי שרוצה את גיון בקיוטו צריכה לקחת בחשבון חום כבד.",
-   "go": [
-    "hokkaido",
-    "tohoku",
-    "japan-alps",
-    "kyoto"
-   ],
-   "avoid": "טיול ברגל בקיוטו בצהריים"
-  },
-  {
-   "m": 8,
-   "headline": "חום, אובון ומחירים",
-   "text": "החודש הכי קשה בטוקיו, בקנסאי ובקיושו. הוקאידו הנוחה ביותר, עם שווקי דגים, קיפודי ים ומלון. פסטיבלי הקיץ הגדולים של טוהוקו בתחילת החודש, אבל חם גם שם. באמצע החודש אובון, אז סגרי הכול מוקדם.",
-   "go": [
-    "hokkaido",
-    "tohoku",
-    "japan-alps",
-    "shikoku"
-   ],
-   "avoid": "מעברים בין ערים באובון"
-  },
-  {
-   "m": 9,
-   "headline": "עדיין חם בדרום, טייפונים",
-   "text": "בתחילת החודש עוד קיץ בדרום, ויש סיכון לטייפון שמשבש טיסות ורכבות. הוקאידו נעימה עם קציר סתווי. אוווארה בטויאמה בתחילת החודש. כרטיסים גמישים שווים את זה.",
-   "go": [
-    "hokkaido",
-    "tohoku",
-    "kanazawa",
-    "japan-alps"
-   ]
-  },
-  {
-   "m": 10,
-   "headline": "סתיו, החודש שהכי שווה",
-   "text": "אוויר יבש ונוח, אגסים, ערמונים ודגי סנמה. קונצ'י בנגסאקי, פסטיבלי קאוואגואה וטאקאיאמה ואש בקוראמה. השלכת מתחילה בהוקאידו, בטוהוקו ובהרים.",
-   "go": [
-    "japan-alps",
-    "kyushu-north",
-    "kyoto",
-    "tohoku"
-   ]
-  },
-  {
-   "m": 11,
-   "headline": "שלכת בקיוטו ובנארה",
-   "text": "ימים קרירים וצבעים במקדשים, בדרך כלל בשיא בחצי השני של החודש. קיוטו עמוסה, אז תישני באוסקה ותצאי מוקדם. קראצו קונצ'י בתחילת החודש. בסאנין, באיזומו, זה בדרך כלל זמן טקסי חודש האלים.",
-   "go": [
-    "kyoto",
-    "nara-koya",
-    "sanin",
-    "fuji-hakone",
-    "hiroshima-okayama"
-   ],
-   "avoid": "מקדשים מפורסמים בקיוטו בצהרי סוף שבוע"
-  },
-  {
-   "m": 12,
-   "headline": "תאורות חורף ואוכל חם",
-   "text": "קר ובהיר בטוקיו ובקנסאי, עם תאורות בערים. פסטיבל הלילה בצ'יצ'יבו בתחילת החודש. באוקינאווה ובדרום קיושו מתון יותר. אמצע החודש רגוע וזול יחסית, ולקראת ראש השנה הרבה נסגר.",
-   "go": [
-    "tokyo-west",
-    "osaka",
-    "kyushu-south",
-    "okinawa",
-    "fuji-hakone"
-   ],
-   "avoid": "29 בדצמבר עד 3 בינואר"
   }
  ],
  "sources": [

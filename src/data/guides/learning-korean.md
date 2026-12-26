@@ -1,7 +1,6 @@
 ---
-title: "ללמוד קוריאנית"
-lead: "להתחיל מהאלפבית, להצטרף לקבוצה קבועה אחת, ולשלם לאוניברסיטה רק אם את באמת רוצה ללמוד כל יום."
-icon: "meet"
+title: "Learning Korean"
+lead: "Start with the alphabet, join one regular group, and pay for a university course only if you really want to study every day."
 checked: "2026-12-25"
 sources:
   - {title: "Seoul Global Center, Seoul Mediahub (Korean)", url: "https://mediahub.seoul.go.kr/archives/2016686", official: true}
@@ -12,65 +11,65 @@ sources:
   - {title: "Busan: free Korean classes, Spring 2026", url: "https://www.busan.go.kr/eng/bsnews01/1721456", official: true}
 ---
 
-## קודם ההאנגול
+## Hangul first
 
-האלפבית הקוריאני (한글) הוא ההשקעה הכי משתלמת: כמה ערבים, ופתאום את קוראת תפריטים, תחנות ושלטים. גם כשאת לא מבינה מה קראת, חצי מהמילים בבתי קפה הן אנגלית בתחפושת.
+The Korean alphabet (한글, hangeul) is the best investment: a few evenings, and suddenly you can read menus, stations and signs. Even when the meaning escapes you, half the words in cafés are English in disguise.
 
-## חינם או כמעט
+## Free or nearly free
 
-**המרכז הגלובלי של סיאול** (서울글로벌센터), [38 Jongno, ליד תחנת ג'ונגגאק](https://mediahub.seoul.go.kr/archives/2016686), פתוח שני עד שבת 9:00-18:00. השירותים בחינם, ויש שם תוכנית שילוב שמלמדת קוריאנית מהבסיס. זו התחנה הראשונה: שאלי איזה קורס פתוח עכשיו, ואם ויזת H-1 מתקבלת.
+**Seoul Global Center** (서울글로벌센터), [38 Jongno, by Jonggak station](https://mediahub.seoul.go.kr/archives/2016686), is open Monday to Saturday 9:00-18:00. Services are free, including an integration programme teaching Korean from scratch. Make it your first stop: ask which course is open now and whether H-1 visas are accepted.
 
-**KIIP, תוכנית השילוב החברתי** (사회통합프로그램) של משרד המשפטים:
+**KIIP, the Korea Immigration and Integration Program** (사회통합프로그램) of the Ministry of Justice:
 
-- [מיועדת לזרים שגרים בקוריאה ורוצים בהמשך מעמד](https://www.immigration.go.kr/immigration_eng/1869/subview.do) כמו תושבות קבע או אזרחות.
-- נרשמים באתר socinet.go.kr ועושים מבחן שיבוץ. הרמות 0 עד 4.
-- [הלימוד חינם, ומבחן השיבוץ עולה ₩38,000](https://www.data.go.kr/data/15161194/fileData.do?format=md).
+- [Aimed at foreigners living in Korea who want a later status](https://www.immigration.go.kr/immigration_eng/1869/subview.do) such as permanent residence or citizenship.
+- Sign up at socinet.go.kr and take a placement test. Levels run 0 to 4.
+- [Classes are free; the placement test costs ₩38,000](https://www.data.go.kr/data/15161194/fileData.do?format=md).
 
-==לא ברור אם בעלות H-1 יכולות להצטרף.== לפני שאת בונה על זה, התקשרי ל-1345.
+It is not clear whether H-1 holders can join. Call 1345 before counting on it.
 
-> **שימי לב:** קורס חינמי לזרים לא בהכרח פתוח לכל ויזה. [הקורסים החינמיים בבוסאן באביב 2026](https://www.busan.go.kr/eng/bsnews01/1721456), למשל, לא קיבלו H-1.
+> **Careful:** a free course for foreigners is not necessarily open to every visa. [Busan's free courses in spring 2026](https://www.busan.go.kr/eng/bsnews01/1721456), for example, did not accept H-1.
 
-## מכוני שפה באוניברסיטה
+## University language institutes
 
-זו הדרך המסודרת: כיתה קבועה, שעות רבות, ואנשים שאת רואה כל בוקר. היא גם היקרה.
+The structured route: a fixed class, many hours and faces you see every morning. Also the expensive one.
 
-**בוויזת חופשת עבודה מותר ללמוד [עד 6 חודשים](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf).** מחירים ומועדי הרשמה משתנים בין המוסדות, אז תשווי באתרים שלהם ושאלי כל אחד במפורש אם הוא מקבל H-1 ולאיזה אורך קורס.
+**On a working holiday visa you may study [for up to 6 months](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf).** Fees and registration dates differ, so compare websites and ask each school outright whether it accepts H-1, and for what course length.
 
-מכוני סג'ונג (세종학당) הם רשת של הממשלה הקוריאנית ללימוד השפה. אם יש לך זמן לפני הנסיעה, שאלי אם יש להם מסלול שמתאים לך. אל תניחי שיש כיתה בסיאול.
+King Sejong Institutes (세종학당, Sejong hakdang) are a Korean government network for teaching the language. If you have time before flying, ask whether they have a track for you. Do not assume there is a class in Seoul.
 
-## ללמוד מאנשים
+## Learning from people
 
-ערב חילופי שפות נותן את מה שקורס לא נותן: לדבר בקול, לטעות, ושמישהו יצחק איתך. שני ערבים קבועים עם ימים ומחירים נמצאים בעמוד [איך מכירים אנשים](/meeting-people/).
+A language exchange night gives what a course does not: speaking out loud, getting it wrong and laughing about it with someone. Two regular nights, with days and prices, are on [Meeting people](/meeting-people/).
 
-## איזה מסלול בשבילך
+## Which route suits you
 
-- **עובדת בשעות משתנות?** קבוצה פעם בשבוע וכרטיסיות בדרכים. קורס יומי יתנגש עם המשמרות.
-- **רוצה חברים וסדר?** קורס באוניברסיטה בתקופה שבה את לא עובדת הרבה.
-- **תקציב צפוף?** המרכז הגלובלי, ערב שפות ושוק. זה מסלול מכובד לגמרי.
+- **Working changing shifts?** A weekly group and flashcards on the go. A daily course will clash.
+- **Want friends and structure?** A university course in a light work period.
+- **Want to keep it free?** The Global Center, language night and the market. A perfectly respectable route.
 
-לפני הרשמה לכל קורס בדקי ארבעה דברים: כמה שעות בשבוע, איפה הכיתה ביחס לחדר שלך, באיזו שפה מלמדים מתחילות, ומה קורה לכסף אם את עוזבת באמצע.
+Before any course, check four things: hours per week, where the class is compared with your room, what language beginners are taught in, and what happens to your money if you leave midway.
 
-## אפליקציות
+## Apps
 
-- **Papago:** תרגום טקסט, קול ומצלמה. טוב לשרוד, פחות ללמוד.
-- **כרטיסיות:** אפליקציה כמו Anki, עם מילים שפגשת בעצמך השבוע. מילה מהגושיוון נדבקת יותר ממילה מרשימה.
-- אפליקציות שיעורים: בחרי אחת ותישארי איתה. שלוש במקביל זה תחביב של איסוף אפליקציות.
+- **Papago:** text, voice and camera translation. Good for getting by, less for learning.
+- **Flashcards:** an app such as Anki, with words you met that week. A word from your goshiwon sticks better than one from a list.
+- Lesson apps: pick one and stay with it.
 
-## TOPIK, אם את רוצה מטרה
+## TOPIK, if you want a goal
 
-TOPIK הוא מבחן הבקיאות הרשמי. [ב-2027 יש שש בחינות על נייר ושש במחשב](https://www.koreajoongangdaily.com/korea/schedule-for-2027-topik-announced-plans-for-future-tests-revealed/12896914): הראשונה על נייר ב-10 בינואר והראשונה במחשב ב-20 בפברואר, שתיהן עוד לפני הנחיתה שלך. בחינות הדיבור ב-20 במרץ, ב-12 ביוני וב-23 באוקטובר.
+TOPIK is the official proficiency test. [2027 has six paper and six computer sittings](https://www.koreajoongangdaily.com/korea/schedule-for-2027-topik-announced-plans-for-future-tests-revealed/12896914): the first paper one on 10 January and the first computer one on 20 February, both before you land. Speaking tests are on 20 March, 12 June and 23 October.
 
-את ההרשמה והאגרה בודקים באתר הרשמי של TOPIK. נרשמים מראש, אז אל תגלי את זה רק בשבוע הבחינה. אין שום חובה להיבחן. זה טוב למי שמתכננת להמשיך עם השפה או ללמוד בקוריאה.
+Check registration and fees on the official TOPIK site. You sign up in advance, so do not leave it to exam week. No need to sit it at all; it suits those who plan to continue with Korean or study in Korea.
 
-## תוכנית ריאלית
+## A realistic plan
 
-| מתי | מה | כמה |
+| When | What | How much |
 | --- | --- | --- |
-| שבועיים ראשונים | האנגול | 20 דקות ביום |
-| חודשים 1-3 | קורס או קבוצה, וערב שפות | פעמיים בשבוע |
-| חודשים 4-9 | להמשיך, ולדבר בשוק | 15 דקות ביום |
-| חודשים 10-12 | TOPIK אם בא לך | לפי התאריכים |
+| First two weeks | Hangul | 20 minutes a day |
+| Months 1-3 | Course or group, plus language night | Twice a week |
+| Months 4-9 | Keep going, talk at the market | 15 minutes a day |
+| Months 10-12 | TOPIK if you fancy it | By the dates |
 
-המטרה ההגיונית לשנה של עבודה וטיולים: להזמין, לשאול מחיר, להבין כיוונים ולנהל שיחה קצרה ועקומה עם מוכרת בשוק. זה הרבה.
+A sensible goal for a year of work and travel: order, ask a price, follow directions and hold a short, wobbly chat with a market seller. That is a lot.
 
-> **טיפ:** תבחרי דוכן או בית קפה קבוע ותגידי שם משפט חדש בכל ביקור. זה השיעור הכי זול בעיר.
+> **Tip:** pick a regular stall or café and try a new sentence each visit. The cheapest lesson in town.

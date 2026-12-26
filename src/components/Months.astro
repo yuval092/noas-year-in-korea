@@ -1,0 +1,7 @@
+---
+// The month strip. Tap a month to see why it scores the way it does, and what is on.
+import {MONTHS,LEVEL,bloom,why} from '../lib/months.mjs';const {levels,climate,on={},note}=Astro.props;const id='m'+Math.abs([...levels.join('')+(climate||[]).join()].reduce((a,x)=>(a*31+x.charCodeAt(0))|0,7)).toString(36);
+const text=i=>{const l=levels[i];const w=climate?.[i]?`${why(climate[i])}.`:'';const f=on[i+1]?.length?` On: ${on[i+1].join(', ')}.`:'';return`<b>${MONTHS[i]}: ${LEVEL[l].toLowerCase()}.</b> ${w[0]?.toUpperCase()||''}${w.slice(1)}${f}`};
+---
+<div class="mo" data-mo><ol>{levels.map((l,i)=><li><button type="button" data-m={i+1} aria-expanded="false" aria-controls={id} data-why={text(i)} aria-label={`${MONTHS[i]}: ${LEVEL[l]}`}><Fragment set:html={bloom(l)}/><span aria-hidden="true">{MONTHS[i][0]}</span></button></li>)}</ol><p class="why" id={id} aria-live="polite" hidden></p></div>
+{note&&<p class="s" style="margin-top:9px">{note}</p>}

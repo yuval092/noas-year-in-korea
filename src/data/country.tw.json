@@ -1,824 +1,842 @@
 {
  "id": "tw",
- "tagline": "אי אחד, הרבה בסיסים: מערב מהיר, מזרח איטי, שווקי לילה, מקדשים וחורף נוח יותר",
- "intro": [
-  "תחשבי על טאיוואן כעל שני צדדים. במערב נמצאות רוב הערים, והרכבת המהירה רצה מטאיפיי עד קאושיונג, אז קל להחליף בסיס. המזרח, מיילאן דרך הואליאן עד טאיטונג, עובד עם רכבת רגילה, בקצב איטי יותר ועם פחות אוטובוסים. שם כדאי לתת לכל מקום לפחות שני לילות. בחרי צד אחד כעיקר, ואל תנסי להקיף את האי.",
-  "בשישה עד עשרה ימים בחרי שניים או שלושה בסיסים: טאיפיי (משם ג'יופן, קילונג, יינגה ויילאן), טאינאן לאוכל ולמקדשים, ועוד אחד לפי הטעם: טאיצ'ונג בשביל לוגאנג ואגם השמש והירח, קאושיונג בשביל פינגטונג, או ג'יאיי בשביל אלישאן. **יש לך רק חמישה ימים?** טאיפיי וטאינאן מספיקות: שני לילות בכל אחת, וטיסה חזרה מקאושיונג חוסכת חצי יום.",
-  "המערב נוח בערך מנובמבר עד מרץ. המזרח נעים באביב ובסתיו, ובחורף הצפון והצפון-מזרח יכולים להיות אפורים וגשומים. בקיץ חם ולח, ועונת הטייפונים נמשכת עד תחילת הסתיו. ערוץ טארוקו עדיין משתקם מרעידת האדמה של 2024, אז אל תבני עליו את הטיול. פסטיבלי הפנסים של 2027 נופלים סביב הנחיתה שלך. הלאומי במיאולי נמשך עד 7 במרץ, אז אפשרי אבל צפוף לשבועות הראשונים. בחורף הבא זה יהיה נוח יותר."
+ "tagline": "One island, many bases: fast west, slow east, night markets",
+ "intro": "Think of Taiwan as two sides. The west has most cities and a fast train, so changing base is easy. The east is slower. Pick one side as your main one.",
+ "best": "Best from November to March in the west. July and August bring heat and typhoons.",
+ "months": [
+  {
+   "m": 1,
+   "headline": "Mild winter and holiday market",
+   "text": "Great for travel, coolish north, gentler south, ideal for Taipei and Tainan. The Dihua market and early cherry open late in the month, before the New Year wave.",
+   "avoid": null
+  },
+  {
+   "m": 2,
+   "headline": "Lantern month",
+   "text": "Lunar New Year runs 4-10 February, then lanterns in Miaoli, Pingxi, Taipei and Yanshui. You land in Seoul on the 21st, so most passes you by.",
+   "avoid": "4-10 February, closures and crowds"
+  },
+  {
+   "m": 3,
+   "headline": "Early spring",
+   "text": "The Miaoli lanterns run to 7 March and Mazu pilgrimages approach. A good time for cities and markets before the heat, especially Tainan for food and temples.",
+   "avoid": "27 February to 1 March weekend"
+  },
+  {
+   "m": 4,
+   "headline": "Tung blossom and pilgrimages",
+   "text": "Warming up. Tung flowers on Hakka hills and the Mazu pilgrimage usually fall in spring. Go out in the mornings, stay in at midday and leave room for changes.",
+   "avoid": "3-6 April holiday"
+  },
+  {
+   "m": 5,
+   "headline": "Getting sticky",
+   "text": "Ever hotter and more humid, with possibly heavy rain. Choose museums, night markets and teahouses, keep outdoor plans flexible and do one big thing a day.",
+   "avoid": null
+  },
+  {
+   "m": 6,
+   "headline": "Hot, with zongzi",
+   "text": "Dragon Boat Festival on the 9th brings zongzi. Not an ideal time to travel; if you do, evenings are best and midday belongs in museums or cafes.",
+   "avoid": "Long walks at midday"
+  },
+  {
+   "m": 7,
+   "headline": "Full summer, eastern festivals",
+   "text": "Very hot, humid, typhoon season, better skipped for normal travel. If here, there are the Amis harvest, Taitung balloons, Yilan folkgames and Daxi.",
+   "avoid": "Plans you cannot cancel"
+  },
+  {
+   "m": 8,
+   "headline": "Ghost month",
+   "text": "Still hot, still typhoons. Around 16 August the Ghost Festival brings street offerings and Keelung rites. Business and transport run normally. Check forecasts before long rides.",
+   "avoid": "Nature trips when a storm nears"
+  },
+  {
+   "m": 9,
+   "headline": "Full moon and barbecues",
+   "text": "Still hot, with typhoon risk. Mid-Autumn on the 15th means mooncakes and pavement barbecues. Stick to cities, markets and museums, and keep a spare day.",
+   "avoid": null
+  },
+  {
+   "m": 10,
+   "headline": "Slowly cooling",
+   "text": "Two long weekends, fireworks at Sun Moon Lake, Pride in Taipei and, from the 30th, Donggang's King Boat rites. Keep watching storm forecasts.",
+   "avoid": "9-11 and 23-25 October"
+  },
+  {
+   "m": 11,
+   "headline": "The good window opens",
+   "text": "Pleasant, especially centre and south. The King Boat rites end early in the month. Tainan for food and temples, Kaohsiung and Pingtung for easy days.",
+   "avoid": null
+  },
+  {
+   "m": 12,
+   "headline": "Gentle winter and lights",
+   "text": "Cool north, comfortable south. Christmasland in Banqiao, then New Year fireworks and huge crowds by Taipei 101. Bring an evening layer and an umbrella.",
+   "avoid": "24-26 December long weekend"
+  }
  ],
  "around": [
   {
-   "title": "טיסות מסיאול",
-   "text": "לטאיפיי טסים בערך שעתיים וחצי עד שעתיים וחמישים, ויש הרבה טיסות ישירות ביום מאינצ'ון. מגימפו יש טיסות לשדה סונגשאן (松山), ושני השדות האלה קרובים למרכז העיר. לקאושיונג יש טיסות ישירות, שלוש שעות בערך. אפשר לנחות בטאיפיי, לרדת ברכבת ולחזור מקאושיונג, בלי לנסוע שוב צפונה.",
+   "title": "Flights from Seoul",
+   "text": "About 2.5 to 3 hours to Taipei, with many daily flights from Incheon. Gimpo serves central Songshan. Kaohsiung is direct, about 3 hours, so you can land north and leave south.",
    "url": "https://biz.heraldcorp.com/article/10742443"
   },
   {
-   "title": "איזיקארד (悠遊卡)",
-   "text": "הכרטיס הבסיסי עולה NT$100, והסכום הזה לא מוחזר. קונים בחנויות נוחות, בתחנות ובמכונות בשדה התעופה. עובד במטרו, באוטובוסים עירוניים, ברכבת הרגילה, במוניות, במעבורות קצרות ובחנויות נוחות. המחיר נכון למאי 2024, וייתכן שהשתנה.",
+   "title": "EasyCard",
+   "text": "The card costs NT$100, non-refundable (May 2024 price). Buy at convenience stores, stations or the airport. It works on metro, city buses, ordinary trains, taxis, short ferries and shops.",
    "url": "https://taiwanderers.com/easycard-taiwan-guide/"
   },
   {
-   "title": "רכבת מהירה, רכבת רגילה ומחיר מוקדם",
-   "text": "המהירה (HSR) והרגילה (TRA) הן מערכות נפרדות, לפעמים בתחנות שונות. ברגילה משלמים באיזיקארד, במהירה קונים כרטיס. כרטיס מוקדם למהירה עולה 65%, 80% או 90% מהמחיר המלא, וההזמנה נפתחת 28 יום מראש, באתר, באפליקציה T-EX או בחנויות נוחות. המכסות מוגבלות, אז תזמיני כשהחלון נפתח.",
+   "title": "High-speed and ordinary trains",
+   "text": "HSR and TRA are separate systems, sometimes at different stations. EasyCard works on TRA; buy tickets for HSR. Early fares open 28 days ahead at 65-90% of full price.",
    "url": "https://supertaste.tvbs.com.tw/hot/362029"
   },
   {
-   "title": "Taiwan PASS ואוטובוסי 台灣好行",
-   "text": "לתיירים יש כרטיס של 3 ימים: ברכבת המהירה NT$2,800, ברגילה NT$2,500, כולל מטרו באחת מארבע ערים ושאטל לאזור טבע אחד מתוך 15. שווה רק אם את נוסעת הרבה בשלושה ימים. 台灣好行 הם אוטובוסי תיירים מתחנות רכבת לאתרים, פתרון טוב בלי רכב.",
+   "title": "Taiwan PASS and tourist buses",
+   "text": "A 3-day pass costs NT$2,800 with high-speed rail, NT$2,500 with ordinary, plus city metro and one nature shuttle. Worth it if you move a lot. Taiwan Tourist Shuttle buses help.",
    "url": "https://smiletaiwan.cw.com.tw/article/9035"
   },
   {
-   "title": "אופניים: YouBike",
-   "text": "בלי מספר טלפון טאיוואני בוחרים באפליקציה YouBike 2.0 ב-Single Rental: מאמתים במייל, מזינים דרכון וכרטיס אשראי. נתפסת מסגרת של NT$3,000, בלי חיוב. לפני הרכיבה הראשונה רושמים ביטוח על שמך. בסוף דוחפים את הגלגל לעמדה ומחכים לאישור.",
+   "title": "YouBike rentals",
+   "text": "Without a Taiwanese number, choose Single Rental in the YouBike 2.0 app with email, passport and card. NT$3,000 is held, not charged. Register insurance before riding; check docking confirms.",
    "url": "https://ctyeh.com/articles/16123"
   },
   {
-   "title": "קטנוע: אל תבני עליו",
-   "text": "יש הסדר בין טאיוואן לישראל להמרת רישיונות, אבל זה לא אומר שתיירת עם רישיון רכב יכולה לרכוב על קטנוע. צריך רישיון שמכסה דו-גלגלי ושמוכר בטאיוואן. בלי אישור ברור מתחנת הרישוי (監理所), תתכנני ברכבת, באוטובוס ובמונית.",
+   "title": "Scooters: do not count on it",
+   "text": "A licence exchange deal with Israel exists, but a car licence does not let a tourist ride a scooter. Without clear confirmation from a licensing office, use trains, buses and taxis.",
    "url": "https://www.roc-taiwan.org/uploads/sites/19/2020/09/Procedure-for-Exchanging-a-Taipei-Driving-License-for-an-Israeli-Driving-License.pdf"
   },
   {
-   "title": "טארוקו בלי רכב",
-   "text": "קו 310 יוצא מהואליאן בערך עשר פעמים ביום ומגיע רק עד מרכז המבקרים. כביש 8 פתוח בחלונות זמן קצרים. שביל Dekalun פתוח, ומערת הסנוניות, שביל שקדאנג ומקדש האביב הנצחי סגורים. בגשם כבד או אחריו תוותרי, ותבדקי באתר הפארק לפני שיוצאים.",
+   "title": "Taroko without a car",
+   "text": "Bus 310 leaves Hualien about ten times daily, only to the visitor centre. Highway 8 opens in short windows. Dekalun Trail is open; several main sights are closed. Skip after rain.",
    "url": "https://www.taiwanobsessed.com/is-taroko-gorge-open/"
   },
   {
-   "title": "רכבת היער של אלישאן",
-   "text": "הכרטיסים לקו מג'יאיי (嘉義) לאלישאן נמכרים מראש ונגמרים מהר, אז אם זה חשוב לך, תשימי תזכורת להזמין.",
+   "title": "Alishan Forest Railway",
+   "text": "Tickets for the line from Chiayi to Alishan sell in advance and go fast. If it matters to you, set a reminder to book.",
    "url": "https://taiwanderers.com/taiwan-train-railway-guide/"
   }
  ],
  "practical": [
   {
-   "title": "כניסה עם דרכון ישראלי",
-   "text": "ישראלים פטורים מוויזה לעד 90 יום. צריך דרכון רגיל עם תוקף של חצי שנה לפחות מיום הכניסה, וכרטיס טיסה מאושר ליציאה מטאיוואן. אי אפשר להאריך, חוץ ממקרים חריגים.",
+   "title": "Entering on an Israeli passport",
+   "text": "Visa-free for up to 90 days, usually no extension. You need an ordinary passport valid six months from entry and a confirmed ticket out.",
    "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html"
   },
   {
-   "title": "כרטיס הגעה אונליין",
-   "text": "ממלאים את כרטיס ההגעה באתר twac.immigration.gov.tw בתוך שבעת הימים שלפני הנחיתה. תעשי את זה מסיאול, לפני הטיסה.",
+   "title": "Online arrival card",
+   "text": "Fill it in at twac.immigration.gov.tw within the seven days before landing. Do it from Seoul before you fly.",
    "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html"
   },
   {
-   "title": "כסף והחזר מס",
-   "text": "המטבע הוא דולר טאיוואני (NT$), ובשווקים תצטרכי מזומן. קנייה של NT$2,000 ומעלה באותה חנות (עם שלט TRS) ובאותו יום מזכה בהחזר מס, בפועל בערך 4%. קחי דרכון. מוציאים את הסחורה בתוך 90 יום, ומטפלים בהחזר בחנות או בדלפק בשדה לפני הצ'ק-אין.",
+   "title": "Cash and tax refunds",
+   "text": "Carry Taiwan dollars for markets. Spend NT$2,000 or more in one TRS shop in a day for about 4% back. Bring your passport, leave within 90 days, claim before check-in.",
    "url": "https://uk.trip.com/guide/info/tax-free-taiwan.html"
   },
   {
-   "title": "ימי טייפון",
-   "text": "כשסופה מתקרבת הרשויות המקומיות מכריזות על יום בלי עבודה ולימודים (停班停課), ואתרים, פסטיבלים ותחבורה עלולים להיעצר. ביולי 2026 פסטיבל הילדים ביילאן נסגר לכמה ימים בגלל טייפון. תעקבי אחרי התחזית, תזמיני לינה עם ביטול ותשאירי יום גמיש.",
+   "title": "Typhoon days",
+   "text": "Authorities may cancel work and school, stopping sights, festivals and transport. In July 2026 a Yilan festival closed for days. Watch forecasts, book cancellable rooms and keep a spare day.",
    "url": "https://udn.com/news/story/7266/9622793"
   },
   {
-   "title": "סים ו-eSIM",
-   "text": "תקני eSIM לטאיוואן עוד בסיאול, או סים תיירים בדלפקים בשדה התעופה. ודאי שהטלפון שלך תומך ב-eSIM ולא נעול לחברה. שימי לב שחבילת נתונים בלבד לא נותנת מספר טאיוואני, וחלק מהאפליקציות דורשות כזה."
+   "title": "SIM and eSIM",
+   "text": "Buy a Taiwan eSIM in Seoul or a tourist SIM at the airport. Check your phone is unlocked. Data-only plans give no local number, which some apps require.",
+   "url": null
   },
   {
-   "title": "ראש השנה הסיני סוגר דברים",
-   "text": "ב-2027 החופשה היא 4 עד 10 בפברואר. הרבה חנויות, ברים ומסעדות נסגרים לכמה ימים לפחות, ובערב החג (5.2) רבים סוגרים מוקדם. לינה ותחבורה מזמינים הרבה לפני.",
+   "title": "Lunar New Year closures",
+   "text": "In 2027 the holiday is 4-10 February. Many shops, bars and restaurants close for days, some early on the 5th. Book lodging and transport well ahead.",
    "url": "https://taiwanderers.com/taiwan-taipei-february-events-festivals/"
   },
   {
-   "title": "טקסים ופסטיבלים מקומיים",
-   "text": "בחגי הקציר של העמים הילידים ובתהלוכות מקדשים את אורחת. תשאלי לפני שאת מצלמת אנשים, תעמדי איפה שמכוונים אותך ואל תיכנסי לתוך הטקס.",
+   "title": "Ceremonies and local festivals",
+   "text": "At Indigenous harvest festivals and temple processions you are a guest. Ask before photographing people, stand where directed and stay out of the ritual.",
    "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
   }
  ],
  "holidays": [
   {
-   "name": "ראש השנה הסיני",
+   "name": "Lunar New Year",
    "local": "農曆春節",
-   "date": "4-10 בפברואר 2027",
+   "date": "4-10 February 2027",
    "month": 2,
-   "confirmed": true,
-   "text": "השבוע הכי בעייתי לטיול: סגירות, רכבות מלאות ומשפחות בדרכים. אם את שם, תישארי בעיר אחת ותבדקי כל מקום מראש.",
+   "text": "The hardest week to travel: closures, full trains and families moving. If there, stay in one city and check everything.",
    "url": "https://www.ettoday.net/news/20260521/3169805.htm"
   },
   {
-   "name": "יום הזיכרון 228",
+   "name": "228 Peace Memorial Day",
    "local": "和平紀念日",
-   "date": "27 בפברואר עד 1 במרץ 2027",
+   "date": "27 February to 1 March 2027",
    "month": 2,
-   "confirmed": true,
-   "text": "סוף שבוע ארוך. כדאי להזמין רכבות ולינה מוקדם.",
+   "text": "A long weekend. Book trains and lodging early.",
    "url": "https://www.ettoday.net/news/20260521/3169805.htm"
   },
   {
-   "name": "יום הילדים וצ'ינגמינג",
+   "name": "Children's Day and Qingming",
    "local": "兒童節及清明節",
-   "date": "3-6 באפריל 2027",
+   "date": "3-6 April 2027",
    "month": 4,
-   "confirmed": true,
-   "text": "ארבעה ימים שבהם משפחות עולות לקברים ומטיילות. תצפי לעומס בתחבורה.",
+   "text": "Four days of family grave visits and trips. Expect busy transport.",
    "url": "https://www.ettoday.net/news/20260521/3169805.htm"
   },
   {
-   "name": "חג העבודה",
+   "name": "Labour Day",
    "local": "勞動節",
-   "date": "30 באפריל עד 1 במאי 2027",
+   "date": "30 April to 2 May 2027",
    "month": 5,
-   "confirmed": true,
-   "text": "סוף שבוע ארוך. להזמין מראש.",
+   "text": "A long weekend. Book ahead.",
    "url": "https://www.ettoday.net/news/20260521/3169805.htm"
   },
   {
-   "name": "פסטיבל סירות הדרקון",
+   "name": "Dragon Boat Festival",
    "local": "端午節",
-   "date": "9 ביוני 2027",
+   "date": "9 June 2027",
    "month": 6,
-   "confirmed": true,
-   "text": "אוכלים זונגדזה (粽子), אורז דביק בעלים. יום חופש, אז התנועה הפנימית עולה.",
+   "text": "People eat zongzi, sticky rice in leaves. A day off, so local travel rises.",
    "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
   },
   {
-   "name": "חג אמצע הסתיו",
+   "name": "Mid-Autumn Festival",
    "local": "中秋節",
-   "date": "15 בספטמבר 2027",
+   "date": "15 September 2027",
    "month": 9,
-   "confirmed": true,
-   "text": "עוגות ירח ומנגלים משפחתיים ברחוב. יום חופש.",
+   "text": "Mooncakes and family barbecues in the street. A day off.",
    "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
   },
   {
-   "name": "היום הלאומי",
+   "name": "Teachers' Day",
+   "local": "教師節",
+   "date": "28 September 2027",
+   "month": 9,
+   "text": "A Tuesday holiday. Temples to Confucius hold ceremonies.",
+   "url": "https://udn.com/news/story/7266/9518578"
+  },
+  {
+   "name": "National Day",
    "local": "國慶日",
-   "date": "9-11 באוקטובר 2027",
+   "date": "9-11 October 2027",
    "month": 10,
-   "confirmed": true,
-   "text": "טקסים בטאיפיי סביב ארמון הנשיאות, וייתכנו כבישים סגורים.",
+   "text": "Ceremonies around the Presidential Office in Taipei, with possible road closures.",
    "url": "https://www.ettoday.net/news/20260521/3169805.htm"
   },
   {
-   "name": "יום שחרור טאיוואן",
+   "name": "Retrocession Day",
    "local": "台灣光復暨金門古寧頭大捷紀念日",
-   "date": "23-25 באוקטובר 2027",
+   "date": "23-25 October 2027",
    "month": 10,
-   "confirmed": true,
-   "text": "עוד סוף שבוע ארוך. להזמין מראש.",
+   "text": "Another long weekend. Book ahead.",
    "url": "https://www.ettoday.net/news/20260521/3169805.htm"
   },
   {
-   "name": "יום החוקה",
+   "name": "Constitution Day",
    "local": "行憲紀念日",
-   "date": "24-26 בדצמבר 2027",
+   "date": "24-26 December 2027",
    "month": 12,
-   "confirmed": true,
-   "text": "סוף שבוע ארוך בסוף השנה. לינה בעיר כדאי לסגור מוקדם.",
+   "text": "A year-end long weekend. Book city lodging early.",
    "url": "https://www.ettoday.net/news/20260521/3169805.htm"
+  },
+  {
+   "name": "New Year",
+   "local": "開國紀念日",
+   "date": "31 December 2027 to 2 January 2028",
+   "month": 12,
+   "text": "Friday off in place of 1 January, so a three-day weekend.",
+   "url": "https://udn.com/news/story/7266/9518578"
   }
  ],
  "festivals": [
   {
    "id": "dihua-new-year-market",
-   "name": "שוק החג ברחוב דיהואה",
+   "name": "Dihua Street New Year Market",
+   "where": "Dadaocheng, Taipei",
+   "when": "Usually mid-January to early February. The 2027 market is before you land",
+   "text": "The old merchant street fills with New Year food stalls. Taste as you walk and buy something small.",
+   "tip": "Go on a weekday morning.",
    "local": "迪化街年貨大街",
    "en": "Dihua Street Lunar New Year Market",
-   "where": "דאדאוצ'נג, טאיפיי",
-   "region": "taipei",
    "months": [
     1,
     2
    ],
-   "when": "בדרך כלל מאמצע ינואר עד תחילת פברואר. התאריכים המדויקים ל-2027 טרם אושרו.",
-   "confirmed2027": false,
    "type": "food",
-   "text": "רחוב הסוחרים הישן מתמלא בדוכנים של מצרכים לראש השנה. זה הזמן לטעום תוך כדי הליכה ולקנות משהו קטן לקחת. תגיעי ביום חול ובשעות הבוקר, כי בסופי שבוע לפני החג הצפיפות כבדה. ב-2027 השוק קודם לנחיתה שלך.",
-   "url": "https://taiwanderers.com/taiwan-taipei-february-events-festivals/"
-  },
-  {
-   "id": "taipei-lantern",
-   "name": "פסטיבל הפנסים של טאיפיי",
-   "local": "台北燈節",
-   "en": "Taipei Lantern Festival",
-   "where": "לאורך רחוב Zhonghua, מתחנת Beimen לשימנדינג",
    "region": "taipei",
-   "months": [
-    2
-   ],
-   "when": "2027: תאריכים טרם אושרו, כנראה כשבועיים בפברואר.",
-   "confirmed2027": false,
-   "type": "lights",
-   "text": "תערוכת פנסים חינמית ברחוב, בתוך העיר. נוח מאוד כי אפשר להגיע במטרו, להסתובב שעה בערב ולהמשיך לאכול בשימנדינג. אם אין לך זמן ליום שלם במיאולי, זו החלופה הקלה.",
-   "url": "https://taiwanderers.com/taiwan-taipei-february-events-festivals/"
-  },
-  {
-   "id": "taiwan-lantern-miaoli",
-   "name": "פסטיבל הפנסים הלאומי",
-   "local": "台灣燈會",
-   "en": "Taiwan Lantern Festival",
-   "where": "הוולונג, מחוז מיאולי, ליד תחנת HSR",
-   "region": "hsinchu-miaoli",
-   "months": [
-    2,
-    3
-   ],
-   "when": "20 בפברואר עד 7 במרץ 2027. טקס ההדלקה ב-20.2 בשעה 19:00.",
-   "confirmed2027": true,
-   "type": "lights",
-   "text": "האירוע הגדול של השנה: פנס מרכזי בגובה 23 מטר בצורת יעל טאיוואני, לכבוד שנת העז, ועוד מאות עבודות ואזורי תאורה. תגיעי לפני החשכה ותבחרי ערב באמצע השבוע. בערב הפתיחה ובסופי שבוע יהיה דחוס.",
-   "url": "https://www.cna.com.tw/news/aloc/202612230240.aspx"
-  },
-  {
-   "id": "pingxi-sky-lanterns",
-   "name": "פנסים מעופפים בפינגשי",
-   "local": "平溪天燈節",
-   "en": "Pingxi Sky Lantern Festival",
-   "where": "שיפן ופינגשי, ניו טאיפיי",
-   "region": "jiufen-keelung",
-   "months": [
-    2
-   ],
-   "when": "התאריכים עוד לא סופיים: בשיפן 17 או 20 בפברואר, בפינגשי 27 בפברואר. תוודאי לפני שאת מתכננת.",
-   "confirmed2027": false,
-   "type": "lights",
-   "text": "שחרור המוני של פנסי נייר לשמיים בכפרי ההרים, בערך בין 18:00 ל-21:00. ההשתתפות חינם, אבל צריך לאסוף כרטיסים מוקדם באותו יום. הצפיפות קיצונית, אז תצאי בצהריים ותתכנני איך חוזרים.",
-   "url": "https://taiwanderers.com/taiwan-taipei-february-events-festivals/"
-  },
-  {
-   "id": "yanshui-beehive",
-   "name": "זיקוקי הכוורת של ינשווי",
-   "local": "鹽水蜂炮",
-   "en": "Yanshui Beehive Fireworks Festival",
-   "where": "ינשווי, טאינאן",
-   "region": "tainan",
-   "months": [
-    2
-   ],
-   "when": "כנראה 19-20 בפברואר 2027. התוכנית המלאה טרם פורסמה.",
-   "confirmed2027": false,
-   "type": "fire",
-   "text": "מטחי רקטות נורים מתוך מתקנים שנראים כמו כוורות, לתוך הקהל. זה מסוכן באמת למי שעומד קרוב. אם את הולכת, תלבשי קסדה עם מגן פנים ובגדים עבים שמכסים הכול, ועדיף לצפות מרחוק. אם רעש ואש מלחיצים אותך, תוותרי. ב-2027 זה ממש לפני שאת נוחתת.",
    "url": "https://taiwanderers.com/taiwan-taipei-february-events-festivals/"
   },
   {
    "id": "lohas-cherry",
-   "name": "פריחת הדובדבן בפארק Lohas",
+   "name": "LOHAS Park Cherry Blossom",
+   "where": "Neihu, Taipei",
+   "when": "Late winter. The 2027 bloom, late January to mid-February, precedes you",
+   "text": "Early blossom in a city park in midwinter. A short, easy visit that fits a Taipei afternoon. Weekends bring crowds of photographers.",
+   "tip": null,
    "local": "樂活公園櫻花季",
    "en": "LOHAS Park Cherry Blossom Season",
-   "where": "ניהו, טאיפיי",
-   "region": "taipei",
    "months": [
     1,
     2
    ],
-   "when": "מסוף ינואר עד אמצע פברואר 2027.",
-   "confirmed2027": false,
    "type": "flowers",
-   "text": "פריחה מוקדמת בפארק עירוני, כבר בלב החורף. זה ביקור קצר ונינוח, בלי הליכה קשה, שמשתלב טוב עם אחר צהריים בטאיפיי. בסופי שבוע מצלמים שם בצפיפות. ב-2027 הפריחה הזו קודמת לנחיתה שלך.",
+   "region": "taipei",
+   "url": "https://taiwanderers.com/taiwan-taipei-february-events-festivals/"
+  },
+  {
+   "id": "hot-spring-food",
+   "name": "Hot Spring and Food Carnival",
+   "where": "Spring towns islandwide, such as Jiaoxi",
+   "when": "Runs until 30 June 2027",
+   "text": "A national trail linking hot spring towns with local food. No bath needed: eat in Jiaoxi and soak your feet in a public pool.",
+   "tip": "A good outing on a grey winter day.",
+   "local": "台灣好湯 温泉美食嘉年華",
+   "en": "Taiwan Hot Spring and Fine-Cuisine Carnival",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "type": "food",
+   "region": "yilan",
+   "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
+  },
+  {
+   "id": "taipei-lantern",
+   "name": "Taipei Lantern Festival",
+   "where": "Zhonghua Road, Beimen to Ximending",
+   "when": "2027 unconfirmed, likely about two weeks in February, perhaps before you land",
+   "text": "A free street lantern show, reached by metro. Stroll an hour, then eat in Ximending. An easy alternative to a day in Miaoli.",
+   "tip": null,
+   "local": "台北燈節",
+   "en": "Taipei Lantern Festival",
+   "months": [
+    2
+   ],
+   "type": "lights",
+   "region": "taipei",
+   "url": "https://taiwanderers.com/taiwan-taipei-february-events-festivals/"
+  },
+  {
+   "id": "taiwan-lantern-miaoli",
+   "name": "Taiwan Lantern Festival",
+   "where": "Houlong, Miaoli, near HSR station",
+   "when": "20 February to 7 March 2027. Lighting ceremony 20 February, 19:00",
+   "text": "The year's big event: a 23-metre central lantern shaped like a Taiwan serow, for the Year of the Goat, plus hundreds of works.",
+   "tip": "Arrive before dark on a midweek evening.",
+   "local": "台灣燈會",
+   "en": "Taiwan Lantern Festival",
+   "months": [
+    2,
+    3
+   ],
+   "type": "lights",
+   "region": "hsinchu-miaoli",
+   "url": "https://www.cna.com.tw/news/aloc/202612230240.aspx"
+  },
+  {
+   "id": "pingxi-sky-lanterns",
+   "name": "Pingxi Sky Lantern Festival",
+   "where": "Shifen and Pingxi, New Taipei",
+   "when": "Unconfirmed: Shifen 17 or 20 February, before you land; Pingxi 27 February",
+   "text": "Mass releases of paper sky lanterns in mountain villages, about 18:00-21:00. Joining is free, with tickets collected that day. Crowds are extreme.",
+   "tip": "Confirm dates, set out at noon and plan your return.",
+   "local": "平溪天燈節",
+   "en": "Pingxi Sky Lantern Festival",
+   "months": [
+    2
+   ],
+   "type": "lights",
+   "region": "jiufen-keelung",
+   "url": "https://taiwanderers.com/taiwan-taipei-february-events-festivals/"
+  },
+  {
+   "id": "yanshui-beehive",
+   "name": "Yanshui Beehive Fireworks",
+   "where": "Yanshui, Tainan",
+   "when": "Around Lantern Festival. Likely 19-20 February 2027, just before you land",
+   "text": "Rockets fire from hive-like racks into the crowd. Truly dangerous up close. Skip it if noise and fire frighten you.",
+   "tip": "Wear a helmet with visor and thick covering clothes, or watch from far.",
+   "local": "鹽水蜂炮",
+   "en": "Yanshui Beehive Fireworks Festival",
+   "months": [
+    2
+   ],
+   "type": "fire",
+   "region": "tainan",
    "url": "https://taiwanderers.com/taiwan-taipei-february-events-festivals/"
   },
   {
    "id": "dajia-mazu",
-   "name": "עליית הרגל של מאזו מדאג'יה",
+   "name": "Dajia Mazu Pilgrimage",
+   "where": "From Taichung south through central Taiwan",
+   "when": "Spring. A temple rite sets the date; 2027 not yet announced",
+   "text": "Days of drums, firecrackers and temple stops as the sea goddess is carried from town to town.",
+   "tip": "Watch from the side in one town, with earplugs.",
    "local": "大甲媽祖遶境",
    "en": "Dajia Mazu Pilgrimage",
-   "where": "מטאיצ'ונג דרומה, מרכז טאיוואן",
-   "region": "taichung",
    "months": [
     3,
     4
    ],
-   "when": "באביב. התאריך נקבע בטקס במקדש, ול-2027 עוד לא פורסם.",
-   "confirmed2027": false,
    "type": "temple",
-   "text": "תהלוכה של כמה ימים עם תופים, זיקוקים ועצירות במקדשים, שבה אלת הים נישאת מעיר לעיר. אין צורך ללכת את כולה: תבחרי עיירה אחת במסלול, תעמדי בצד ותראי. תביאי אטמי אוזניים.",
-   "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
-  },
-  {
-   "id": "hakka-tung",
-   "name": "פריחת עצי הטונג",
-   "local": "客家桐花祭",
-   "en": "Hakka Tung Blossom Festival",
-   "where": "אזורי ההאקה בצפון ובמרכז",
-   "region": "hsinchu-miaoli",
-   "months": [
-    4,
-    5
-   ],
-   "when": "בדרך כלל באביב, כמה שבועות. תאריכי 2027 טרם פורסמו.",
-   "confirmed2027": false,
-   "type": "flowers",
-   "text": "פרחים לבנים מכסים את גבעות כפרי ההאקה ונושרים כמו שלג. תשלבי עם ארוחת צהריים בכפר האקה ושביל קצר ושטוח. תבדקי מראש איך מגיעים בתחבורה, כי חלק מנקודות הפריחה מחוץ לעיירות.",
-   "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
-  },
-  {
-   "id": "amis-ilisin",
-   "name": "חג הקציר של שבט אמיס",
-   "local": "阿美族豐年祭 Ilisin",
-   "en": "Amis Harvest Festival (Ilisin)",
-   "where": "Makotaay, מחוז הואליאן",
-   "region": "hualien",
-   "months": [
-    7
-   ],
-   "when": "20-25 ביולי 2027 לפי הפרסום הנוכחי.",
-   "confirmed2027": false,
-   "type": "culture",
-   "text": "חג קציר של קהילה ילידית, עם שירה וריקוד במעגל. זה טקס של הקהילה ולא מופע לתיירים: תתלבשי צנוע, תעמדי מחוץ למעגל אלא אם מזמינים אותך, תשאלי לפני כל צילום ואל תיגעי בחפצי טקס או בתלבושות. יולי חם ולח, וההגעה לכפר בלי רכב דורשת תכנון.",
-   "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
-  },
-  {
-   "id": "taitung-balloons",
-   "name": "פסטיבל הכדורים הפורחים",
-   "local": "臺灣國際熱氣球嘉年華",
-   "en": "Taiwan International Balloon Festival",
-   "where": "רמת לויה, טאיטונג",
-   "region": "taitung",
-   "months": [
-    7,
-    8
-   ],
-   "when": "בדרך כלל ביולי-אוגוסט. תאריכי 2027 טרם פורסמו.",
-   "confirmed2027": false,
-   "type": "season",
-   "text": "כדורים צבעוניים ממריאים מעל רמה ירוקה בדרום-מזרח. יפה לצילום, אבל זה בשיא החום ובעונת הטייפונים, ואירועים כאלה תלויים במזג האוויר. תזמיני לינה שאפשר לבטל.",
-   "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
-  },
-  {
-   "id": "keelung-ghost",
-   "name": "פסטיבל הרוחות בקילונג",
-   "local": "雞籠中元祭",
-   "en": "Keelung Mid-Summer Ghost Festival",
-   "where": "קילונג, ליד טאיפיי",
-   "region": "jiufen-keelung",
-   "months": [
-    8
-   ],
-   "when": "בחודש הרוחות. יום הרוחות ב-2027 הוא 16 באוגוסט. תוכנית קילונג טרם פורסמה.",
-   "confirmed2027": false,
-   "type": "temple",
-   "text": "תהלוכות, טקסים ופנסים שמשיטים על המים כדי להנחות רוחות נודדות. זה אחד הדברים המוזרים והמעניינים שאפשר לראות בטאיוואן. אפשר לבוא מטאיפיי לערב ולאכול בשוק הלילה של קילונג.",
-   "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
-  },
-  {
-   "id": "donggang-king-boat",
-   "name": "שריפת ספינת המלך בדונגגאנג",
-   "local": "東港迎王平安祭典",
-   "en": "Donggang King Boat Festival",
-   "where": "דונגגאנג, פינגטונג",
-   "region": "pingtung-kenting",
-   "months": [
-    10,
-    11
-   ],
-   "when": "מ-30 באוקטובר 2027 (היום השני בחודש הירחי העשירי), שמונה ימים ושבעה לילות.",
-   "confirmed2027": true,
-   "type": "fire",
-   "text": "טקס שקורה פעם בשלוש שנים, ו-2027 היא אחת מהן. ימים של תהלוכות, ספינת מלך גדולה שמסיעים ביבשה, ובסוף שורפים אותה כדי לשלוח איתה את המזל הרע. זה שווה נסיעה מקאושיונג. השריפה בסוף התקופה, לרוב לפנות בוקר, אז תסגרי לינה קרובה ותבדקי את השעה.",
-   "url": "https://news.ltn.com.tw/news/life/breakingnews/5682105"
-  },
-  {
-   "id": "sun-moon-lake-fireworks",
-   "name": "זיקוקים ומוזיקה באגם סאן מון",
-   "local": "日月潭花火音樂嘉年華",
-   "en": "Sun Moon Lake Fireworks and Music Festival",
-   "where": "אגם השמש והירח, נאנטו",
-   "region": "nantou",
-   "months": [
-    10,
-    11
-   ],
-   "when": "בדרך כלל באוקטובר-נובמבר. תאריכי 2027 טרם פורסמו.",
-   "confirmed2027": false,
-   "type": "music",
-   "text": "הופעות וזיקוקים ליד האגם. שווה אם ממילא תכננת לילה באזור, כי חזרה בלילה בתחבורה ציבורית עלולה להיות בעיה. תזמיני לינה לפני שמתפרסם לוח ההופעות.",
-   "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
-  },
-  {
-   "id": "christmasland",
-   "name": "כריסמסלנד בבנצ'יאו",
-   "local": "新北歡樂耶誕城",
-   "en": "Christmasland in New Taipei City",
-   "where": "בנצ'יאו, ניו טאיפיי",
-   "region": "taipei",
-   "months": [
-    11,
-    12
-   ],
-   "when": "בדרך כלל בנובמבר-דצמבר. תאריכי 2027 טרם פורסמו.",
-   "confirmed2027": false,
-   "type": "lights",
-   "text": "מיצבי אור גדולים סביב מרכז העיר בנצ'יאו, קל להגיע מטאיפיי. זה ערב קליל ולא סיבה לתכנן טיול שלם. בסופי שבוע ממש צפוף, אז עדיף יום חול.",
+   "region": "taichung",
    "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
   },
   {
    "id": "baishatun-mazu",
-   "name": "עליית הרגל של מאזו מבאישאטון",
+   "name": "Baishatun Mazu Pilgrimage",
+   "where": "Baishatun, Miaoli to Beigang, Yunlin",
+   "when": "Spring, announced at fairly short notice. In 2026 it left 12 April",
+   "text": "About eight days on foot behind a small pink palanquin whose bearers choose the route as they go. Join a short stretch and accept roadside food.",
+   "tip": "Never block the palanquin. Bring comfortable shoes and a hat.",
    "local": "白沙屯媽祖進香",
    "en": "Baishatun Mazu Pilgrimage",
-   "where": "מבאישאטון שבמיאולי לבייגאנג שביונלין",
-   "region": "hsinchu-miaoli",
    "months": [
     3,
     4,
     5
    ],
-   "when": "באביב. התאריך נקבע בטקס ומתפרסם מראש בזמן קצר יחסית. ב-2026 יצאו ב-12 באפריל.",
-   "confirmed2027": false,
    "type": "temple",
-   "text": "תהלוכה ברגל של כשמונה ימים, שבה אפיריון ורוד קטן מוביל אלפי אנשים דרומה. המסלול לא ידוע מראש, והנושאים מחליטים בדרך לאן פונים. אפשר להצטרף לקטע קצר: קחי רכבת לעיירה קרובה, תעקבי אחרי המיקום ששומרים המתנדבים, ותקבלי בתודה את האוכל שמחלקים בצד הדרך.",
-   "url": "https://www.cna.com.tw/news/aloc/202602020132.aspx",
-   "tip": "אל תעמדי בדרכו של האפיריון, ותביאי נעליים נוחות וכובע."
+   "region": "hsinchu-miaoli",
+   "url": "https://www.cna.com.tw/news/aloc/202602020132.aspx"
   },
   {
-   "id": "daxi-grand",
-   "name": "חגיגות הקיסר גואן בדאשי",
-   "local": "大溪大禧",
-   "en": "Daxi Daxi Festival",
-   "where": "הרחוב הישן של דאשי, טאויואן",
-   "region": "yingge-taoyuan",
+   "id": "hakka-tung",
+   "name": "Hakka Tung Blossom Festival",
+   "where": "Hakka areas, north and centre",
+   "when": "Usually a few weeks in spring. 2027 not yet announced",
+   "text": "White flowers cover Hakka village hills and fall like snow. Add a Hakka lunch and a short flat trail.",
+   "tip": "Check transport first; some blossom spots are outside towns.",
+   "local": "客家桐花祭",
+   "en": "Hakka Tung Blossom Festival",
    "months": [
-    7,
-    8
+    4,
+    5
    ],
-   "when": "בדרך כלל ביולי-אוגוסט, סביב היום ה-24 בחודש הירחי השישי. ב-2026 זה היה 18 ביולי עד 6 באוגוסט.",
-   "confirmed2027": false,
-   "type": "temple",
-   "text": "העיירה חוגגת את יום ההולדת של הקיסר גואן עם תהלוכות, להקות נגינה מסורתיות ומערביות, מופעים וסדנאות. המקומיים קוראים לזה ראש השנה השני שלהם. זה משתלב טוב עם יום ברחוב הישן ובטופו המיובש המקומי. חם מאוד, אז תגיעי אחר הצהריים.",
-   "url": "https://woodcraftdaxi.tycg.gov.tw/news-content/7a434985861F"
-  },
-  {
-   "id": "yilan-childrens",
-   "name": "פסטיבל משחקי הילדים ביילאן",
-   "local": "宜蘭國際童玩藝術節",
-   "en": "Yilan International Children's Folklore and Folkgame Festival",
-   "where": "פארק נהר דונגשאן, יילאן",
-   "region": "yilan",
-   "months": [
-    7,
-    8
-   ],
-   "when": "בדרך כלל בקיץ, סביב יולי-אוגוסט. תאריכי 2027 טרם פורסמו.",
-   "confirmed2027": false,
-   "type": "season",
-   "text": "פסטיבל קיץ עם מתקני מים, להקות מחול עממי ממדינות שונות ומופעים. הוא בנוי בעיקר לילדים ולמשפחות, אז לכי רק אם את אוהבת אווירת פארק שעשועים ומוכנה להירטב. יום חול עדיף. טייפון יכול לסגור אותו לכמה ימים.",
-   "url": "https://udn.com/news/story/7266/9622793"
+   "type": "flowers",
+   "region": "hsinchu-miaoli",
+   "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
   },
   {
    "id": "penghu-fireworks",
-   "name": "פסטיבל הזיקוקים של פנגהו",
+   "name": "Penghu Fireworks Festival",
+   "where": "Magong, Penghu islands",
+   "when": "Usually May to August, several evenings weekly. 2027 pending",
+   "text": "Fireworks over the sea, lately with drones. You need a flight or ferry, so give the islands a few days.",
+   "tip": "May and early June are easier. Book early with storm leeway.",
    "local": "澎湖國際海上花火節",
    "en": "Penghu International Fireworks Festival",
-   "where": "מגונג, איי פנגהו",
-   "region": "penghu",
    "months": [
     5,
     6,
     7,
     8
    ],
-   "when": "בדרך כלל ממאי עד אוגוסט, בכמה ערבים בשבוע. לוח 2027 טרם פורסם.",
-   "confirmed2027": false,
    "type": "fire",
-   "text": "מופעי זיקוקים מעל הים, בשנים האחרונות גם עם רחפנים. צריך טיסה או מעבורת מהמערב, אז זה שווה רק אם את מקדישה לאיים כמה ימים. מאי ותחילת יוני נוחים יותר מהשיא של הקיץ. תזמיני טיסה ולינה מוקדם, ותשאירי מרווח לסופה.",
+   "region": "penghu",
    "url": "https://city.gvm.com.tw/article/129285"
   },
   {
-   "id": "chishang-autumn",
-   "name": "מופעים בשדות האורז של צ'ישאנג",
-   "local": "池上秋收稻穗藝術節",
-   "en": "Chishang Autumn Rice Harvest Arts Festival",
-   "where": "צ'ישאנג, טאיטונג",
-   "region": "taitung",
-   "months": [
-    10,
-    11
-   ],
-   "when": "בדרך כלל בסתיו. תאריכי 2027 טרם פורסמו.",
-   "confirmed2027": false,
-   "type": "culture",
-   "text": "במה פתוחה בתוך שדות אורז, עם הרים משני הצדדים. הכרטיסים נחטפים מהר, אז אם זה מעניין אותך, תעקבי אחרי מועד המכירה. גם בלי כרטיס, העיירה בסתיו טובה ליום רגוע של אופניים בשביל שטוח ולקופסת אורז מקומית.",
-   "url": "https://cna.com.tw/news/aloc/202610240087.aspx"
-  },
-  {
    "id": "lukang-dragon-boat",
-   "name": "סירות הדרקון בלוגאנג",
+   "name": "Lukang Dragon Boat Festival",
+   "where": "Lukang, Changhua",
+   "when": "9 June 2027",
+   "text": "A festival day in an old town: drumming dragon boats, zongzi and busy temples, with alleys and food close together.",
+   "tip": "Arrive in the morning; holiday transport is crowded.",
    "local": "鹿港端午",
    "en": "Lukang Dragon Boat Festival",
-   "where": "לוגאנג, צ'אנגהואה",
-   "region": "changhua-yunlin",
    "months": [
     6
    ],
-   "when": "9 ביוני 2027",
-   "confirmed2027": true,
    "type": "culture",
-   "text": "יום חג בעיירה ישנה: סירות דרקון עם תופים, זונגדזה (粽子) ומקדשים פעילים. לוגאנג טובה לזה כי אפשר לשלב בקלות סמטאות, אוכל ומקדש. חם ולח, אז תגיעי בבוקר. התחבורה עמוסה ביום חופש.",
+   "region": "changhua-yunlin",
    "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
   },
   {
    "id": "taipei-dragon-boat",
-   "name": "סירות הדרקון בטאיפיי",
+   "name": "Taipei Dragon Boat Festival",
+   "where": "Taipei riverside",
+   "when": "9 June 2027",
+   "text": "The easy way to see races and drums if you are in Taipei. There is hardly any shade, so an hour or two is enough.",
+   "tip": "Buy zongzi at a market afterwards, then cool down.",
    "local": "臺北端午龍舟",
    "en": "Taipei Dragon Boat Festival",
-   "where": "גדת הנהר בטאיפיי",
-   "region": "taipei",
    "months": [
     6
    ],
-   "when": "9 ביוני 2027",
-   "confirmed2027": true,
    "type": "culture",
-   "text": "אם את בטאיפיי ביום החג, ירידה לנהר היא הדרך הקלה לראות מרוצי סירות ותופים בלי לנסוע. עומדים בשמש כמעט בלי צל, אז שעה-שעתיים מספיקות. אחר כך תקני זונגדזה בשוק ותחזרי למזגן.",
+   "region": "taipei",
    "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
   },
   {
+   "id": "amis-ilisin",
+   "name": "Amis Harvest Festival (Ilisin)",
+   "where": "Makotaay, Hualien County",
+   "when": "20-25 July 2027, per the current notice",
+   "text": "A community harvest rite with song and circle dance, not a tourist show. Dress modestly and stay outside the circle unless invited.",
+   "tip": "Ask before photos, touch no ritual items and plan transport.",
+   "local": "阿美族豐年祭 Ilisin",
+   "en": "Amis Harvest Festival (Ilisin)",
+   "months": [
+    7
+   ],
+   "type": "culture",
+   "region": "hualien",
+   "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
+  },
+  {
+   "id": "taitung-balloons",
+   "name": "Taiwan Balloon Festival",
+   "where": "Luye Highland, Taitung",
+   "when": "Usually July-August. 2027 not yet announced",
+   "text": "Colourful balloons rise over a green plateau. It is peak heat and typhoon season, and weather decides what flies.",
+   "tip": "Book lodging you can cancel.",
+   "local": "臺灣國際熱氣球嘉年華",
+   "en": "Taiwan International Balloon Festival",
+   "months": [
+    7,
+    8
+   ],
+   "type": "season",
+   "region": "taitung",
+   "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
+  },
+  {
+   "id": "daxi-grand",
+   "name": "Daxi Guan Sheng Festival",
+   "where": "Daxi Old Street, Taoyuan",
+   "when": "Usually July-August. In 2026: 18 July to 6 August",
+   "text": "The town marks Emperor Guan's birthday with processions, traditional and Western bands, shows and workshops. Locals call it their second New Year.",
+   "tip": "It is very hot, so come in the afternoon and try the dried tofu.",
+   "local": "大溪大禧",
+   "en": "Daxi Daxi Festival",
+   "months": [
+    7,
+    8
+   ],
+   "type": "temple",
+   "region": "yingge-taoyuan",
+   "url": "https://woodcraftdaxi.tycg.gov.tw/news-content/7a434985861F"
+  },
+  {
+   "id": "yilan-childrens",
+   "name": "Yilan Children's Folkgame Festival",
+   "where": "Dongshan River Park, Yilan",
+   "when": "Usually summer, around July-August. 2027 not yet announced",
+   "text": "Water rides, folk dance troupes from several countries and shows, built mainly for families. Go if you like theme park moods and getting wet.",
+   "tip": "Choose a weekday; typhoons can close it for days.",
+   "local": "宜蘭國際童玩藝術節",
+   "en": "Yilan International Children's Folklore and Folkgame Festival",
+   "months": [
+    7,
+    8
+   ],
+   "type": "season",
+   "region": "yilan",
+   "url": "https://udn.com/news/story/7266/9622793"
+  },
+  {
+   "id": "dadaocheng-summer",
+   "name": "Dadaocheng Summer Festival",
+   "local": "大稻埕夏日節",
+   "en": "Dadaocheng Summer Festival",
+   "where": "Dadaocheng Wharf, Taipei",
+   "region": "taipei",
+   "months": [
+    7,
+    8
+   ],
+   "type": "lights",
+   "when": "Usually late July to mid-August",
+   "text": "Riverside evenings with stalls by the old wharf, ending with free fireworks and drones over the water.",
+   "tip": "Arrive well before the finale and walk to a farther metro station.",
+   "url": "https://focustaiwan.tw/culture/202608120017"
+  },
+  {
+   "id": "keelung-ghost",
+   "name": "Keelung Ghost Festival",
+   "where": "Keelung, near Taipei",
+   "when": "Ghost Month; Ghost Day is 16 August 2027. Keelung programme pending",
+   "text": "Processions, rites and water lanterns to guide wandering spirits. One of the strangest, most interesting things to see in Taiwan.",
+   "tip": "Come from Taipei for an evening and eat at Keelung's night market.",
+   "local": "雞籠中元祭",
+   "en": "Keelung Mid-Summer Ghost Festival",
+   "months": [
+    8
+   ],
+   "type": "temple",
+   "region": "jiufen-keelung",
+   "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
+  },
+  {
+   "id": "hsinchu-yimin",
+   "name": "Hakka Yimin Festival",
+   "local": "義民祭",
+   "en": "Yimin Festival",
+   "where": "Xinpu, Hsinchu",
+   "region": "hsinchu-miaoli",
+   "months": [
+    8
+   ],
+   "type": "religious",
+   "when": "Lunar 20th day of the seventh month",
+   "text": "A major Hakka rite at Yimin Temple, honouring local defenders with offerings and processions. Big crowds.",
+   "tip": "Dress modestly and ask before photographing offerings.",
+   "url": "https://www.taipeitimes.com/News/lang/archives/2012/09/01/2003541648"
+  },
+  {
+   "id": "toucheng-ghost",
+   "name": "Toucheng Ghost Grappling",
+   "local": "頭城搶孤",
+   "en": "Toucheng Qianggu",
+   "where": "Toucheng, Yilan",
+   "region": "yilan",
+   "months": [
+    8,
+    9
+   ],
+   "type": "religious",
+   "when": "End of the seventh lunar month",
+   "text": "Teams climb tall greased poles late at night to close Ghost Month. Loud, crowded and unforgettable.",
+   "tip": "Check the programme and your way back before you go.",
+   "url": "https://en.wikipedia.org/wiki/Toucheng_Ghost_Grappling_Festival"
+  },
+  {
    "id": "mid-autumn-bbq",
-   "name": "חג אמצע הסתיו ברחוב",
+   "name": "Mid-Autumn Street Barbecues",
+   "where": "Across Taipei",
+   "when": "15 September 2027",
+   "text": "Families and neighbours light pavement grills, with mooncakes and pomelo everywhere. There is no central venue, and some businesses close.",
+   "tip": "Stroll a residential area or invite language exchange friends to barbecue.",
    "local": "中秋節",
    "en": "Mid-Autumn Festival",
-   "where": "ברחבי העיר, טאיפיי",
+   "months": [
+    9
+   ],
+   "type": "food",
+   "region": "taipei",
+   "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
+  },
+  {
+   "id": "confucius-ceremony",
+   "name": "Confucius Birthday Ceremony",
+   "local": "祭孔大典",
+   "en": "Confucius Ceremony",
+   "where": "Confucius Temple, Taipei",
    "region": "taipei",
    "months": [
     9
    ],
-   "when": "15 בספטמבר 2027",
-   "confirmed2027": true,
-   "type": "food",
-   "text": "בערב החג משפחות ושכנים מדליקים מנגלים על המדרכה, ובכל מקום עוגות ירח ופומלו. אין אתר מרכזי שצריך להגיע אליו. תטיילי בשכונת מגורים או תציעי לחברים מחילופי השפות להצטרף למנגל. חלק מהעסקים סגורים.",
+   "type": "culture",
+   "when": "28 September, early morning",
+   "text": "An old, slow ceremony with music and ritual dance for Teachers' Day. Quiet and formal.",
+   "tip": "Check early for entry passes.",
+   "url": "https://focustaiwan.tw/photos/20260928ENP0001m"
+  },
+  {
+   "id": "donggang-king-boat",
+   "name": "Donggang King Boat Festival",
+   "where": "Donggang, Pingtung",
+   "when": "From 30 October 2027, eight days and seven nights",
+   "text": "Held every three years, including 2027: processions, a great boat hauled on land, then burned to carry off bad luck. Worth the trip from Kaohsiung.",
+   "tip": "The burning is usually pre-dawn; sleep nearby and check the time.",
+   "local": "東港迎王平安祭典",
+   "en": "Donggang King Boat Festival",
+   "months": [
+    10,
+    11
+   ],
+   "type": "fire",
+   "region": "pingtung-kenting",
+   "url": "https://news.ltn.com.tw/news/life/breakingnews/5682105"
+  },
+  {
+   "id": "sun-moon-lake-fireworks",
+   "name": "Sun Moon Lake Fireworks Festival",
+   "where": "Sun Moon Lake, Nantou",
+   "when": "Usually October-November. 2027 not yet announced",
+   "text": "Performances and fireworks by the lake. Worth it if you already planned a night there, as public transport back can be a problem.",
+   "tip": "Book a room before the line-up appears.",
+   "local": "日月潭花火音樂嘉年華",
+   "en": "Sun Moon Lake Fireworks and Music Festival",
+   "months": [
+    10,
+    11
+   ],
+   "type": "music",
+   "region": "nantou",
    "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
   },
   {
+   "id": "chishang-autumn",
+   "name": "Chishang Autumn Arts Festival",
+   "where": "Chishang, Taitung",
+   "when": "Usually autumn. 2027 not yet announced",
+   "text": "An open-air stage amid rice fields with mountains on both sides. Even without a ticket, the town suits flat cycling and a local rice box.",
+   "tip": "Tickets go fast, so watch for the sale date.",
+   "local": "池上秋收稻穗藝術節",
+   "en": "Chishang Autumn Rice Harvest Arts Festival",
+   "months": [
+    10,
+    11
+   ],
+   "type": "culture",
+   "region": "taitung",
+   "url": "https://cna.com.tw/news/aloc/202610240087.aspx"
+  },
+  {
    "id": "national-day",
-   "name": "היום הלאומי",
+   "name": "National Day",
+   "where": "Presidential Office area, Taipei",
+   "when": "10 October 2027, holiday 9-11 October",
+   "text": "Ceremonies and shows before the Presidential Office, with road closures and security checks. Interesting if you like watching a country celebrate itself.",
+   "tip": "Come early by metro, or keep away from the centre.",
    "local": "國慶日",
    "en": "National Day",
-   "where": "אזור ארמון הנשיאות, טאיפיי",
-   "region": "taipei",
    "months": [
     10
    ],
-   "when": "10 באוקטובר 2027, עם חופשה ב-9 עד 11 בחודש.",
-   "confirmed2027": true,
    "type": "culture",
-   "text": "טקסים ומופעים מול ארמון הנשיאות, עם כבישים סגורים ובדיקות ביטחון. מעניין אם את אוהבת לראות איך מדינה חוגגת את עצמה. תגיעי מוקדם במטרו. אם לא, זה יום טוב להתרחק מהמרכז.",
+   "region": "taipei",
    "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
   },
   {
    "id": "taipei-pride",
-   "name": "מצעד הגאווה בטאיפיי",
+   "name": "Taiwan Pride",
+   "where": "Central Taipei",
+   "when": "Usually late October. 2027 not yet announced",
+   "text": "A big, colourful, relaxed parade with stalls. Join for a stretch or watch from the side. An easy place to start a conversation.",
+   "tip": "October is still warm, so bring water.",
    "local": "臺灣同志遊行",
    "en": "Taiwan Pride",
-   "where": "מרכז טאיפיי",
-   "region": "taipei",
    "months": [
     10
    ],
-   "when": "בדרך כלל בסוף אוקטובר. תאריך 2027 טרם פורסם.",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "מצעד גדול, צבעוני ונינוח ברחובות המרכז, עם דוכנים. אפשר להצטרף לקטע קצר או לעמוד בצד. זה גם מקום קל לפתוח בשיחה. אוקטובר עוד חם, אז תביאי מים.",
+   "region": "taipei",
    "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
   },
   {
-   "id": "hot-spring-food",
-   "name": "קרנבל המעיינות החמים והאוכל",
-   "local": "台灣好湯 温泉美食嘉年華",
-   "en": "Taiwan Hot Spring and Fine-Cuisine Carnival",
-   "where": "עיירות מעיינות ברחבי האי, למשל ג'יאושי ביילאן",
-   "region": "yilan",
+   "id": "christmasland",
+   "name": "Christmasland in New Taipei City",
+   "where": "Banqiao, New Taipei",
+   "when": "Usually November-December. 2027 not yet announced",
+   "text": "Big light displays around central Banqiao, easy from Taipei. A light evening out, not a reason to plan a trip.",
+   "tip": "Go on a weekday; weekends are packed.",
+   "local": "新北歡樂耶誕城",
+   "en": "Christmasland in New Taipei City",
    "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+    11,
+    12
    ],
-   "when": "נמשך עד 30 ביוני 2027.",
-   "confirmed2027": true,
-   "type": "food",
-   "text": "מסע ארצי שמחבר בין עיירות מעיינות חמים לאוכל מקומי. לא צריך להתרחץ כדי ליהנות: ביילאן אפשר להגיע לג'יאושי, לאכול, להשרות רגליים בבריכה ציבורית ולחזור. בימי חורף אפורים זה יום נעים.",
+   "type": "lights",
+   "region": "taipei",
    "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
   },
   {
    "id": "taipei-new-year",
-   "name": "זיקוקי טאיפיי 101",
+   "name": "Taipei 101 New Year Fireworks",
+   "where": "Around Taipei 101",
+   "when": "31 December 2027",
+   "text": "Midnight fireworks from the tower, with shows at City Hall Plaza. Enormous crowds and long metro queues.",
+   "tip": "Watch from a few stations away and walk a little afterwards.",
    "local": "台北跨年",
    "en": "Taipei New Year's Eve",
-   "where": "סביב מגדל טאיפיי 101",
-   "region": "taipei",
    "months": [
     12
    ],
-   "when": "31 בדצמבר 2027",
-   "confirmed2027": false,
    "type": "lights",
-   "text": "זיקוקים מהמגדל בחצות, עם הופעות בכיכר העירייה. הצפיפות עצומה והתורים למטרו ארוכים. עדיף לעמוד כמה תחנות משם, במקום שרואים ממנו את המגדל, וללכת קצת ברגל בחזרה.",
+   "region": "taipei",
    "url": "https://www.justaiwantour.com/taiwan-festivals-events/"
-  }
- ],
- "months": [
-  {
-   "m": 1,
-   "headline": "חורף נוח ושוק חג",
-   "text": "אחד החודשים הנוחים לטיול, קריר יחסית בצפון ועדין יותר בדרום. לקראת סוף החודש נפתחים שוק החג בדיהואה ופריחת הדובדבן בניהו. טוב לטאיפיי ולטאינאן. אם בא לך שקט יחסי, זה לפני גל החג.",
-   "go": [
-    "taipei",
-    "tainan",
-    "kaohsiung",
-    "chiayi-alishan"
-   ]
   },
   {
-   "m": 2,
-   "headline": "חודש הפנסים",
-   "text": "ראש השנה הסיני ב-4 עד 10, ואז הפנסים: מיאולי, פינגשי, טאיפיי וינשווי. את נוחתת בסיאול ב-21, אז רוב זה יעבור לידך השנה. מזג האוויר עדיין נוח.",
-   "go": [
-    "hsinchu-miaoli",
-    "jiufen-keelung",
-    "tainan",
-    "taipei"
+   "id": "chiayi-band",
+   "name": "Chiayi Band Festival",
+   "local": "嘉義市國際管樂節",
+   "en": "Chiayi City International Band Festival",
+   "where": "Chiayi City",
+   "region": "chiayi-alishan",
+   "months": [
+    12,
+    1
    ],
-   "avoid": "4-10 בפברואר, בגלל סגירות ועומס"
-  },
-  {
-   "m": 3,
-   "headline": "אביב מוקדם",
-   "text": "פסטיבל הפנסים במיאולי נמשך עד 7 במרץ ומתקרבות תהלוכות מאזו. עדיין זמן טוב להסתובב בערים ובשווקים לפני שמתחמם. טאינאן טובה במיוחד לימים של אוכל ומקדשים.",
-   "go": [
-    "hsinchu-miaoli",
-    "tainan",
-    "taichung",
-    "chiayi-alishan"
-   ],
-   "avoid": "27.2 עד 1.3, סוף שבוע ארוך"
-  },
-  {
-   "m": 4,
-   "headline": "פרחי טונג ותהלוכות",
-   "text": "מתחמם. פרחי הטונג בגבעות ההאקה ועליית הרגל של מאזו נופלים בדרך כלל באביב. תתכנני בקרים בחוץ וצהריים בפנים. תשאירי מקום לשינויים.",
-   "go": [
-    "hsinchu-miaoli",
-    "taichung",
-    "changhua-yunlin",
-    "hualien"
-   ],
-   "avoid": "3-6 באפריל, חופשה"
-  },
-  {
-   "m": 5,
-   "headline": "מתחיל להיות דביק",
-   "text": "חם ולח יותר ויותר, וגשמים יכולים להיות כבדים. אם כבר באה, תבחרי מוזיאונים, שווקי לילה ובתי תה, ותשאירי תוכניות בחוץ גמישות. אל תצופפי יותר מדבר אחד גדול ביום.",
-   "go": [
-    "hsinchu-miaoli",
-    "taipei",
-    "hualien",
-    "penghu"
-   ]
-  },
-  {
-   "m": 6,
-   "headline": "חם, ועם זונגדזה",
-   "text": "חום ולחות. ב-9 בחודש פסטיבל סירות הדרקון ואוכלים זונגדזה. לא הזמן שהייתי בוחרת לטיול, אבל אם כן, ערב הוא החלק הטוב של היום. בצהריים תסתתרי במוזיאון או בבית קפה.",
-   "go": [
-    "changhua-yunlin",
-    "taipei",
-    "penghu",
-    "yilan"
-   ],
-   "avoid": "הליכות ארוכות בצהריים"
-  },
-  {
-   "m": 7,
-   "headline": "קיץ מלא ופסטיבלים במזרח",
-   "text": "חם מאוד, לח, ועונת טייפונים. לטיול רגיל הייתי מדלגת על החודש. אם את כבר כאן, יש את חג הקציר של אמיס, את הכדורים הפורחים בטאיטונג, את פסטיבל הילדים ביילאן ואת החגיגות בדאשי. תזמיני דברים שאפשר לבטל ותשתי הרבה מים.",
-   "go": [
-    "hualien",
-    "taitung",
-    "yilan",
-    "yingge-taoyuan"
-   ],
-   "avoid": "תוכניות בלי אפשרות ביטול"
-  },
-  {
-   "m": 8,
-   "headline": "חודש הרוחות",
-   "text": "עדיין חם ועדיין טייפונים. סביב 16 באוגוסט חג הרוחות, עם מנחות ברחובות וטקסים בקילונג. עסקים ותחבורה עובדים כרגיל. לפני כל נסיעה ארוכה תבדקי תחזית.",
-   "go": [
-    "jiufen-keelung",
-    "taitung",
-    "yilan",
-    "yingge-taoyuan"
-   ],
-   "avoid": "טיול בטבע כשמתקרבת סופה"
-  },
-  {
-   "m": 9,
-   "headline": "ירח מלא ומנגלים",
-   "text": "עדיין חם, וסיכון לטייפון קיים. ב-15 בחודש חג אמצע הסתיו, עם עוגות ירח ומנגלים על המדרכות. לכי על ערים, שווקים ומוזיאונים, ותשאירי יום פנוי כגיבוי לסופה.",
-   "go": [
-    "taipei",
-    "tainan",
-    "yingge-taoyuan",
-    "jiufen-keelung"
-   ]
-  },
-  {
-   "m": 10,
-   "headline": "מתקרר לאט",
-   "text": "החום יורד בהדרגה. שני סופי שבוע ארוכים, זיקוקים באגם השמש והירח, מצעד הגאווה בטאיפיי, וב-30 בחודש מתחיל טקס ספינת המלך בדונגגאנג. עוד כדאי לעקוב אחרי תחזית סופות.",
-   "go": [
-    "nantou",
-    "taipei",
-    "taitung",
-    "pingtung-kenting"
-   ],
-   "avoid": "9-11 ו-23-25 בחודש"
-  },
-  {
-   "m": 11,
-   "headline": "מתחיל החלון הטוב",
-   "text": "נעים להסתובב, בעיקר בדרום ובמרכז. בתחילת החודש מסתיים טקס ספינת המלך בדונגגאנג. טאינאן לאוכל ולמקדשים, קאושיונג ופינגטונג לימים רגועים, וכריסמסלנד ליד טאיפיי אם את עוברת שם.",
-   "go": [
-    "tainan",
-    "pingtung-kenting",
-    "kaohsiung",
-    "nantou",
-    "taichung"
-   ]
-  },
-  {
-   "m": 12,
-   "headline": "חורף עדין ואורות",
-   "text": "קריר בצפון, נוח בדרום. כריסמסלנד בבנצ'יאו, וערב השנה החדשה ליד טאיפיי 101 עם זיקוקים וצפיפות גדולה. תביאי שכבה לערב וגם מטרייה.",
-   "go": [
-    "tainan",
-    "kaohsiung",
-    "taipei",
-    "chiayi-alishan"
-   ],
-   "avoid": "24-26 בחודש, סוף שבוע ארוך"
+   "type": "music",
+   "when": "Usually mid-December to 1 January",
+   "text": "Brass and wind bands march through the city, then play indoor and park concerts for two weeks.",
+   "tip": "See the street parade on the opening weekend.",
+   "url": "https://www.cna.com.tw/postwrite/chi/453527"
   }
  ],
  "sources": [
   {
-   "title": "Taiwanderers: אירועי פברואר 2027",
+   "title": "Taiwanderers",
    "url": "https://taiwanderers.com/taiwan-taipei-february-events-festivals/",
    "lang": "en"
   },
   {
-   "title": "Taiwanderers: מדריך איזיקארד",
+   "title": "Taiwanderers",
    "url": "https://taiwanderers.com/easycard-taiwan-guide/",
    "lang": "en"
   },
   {
-   "title": "Taiwanderers: מדריך רכבות",
+   "title": "Taiwanderers",
    "url": "https://taiwanderers.com/taiwan-train-railway-guide/",
    "lang": "en"
   },
   {
-   "title": "CNA: פסטיבל הפנסים 2027 במיאולי",
+   "title": "CNA",
    "url": "https://www.cna.com.tw/news/aloc/202612230240.aspx",
    "lang": "zh"
   },
   {
-   "title": "ETtoday: לוח החגים 2027",
+   "title": "ETtoday",
    "url": "https://www.ettoday.net/news/20260521/3169805.htm",
    "lang": "zh"
   },
   {
-   "title": "BOCA: פטור מוויזה",
+   "title": "BOCA",
    "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
    "lang": "en"
   },
   {
-   "title": "Taiwan Obsessed: מצב טארוקו",
+   "title": "Taiwan Obsessed",
    "url": "https://www.taiwanobsessed.com/is-taroko-gorge-open/",
    "lang": "en"
   },
   {
-   "title": "Just Taiwan Tour: לוח פסטיבלים",
+   "title": "Just Taiwan Tour",
    "url": "https://www.justaiwantour.com/taiwan-festivals-events/",
    "lang": "en"
   },
   {
-   "title": "מינהל התיירות של טאיוואן: פעילויות 2027",
+   "title": "taiwan.net.tw",
    "url": "https://www.taiwan.net.tw/m1.aspx?page=6&sNo=0001019",
    "lang": "zh"
   },
   {
-   "title": "Herald: טיסות גימפו לטאיפיי ולקאושיונג",
+   "title": "Herald",
    "url": "https://biz.heraldcorp.com/article/10742443",
    "lang": "ko"
   },
   {
-   "title": "LTN: תאריך טקס ספינת המלך 2027",
+   "title": "LTN",
    "url": "https://news.ltn.com.tw/news/life/breakingnews/5682105",
    "lang": "zh"
   },
   {
-   "title": "UDN: פסטיבל הילדים ביילאן",
+   "title": "UDN",
    "url": "https://udn.com/news/story/7266/9622793",
    "lang": "zh"
   },
   {
-   "title": "טאויואן: 大溪大禧",
+   "title": "大溪大禧",
    "url": "https://woodcraftdaxi.tycg.gov.tw/news-content/7a434985861F",
    "lang": "zh"
   },
   {
-   "title": "CNA: עליית הרגל מבאישאטון",
+   "title": "CNA",
    "url": "https://www.cna.com.tw/news/aloc/202602020132.aspx",
    "lang": "zh"
   },
@@ -828,22 +846,22 @@
    "lang": "zh"
   },
   {
-   "title": "TVBS: כרטיס מוקדם לרכבת המהירה",
+   "title": "TVBS",
    "url": "https://supertaste.tvbs.com.tw/hot/362029",
    "lang": "zh"
   },
   {
-   "title": "YouBike לזרים",
+   "title": "ctyeh.com",
    "url": "https://ctyeh.com/articles/16123",
    "lang": "zh"
   },
   {
-   "title": "Trip.com: החזר מס",
+   "title": "Trip.com",
    "url": "https://uk.trip.com/guide/info/tax-free-taiwan.html",
    "lang": "en"
   },
   {
-   "title": "המרת רישיון נהיגה טאיפיי-ישראל",
+   "title": "roc-taiwan.org",
    "url": "https://www.roc-taiwan.org/uploads/sites/19/2020/09/Procedure-for-Exchanging-a-Taipei-Driving-License-for-an-Israeli-Driving-License.pdf",
    "lang": "en"
   }

@@ -1,97 +1,97 @@
 ---
-title: "חיים ישראליים בקוריאה"
-lead: "יש בסיאול בית חב\"ד ושגרירות ישראל. לשבת נרשמים מראש באתר של חב\"ד, ואת החגים כדאי לסמן ביומן כבר עכשיו."
-icon: "israel"
+title: "Israeli life in Korea"
+lead: "Seoul has a Chabad house and an Israeli embassy. Register for Shabbat in advance on Chabad's site, and mark the holidays in your calendar now."
 checked: "2026-12-25"
 sources:
   - {title: "Chabad of Korea", url: "https://chabadkorea.com/en/", official: true}
-  - {title: "Chabad of Korea, ארוחות שבת וחג", url: "https://chabadkorea.com/en/shabbat-holidays/", official: true}
-  - {title: "Chabad of Korea, מסעדה ומשלוחים", url: "https://chabadkorea.com/en/restaurants/", official: true}
-  - {title: "שגרירות ישראל בסיאול, יצירת קשר", url: "https://new.embassies.gov.il/seoul/en/contacts", official: true}
-  - {title: "המדריך הקוריאני הרשמי ל-Working Holiday, טלפון השגרירות", url: "https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf", official: true}
-  - {title: "משרד החוץ, מידע לנוסעים", url: "https://govextra.gov.il/foreign-affairs/consular-affairs/travel/", official: true}
+  - {title: "Chabad of Korea, Shabbat and holiday meals", url: "https://chabadkorea.com/en/shabbat-holidays/", official: true}
+  - {title: "Chabad of Korea, restaurant and delivery", url: "https://chabadkorea.com/en/restaurants/", official: true}
+  - {title: "Embassy of Israel in Seoul, contacts", url: "https://new.embassies.gov.il/seoul/en/contacts", official: true}
+  - {title: "Official Korean Working Holiday guide, embassy phone", url: "https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf", official: true}
+  - {title: "Israel Ministry of Foreign Affairs, traveller information", url: "https://govextra.gov.il/foreign-affairs/consular-affairs/travel/", official: true}
   - {title: "What it's like to be Jewish in South Korea, Times of Israel, 2018", url: "https://www.timesofisrael.com/what-its-like-to-be-jewish-in-south-korea/", official: false}
-  - {title: "Hebcal, חגים 2027", url: "https://www.hebcal.com/holidays/2027", official: false}
-  - {title: "Hebcal, חגים 2027-2028", url: "https://www.hebcal.com/holidays/2027-2028", official: false}
+  - {title: "Hebcal, holidays 2027", url: "https://www.hebcal.com/holidays/2027", official: false}
+  - {title: "Hebcal, holidays 2027-2028", url: "https://www.hebcal.com/holidays/2027-2028", official: false}
 ---
-## בית חב"ד
 
-את בית חב"ד בסיאול מנהל הרב אושר ליצמן, שנמצא שם [מאז 2008](https://www.timesofisrael.com/what-its-like-to-be-jewish-in-south-korea/). הוא באזור יונגסאן, לא רחוק מאיטאוון.
+## Chabad house
 
-- כתובת: [29 Jangmun-ro, Yongsan-gu](https://chabadkorea.com/en/) (בקוריאנית, למונית ולמפה: 서울시 용산구 장문로 29).
-- טלפון: ‎+82 10-7730-3770.
-- וואטסאפ: [wa.me/821077303770](https://wa.me/821077303770).
-- אתר: [chabadkorea.com](https://chabadkorea.com/en/).
+Rabbi Osher Litzman runs Chabad in Seoul and has been there [since 2008](https://www.timesofisrael.com/what-its-like-to-be-jewish-in-south-korea/). It is in the Yongsan area, near Itaewon.
 
-באתר של חב"ד מתפרסם גם מיקום חדש, אז לפני הביקור הראשון שלחי הודעה כדי לוודא לאן להגיע. למניין אין שעות קבועות, זה תלוי במי שנמצא בעיר. למקווה מתאמים תור [בוואטסאפ נפרד](https://wa.me/821049293770).
+- Address: [29 Jangmun-ro, Yongsan-gu](https://chabadkorea.com/en/) (in Korean, for taxi and map: 서울시 용산구 장문로 29).
+- Phone: +82 10-7730-3770.
+- WhatsApp: [wa.me/821077303770](https://wa.me/821077303770).
+- Website: [chabadkorea.com](https://chabadkorea.com/en/).
 
-## ארוחות שבת וחג
+Chabad's site also mentions a new location, so message before your first visit to confirm where to go. There are no fixed minyan times; it depends on who is in town. Book the mikveh [on a separate WhatsApp](https://wa.me/821049293770).
 
-[נרשמים מראש באתר](https://chabadkorea.com/en/shabbat-holidays/): בוחרים תאריך בלוח, מסמנים אם אוכלים במקום, אוספים או מזמינים משלוח, ומאשרים. **אל תגיעי בלי להירשם.** אם יש לך שאלה על מחיר או על שעה, שאלי בוואטסאפ, ואם התוכניות משתנות, עדכני אותם. בהודעה כתבי את שמך, לאיזה ערב את רוצה להגיע, אם את באה לבד, ואם יש משהו שאת לא אוכלת.
+## Shabbat and holiday meals
 
-> **טיפ:** ארוחת שבת היא דרך קלה לפגוש ישראלים ולשאול על קבוצות, דירות ודברים שקשה למצוא באינטרנט.
+[Register in advance on the site](https://chabadkorea.com/en/shabbat-holidays/): pick a date on the calendar, choose eat in, pickup or delivery, and confirm. **Do not turn up unregistered.** Ask about price or time on WhatsApp, and tell them if plans change. In your message give your name, which evening, whether you are coming alone and anything you do not eat.
 
-## כשרות
+> **Tip:** Shabbat dinner is an easy way to meet Israelis and ask about groups, flats and things that are hard to find online.
 
-בבית חב"ד פועלת [מסעדה כשרה](https://chabadkorea.com/en/restaurants/), היחידה בסיאול. אפשר להזמין מקום, ארוחת בוקר או משלוח לכל קוריאה. מוצרי מכולת מוצגים באתר נפרד, [koreakosher.com](https://koreakosher.com). לפני שאת נוסעת לקנות, שאלי איפה ומתי אוספים.
+## Kashrut
 
-אם את שומרת כשרות, אל תסמכי על מנה "בלי בשר" במסעדה רגילה: ציר ורטבים מהחי נפוצים במטבח הקוריאני.
+Chabad runs a [kosher restaurant](https://chabadkorea.com/en/restaurants/), the only one in Seoul. You can book a table, breakfast or delivery anywhere in Korea. Groceries are on a separate site, [koreakosher.com](https://koreakosher.com). Before travelling to buy, ask where and when to collect.
 
-## חגי ישראל לפי הלוח של קוריאה
+If you keep kosher, do not trust a "no meat" dish in a regular restaurant: animal stock and sauces are common in Korean cooking.
 
-התאריכים [לפי Hebcal](https://www.hebcal.com/holidays/2027), בלוח של חו"ל. כל חג מתחיל בשקיעה בתאריך הראשון, לפי השקיעה המקומית.
+## Jewish holidays on the Korean calendar
 
-| חג | מתי |
+Dates are [from Hebcal](https://www.hebcal.com/holidays/2027), diaspora calendar. Each holiday starts at local sunset on the first date.
+
+| Holiday | When |
 |---|---|
-| פורים | 22-23 במרץ 2027 |
-| פסח | 21-29 באפריל 2027 |
-| ל"ג בעומר | 24-25 במאי 2027 |
-| שבועות | 10-12 ביוני 2027 |
-| תשעה באב | 11-12 באוגוסט 2027 |
-| ראש השנה | 1-3 באוקטובר 2027 |
-| יום כיפור | 10-11 באוקטובר 2027 |
-| סוכות | 15-22 באוקטובר 2027 |
-| שמיני עצרת ושמחת תורה | 22-24 באוקטובר 2027 |
-| חנוכה | 24 בדצמבר 2027 עד 1 בינואר 2028 |
-| ט"ו בשבט | 11-12 בפברואר 2028 |
+| Purim | 22-23 March 2027 |
+| Passover | 21-29 April 2027 |
+| Lag BaOmer | 24-25 May 2027 |
+| Shavuot | 10-12 June 2027 |
+| Tisha B'Av | 11-12 August 2027 |
+| Rosh Hashanah | 1-3 October 2027 |
+| Yom Kippur | 10-11 October 2027 |
+| Sukkot | 15-22 October 2027 |
+| Shemini Atzeret and Simchat Torah | 22-24 October 2027 |
+| Hanukkah | 24 December 2027 to 1 January 2028 |
+| Tu BiShvat | 11-12 February 2028 |
 
-> **שימי לב:** **ליל הסדר הוא ב-21 באפריל** בערב, וראש השנה מתחיל ביום שישי. לשניהם תירשמי מוקדם. ב-2027 גם ראש השנה וגם סוכות מתחילים ביום שישי בערב, אז תכנני את הטיולים של אוקטובר סביבם.
+> **Careful:** **Seder night is the evening of 21 April**, and Rosh Hashanah starts on a Friday. Register early for both. In 2027 both Rosh Hashanah and Sukkot begin on Friday evening, so plan October trips around them.
 
-אלה ימי עבודה רגילים בקוריאה. אם את עובדת, בקשי חופש לערב החג כמה שבועות לפני. כשאת מבקשת, תראי את התאריך בלוח הלועזי ותסבירי שהחג מתחיל בערב, כדי שלא יבינו שמדובר ביום שאחרי.
+These are normal working days in Korea. If you work, ask for the holiday eve off a few weeks ahead. Show the date on the ordinary calendar and explain that it starts in the evening, so nobody thinks you mean the next day.
 
-## ימי זיכרון ועצמאות
+## Remembrance and Independence days
 
-- יום השואה: מערב 3 במאי עד 4 במאי 2027.
-- יום הזיכרון: ==מערב 10 במאי עד 11 במאי 2027.==
-- יום העצמאות: מערב 11 במאי עד 12 במאי 2027.
+- Holocaust Remembrance Day: evening of 3 May to 4 May 2027.
+- Memorial Day: evening of 10 May to 11 May 2027.
+- Independence Day: evening of 11 May to 12 May 2027.
 
-לקראת אפריל שאלי בשגרירות ובבית חב"ד אם מתוכנן טקס או אירוע בסיאול. ישראל שש או שבע שעות מאחורי קוריאה, תלוי בשעון הקיץ, כך ששידור חי של טקסי הערב מהארץ יוצא אצלך לפנות בוקר.
+Towards April, ask the embassy and Chabad whether a ceremony or event is planned in Seoul. Israel is six or seven hours behind Korea, depending on summer time, so evening ceremonies broadcast live from home reach you in the small hours.
 
-## חג כשאת בטיול
+## Holidays while travelling
 
-אם את מתכננת טיול סביב חג, סגרי קודם איפה את בארוחת החג ורק אז תזמיני לינה. בחנוכה ובט"ו בשבט קל לארגן משהו קטן עם חברים, וזו גם דרך טובה להזמין אנשים אלייך. אם המטבח אצלך משותף או שהחדר קטן, לארוחה עם כמה אנשים עדיף לקבוע מקום בחוץ.
+Planning a trip around a holiday? Settle where you will have the holiday meal first, then book your stay. Hanukkah and Tu BiShvat are easy to mark with friends, and a good way to invite people over. With a shared kitchen or a small room, meet out for a group meal.
 
-## שגרירות ישראל
+## Israeli embassy
 
-- טלפון: [‎+82-2-3210-8500](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf).
-- [כתובת](https://new.embassies.gov.il/seoul/en/contacts): 11 Cheonggyecheon-ro, Jongno-gu, בניין Cheonggye Hanguk, קומה 18.
-- מייל: info@seoul.mfa.gov.il
-- קבלת קהל: שני עד שישי, 09:00-12:00, **בתיאום מראש בלבד**.
-- סגור בחגי ישראל, בחגים קוריאניים ובמועדים זמניים.
+- Phone: [+82-2-3210-8500](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf).
+- [Address](https://new.embassies.gov.il/seoul/en/contacts): 11 Cheonggyecheon-ro, Jongno-gu, Cheonggye Hanguk Building, 18th floor.
+- Email: info@seoul.mfa.gov.il
+- Public hours: Monday to Friday, 09:00-12:00, **by appointment only**.
+- Closed on Israeli holidays, Korean holidays and at temporary times.
 
-לענייני דרכון פני לשגרירות במייל או בטלפון, ושאלי מה להביא ואיך קובעים תור. אל תגיעי בלי תיאום. אם הדרכון אבד או נגנב, דווחי קודם למשטרה וקחי איתך את אישור הדיווח, ואחרי שיש דרכון חדש בררי ב-1345 איך מעדכנים את הוויזה. בסכנה מתקשרים קודם למשטרה, 112.
+For passport matters, email or call and ask what to bring and how to book. Do not turn up without an appointment. If your passport is lost or stolen, report it to the police first and take the report with you; once you have a new passport, ask 1345 how to update your visa. In danger, call the police first, 112.
 
-## לפני הטיסה
+## Before you fly
 
-עברי על [המידע לנוסעים של משרד החוץ](https://govextra.gov.il/foreign-affairs/consular-affairs/travel/) ועל אזהרות המסע של המטה לביטחון לאומי, ובדקי מה כתוב שם על דרום קוריאה. כדאי להציץ שוב מדי פעם, בעיקר לפני טיול ליעד נוסף.
+Read the [Foreign Ministry's traveller information](https://govextra.gov.il/foreign-affairs/consular-affairs/travel/) and the National Security Council's travel warnings, and see what they say about South Korea. Look again now and then, especially before a trip elsewhere.
 
-## קבוצות ומפגשים
+## Groups and meet-ups
 
-על קבוצות של ישראלים בקוריאה שאלי בחב"ד. לפני שאת מעבירה כסף על דירה או יד שנייה למישהו מקבוצה, בדקי מי הוא ומי מנהל אותה.
+Ask at Chabad about groups of Israelis in Korea. Before sending money to someone from a group for a flat or second-hand item, check who they are and who runs the group.
 
-## טיפים מעשיים
+## Practical tips
 
-- לא חייבים לפתוח כל היכרות ב"אני מישראל". אם שואלים, תעני, ואם השיחה נהיית לא נעימה, מותר להחליף נושא או לקום.
-- אל תפרסמי בזמן אמת איפה את או איפה ישראלים נפגשים.
-- בהפגנות ובהתקהלויות טעונות פשוט עוקפים.
-- שמרי צילום של הדרכון ואת פרטי הביטוח בענן.
+- You need not open every introduction with "I'm from Israel". If asked, answer, and if talk turns unpleasant, change the subject or leave.
+- Do not post in real time where you are or where Israelis meet.
+- Walk around protests and tense crowds.
+- Keep a copy of your passport and insurance details in the cloud.

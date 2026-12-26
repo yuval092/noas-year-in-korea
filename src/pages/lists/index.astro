@@ -1,7 +1,0 @@
----
-import Head from '../../components/Head.astro';import Base from '../../layouts/Base.astro';import Art from '../../components/Art.astro';import {LISTS,listOf} from '../../lib/lists.mjs';
-const L=LISTS.map(l=>({...l,n:Object.values(listOf(l)).flat().length})).filter(l=>l.n>5);
----
-<Base title="רשימות" tab="lists" desc="מקומות לפי מצב רוח: שווקים, כפרים קטנים, ימי גשם, ארמונות שקטים ועוד." acc="indigo"><Head t="רשימות" lead="לא לפי מפה, לפי מצב רוח. כל רשימה חוצה את כל האזורים." id="h-lists" k="cat" c="jp"/><div class="wrap sec">
-<ul class="ls">{L.map(l=><li><a href={l.url} data-acc={l.a}><span class="ar"><Art id={l.id} k={l.k} c={l.c||'kr'}/></span><h2>{l.h}</h2><span>{l.s}</span></a></li>)}</ul></div></Base>
-<style>.ls{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:16px}.ls a{display:flex;flex-direction:column;border-radius:22px;background:var(--acc);color:#fff;text-decoration:none;height:100%;overflow:hidden}.ar{height:170px;overflow:hidden}.ar :global(svg){width:100%;height:100%;transition:transform .5s}.ls a:hover .ar :global(svg){transform:scale(1.04)}.ls h2{font-size:2.35rem;line-height:.92;padding:16px 18px 2px}.ls a>span:last-child{font-weight:600;padding:0 18px 16px}@media(min-width:640px){.ls{grid-template-columns:1fr 1fr}}@media(min-width:1000px){.ls{grid-template-columns:repeat(3,1fr);gap:20px}}</style>

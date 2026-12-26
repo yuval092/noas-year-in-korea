@@ -1,34 +1,20 @@
 ---
-import kar from '@fontsource/karantina/files/karantina-hebrew-700-normal.woff2?url';import plex from '@fontsource/ibm-plex-sans-hebrew/files/ibm-plex-sans-hebrew-hebrew-400-normal.woff2?url';import '../styles/main.css';
-import Icon from '../components/Icon.astro';import {sprite} from '../lib/art.mjs';import {logo,beam} from '../lib/motif.mjs';
-const {title,desc='מדריך לשנה בקוריאה: מה עושים קודם, לאן נוסעים בכל חודש, ואיך מסתדרים בדרך.',acc='green',tab='',plain=false,art=false}=Astro.props;
-const T=[['home','/','בית','house'],['todo','/todo/','משימות','list-checks'],['explore','/explore/','לגלות','compass'],['calendar','/calendar/','לוח שנה','calendar-days'],['mine','/mine/','שלי','bookmark']];
-const S=[['year','/year/','השנה שלי','sprout'],['lists','/lists/','רשימות','list'],['trip','/trip/','הטיול שלי','luggage'],['surprise','/surprise/','תפתיעי אותי','dices'],['routes','/routes/','מסלולים','route'],['festivals','/kr/festivals/','פסטיבלים','party-popper'],['map','/map/','מפה','map'],['passport','/passport/','דרכון חותמות','stamp'],['budget','/budget/','תקציב','wallet'],['visa','/visa/','ויזה','file-check']];
-const body=await Astro.slots.render('default');
-const full=title==='השנה של נועה בקוריאה'?title:`${title} | השנה של נועה בקוריאה`;
+import '@fontsource-variable/nunito/index.css';import '@fontsource-variable/inter/index.css';import '../styles/main.css';import Icon from '../components/Icon.astro';
+const {title,desc='A calm guide to a year in Korea: what to do next, where to go, and when.',tab='',back,over=false,split=false,bare=false,wide=false}=Astro.props;
+const T=[['today','/','Today','sun-horizon'],['explore','/explore/','Explore','compass'],['map','/map/','Map','map-trifold'],['saved','/saved/','Saved','heart']];const full=title==='Today'?"Noa's Year in Korea":`${title} | Noa's Year in Korea`;
 ---
 <!DOCTYPE html>
-<html lang="he" dir="rtl" data-acc={acc} data-theme="light" data-season="spring">
-<head>
-<meta charset="utf-8"><script is:inline src="/boot.js"></script><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>{full}</title><meta name="description" content={desc}>
-<meta property="og:title" content={full}><meta property="og:description" content={desc}><meta property="og:type" content="website"><meta property="og:locale" content="he_IL">
-<meta name="theme-color" content="#F1F7F4"><link rel="preload" href={kar} as="font" type="font/woff2" crossorigin><link rel="preload" href={plex} as="font" type="font/woff2" crossorigin><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="נועה בקוריאה">
-</head>
-<body>
-<a class="skip" href="#main">דילוג לתוכן</a>
-<nav class="side" aria-label="תפריט ראשי">
-{[...T,...S].map(([k,h,l,i])=><a href={h} aria-current={tab===k?'page':undefined}><Icon n={i}/><span>{l}</span></a>)}
-</nav>
-<header class="top"><div><a class="brand" href="/"><Fragment set:html={logo()}/>השנה של נועה בקוריאה</a>
-<button class="ib" type="button" data-theme-btn aria-label="מצב לילה"><Icon n="moon"/></button><a class="ib" href="/search/" aria-label="חיפוש"><Icon n="search"/></a><a class="ib sos" href="/emergency/" aria-label="חירום"><Icon n="siren"/></a></div></header>
-<Fragment set:html={sprite(art?undefined:body)}/>
-<main id="main"><Fragment set:html={body}/></main>
-<footer class="foot"><div class="wrap"><nav aria-label="כל העמודים">{[...S.map(x=>[x[1],x[2]]),['/money/','המרת מטבע'],['/first-month/','החודש הראשון'],['/eating/','איך אוכלים כאן'],['/learning-korean/','ללמוד קוריאנית'],['/health/','בריאות'],['/shopping-beauty/','קניות וטיפוח'],['/seasons/','מזג האוויר בגוף'],['/kpop-drama/','קיי-פופ ודרמות'],['/work/','עבודה'],['/safety/','בטיחות'],['/going-out/','יציאות בלילה'],['/meeting-people/','להכיר אנשים'],['/dating-apps/','דייטים'],['/israeli-life/','חיים ישראליים'],['/places/','כל המקומות'],['/about/','על האתר']].map(([h,l])=><a href={h}>{l}</a>)}</nav></div></footer>
-<nav class="tabs" aria-label="תפריט תחתון">{T.map(([k,h,l,i])=><a href={h} aria-current={tab===k?'page':undefined}><Icon n={i}/>{l}</a>)}</nav>
-<div class="vh" role="status" aria-live="polite" id="live"></div>
-<script>
-import '../lib/app.js';
-</script>
-</body></html>
+<html lang="en" class:list={[split&&'split']}>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{full}</title><meta name="description" content={desc}>
+<script is:inline src="/boot.js"></script>
+<meta property="og:title" content={full}><meta property="og:description" content={desc}><meta property="og:image" content="/icon-512.png"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#141416"><meta name="robots" content="noindex">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Noa's Year"><meta name="apple-mobile-web-app-status-bar-style" content="default"></head>
+<body data-tab={tab}><a class="skip" href="#main">Skip to content</a>
+<nav class="side" aria-label="Main"><b>Noa's Year<br>in Korea</b>{T.map(([k,h,l,i])=><a href={h} data-tabs={k} aria-current={tab===k?'page':undefined}><Icon n={tab===k?i+'-fill':i}/><span>{l}</span></a>)}<span class="sp"></span><a href="/search/" aria-current={tab==='search'?'page':undefined}><Icon n="magnifying-glass"/><span>Search</span></a><a href="/emergency/" aria-current={tab==='emergency'?'page':undefined}><Icon n="first-aid"/><span>Emergency</span></a><a href="/settings/" aria-current={tab==='settings'?'page':undefined}><Icon n="gear-six"/><span>Settings</span></a></nav>
+<main id="main" tabindex="-1" style="outline:0">{bare?<slot/>:<div class="page"><div class="in" style={wide?'max-width:980px':undefined}>
+{(back||over)&&<header class:list={['bar',over&&'over']} data-bar style="margin-inline:calc(var(--edge)*-1)">{back?<a class="back" href={back.href} data-back><Icon n="caret-left-bold"/><span>{back.label}</span></a>:<span></span>}<span class="t" aria-hidden="true">{title}</span><span class="acts"><slot name="acts"/></span></header>}
+<slot/></div></div>}</main>
+{split&&Astro.slots.has('pane')&&<aside class="pane" aria-label="Map"><slot name="pane"/></aside>}
+<nav class="tabs" aria-label="Main">{T.map(([k,h,l,i])=><a href={h} data-tabs={k} aria-current={tab===k?'page':undefined}><Icon n={tab===k?i+'-fill':i}/>{l}</a>)}</nav>
+<p class="toast" role="status" aria-live="polite" id="toast"></p>
+<script>import '../lib/app.js';</script></body></html>

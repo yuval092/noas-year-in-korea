@@ -1,162 +1,193 @@
 {
  "id": "nara-koya",
- "vibe": "בודהה ואיילים, מקדשים על צלעות הרים, כפרים של קברי אבן ואטריות סומן",
- "intro": [
-  "נארה הייתה בירה לפני קיוטו, וזה מורגש: המקדשים כאן ישנים יותר, גדולים ופחות מעוטרים. בעיר עצמה הכול קרוב: איילים, בודהה ענק, מוזיאון ורובע ישן. מסביבה, בעמק ובהרים, יש כפרים ומקדשים שאליהם נוסעים ברכבת קינטצו: הוריוג'י, אסוקה, האסה-דרה, יושינו.",
-  "רוב האנשים באים מאוסקה ליום אחד, רואים איילים והולכים. אם תישארי לילה, הפארק בבוקר שלך. ביום השני הייתי יוצאת מהעיר ובוחרת כיוון אחד בלבד. האוכל צנוע וטוב: סושי בעלי אפרסמון, אטריות דקות, מוצ'י חם מהדוכן.",
-  "שני ימים מלאים מספיקים לטעימה טובה. מי שיש לה שלושה ימים תוסיף את אסוקה או את יושינו, ולא את שניהם."
+ "c": "jp",
+ "area": "kansai",
+ "en": "Nara",
+ "local": "奈良・斑鳩・吉野",
+ "he": "נארה",
+ "pin": [
+  34.5,
+  135.85
  ],
- "forYou": {
-  "score": 5,
-  "why": "מקדשים, היסטוריה, כפרים ואוכל מקומי, ברכבת ובקצב שקט. פחות יתאים לחיי לילה וקניות, ובקיץ חם ולח מאוד."
- },
- "climate": {
-  "station": "נארה",
-  "url": "https://en.wikipedia.org/wiki/Nara_(city)",
-  "months": [
-   [
-    9,
-    70,
-    52.4
-   ],
-   [
-    10,
-    69,
-    63.1
-   ],
-   [
-    14,
-    67,
-    105.1
-   ],
-   [
-    20,
-    65,
-    98.9
-   ],
-   [
-    24.7,
-    68,
-    138.5
-   ],
-   [
-    27.4,
-    75,
-    184.1
-   ],
-   [
-    31.3,
-    76,
-    173.5
-   ],
-   [
-    33,
-    73,
-    127.9
-   ],
-   [
-    28.5,
-    76,
-    159
-   ],
-   [
-    22.6,
-    77,
-    134.7
-   ],
-   [
-    16.8,
-    76,
-    71.2
-   ],
-   [
-    11.4,
-    73,
-    56.8
-   ]
+ "tagline": "Giant Buddhas, free-roaming deer, mountain temples and quiet old villages",
+ "intro": "Nara was the capital before Kyoto, and its temples are older, bigger and plainer. The city itself is compact, while Horyuji, Asuka, Hasedera and Yoshino are train rides out. Two full days give you a good taste.",
+ "weather": "April, May, October and November are the most comfortable. June to September is hot and humid.",
+ "climate": [
+  [
+   9,
+   70,
+   52.4
   ],
-  "note": "הכי נוח באפריל, במאי, באוקטובר ובנובמבר. יוני עד ספטמבר חם ולח."
+  [
+   10,
+   69,
+   63.1
+  ],
+  [
+   14,
+   67,
+   105.1
+  ],
+  [
+   20,
+   65,
+   98.9
+  ],
+  [
+   24.7,
+   68,
+   138.5
+  ],
+  [
+   27.4,
+   75,
+   184.1
+  ],
+  [
+   31.3,
+   76,
+   173.5
+  ],
+  [
+   33,
+   73,
+   127.9
+  ],
+  [
+   28.5,
+   76,
+   159
+  ],
+  [
+   22.6,
+   77,
+   134.7
+  ],
+  [
+   16.8,
+   76,
+   71.2
+  ],
+  [
+   11.4,
+   73,
+   56.8
+  ]
+ ],
+ "station": {
+  "name": "נארה",
+  "url": "https://en.wikipedia.org/wiki/Nara_(city)"
  },
- "gettingThere": [
+ "getThere": [
   {
-   "from": "סיאול",
-   "how": "טיסה לאוסקה, ומשם ברכבת לנארה."
+   "from": "Seoul",
+   "how": "Fly to Osaka, then take the train to Nara."
   },
   {
-   "from": "טוקיו",
-   "how": "שינקנסן לקיוטו, ומשם קינטצו או JR לנארה."
+   "from": "Tokyo",
+   "how": "Shinkansen to Kyoto, then a Kintetsu or JR train to Nara."
   },
   {
-   "from": "אוסקה",
-   "how": "רכבת קינטצו או JR לנארה. ליושינו ולאסוקה רכבות קינטצו."
+   "from": "Osaka",
+   "how": "Kintetsu or JR train to Nara. For Yoshino and Asuka, take Kintetsu."
   }
  ],
- "gettingAround": "בעיר ברגל ובאוטובוסים מתחנת קינטצו נארה. לאסוקה, להאסה-דרה, למורו-ג'י וליושינו רכבות קינטצו, להוריוג'י רכבת JR. בכפרים האוטובוסים דלילים, אז בודקים את שעת החזרה מראש.",
+ "getAround": "Walk and take buses from Kintetsu Nara station. Kintetsu trains reach Asuka, Hasedera, Murouji and Yoshino; JR reaches Horyuji. Village buses are infrequent, so check your return time first.",
  "stay": [
   {
-   "area": "נארה, ליד תחנת קינטצו נארה",
-   "why": "המקדשים במרחק הליכה, ובבוקר ובערב הפארק ריק מטיולי יום. בחרי מקום על רחוב מואר ליד התחנה."
+   "area": "Nara, near Kintetsu Nara station",
+   "why": "Temples are walkable and day trippers are gone from the park early and late. Pick a place on a well-lit street near the station."
   },
   {
-   "area": "אוסקה",
-   "why": "אם באת רק ליום או יומיים בנארה, אפשר לישון באוסקה ולנסוע ברכבת. יש שם הרבה יותר אוכל בערב."
+   "area": "Osaka",
+   "why": "Fine if you only want a day or two in Nara. Take the train in, and get far more evening food."
   }
  ],
  "food": [
   {
-   "he": "סושי בעלי אפרסמון",
+   "name": "Persimmon leaf sushi",
    "local": "柿の葉寿司",
-   "text": "אורז ודג כבוש עטופים בעלה. האוכל שנארה אורזת לדרך. ביושינו קונים ליד המקדש."
+   "text": "Rice and cured fish wrapped in a leaf, Nara's travel food. In Yoshino, buy it near the temple."
   },
   {
-   "he": "סומן מיווה",
+   "name": "Miwa somen",
    "local": "三輪そうめん",
-   "text": "אטריות חיטה דקות שנמתחות ביד. אוכלים בסביבת מקדש אומיווה, קרות או בציר חם."
+   "text": "Thin hand-stretched wheat noodles, eaten cold or in hot broth around Omiwa Shrine."
   },
   {
-   "he": "דייסת מאניו",
+   "name": "Manyo porridge",
    "local": "万葉粥",
-   "text": "דייסת אורז בציר קומבו ומיסו לבן, עם תוספת עונתית, בבית התה שליד קאסוגה."
+   "text": "Rice porridge in kombu broth and white miso with a seasonal topping, at the teahouse by Kasuga."
   },
   {
-   "he": "מוצ'י טרי",
+   "name": "Fresh mochi",
    "local": "餅",
-   "text": "אצל נקטאנידו ליד ארקדת מוצ'יאידונו, אוכלים מיד."
+   "text": "From Nakatanidou by the Mochiidono arcade. Eat it straight away."
   },
   {
-   "he": "קוסה-מוצ'י",
+   "name": "Kusa mochi",
    "local": "草餅",
-   "text": "עוגת אורז עם לענה, ברחוב שלפני האסה-דרה."
+   "text": "A rice cake made with mugwort, sold on the street leading to Hasedera."
   }
  ],
- "meet": [],
  "places": [
   {
    "id": "nara-todaiji",
-   "name": {
-    "he": "טודאיג'י והאיילים של נארה",
-    "local": "東大寺",
-    "en": "Todaiji and the Nara deer"
-   },
-   "summary": "בודהה ענק מברונזה בתוך אולם עץ עצום, ואיילים חופשיים בדרך. היום הגדול של נארה.",
-   "body": [
-    "בשביל זה נוסעים לנארה. עוברים בשער ננדאימון (南大門) וממשיכים לאולם הבודהה הגדול, שבו יושב פסל ברונזה בגובה של כ-15 מטר. הוא הושלם ב-752, והאולם שסביבו נבנה מחדש ב-1709. **הכניסה לאולם ¥800**, ויש כרטיס משולב עם המוזיאון של המקדש ב-¥1,200. ==בלי כרטיסי אשראי==, אז תביאי מזומן.",
-    "האיילים מסתובבים חופשי בדרך ובמתחם. כשאת מחזיקה מפה או חטיף ביד הם עלולים לרדוף אחרייך, אז ניירות ואוכל נכנסים לתיק סגור. שטח המקדש פתוח תמיד, כך שאפשר ללכת בשקט בין העצים עוד לפני שהאולם נפתח.",
-    "במרץ מתקיים באולם ניגאטסו-דו (二月堂) טקס שוני-אה, שנקרא גם אומיזוטורי. אחרי שני האולמות אפשר לקרוא לזה יום."
-   ],
-   "tip": "מתחנת קינטצו נארה זו הליכה של כ-20 דקות. כדי לחסוך רגליים, תיסעי לשם באוטובוס ותחזרי ברגל דרך הפארק.",
-   "category": "history",
-   "tags": [
-    "בודהה",
-    "איילים",
-    "נארה",
-    "מקדש"
-   ],
-   "coords": [
+   "en": "Todaiji and the Nara deer",
+   "local": "東大寺",
+   "he": "טודאיג'י והאיילים של נארה",
+   "ll": [
     34.68783,
     135.84034
    ],
+   "cat": "history",
+   "art": "garden",
    "address": "奈良県奈良市雑司町406-1",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 800,
+   "fame": 5,
+   "fit": 5,
+   "rank": 1,
+   "short": "Huge bronze Buddha and deer along the way",
+   "desc": "This is what people come to Nara for. You walk past free-roaming deer and through the Nandaimon gate to a vast wooden hall holding a bronze Buddha about 15 metres tall. After this and the Nigatsu-do hall, you can happily call it a day.",
+   "do": [
+    {
+     "t": "Nandaimon gate",
+     "x": "Stop underneath and look up at the two wooden guardians. Many people walk past without noticing."
+    },
+    {
+     "t": "Great Buddha Hall",
+     "x": "Walk all round the statue. From behind you see how deep it is and how high the hall."
+    },
+    {
+     "t": "Nigatsu-do",
+     "x": "Climb the steps to the balcony above the Buddha hall for roofs and city views."
+    }
+   ],
+   "eat": [],
+   "story": "Emperor Shomu put the strength of the whole state into this temple in the 8th century. Casting the Buddha was long and hard, and in 752 a monk from India led the eye-opening ceremony. War fires struck twice, and the present hall dates from 1709.",
+   "best": "A weekday, close to opening time. Groups and school trips arrive around midday.",
+   "tip": "Bring cash, as cards are not accepted. Hide maps and snacks in a closed bag, or the deer may chase you.",
+   "skip": "Feeding deer while you are surrounded. If you buy them crackers, hand them over and show empty hands.",
+   "getThere": "City loop bus to Todaiji Daibutsuden stop, then 5 minutes on foot. Or walk about 20 minutes from Kintetsu Nara station.",
+   "hours": "April to October 7:30-17:30, November to March 8:00-17:00. The grounds are always open",
+   "closed": null,
+   "closedDays": [],
+   "price": "Buddha Hall ¥800, combined with the temple museum ¥1,200",
+   "time": "2 to 3 hours",
+   "warn": null,
    "sources": [
     {
      "title": "拝観時間・拝観料 - 東大寺",
@@ -174,411 +205,70 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-26",
-   "fit": 5,
-   "fitWhy": "היסטוריה גדולה וחיות באותו בוקר, בהליכה מתונה.",
-   "effort": "medium",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת קינטצו או JR לנארה, ואז אוטובוס עירוני מעגלי לתחנת טודאיג'י דאיבוצודן ועוד 5 דקות ברגל. מקינטצו נארה אפשר גם ברגל, כ-20 דקות.",
-   "price": "אולם הבודהה ¥800",
-   "priceAmount": 800,
-   "hours": "אפריל-אוקטובר 7:30-17:30, נובמבר-מרץ 8:00-17:00",
-   "duration": "שעתיים שלוש",
-   "story": "הקיסר שומו השקיע בבניית המקדש הזה את כוחה של המדינה כולה, במאה השמינית. יציקת הבודהה הייתה קשה וארוכה, וב-752 נערך טקס פקיחת העיניים, שאותו הוביל נזיר שהגיע מהודו. אחר כך פגעו במקום שריפות של מלחמה, פעמיים, ורוב המבנים נעלמו ונבנו שוב.",
-   "do": [
-    {
-     "t": "שער ננדאימון",
-     "x": "לעצור מתחת לשער ולהרים ראש אל שני שומרי העץ. רבות עוברות מתחתם בלי להסתכל."
-    },
-    {
-     "t": "אולם הבודהה",
-     "x": "להקיף את הפסל מכל הצדדים, לא רק מלפנים. מאחור רואים כמה הוא עמוק וכמה האולם גבוה."
-    },
-    {
-     "t": "ניגאטסו-דו",
-     "x": "לעלות במדרגות אל המרפסת, מעל אולם הבודהה. משם רואים גגות ואת העיר."
-    }
-   ],
-   "best": "ביום חול, סמוך לפתיחת האולם. בצהריים מגיעות קבוצות ובתי ספר.",
-   "skip": "להאכיל איילים כשאת מוקפת. אם את קונה להם ביסקוויטים, תני ותראי ידיים ריקות.",
-   "shot": "מהמרפסת של ניגאטסו-דו לקראת שקיעה, כשהגגות בחזית.",
-   "fame": 5,
-   "touristy": 5,
-   "crowd": "תיירים מכל העולם, תלמידים בטיולים שנתיים ומשפחות יפניות. ליד הדוכנים של האיילים הכי צפוף."
-  },
-  {
-   "id": "nara-naramachi",
-   "name": {
-    "he": "נארה-מאצ'י",
-    "local": "ならまち",
-    "en": "Naramachi"
-   },
-   "summary": "הרובע הישן של נארה: בית עירוני משוחזר, מוזיאון צעצועים מכניים ובובות קוף אדומות, כמעט הכול בחינם.",
-   "body": [
-    "אחרי הבודהה והאיילים, כאן מורידים הילוך. זה הרובע הישן של נארה, בתים נמוכים וסמטאות. מתחילים בבית הסריגים (ならまち格子の家), בית עירוני משוחזר בסגנון תקופות אדו ומייג'י, עם מקום לשבת. **הכניסה חינם**.",
-    "משם לאולם קושין-דו (庚申堂), שרואים מבחוץ. תלויות בו שורות של ==קופים אדומים קטנים== (身代わり申), קמעות שלפי האמונה סופגים מחלה ומזל רע במקום בני הבית. ממשיכים למוזיאון צעצועי הקאראקורי (からくりおもちゃ館), צעצועים מכניים מסורתיים, גם הוא בחינם.",
-    "למי שרוצה לשלם על רגע שקט יש מאצ'ה עם ממתק בבית אימאנישי שוין (今西家書院), נכס תרבות חשוב. הוא סגור משני עד רביעי והכניסה ¥500."
-   ],
-   "tip": "הימים הנוחים הם חמישי עד ראשון. בשני סגור בית הסריגים, ברביעי מוזיאון הצעצועים, ושניהם נסגרים גם סביב ראש השנה.",
-   "category": "village",
-   "tags": [
-    "בתים היסטוריים",
-    "חינם",
-    "צעצועים",
-    "נארה"
-   ],
-   "coords": [
-    34.67502,
-    135.83067
-   ],
-   "address": "奈良県奈良市元興寺町44",
-   "sources": [
-    {
-     "title": "ならまちのおすすめスポット (まっぷる)",
-     "url": "https://www.mapple.net/article/516243/",
-     "lang": "ja"
-    },
-    {
-     "title": "Naramachi Karakuri Omochakan (奈良市観光協会)",
-     "url": "https://narashikanko.or.jp/en/spot/museum/naramachi-karakuriomchakan/",
-     "lang": "en"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "שכונה ישנה, קלה וזולה, עם משחק קטן באמצע.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    10,
-    11,
-    12
-   ],
-   "access": "כ-10 עד 15 דקות הליכה מתחנת קינטצו נארה, או אוטובוס עירוני מעגלי לתחנת טנאקה-צ'ו (田中町).",
-   "price": "רוב העצירות בחינם",
-   "priceAmount": 0,
-   "hours": "בית הסריגים ומוזיאון הצעצועים מ-9:00, עד 17:00",
-   "closed": "בית הסריגים: ימי שני והיום שאחרי חג. מוזיאון הצעצועים: ימי רביעי",
-   "duration": "שעתיים",
-   "story": "הרחובות האלה היו פעם ברובם שטח של גאנגוג'י, מקדש גדול שהשתרע מדרום לבריכת סארוסאווה. המבנים שלו נשרפו, ועל הקרקע גדלה בהדרגה שכונה של בתים עירוניים צרים, עם חזית קטנה לרחוב ועומק ארוך פנימה. לכן את מוצאת כאן מקדשונים ואולמות קטנים תקועים בין בתים וחנויות.",
-   "do": [
-    {
-     "t": "בית הסריגים",
-     "x": "להיכנס, להסתכל החוצה דרך סורגי העץ ולראות איך הדיירים ראו את הרחוב בלי שיראו אותם."
-    },
-    {
-     "t": "קושין-דו",
-     "x": "לחפש את שורות הקופים האדומים, ואז לחפש אותם גם על מרזבים וכניסות של בתים ליד."
-    },
-    {
-     "t": "מוזיאון הצעצועים",
-     "x": "לשבת ולהפעיל את הצעצועים בעצמך. זה מותר."
-    }
-   ],
-   "best": "אחר הצהריים של חמישי או שישי, אחרי ההמון של טודאיג'י, ולפני 17:00 שבה הבתים נסגרים.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "זוגות ומטיילים יפנים, קצת זרים. הרבה פחות צפוף מהפארק.",
-   "rain": true
-  },
-  {
-   "id": "nara-imaicho",
-   "name": {
-    "he": "אימאיצ'ו, העיירה הישנה",
-    "local": "今井町",
-    "en": "Imaicho Old Town"
-   },
-   "summary": "שכונה שקטה של בתי סוחרים מתקופת אדו, שבתקופתה הייתה העיירה העשירה בדרום ימאטו. נכנסים לכמה בתים בחינם.",
-   "body": [
-    "רחובות צרים ובתי עץ מתקופת אדו, ואנשים שעדיין גרים בהם. זה יום של הליכה איטית ושטוחה וצילום, בלי הרבה חנויות או דוכנים, אז תאכלי לפני או אחרי.",
-    "מתחילים בהאנאיראקה (華甍), מרכז המבקרים בבניין מ-1903 שהיה מוזיאון לחינוך ואחר כך בית העירייה. משם ממשיכים לאימאי מאצ'יה-קאן (今井まちや館) ולבית מייטאני (旧米谷家). **שלושתם בחינם וסגורים ביום שני**.",
-    "הבית החשוב ביותר הוא בית אימאנישי (今西家住宅) בקצה המערבי, מ-1650, של המשפחה שעמדה בראש זקני העיירה. שם משלמים, וצריך לתאם מראש בטלפון 0744-25-3388. אם אין לך איך להתקשר, תסתפקי בחזית מבחוץ."
-   ],
-   "tip": "אלה בתים של אנשים. תדברי בשקט, אל תציצי לחלונות, ותצלמי מהרחוב.",
-   "category": "village",
-   "tags": [
-    "תקופת אדו",
-    "בתי עץ",
-    "שקט",
-    "צילום"
-   ],
-   "coords": [
-    34.50516,
-    135.78903
-   ],
-   "address": "奈良県橿原市今井町",
-   "sources": [
-    {
-     "title": "今井町・八木町 観光パンフレット",
-     "url": "https://kashihara-kanko.or.jp/download/pamphlet/imai-yagi.pdf",
-     "lang": "ja"
-    },
-    {
-     "title": "今井町・八木町案内図",
-     "url": "https://www.city.kashihara.nara.jp/material/files/group/22/imaityouyagityouannaizu2.pdf",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "עיירה מעט מוכרת, היסטוריה והליכה קלה. רחוקה יחסית מהבסיס.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת לאחת התחנות שליד: קינטצו יאגי-נישיגוצ'י, קינטצו ימאטו-יאגי או JR אונבי, ומשם ברגל.",
-   "price": "רוב המוקדים בחינם",
-   "priceAmount": 0,
-   "closed": "ימי שני, ברוב הבתים הציבוריים",
-   "duration": "שעתיים שלוש",
-   "hidden": true,
-   "story": "במאה ה-16 הקיפו תושבי אימאיצ'ו את עצמם בתעלה ובסוללה והחזיקו נשק, וגם התייצבו מול אודה נובונאגה. אחרי שהתפרקו מנשקם הם קיבלו שלטון עצמי, והמקום פרח כעיר של סוחרים. שרידי התעלה עדיין נראים בשוליים, והבתים שאת עוברת לידם הם ברובם מתקופת אדו, ששרדה כאן כמעט בלי הפסקה.",
-   "do": [
-    {
-     "t": "האנאיראקה",
-     "x": "להתחיל כאן, לקחת מפה ולהבין איפה הבתים הפתוחים."
-    },
-    {
-     "t": "אימאי מאצ'יה-קאן",
-     "x": "להיכנס ולראות איך בנוי בית מבפנים: רצפת עפר, מטבח ועליית גג."
-    },
-    {
-     "t": "שוליים",
-     "x": "ללכת עד קצה השכונה ולחפש את שרידי התעלה שהגנה עליה."
-    }
-   ],
-   "best": "ביום חול שאינו שני, בבוקר או בשעה של אור נמוך, כשהרחובות כמעט ריקים.",
-   "shot": "באחד הרחובות הישרים, נמוך, כשהגגות והסריגים נמשכים לעומק.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "בעיקר התושבים עצמם, ועוד כמה חובבי אדריכלות וצלמים יפנים."
-  },
-  {
-   "id": "nara-kasuga",
-   "name": {
-    "he": "המקדש קאסוגה",
-    "local": "春日大社",
-    "en": "Kasuga Taisha"
-   },
-   "summary": "מקדש שינטו אדום בקצה היער של נארה, עם אלפי פנסי אבן וברונזה. מגיעים אליו ישר מהאיילים.",
-   "body": [
-    "זה הצד של השינטו בנארה: עמודים באדום-כתום, יער עבות מאחור ו==פנסים בכל מקום==. יש כאן כ-2,000 פנסי אבן וכ-1,000 פנסים תלויים, שמאמינים תרמו לאורך הדורות.",
-    "עד אזור התפילה מגיעים בלי לשלם. **הכניסה המיוחדת לאולם הפנימי עולה ¥700**, בין 9:00 ל-16:00. היא שווה את זה בגלל מסדרון פנסי הברונזה והחדר החשוך שבסופו, שבו מדליקים פנסים כדי להמחיש את לילות הפנסים של פברואר ואוגוסט.",
-    "מהעיר ההליכה היא בערך שני קילומטרים, דרך שער האבן הראשון. הייתי עולה באוטובוס ויורדת ברגל, בשדרה בין העצים. האיילים יפגשו אותך בדרך, אז תסגרי את התיק."
-   ],
-   "tip": "הכניסה המיוחדת נסגרת ב-16:00, הרבה לפני המקדש עצמו. אם באת אחר הצהריים, תעשי אותה קודם ואת השדרה אחר כך.",
-   "category": "history",
-   "tags": [
-    "שינטו",
-    "פנסים",
-    "יער",
-    "נארה"
-   ],
-   "coords": [
-    34.68161,
-    135.84617
-   ],
-   "address": "奈良県奈良市春日野町160",
-   "sources": [
-    {
-     "title": "参拝案内 - 春日大社",
-     "url": "https://www.kasugataisha.or.jp/guidance/",
-     "lang": "ja"
-    },
-    {
-     "title": "春日大社の参拝ガイド (るるぶ)",
-     "url": "https://rurubu.jp/andmore/article/18285",
-     "lang": "ja"
-    },
-    {
-     "title": "春日大社 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/春日大社",
-     "lang": "ja"
-    }
-   ],
-   "fit": 5,
-   "fitWhy": "מקדש גדול עם אווירה של יער, והאוטובוס חוסך את רוב ההליכה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת קינטצו נארה אוטובוס נארה קוטסו לכיוון קאסוגה טאישה הונדן, 8 דקות, ואז 4-5 דקות ברגל.",
-   "price": "כניסה מיוחדת ¥700, אולם האוצרות ¥500",
-   "priceAmount": 700,
-   "hours": "6:30-17:30, מנובמבר עד פברואר 7:00-17:00. כניסה מיוחדת 9:00-16:00",
-   "duration": "שעה וחצי",
-   "rain": true,
-   "story": "המקדש הוקם ב-768 כדי לשמור על הבירה, והוא היה של משפחת פוג'יווארה, שניהלה את חצר הקיסר מאחורי הקלעים. לפי המסורת, אחד האלים הגיע לכאן רכוב על אייל לבן. מאז האיילים של נארה נחשבים לשליחי האלים, וזה ההסבר לכך שהם מסתובבים בעיר כאילו היא שלהם.",
-   "do": [
-    {
-     "t": "השדרה",
-     "x": "ללכת בין פנסי האבן המכוסים טחב. כל אחד נתרם בידי מישהו."
-    },
-    {
-     "t": "המסדרון",
-     "x": "בכניסה המיוחדת לעבור לאט לאורך פנסי הברונזה התלויים."
-    },
-    {
-     "t": "פוג'ינאמי-נו-יה",
-     "x": "להיכנס לחדר החשוך ולתת לעיניים להתרגל."
-    },
-    {
-     "t": "אולם האוצרות",
-     "x": "לראות את תוף הענק. בקפה שלמטה יש קינוחי מאצ'ה וזנזאי."
-    }
-   ],
-   "eat": [
-    {
-     "he": "דייסת מאניו",
-     "local": "万葉粥",
-     "x": "בקאסוגה ניני-צ'איה, 10:30-16:00 להזמנה. התוספת לפי החודש, למשל ערמונים ובטטה באוקטובר."
-    }
-   ],
-   "best": "מוקדם בבוקר של יום חול, כשאזור התפילה כבר פתוח והקבוצות עוד אצל הבודהה.",
-   "skip": "את הכניסה המיוחדת, אם כבר ראית מקרוב הרבה פנסים ואין לך כוח לעוד אולם.",
-   "shot": "בין שורות פנסי האבן בשדרה, בבוקר, כשהאור נכנס מבין העצים.",
-   "fame": 4,
-   "touristy": 4,
-   "crowd": "תיירים זרים ומשפחות יפניות שבאות להתפלל. בשדרה צפוף פחות מאשר ליד טודאיג'י.",
-   "checked": "2026-12-26"
-  },
-  {
-   "id": "nara-kofukuji",
-   "name": {
-    "he": "קופוקוג'י ופסל האשורה",
-    "local": "興福寺",
-    "en": "Kofukuji"
-   },
-   "summary": "המקדש של משפחת פוג'יווארה ליד תחנת נארה, עם אוסף פיסול עתיק ובו האשורה בעלת שלוש הפנים.",
-   "body": [
-    "רוב האנשים חוצים את החצר בדרך לאיילים ולא נכנסים. חבל, כי **אולם האוצרות (国宝館) מחזיק כמה מהפסלים הטובים ביפן**, ובראשם ==האשורה==: דמות רזה עם שלוש פנים ושש זרועות, והבעה של נער מוטרד. גם מי שמוזיאונים מעייפים אותה נעצרת מולה.",
-    "**הפגודה בת חמש הקומות, סמל העיר, בשיפוץ שצפוי להימשך עד 2031**, אז אל תבני על התמונה המפורסמת שלה מעל הבריכה.",
-    "אולם האוצרות עולה ¥900, אולם הזהב המרכזי ¥500, ויש כרטיס משולב ב-¥1,600. אם צריך לבחור, לכי על האוצרות. אולם הזהב נבנה מחדש ב-2018 ומרשים בגודלו, אבל הפסלים העתיקים הם הסיבה לשלם."
-   ],
-   "tip": "תשאירי לאשורה זמן ותסתכלי עליה משלושת הצדדים שאפשר. כל אחת משלוש הפנים מביעה משהו קצת אחר.",
-   "category": "art",
-   "tags": [
-    "פיסול",
-    "מוזיאון",
-    "נארה",
-    "גשם"
-   ],
-   "coords": [
-    34.68251,
-    135.83198
-   ],
-   "address": "奈良県奈良市登大路町48",
-   "sources": [
-    {
-     "title": "興福寺の所要時間と見どころ",
-     "url": "https://banzokubiology.com/kofukuji-time-guide/",
-     "lang": "ja"
-    },
-    {
-     "title": "興福寺 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/興福寺",
-     "lang": "ja"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "אמנות והיסטוריה בתוך קורת גג, ממש בדרך.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "כ-5 דקות הליכה מתחנת קינטצו נארה.",
-   "price": "אולם האוצרות ¥900, משולב עם אולם הזהב ¥1,600",
-   "priceAmount": 900,
-   "hours": "9:00-17:00, כניסה אחרונה 16:45",
-   "duration": "שעה עד שעתיים",
-   "rain": true,
-   "story": "ב-710, כשהבירה עברה לנארה, פוג'יווארה נו פוהיטו העתיק לכאן את מקדש המשפחה. הקיסרית קומיו הקימה ב-734 אולם לזכר אמה, ובו עמדה קבוצת השומרים שהאשורה שייכת אליה. ב-1181 שרף צבא טאירה את המקדש כמעט כולו. הפסלים שנשארו הם אלה שמישהו הצליח להציל.",
-   "do": [
-    {
-     "t": "אולם האוצרות",
-     "x": "להתחיל כאן, כשהראש עוד רענן, וללכת לאט עד האשורה."
-    },
-    {
-     "t": "אולם הזהב",
-     "x": "להשוות את הבניין החדש לפסלים הישנים ולראות את קנה המידה המקורי."
-    },
-    {
-     "t": "החצר",
-     "x": "להקיף את האולמות בחינם ולרדת במדרגות אל בריכת סארוסאווה."
-    }
-   ],
-   "best": "באמצע היום, כשחם או גשום ובחוץ צפוף. בבוקר עדיף להשקיע בטודאיג'י.",
-   "skip": "את הכרטיס המשולב, אם באת רק בשביל הפסלים.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "בחצר כל העולם, בפנים בעיקר מבוגרים יפנים וחובבי פיסול, והאווירה שקטה.",
-   "checked": "2026-12-25"
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://www.todaiji.or.jp/information/haikan/",
+    "title": "拝観時間・拝観料 - 東大寺"
+   }
   },
   {
    "id": "nara-horyuji",
-   "name": {
-    "he": "הוריוג'י",
-    "local": "法隆寺",
-    "en": "Horyuji"
-   },
-   "summary": "מבני העץ העתיקים בעולם שעדיין עומדים, בעיירה איקארוגה, עם פסלים מהמאה השביעית.",
-   "body": [
-    "כאן ההיסטוריה הכי עתיקה שיש: **החצר המערבית היא קבוצת מבני העץ הקדומה ביותר בעולם** שנשארה. זה פחות מצטלם מקיוטו ומרגש בדרך שקטה. העץ כהה, החצר רחבה, ואנשים מתקנים את הבניינים האלה כבר יותר מאלף שנה.",
-    "כרטיס אחד כולל שלושה חלקים: החצר המערבית, מוזיאון האוצרות (大宝蔵院) והחצר המזרחית עם האולם המתומן יומדונו. **¥2,000, במזומן בלבד**, אז הייתי רואה את שלושתם. במוזיאון תחפשי את קודארה קאנון, פסל עץ גבוה ודק, ואת ארון התפילה טאמאמושי.",
-    "המעבר בין החצרות בחוץ, וביום של גשם חזק או חום זה פחות נעים. מי שמחפשת צבעים ודוכנים יכולה לוותר בלב שקט."
-   ],
-   "tip": "לפני הכניסה תבדקי שיש לך מזומן. בקופה לא מקבלים כרטיס, ואחרי הקבלה אין החזר.",
-   "category": "history",
-   "tags": [
-    "אונסק\"ו",
-    "עץ עתיק",
-    "בודהיזם",
-    "פיסול"
-   ],
-   "coords": [
+   "en": "Horyuji",
+   "local": "法隆寺",
+   "he": "הוריוג'י",
+   "ll": [
     34.61401,
     135.73604
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "奈良県生駒郡斑鳩町法隆寺山内1-1",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 2000,
+   "fame": 5,
+   "fit": 4,
+   "rank": 2,
+   "short": "The world's oldest surviving wooden buildings",
+   "desc": "In the town of Ikaruga, the western precinct is the oldest group of wooden buildings left in the world, with 7th-century statues. It moves you quietly: dark timber, a wide courtyard. If you want colour and stalls, you can safely skip it.",
+   "do": [
+    {
+     "t": "Western precinct",
+     "x": "Walk the corridor and see how the gate, pagoda and Golden Hall face one another."
+    },
+    {
+     "t": "Treasure museum",
+     "x": "View the tall Kudara Kannon from the side to see how thin it is."
+    },
+    {
+     "t": "Yumedono",
+     "x": "The octagonal hall in the eastern precinct, where the prince's palace once stood."
+    }
+   ],
+   "eat": [],
+   "story": "Prince Shotoku, a champion of Buddhism, built a palace and temple here in the early 7th century. The temple burned in 670. Scholars argued for decades over whether today's buildings are the originals, until excavations showed they are the second construction.",
+   "best": "Early morning. School groups fill the western precinct in the middle of the day.",
+   "tip": "Check you have cash before going in. The ticket office takes no cards and there are no refunds once you have paid.",
+   "skip": "Do not drop the treasure museum because you are tired. Much of what you paid for is inside.",
+   "getThere": "JR to Horyuji station, then about 20 minutes on foot or a bus to Horyuji Sando stop.",
+   "hours": "22 February to 3 November 8:00-17:00, rest of year 8:00-16:30. Last entry 30 minutes before closing",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥2,000 for all three areas, cash only",
+   "time": "2 to 2.5 hours",
+   "warn": null,
    "sources": [
     {
      "title": "拝観の案内 - 法隆寺",
@@ -601,9 +291,25 @@
      "lang": "ja"
     }
    ],
-   "fit": 4,
-   "fitWhy": "היסטוריה ברמה הכי גבוהה, במחיר לא זול.",
-   "effort": "medium",
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://www.horyuji.or.jp/annai/",
+    "title": "拝観の案内 - 法隆寺"
+   }
+  },
+  {
+   "id": "nara-kasuga",
+   "en": "Kasuga Taisha",
+   "local": "春日大社",
+   "he": "המקדש קאסוגה",
+   "ll": [
+    34.68161,
+    135.84617
+   ],
+   "cat": "history",
+   "art": "garden",
+   "address": "奈良県奈良市春日野町160",
    "months": [
     1,
     2,
@@ -614,59 +320,206 @@
     11,
     12
    ],
-   "access": "רכבת JR לתחנת הוריוג'י, ואז כ-20 דקות ברגל או אוטובוס לתחנת הוריוג'י סאנדו.",
-   "price": "¥2,000, מזומן בלבד",
-   "priceAmount": 2000,
-   "hours": "22 בפברואר עד 3 בנובמבר 8:00-17:00, בשאר השנה 8:00-16:30. כניסה עד חצי שעה לפני הסגירה",
-   "duration": "שעתיים עד שעתיים וחצי",
-   "story": "הנסיך שוטוקו, שקידם את הבודהיזם ביפן, בנה כאן ארמון ולידו מקדש בתחילת המאה השביעית. ב-643 תקפו אנשי סוגא את בנו, והוא ובני ביתו שמו קץ לחייהם. ב-670 נשרף המקדש. עשרות שנים התווכחו חוקרים אם מה שעומד הוא המקור, עד שחפירות הראו שזו הבנייה השנייה.",
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 700,
+   "fame": 4,
+   "fit": 5,
+   "rank": 3,
+   "short": "Vermilion shrine in the forest, lanterns everywhere",
+   "desc": "Nara's Shinto side: orange-red pillars, deep forest behind and lanterns everywhere, about 2,000 stone ones and 1,000 hanging. The prayer area is free. The paid inner section is worth it for the bronze lantern corridor and the dark lantern room.",
    "do": [
     {
-     "t": "החצר המערבית",
-     "x": "להקיף את המסדרון ולראות איך השער, הפגודה ואולם הזהב מסודרים זה מול זה."
+     "t": "The approach",
+     "x": "Walk among mossy stone lanterns. Each one was donated by someone."
     },
     {
-     "t": "מוזיאון האוצרות",
-     "x": "לעמוד מול קודארה קאנון גם מהצד, שם רואים כמה הוא דק."
+     "t": "Fujinami-no-ya",
+     "x": "In the paid section, step into the dark lantern room and let your eyes adjust."
     },
     {
-     "t": "יומדונו",
-     "x": "ללכת אל החצר המזרחית ולראות את האולם המתומן. כאן עמד ארמונו של הנסיך."
+     "t": "Treasure hall",
+     "x": "See the giant drum. The cafe below serves matcha sweets and zenzai."
     }
    ],
-   "best": "מוקדם בבוקר. קבוצות תלמידים ממלאות את החצר המערבית בשעות האמצע.",
-   "skip": "לדלג על מוזיאון האוצרות בגלל עייפות. חלק גדול ממחיר הכרטיס נמצא בפנים.",
-   "shot": "מתוך המסדרון, כשהפגודה ואולם הזהב נכנסים יחד בין שני עמודים.",
-   "fame": 5,
-   "touristy": 3,
-   "crowd": "תלמידים, מבוגרים יפנים וחובבי היסטוריה. פחות זרים מאשר במרכז נארה.",
-   "checked": "2026-12-26"
+   "eat": [
+    {
+     "name": "Manyo porridge",
+     "local": "万葉粥",
+     "x": "At Kasuga Ninai-jaya, ordered 10:30-16:00. The topping changes monthly."
+    }
+   ],
+   "story": "Founded in 768 to protect the capital, the shrine belonged to the Fujiwara family, who ran the imperial court from behind the scenes. Tradition says one of its gods arrived riding a white deer. Nara's deer have been seen as divine messengers ever since.",
+   "best": "Early on a weekday, when the prayer area is open and the groups are still with the Buddha.",
+   "tip": "The special entry closes at 16:00, well before the shrine. In the afternoon, do it first and walk the approach afterwards.",
+   "skip": "The special entry, if you have already seen plenty of lanterns up close and have no energy for another hall.",
+   "getThere": "Nara Kotsu bus from Kintetsu Nara to Kasuga Taisha Honden, 8 minutes, then 4-5 minutes' walk. Ride up and walk back down.",
+   "hours": "6:30-17:30, November to February 7:00-17:00. Special entry 9:00-16:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Special entry ¥700, treasure hall ¥500",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "参拝案内 - 春日大社",
+     "url": "https://www.kasugataisha.or.jp/guidance/",
+     "lang": "ja"
+    },
+    {
+     "title": "春日大社の参拝ガイド (るるぶ)",
+     "url": "https://rurubu.jp/andmore/article/18285",
+     "lang": "ja"
+    },
+    {
+     "title": "春日大社 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/春日大社",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://www.kasugataisha.or.jp/guidance/",
+    "title": "参拝案内 - 春日大社"
+   }
+  },
+  {
+   "id": "nara-kofukuji",
+   "en": "Kofukuji",
+   "local": "興福寺",
+   "he": "קופוקוג'י ופסל האשורה",
+   "ll": [
+    34.68251,
+    135.83198
+   ],
+   "cat": "art",
+   "art": "garden",
+   "address": "奈良県奈良市登大路町48",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 900,
+   "fame": 4,
+   "fit": 4,
+   "rank": 4,
+   "short": "Superb old sculpture, including three-faced Ashura",
+   "desc": "Most people cross the courtyard on the way to the deer and never go in. The National Treasure Hall holds some of Japan's finest statues, above all the Ashura: a slim figure with three faces, six arms and the look of a troubled boy.",
+   "do": [
+    {
+     "t": "Treasure Hall",
+     "x": "Start here while you are fresh and work slowly towards the Ashura."
+    },
+    {
+     "t": "Central Golden Hall",
+     "x": "Rebuilt in 2018. Its size shows you the original scale next to the old statues."
+    },
+    {
+     "t": "The courtyard",
+     "x": "Circle the halls for free and go down the steps to Sarusawa Pond."
+    }
+   ],
+   "eat": [],
+   "story": "When the capital moved to Nara in 710, Fujiwara no Fuhito brought the family temple here. In 734 Empress Komyo built a hall for her mother, home to the guardian group that includes the Ashura. Taira troops burned almost everything in 1181.",
+   "best": "Midday, when it is hot, rainy or crowded outside. Give the morning to Todaiji instead.",
+   "tip": "Look at the Ashura from all three sides you can. Each face expresses something a little different.",
+   "skip": "The combined ticket, if you only came for the statues. The Treasure Hall is the one to pick.",
+   "getThere": "About 5 minutes on foot from Kintetsu Nara station.",
+   "hours": "9:00-17:00, last entry 16:45",
+   "closed": null,
+   "closedDays": [],
+   "price": "Treasure Hall ¥900, Golden Hall ¥500, combined ¥1,600",
+   "time": "1 to 2 hours",
+   "warn": "The five-storey pagoda is under repair, expected until 2031, so do not count on the famous view above the pond.",
+   "sources": [
+    {
+     "title": "興福寺の所要時間と見どころ",
+     "url": "https://banzokubiology.com/kofukuji-time-guide/",
+     "lang": "ja"
+    },
+    {
+     "title": "興福寺 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/興福寺",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "nara-toshodaiji",
-   "name": {
-    "he": "טושודאיג'י ויאקושיג'י",
-    "local": "唐招提寺",
-    "en": "Toshodaiji and Yakushiji"
-   },
-   "summary": "שני מקדשים שכנים מערבית למרכז נארה: השקט של הנזיר הסיני גאנג'ין, ופגודה מקורית מהמאה השמינית.",
-   "body": [
-    "ברובע נישינוקיו, כמה תחנות מהמרכז, יש שני מקדשים במרחק הליכה זה מזה. **טושודאיג'י** שומר על אולם ראשי ואולם הרצאות מהמאה השמינית, בין עצים גבוהים ו==הרבה שקט==. זה מקום שעובדים ולומדים בו, ואחרי הפארק של נארה הוא מרגיש עולם אחר. **הכניסה ¥1,000**, ובית האוצרות החדש עוד ¥200.",
-    "יאקושיג'י שמדרום צבעוני וחגיגי יותר. רוב המבנים שלו נבנו מחדש בדורות האחרונים, אבל **הפגודה המזרחית מקורית**, המבנה היחיד שם ששרד מתקופת נארה. הניגוד בין השניים הוא החלק המעניין. יש כוח רק לאחד? טושודאיג'י להבנה של איך נראה מקום ישן באמת, יאקושיג'י למי שאוהבת אדום, ירוק ופסלים גדולים."
-   ],
-   "tip": "מתחנת נישינוקיו קל להגיע לשניהם ברגל. תתחילי מהצפוני, טושודאיג'י, ותסיימי ביאקושיג'י בדרך חזרה לרכבת.",
-   "category": "history",
-   "tags": [
-    "שקט",
-    "אונסק\"ו",
-    "נארה",
-    "אדריכלות"
-   ],
-   "coords": [
+   "en": "Toshodaiji and Yakushiji",
+   "local": "唐招提寺",
+   "he": "טושודאיג'י ויאקושיג'י",
+   "ll": [
     34.67574,
     135.78535
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "奈良県奈良市五条町13-46",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 1000,
+   "fame": 4,
+   "fit": 3,
+   "rank": 5,
+   "short": "Two neighbouring temples, one hushed, one colourful",
+   "desc": "West of central Nara, Toshodaiji keeps 8th-century halls among tall trees and much quiet. Yakushiji to the south is brighter and mostly rebuilt, though its east pagoda is original. With energy for one, choose Toshodaiji for age, Yakushiji for colour and big statues.",
+   "do": [
+    {
+     "t": "Main hall",
+     "x": "At Toshodaiji, stand under the row of front columns before going in."
+    },
+    {
+     "t": "Shaded paths",
+     "x": "Wander to the north and east sides of the grounds."
+    },
+    {
+     "t": "Yakushiji pagodas",
+     "x": "Find the original east pagoda and compare it with its new neighbour."
+    }
+   ],
+   "eat": [],
+   "story": "Ganjin, a famous Chinese monk, was invited to Japan to ordain monks properly. He tried to sail again and again and failed, losing his sight along the way. He arrived already old, received this land in 759 and spent his last years teaching here.",
+   "best": "Early afternoon on a weekday. Remember that last entry is 16:30.",
+   "tip": "Both are walkable from Nishinokyo station. Start with Toshodaiji to the north and finish at Yakushiji on the way back to the train.",
+   "skip": "The new treasure house, if you have had enough of statues after Kofukuji.",
+   "getThere": "Kintetsu train to Nishinokyo station, then walk. There is also a bus to Toshodaiji stop.",
+   "hours": "Toshodaiji 8:30-17:00, last entry 16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Toshodaiji ¥1,000, treasure house ¥200 extra",
+   "time": "2 hours for both",
+   "warn": null,
    "sources": [
     {
      "title": "唐招提寺 拝観のご案内",
@@ -684,98 +537,22 @@
      "lang": "ja"
     }
    ],
-   "fit": 3,
-   "fitWhy": "יפה ורגוע, למי שכבר נהנתה ממקדש אחד ורוצה עוד.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת קינטצו לתחנת נישינוקיו, ומשם ברגל. יש גם אוטובוס לתחנת טושודאיג'י.",
-   "price": "טושודאיג'י ¥1,000",
-   "priceAmount": 1000,
-   "hours": "טושודאיג'י 8:30-17:00, כניסה עד 16:30",
-   "duration": "שעתיים לשניהם",
-   "story": "גאנג'ין היה נזיר סיני מפורסם שהוזמן ליפן כדי להסמיך נזירים כהלכה. הוא ניסה להפליג שוב ושוב ונכשל, ובדרך איבד את מאור עיניו. כשהגיע לבסוף, כבר היה מבוגר. ב-759 קיבל את השטח הזה והקים בו בית מדרש, וכאן בילה את שנותיו האחרונות.",
-   "do": [
-    {
-     "t": "האולם הראשי",
-     "x": "לעמוד מתחת לשורת העמודים בחזית לפני שנכנסים פנימה."
-    },
-    {
-     "t": "שבילים",
-     "x": "ללכת לצד הצפוני והמזרחי, אל החלקים המוצלים."
-    },
-    {
-     "t": "יאקושיג'י",
-     "x": "לחפש את הפגודה המזרחית ולהשוות אותה לשכנתה החדשה."
-    }
-   ],
-   "best": "ביום חול אחר הצהריים המוקדמים. תזכרי שהכניסה נסגרת ב-16:30.",
-   "skip": "את בית האוצרות, אם פסלים כבר יצאו לך מהאף אחרי קופוקוג'י.",
-   "fame": 4,
-   "touristy": 2,
-   "crowd": "בעיקר יפנים, רבים מהם מבוגרים. קבוצות זרות מגיעות מעט.",
-   "checked": "2026-12-25"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "nara-asuka",
-   "name": {
-    "he": "אסוקה באופניים",
-    "local": "明日香村",
-    "en": "Asuka village"
-   },
-   "summary": "כפר של שדות אורז וקברי אבן, איפה שהתחילה המדינה היפנית. רוכבים לאט או נוסעים באוטובוס.",
-   "body": [
-    "זה היום הכפרי של האזור, עם היסטוריה מתחת לכל שדה. **ביולי 2026 נכנסו אתרי אסוקה ופוג'יווארה לרשימת המורשת העולמית**, אז ייתכן שתמצאי יותר אנשים מבעבר.",
-    "שתי עצירות עיקריות: **אישיבוטאי**, קבר אבן ענק שהעפר שמעליו נעלם ונשארו הסלעים, ומקדש אסוקה-דרה, שבו יושב ==הבודהה הגדול של אסוקה==, מהעתיקים ביפן, פצוע ומתוקן. בונים את היום סביבן ומוסיפים רק מה שבדרך.",
-    "קינטצו מוכרת כרטיס יום עם נסיעה ברכבת והנחה של ¥200 על אופניים, ובגרסה הדיגיטלית גם שתי נסיעות באוטובוס המקומי. **מאוסקה ¥1,750 ומקיוטו ¥2,350**, בלי רכבות אקספרס. יש עליות קטנות, אז אם אופניים זה לא הקטע שלך, קחי אוטובוס. בקיץ אין כאן צל."
+   "id": "nara-yoshino",
+   "en": "Mount Yoshino",
+   "local": "吉野山",
+   "he": "הר יושינו",
+   "ll": [
+    34.36833,
+    135.85883
    ],
-   "tip": "כרטיס היום של קינטצו מתומחר לפי עיר המוצא, אז תטפלי בו לפני שאת יוצאת מאוסקה או מקיוטו, לא כשכבר הגעת.",
-   "category": "village",
-   "tags": [
-    "אופניים",
-    "קברים",
-    "שדות",
-    "אונסק\"ו"
-   ],
-   "coords": [
-    34.46685,
-    135.82614
-   ],
-   "address": "奈良県高市郡明日香村島庄",
-   "sources": [
-    {
-     "title": "古代ロマン飛鳥日帰りきっぷ (近鉄)",
-     "url": "https://www.kintetsu.co.jp/senden/Railway/Ticket/asuka_1day/",
-     "lang": "ja"
-    },
-    {
-     "title": "桜井・飛鳥サイクルマップ (奈良県)",
-     "url": "https://www.pref.nara.jp/secure/252185/sakuraihyoushi.pdf",
-     "lang": "ja"
-    },
-    {
-     "title": "石舞台古墳 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/石舞台古墳",
-     "lang": "ja"
-    },
-    {
-     "title": "「飛鳥・藤原の宮都」世界遺産一覧への記載が決定 - 文部科学省",
-     "url": "https://unesco-sdgs.mext.go.jp/10354",
-     "lang": "ja"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "כפר, היסטוריה ואוויר, בקצב שלך. יש קצת מאמץ.",
-   "effort": "medium",
+   "cat": "village",
+   "art": "mountain",
+   "address": "奈良県吉野郡吉野町吉野山",
    "months": [
     3,
     4,
@@ -783,66 +560,52 @@
     10,
     11
    ],
-   "access": "רכבת קינטצו לאזור אסוקה (תחנת קאשיהארה-ג'ינגו-מאה או תחנת אסוקה), ומשם אוטובוס נארה קוטסו או אופניים שכורים.",
-   "price": "כרטיס יום מאוסקה ¥1,750, נמכר לימים עד 30 באפריל 2027",
-   "priceAmount": 1750,
-   "duration": "חצי יום עד יום",
-   "story": "במאות השישית והשביעית ישבה כאן חצר הקיסרים, ומכאן נכנס הבודהיזם לפוליטיקה היפנית. משפחת סוגא הייתה החזקה ביותר. את אישיבוטאי מייחסים ברוב המקרים לראש המשפחה, סוגא נו אומאקו. שלושים סלעים, ביחד כאלפיים טון ויותר, נגררו לכאן ממרחק של כמה קילומטרים במעלה הנחל.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 800,
+   "fame": 4,
+   "fit": 3,
+   "rank": 6,
+   "short": "Cherry blossom ridge village with mountain temple",
+   "desc": "One of Japan's best-known blossom spots and very crowded in April. In autumn and winter it is a quiet village street along a ridge, with sweet stalls, tofu restaurants and temples. Its anchor is Kinpusenji's Zao-do, Japan's second largest wooden building.",
    "do": [
     {
-     "t": "אישיבוטאי",
-     "x": "לרדת אל תוך חדר הקבורה ולהסתכל למעלה על אבן התקרה."
+     "t": "Bronze gate",
+     "x": "Pass through the bronze torii on your way up."
     },
     {
-     "t": "אסוקה-דרה",
-     "x": "לשבת מול הבודהה ולחפש את קווי התיקון בפנים."
+     "t": "Zao-do hall",
+     "x": "Look at the columns, whole tree trunks that do not match one another."
     },
     {
-     "t": "שדות",
-     "x": "לרכוב או ללכת קטע אחד בין טרסות האורז בלי למהר לאתר הבא."
+     "t": "The ridge street",
+     "x": "Stroll as far as you like, try a sweet and peek at the valley between houses."
     }
    ],
    "eat": [
     {
-     "he": "ארוחת כפר",
-     "local": "夢市茶屋",
-     "x": "מסעדת יומה-איצ'י-צ'איה מול פארק אישיבוטאי, אוכל מתוצרת מקומית."
+     "name": "Persimmon leaf sushi",
+     "local": "柿の葉寿司",
+     "x": "At the Yakko shop near the temple."
+    },
+    {
+     "name": "Tofu and sweets",
+     "local": "豆富茶屋 林",
+     "x": "At Hayashi teahouse, a few minutes' walk from the hall."
     }
    ],
-   "best": "באביב או בסתיו, ביום יבש, להתחיל בבוקר.",
-   "skip": "לנסות לסמן את כל הקברים. שניים שלושה מספיקים, והשאר נראים כמו גבעה.",
-   "shot": "אישיבוטאי מהצד, עם אדם ליד האבנים כדי שיבינו את הגודל.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "משפחות ומטיילים יפנים, קבוצות בתי ספר. מעט זרים.",
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "nara-yoshino",
-   "name": {
-    "he": "הר יושינו",
-    "local": "吉野山",
-    "en": "Mount Yoshino"
-   },
-   "summary": "ההר שמפורסם בדובדבנים, עם כפר לאורך הרכס ואולם עץ ענק של נזירי ההרים.",
-   "body": [
-    "באפריל זה אחד ממקומות הפריחה הידועים ביפן, ו**צפוף מאוד**. בסתיו ובחורף זה רחוב כפרי שקט לאורך רכס, עם דוכני ממתקים, מסעדות טופו ומקדשים.",
-    "העוגן הוא **קינפוסנג'י ואולם זאו-דו**, מבנה העץ השני בגודלו ביפן אחרי אולם הבודהה בנארה. ¥800, בין 8:30 ל-16:00, במזומן. בפנים שלוש דמויות ענק של זאו גונגן, כשבעה מטרים, אבל ==הן נחשפות רק בתקופות מיוחדות==, אז אם בשבילן באת, ודאי מראש שיש חשיפה. שער השומרים בכניסה מפורק לשיקום עד 2028 בערך.",
-    "ממשיכים לאורך הרחוב רק כמה שמתחשק. התצפיות הגבוהות נמצאות בעלייה תלולה, ואין סיבה לטפס אליהן אם זה לא כיף לך."
-   ],
-   "tip": "מי שמגיעה מוקדם או נשארת עד סוף היום יכולה להצטרף לתפילת הנזירים באולם, ב-6:30 או ב-16:30.",
-   "category": "village",
-   "tags": [
-    "דובדבנים",
-    "הרים",
-    "מקדש",
-    "רכבל"
-   ],
-   "coords": [
-    34.36833,
-    135.85883
-   ],
-   "address": "奈良県吉野郡吉野町吉野山",
+   "story": "Tradition says En no Gyoja, a 7th-century mountain monk turned legend, saw the deity Zao Gongen in a vision and began a path of mountain practice here. People planted cherry trees as offerings, and over generations they filled the mountain.",
+   "best": "A November weekday for autumn leaves. In blossom season, only a weekday and very early.",
+   "tip": "The three giant Zao Gongen statues are shown only in special periods. If they are your reason, check first.",
+   "skip": "A weekend at peak blossom: queues to get up and a packed street mean a day spent standing.",
+   "getThere": "Kintetsu Yoshino Line to Yoshino. Ropeway Friday to Monday, replacement bus Tuesday to Thursday, then about 10 minutes' walk.",
+   "hours": "Zao-do 8:30-16:00. Monks' prayers, open to join, 6:30 and 16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Zao-do ¥800, cash",
+   "time": "half a day plus travel",
+   "warn": "The guardian gate is dismantled for restoration until about 2028. Higher viewpoints need a steep climb you can happily leave out.",
    "sources": [
     {
      "title": "金峯山寺 (gltjp)",
@@ -865,81 +628,154 @@
      "lang": "ja"
     }
    ],
-   "fit": 3,
-   "fitWhy": "כפר ומקדש יפים, אבל רחוק ויש עליות.",
-   "effort": "medium",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "nara-kokuhaku",
+   "en": "Nara National Museum",
+   "local": "奈良国立博物館",
+   "he": "המוזיאון הלאומי של נארה",
+   "ll": [
+    34.6837,
+    135.8364
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "奈良県奈良市登大路町50",
    "months": [
+    1,
+    2,
     3,
     4,
     5,
+    6,
+    7,
+    8,
+    9,
     10,
-    11
+    11,
+    12
    ],
-   "access": "קו קינטצו יושינו עד תחנת יושינו. הרכבל לראש ההר פועל בשישי עד שני, ובשלישי עד חמישי יש אוטובוס חלופי. מלמעלה כ-10 דקות ברגל.",
-   "price": "זאו-דו ¥800",
-   "priceAmount": 800,
-   "hours": "זאו-דו 8:30-16:00",
-   "duration": "חצי יום ועוד הנסיעה",
-   "story": "לפי המסורת, אן נו גיוג'ה, נזיר הרים שחי במאה השביעית והפך לאגדה, ראה בחזון את זאו גונגן ופתח כאן דרך של תרגול בהרים. אנשים החלו לשתול דובדבנים כמנחה, ועם הדורות ההר התמלא בהם. במאה ה-14 ישבה כאן חצר קיסרית מתחרה, ובהמשך הגיע לכאן טויוטומי הידיושי לחגוג את הפריחה.",
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 700,
+   "fame": 4,
+   "fit": 4,
+   "rank": 7,
+   "short": "Temple statues up close and well lit",
+   "desc": "After seeing statues in dim temples, see them here close up, in good light and from all sides, with explanations. The museum holds a major collection of Buddhist art from Nara's temples, right in the deer park. A very good rainy-day choice.",
    "do": [
     {
-     "t": "שער הברונזה",
-     "x": "לעבור בשער הטורי מברונזה בדרך למעלה."
+     "t": "New wings",
+     "x": "See the changing exhibition slowly. Every statue has a short English label."
     },
     {
-     "t": "זאו-דו",
-     "x": "להסתכל על העמודים, שהם גזעי עצים שלמים ולא אחידים."
+     "t": "Underground passage",
+     "x": "Free to enter, with displays on sculpting methods and hand gestures, plus a shop and drinks."
     },
     {
-     "t": "הרחוב",
-     "x": "להמשיך לאורך הרכס, לטעום ממתק ולהציץ לעמק בין הבתים."
+     "t": "Old building",
+     "x": "Admire the white Meiji front from outside while it is closed."
+    }
+   ],
+   "eat": [],
+   "story": "When Meiji Japan split Buddhism from Shinto, temples lost land and statues were broken, stolen and sold. The museum opened in 1895 partly to protect what was left. Its architect, Katayama Tokuma, later designed Akasaka Palace in Tokyo.",
+   "best": "A weekday afternoon. The autumn Shosoin exhibition of imperial treasures draws people from all over Japan, with long queues.",
+   "tip": "Visit the underground passage first and learn the hand gestures. In the galleries you can then work out what each Buddha is doing.",
+   "skip": null,
+   "getThere": "About 15 minutes on foot from Kintetsu Nara station.",
+   "hours": "9:30-17:00, last entry 16:30",
+   "closed": "Mondays, and 28 December to 1 January",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "¥700, special exhibitions charged separately",
+   "time": "1.5 hours",
+   "warn": "The old white building with the sculpture halls is closed for repairs until about spring 2028. Check online what is on show.",
+   "sources": [
+    {
+     "title": "じゃらん: 奈良観光",
+     "url": "https://www.jalan.net/news/article/668342/",
+     "lang": "ja"
+    },
+    {
+     "title": "奈良国立博物館 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/奈良国立博物館",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "nara-miwa",
+   "en": "Omiwa Shrine",
+   "local": "大神神社",
+   "he": "מקדש אומיווה וסומן",
+   "ll": [
+    34.52875,
+    135.853
+   ],
+   "cat": "food",
+   "art": "palace",
+   "address": "奈良県桜井市三輪",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 8,
+   "short": "A sacred mountain and thin somen noodles",
+   "desc": "One of Japan's oldest shrines has no hall for its god. You stand in the prayer hall and face Mount Miwa itself through a triple gate, as Shinto was before gods had houses. Add a bowl of local somen for an easy half day.",
+   "do": [
+    {
+     "t": "The approach",
+     "x": "Walk from the station to the gate and climb quietly among the trees."
+    },
+    {
+     "t": "Prayer hall",
+     "x": "Look up at the giant cedar ball, a sign of the shrine's link to sake."
+    },
+    {
+     "t": "Somen",
+     "x": "Have a bowl in the village before heading back to the train."
     }
    ],
    "eat": [
     {
-     "he": "סושי בעלי אפרסמון",
-     "local": "柿の葉寿司",
-     "x": "בחנות יאקו, קרוב למקדש. אורז ודג עטופים בעלה."
-    },
-    {
-     "he": "טופו וקינוחים",
-     "local": "豆富茶屋 林",
-     "x": "בבית התה האיאשי, כמה דקות הליכה מהאולם."
+     "name": "Miwa somen",
+     "local": "三輪そうめん",
+     "x": "Hand-stretched noodles near the shrine, cold in summer and hot in winter."
     }
    ],
-   "best": "יום חול בנובמבר לשלכת. בפריחה רק ביום חול ומוקדם מאוד.",
-   "skip": "סוף שבוע בשיא הפריחה: התורים לעלייה והרחוב הצר הופכים את היום לעמידה.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "בעיקר יפנים. בפריחה המוני מטיילים, בשאר השנה צליינים וזוגות.",
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "nara-miwa",
-   "name": {
-    "he": "מקדש אומיווה וסומן",
-    "local": "大神神社",
-    "en": "Omiwa Shrine"
-   },
-   "summary": "אחד המקדשים העתיקים ביפן, שבו ההר עצמו הוא הקדוש, ליד הכפר שידוע באטריות סומן.",
-   "body": [
-    "כאן **אין אולם שבו יושב האל**. עומדים באולם תפילה, ומאחוריו שלושה שערים מחוברים שדרכם פונים אל הר מיווה עצמו. כך נראה שינטו לפני שהתחילו לבנות לאלים בתים.",
-    "בכניסה תלוי ==כדור ענק מענפי ארז==, סימן הקשר של המקדש לסאקה. ב-14 בנובמבר תולים חדש, ובאותו יום נערך פסטיבל הסאקה.",
-    "הסיבה השנייה לבוא היא הסומן: האזור טוען שהוא מקום הולדתן של אטריות החיטה הדקות האלה, שמותחים ביד בשיא הקור. תחפשי ליד המקדש מקום שכתוב בו 三輪そうめん. העלייה על ההר עצמו היא טיפוס של ממש עם חוקים מחמירים, ואני לא הייתי נכנסת לזה. המקדש והאטריות ממלאים חצי יום נעים."
-   ],
-   "tip": "שימי לב לאריזה כשאת קונה סומן להביא הביתה: בעבר נמכרו אטריות מנגסאקי בשם מיווה. יצרן קטן מהאזור הוא בחירה בטוחה יותר.",
-   "category": "food",
-   "tags": [
-    "סומן",
-    "שינטו",
-    "סאקה",
-    "כפר"
-   ],
-   "coords": [
-    34.52875,
-    135.853
-   ],
-   "address": "奈良県桜井市三輪",
+   "story": "People in the valley worshipped Mount Miwa before Japan had written history. Its god is seen as a snake, master of water and rice and protector of sake brewers. A legend tells of a princess who married him, asked to see him in the light and found out.",
+   "best": "Midweek, towards midday, so you can finish with noodles. A new cedar ball goes up on 14 November, with the sake festival.",
+   "tip": "Check the packet when buying somen to take home. Noodles from Nagasaki have been sold as Miwa, so choose a small local maker.",
+   "skip": "Climbing the mountain. It is a serious hike with strict rules.",
+   "getThere": "JR Sakurai Line to Miwa station, then walk.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 to 3 hours",
+   "warn": null,
    "sources": [
     {
      "title": "大神神社 - Wikipedia",
@@ -957,268 +793,22 @@
      "lang": "en"
     }
    ],
-   "fit": 4,
-   "fitWhy": "היסטוריה עתיקה ואוכל מקומי, בלי קהל של תיירים.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת JR בקו סקוראי לתחנת מיווה, ומשם ברגל.",
-   "duration": "שעתיים שלוש",
-   "hidden": true,
-   "story": "תושבי העמק סגדו להר מיווה עוד לפני שנכתבה היסטוריה ביפן. האל שלו נחשב לנחש, שליט המים והאורז, ומגן על מבשלי הסאקה, ולכן אנשי הסאקה באים לכאן עד היום. אגדה מספרת על נסיכה שנישאה לו, ביקשה לראות אותו באור, וגילתה מי הוא. את אולם התפילה הנוכחי בנה מחדש השוגון ב-1664.",
-   "do": [
-    {
-     "t": "דרך הגישה",
-     "x": "ללכת מהתחנה לשער ולעלות בשקט בין העצים."
-    },
-    {
-     "t": "אולם התפילה",
-     "x": "להרים עיניים אל כדור הארז ולהתפלל לכיוון ההר."
-    },
-    {
-     "t": "סומן",
-     "x": "לאכול קערה בכפר לפני שחוזרים לרכבת."
-    }
-   ],
-   "eat": [
-    {
-     "he": "סומן מיווה",
-     "local": "三輪そうめん",
-     "x": "אטריות דקות שנמתחות ביד, בחנויות ובמסעדות בסביבת המקדש. קרות בקיץ, חמות בחורף."
-    }
-   ],
-   "best": "באמצע שבוע, לקראת צהריים, כדי לגמור בקערת אטריות.",
-   "skip": "טיפוס על ההר. זו הליכה של ממש, ולא בשביל זה באת.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "מתפללים יפנים, אנשי תעשיית הסאקה ומטיילים מהסביבה.",
-   "checked": "2026-12-25"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "nara-kokuhaku",
-   "name": {
-    "he": "המוזיאון הלאומי של נארה",
-    "local": "奈良国立博物館",
-    "en": "Nara National Museum"
-   },
-   "summary": "האוסף הגדול של אמנות בודהיסטית מהמקדשים של נארה, באמצע פארק האיילים. שקט, גם כשבחוץ האיילים עושים רעש.",
-   "body": [
-    "אחרי שרואים פסלים בחושך של המקדשים, כאן רואים אותם **מקרוב ובאור טוב**, מכל הצדדים, עם הסבר. הבניין הלבן הישן, שבו עמדו רוב הפסלים, סגור עכשיו לשיפוץ, אז הביקור הוא באגפים החדשים ובמה שהמוזיאון בוחר להציג בהם. לכן בודקים את לוח התערוכות לפני שבאים.",
-    "בין הבניינים עובר מעבר תת-קרקעי שהכניסה אליו חופשית, עם הסברים על תנוחות הידיים של הפסלים, חנות ופינת שתייה. שווה לעצור שם, כי אחר כך כל מקדש נראה אחרת.",
-    "**בסתיו נערכת כאן תערוכת שוסואין**, אוצרות בית האוצר הקיסרי, ואז התורים ארוכים והמחיר שונה. מי שלא מחפשת את זה, עדיף בכל חודש אחר. ביום גשם זה מקום מצוין."
+   "id": "nara-asuka",
+   "en": "Asuka village",
+   "local": "明日香村",
+   "he": "אסוקה באופניים",
+   "ll": [
+    34.46685,
+    135.82614
    ],
-   "tip": "תעברי קודם במעבר התת-קרקעי ותלמדי את תנוחות הידיים. אחר כך באולמות תזהי לבד מי הבודהה ומה הוא עושה.",
-   "category": "art",
-   "tags": [
-    "פסלים",
-    "מוזיאון",
-    "גשם",
-    "מייג'י"
-   ],
-   "coords": [
-    34.6837,
-    135.8364
-   ],
-   "address": "奈良県奈良市登大路町50",
-   "sources": [
-    {
-     "title": "じゃらん: 奈良観光",
-     "url": "https://www.jalan.net/news/article/668342/",
-     "lang": "ja"
-    },
-    {
-     "title": "奈良国立博物館 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/奈良国立博物館",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "היסטוריה ואמנות תחת גג, בדרך בין טודאיג'י לתחנה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "כ-15 דקות ברגל מתחנת קינטצו נארה.",
-   "story": "כשיפן של מייג'י ניתקה את הבודהיזם מהשינטו, מקדשים איבדו אדמות, ופסלים נשברו, נגנבו ונמכרו. המוזיאון נפתח ב-1895 בין השאר כדי לשמור על מה שנשאר. את הבניין תכנן קטאיאמה טוקומה, האדריכל שתכנן אחר כך את ארמון אקסקה בטוקיו. היום הוא בעצמו נכס תרבות.",
-   "do": [
-    {
-     "t": "האגפים החדשים",
-     "x": "לראות את התערוכה המתחלפת, וללכת לאט: לכל פסל יש שלט קצר באנגלית."
-    },
-    {
-     "t": "המעבר התת-קרקעי",
-     "x": "לעצור בהסברים על שיטות הפיסול ועל תנוחות הידיים. הכניסה אליו חופשית."
-    },
-    {
-     "t": "הבניין הישן מבחוץ",
-     "x": "להסתכל על החזית הלבנה מתקופת מייג'י, גם כשהיא סגורה לשיפוץ."
-    }
-   ],
-   "best": "ביום חול אחר הצהריים. בזמן תערוכת שוסואין באים מכל יפן.",
-   "fame": 4,
-   "touristy": 2,
-   "crowd": "חובבי אמנות יפנים, בעיקר מבוגרים. בסתיו תורים.",
-   "price": "¥700, תערוכות מיוחדות בנפרד",
-   "priceAmount": 700,
-   "hours": "9:30-17:00, כניסה עד 16:30",
-   "closed": "ימי שני, ו-28 בדצמבר עד 1 בינואר",
-   "duration": "שעה וחצי",
-   "rain": true,
-   "safety": "הבניין הלבן הישן, שבו אולמות הפסלים, סגור לשיפוץ עד אביב 2028 בערך. האולמות החדשים פתוחים, ובודקים באתר מה מוצג."
-  },
-  {
-   "id": "nara-nakatanidou",
-   "name": {
-    "he": "מוצ'י בנקטאנידו וארקדת מוצ'יאידונו",
-    "local": "中谷堂",
-    "en": "Nakatanidou and Mochiidono arcade"
-   },
-   "summary": "דוכן שמכים בו מוצ'י בקצב מסחרר מול הרחוב, ולידו ארקדה מקורה להמשך נשנוש וקניות.",
-   "body": [
-    "בדרך מהתחנה אל נארה-מאצ'י תשמעי צעקות קצביות. אלה שני גברים אצל **נקטאנידו**, אחד מניף פטיש עץ והשני הופך את הבצק בין מכה למכה, ==במהירות שלא נראית בטוחה==. זה נמשך זמן קצר ואז חוזרים למכור.",
-    "קונים מוצ'י טרי ואוכלים אותו מיד, כשהוא עוד רך ומתוח. אחרי כמה שעות זה כבר לא אותו דבר, אז אל תארזי לדרך.",
-    "משם ממשיכים לארקדת **מוצ'יאידונו**, רחוב חנויות מקורה שמוביל דרומה אל הרובע הישן. חנויות של בית, אוכל ומזכרות, ומחסה טוב מגשם ומשמש. זה פחות אטרקציה ויותר המקום שבו אנשי העיר באמת הולכים.",
-    "זו עצירה של רבע שעה, לא תוכנית ליום. בדיוק בגלל זה היא כיפית."
-   ],
-   "tip": "ההכאה לא בשעות קבועות. אם אין הופעה, תחזרי בדרך חזרה מהרובע, ותקני לפני 19:00 כי לפעמים נגמר מוקדם יותר.",
-   "category": "food",
-   "tags": [
-    "מוצ'י",
-    "ארקדה",
-    "מתוק",
-    "קליל"
-   ],
-   "coords": [
-    34.68193,
-    135.82886
-   ],
-   "address": "奈良県奈良市橋本町29",
-   "sources": [
-    {
-     "title": "じゃらん: 奈良観光",
-     "url": "https://www.jalan.net/news/article/668342/",
-     "lang": "ja"
-    },
-    {
-     "title": "Nara City FM (もちいどのセンター街) - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/奈良シティエフエムコミュニケーションズ",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "אוכל חם מהיד והצגה קטנה, בלי כניסה ובלי תכנון.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "כ-5 דקות ברגל מתחנת קינטצו נארה.",
-   "story": "מוצ'י הוא אורז דביק מאודה שמכים עד שהוא נהפך לגוש אחד אלסטי, ביפן אוכל של חגים ושל התחלות. כבר במילון מהמאה העשירית הוא מופיע בשם מוצ'יאי. גם לשם הרחוב, מוצ'יאידונו, יש צליל של מוצ'י, וזה מתאים למי שעומדת בפתח שלו עם עוגה חמה ביד. אז כשאת שומעת את הפטיש, את שומעת משהו ישן מאוד.",
-   "do": [
-    {
-     "t": "ההכאה",
-     "x": "לעמוד בצד ולחכות לסבב. להחזיק את המצלמה מוכנה."
-    },
-    {
-     "t": "טעימה",
-     "x": "לאכול בעמידה ליד הדוכן."
-    },
-    {
-     "t": "הארקדה",
-     "x": "ללכת דרומה לאורך החנויות אל נארה-מאצ'י."
-    }
-   ],
-   "best": "צהריים ואחר הצהריים ביום חול. בסופי שבוע נוצר תור שחוסם את הרחוב.",
-   "fame": 3,
-   "touristy": 4,
-   "crowd": "תיירים מכל העולם ליד הדוכן, ומקומיים בארקדה.",
-   "hours": "10:00-19:00, או עד שנגמר",
-   "closed": "לא קבוע",
-   "duration": "חצי שעה",
-   "rain": true,
-   "eat": [
-    {
-     "he": "מוצ'י טרי",
-     "local": "餅",
-     "x": "אצל נקטאנידו, לאכול מיד."
-    }
-   ]
-  },
-  {
-   "id": "nara-heijo",
-   "name": {
-    "he": "שדה ארמון הייג'ו",
-    "local": "平城宮跡",
-    "en": "Heijo Palace site"
-   },
-   "summary": "שטח ענק ופתוח שבו עמד ארמון הקיסר של המאה השמינית, עם שער ואולם אדומים ששוחזרו ורכבת שחוצה באמצע.",
-   "body": [
-    "זה מקום מוזר ויפה: דשא ושמיים, ובתוכם **מבנים אדומים ענקיים** ששוחזרו, שער סוזאקו בדרום ואולם הקיסרות הגדול בצפון. באמצע עוברת ==רכבת קינטצו==, ממש דרך הארמון.",
-    "**הכניסה למבנים חינם**. אין כאן עצים או צל, והמרחקים בין הנקודות ארוכים יותר ממה שנראה. אל תנסי לכסות הכול: שער, אולם, והליכה אחת ביניהם.",
-    "מי שמדמיינת בקלות תיהנה מאוד. מי שצריכה פסלים, ריח קטורת ופרטים תרגיש שיש כאן הרבה אוויר. הייתי באה לקראת ערב, כשהשמש נמוכה והאדום של השער נהיה עמוק.",
-    "ביום אפור או חם מדי הייתי מוותרת עליו בלי רגשות אשם, ונשארת בעיר."
-   ],
-   "tip": "מהחלון של רכבת קינטצו, ליד תחנת ימאטו-סאידאיג'י, רואים את השער ואת האולם. אם אין לך זמן, גם זה משהו.",
-   "category": "history",
-   "tags": [
-    "ארמון",
-    "שחזור",
-    "פתוח",
-    "חינם"
-   ],
-   "coords": [
-    34.6911,
-    135.7956
-   ],
-   "address": "奈良県奈良市佐紀町",
-   "sources": [
-    {
-     "title": "じゃらん: 奈良観光",
-     "url": "https://www.jalan.net/news/article/668342/",
-     "lang": "ja"
-    },
-    {
-     "title": "平城宮 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/平城宮",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "ארמונות והיסטוריה, אבל דורש הליכה ודמיון.",
-   "effort": "medium",
+   "cat": "village",
+   "art": "village",
+   "address": "奈良県高市郡明日香村島庄",
    "months": [
     3,
     4,
@@ -1226,58 +816,134 @@
     10,
     11
    ],
-   "access": "מתחנת ימאטו-סאידאיג'י של קינטצו, כ-7 דקות במונית.",
-   "story": "במשך כשבעים שנה במאה השמינית מכאן ניהלו את יפן. כשהבירה עברה ב-784 הארמון ננטש והפך לשדות אורז. בתחילת המאה העשרים זיהה היסטוריון אדריכלות תלולית דשא בשדה כבסיס של אולם הקיסר, ותושבים התחילו לאסוף כסף כדי להציל את הקרקע. מאז חופרים כאן ומשחזרים לאט, בניין אחרי בניין.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 1750,
+   "fame": 3,
+   "fit": 4,
+   "rank": 9,
+   "short": "Rice fields and stone tombs, Japan's beginnings",
+   "desc": "The rural day of the region, with history under every field. Two main stops: Ishibutai, a huge stone tomb stripped of its earth, and Asukadera with one of Japan's oldest Buddhas. Ride a bike or take the bus, and add only what is on the way.",
    "do": [
     {
-     "t": "שער סוזאקו",
-     "x": "להתחיל בשער הדרומי, הכניסה הראשית של פעם."
+     "t": "Ishibutai",
+     "x": "Go down into the burial chamber and look up at the ceiling stone."
     },
     {
-     "t": "המסילה",
-     "x": "לחכות לרכבת שתעבור בין השער לאולם."
+     "t": "Asukadera",
+     "x": "Sit facing the Great Buddha and look for the repair lines on its face."
     },
     {
-     "t": "האולם הגדול",
-     "x": "להיכנס דרך שער הדאיגוקו, ששוחזר בעץ ב-2022, ולראות את כס הקיסר."
+     "t": "Rice terraces",
+     "x": "Cycle or walk one stretch between them without rushing to the next site."
     }
    ],
-   "best": "באביב ובסתיו, אחר הצהריים. בקיץ אין איפה להסתתר מהשמש.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "משפחות, רצים ותושבי השכונה. קבוצות מעטות.",
-   "duration": "שעתיים",
-   "price": "חינם",
-   "priceAmount": 0,
-   "shot": "האולם האדום מרחוק, עם הדשא הרחב בחזית והשמיים מעל."
+   "eat": [
+    {
+     "name": "Village lunch",
+     "local": "夢市茶屋",
+     "x": "Yumeichi-chaya, opposite Ishibutai park, cooks with local produce."
+    }
+   ],
+   "story": "The imperial court sat here in the 6th and 7th centuries, when Buddhism entered Japanese politics. The Soga were the strongest family, and Ishibutai is usually attributed to their head, Soga no Umako. Its thirty rocks, some 2,000 tonnes or more, were dragged several kilometres.",
+   "best": "A dry day in spring or autumn, starting in the morning.",
+   "tip": "The Kintetsu day ticket is priced by where you start (Osaka ¥1,750, Kyoto ¥2,350, no express trains), so buy before leaving.",
+   "skip": "Trying to tick off every tomb. Two or three are enough, and the rest look like hills.",
+   "getThere": "Kintetsu to Kashiharajingu-mae or Asuka station, then a Nara Kotsu bus or a rented bike.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Day ticket from Osaka ¥1,750, sold for days up to 30 April 2027. It includes ¥200 off a bike",
+   "time": "half a day to a day",
+   "warn": "There is no shade in summer and there are small hills. Listed as World Heritage in July 2026, so it may be busier.",
+   "sources": [
+    {
+     "title": "古代ロマン飛鳥日帰りきっぷ (近鉄)",
+     "url": "https://www.kintetsu.co.jp/senden/Railway/Ticket/asuka_1day/",
+     "lang": "ja"
+    },
+    {
+     "title": "桜井・飛鳥サイクルマップ (奈良県)",
+     "url": "https://www.pref.nara.jp/secure/252185/sakuraihyoushi.pdf",
+     "lang": "ja"
+    },
+    {
+     "title": "石舞台古墳 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/石舞台古墳",
+     "lang": "ja"
+    },
+    {
+     "title": "「飛鳥・藤原の宮都」世界遺産一覧への記載が決定 - 文部科学省",
+     "url": "https://unesco-sdgs.mext.go.jp/10354",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "nara-hasedera",
-   "name": {
-    "he": "האסה-דרה ומסדרון המדרגות",
-    "local": "長谷寺",
-    "en": "Hasedera"
-   },
-   "summary": "עולים במדרגות מקורות ארוכות אל אולם שתלוי מעל העמק, ובתוכו קאנון מעץ בגובה עשרה מטרים.",
-   "body": [
-    "המקדש יושב על צלע הר, והדרך אליו היא החלק היפה: ==399 מדרגות תחת גג==, נמוכות ורחבות, עם פנסים תלויים. זו עלייה, אבל איטית ונוחה יחסית.",
-    "למעלה עומדים מול **פסל קאנון של כעשרה מטרים**, מפסלי העץ הגדולים ביפן, ואחר כך יוצאים למרפסת עץ שתלויה מעל העמק. שם הייתי נשארת. כל העונות עובדות: באביב דובדבנים, בסוף אפריל ותחילת מאי אלפי אדמוניות, ובנובמבר אדמדם.",
-    "בדרך מהתחנה עוברים ברחוב ישן של חנויות. תקני שם עוגת אורז ירוקה עם לענה, ותגיעי עם כוח.",
-    "ביום של גשם קל זה אפילו נחמד, כי רוב העלייה מתחת לגג."
-   ],
-   "tip": "בחנות שירוזאקאיה ברחוב המקדש מוכרים קוסה-מוצ'י, צלוי או לא, ב-¥150 ליחידה.",
-   "category": "history",
-   "tags": [
-    "מדרגות",
-    "קאנון",
-    "אדמוניות",
-    "מרפסת"
-   ],
-   "coords": [
+   "en": "Hasedera",
+   "local": "長谷寺",
+   "he": "האסה-דרה ומסדרון המדרגות",
+   "ll": [
     34.53589,
     135.90683
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "奈良県桜井市初瀬731-1",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 500,
+   "fame": 3,
+   "fit": 4,
+   "rank": 10,
+   "short": "Covered stairway to a ten-metre wooden Kannon",
+   "desc": "The way up is the lovely part: 399 low, wide steps under a roof, hung with lanterns. At the top you face a Kannon about ten metres tall, one of Japan's largest wooden statues, then step onto a wooden terrace above the valley. Linger there.",
+   "do": [
+    {
+     "t": "Nio gate",
+     "x": "Enter here and start climbing slowly."
+    },
+    {
+     "t": "Covered stairs",
+     "x": "Count lanterns instead of steps and rest at the turn."
+    },
+    {
+     "t": "Kannon and terrace",
+     "x": "Stand before the statue, then walk out over the valley."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Kusa mochi",
+     "local": "草餅",
+     "x": "At Shirozakaya on the temple street, ¥150 each, grilled or plain."
+    }
+   ],
+   "story": "As early as the 10th and 11th centuries, noblewomen travelled from Kyoto to pray to this Kannon, and the temple appears in books of the time, including The Tale of Genji. The hall burned several times. The present one was given by Shogun Iemitsu in 1650.",
+   "best": "Morning, when the stairs are nearly empty. Cherry blossom, late April peonies and November leaves all work, though peonies and leaves bring crowds.",
+   "tip": "Light rain is no problem, since most of the climb is covered.",
+   "skip": null,
+   "getThere": "Kintetsu train to Hasedera station, then about 15 minutes on foot along an old shopping street.",
+   "hours": "April to September 8:30-17:00; October, November and March 9:00-17:00; December to February 9:00-16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥500",
+   "time": "2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "いざいざ奈良 (JR東海)",
@@ -1290,77 +956,133 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "מקדש, נוף ורחוב אוכל קטן. המדרגות מתונות.",
-   "effort": "medium",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "nara-heijo",
+   "en": "Heijo Palace site",
+   "local": "平城宮跡",
+   "he": "שדה ארמון הייג'ו",
+   "ll": [
+    34.6911,
+    135.7956
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "奈良県奈良市佐紀町",
    "months": [
     3,
     4,
     5,
     10,
-    11,
-    12
+    11
    ],
-   "access": "רכבת קינטצו לתחנת האסה-דרה, ומשם כ-15 דקות ברגל.",
-   "story": "כבר במאה העשירית והאחת-עשרה נשים מהאצולה עשו את הדרך מקיוטו כדי להתפלל לקאנון הזאת, והמקום מופיע בספרי אותה תקופה, גם בסיפורו של גנג'י. האולם נשרף כמה פעמים, והמבנה הנוכחי נתרם ב-1650 בידי השוגון איאמיטסו. גם שני עצי ארז שמוזכרים בו עדיין מסומנים בשטח.",
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 3,
+   "fit": 3,
+   "rank": 11,
+   "short": "Vast open palace grounds with red halls",
+   "desc": "A strange and lovely place: grass and sky, huge reconstructed red buildings where the 8th-century palace stood, and a train running through the middle. It suits you if you imagine easily. If you want statues, incense and detail, it will feel very empty.",
    "do": [
     {
-     "t": "השער",
-     "x": "להיכנס בשער הניאו ולהתחיל לטפס לאט."
+     "t": "Suzaku Gate",
+     "x": "Start at the southern gate, once the main entrance."
     },
     {
-     "t": "המסדרון",
-     "x": "לספור פנסים במקום מדרגות, ולנוח בפנייה."
+     "t": "The railway",
+     "x": "Wait for a Kintetsu train to pass between the gate and the hall."
     },
     {
-     "t": "האולם",
-     "x": "לעמוד מול הפסל ואז לצאת אל המרפסת."
+     "t": "Great hall",
+     "x": "Enter through Daigoku Gate, rebuilt in wood in 2022, and see the imperial throne."
     }
    ],
-   "best": "בבוקר, כשהמדרגות כמעט ריקות. בעונת האדמוניות ובשלכת צפוף.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "צליינים ומטיילים יפנים. זרים מעטים.",
-   "price": "¥500",
-   "priceAmount": 500,
-   "hours": "אפריל-ספטמבר 8:30-17:00, אוקטובר, נובמבר ומרץ 9:00-17:00, דצמבר-פברואר 9:00-16:30",
-   "duration": "שעתיים",
-   "eat": [
+   "eat": [],
+   "story": "Japan was run from here for some seventy years in the 8th century. After the capital moved in 784, the palace became rice fields. In the early 20th century an architectural historian recognised a grassy mound as the base of the emperor's hall.",
+   "best": "Spring or autumn, towards evening, when the low sun deepens the red. Summer offers no shelter.",
+   "tip": "Short of time? Near Yamato-Saidaiji station you can see the gate and hall from the Kintetsu train window.",
+   "skip": "The whole site on a grey or very hot day. Staying in town is fine.",
+   "getThere": "About 7 minutes by taxi from Kintetsu Yamato-Saidaiji station.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "2 hours",
+   "warn": "No trees or shade, and distances are longer than they look. Pick one gate, one hall and one walk between them.",
+   "sources": [
     {
-     "he": "קוסה-מוצ'י",
-     "local": "草餅",
-     "x": "עוגת אורז עם לענה, ברחוב שלפני המקדש."
+     "title": "じゃらん: 奈良観光",
+     "url": "https://www.jalan.net/news/article/668342/",
+     "lang": "ja"
+    },
+    {
+     "title": "平城宮 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/平城宮",
+     "lang": "ja"
     }
-   ]
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "uda-muroji",
-   "name": {
-    "he": "מורו-ג'י, המקדש של הנשים בהר",
-    "local": "室生寺",
-    "en": "Murouji"
-   },
-   "summary": "מקדש קטן ביער לח מעל נחל, עם פגודה זעירה ופסלים עתיקים. שקט מהסוג שאין בנארה עצמה.",
-   "body": [
-    "חוצים גשר אדום מעל הנחל ונכנסים ליער. המבנים מפוזרים על המדרון בין ארזים, ומדרגות אבן מחברות ביניהם. **הפגודה בת חמש הקומות** היא הקטנה ביותר מבין אלה שעומדות בחוץ ומוכרזות אוצר לאומי, ו==היא נראית כמו דגם מושלם== בין העצים.",
-    "באולם הזהב עומדת שורה של פסלים עתיקים, ובהם קאנון עם שאריות אדום על השפתיים. כשהר קויה היה סגור לנשים, המקדש הזה פתח להן את השער, ומכאן הכינוי קויה של נשים.",
-    "מעל הפגודה המדרגות נעשות תלולות וארוכות. אין חובה להמשיך. באפריל ומאי פורחים אלפי שיחי רודודנדרון.",
-    "זה לא יום למי שממהרת. הרכבת, האוטובוס והמדרגות אוכלים זמן, אז אל תדביקי לזה עוד מקדש גדול."
-   ],
-   "tip": "תתאמי את האוטובוס חזרה ברגע שאת יורדת ממנו, הוא לא תדיר.",
-   "category": "history",
-   "tags": [
-    "יער",
-    "פגודה",
-    "פסלים",
-    "נשים"
-   ],
-   "coords": [
+   "en": "Murouji",
+   "local": "室生寺",
+   "he": "מורו-ג'י, המקדש של הנשים בהר",
+   "ll": [
     34.53789,
     136.04061
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "奈良県宇陀市室生78",
+   "months": [
+    4,
+    5,
+    6,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 600,
+   "fame": 3,
+   "fit": 3,
+   "rank": 12,
+   "short": "Forest temple with a tiny pagoda",
+   "desc": "Cross a red bridge over the stream into damp cedar forest, where halls are scattered up the slope between stone stairs. It has ancient statues and a quiet you will not find in Nara city. Allow time: train, bus and steps add up.",
+   "do": [
+    {
+     "t": "Bridge and Golden Hall",
+     "x": "Cross the bridge and climb to the hall with its row of old statues."
+    },
+    {
+     "t": "The statues",
+     "x": "Stand a while and let your eyes adjust. One Kannon still has red on its lips."
+    },
+    {
+     "t": "The pagoda",
+     "x": "Look up from the foot of the stairs at this small, model-like five-storey pagoda."
+    }
+   ],
+   "eat": [],
+   "story": "Records say five monks prayed here for the health of the crown prince, later Emperor Kanmu, and the temple followed. When Mount Koya was closed to women, Murouji let them in, earning the name women's Koya. A typhoon smashed the pagoda with a cedar in 1998.",
+   "best": "A midweek morning in November or May. Rhododendrons bloom in April and May.",
+   "tip": "Check the return bus as soon as you step off. It does not run often. The steps above the pagoda are optional.",
+   "skip": null,
+   "getThere": "Kintetsu to Muroguchi-Ono station, bus about 14 minutes to Muroji-mae, then 5 minutes on foot.",
+   "hours": "8:30-17:00, December to March 9:00-16:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥600",
+   "time": "1.5 hours plus travel",
+   "warn": "Roof work covers the pagoda and Kondo hall during 2027, and the Kondo is closed. If you come for the pagoda, 2028 is better.",
    "sources": [
     {
      "title": "いざいざ奈良 (JR東海)",
@@ -1373,87 +1095,22 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "יפה ושקט, אבל דורש אוטובוס ומדרגות.",
-   "effort": "medium",
-   "months": [
-    4,
-    5,
-    6,
-    10,
-    11
-   ],
-   "access": "רכבת קינטצו לתחנת מורוגוצ'י-אונו, אוטובוס כ-14 דקות לתחנת מורוג'י-מאה, ו-5 דקות ברגל.",
-   "story": "לפי התיעוד, חמישה נזירים התפללו כאן לבריאותו של יורש העצר, שאחר כך היה הקיסר קנמו, ובעקבות זה הוקם המקדש. ב-1998 הפיל טייפון ארז ענק על הפגודה וריסק את גגותיה. היא תוקנה, ומי שלא יודעת לא תנחש. הכינוי הזה דבק בו מתקופת אדו.",
-   "do": [
-    {
-     "t": "הגשר",
-     "x": "לחצות את הגשר ולעלות אל אולם הזהב."
-    },
-    {
-     "t": "הפסלים",
-     "x": "לעמוד מעט ולתת לעיניים להתרגל לחושך."
-    },
-    {
-     "t": "הפגודה",
-     "x": "להסתכל עליה מתחתית המדרגות."
-    }
-   ],
-   "best": "בוקר באמצע השבוע בנובמבר או במאי.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "צליינים, צלמים וחובבי פיסול יפנים.",
-   "price": "¥600",
-   "priceAmount": 600,
-   "hours": "8:30-17:00, דצמבר-מרץ 9:00-16:00",
-   "duration": "שעה וחצי ועוד הנסיעה",
-   "shot": "הפגודה מלמטה, כשגרם המדרגות מוביל אליה.",
-   "safety": "הפגודה ואולם הקונדו מכוסים לעבודות גג במהלך 2027, ולקונדו אי אפשר להיכנס. שאר המקדש פתוח. מי שבאה בשביל הפגודה, עדיף ב-2028."
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "koriyama-kingyo",
-   "name": {
-    "he": "ימאטו-קוריאמה, עיר דגי הזהב",
-    "local": "大和郡山",
-    "en": "Yamato-Koriyama goldfish town"
-   },
-   "summary": "עיירת טירה שמגדלת דגי זהב: תעלה ברחוב, מוזיאון קטן בחינם ותפיסת דגים ברשת נייר.",
-   "body": [
-    "זה חצי יום משעשע, חמש דקות מהרכבת. בסמטאות של רובע הצבעים עוברת תעלה קטנה, ובבית הצבע הישן **הָאקוֹמוֹטוֹ-קאן קוֹניָה** יש תצוגה על העיר ועל הדגים, ==בחינם==.",
-    "ליד נמצאת חנות **קוצ'יקויה**, שבה מנסים **קינגיו-סוקוּי**: רשת נייר, קערה, והרבה דגים מהירים. הנייר נקרע מהר, ובדיוק בשביל זה זה מצחיק. לא חייבים לקחת את הדגים הביתה, ואני לא הייתי לוקחת.",
-    "ברחוב יאנאגימאצ'י יש פינות של דגים במקומות לא צפויים, כמו שער כרטיסים שהפך לאקווריום. לחפש אותן זה כל המשחק.",
-    "אין כאן שום דבר שחייבים, וזה היופי. עיירה רגילה שהחליטה שדג זהב הוא הגיבור שלה."
+   "id": "nara-shin-yakushiji",
+   "en": "Shin-Yakushi-ji",
+   "local": "新薬師寺",
+   "he": "שין-יאקושי-ג'י ושנים עשר המפקדים",
+   "ll": [
+    34.67586,
+    135.84588
    ],
-   "tip": "המוזיאון סגור בשני. אם את רוצה גם קפה מול אקווריומים, בית הקפה יאגיראיה היידאמארי ליד תחנת קינטצו פתוח 12:00-16:00.",
-   "category": "games",
-   "tags": [
-    "דגים",
-    "משחק",
-    "עיירה",
-    "תעלה"
-   ],
-   "coords": [
-    34.64772,
-    135.78521
-   ],
-   "address": "奈良県大和郡山市紺屋町19-1",
-   "sources": [
-    {
-     "title": "大和郡山の金魚スポット",
-     "url": "https://beauty.oricon.co.jp/article/736491/",
-     "lang": "ja"
-    },
-    {
-     "title": "大和郡山市 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/大和郡山市",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "משהו משונה וזול בין שני ימים של מקדשים.",
-   "effort": "easy",
+   "cat": "history",
+   "art": "palace",
+   "address": "奈良県奈良市高畑町",
    "months": [
     1,
     2,
@@ -1461,160 +1118,48 @@
     4,
     5,
     6,
+    7,
+    8,
     9,
     10,
     11,
     12
    ],
-   "access": "רכבת קינטצו לתחנת קינטצו-קוריאמה וכ-5 דקות ברגל, או כ-10 דקות מתחנת JR קוריאמה.",
-   "story": "גידול דגי הזהב התחיל כאן בתקופת אדו כעבודה צדדית של סמוראים, שהמשכורת לא הספיקה להם. בריכות ההשקיה של העמק התאימו לזה, והענף נשאר אחרי שהסמוראים נעלמו. היום זה אחד משלושת אזורי הגידול הגדולים ביפן, ויש כאן אליפות ארצית בתפיסת דגים. אפשר לראות בריכות גידול גם משולי העיר.",
-   "do": [
-    {
-     "t": "קוניה",
-     "x": "לראות את התצוגה ואת התעלה שמחוץ לדלת."
-    },
-    {
-     "t": "תפיסה",
-     "x": "להחזיק את רשת הנייר בזווית ולא להרים דג מהזנב."
-    },
-    {
-     "t": "יאנאגימאצ'י",
-     "x": "לחפש את אקווריום שער הכרטיסים."
-    }
-   ],
-   "best": "סופי שבוע באביב. ביום חול שקט ונעים, רק לא בשני.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "משפחות יפניות וסקרנים. כמעט בלי זרים.",
-   "price": "המוזיאון חינם",
-   "priceAmount": 0,
-   "hours": "9:00-17:00",
-   "closed": "ימי שני, ו-28 בדצמבר עד 4 בינואר",
-   "duration": "שלוש שעות",
-   "hidden": true
-  },
-  {
-   "id": "uda-matsuyama",
-   "name": {
-    "he": "אודה-מאטסויאמה, רחוב הרוקחים",
-    "local": "宇陀松山",
-    "en": "Uda-Matsuyama"
-   },
-   "summary": "עיירת סוחרים שקטה של תרופות צמחים וקודזו, עם גן מרפא ישן וארוחת תסיסה במבשלת סאקה.",
-   "body": [
-    "רחוב ארוך של בתי עץ עם שלטים ישנים, תעלת מים לצד הדרך וכמעט בלי תיירים. **מוזיאון בית התרופות** (薬の館) יושב בבית של סוחר, ומאחורי חנות הקודזו של משפחת מורינו מטפסים אל **גן צמחי מרפא** שגדלים בו בערך 250 מינים.",
-    "בין לבין יש בית עתיק פתוח למנוחה, מאפייה צרפתית קטנה וחנות ממתקים. הייתי מגיעה לקראת הצהריים, אוכלת ארוחת מוצרים מותססים במבשלה וממשיכה בנחת.",
-    "אל תצפי לרשימת אטרקציות. זה מקום שאוהבים בגלל השקט, ומי שצריכה קצב תשתעמם אחרי שעה.",
-    "ברחוב עוצרים מול חלונות הסורגים, קוראים את השלטים ושותים משהו חם. מי שאוהבת עיירות כמו אימאיצ'ו תמצא כאן גרסה קטנה וירוקה יותר, עם הרים משני הצדדים. זה יום שלם בקצב של סבתא, ואני אומרת את זה כמחמאה."
-   ],
-   "tip": "תבדקי את שעת האוטובוס חזרה כבר כשאת יורדת, התדירות נמוכה.",
-   "category": "village",
-   "tags": [
-    "כפר",
-    "צמחים",
-    "שקט"
-   ],
-   "coords": [
-    34.4806,
-    135.93152
-   ],
-   "address": "奈良県宇陀市大宇陀",
-   "sources": [
-    {
-     "title": "るるぶ: 大宇陀のおすすめスポット",
-     "url": "https://rurubu.jp/andmore/article/21194",
-     "lang": "ja"
-    },
-    {
-     "title": "まっぷる: 大宇陀",
-     "url": "https://www.mapple.net/article/122498/",
-     "lang": "ja"
-    },
-    {
-     "title": "松山 (宇陀市) - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/松山_(宇陀市)",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 600,
+   "fame": 3,
    "fit": 4,
-   "fitWhy": "כפר קטן שכמעט אף אחד מבחוץ לא מכיר, עם אוכל טוב וקצב איטי.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "רכבת קינטצו לתחנת האיבארה (榛原), ומשם אוטובוס לאואודה, כ-20 דקות.",
-   "story": "באזור הזה צדו אנשי החצר צבאים ואספו צמחים כבר בתקופה העתיקה. העיירה צמחה למרגלות טירה של משפחה מקומית, ומ-1694 נוהלה ישירות בידי השוגונות ופרחה ממסחר. במאה ה-18 עזר ראש משפחת מורינו לשוגון לאסוף צמחי מרפא, וקיבל בתמורה שתילים. מהם התחיל הגן שמאחורי הבית.",
+   "rank": 13,
+   "short": "Fierce clay generals in a dim old hall",
+   "desc": "After the scale of Todaiji, everything here is small and close. In a low hall with a tiled floor and bare roof beams, the Medicine Buddha sits circled by twelve fierce clay generals from the 8th century, each with his own face. The neighbourhood is quiet.",
    "do": [
     {
-     "t": "בית התרופות",
-     "x": "להתחיל כאן ולראות איך נראתה חנות של סוחר תרופות."
+     "t": "Wait in the dark",
+     "x": "Give your eyes a minute and the details start to appear."
     },
     {
-     "t": "גן מורינו",
-     "x": "העלייה מאחורי חנות הקודזו, קצרה אבל במדרגות."
+     "t": "Find Basara",
+     "x": "The famous one, with hair standing on end and mouth open in a shout."
     },
     {
-     "t": "בית סנקנשה",
-     "x": "בית מסוף המאה ה-19 שפתוח לביקור ולמנוחה."
-    },
-    {
-     "t": "השער השחור",
-     "x": "השריד היחיד מהטירה, בקצה הרחוב."
+     "t": "Takabatake streets",
+     "x": "Walk back down between earthen walls towards Kasuga Shrine."
     }
    ],
-   "best": "רביעי עד שישי, באביב כשגן הצמחים מתעורר. שני ושלישי חלק גדול מהמקומות סגורים.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "מטיילים יפנים מבוגרים בקבוצות קטנות. באמצע שבוע את כמעט לבד.",
-   "hidden": true,
-   "eat": [
-    {
-     "he": "ארוחת תסיסה",
-     "local": "酒蔵の発酵ランチ",
-     "x": "בבית הקפה של מבשלת קובו הונקה (久保本家酒造), עם שתייה ¥1,800. סגור בשני ושלישי."
-    },
-    {
-     "he": "קימיגורומו",
-     "local": "きみごろも",
-     "x": "ממתק אוורירי שנראה כמו חביתה, בחנות שוגצודו (松月堂). סגורים ברביעי."
-    }
-   ],
-   "price": "בית התרופות ¥300",
-   "priceAmount": 300,
-   "closed": "בית התרופות: ימי שני ושלישי"
-  },
-  {
-   "id": "nara-shin-yakushiji",
-   "name": {
-    "he": "שין-יאקושי-ג'י ושנים עשר המפקדים",
-    "local": "新薬師寺",
-    "en": "Shin-Yakushi-ji"
-   },
-   "summary": "אולם נמוך ואפלולי ובו פסלי חימר זועמים מהמאה השמינית, בשכונה שקטה מעל פארק נארה.",
-   "body": [
-    "אחרי הגודל של טודאיג'י, כאן הכל קטן וקרוב. האולם המקורי נמוך, עם רצפת אריחים ובלי תקרה, כך שרואים את קורות הגג. באמצע יושב בודהה הרפואה, ומסביבו על במה עגולה עומדים **שנים עשר המפקדים השמימיים**, עשויים חימר, אחד לכל כיוון ועם פרצוף משלו.",
-    "המפורסם הוא באסארה (伐折羅), עם שיער שעומד באוויר ופה פתוח בצעקה. אומרים שהמראה הזה השפיע גם על האיפור בתיאטרון קאבוקי.",
-    "הדרך לכאן עוברת בטאקאבאטאקה, רחובות של חומות אדמה. תקציבי חצי שעה במקדש ועוד חצי לשיטוט. כאן הייתי יושבת על הספסל עד שהעיניים מתרגלות לחושך."
-   ],
-   "tip": "אפשר לשלב ברגל עם קאסוגה טאישה, בשביל שעובר ביער.",
-   "category": "history",
-   "tags": [
-    "פסלים",
-    "מקדש",
-    "שקט"
-   ],
-   "coords": [
-    34.67586,
-    135.84588
-   ],
-   "address": "奈良県奈良市高畑町",
+   "eat": [],
+   "story": "Tradition says Empress Komyo founded the temple in 747 when her husband, Emperor Shomu, was ill. It was once a huge compound with two pagodas. Lightning, a storm and fire destroyed most of it, but this hall survived. One general was only completed in the 20th century.",
+   "best": "A weekday morning, 9:00-10:00, before groups arrive.",
+   "tip": "You can link it on foot with Kasuga Taisha along a path through the woods.",
+   "skip": null,
+   "getThere": "City loop bus from Kintetsu Nara to Wariishi-cho (破石町), about 10 minutes, then 10 minutes gently uphill.",
+   "hours": "9:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥600",
+   "time": "1 hour with the walk around",
+   "warn": null,
    "sources": [
     {
      "title": "るるぶ: 新薬師寺",
@@ -1632,10 +1177,108 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "nara-naramachi",
+   "en": "Naramachi",
+   "local": "ならまち",
+   "he": "נארה-מאצ'י",
+   "ll": [
+    34.67502,
+    135.83067
+   ],
+   "cat": "village",
+   "art": "village",
+   "address": "奈良県奈良市元興寺町44",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": true,
+   "fame": 3,
    "fit": 4,
-   "fitWhy": "פיסול מדהים במקום קטן ושקט, בלי קהל.",
-   "effort": "easy",
+   "rank": 14,
+   "short": "Old quarter lanes with mostly free stops",
+   "desc": "After the Buddha and the deer, slow down here among low houses and narrow lanes. You can sit in a restored townhouse, look for red monkey charms and play with old mechanical toys, nearly all for free. A quiet matcha in a historic house costs extra.",
+   "do": [
+    {
+     "t": "Lattice House",
+     "x": "Look out through the wooden slats and see how residents watched the street without being seen."
+    },
+    {
+     "t": "Koshin-do",
+     "x": "Find the rows of red monkeys, charms believed to take on a household's illness and bad luck."
+    },
+    {
+     "t": "Karakuri Toy Museum",
+     "x": "Sit down and work the traditional mechanical toys yourself. That is allowed."
+    }
+   ],
+   "eat": [],
+   "story": "Much of this area once belonged to Gangoji, a large temple south of Sarusawa Pond. Its buildings burned, and narrow townhouses with small street fronts and long interiors slowly grew on the land. That is why little shrines and halls sit wedged between homes and shops.",
+   "best": "Thursday or Friday afternoon, after the Todaiji crowds and before the houses close at 17:00.",
+   "tip": "Come Thursday to Sunday. The Lattice House shuts Mondays and the toy museum Wednesdays, and both close around New Year.",
+   "skip": null,
+   "getThere": "10 to 15 minutes on foot from Kintetsu Nara station, or take the city loop bus to Tanaka-cho (田中町).",
+   "hours": "Lattice House and toy museum 9:00-17:00",
+   "closed": "Lattice House: Mondays and the day after a holiday. Toy museum: Wednesdays. Imanishi-ke Shoin: Monday to Wednesday",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    },
+    {
+     "d": 2,
+     "part": true
+    },
+    {
+     "d": 3,
+     "part": true
+    }
+   ],
+   "price": "Most stops free. Matcha with a sweet at Imanishi-ke Shoin ¥500",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "ならまちのおすすめスポット (まっぷる)",
+     "url": "https://www.mapple.net/article/516243/",
+     "lang": "ja"
+    },
+    {
+     "title": "Naramachi Karakuri Omochakan (奈良市観光協会)",
+     "url": "https://narashikanko.or.jp/en/spot/museum/naramachi-karakuriomchakan/",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "nara-nakatanidou",
+   "en": "Nakatanidou and Mochiidono arcade",
+   "local": "中谷堂",
+   "he": "מוצ'י בנקטאנידו וארקדת מוצ'יאידונו",
+   "ll": [
+    34.68193,
+    135.82886
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "奈良県奈良市橋本町29",
    "months": [
     1,
     2,
@@ -1650,60 +1293,284 @@
     11,
     12
    ],
-   "access": "אוטובוס עירוני בקו המעגלי מתחנת קינטצו נארה לתחנת ואריאישי-צ'ו (破石町), כ-10 דקות, ועוד כ-10 דקות הליכה בעלייה מתונה.",
-   "story": "לפי המסורת הקיסרית קומיו הקימה את המקדש ב-747, כשבעלה הקיסר שומו היה חולה. פעם היה כאן מתחם ענק עם שני מגדלי פגודה. ברק ב-780 שרף חלק ממנו, סערה ב-962 הפילה את רוב הבניינים, והאולם הזה שרד, וגם את השריפה הגדולה של 1180. אחד מהמפקדים הושלם רק במאה ה-20.",
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 15,
+   "short": "High-speed mochi pounding and a covered arcade",
+   "desc": "Rhythmic shouts give it away: one man swings a wooden mallet while another turns the dough between blows, at alarming speed. Buy mochi and eat it at once, then drift down the covered Mochiidono arcade where locals shop. A quick, fun stop.",
    "do": [
     {
-     "t": "לעמוד ולחכות",
-     "x": "בפנים חשוך, ואחרי דקה הפרטים מתחילים לצוץ."
+     "t": "The pounding",
+     "x": "Stand to the side and wait for a round, camera ready."
     },
     {
-     "t": "להקיף את הבמה",
-     "x": "כל מפקד מגן על כיוון אחר, ושווה לראות את כולם מהצד."
+     "t": "A taste",
+     "x": "Eat standing by the stall while the mochi is soft and stretchy."
     },
     {
-     "t": "למצוא את באסארה",
-     "x": "לחפש את זה שמופיע בכרזות, עם השיער הסומר והפה הפתוח."
-    },
-    {
-     "t": "טאקאבאטאקה",
-     "x": "לרדת חזרה דרך חומות האדמה לכיוון מקדש קאסוגה."
+     "t": "The arcade",
+     "x": "Walk south past the shops towards Naramachi, sheltered from rain and sun."
     }
    ],
-   "best": "בוקר ביום חול, 9:00-10:00, לפני שמגיעות קבוצות.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "יפנים חובבי פסלים ומעט זרים. רוב המבקרים בנארה לא מגיעים עד כאן.",
-   "price": "¥600",
-   "priceAmount": 600,
+   "eat": [
+    {
+     "name": "Fresh mochi",
+     "local": "餅",
+     "x": "At Nakatanidou. After a few hours it is not the same."
+    }
+   ],
+   "story": "Mochi is steamed sticky rice pounded into one elastic mass, a Japanese food for holidays and new beginnings. It already appears in a 10th-century dictionary under the name mochi-ii. Even the street's name, Mochiidono, has the sound of mochi in it.",
+   "best": "Weekday midday or afternoon. At weekends a queue blocks the street.",
+   "tip": "Pounding has no set times. If nothing is happening, pass again on your way back, and buy before 19:00 as it can sell out.",
+   "skip": null,
+   "getThere": "About 5 minutes on foot from Kintetsu Nara station.",
+   "hours": "10:00-19:00, or until sold out",
+   "closed": "Irregular days",
+   "closedDays": [],
+   "price": null,
+   "time": "half an hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "じゃらん: 奈良観光",
+     "url": "https://www.jalan.net/news/article/668342/",
+     "lang": "ja"
+    },
+    {
+     "title": "Nara City FM (もちいどのセンター街) - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/奈良シティエフエムコミュニケーションズ",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "koriyama-kingyo",
+   "en": "Yamato-Koriyama goldfish town",
+   "local": "大和郡山",
+   "he": "ימאטו-קוריאמה, עיר דגי הזהב",
+   "ll": [
+    34.64772,
+    135.78521
+   ],
+   "cat": "games",
+   "art": "food",
+   "address": "奈良県大和郡山市紺屋町19-1",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
+   "fit": 3,
+   "rank": 16,
+   "short": "Castle town that made goldfish its hero",
+   "desc": "A light, funny half day five minutes from the train. A small channel runs through the old dyers' quarter, a free museum tells the story of the town and its fish, and you can try scooping goldfish. Nothing here is essential, which is the charm.",
+   "do": [
+    {
+     "t": "Hakomoto-kan Konya",
+     "x": "See the display in the old dye house and the channel outside the door."
+    },
+    {
+     "t": "Goldfish scooping",
+     "x": "At Kochikuya, hold the paper net at an angle and never lift a fish by its tail."
+    },
+    {
+     "t": "Yanagimachi Street",
+     "x": "Hunt for fish in odd places, including a ticket gate turned aquarium."
+    }
+   ],
+   "eat": [],
+   "story": "Samurai began breeding goldfish here in the Edo period as a side job because their pay fell short. The valley's irrigation ponds suited it, and the trade outlived the samurai. It is now one of Japan's three biggest breeding areas, with a national scooping championship.",
+   "best": "Spring weekends. Weekdays are quiet and pleasant, but not Monday.",
+   "tip": "For coffee among aquariums, Yagiraya Hidamari cafe near the Kintetsu station opens 12:00-16:00. You need not take your fish home.",
+   "skip": null,
+   "getThere": "Kintetsu to Kintetsu-Koriyama station and 5 minutes on foot, or about 10 minutes from JR Koriyama.",
    "hours": "9:00-17:00",
-   "rain": true
+   "closed": "Mondays, and 28 December to 4 January",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "Museum free",
+   "time": "3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "大和郡山の金魚スポット",
+     "url": "https://beauty.oricon.co.jp/article/736491/",
+     "lang": "ja"
+    },
+    {
+     "title": "大和郡山市 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大和郡山市",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "nara-imaicho",
+   "en": "Imaicho Old Town",
+   "local": "今井町",
+   "he": "אימאיצ'ו, העיירה הישנה",
+   "ll": [
+    34.50516,
+    135.78903
+   ],
+   "cat": "village",
+   "art": "village",
+   "address": "奈良県橿原市今井町",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
+   "fit": 4,
+   "rank": 17,
+   "short": "Edo merchant streets where people still live",
+   "desc": "Narrow streets of wooden Edo-period houses, once the richest town in southern Yamato. It is a day of slow, flat walking and looking, with few shops or stalls, so eat before or after. Several houses are free to enter.",
+   "do": [
+    {
+     "t": "Hanairaka",
+     "x": "Start at this visitor centre in a 1903 building, get a map and find the open houses."
+    },
+    {
+     "t": "Imai Machiya-kan",
+     "x": "See how a townhouse works inside, with its earth floor, kitchen and loft."
+    },
+    {
+     "t": "The edge",
+     "x": "Walk to the edge of the quarter and look for remains of the moat that protected it."
+    }
+   ],
+   "eat": [],
+   "story": "In the 16th century residents ringed Imaicho with a moat and earth bank, armed themselves and stood up to Oda Nobunaga. After giving up their weapons they were allowed to govern themselves, and the place flourished as a merchant town.",
+   "best": "A weekday other than Monday, in the morning or in low light, when the streets are nearly empty.",
+   "tip": "The Imanishi house, from 1650, charges and needs a phone booking on 0744-25-3388. Otherwise look from outside.",
+   "skip": null,
+   "getThere": "Train to Kintetsu Yagi-nishiguchi, Kintetsu Yamato-Yagi or JR Unebi, then walk.",
+   "hours": null,
+   "closed": "Mondays at most public houses",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
+   "price": "Most sights free",
+   "time": "2 to 3 hours",
+   "warn": "These are people's homes. Speak quietly, do not peer through windows, and take photos from the street.",
+   "sources": [
+    {
+     "title": "今井町・八木町 観光パンフレット",
+     "url": "https://kashihara-kanko.or.jp/download/pamphlet/imai-yagi.pdf",
+     "lang": "ja"
+    },
+    {
+     "title": "今井町・八木町案内図",
+     "url": "https://www.city.kashihara.nara.jp/material/files/group/22/imaityouyagityouannaizu2.pdf",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "nara-isuien",
-   "name": {
-    "he": "גן איסואיאן",
-    "local": "依水園",
-    "en": "Isuien Garden"
-   },
-   "summary": "גן בריכות של שני סוחרים, שגג השער הגדול של טודאיג'י וההרים משתלבים בנוף שלו. שקט של ממש ליד האיילים.",
-   "body": [
-    "כמה דקות מהמוני פארק נארה יש גן שמשלמים כדי להיכנס אליו, ולכן הוא שקט. הוא בנוי משני חלקים. בקדמי בית תה עם גג קש מהמאה ה-17, ובאחורי, הגדול יותר, בריכה, טחנת מים ושבילי אבן.",
-    "==הרגע שבשבילו באים== הוא בגן האחורי: גבעת ואקאקוסה וגג השער הדרומי של טודאיג'י נראים כאילו הם חלק מהגינה. לזה קוראים נוף שאול.",
-    "הכרטיס כולל גם את מוזיאון ניירקו הקטן, עם כלי חרס וציורים מיפן, מסין ומקוריאה. האבנים בבריכה עגולות וקצת חלקות, אז ללכת לאט. אם באת רק לסמן וי, ¥1,200 ירגישו הרבה."
-   ],
-   "tip": "במסעדת סאנשו שבגן אפשר לשבת מול הגן הקדמי גם עם מאצ'ה בלבד.",
-   "category": "photo",
-   "tags": [
-    "גן",
-    "תה",
-    "נוף"
-   ],
-   "coords": [
+   "en": "Isuien Garden",
+   "local": "依水園",
+   "he": "גן איסואיאן",
+   "ll": [
     34.68547,
     135.83792
    ],
+   "cat": "photo",
+   "art": "garden",
    "address": "奈良県奈良市水門町74",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 1200,
+   "fame": 2,
+   "fit": 3,
+   "rank": 18,
+   "short": "Pond garden borrowing Todaiji's roof and hills",
+   "desc": "Minutes from the park crowds is a two-part garden that stays quiet because you pay to enter. The rear garden frames Wakakusa hill and Todaiji's great gate roof as if they were part of it. If you only want to tick it off, the price will feel steep.",
+   "do": [
+    {
+     "t": "Front garden",
+     "x": "See the Sanshutei teahouse and its 17th-century thatch, once a holiday retreat."
+    },
+    {
+     "t": "Rear garden",
+     "x": "Circle the pond clockwise and look back at the hills."
+    },
+    {
+     "t": "Neiraku Museum",
+     "x": "Finish with ceramics and paintings from Japan, China and Korea."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Matcha by the garden",
+     "local": "抹茶",
+     "x": "At Sanshu in the old teahouse, ¥1,200. Barley rice with mountain yam too."
+    }
+   ],
+   "story": "Kiyosumi Dosei, a merchant made rich by bleaching Nara's famous linen, created the front garden in 1673. In the Meiji period another merchant, Seki Tojiro, added the rear one and designed it around the view. The Nakamura shipping family bought it in 1939.",
+   "best": "November for red leaves, or an April morning at 9:30.",
+   "tip": "You can sit at Sanshu facing the front garden with just a matcha.",
+   "skip": null,
+   "getThere": "About 15 minutes on foot from Kintetsu Nara station, on the way to Todaiji.",
+   "hours": "9:30-16:30, last entry 16:00",
+   "closed": "Tuesdays, late December to mid January, and late September",
+   "closedDays": [
+    {
+     "d": 2
+    }
+   ],
+   "price": "¥1,200, museum included",
+   "time": null,
+   "warn": "The stones in the pond are rounded and a bit slippery, so go slowly.",
    "sources": [
     {
      "title": "依水園: Guide and Access",
@@ -1721,81 +1588,73 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "יפה ושקט, אבל אם גנים לא עושים לך משהו, הפארק בחינם.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "nara-kobaien",
+   "en": "Kobaien ink workshop",
+   "local": "古梅園",
+   "he": "קובאיאן: לעצב דיו ביד",
+   "ll": [
+    34.68073,
+    135.82751
+   ],
+   "cat": "workshop",
+   "art": "museum",
+   "address": "奈良県奈良市椿井町",
    "months": [
+    1,
+    2,
     3,
     4,
-    5,
-    6,
-    9,
     10,
     11,
     12
    ],
-   "access": "כ-15 דקות הליכה מתחנת קינטצו נארה, בדרך לטודאיג'י.",
-   "story": "את הגן הקדמי יצר ב-1673 קיוסומי דוסיי, סוחר שהתעשר מהלבנת בד הפשתן המפורסם של נארה. בתקופת מייג'י הוסיף סוחר אחר, סקי טוג'ירו, את הגן האחורי ותכנן אותו סביב הנוף. ב-1939 קנתה את המקום משפחת נאקאמורה מענף הספנות, ואוסף האמנות שלה, או מה ששרד מהמלחמה, מוצג במוזיאון.",
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 4400,
+   "fame": 2,
+   "fit": 4,
+   "rank": 19,
+   "short": "Press your own ink stick in winter",
+   "desc": "This ink house, working since 1577, still collects soot from rows of oil lamps. In the workshop a craftsman hands you a warm, soft lump of ink and you close your fist round it, leaving your fingerprints in a stick to dry for months.",
    "do": [
     {
-     "t": "הגן הקדמי",
-     "x": "בית התה סנשוטיי, ששימש פעם בית קיט."
+     "t": "Book ahead",
+     "x": "By phone or on the Kobaien website, for a weekday."
     },
     {
-     "t": "הגן האחורי",
-     "x": "להקיף את הבריכה עם כיוון השעון ולהסתכל אחורה אל ההרים."
+     "t": "The soot room",
+     "x": "See where one worker tends hundreds of oil flames in a windowless room."
     },
     {
-     "t": "טחנת המים",
-     "x": "בקצה העליון, הצליל שלה מלווה את השביל."
-    },
-    {
-     "t": "מוזיאון ניירקו",
-     "x": "לסיים במוזיאון הקטן, מנוחה נעימה מהשמש או מהרוח."
+     "t": "Press the ink",
+     "x": "Squeeze once, firmly and evenly, and do not open your hand early."
     }
    ],
-   "best": "נובמבר לעלים אדומים, או בוקר של אפריל ב-9:30. ימי שלישי סגור.",
-   "fame": 2,
-   "touristy": 3,
-   "crowd": "זוגות ומבוגרים יפנים וכמה זרים. גם בעונה זה רגוע בהשוואה לפארק.",
-   "eat": [
+   "eat": [],
+   "story": "Matsui Dochin moved to Nara and began making ink in 1577, when methods were still rough, and improved them from old books. The name comes from an old plum tree that visiting poets praised. In 1739 the sixth head was allowed to learn from Chinese ink makers in Nagasaki.",
+   "best": "January and February, when ink is made in the cold and the works are busiest. Workshops run mid October to late April.",
+   "tip": "Keep your stick in its wooden box, dry and out of the sun, or it will crack.",
+   "skip": null,
+   "getThere": "About 7 minutes on foot from Kintetsu Nara station, exit 4.",
+   "hours": null,
+   "closed": "Saturdays, Sundays and holidays",
+   "closedDays": [
     {
-     "he": "מאצ'ה מול הגן",
-     "local": "抹茶",
-     "x": "במסעדת סאנשו (三秀) שבבית התה הישן, ¥1,200. יש גם אורז שעורה עם בטטת הרים מגוררת."
+     "d": 6
+    },
+    {
+     "d": 0
     }
    ],
-   "price": "¥1,200, כולל המוזיאון",
-   "priceAmount": 1200,
-   "hours": "9:30-16:30, כניסה אחרונה 16:00",
-   "closed": "ימי שלישי, סוף דצמבר עד אמצע ינואר, וסוף ספטמבר"
-  },
-  {
-   "id": "nara-kobaien",
-   "name": {
-    "he": "קובאיאן: לעצב דיו ביד",
-    "local": "古梅園",
-    "en": "Kobaien ink workshop"
-   },
-   "summary": "בית דיו מ-1577 שעדיין אוסף פיח מלהבות שמן. בחורף לוחצים כאן מקל דיו חם ביד ולוקחים הביתה.",
-   "body": [
-    "הסדנה הזו נקראת **ניגירי-זומי** (にぎり墨): האומן נותן לך גוש דיו טרי, רך וחם, ואת סוגרת עליו את האגרוף. יוצא מקל שעליו טביעת האצבעות שלך, וצריך לתת לו להתייבש כמה חודשים לפני שמשתמשים.",
-    "לפני הלחיצה רואים את בית המלאכה: חדרים בלי חלונות שבהם דולקות שורות של מנורות שמן, ומכסי חרס שאוספים מהן פיח. מערבבים אותו עם דבק ולשים ביד וברגל. הבניינים עצמם רשומים כנכס תרבות.",
-    "**עונת הייצור היא מאמצע אוקטובר עד סוף אפריל** ורק אז יש סדנה, בהזמנה מראש ובימי חול. היא מתחילה מ-¥4,400. הריח חזק והידיים עלולות להתלכלך, אז לא בחולצה לבנה."
-   ],
-   "tip": "את מקל הדיו שומרים בקופסת העץ שלו במקום יבש ולא בשמש, אחרת הוא נסדק.",
-   "category": "workshop",
-   "tags": [
-    "סדנה",
-    "קליגרפיה",
-    "חורף"
-   ],
-   "coords": [
-    34.68073,
-    135.82751
-   ],
-   "address": "奈良県奈良市椿井町",
+   "price": "Workshop from ¥4,400",
+   "time": null,
+   "warn": "The smell is strong and your hands may get dirty, so do not wear a white shirt.",
    "sources": [
     {
      "title": "るるぶ: 古梅園",
@@ -1813,55 +1672,113 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "מלאכה אמיתית שעושים בידיים, ומזכרת שאין בשום חנות.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "uda-matsuyama",
+   "en": "Uda-Matsuyama",
+   "local": "宇陀松山",
+   "he": "אודה-מאטסויאמה, רחוב הרוקחים",
+   "ll": [
+    34.4806,
+    135.93152
+   ],
+   "cat": "village",
+   "art": "village",
+   "address": "奈良県宇陀市大宇陀",
    "months": [
-    1,
-    2,
     3,
     4,
+    5,
+    6,
+    9,
     10,
-    11,
-    12
+    11
    ],
-   "access": "כ-7 דקות הליכה מתחנת קינטצו נארה, יציאה 4.",
-   "story": "מאטסוי דוצ'ין עבר לנארה והתחיל לייצר דיו ב-1577, כשהשיטות עוד היו גסות, ולמד מספרים ישנים איך לשפר אותן. שם המקום בא מעץ שזיף זקן בגינה, שאורחים משוררים אהבו לשבח. ב-1739 קיבל ראש המשפחה השישי אישור לנסוע לנגסאקי וללמוד מאומני דיו סינים. מקלות הדיו של נארה משמשים קליגרפים עד היום.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 300,
+   "fame": 2,
+   "fit": 4,
+   "rank": 20,
+   "short": "Quiet herbal medicine town with old shopfronts",
+   "desc": "A long street of wooden houses with old signs, a water channel and hardly any tourists. This merchant town dealt in herbal medicine and kudzu, and still has a medicinal garden. People love it for the quiet. If you need pace, you will be bored within an hour.",
    "do": [
     {
-     "t": "להזמין מראש",
-     "x": "בטלפון או באתר של קובאיאן, ליום חול."
+     "t": "Medicine House museum",
+     "x": "Start here and see what a medicine merchant's shop looked like."
     },
     {
-     "t": "הסיור",
-     "x": "לראות את חדר הפיח, שבו עובד אחד משגיח על מאות להבות."
+     "t": "Morino herb garden",
+     "x": "A short, stepped climb behind the kudzu shop to about 250 species."
     },
     {
-     "t": "הלחיצה",
-     "x": "ללחוץ פעם אחת, חזק ושווה, ולא לפתוח מוקדם."
-    },
-    {
-     "t": "החנות",
-     "x": "אפשר לקנות מקל דיו קטן כמתנה."
+     "t": "The Black Gate",
+     "x": "The only thing left of the castle, at the end of the street."
     }
    ],
-   "best": "ינואר ופברואר: הדיו מיוצר בקור, ובית המלאכה בשיא העבודה.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "יפנים שעוסקים בקליגרפיה ומעט זרים סקרנים. הקבוצות קטנות.",
-   "price": "סדנה מ-¥4,400",
-   "priceAmount": 4400,
-   "closed": "ימי שבת וראשון וחגים",
-   "rain": true,
-   "hidden": true
+   "eat": [
+    {
+     "name": "Fermented food lunch",
+     "local": "酒蔵の発酵ランチ",
+     "x": "At Kubo Honke brewery cafe, ¥1,800 with a drink. Shut Monday, Tuesday."
+    },
+    {
+     "name": "Kimigoromo",
+     "local": "きみごろも",
+     "x": "An airy sweet like an omelette, at Shogetsudo. Shut Wednesdays."
+    }
+   ],
+   "story": "Courtiers hunted deer and gathered herbs here in ancient times. The town grew under a local family's castle and from 1694 was run directly by the shogunate. In the 18th century the head of the Morino family received seedlings for helping the shogun collect herbs.",
+   "best": "Wednesday to Friday, in spring when the garden wakes up. Much is shut Monday and Tuesday.",
+   "tip": "Check the return bus time as soon as you arrive. Buses are infrequent.",
+   "skip": null,
+   "getThere": "Kintetsu train to Haibara (榛原), then a bus to Ouda, about 20 minutes.",
+   "hours": null,
+   "closed": "Medicine House museum: Mondays and Tuesdays",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    },
+    {
+     "d": 2,
+     "part": true
+    }
+   ],
+   "price": "Medicine House museum ¥300",
+   "time": null,
+   "warn": null,
+   "sources": [
+    {
+     "title": "るるぶ: 大宇陀のおすすめスポット",
+     "url": "https://rurubu.jp/andmore/article/21194",
+     "lang": "ja"
+    },
+    {
+     "title": "まっぷる: 大宇陀",
+     "url": "https://www.mapple.net/article/122498/",
+     "lang": "ja"
+    },
+    {
+     "title": "松山 (宇陀市) - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/松山_(宇陀市)",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   }
  ],
  "routes": [
   {
    "id": "kansai-nara-day",
-   "title": "יום בנארה: בודהה, איילים ופנסים",
-   "summary": "טודאיג'י בבוקר, קאסוגה אחריו ונארה-מאצ'י לקראת ערב. עדיף בחמישי או בשישי.",
+   "title": "Nara day: Buddha, deer and lanterns",
+   "summary": "Todaiji in the morning, then Kasuga, and Naramachi towards evening. Best on Thursday or Friday.",
    "months": [
     1,
     2,
@@ -1874,21 +1791,21 @@
    ],
    "days": [
     {
-     "title": "מהבודהה לרובע הישן",
-     "main": "nara-todaiji",
-     "also": [
+     "title": "Great Buddha to old quarter",
+     "text": "Take an early bus to Todaiji. Walk about 1.5 km through the park to Kasuga and come down the lantern approach. Stop for mochi on the way to Naramachi. If your legs give out, drop Kasuga.",
+     "stops": [
+      "nara-todaiji",
       "nara-kasuga",
       "nara-naramachi",
       "nara-nakatanidou"
-     ],
-     "text": "באוטובוס לטודאיג'י מוקדם. משם כקילומטר וחצי ברגל דרך הפארק לקאסוגה, וירידה בשדרת הפנסים. בדרך לנארה-מאצ'י עוצרים למוצ'י. אם הרגליים נגמרו, מוותרים על קאסוגה."
+     ]
     }
    ]
   },
   {
    "id": "nara-rain",
-   "title": "יום גשום או חם בנארה",
-   "summary": "פסלים במוזיאון ובקופוקוג'י וארקדה מקורה, בקפיצות קצרות.",
+   "title": "Rainy or hot day in Nara",
+   "summary": "Statues at the museum and Kofukuji, then a covered arcade, in short hops.",
    "months": [
     1,
     2,
@@ -1905,51 +1822,20 @@
    ],
    "days": [
     {
-     "title": "תחת גג",
-     "main": "nara-kokuhaku",
-     "also": [
+     "title": "Under cover",
+     "text": "Start at the National Museum at 9:30, not on a Monday. Carry on to Kofukuji's Treasure Hall a few minutes away, and finish with mochi and the Mochiidono arcade on the way to the station.",
+     "stops": [
+      "nara-kokuhaku",
       "nara-kofukuji",
       "nara-nakatanidou"
-     ],
-     "text": "מתחילים במוזיאון הלאומי ב-9:30, לא ביום שני. ממשיכים לאולם האוצרות של קופוקוג'י, כמה דקות משם, ומסיימים במוצ'י ובארקדת מוצ'יאידונו בדרך לתחנה."
-    }
-   ]
-  },
-  {
-   "id": "nara-2d",
-   "title": "יומיים: העיר ואז העמק",
-   "summary": "בהתחלה הפארק והמקדשים, למחרת המדרגות של האסה-דרה וקערת סומן. המוזיאון סגור בימי שני.",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11
-   ],
-   "days": [
-    {
-     "title": "העיר",
-     "main": "nara-todaiji",
-     "also": [
-      "nara-kokuhaku",
-      "nara-naramachi"
-     ],
-     "text": "בודהה בבוקר, המוזיאון אחרי הצהריים, וסיום בסמטאות של נארה-מאצ'י לפני 17:00."
-    },
-    {
-     "title": "האסה-דרה ומיווה",
-     "main": "nara-hasedera",
-     "also": [
-      "nara-miwa"
-     ],
-     "text": "רכבת קינטצו להאסה-דרה, רבע שעה ברגל דרך הרחוב הישן, ועלייה איטית. אחר כך כמה קילומטרים לאזור מיווה, לאטריות סומן ולמקדש."
+     ]
     }
    ]
   },
   {
    "id": "nara-horyuji-day",
-   "title": "עץ עתיק ודגי זהב",
-   "summary": "הוריוג'י בבוקר, ואחר הצהריים עיירת הדגים. לא ביום שני.",
+   "title": "Ancient timber and goldfish",
+   "summary": "Horyuji in the morning, the goldfish town in the afternoon. Not on a Monday.",
    "months": [
     3,
     4,
@@ -1959,19 +1845,19 @@
    ],
    "days": [
     {
-     "title": "איקארוגה וקוריאמה",
-     "main": "nara-horyuji",
-     "also": [
+     "title": "Ikaruga and Koriyama",
+     "text": "Ride JR to Horyuji and spend two hours between its two precincts. Then take the train back towards Koriyama for the channel, the little museum and a go with the paper net.",
+     "stops": [
+      "nara-horyuji",
       "koriyama-kingyo"
-     ],
-     "text": "רכבת JR להוריוג'י ושעתיים בין שתי החצרות. משם חוזרים ברכבת לכיוון קוריאמה, לתעלה, למוזיאון ולרשת הנייר."
+     ]
     }
    ]
   },
   {
    "id": "nara-asuka-day",
-   "title": "ההתחלה של יפן: אסוקה ואימאיצ'ו",
-   "summary": "כפר קברי האבן בבוקר ועיירת הסוחרים אחר הצהריים. לא ביום שני.",
+   "title": "Japan's beginnings: Asuka and Imaicho",
+   "summary": "Stone tomb village in the morning, merchant town in the afternoon. Not on a Monday.",
    "months": [
     3,
     4,
@@ -1981,12 +1867,43 @@
    ],
    "days": [
     {
-     "title": "אסוקה ואימאיצ'ו",
-     "main": "nara-asuka",
-     "also": [
+     "title": "Asuka and Imaicho",
+     "text": "Take Kintetsu to Asuka, then bike or bus to Ishibutai and Asukadera, with lunch near the park. Return towards Kashihara, a few kilometres away, and finish in the lanes of Imaicho.",
+     "stops": [
+      "nara-asuka",
       "nara-imaicho"
-     ],
-     "text": "ברכבת קינטצו לאסוקה, אופניים או אוטובוס לאישיבוטאי ולאסוקה-דרה, וצהריים ליד הפארק. אחר כך חוזרים לאזור קאשיהארה, במרחק כמה קילומטרים, ומסיימים בסמטאות של אימאיצ'ו."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nara-2d",
+   "title": "Two days: city, then valley",
+   "summary": "Park and temples first, then Hasedera's stairs and a bowl of somen. The museum shuts Mondays.",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "The city",
+     "text": "See the Great Buddha in the morning and the National Museum in the afternoon. Finish in the lanes of Naramachi before 17:00, when its houses close.",
+     "stops": [
+      "nara-todaiji",
+      "nara-kokuhaku",
+      "nara-naramachi"
+     ]
+    },
+    {
+     "title": "Hasedera and Miwa",
+     "text": "Take the Kintetsu train to Hasedera, walk 15 minutes up the old street and climb slowly. Then travel a few kilometres to Miwa for somen noodles and the shrine.",
+     "stops": [
+      "nara-hasedera",
+      "nara-miwa"
+     ]
     }
    ]
   }

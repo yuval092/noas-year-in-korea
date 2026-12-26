@@ -1,171 +1,199 @@
 {
  "id": "koya-kumano",
- "vibe": "הר של מקדשים, דרכי עולי רגל ביער, שוקי דגים ומעיינות חמים על שפת האוקיינוס",
- "intro": [
-  "מחוז וואקאיאמה הוא חצי אי גדול, ירוק והררי שרוב מי שמגיעה לקנסאי לא מספיקה. בצפון יש עיר טירה, רכבת של חתולים ומקדשים. מעל כולם יושב הר קויה, עיירה של מקדשים שלמה. בדרום מתחילים היערות של קומאנו, המפל של נאצ'י, והרבה מעיינות חמים. לאורך החוף אוכלים דגים, טונה ושזיפים כבושים.",
-  "המרחקים פה מטעים. הייתי בוחרת לפי הזמן: ללילה אחד, קויה. ליומיים נוספים, שירהאמה וטאנאבה. את נאצ'י והונגו תשאירי לפעם שיש שלושה ימים ברצף, כי הרכבות והאוטובוסים שם דלילים ומי שמנסה לדחוס רואה בעיקר תחנות.",
-  "בקיץ חם ולח כאן, אז עדיף אביב או סתיו."
+ "c": "jp",
+ "area": "kansai",
+ "en": "Koya, Kumano and Wakayama",
+ "local": "高野山・熊野・白浜・和歌山",
+ "he": "קויה, קומאנו וחוף וואקאיאמה",
+ "pin": [
+  33.95,
+  135.55
  ],
- "forYou": {
-  "score": 4,
-  "why": "היסטוריה, כפרים, אוכל ים ושקט. הצפון וקויה נוחים מאוסקה. הדרום רחוק, דורש תכנון אוטובוסים, וכמעט אין בו קניות או קיי-פופ."
- },
- "climate": {
-  "station": "וואקאיאמה",
-  "url": "https://en.wikipedia.org/wiki/Wakayama_(city)",
-  "months": [
-   [
-    9.8,
-    61,
-    48.7
-   ],
-   [
-    10.7,
-    61,
-    62
-   ],
-   [
-    14.3,
-    60,
-    96.9
-   ],
-   [
-    19.7,
-    61,
-    98.4
-   ],
-   [
-    24.3,
-    64,
-    146.6
-   ],
-   [
-    27.1,
-    72,
-    183.5
-   ],
-   [
-    31.1,
-    73,
-    175.8
-   ],
-   [
-    32.6,
-    70,
-    101.8
-   ],
-   [
-    29,
-    69,
-    181.3
-   ],
-   [
-    23.4,
-    67,
-    160.8
-   ],
-   [
-    17.9,
-    66,
-    95.9
-   ],
-   [
-    12.5,
-    63,
-    62.7
-   ]
+ "tagline": "A temple mountain, forest pilgrim paths, fish markets and ocean hot springs",
+ "intro": "Wakayama is a big, green, mountainous peninsula that most Kansai visitors never reach. Castle and cat station sit north, Mount Koya above, Kumano's forests and hot springs south. Distances mislead: one night suits Koya, Nachi and Hongu need three days.",
+ "weather": "April, May, October and November are best. June to September brings humid heat, rain and typhoons. Mount Koya is far cooler and freezes in winter.",
+ "climate": [
+  [
+   9.8,
+   61,
+   48.7
   ],
-  "note": "אפריל, מאי, אוקטובר ונובמבר הכי נוחים. יוני עד ספטמבר חם, לח וגשום, עם עונת טייפונים. על הר קויה קריר בהרבה מהנתונים האלה, ובחורף קופא."
+  [
+   10.7,
+   61,
+   62
+  ],
+  [
+   14.3,
+   60,
+   96.9
+  ],
+  [
+   19.7,
+   61,
+   98.4
+  ],
+  [
+   24.3,
+   64,
+   146.6
+  ],
+  [
+   27.1,
+   72,
+   183.5
+  ],
+  [
+   31.1,
+   73,
+   175.8
+  ],
+  [
+   32.6,
+   70,
+   101.8
+  ],
+  [
+   29,
+   69,
+   181.3
+  ],
+  [
+   23.4,
+   67,
+   160.8
+  ],
+  [
+   17.9,
+   66,
+   95.9
+  ],
+  [
+   12.5,
+   63,
+   62.7
+  ]
+ ],
+ "station": {
+  "name": "וואקאיאמה",
+  "url": "https://en.wikipedia.org/wiki/Wakayama_(city)"
  },
- "gettingThere": [
+ "getThere": [
   {
-   "from": "סיאול",
-   "how": "טיסה לאוסקה, ומשם ברכבת לקויה, לוואקאיאמה או דרומה."
+   "from": "Seoul",
+   "how": "Fly to Osaka, then take the train to Koya, Wakayama city or further south."
   },
   {
-   "from": "טוקיו",
-   "how": "שינקנסן לאוסקה, ומשם ממשיכים ברכבות המקומיות."
+   "from": "Tokyo",
+   "how": "Shinkansen to Osaka, then carry on by local trains."
   },
   {
-   "from": "אוסקה",
-   "how": "לקויה רכבת נאנקאי ואז רכבל. לוואקאיאמה רכבת JR, כשעה וחצי. לשירהאמה, לקיי-טאנאבה ולקיי-קאצואורה רכבת JR בקו קינוקוני."
+   "from": "Osaka",
+   "how": "Koya: Nankai train, then cable car. Wakayama city: JR, about 1.5 hours. Shirahama, Kii-Tanabe and Kii-Katsuura: JR Kinokuni Line."
   }
  ],
- "gettingAround": "בצפון רכבות ואוטובוסים עירוניים. בקויה אוטובוס מתחנת הרכבל, בשירהאמה אוטובוס מייקו, ובקומאנו אוטובוסים דלילים. צלמי כל לוח זמנים ברגע שאת יורדת, ותחזיקי מזומן.",
+ "getAround": "City trains and buses in the north, a bus from Koya's cable car, Meiko buses in Shirahama, sparse ones in Kumano. Photograph each timetable as you get off, and carry cash.",
  "stay": [
   {
-   "area": "הר קויה, לינה במקדש",
-   "why": "לילה בשוקובו, אירוח במקדש, ונותן לך את אוקונואין בבוקר, לפני טיולי היום. להזמין מראש."
+   "area": "Mount Koya, temple lodging",
+   "why": "A night in a shukubo gives you Okunoin in the morning, before the day trippers. Book ahead."
   },
   {
-   "area": "קיי-טאנאבה, ליד התחנה",
-   "why": "אוכל ערב במרחק הליכה, ומשם יוצאים האוטובוסים להונגו. בחרי מקום על הרחוב הראשי, לא בעומק הסמטאות של הברים."
+   "area": "Kii-Tanabe, near the station",
+   "why": "Dinner within walking distance and buses to Hongu. Stay on the main street, not deep in the bar lanes."
   },
   {
-   "area": "קיי-קאצואורה",
-   "why": "עיירת נמל נוחה לנאצ'י, עם רכבת ואוטובוס ליד התחנה. טובה ללילה אחד בדרום."
+   "area": "Kii-Katsuura",
+   "why": "A handy port town for Nachi, with train and bus by the station. Good for one night down south."
   }
  ],
  "food": [
   {
-   "he": "ראמן וואקאיאמה",
+   "name": "Wakayama ramen",
    "local": "中華そば",
-   "text": "ציר חזיר וסויה, קערה קטנה. על השולחן סושי מקרל וביצים קשות, ומשלמים לפי מה שלקחת."
+   "text": "A small bowl of pork and soy broth. Take mackerel sushi and boiled eggs from the table and pay for what you had."
   },
   {
-   "he": "אומבושי",
+   "name": "Umeboshi",
    "local": "梅干し",
-   "text": "שזיפים כבושים של אזור טאנאבה. טועמים ובוחרים בשוק טורטורה."
+   "text": "Pickled plums from the Tanabe area. Taste and choose at Toretore Market."
   },
   {
-   "he": "טונה",
+   "name": "Tuna",
    "local": "まぐろ",
-   "text": "בקאצואורה במסעדות הנמל, ובצפון במופע הפירוק בשוק קורושיו."
+   "text": "In Katsuura's port restaurants, or up north at the Kuroshio Market cutting show."
   },
   {
-   "he": "מיסו קינזאנג'י",
+   "name": "Kinzanji miso",
    "local": "金山寺味噌",
-   "text": "מיסו עם ירקות שאוכלים כמו ממרח על אורז. קונים ביואסה."
+   "text": "Miso with vegetables, eaten like a spread on rice. Buy it in Yuasa."
   },
   {
-   "he": "ביצים מהמעיין",
+   "name": "Hot spring eggs",
    "local": "温泉たまご",
-   "text": "ביצים שמבשלים בעצמך בנביעה הרותחת ביונומינה."
+   "text": "Eggs you boil yourself in the scalding spring at Yunomine."
   },
   {
-   "he": "אפרסמון",
+   "name": "Persimmon",
    "local": "富有柿",
-   "text": "בסתיו בקודויאמה, בתחנת הדרכים."
+   "text": "In autumn at the roadside station in Kudoyama."
   }
  ],
- "meet": [],
  "places": [
   {
    "id": "nara-koya-okunoin",
-   "name": {
-    "he": "אוקונואין בהר קויה",
-    "local": "高野山 奥之院",
-    "en": "Koyasan Okunoin"
-   },
-   "summary": "בית קברות עצום ביער ארזים, ובסופו אולם פנסים והקבר של קובו דאישי. זה הלב של קויה.",
-   "body": [
-    "בשביל זה עולים להר. שביל אבן של כשני קילומטרים עובר ביער ארזים ענקיים, בין **יותר מ-200,000 מצבות**: של שוגונים, לוחמים, אנשים רגילים ואפילו חברות. טחב מכסה הכול, ובערפל זה חזק עוד יותר.",
-    "בסוף נמצא אולם הפנסים (燈籠堂), ומאחוריו המאוזוליאום של קוקאי. ==מעבר לגשר גוביו אסור לצלם==, וגם בתוך האולם. הכניסה חופשית.",
-    "באוטובוס מתחנת הרכבל אפשר לרדת באוקונואין-גוצ'י וללכת את כל השביל הישן, כ-40 דקות, או להמשיך עד אוקונואין-מאה ולחסוך חצי. הייתי **נכנסת מהכניסה הישנה וחוזרת באוטובוס מהקצרה**, ככה רואים את המצבות העתיקות בלי ללכת הלוך ושוב. קחי שכבה חמה: ההר בגובה 800 מטר."
-   ],
-   "tip": "פעמיים ביום, ב-6:00 וב-10:30, נזירים נושאים ארוחה לקובו דאישי מהבית שליד הגשר אל אולם הפנסים. שווה לתזמן את ההגעה לשם.",
-   "category": "history",
-   "tags": [
-    "יער",
-    "בית קברות",
-    "בודהיזם",
-    "קויה"
-   ],
-   "coords": [
+   "en": "Koyasan Okunoin",
+   "local": "高野山 奥之院",
+   "he": "אוקונואין בהר קויה",
+   "ll": [
     34.22285,
     135.60591
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "和歌山県伊都郡高野町高野山",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 5,
+   "fit": 5,
+   "rank": 1,
+   "short": "Lantern hall beyond a vast cedar-forest cemetery",
+   "desc": "This is why you go up the mountain. A stone path of about 2 km runs through giant cedars and more than 200,000 mossy gravestones, to a hall of lanterns and the mausoleum of Kobo Daishi. It is the heart of Koya, and free.",
+   "do": [
+    {
+     "t": "Ichinohashi bridge",
+     "x": "Start at the first bridge and bow your head slightly, as locals do."
+    },
+    {
+     "t": "The old path",
+     "x": "Look for tall samurai graves and, among the trees, odd memorials put up by companies."
+    },
+    {
+     "t": "Lantern hall",
+     "x": "Cross Gobyo Bridge, camera away, and stand among thousands of burning lanterns."
+    }
+   ],
+   "eat": [],
+   "story": "The monk Kukai, called Kobo Daishi after death, received this valley in 816 as a place of practice. In 835 he entered meditation here, and believers hold that he never died but is still waiting. So monks still bring him food, and people wished to be buried near him.",
+   "best": "Early morning, especially if you slept on the mountain. Day-trip groups arrive at midday.",
+   "tip": "Monks carry Kobo Daishi's meal to the lantern hall at 6:00 and 10:30. Time your arrival and bring a warm layer.",
+   "skip": "Riding straight to the stop nearest the hall and back. You would miss most of what is special.",
+   "getThere": "Nankai train and cable car to Koyasan, then bus to Okunoin-guchi (20 minutes, old path) or Okunoin-mae (28 minutes). Walk in, ride back.",
+   "hours": "Lantern hall 6:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "2 hours",
+   "warn": "No photos beyond Gobyo Bridge or inside the hall. After dark the path is very quiet, so join a guided tour for a night visit.",
    "sources": [
     {
      "title": "奥之院｜和歌山県公式観光サイト",
@@ -188,9 +216,25 @@
      "lang": "en"
     }
    ],
-   "fit": 5,
-   "fitWhy": "היסטוריה, יער וצילום בהליכה שטוחה ואיטית.",
-   "effort": "medium",
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://www.wakayama-kanko.or.jp/spots/detail_515.html",
+    "title": "奥之院｜和歌山県公式観光サイト"
+   }
+  },
+  {
+   "id": "nara-koya-garan",
+   "en": "Danjo Garan",
+   "local": "壇上伽藍",
+   "he": "דאנג'ו גאראן וקונגובוג'י",
+   "ll": [
+    34.21327,
+    135.58018
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "和歌山県伊都郡高野町高野山152",
    "months": [
     4,
     5,
@@ -199,65 +243,41 @@
     10,
     11
    ],
-   "access": "מאוסקה ברכבת נאנקאי ורכבל לתחנת קויאסאן, ואז אוטובוס נאנקאי רינקאן לתחנת אוקונואין-גוצ'י, 20 דקות, או אוקונואין-מאה, 28 דקות.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "אולם הפנסים 6:00-17:00",
-   "duration": "שעתיים",
-   "story": "קוקאי, שנקרא אחרי מותו קובו דאישי, קיבל את העמק הזה ב-816 כדי להקים מקום תרגול. ב-835 הוא נכנס כאן למדיטציה, ולפי האמונה הוא לא מת אלא עדיין יושב בה ומחכה. לכן ממשיכים להגיש לו אוכל, ולכן כל כך הרבה אנשים רצו להיקבר קרוב אליו.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 500,
+   "fame": 4,
+   "fit": 4,
+   "rank": 2,
+   "short": "Great red pagoda at Koya's founding site",
+   "desc": "The centre of the mountain town, easy to pair with Okunoin. The big orange-red Konpon Daito pagoda is what you will remember. The courtyard is free. If you pay for one building, pick the pagoda, where paintings and statues turn a mandala three-dimensional.",
    "do": [
     {
-     "t": "הגשר הראשון",
-     "x": "להתחיל באיצ'י-נו-האשי ולהרכין ראש קלות, כמו שעושים המקומיים."
+     "t": "Konpon Daito",
+     "x": "Stand before the central statue, then circle the painted pillars."
     },
     {
-     "t": "השביל",
-     "x": "לחפש את מצבות הסמוראים הגבוהות, ובין העצים את המצבות המוזרות של חברות."
+     "t": "Sanko pine",
+     "x": "Legend says Kukai threw a three-pronged ritual tool from China and it lodged here."
     },
     {
-     "t": "גשר גוביו",
-     "x": "לעצור לרגע לפני שחוצים: מכאן והלאה זה החלק הקדוש ביותר, והמצלמה נכנסת לתיק."
-    },
-    {
-     "t": "אולם הפנסים",
-     "x": "להיכנס ולעמוד בין אלפי הפנסים הדולקים."
+     "t": "Kongobuji",
+     "x": "The head temple is a few minutes away. Go in before 16:30."
     }
    ],
-   "best": "בבוקר מוקדם, במיוחד אם ישנת על ההר. הקבוצות של טיולי יום מגיעות בצהריים.",
-   "skip": "לנסוע ישר לתחנה הקרובה לאולם ולחזור. מפספסים את רוב מה שמיוחד כאן.",
-   "shot": "בחלק הישן של השביל, כשהאור חודר בין הארזים אל המצבות.",
-   "safety": "בחושך השביל שקט מאוד. לביקור לילי עדיף להצטרף לסיור מודרך.",
-   "fame": 5,
-   "touristy": 3,
-   "crowd": "עולי רגל יפנים בבגדים לבנים לצד הרבה תיירים אירופים. בשביל עצמו יש מקום לכולם.",
-   "checked": "2026-12-26"
-  },
-  {
-   "id": "nara-koya-garan",
-   "name": {
-    "he": "דאנג'ו גאראן וקונגובוג'י",
-    "local": "壇上伽藍",
-    "en": "Danjo Garan"
-   },
-   "summary": "מתחם הפגודה הגדולה האדומה והמקדש הראשי של קויה. המקום שקוקאי התחיל ממנו.",
-   "body": [
-    "זה המרכז של העיירה שעל ההר, וקל לשלב אותו עם אוקונואין. **הבניין שתזכרי הוא קונפון דאיטו**, פגודה גדולה באדום-כתום, שלפי תפיסת הזרם היא מרכז המנדלה של כל יפן. ההסתובבות בחצר חינם, ו**הכניסה לפגודה או לאולם הזהב עולה ¥500 כל אחת**.",
-    "אם משלמים רק על אחד, הייתי בוחרת בפגודה: הצבעים והפסלים בפנים הופכים את המנדלה לתלת ממדית. אולם הזהב גדול ומכובד, אבל משאיר פחות רושם למי שלא מכירה את הפסלים.",
-    "המקדש הראשי, קונגובוג'י, נמצא כמה דקות הליכה משם ופתוח באותן שעות. מי שקצרה בזמן יכולה להסתפק בחצר ובפגודה ולהשקיע את השאר באוקונואין."
-   ],
-   "tip": "קרוב לחצי מהמקדשים הקטנים בקויה מארחים לינה (שוקובו). לילה אחד נותן לך את ההר בערב ובבוקר, כשמבקרי היום כבר ירדו.",
-   "category": "history",
-   "tags": [
-    "פגודה",
-    "מנדלה",
-    "קויה",
-    "אדום"
-   ],
-   "coords": [
-    34.21327,
-    135.58018
-   ],
-   "address": "和歌山県伊都郡高野町高野山152",
+   "eat": [],
+   "story": "Kukai came back from China with a new esoteric Buddhism and wanted somewhere far from court to teach it. He began building in this valley ringed by peaks, with the pagoda as its heart. Today the mountain has more than a hundred temples.",
+   "best": "In the afternoon, then Okunoin the next morning.",
+   "tip": "Nearly half of Koya's small temples take overnight guests. One night gives you the mountain at evening and morning.",
+   "skip": "Paying at every door. The courtyard alone gives you a lot.",
+   "getThere": "From Koyasan cable car station, take the bus towards Okunoin to Kondo-mae, 13 minutes.",
+   "hours": "8:30-17:00, last entry 16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Courtyard free, pagoda ¥500, Golden Hall ¥500",
+   "time": "1.5 hours",
+   "warn": null,
    "sources": [
     {
      "title": "高野山聖地巡り (るるぶ)",
@@ -275,153 +295,70 @@
      "lang": "en"
     }
    ],
-   "fit": 4,
-   "fitWhy": "צבע, אדריכלות והיסטוריה, בהליכה קצרה ושטוחה.",
-   "effort": "easy",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "מתחנת הרכבל קויאסאן אוטובוס לכיוון אוקונואין, לתחנת קונדו-מאה, 13 דקות.",
-   "price": "החצר חינם, פגודה ¥500, אולם הזהב ¥500",
-   "priceAmount": 500,
-   "hours": "8:30-17:00, כניסה עד 16:30",
-   "duration": "שעה וחצי",
-   "story": "כשקוקאי חזר מסין עם תורה חדשה של בודהיזם אזוטרי, הוא חיפש מקום רחוק מהחצר כדי ללמד אותה. בהר הזה, בעמק מוקף פסגות, התחיל לבנות, והפגודה הייתה אמורה להיות לב התוכנית. היום יש על ההר יותר ממאה מקדשים, ועיירה שלמה שגדלה סביבם.",
-   "do": [
-    {
-     "t": "קונפון דאיטו",
-     "x": "להיכנס, לעמוד מול הפסל המרכזי ואז להקיף את העמודים המצוירים."
-    },
-    {
-     "t": "אורן הסאנקו",
-     "x": "לחפש את העץ סאנקו-נו-מאצו. לפי האגדה, קוקאי זרק מסין כלי טקס בעל שלושה חודים, והוא נתקע בענפיו."
-    },
-    {
-     "t": "קונגובוג'י",
-     "x": "להמשיך למקדש הראשי ולהיכנס לפני 16:30."
-    }
-   ],
-   "best": "אחר הצהריים, ואז אוקונואין למחרת בבוקר.",
-   "skip": "לשלם על כל דלת. החצר לבדה כבר נותנת הרבה.",
-   "shot": "הפגודה בפינה נמוכה, עם אחד העצים כמסגרת.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "עולי רגל, קבוצות יפניות ותיירים זרים. ברוב היום רגוע.",
-   "checked": "2026-12-25"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "nara-nachi",
-   "name": {
-    "he": "מפל נאצ'י ומקדש קומאנו נאצ'י",
-    "local": "熊野那智大社",
-    "en": "Kumano Nachi Taisha"
-   },
-   "summary": "פגודה אדומה מול מפל של 133 מטר, ומדרגות אבן עתיקות ביער. בדרום הרחוק של חצי האי.",
-   "body": [
-    "התמונה מכל חוברת: פגודה אדומה ומאחוריה **מפל של 133 מטר**, מהגבוהים ביפן. כדי להגיע צריך להקדיש לפחות לילה בדרום, וזה מה שהופך את זה להחלטה של ממש.",
-    "ירידה מהאוטובוס בתחנת דאימונזאקה נותנת את ==דרך המדרגות הישנה==, כחצי קילומטר של אבנים מכוסות טחב בין ארזים בני 800 שנה. זו עלייה, ובמשך 40 דקות עד שעה אין שירותים, אז תשתמשי באלה שבחניון. מי שלא רוצה לטפס ממשיכה באוטובוס למעלה.",
-    "למעלה נמצאים המקדש ולידו מקדש בודהיסטי, סייגנטוג'י. מהם יורדים אל המפל, שאת רעשו שומעים הרבה לפני שרואים. מדאימונזאקה עד המפל זה בערך 1.3 קילומטר, ומשם אוטובוס חזרה. אל תנסי להספיק את כל שלושת המקדשים של קומאנו באותו יום."
+   "id": "nara-hongu",
+   "en": "Kumano Hongu and Yunomine",
+   "local": "熊野本宮大社",
+   "he": "קומאנו הונגו ויונומינה",
+   "ll": [
+    33.84035,
+    135.77363
    ],
-   "tip": "בתחתית דאימונזאקה יש בית תה שמשאיל לבוש של אצולה מתקופת היאן, אם את רוצה תמונות על המדרגות.",
-   "category": "photo",
-   "tags": [
-    "מפל",
-    "קומאנו",
-    "מדרגות",
-    "אונסק\"ו"
-   ],
-   "coords": [
-    33.66897,
-    135.89041
-   ],
-   "address": "和歌山県東牟婁郡那智勝浦町那智山1",
-   "sources": [
-    {
-     "title": "大門坂 (gltjp)",
-     "url": "https://www.gltjp.com/ja/directory/item/19245/",
-     "lang": "ja"
-    },
-    {
-     "title": "熊野那智大社 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/熊野那智大社",
-     "lang": "ja"
-    },
-    {
-     "title": "那智滝 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/那智滝",
-     "lang": "ja"
-    }
-   ],
-   "fit": 3,
-   "fitWhy": "נוף גדול באמת, אבל רחוק מאוד ויש מדרגות.",
-   "effort": "medium",
+   "cat": "village",
+   "art": "village",
+   "address": "和歌山県田辺市本宮町本宮1110",
    "months": [
     3,
     4,
     5,
     10,
-    11
+    11,
+    12
    ],
-   "access": "רכבת JR לקיי-קאצואורה, ואז אוטובוס קומאנו גובו נאנקאי, כ-20 דקות, לתחנת דאימונזאקה או הלאה למעלה.",
-   "duration": "חצי יום",
-   "story": "כאן הסדר הפוך מהרגיל: קודם סגדו למפל, ורק אחר כך בנו מקדש. האולמות עמדו פעם למרגלות המים והועברו במעלה ההר. במשך מאות שנים עלו לכאן קיסרים ואנשים פשוטים ברגל, בדרכי קומאנו. הפגודה שבתמונות צעירה: המקורית נשרפה ב-1581 והוקמה מחדש ב-1972.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 3,
+   "short": "Forest shrine, giant gate and tiny spa village",
+   "desc": "The quiet end of the region. Hongu shrine sits on a hill with dark, unpainted roofs, and a 34 metre gate stands alone in the fields at its old site. Nearby Yunomine is a steaming hot-spring stream. Great if you like small places and early darkness.",
    "do": [
     {
-     "t": "דאימונזאקה",
-     "x": "לעבור בין שני הארזים התאומים בכניסה ולעלות בקצב שלך."
+     "t": "The shrine hill",
+     "x": "Climb the steps between banners and look for the three-legged crow."
     },
     {
-     "t": "המקדש",
-     "x": "לחפש את עץ הקמפור העתיק בחצר."
+     "t": "Oyunohara",
+     "x": "Walk 10 minutes to the huge gate and through it into the small wood."
     },
     {
-     "t": "הפגודה",
-     "x": "לצלם את הפגודה עם המפל."
-    },
-    {
-     "t": "המפל",
-     "x": "לרדת אל המקדש הקטן שמתחתיו ולעמוד ברסס."
+     "t": "Yunomine",
+     "x": "Boil eggs by the stream, or book a half-hour in the tiny Tsuboyu stone bath."
     }
    ],
-   "best": "בבוקר, ביום אחרי גשם כשהמפל מלא, ובתנאי שהמדרגות כבר לא חלקות.",
-   "skip": "טיול יום מאוסקה. זה רחוק מדי, ותבלי את רוב היום ברכבת.",
-   "shot": "ממרפסת התצפית ליד סייגנטוג'י, כשהפגודה בצד אחד והמפל בשני.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "מטיילים יפנים, הולכי דרכי קומאנו מחו״ל וקבוצות. בימי חול יחסית רגוע.",
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "nara-hongu",
-   "name": {
-    "he": "קומאנו הונגו ויונומינה",
-    "local": "熊野本宮大社",
-    "en": "Kumano Hongu and Yunomine"
-   },
-   "summary": "מקדש עץ ביער, שער ענק באמצע שדה, וכפר מעיינות קטן שבו מבשלים ביצים בנחל.",
-   "body": [
-    "זה הקצה השקט של האזור. **מקדש הונגו** יושב על גבעה, גגות עץ כהים בלי צבע. כעשר דקות הליכה ממנו, באויונוהארה, האתר המקורי, עומד לבד בין שדות ==שער טורי בגובה 34 מטר==.",
-    "משם נוסעים ליונומינה, כפר של כמה פונדקים משני צדי נחל מהביל. יש בו נביעה רותחת לבישול ביצים, ואת צובויו, בקתת אבן עם אמבט לאדם או שניים, בחצי שעה פרטית.",
-    "**הדרך מתחנת קיי-טאנאבה אורכת שעה וחצי עד שעתיים, עם נסיעות בודדות ביום**. לא כל האוטובוסים עוברים ביונומינה. לכן זה יעד ללינה, ואת שעת החזרה בודקים ברגע שיורדים. מי שאוהבת מקומות קטנים וחושך מוקדם תיהנה, ומי שצריכה ערב עם אורות תשתעמם."
+   "eat": [
+    {
+     "name": "Hot spring eggs",
+     "local": "温泉たまご",
+     "x": "Buy eggs nearby and boil them about 10 minutes at Yuzutsu spring."
+    }
    ],
-   "tip": "ליונומינה תעלי על אוטובוס של ריוג'ין. האוטובוסים של מייקו לא עוצרים שם.",
-   "category": "village",
-   "tags": [
-    "קומאנו",
-    "כפר",
-    "שקט",
-    "ביצים"
-   ],
-   "coords": [
-    33.84035,
-    135.77363
-   ],
-   "address": "和歌山県田辺市本宮町本宮1110",
+   "story": "The shrine once stood on an island in the Kumano River with a long row of halls. In August 1889 extraordinary rain fell on felled slopes, and the flood swept most buildings away. The four surviving halls moved up the hill.",
+   "best": "Sleep nearby and reach the shrine in the morning, before the buses.",
+   "tip": "For Yunomine take a Ryujin bus, as Meiko buses do not stop there. Check your return time as soon as you arrive.",
+   "skip": "A there-and-back day trip: hours on a bus for one hour at the shrine.",
+   "getThere": "JR to Kii-Tanabe, then bus to Kumano Hongu, 1.5 to 2 hours, only a few a day.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "a day and a night",
+   "warn": "On the December 2026 timetable the last bus back from Hongu leaves at 15:05.",
    "sources": [
     {
      "title": "熊野本宮温泉郷 (LIVE JAPAN)",
@@ -444,339 +381,223 @@
      "lang": "ja"
     }
    ],
-   "fit": 3,
-   "fitWhy": "כפרי ומיוחד, אבל דורש לילה ותכנון אוטובוסים.",
-   "effort": "medium",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת JR לקיי-טאנאבה, ואז אוטובוס לקומאנו הונגו, שעה וחצי עד שעתיים. בלוח של דצמבר 2026 האוטובוס האחרון חזרה מהונגו יוצא ב-15:05.",
-   "duration": "יום ולילה",
-   "story": "המקדש עמד במקור על אי בתוך נהר קומאנו, עם שורה ארוכה של אולמות. באוגוסט 1889 ירדו כאן גשמים חריגים, ההרים שהיערות בהם נכרתו לא החזיקו את המים, והשיטפון סחף את רוב המבנים. ארבעת האולמות ששרדו הועברו לגבעה. על האדמה הריקה נשארו שני מקדשוני אבן.",
-   "do": [
-    {
-     "t": "הגבעה",
-     "x": "לעלות במדרגות בין הדגלים ולראות את הגגות. לחפש את העורב בעל שלוש הרגליים."
-    },
-    {
-     "t": "אויונוהארה",
-     "x": "ללכת אל השער הגדול ולעבור בו אל היער הקטן."
-    },
-    {
-     "t": "יוזוטסו",
-     "x": "ביונומינה לבשל ביצים ולאכול אותן על שפת הנחל."
-    }
-   ],
-   "eat": [
-    {
-     "he": "ביצים מהמעיין",
-     "local": "温泉たまご",
-     "x": "בנביעת יוזוטסו ביונומינה. את הביצים קונים בחנות סמוכה ומבשלים כעשר דקות."
-    }
-   ],
-   "best": "לישון בסביבה ולהגיע למקדש בבוקר, לפני האוטובוסים.",
-   "skip": "טיול יום הלוך ושוב. שעות על שעות באוטובוס בשביל שעה במקום.",
-   "shot": "את השער הגדול מהשביל שבין השדות, כשההרים מאחוריו.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "הולכי דרכי קומאנו, רבים מהם מאירופה ומאוסטרליה, ויפנים במכוניות. ביונומינה שקט.",
-   "checked": "2026-12-25"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "nara-yuasa",
-   "name": {
-    "he": "יואסה, עיירת הסויה",
-    "local": "湯浅町",
-    "en": "Yuasa soy sauce town"
-   },
-   "summary": "רחובות עץ ישנים בעיירת נמל שטוענת שבה נולדה הסויה היפנית. מוזיאון קטן בחינם וריח של תסיסה.",
-   "body": [
-    "אם אוכל מעניין אותך יותר ממקדשים, זה יום בשבילך. ביואסה נשמר רובע ישן של **מבשלות סויה ובתי סוחרים**, וההליכה בו חופשית. זו שכונה שגרים ועובדים בה, עם אופניים ליד הדלת וכביסה בחלון.",
-    "העצירה המרכזית היא מוזיאון הסויה של קאדוצ'ו (角長), בית מלאכה ישן עם חביות עץ וכלים. **הכניסה חינם**, אבל ימי הפתיחה מוגבלים. גם אם הדלת סגורה, הסמטה שלאורך התעלה, שממנה העמיסו חביות על סירות, היא ==החלק היפה של העיירה==.",
-    "הדבר השני שקונים כאן הוא מיסו קינזאנג'י (金山寺味噌), שאוכלים כמו תבלין ולא מבשלים ממנו מרק: סויה ודגנים מותססים עם ירקות קצוצים. אין כאן הרבה אטרקציות, וזה היתרון."
+   "id": "nara-nachi",
+   "en": "Kumano Nachi Taisha",
+   "local": "熊野那智大社",
+   "he": "מפל נאצ'י ומקדש קומאנו נאצ'י",
+   "ll": [
+    33.66897,
+    135.89041
    ],
-   "tip": "אל תבני את היום על מוזיאון קאדוצ'ו. הרובע והתעלה הם העיקר, ואם המוזיאון פתוח זה בונוס.",
-   "category": "food",
-   "tags": [
-    "סויה",
-    "מיסו",
-    "עיירה ישנה",
-    "וואקאיאמה"
-   ],
-   "coords": [
-    34.03724,
-    135.17424
-   ],
-   "address": "和歌山県有田郡湯浅町湯浅",
-   "sources": [
-    {
-     "title": "醤油が生まれた町 湯浅 (ウォーカープラス)",
-     "url": "https://www.walkerplus.com/article/129329/",
-     "lang": "ja"
-    },
-    {
-     "title": "湯浅町 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/湯浅町",
-     "lang": "ja"
-    },
-    {
-     "title": "醤油 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/醤油",
-     "lang": "ja"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "אוכל, עיירה ישנה ומעט מאוד תיירים.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת JR בקו קיסיי לתחנת יואסה, ומשם ברגל אל הרובע הישן.",
-   "price": "הרובע והמוזיאון בחינם",
-   "priceAmount": 0,
-   "duration": "שעתיים שלוש",
-   "hidden": true,
-   "story": "לפי המסורת, במאה ה-13 חזר מסין נזיר בשם קאקושין, והביא איתו את השיטה להכין מיסו קינזאנג'י. אנשי יואסה למדו ממנו, ושמו לב שהנוזל שנאסף בתחתית החביות טעים גם לבדו, ומתאים לבישול. עם המים הטובים והנמל, העיירה התחילה לשלוח חביות סויה למרחקים.",
-   "do": [
-    {
-     "t": "הרובע",
-     "x": "ללכת בסמטאות ולחפש שלטי עץ וחלונות סורג."
-    },
-    {
-     "t": "מוזיאון קאדוצ'ו",
-     "x": "לראות את החביות הגדולות ואת כלי העבודה."
-    },
-    {
-     "t": "התעלה",
-     "x": "לרדת אל המקום שבו העמיסו את החביות על סירות."
-    },
-    {
-     "t": "קנייה",
-     "x": "לקחת בקבוק קטן של סויה וצנצנת מיסו."
-    }
-   ],
-   "eat": [
-    {
-     "he": "מיסו קינזאנג'י",
-     "local": "金山寺味噌",
-     "x": "נמכר אצל היצרנים ברובע. אוכלים על אורז חם או על מלפפון."
-    }
-   ],
-   "best": "בבוקר של יום חול, כשבתי המלאכה עובדים והסמטאות ריחניות ושקטות.",
-   "skip": "לצפות לרחוב דוכנים. זו עיירה שקטה, והרבה דלתות סגורות.",
-   "shot": "על שפת התעלה, עם קירות המבשלות משתקפים במים.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "יפנים מאוסקה ומוואקאיאמה בטיול יום. כמעט בלי זרים.",
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "kudoyama-jisonin",
-   "name": {
-    "he": "קודויאמה: ג'יסון-אין והסמוראים של סאנאדה",
-    "local": "慈尊院",
-    "en": "Jison-in and Sanada Museum"
-   },
-   "summary": "עיירה למרגלות הר קויה, עם מקדש של אמא ומוזיאון על אב ובנו שבילו כאן בגלות. עצירה טובה בדרך להר.",
-   "body": [
-    "מי שעולה לקויה עוברת מתחת לעיירה הזאת בלי לשים לב. **ג'יסון-אין** הוא המקדש שבו ישבה אמו של קוקאי, כי לנשים היה אסור לעלות להר. היום הוא מקדש של תפילות נשים, ותלויים בו ==לוחות עץ עם שדיים מבד==, בקשה ללידה קלה ולבריאות. זה נראה מוזר לשנייה ואז נוגע.",
-    "החצי השני של היום הוא משפחת סאנאדה: אב ובן לוחמים שהובסו, נשלחו לכאן וחיכו שנים להזדמנות. **מוזיאון סאנאדה** קטן, עם תעודות, סרט ובית מלכודות משוחזר. מי שלא שמעה עליהם אף פעם תבין למה יפנים מדברים על הבן, יוקימורה, כמו על כוכב.",
-    "בין שני המקומות זו עיירה שקטה של מטעי אפרסמון. בסתיו העצים כתומים לגמרי, ואז זה החלק שהייתי הולכת הכי לאט."
-   ],
-   "tip": "המוזיאון סגור בשני ובשלישי, ובסוף השנה 2026 הוא סגור מ-28 בדצמבר עד 5 בינואר.",
-   "category": "history",
-   "tags": [
-    "אפרסמון",
-    "סמוראים",
-    "נשים",
-    "עיירה"
-   ],
-   "coords": [
-    34.29517,
-    135.54991
-   ],
-   "address": "和歌山県伊都郡九度山町慈尊院",
-   "sources": [
-    {
-     "title": "九度山・真田ミュージアム",
-     "url": "https://www.kudoyama-kanko.jp/sanada/",
-     "lang": "ja"
-    },
-    {
-     "title": "慈尊院 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/慈尊院",
-     "lang": "ja"
-    },
-    {
-     "title": "九度山町 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/九度山町",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "היסטוריה אנושית ועיירה שקטה, בדרך שאת עוברת בה ממילא.",
-   "effort": "easy",
+   "cat": "photo",
+   "art": "palace",
+   "address": "和歌山県東牟婁郡那智勝浦町那智山1",
    "months": [
     3,
     4,
     5,
-    9,
     10,
     11
    ],
-   "access": "רכבת נאנקאי בקו קויה לתחנת קודויאמה. מהתחנה למוזיאון כ-10 דקות ברגל, ומשם ממשיכים ברגל אל ג'יסון-אין.",
-   "story": "ב-816 הקים קוקאי למרגלות ההר משרד ושער כניסה לקויה. אמו הזקנה הגיעה משיקוקו לראות את המקום של בנה, ונעצרה כאן. לפי הסיפור הוא ירד אליה תשע פעמים בחודש, יותר מעשרים קילומטרים בשביל הררי, ומכאן השם קודויאמה, הר תשע הפעמים. עד היום באות לכאן נשים להתפלל.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 4,
+   "short": "Red pagoda facing a 133 metre waterfall",
+   "desc": "The brochure picture: a red pagoda with a 133 metre waterfall behind, one of Japan's highest. Old mossy stone steps climb through the cedars to a shrine and a Buddhist temple. It needs at least one night in the south, so it is a real decision.",
    "do": [
     {
-     "t": "ג'יסון-אין",
-     "x": "להסתכל על לוחות התפילה התלויים, ומשם לראות איפה מתחיל שביל אבני הציון העתיק אל קויה."
+     "t": "Daimonzaka steps",
+     "x": "Pass between the twin cedars and climb about half a kilometre at your own pace."
     },
     {
-     "t": "מוזיאון סאנאדה",
-     "x": "לראות את הסרט ואת חדר המלכודות, ולעקוב אחרי שני האחים שבחרו צדדים שונים."
+     "t": "Shrine courtyard",
+     "x": "Find the ancient camphor tree."
     },
     {
-     "t": "מטעי האפרסמון",
-     "x": "בסתיו לקנות אפרסמון פויו בתחנת הדרכים קאקי-נו-סאטו."
+     "t": "The waterfall",
+     "x": "Go down to the small shrine beneath it and stand in the spray."
     }
    ],
-   "best": "מרביעי עד ראשון, כשהמוזיאון פתוח, ובאוקטובר ובנובמבר בשביל האפרסמונים.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "חובבי היסטוריה יפנים ועולי רגל בתחילת השביל. זרים כמעט לא יורדים כאן מהרכבת.",
-   "price": "מוזיאון ¥500, ומחוץ לתקופות תערוכה ¥300",
-   "priceAmount": 500,
-   "hours": "מוזיאון 9:00-17:00, כניסה עד 16:30",
-   "closed": "מוזיאון: ימי שני ושלישי",
-   "duration": "שלוש שעות",
-   "hidden": true,
-   "eat": [
-    {
-     "he": "אפרסמון פויו",
-     "local": "富有柿",
-     "x": "הפרי של העיירה, מתוק ומוצק. בסתיו, בתחנת הדרכים."
-    }
-   ]
-  },
-  {
-   "id": "wakayama-tama",
-   "name": {
-    "he": "קו קישיגאווה והחתולה מנהלת התחנה",
-    "local": "貴志駅",
-    "en": "Kishi station cat"
-   },
-   "summary": "רכבת מקומית קטנה שבסופה תחנה בצורת חתול, ומנהלת תחנה עם כובע וזנב. חצי יום קליל מוואקאיאמה.",
-   "body": [
-    "קו הרכבת הזה כמעט נסגר, והציל אותו חתול. **טאמה**, חתולה של החנות בתחנה, מונתה ב-2007 למנהלת התחנה, קיבלה כובע, והתיירים התחילו להגיע. היום ממשיכות אותה **שלוש חתולות** שמתחלקות במשמרות.",
-    "הכיף הוא לא רק בסוף. על הקו נוסעות ==רכבות מעוצבות== בנושא תותים, צעצועים וטאמה, והדרך עוברת בין בתים ושדות. בתחנת קישי הגג בנוי כמו ראש של חתול, ויש בה חנות ובית קפה קטן. החתולה עצמה בדרך כלל ישנה. זה חלק מהעניין, היא בעבודה.",
-    "אם חתולים לא מדברים אלייך, תוותרי: זו שעה של נסיעה הלוך ושוב בשביל חיה מאחורי זכוכית."
-   ],
-   "tip": "לפי הסידור של קיץ 2026 החתולה יונטאמה בקישי בראשון, שני, שלישי, שישי ושבת, ורוקוטאמה ברביעי וחמישי. הסידור משתנה, בדקי באתר החברה.",
-   "category": "animals",
-   "tags": [
-    "חתולים",
-    "רכבת",
-    "קליל"
-   ],
-   "coords": [
-    34.2094,
-    135.31197
-   ],
-   "address": "和歌山県紀の川市貴志川町神戸",
+   "eat": [],
+   "story": "Here the usual order is reversed: people worshipped the waterfall first and built a shrine later. The halls once stood at its foot and were moved uphill. The pagoda is young: the original burned in 1581 and was rebuilt in 1972.",
+   "best": "A morning after rain, when the falls are full, provided the steps are no longer slippery.",
+   "tip": "Use the car park toilets first, as there are none for 40 to 60 minutes on the steps. The bus can take you up instead.",
+   "skip": "A day trip from Osaka, which is mostly train. Do not try all three Kumano shrines in one day either.",
+   "getThere": "JR to Kii-Katsuura, then Kumano Gobo Nankai bus, about 20 minutes, to Daimonzaka or further up.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "half a day",
+   "warn": null,
    "sources": [
     {
-     "title": "貴志駅 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/貴志駅",
+     "title": "大門坂 (gltjp)",
+     "url": "https://www.gltjp.com/ja/directory/item/19245/",
      "lang": "ja"
     },
     {
-     "title": "たま駅長はいま何代目",
-     "url": "https://nonbiri-tabibiyori.com/tama-ekicho-ima-aeru-neko/",
+     "title": "熊野那智大社 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/熊野那智大社",
+     "lang": "ja"
+    },
+    {
+     "title": "那智滝 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/那智滝",
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "shirahama-coast",
+   "en": "Shirahama coast and Sakino-yu",
+   "local": "円月島・千畳敷・三段壁",
+   "he": "שירהאמה: צוקים, אי עם חור ואמבט מול הגלים",
+   "ll": [
+    33.66591,
+    135.33535
+   ],
+   "cat": "photo",
+   "art": "sea",
+   "address": "和歌山県西牟婁郡白浜町",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 500,
+   "fame": 4,
    "fit": 3,
-   "fitWhy": "חתולים ורכבת כפרית. חמוד, לא עמוק.",
-   "effort": "easy",
+   "rank": 5,
+   "short": "Sculpted cliffs, sunset island and ocean bath",
+   "desc": "A day by local bus: the wave-carved rock shelves of Senjojiki, the sheer Sandanbeki cliffs, then Saki-no-yu, stone pools metres from the breakers. Finish facing Engetsuto, a small island with a round hole. The clifftops cost nothing.",
+   "do": [
+    {
+     "t": "Senjojiki",
+     "x": "Walk the stone shelves, staying well back from the wet edge."
+    },
+    {
+     "t": "Saki-no-yu",
+     "x": "Separate baths, no swimsuits. Wash first, then sit in the pool nearest the waves."
+    },
+    {
+     "t": "Engetsuto",
+     "x": "Come towards sunset, when the sun may line up with the hole."
+    }
+   ],
+   "eat": [],
+   "story": "This coast is sandstone lifted out of the sea, and waves are still carving it. Sandanbeki runs about 2 km, 50 to 60 metres high. Its name probably comes from a lookout where fishermen spotted shoals and called to the boats.",
+   "best": "Clear autumn and winter days, with clean sunsets and the bath at its nicest.",
+   "tip": "The bath is quiet in the morning. Bring a small towel and check closing time, which changes by season.",
+   "skip": "The Sandanbeki cave lift, unless you feel like paying. The view from above is free.",
+   "getThere": "JR to Shirahama, then Meiko buses between the sights. A free-ride pass is available.",
+   "hours": "Bath 8:00-17:00, longer in summer. Cave 8:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Bath ¥500, cave ¥1,500",
+   "time": "a day",
+   "warn": "Not every rock edge has a fence. Keep away from it in rough sea or strong wind.",
+   "sources": [
+    {
+     "title": "三段壁 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三段壁",
+     "lang": "ja"
+    },
+    {
+     "title": "白浜観光モデルコース",
+     "url": "https://japan-wanderer.com/shirahama-trip/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "wakayama-castle",
+   "en": "Wakayama Castle",
+   "local": "和歌山城",
+   "he": "טירת וואקאיאמה וראמן בסגנון העיר",
+   "ll": [
+    34.22765,
+    135.17151
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "和歌山県和歌山市一番丁",
    "months": [
     1,
     2,
     3,
     4,
     5,
-    6,
-    7,
-    8,
-    9,
     10,
     11,
     12
    ],
-   "access": "מתחנת JR וואקאיאמה בקו קישיגאווה של וואקאיאמה דנטצו, כ-30 דקות עד התחנה האחרונה, קישי.",
-   "story": "בתחילת שנות האלפיים הקו הפסיד כסף ועבר לחברה חדשה. התחנה נשארה בלי אף עובד, וטאמה, שגרה ליד, קיבלה את התפקיד. היא קודמה שוב ושוב, ואחרי מותה ב-2015 נערכה לה לוויה בטקס שינטו והיא קיבלה תואר מנהלת כבוד לנצח. הכובע נתפר במיוחד לראשה.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 410,
+   "fame": 3,
+   "fit": 3,
+   "rank": 6,
+   "short": "Hilltop castle walls, then ramen for lunch",
+   "desc": "The city day of the region. The keep is a 1958 concrete rebuild, so the real interest is the stone walls, laid by different rulers in different styles, some with masons' marks. From the top you see river and sea. Follow it with Wakayama ramen.",
    "do": [
     {
-     "t": "הרכבת",
-     "x": "לנסות לתפוס את אחת הרכבות המעוצבות ולשבת מקדימה."
+     "t": "Stone walls",
+     "x": "Circle the hill comparing rough stones with finely dressed ones."
     },
     {
-     "t": "תחנת קישי",
-     "x": "לצאת, להסתובב ולראות את הגג ואת הפרצוף."
+     "t": "The keep",
+     "x": "Climb to the top floor and look for the sea."
     },
     {
-     "t": "החתולה",
-     "x": "לחכות בשקט ליד התא שלה ולצלם בלי פלאש."
+     "t": "Koshoan teahouse",
+     "x": "Matcha with a sweet at the foot of the keep, ¥470, no ceremony knowledge needed."
     }
    ],
-   "best": "ביום חול בין 10:00 ל-16:00, שעות המשמרת. בסופי שבוע צפוף בתחנה הקטנה.",
-   "fame": 3,
-   "touristy": 4,
-   "crowd": "משפחות יפניות והרבה תיירים מאסיה. הרכבת הקטנה מתמלאת מהר בסופי שבוע.",
-   "price": "כרטיס יום לקו ¥1,200",
-   "priceAmount": 1200,
-   "hours": "החתולות בתפקיד 10:00-16:00",
-   "duration": "שלוש שעות",
-   "rain": true
-  },
-  {
-   "id": "wakayama-castle",
-   "name": {
-    "he": "טירת וואקאיאמה וראמן בסגנון העיר",
-    "local": "和歌山城",
-    "en": "Wakayama Castle"
-   },
-   "summary": "טירה של ענף משפחת השוגון על גבעה במרכז העיר, ואחריה קערת ראמן עם סושי מקרל מהשולחן.",
-   "body": [
-    "זה היום העירוני של האזור. **הצריח הוא שחזור מבטון מ-1958**, אז אל תצפי לקורות ישנות. מה שאמיתי ומעניין הן ==חומות האבן==, שנבנו בידי שליטים שונים בשיטות שונות, ואפשר ממש לראות את ההבדל מפינה לפינה. על חלק מהאבנים חרוטים סימנים של הסתתים.",
-    "בפארק סביב יש גן, בית תה וגן חיות קטן, ומהקומה העליונה רואים את הנהר והים. אחרי הטירה הולכים לאכול **ראמן וואקאיאמה**: ציר עצמות חזיר וסויה, קערה לא גדולה. על השולחן מונחים בדרך כלל האיאזושי, מקרל כבוש על אורז עטוף בניילון ירוק. לוקחים לבד ומספרים בקופה כמה אכלת. אני מתה על שיטת האמון הזאת."
+   "eat": [
+    {
+     "name": "Wakayama ramen",
+     "local": "中華そば",
+     "x": "Locals simply call it chuka soba."
+    },
+    {
+     "name": "Hayazushi",
+     "local": "早寿司",
+     "x": "Mackerel on rice from the ramen shop table. Pay for what you took."
+    }
    ],
-   "tip": "בבית התה קושואן, למרגלות הצריח, קערת מאצ'ה עם ממתק עולה ¥470, ולא צריך לדעת שום טקס.",
-   "category": "history",
-   "tags": [
-    "טירה",
-    "אטריות",
-    "עיר",
-    "חומות"
-   ],
-   "coords": [
-    34.22765,
-    135.17151
-   ],
-   "address": "和歌山県和歌山市一番丁",
+   "story": "From 1619 the Kishu Tokugawa lived here, one of three branches that could supply a shogun. Their expansion was so large that Edo suspected rebellion. The keep burned after lightning, was rebuilt in 1850 and burned again in the Second World War.",
+   "best": "Blossom or autumn leaf season, in the morning. Summer evening opening until 20:00 beats the midday heat.",
+   "tip": "At the ramen shop, tell the till how many pieces of sushi and eggs you took.",
+   "skip": null,
+   "getThere": "Bus from JR Wakayama or Nankai Wakayama-shi station to the castle park in the centre.",
+   "hours": "9:00-17:30, last entry 17:00",
+   "closed": "29-31 December",
+   "closedDays": [],
+   "price": "Keep ¥410",
+   "time": "half a day",
+   "warn": null,
    "sources": [
     {
      "title": "和歌山城天守閣 利用案内",
@@ -794,497 +615,72 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "טירה ואוכל מקומי ביום אחד, בלי מאמץ גדול.",
-   "effort": "medium",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת JR וואקאיאמה או מתחנת וואקאיאמה-שי של נאנקאי באוטובוס אל פארק הטירה שבמרכז העיר.",
-   "story": "מ-1619 ישבה כאן משפחת טוקוגאווה של קישו, אחד משלושת הענפים שמהם היה מותר לבחור שוגון. ההרחבה של הטירה הייתה כל כך גדולה שבאדו חשדו במרד. הצריח נשרף בברק, נבנה שוב ב-1850, ונשרף שוב בהפצצות של מלחמת העולם השנייה. מה שעומד היום הוקם אחרי המלחמה לפי ציורים ישנים.",
-   "do": [
-    {
-     "t": "החומות",
-     "x": "להקיף את הגבעה ולחפש אבנים גסות מול אבנים מסותתות היטב."
-    },
-    {
-     "t": "הצריח",
-     "x": "לעלות במדרגות אל הקומה העליונה ולחפש את הים."
-    },
-    {
-     "t": "ראמן",
-     "x": "לצאת לארוחת צהריים, ולקחת האיאזושי אחד לפני שהקערה מגיעה."
-    }
-   ],
-   "best": "בפריחה ובשלכת, בבוקר. בקיץ יש פתיחה מאוחרת עד 20:00, שנוחה יותר מהצהריים.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "מקומיים בפארק ומטיילים יפנים. זרים מעטים יחסית.",
-   "price": "צריח ¥410",
-   "priceAmount": 410,
-   "hours": "9:00-17:30, כניסה עד 17:00",
-   "closed": "29-31 בדצמבר",
-   "duration": "חצי יום",
-   "eat": [
-    {
-     "he": "ראמן וואקאיאמה",
-     "local": "中華そば",
-     "x": "המקומיים קוראים לו פשוט צ'וקה סובה."
-    },
-    {
-     "he": "האיאזושי",
-     "local": "早寿司",
-     "x": "מקרל כבוש על אורז, על השולחן בחנויות הראמן. משלמים לפי מה שלקחת."
-    }
-   ]
-  },
-  {
-   "id": "wakayama-kimiidera",
-   "name": {
-    "he": "קימיידרה ומפרץ וואקאנאורה",
-    "local": "紀三井寺",
-    "en": "Kimiidera and Wakanoura"
-   },
-   "summary": "מקדש על צלע הר מעל מפרץ ששרו עליו כבר בשירה העתיקה, עם 228 מדרגות או רכבל קטן.",
-   "body": [
-    "**קימיידרה** הוא תחנה מספר 2 במסלול 33 מקדשי קאנון של מערב יפן, אז תפגשי צליינים בבגדים לבנים. מטפסים ב-**228 מדרגות תלולות** עם מעקה, או משלמים על הרכבל הקטן. אני הייתי עולה ברכבל ויורדת ברגל.",
-    "למעלה נפתח ==המפרץ של וואקאנאורה==, שהמשוררים של מאנ'יושו כתבו עליו לפני יותר מאלף שנה, ומשמו, לפי הסיפור, נגזר שם העיר. בבניין הבודהה יש קאנון ענקית, חדשה למדי, ובקומה השלישית מרפסת תצפית.",
-    "באביב זה אחד המקומות הראשונים באזור קנסאי שבהם הדובדבן פורח. עץ כאן משמש את השירות המטאורולוגי כדי להכריז שהפריחה התחילה."
-   ],
-   "tip": "בסופי שבוע, בימי שני ובחגים פועל למעלה בית קפה עם נוף, 10:00-16:00.",
-   "category": "photo",
-   "tags": [
-    "מפרץ",
-    "מקדש",
-    "פריחה",
-    "מדרגות"
-   ],
-   "coords": [
-    34.18468,
-    135.1898
-   ],
-   "address": "和歌山県和歌山市紀三井寺1201",
-   "sources": [
-    {
-     "title": "紀三井寺 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/紀三井寺",
-     "lang": "ja"
-    },
-    {
-     "title": "紀三井寺の参拝ガイド",
-     "url": "https://jishatabi.blog/temple/kimiidera-wakayama/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "נוף ים ומקדש חי, עם קיצור דרך למי שלא בא לה לטפס.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת JR בקו קינוקוני לתחנת קימיידרה, ומשם כ-10 דקות ברגל לתחתית המקדש.",
-   "story": "שלושת מעיינות המים שבתוך השטח נתנו למקום את שמו, שפירושו בערך מקדש שלוש הבארות של קי. שליטי טוקוגאווה של וואקאיאמה טיפלו בהם, ובאמצע המאה ה-17 הציבו לכל אחד אגן אבן עם שמו. ב-1922 נשלחו המים האלה למטבח של מי שעמד להיות קיסר. מאז ועד היום באים לכאן לשתות ולהתפלל.",
-   "do": [
-    {
-     "t": "המעיינות",
-     "x": "לחפש את שלוש הבארות לאורך העלייה ובצדדים."
-    },
-    {
-     "t": "האולם הראשי",
-     "x": "להסתכל על הצליינים מקבלים חותמת בפנקס."
-    },
-    {
-     "t": "מרפסת התצפית",
-     "x": "לעלות בבניין הבודהה לקומה השלישית."
-    }
-   ],
-   "best": "אחר צהריים בהיר, לפני 16:30, כשהשמש מעל המפרץ. בשיא הפריחה צפוף.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "צליינים יפנים ומשפחות מקומיות. בפריחה הרבה אנשים מאוסקה.",
-   "price": "כניסה ¥400, רכבל ¥200 לכיוון",
-   "priceAmount": 400,
-   "hours": "8:30-16:30",
-   "duration": "שעה וחצי",
-   "shot": "מראש המדרגות החוצה, עם הגגות בתחתית והמפרץ מאחור."
-  },
-  {
-   "id": "iwade-negoroji",
-   "name": {
-    "he": "נגורוג'י והפגודה עם חורי הכדורים",
-    "local": "根来寺",
-    "en": "Negoro-ji"
-   },
-   "summary": "מקדש של נזירים שפרשו מקויה והחזיקו רובים. נשארו פגודה ענקית עם חורי ירי, גן שקט ושם של לכה אדומה.",
-   "body": [
-    "זה המקום למי שאהבה את קויה ורוצה את ההמשך של הסיפור, בלי ההמון. **הפגודה הגדולה** היא אוצר לאומי, ובבסיסה ==חורים קטנים מכדורי רובה== מהמצור של הידיושי ב-1585. קשה לעמוד שם בלי להכניס אצבע, אז רק תסתכלי.",
-    "חוץ ממנה יש אולם גדול וביתן ראשי עם **גן נוף** שצופים בו מהמרפסת, ושם הייתי יושבת שעה. מהמקדש הזה מגיע גם השם **נגורו-נורי**, לכה אדומה שהשחור מבצבץ מתחתיה כשהיא נשחקת. היום זה סגנון שמוכר בכל יפן.",
-    "השטח רחב ועצים מסביב. באביב הדובדבנים ובסתיו האדרים, ובשאר השנה זה כמעט שלך."
-   ],
-   "tip": "ליד השטח יש מוזיאון עירוני קטן שמציג את לכת נגורו, אם מעניין אותך איך נראה הדבר המקורי.",
-   "category": "history",
-   "tags": [
-    "פגודה",
-    "גן",
-    "לכה",
-    "סמוראים"
-   ],
-   "coords": [
-    34.28739,
-    135.31719
-   ],
-   "address": "和歌山県岩出市根来2286",
-   "sources": [
-    {
-     "title": "根来寺 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/根来寺",
-     "lang": "ja"
-    },
-    {
-     "title": "根来寺の完全ガイド",
-     "url": "https://templenotes.com/260209-3/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "היסטוריה וגן בלי תיירים. פחות צבעוני מהמקדשים המפורסמים.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת JR בקו וואקאיאמה לתחנת איוואדה, ומשם אוטובוס של וואקאיאמה באסו נאגה, כ-15 דקות, לתחנת נגורוג'י.",
-   "story": "במאה ה-12 ניסה הנזיר קאקובאן לתקן את קויה, שלדעתו התקלקלה. מתנגדיו שרפו את מגוריו, והוא ירד לכאן עם תלמידיו. במאות הבאות צמחה עיר של נזירים עם יחידות רובאים, עד שטויוטומי הידיושי שרף כמעט הכול. הפגודה היא מהמעטות ששרדו. והיא עדיין נושאת את הסימנים.",
-   "do": [
-    {
-     "t": "הפגודה הגדולה",
-     "x": "להקיף אותה לאט ולחפש את חורי הכדורים בתחתית."
-    },
-    {
-     "t": "אולם הדהרמה",
-     "x": "להיכנס לאולם הגדול שליד ולעמוד מול שלושת הפסלים."
-    },
-    {
-     "t": "הגן",
-     "x": "לשבת על המרפסת של הביתן הראשי מול הבריכה."
-    }
-   ],
-   "best": "כל יום רגיל, ועדיף בבוקר. בפריחה ובשלכת מגיעים יותר אנשים.",
-   "fame": 3,
-   "touristy": 1,
-   "crowd": "מקומיים, צלמים וחובבי היסטוריה. קבוצות זרות נדירות.",
-   "price": "¥500",
-   "priceAmount": 500,
-   "hours": "9:10-16:30",
-   "duration": "שעה וחצי",
-   "hidden": true
-  },
-  {
-   "id": "wakayama-kuroshio",
-   "name": {
-    "he": "שוק קורושיו ופירוק הטונה",
-    "local": "黒潮市場",
-    "en": "Kuroshio Market"
-   },
-   "summary": "שוק דגים במרינה של וואקאיאמה, עם פירוק טונה שלמה מול הקהל כמה פעמים ביום ואכילה מיד אחר כך.",
-   "body": [
-    "השוק הזה בנוי למבקרים, ואני אומרת את זה מראש. ובכל זאת ==המופע של פירוק הטונה== שווה: טבח עם סכין ארוכה כמו חרב חותך דג ענק, מסביר, והחלקים נמכרים טריים במקום. **המופע מתקיים כל יום ב-12:30 וב-15:00**, ובסופי שבוע ובחגים גם ב-11:00.",
-    "אחרי המופע קונים מגש סשימי או קערת דג על אורז ומתיישבים. יש גם פינת צלייה של פירות ים. המחירים של אתר תיירות, לא של שוק סיטונאי, אז תחליטי מראש כמה מתאים לך ותבחרי דבר אחד טוב.",
-    "השוק יושב באי מלאכותי עם עוד אטרקציות. אני הייתי באה לארוחת צהריים והולכת."
-   ],
-   "tip": "תגיעי כ-20 דקות לפני המופע ותעמדי בצד של הסכין, משם רואים איך מפרידים את החלקים.",
-   "category": "food",
-   "tags": [
-    "טונה",
-    "שוק",
-    "דגים",
-    "מופע"
-   ],
-   "coords": [
-    34.15332,
-    135.17752
-   ],
-   "address": "和歌山県和歌山市毛見1527",
-   "sources": [
-    {
-     "title": "黒潮市場 公式",
-     "url": "https://www.kuroshioichiba.co.jp/midokoro/",
-     "lang": "ja"
-    },
-    {
-     "title": "黒潮市場 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/黒潮市場",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "אוכל ומופע, מהנה גם אם זה מקום תיירותי.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "במתחם מרינה סיטי, מדרום למרכז וואקאיאמה. מגיעים באוטובוס מאזור תחנות העיר.",
-   "story": "קורושיו הוא הזרם החם והכהה שעולה מדרום לאורך החוף של וואקאיאמה ומביא איתו דגים נודדים, בהם טונה ובוניטו. בזכותו כפרי הדייגים של חצי האי התפרנסו מהים דורות. השוק שבמרינה מוכר את הסיפור הזה בצורה הכי ישירה: דג אחד, סכין ושולחן. היום באים אליו גם מאוסקה.",
-   "do": [
-    {
-     "t": "המופע",
-     "x": "לעמוד קרוב ולשמוע איך קוראים לכל נתח."
-    },
-    {
-     "t": "הדוכנים",
-     "x": "לקנות מהחלקים שזה עתה נחתכו."
-    },
-    {
-     "t": "המזח",
-     "x": "לאכול בחוץ אם נעים, מול הסירות."
-    }
-   ],
-   "best": "יום חול ב-12:30. בסופי שבוע יש מופע נוסף אבל גם הרבה יותר משפחות.",
-   "fame": 2,
-   "touristy": 4,
-   "crowd": "משפחות מקנסאי וקבוצות. בסופי שבוע רועש.",
-   "hours": "10:00-17:00, משתנה לפי עונה",
-   "duration": "שעה וחצי",
-   "rain": true,
-   "eat": [
-    {
-     "he": "טונה טרייה",
-     "local": "まぐろ",
-     "x": "סשימי או על אורז, מהדוכנים ליד המופע."
-    }
-   ]
-  },
-  {
-   "id": "shirahama-coast",
-   "name": {
-    "he": "שירהאמה: צוקים, אי עם חור ואמבט מול הגלים",
-    "local": "円月島・千畳敷・三段壁",
-    "en": "Shirahama coast and Sakino-yu"
-   },
-   "summary": "חוף של סלעים משונים, שקיעה דרך חור באי, ואמבט מעיינות פתוח שנמצא ממש על שפת האוקיינוס.",
-   "body": [
-    "יום אחד באוטובוס מקומי, מהצוקים אל האי. **סנג'וג'יקי** הוא משטח אבן חול רחב שהגלים גילפו בשכבות, ו**סנדנבקי** הוא קיר צוקים זקוף, עם מעלית למערה שמתחתיו למי שרוצה לשלם. מהמשטחים למעלה לא משלמים כלום.",
-    "אחרי זה ==אמבט סאקינו-יו==: בריכות אבן פתוחות שהגלים נשברים מטרים ספורים מהן. נפרד לנשים ולגברים, ונכנסים בלי בגד ים, כמו בכל אונסן. אין כאן פינוק, רק מים חמים, סלע וים, וזה בדיוק העניין.",
-    "את היום מסיימים מול **אנגטסוטו**, אי קטן עם חור עגול. אם השמש והחור מסתדרים, תביני למה כולם עומדים שם עם מצלמה."
-   ],
-   "tip": "בבוקר האמבט שקט. קחי מגבת קטנה משלך ותבדקי את שעת הסגירה, היא משתנה בעונות.",
-   "category": "photo",
-   "tags": [
-    "צוקים",
-    "אונסן",
-    "שקיעה",
-    "ים"
-   ],
-   "coords": [
-    33.66591,
-    135.33535
-   ],
-   "address": "和歌山県西牟婁郡白浜町",
-   "sources": [
-    {
-     "title": "三段壁 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/三段壁",
-     "lang": "ja"
-    },
-    {
-     "title": "白浜観光モデルコース",
-     "url": "https://japan-wanderer.com/shirahama-trip/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "נוף ואונסן מיוחד. לא בשבילך אם ים ומים חמים לא מושכים.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת JR לתחנת שיראהאמה, ומשם אוטובוס מייקו. בין הנקודות נוסעים באותם אוטובוסים, ויש כרטיס חופשי.",
-   "story": "כל החוף הזה הוא אבן חול שהתרוממה מהים, והגלים ממשיכים לגלף אותה. בסנדנבקי הקיר נמשך כשני קילומטרים ומתנשא לגובה של 50 עד 60 מטר, ומתחתיו מערה שהים חפר. השם הגיע כנראה מעמדת תצפית של דייגים, שחיפשו מלמעלה להקות דגים וקראו לסירות. היום יש שם מרפסת, ואותו מבט בדיוק.",
-   "do": [
-    {
-     "t": "סנג'וג'יקי",
-     "x": "ללכת על משטחי האבן ולהישאר רחוק מהקצה הרטוב."
-    },
-    {
-     "t": "סנדנבקי",
-     "x": "להסתכל מהתצפית, ולרדת למערה רק אם יש חשק."
-    },
-    {
-     "t": "סאקינו-יו",
-     "x": "להתרחץ לפני הכניסה ולשבת בבריכה הקרובה לגלים."
-    },
-    {
-     "t": "אנגטסוטו",
-     "x": "להגיע לקראת שקיעה, ולעצור שם לרגע."
-    }
-   ],
-   "best": "ימים בהירים בסתיו ובחורף, כשהשקיעה נקייה והאמבט הכי נעים.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "יפנים בחופשה וסטודנטים. בקיץ חוף הים מלא, בחורף רגוע.",
-   "price": "אמבט ¥500, מערה ¥1,500",
-   "priceAmount": 500,
-   "hours": "אמבט 8:00-17:00, בקיץ שעות ארוכות יותר. מערה 8:00-17:00",
-   "duration": "יום",
-   "safety": "בסלעים אין תמיד גדר. בים סוער או ברוח חזקה לא מתקרבים לקצה.",
-   "shot": "אנגטסוטו מהכביש שלאורך המפרץ, כשהשמש נמוכה."
-  },
-  {
-   "id": "shirahama-toretore",
-   "name": {
-    "he": "שוק טורטורה",
-    "local": "とれとれ市場",
-    "en": "Toretore Market"
-   },
-   "summary": "שוק דגים גדול מחוץ לשירהאמה: קונים דג, סושי ואומבושי, ומתיישבים לאכול במקום.",
-   "body": [
-    "שוק גדול ומקורה עם דוכני דגים, פינת אוכל ומקומות לשבת. זו דרך נוחה ולא יקרה במיוחד לאכול דגים טובים בשירהאמה: בוחרים מגש סושי או קערת דג על אורז, מוסיפים מרק אם מתחשק, ויושבים לאכול בלי טקסים.",
-    "אל תצאי בלי לעבור ליד ה==אומבושי==, שזיפים כבושים שוואקאיאמה גאה בהם במיוחד. יש מלוחים שמכווצים את הפנים, ויש מתקתקים עם דבש למתחילות. טועמים לפני שקונים איפה שמציעים.",
-    "בסופי שבוע ובחגים עמוס. ביום חול בצהריים מוקדמים זה מקום נוח, גם בגשם. אם את לנה בעיר בלי מטבח, אפשר לקחת מגש לארוחת ערב."
-   ],
-   "tip": "בדרך כלל השוק פתוח 8:30-18:30, אז הוא מתאים גם לארוחת בוקר לפני יום של סלעים.",
-   "category": "food",
-   "tags": [
-    "דגים",
-    "שזיפים",
-    "שוק",
-    "גשם"
-   ],
-   "coords": [
-    33.68144,
-    135.37516
-   ],
-   "address": "和歌山県西牟婁郡白浜町堅田2521",
-   "sources": [
-    {
-     "title": "とれとれ市場 公式",
-     "url": "https://toretore.com/",
-     "lang": "ja"
-    },
-    {
-     "title": "白浜観光モデルコース",
-     "url": "https://japan-wanderer.com/shirahama-trip/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "אוכל בשפע, מקורה, בוחרים לפי הארנק.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת שיראהאמה אוטובוס מייקו, כ-15 דקות.",
-   "story": "וואקאיאמה היא חצי אי שהזרם החם קורושיו שוטף מדרום, ואיתו מגיעים דגים נודדים. השם טורטורה הוא ביטוי יפני למשהו שזה עתה נתפס, וזו ההבטחה של המקום. הסיפור השני על המדפים גדל ביבשה: השזיפים של אזור טאנאבה, שכבושים במלח ונשמרים חודשים, ויפנים אוכלים אותם עם אורז לבן.",
-   "do": [
-    {
-     "t": "סיבוב ראשון",
-     "x": "לעבור על כל הדוכנים לפני שקונים."
-    },
-    {
-     "t": "ארוחה",
-     "x": "לאסוף שתיים שלוש מנות קטנות ולשבת."
-    },
-    {
-     "t": "אומבושי",
-     "x": "לבחור קופסה קטנה לקחת הביתה."
-    }
-   ],
-   "best": "ביום חול לפני 12:00, כשהמגשים מלאים והשולחנות פנויים.",
-   "fame": 3,
-   "touristy": 4,
-   "crowd": "משפחות ונהגים מאוסקה וקבוצות באוטובוסים. מקומיים קונים בבוקר.",
-   "hours": "8:30-18:30",
-   "closed": "לא קבוע",
-   "duration": "שעה",
-   "rain": true,
-   "eat": [
-    {
-     "he": "סושי ודג על אורז",
-     "local": "海鮮丼",
-     "x": "מדוכני אזור האוכל בתוך השוק."
-    },
-    {
-     "he": "אומבושי",
-     "local": "梅干し",
-     "x": "שזיף כבוש של וואקאיאמה, בחנות המזכרות."
-    }
-   ]
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "shirahama-adventure",
-   "name": {
-    "he": "אדוונצ'ר וורלד, אחרי הפנדות",
-    "local": "アドベンチャーワールド",
-    "en": "Adventure World"
-   },
-   "summary": "ספארי, דולפינים, פינגווינים ולונה פארק במקום אחד. הפנדות, שבגללן באו רבים, חזרו לסין ביוני 2025.",
-   "body": [
-    "קודם החדשה: **אין כאן יותר פנדות ענקיות**. ארבע האחרונות עברו לסין ביוני 2025. מי שקראה על המקום בבלוג ישן עלולה להתאכזב בשער.",
-    "מה שנשאר: ==אזור ספארי== שעוברים בו ברכבת פתוחה, כ-25 דקות, בין ג'ירפות, פילים, קרנפים ואריות, מופעי דולפינים, מאות פינגווינים, ופנדות אדומות. יש גם מתקנים של לונה פארק. זה יום מלא ונעים למי שאוהבת חיות.",
-    "**הכניסה ¥5,300**, ולא זולה. אני הייתי הולכת רק אם חיות הן ממש הקטע שלך. מופעי דולפינים וחיות בשבי לא מתאימים לכולן, ותחליטי לפי מה שנוח לך.",
-    "ומי שכן באה, שתפנה לזה יום שלם ולא תדחוס אותו יחד עם הצוקים והאמבט."
-   ],
-   "tip": "ימי הסגירה לא קבועים, לרוב ברביעי. בינואר 2027 הפארק סגור בחלק מהימים, אז בדקי את הלוח לפני הנסיעה.",
-   "category": "animals",
-   "tags": [
-    "חיות",
-    "ספארי",
-    "פינגווינים"
-   ],
-   "coords": [
+   "en": "Adventure World",
+   "local": "アドベンチャーワールド",
+   "he": "אדוונצ'ר וורלד, אחרי הפנדות",
+   "ll": [
     33.6659,
     135.37244
    ],
+   "cat": "animals",
+   "art": "garden",
    "address": "和歌山県西牟婁郡白浜町堅田2399",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 5300,
+   "fame": 3,
+   "fit": 2,
+   "rank": 7,
+   "short": "Safari, dolphins and penguins, no more pandas",
+   "desc": "The giant pandas went to China in June 2025, so ignore old blogs. What remains is a safari train ride among giraffes, elephants and lions, dolphin shows, hundreds of penguins, red pandas and rides. Go only if animals are really your thing.",
+   "do": [
+    {
+     "t": "Safari train",
+     "x": "About 25 minutes. Ride it first, before the queue grows."
+    },
+    {
+     "t": "Dolphin shows",
+     "x": "Check the times at the entrance and plan the day around them."
+    },
+    {
+     "t": "Penguins and red pandas",
+     "x": "End in the quieter, covered area."
+    }
+   ],
+   "eat": [],
+   "story": "It opened in 1978 as a safari called World Safari and took its present name in 1983. From 1994 it ran a very successful panda breeding programme with China, raising several generations here. The last cub and parents left in June 2025.",
+   "best": "A weekday outside school holidays. Summer is very hot and holidays are crowded.",
+   "tip": "Closing days are irregular, mostly Wednesdays, with several in January 2027. Check the calendar before you go.",
+   "skip": "If captive animals and dolphin shows do not sit well with you. Do not squeeze it in with the cliffs.",
+   "getThere": "Bus from JR Shirahama station, about 10 minutes.",
+   "hours": "10:00-17:00",
+   "closed": "Irregular, mostly Wednesdays",
+   "closedDays": [
+    {
+     "d": 3,
+     "part": true
+    }
+   ],
+   "price": "¥5,300",
+   "time": "a day",
+   "warn": null,
    "sources": [
     {
      "title": "アドベンチャーワールド - Wikipedia",
@@ -1297,89 +693,22 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 2,
-   "fitWhy": "לחובבות חיות בלבד. יקר, ובלי הפנדות.",
-   "effort": "medium",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת JR שיראהאמה אוטובוס, כ-10 דקות.",
-   "story": "המקום נפתח ב-1978 כספארי בשם וורלד ספארי וקיבל את שמו הנוכחי ב-1983. מ-1994 ניהל עם סין תוכנית רבייה מצליחה במיוחד של פנדות, ועם השנים נולדו כאן כמה דורות. ביוני 2025 נפרד ממנו אחרון הגורים והוריו. בתמונות הישנות של המקום רואים בעיקר אותם, ולכן קל להתבלבל ולחשוב שהם עדיין כאן.",
-   "do": [
-    {
-     "t": "רכבת הספארי",
-     "x": "לעלות עליה ראשון, לפני שהתור מתארך."
-    },
-    {
-     "t": "הדולפינים",
-     "x": "לבדוק בכניסה את שעות המופעים ולבנות את היום סביבן."
-    },
-    {
-     "t": "פינגווינים ופנדות אדומות",
-     "x": "לסיים באזור המקורה והשקט יותר."
-    }
-   ],
-   "best": "יום חול מחוץ לחופשות בית הספר. בקיץ חם מאוד ובחגים צפוף.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "משפחות יפניות עם ילדים. מאז שהפנדות עזבו פחות תיירים זרים.",
-   "price": "¥5,300",
-   "priceAmount": 5300,
-   "hours": "10:00-17:00",
-   "closed": "לא קבוע, לרוב רביעי",
-   "duration": "יום"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "tanabe-ajikoji",
-   "name": {
-    "he": "טאנאבה: סמטאות אג'יקוג'י ומקדש התרנגולים",
-    "local": "味光路",
-    "en": "Ajikoji alley, Tanabe"
-   },
-   "summary": "עיר נמל קטנה עם כמאתיים איזקאיות, ברים וסנאקים צפופים ליד התחנה, ומקדש שהכריע מלחמה בקרב תרנגולים.",
-   "body": [
-    "רוב מי שעוברת בטאנאבה מחליפה לאוטובוס לקומאנו וממשיכה. כדאי לישון כאן לילה אחד בגלל **אג'יקוג'י**: רשת סמטאות עם ==כמעט 200 מקומות אוכל ושתייה==. דגים מהנמל, שזיפים, ולרוב דלפק קטן שבו הבעלים שואלים מאיפה את.",
-    "לפני הערב הולכים ל**מקדש טוקיי**, קרוב, שנחשב מאז 2016 חלק מדרכי קומאנו שברשימת אונסק\"ו. ששת האולמות שלו עומדים בשורה אחת. כאן עשה ראש הכוהנים קרב בין תרנגולים אדומים ולבנים כדי להחליט לאיזה צד במלחמה לשלוח את הצי.",
-    "בסמטאות יש גם ברים של סנאק, עם קריוקי ומארחת. אם לא בטוחה מה מאחורי הדלת, בחרי איזקאיה עם תפריט בחוץ.",
-    "טאנאבה עצמה נמוכה ושקטה ביום, ומתעוררת כשמדליקים את הפנסים בסמטאות. זה ערב טוב לתרגל כמה מילים ביפנית עם מי שיושבת לידך."
+   "id": "shingu-hayatama",
+   "en": "Kumano Hayatama Taisha",
+   "local": "熊野速玉大社",
+   "he": "קומאנו האיאטמה טאישה בשינגו",
+   "ll": [
+    33.7323,
+    135.98368
    ],
-   "tip": "בחלק מהאיזקאיות גובים על מנת פתיחה קטנה לכל אדם. זה נהוג, לא טעות בחשבון.",
-   "category": "night",
-   "tags": [
-    "איזקאיה",
-    "ערב",
-    "מקדש",
-    "נמל"
-   ],
-   "coords": [
-    33.7297,
-    135.38391
-   ],
-   "address": "和歌山県田辺市湊",
-   "sources": [
-    {
-     "title": "味光路｜田辺市熊野ツーリズムビューロー",
-     "url": "https://www.tanabe-kanko.jp/umai/ajikoji/",
-     "lang": "ja"
-    },
-    {
-     "title": "鬪雞神社 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/鬪雞神社",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "אוכל וחיי ערב מקומיים בעיר שהתיירים רק עוברים בה.",
-   "effort": "easy",
+   "cat": "history",
+   "art": "palace",
+   "address": "和歌山県新宮市新宮1",
    "months": [
     1,
     2,
@@ -1394,147 +723,41 @@
     11,
     12
    ],
-   "access": "רכבת JR לקיי-טאנאבה, ומשם ברגל אל הסמטאות ואל המקדש.",
-   "story": "ראש כוהני קומאנו, טאנזו, התלבט בסוף המאה ה-12 בין משפחות טאירה ומינמוטו. התרנגולים הלבנים, צבע מינמוטו, ניצחו את האדומים, והוא יצא עם הצי לקרב הים המכריע בדאן-נו-אורה. כך קיבל המקדש את שמו, ובחצר עומד פסל שלו עם בנקיי, שלפי האגדה היה בנו. את הפסלים והסיפור תמצאי בחצר.",
-   "do": [
-    {
-     "t": "המקדש",
-     "x": "לעבור בחצר ולחפש את פסל טאנזו ובנקיי."
-    },
-    {
-     "t": "סיבוב",
-     "x": "ללכת פעם אחת בכל הסמטאות לפני שבוחרים."
-    },
-    {
-     "t": "דלפק",
-     "x": "להתיישב ליד הדלפק ולבקש את הדג של היום."
-    }
-   ],
-   "best": "ערב בין חמישי לשבת, מ-18:00. ביום ראשון חלק מהמקומות סגורים.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "אנשי העיר אחרי העבודה וכמה הולכי קומאנו זרים. אין כאן מזכרות.",
-   "duration": "ערב",
-   "hidden": true,
-   "eat": [
-    {
-     "he": "אומבושי ודגים מקומיים",
-     "local": "紀州の梅と地魚",
-     "x": "בכל איזקאיה בסמטאות. שווה לנסות משקה שזיפים, אומשו."
-    }
-   ]
-  },
-  {
-   "id": "katsuura-urashima",
-   "name": {
-    "he": "קאצואורה: טונה בנמל ואמבט בתוך מערה",
-    "local": "忘帰洞（ホテル浦島）",
-    "en": "Katsuura and Boki-do cave bath"
-   },
-   "summary": "נמל טונה קטן, סירה של חמש דקות, ואמבט מעיינות בתוך מערה שפתוחה אל האוקיינוס.",
-   "body": [
-    "אם כבר ירדת עד נאצ'י, **קאצואורה** היא המקום לאכול ולהתאושש. זה אחד מנמלי הטונה הגדולים ביפן, וקערת טונה במסעדה קרובה לרציף היא ארוחת הצהריים ההגיונית.",
-    "אחר כך עולים על סירת ההסעה של **מלון אורשימה**, שיושב על חצי אי שלם משלו, ונכנסים ל==בוקידו==: מערת ענק טבעית עם בריכות גופרית, והגלים מתנפצים בפתח. **כניסה ליום ¥2,500**. לפי הסיפור, שליט קישו נהנה כאן כל כך ששכח לחזור הביתה, ומכאן השם.",
-    "המלון עצמו ענק, אז שימי לב לשלטים בדרך. זה חלק מהחוויה, וגם מקל על להתמצא פחות ממה שנדמה.",
-    "מי שלא מסתדרת עם אמבט משותף יכולה להסתפק בנמל ובטונה, ולעלות על הרכבת בבטן מלאה."
-   ],
-   "tip": "יש ריח גופרית שנדבק. תורידי תכשיטי כסף לפני הכניסה, הם משחירים.",
-   "category": "food",
-   "tags": [
-    "אונסן",
-    "מערה",
-    "טונה",
-    "נמל"
-   ],
-   "coords": [
-    33.62546,
-    135.95106
-   ],
-   "address": "和歌山県東牟婁郡那智勝浦町勝浦1165-2",
-   "sources": [
-    {
-     "title": "忘帰洞・玄武洞 (南紀熊野)",
-     "url": "https://travel.nankikumano.jp/onsen/ar_3/spot_1017/",
-     "lang": "ja"
-    },
-    {
-     "title": "南紀勝浦温泉 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/南紀勝浦温泉",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "מיוחד באמת, אבל רחוק ויקר יחסית, ורק אם אונסן משותף מתאים לך.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת JR לקיי-קאצואורה, 5 דקות ברגל לרציף קאצואורה ומשם סירת הסעה חינם, 5 דקות.",
-   "story": "במקום שקוראים לו היום קאצואורה היו פעם שני מעיינות נפרדים, ששימשו אנשים מהסביבה. עם השנים התאחדו לעיירת אונסן אחת, ומלונות נבנו על החופים, האיים וחצאי האיים סביב המפרץ. לחלקם אפשר להגיע רק בסירה, ולכן הסירות הקטנות נוסעות בין הרציף לאמבטים עד מאוחר בלילה, וזה כבר חצי מהכיף.",
-   "do": [
-    {
-     "t": "נמל",
-     "x": "לאכול טונה ולטייל לאורך הרציף."
-    },
-    {
-     "t": "הסירה",
-     "x": "לעלות ברציף ההסעה ולהסתכל על האיים הקטנים."
-    },
-    {
-     "t": "בוקידו",
-     "x": "להתרחץ היטב ואז לשבת בבריכה שמול הפתח."
-    }
-   ],
-   "best": "ביום חול בין הצהריים לאחר הצהריים. הכניסה האחרונה ב-18:00.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 500,
    "fame": 3,
-   "touristy": 3,
-   "crowd": "אורחי מלון יפנים ומטיילים בדרכי קומאנו.",
-   "price": "¥2,500",
-   "priceAmount": 2500,
-   "hours": "9:00-19:00, כניסה עד 18:00",
-   "duration": "חצי יום",
-   "rain": true,
-   "eat": [
+   "fit": 3,
+   "rank": 8,
+   "short": "Easiest of Kumano's three great shrines",
+   "desc": "This completes the trio with Hongu and Nachi, a flat walk from Shingu station. Bright red halls stand in a row behind a huge sacred nagi tree. The shrine is free; a small treasure house holds lacquer boxes, painted fans and a shogun's palanquin.",
+   "do": [
     {
-     "he": "טונה של קאצואורה",
-     "local": "生まぐろ",
-     "x": "טונה שלא הוקפאה, במסעדות ליד הנמל."
+     "t": "Nagi tree",
+     "x": "See it at the entrance and get a charm with a nagi leaf."
+    },
+    {
+     "t": "Red halls",
+     "x": "Walk slowly along the row, one hall for each god."
+    },
+    {
+     "t": "Treasure house",
+     "x": "Open 9:00-16:00, a good place when it rains."
     }
-   ]
-  },
-  {
-   "id": "shingu-hayatama",
-   "name": {
-    "he": "קומאנו האיאטמה טאישה בשינגו",
-    "local": "熊野速玉大社",
-    "en": "Kumano Hayatama Taisha"
-   },
-   "summary": "המקדש השלישי מבין שלושת הגדולים של קומאנו: אולמות אדומים, עץ עתיק ואוצרות, בלב עיר רגילה.",
-   "body": [
-    "אחרי הונגו ונאצ'י, זה המקדש שמשלים את השלישייה, והוא הכי קל להגעה: רבע שעה ברגל מתחנת שינגו, ברחובות שטוחים. האולמות צבועים אדום עז, ולפניהם עומד **עץ הנאגי** (梛), עץ קדוש עצום שאנשים נוגעים בו במבט של כבוד.",
-    "בצד נמצא **בית האוצרות** קטן, ובו חפצים שהוקדשו לאלים, רובם אוצרות לאומיים: קופסאות לכה מוזהבות, מניפות מצוירות ואפיריון שתרם השוגון. הכניסה אליו ¥500, והמקדש עצמו בחינם.",
-    "מי שעוד יש לה כוח יכולה ללכת למקדש קאמיקורה שעל הגבעה, אבל שם מטפסים 538 מדרגות אבן תלולות. אני הייתי נשארת למטה ואוכלת."
    ],
-   "tip": "את חותמות שלושת המקדשים אפשר לאסוף במחברת אחת, אז תביאי אותה מהונגו ומנאצ'י.",
-   "category": "history",
-   "tags": [
-    "מקדש",
-    "אוצרות",
-    "קומאנו"
-   ],
-   "coords": [
-    33.7323,
-    135.98368
-   ],
-   "address": "和歌山県新宮市新宮1",
+   "eat": [],
+   "story": "Tradition says the gods first came down on a huge rock on Kamikura hill and were later moved here, the new shrine, Shingu, which named the town. Retired emperors visited again and again in the 12th century. A firework burned the halls in 1883.",
+   "best": "Morning. A big festival with boats is held in mid October.",
+   "tip": "You can collect all three shrine stamps in one book, so bring it from Hongu and Nachi.",
+   "skip": "Kamikura shrine, unless you have energy for 538 steep stone steps.",
+   "getThere": "JR Kisei Line to Shingu, then about 15 minutes on foot.",
+   "hours": "8:00-17:00, treasure house 9:00-16:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Shrine free, treasure house ¥500",
+   "time": null,
+   "warn": null,
    "sources": [
     {
      "title": "るるぶ: 熊野速玉大社",
@@ -1552,10 +775,93 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "iwade-negoroji",
+   "en": "Negoro-ji",
+   "local": "根来寺",
+   "he": "נגורוג'י והפגודה עם חורי הכדורים",
+   "ll": [
+    34.28739,
+    135.31719
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "和歌山県岩出市根来2286",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 500,
+   "fame": 3,
    "fit": 3,
-   "fitWhy": "היסטוריה ואוצרות בלי טיפוס. אם כבר ראית את הונגו ונאצ'י, זה רק משלים.",
-   "effort": "easy",
+   "rank": 9,
+   "short": "Bullet-scarred pagoda of the musket monks",
+   "desc": "For you if you liked Koya and want the next chapter, without the crowds. These breakaway monks kept guns. Their great pagoda, a National Treasure, still has bullet holes, there is a quiet garden, and Negoro red lacquer takes its name from here.",
+   "do": [
+    {
+     "t": "Great pagoda",
+     "x": "Circle it slowly and find the bullet holes at the base. Look, do not poke."
+    },
+    {
+     "t": "Dharma Hall",
+     "x": "Stand before the three statues in the large hall next door."
+    },
+    {
+     "t": "The garden",
+     "x": "Sit on the main pavilion's veranda facing the pond."
+    }
+   ],
+   "eat": [],
+   "story": "In the 12th century the monk Kakuban tried to reform Koya. His opponents burned his quarters and he came down here. A town of monks with musket units grew up, until Toyotomi Hideyoshi burned nearly all of it in 1585.",
+   "best": "Any ordinary day, preferably in the morning. Blossom and autumn leaves bring more people.",
+   "tip": "A small city museum nearby shows original Negoro lacquer.",
+   "skip": null,
+   "getThere": "JR Wakayama Line to Iwade, then a Wakayama Bus Naga bus, about 15 minutes, to Negoroji.",
+   "hours": "9:10-16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥500",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "根来寺 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/根来寺",
+     "lang": "ja"
+    },
+    {
+     "title": "根来寺の完全ガイド",
+     "url": "https://templenotes.com/260209-3/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "wakayama-tama",
+   "en": "Kishi station cat",
+   "local": "貴志駅",
+   "he": "קו קישיגאווה והחתולה מנהלת התחנה",
+   "ll": [
+    34.2094,
+    135.31197
+   ],
+   "cat": "animals",
+   "art": "village",
+   "address": "和歌山県紀の川市貴志川町神戸",
    "months": [
     1,
     2,
@@ -1570,56 +876,181 @@
     11,
     12
    ],
-   "access": "רכבת JR קו קיסיי לתחנת שינגו, ומשם כ-15 דקות הליכה.",
-   "story": "לפי המסורת האלים ירדו קודם על סלע ענק בגבעת קאמיקורה, ואחר כך הועברו לכאן, ומאז זה 'המקדש החדש', שינגו, שנתן לעיר את שמה. קיסרים שפרשו עלו לקומאנו שוב ושוב במאה ה-12. את עץ הנאגי, לפי המסורת, שתל אז הלוחם טאירה נו שיגמורי. ב-1883 זיקוק הצית את האולמות, והם נבנו מחדש.",
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 1200,
+   "fame": 3,
+   "fit": 3,
+   "rank": 10,
+   "short": "Themed trains to a cat stationmaster",
+   "desc": "A little railway nearly closed until a cat saved it. Decorated trains run past houses and fields to Kishi station, roofed like a cat's head, with a shop and cafe. Three cats now share the shifts. A light half day, if cats appeal to you.",
    "do": [
     {
-     "t": "עץ הנאגי",
-     "x": "בכניסה. קונים כאן קמע עם עלה נאגי."
+     "t": "Themed train",
+     "x": "Try for the strawberry, toy or Tama train and sit at the front."
     },
     {
-     "t": "האולמות האדומים",
-     "x": "לעבור לאט לאורך השורה, לכל אל יש אולם."
+     "t": "Kishi station",
+     "x": "Step out and walk round to see the roof and face."
     },
     {
-     "t": "בית האוצרות",
-     "x": "פתוח 9:00-16:00, מקום טוב כשיורד גשם."
+     "t": "The cat",
+     "x": "Wait quietly by her booth and photograph without flash. She is usually asleep."
     }
    ],
-   "best": "בוקר. המקדש פתוח 8:00-17:00, ובאמצע אוקטובר יש חג גדול עם סירות.",
+   "eat": [],
+   "story": "The line was losing money and passed to a new company, leaving the station with no staff. Tama, who belonged to the station shop, was made stationmaster in 2007 and drew visitors. After her death in 2015 she had a Shinto funeral and an eternal honorary title.",
+   "best": "A weekday between 10:00 and 16:00, the cats' shift. The small station crowds at weekends.",
+   "tip": "In summer 2026 Yontama worked Friday to Tuesday, Rokutama Wednesday and Thursday. Check the company website.",
+   "skip": "The whole trip, if cats leave you cold: an hour's ride there and back for an animal behind glass.",
+   "getThere": "Wakayama Dentetsu Kishigawa Line from JR Wakayama station, about 30 minutes to the last stop, Kishi.",
+   "hours": "Cats on duty 10:00-16:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Line day ticket ¥1,200",
+   "time": "3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "貴志駅 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/貴志駅",
+     "lang": "ja"
+    },
+    {
+     "title": "たま駅長はいま何代目",
+     "url": "https://nonbiri-tabibiyori.com/tama-ekicho-ima-aeru-neko/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "wakayama-kimiidera",
+   "en": "Kimiidera and Wakanoura",
+   "local": "紀三井寺",
+   "he": "קימיידרה ומפרץ וואקאנאורה",
+   "ll": [
+    34.18468,
+    135.1898
+   ],
+   "cat": "photo",
+   "art": "sea",
+   "address": "和歌山県和歌山市紀三井寺1201",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 400,
    "fame": 3,
-   "touristy": 2,
-   "crowd": "צליינים, קבוצות יפניות ומטיילי שביל קומאנו. פחות עמוס מנאצ'י.",
-   "price": "בית האוצרות ¥500, המקדש חינם",
-   "priceAmount": 500,
-   "hours": "8:00-17:00, בית האוצרות 9:00-16:00"
+   "fit": 3,
+   "rank": 11,
+   "short": "Hillside temple above an old poetry bay",
+   "desc": "Stop 2 on western Japan's 33 Kannon pilgrimage, so you will meet pilgrims in white. Climb 228 steep steps or take the small cable lift to a view over Wakanoura bay, praised by poets more than a thousand years ago. Early cherry blossom too.",
+   "do": [
+    {
+     "t": "Three wells",
+     "x": "Look for them along and beside the climb."
+    },
+    {
+     "t": "Main hall",
+     "x": "Watch pilgrims having their books stamped."
+    },
+    {
+     "t": "View terrace",
+     "x": "Go up to the third floor of the hall with the large, fairly new Kannon."
+    }
+   ],
+   "eat": [],
+   "story": "Three springs on the grounds gave the temple its name, roughly the three wells of Kii. The Tokugawa lords cared for them and set a named stone basin at each in the mid 17th century. In 1922 their water went to the kitchen of a future emperor.",
+   "best": "A clear afternoon before 16:30, with the sun over the bay. Peak blossom is crowded.",
+   "tip": "Ride the lift up and walk down. A view cafe at the top opens weekends, Mondays and holidays, 10:00-16:00.",
+   "skip": null,
+   "getThere": "JR Kinokuni Line to Kimiidera station, then about 10 minutes on foot.",
+   "hours": "8:30-16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Entry ¥400, lift ¥200 each way",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "紀三井寺 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/紀三井寺",
+     "lang": "ja"
+    },
+    {
+     "title": "紀三井寺の参拝ガイド",
+     "url": "https://jishatabi.blog/temple/kimiidera-wakayama/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "hongu-hosshinmon",
-   "name": {
-    "he": "מהוששינמון להונגו: הקטע הנוח של שביל קומאנו",
-    "local": "発心門王子",
-    "en": "Hosshinmon-oji to Hongu walk"
-   },
-   "summary": "קטע של שביל הצליינים שיורד בעדינות דרך כפרים, מטעי תה ויער, ומסתיים במקדש הגדול.",
-   "body": [
-    "אם בא לך להרגיש את שביל קומאנו בלי טיול הרים, זה הקטע. עולים באוטובוס לתחנת **הוששינמון-אוג'י** והולכים חזרה למקדש הונגו, בעיקר במישור ובירידה. זה **כ-7 קילומטר, שעתיים עד שלוש**, אז זה ארוך יותר מטיול רגיל שלך, ומצריך יום פנוי.",
-    "הדרך משתנה כל הזמן: כביש כפרי בין בתים, בית ספר שנסגר, יער ארזים ושיחי תה. בפושיאוגאמי יש פינת מנוחה עם שירותים ושתייה. ==שם עוצרים== ומסתכלים אל העמק, לעבר השער הענק.",
-    "ביום גשום האבנים מחליקות, ואני הייתי דוחה למחר.",
-    "מה שאני אוהבת כאן הוא שהדרך עוברת בין בתים של אנשים: כביסה תלויה, דוכן ירקות בלי מוכר, זקנה שעובדת בגינה. זה פחות דרמטי ממפלים, ויותר קרוב לחיים."
-   ],
-   "tip": "שלחי את התיק הגדול מראש או השאירי בלינה בהונגו, ותלכי רק עם מים ומשהו לאכול.",
-   "category": "village",
-   "tags": [
-    "שביל",
-    "כפרים",
-    "הליכה"
-   ],
-   "coords": [
+   "en": "Hosshinmon-oji to Hongu walk",
+   "local": "発心門王子",
+   "he": "מהוששינמון להונגו: הקטע הנוח של שביל קומאנו",
+   "ll": [
     33.86175,
     135.7206
    ],
+   "cat": "village",
+   "art": "village",
    "address": "和歌山県田辺市本宮町",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 12,
+   "short": "Gentle pilgrim path through villages and forest",
+   "desc": "The taste of the Kumano trail without a mountain trek. Bus to Hosshinmon-oji and walk about 7 km back to Hongu, mostly flat and downhill, past houses, vegetable stands with no seller, tea bushes and cedar forest. Allow a free day.",
+   "do": [
+    {
+     "t": "Mizunomi",
+     "x": "About half an hour in, by an old school: water and toilets."
+    },
+    {
+     "t": "Fushiogami",
+     "x": "Take a long rest with toilets and drinks, looking down the valley to the giant gate."
+    },
+    {
+     "t": "Finish at Hongu",
+     "x": "See the shrine, then walk to the huge gate in the field."
+    }
+   ],
+   "eat": [],
+   "story": "The name Hosshinmon means the gate of resolve: pilgrims entered sacred ground here. At Fushiogami, to kneel and bow, they first saw the shrine, then on an island in the river. The 1889 flood destroyed it and it was moved.",
+   "best": "A spring or autumn weekday. Reach the stop early, as the morning bus gets very full.",
+   "tip": "Send your big bag ahead or leave it at your Hongu lodging. Carry water and food.",
+   "skip": "Walking on a rainy day, when the stones are slippery. Wait for tomorrow.",
+   "getThere": "From Shingu, bus about an hour to Hongu Taisha-mae, then Ryujin bus, 15 to 20 minutes, to Hosshinmon-oji.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 to 3 hours of walking",
+   "warn": null,
    "sources": [
     {
      "title": "田辺市熊野ツーリズムビューロー: 発心門王子～熊野本宮大社",
@@ -1642,70 +1073,582 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "כפרים והיסטוריה בקצב שלך, אבל 7 קילומטר הם הגבול העליון של טיול קל.",
-   "effort": "medium",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "shirahama-toretore",
+   "en": "Toretore Market",
+   "local": "とれとれ市場",
+   "he": "שוק טורטורה",
+   "ll": [
+    33.68144,
+    135.37516
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "和歌山県西牟婁郡白浜町堅田2521",
    "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 13,
+   "short": "Big covered fish market with seating",
+   "desc": "A large indoor market outside Shirahama with fish stalls, a food court and seats. It is an easy, fairly inexpensive way to eat good fish: pick a sushi tray or a rice bowl, add soup, sit down. Do not leave without passing the pickled plums.",
+   "do": [
+    {
+     "t": "A first lap",
+     "x": "See all the stalls before buying."
+    },
+    {
+     "t": "A meal",
+     "x": "Collect two or three small dishes and sit down."
+    },
+    {
+     "t": "Umeboshi",
+     "x": "Taste where offered. Some are sharply salty, honeyed ones suit beginners."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Sushi and fish bowls",
+     "local": "海鮮丼",
+     "x": "From the food area stalls."
+    },
+    {
+     "name": "Umeboshi",
+     "local": "梅干し",
+     "x": "Wakayama's pickled plum, in the souvenir shop."
+    }
+   ],
+   "story": "The warm Kuroshio current washes this peninsula from the south and brings migrating fish. Toretore is a Japanese expression for something just caught, which is the market's promise. The other star on the shelves grows on land: Tanabe plums, salted and kept for months.",
+   "best": "A weekday before 12:00, with full trays and free tables. Fine in the rain too.",
+   "tip": "It suits breakfast before a day on the rocks, or a takeaway dinner if your lodging has no kitchen.",
+   "skip": null,
+   "getThere": "Meiko bus from Shirahama station, about 15 minutes.",
+   "hours": "Usually 8:30-18:30",
+   "closed": "Irregular days",
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "とれとれ市場 公式",
+     "url": "https://toretore.com/",
+     "lang": "ja"
+    },
+    {
+     "title": "白浜観光モデルコース",
+     "url": "https://japan-wanderer.com/shirahama-trip/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "katsuura-urashima",
+   "en": "Katsuura and Boki-do cave bath",
+   "local": "忘帰洞（ホテル浦島）",
+   "he": "קאצואורה: טונה בנמל ואמבט בתוך מערה",
+   "ll": [
+    33.62546,
+    135.95106
+   ],
+   "cat": "food",
+   "art": "mountain",
+   "address": "和歌山県東牟婁郡那智勝浦町勝浦1165-2",
+   "months": [
+    1,
+    2,
     3,
     4,
     5,
     10,
-    11
+    11,
+    12
    ],
-   "access": "אוטובוס מתחנת שינגו להונגו טאישה-מאה, כשעה, ומשם אוטובוס ריוג'ין לתחנה הוששינמון-אוג'י.",
-   "story": "השם פירושו שער ההחלטה: כאן נכנסו צליינים לתחום הקדוש. אציל יפני תיאר ב-1109 שער גדול שלפניו היו מטהרים את עצמם. מפושיאוגאמי, 'להשתחוות בכריעה', ראו לראשונה את המקדש, שעמד אז על אי בנהר. שיטפון ב-1889 הרס אותו, והמקדש הוזז למקום שבו הוא היום.",
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 2500,
+   "fame": 3,
+   "fit": 3,
+   "rank": 14,
+   "short": "Tuna port and a cave bath on the ocean",
+   "desc": "If you are down at Nachi, eat and recover here. Katsuura is one of Japan's biggest tuna ports. A free boat takes you to Hotel Urashima, where Boki-do is a huge natural cave with sulphur pools and waves crashing at its mouth.",
    "do": [
     {
-     "t": "אוטובוס בבוקר",
-     "x": "מתחנת הונגו טאישה-מאה להוששינמון-אוג'י, בערך רבע שעה עד 20 דקות."
+     "t": "Tuna lunch",
+     "x": "Eat near the quay, then stroll along it."
     },
     {
-     "t": "מיזונומי",
-     "x": "אחרי כחצי שעה, ליד בית ספר ישן, מים ושירותים."
+     "t": "The boat",
+     "x": "Ride the hotel shuttle and watch the little islands."
     },
     {
-     "t": "פושיאוגאמי",
-     "x": "מנוחה ארוכה מול העמק."
-    },
-    {
-     "t": "הונגו ואויונוהארה",
-     "x": "לסיים במקדש ואז ברגל אל שער הטוריי הענק בשדה."
+     "t": "Boki-do",
+     "x": "Wash well, then sit in the pool facing the cave mouth."
     }
    ],
-   "best": "אביב וסתיו ביום חול. האוטובוס של הבוקר מתמלא מאוד, אז להגיע לתחנה מוקדם.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "הרבה מטיילים זרים, חלקם עם מדריך, ויפנים בסופי שבוע.",
-   "duration": "2-3 שעות הליכה",
-   "hidden": true
+   "eat": [
+    {
+     "name": "Katsuura tuna",
+     "local": "生まぐろ",
+     "x": "Never-frozen tuna, in restaurants by the port."
+    }
+   ],
+   "story": "Two separate springs here once served local people, and over time they merged into one spa town with hotels on the bay's shores, islands and headlands. The story goes that a Kishu lord enjoyed the cave so much that he forgot to go home, hence its name.",
+   "best": "A weekday from midday into the afternoon. Last entry is 18:00.",
+   "tip": "Take off silver jewellery, as sulphur blackens it, and expect the smell to cling. Follow signs in the huge hotel.",
+   "skip": "The bath, if shared bathing is not for you. The port and tuna are reason enough.",
+   "getThere": "JR to Kii-Katsuura, 5 minutes on foot to Katsuura pier, then the free shuttle boat, 5 minutes.",
+   "hours": "9:00-19:00, last entry 18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥2,500",
+   "time": "half a day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "忘帰洞・玄武洞 (南紀熊野)",
+     "url": "https://travel.nankikumano.jp/onsen/ar_3/spot_1017/",
+     "lang": "ja"
+    },
+    {
+     "title": "南紀勝浦温泉 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/南紀勝浦温泉",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "nara-yuasa",
+   "en": "Yuasa soy sauce town",
+   "local": "湯浅町",
+   "he": "יואסה, עיירת הסויה",
+   "ll": [
+    34.03724,
+    135.17424
+   ],
+   "cat": "food",
+   "art": "village",
+   "address": "和歌山県有田郡湯浅町湯浅",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
+   "fit": 4,
+   "rank": 15,
+   "short": "Old port lanes where soy sauce began",
+   "desc": "A day for you if food interests you more than temples. This port town claims Japanese soy sauce was born here and keeps an old quarter of breweries and merchant houses, free to walk. There are few big sights, which is the point.",
+   "do": [
+    {
+     "t": "Kadocho museum",
+     "x": "See big wooden barrels and tools in an old workshop, free on limited days."
+    },
+    {
+     "t": "The canal lane",
+     "x": "The loveliest part, where barrels were loaded onto boats."
+    },
+    {
+     "t": "Shopping",
+     "x": "Take home a small bottle of soy sauce and a jar of miso."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Kinzanji miso",
+     "local": "金山寺味噌",
+     "x": "Sold by makers in the quarter. Eat it on hot rice or cucumber."
+    }
+   ],
+   "story": "Tradition says a monk named Kakushin returned from China in the 13th century with the method for Kinzanji miso. People found that the liquid at the bottom of the barrels was good on its own, and with fine water and a port, Yuasa began shipping soy sauce.",
+   "best": "A weekday morning, when the workshops are running and the lanes smell good and stay quiet.",
+   "tip": "Do not build the day around the museum. The quarter and canal are the point.",
+   "skip": "Do not expect a street of food stalls. It is a quiet town with many closed doors.",
+   "getThere": "JR Kisei Line to Yuasa station, then walk to the old quarter.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Quarter and museum free",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "醤油が生まれた町 湯浅 (ウォーカープラス)",
+     "url": "https://www.walkerplus.com/article/129329/",
+     "lang": "ja"
+    },
+    {
+     "title": "湯浅町 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/湯浅町",
+     "lang": "ja"
+    },
+    {
+     "title": "醤油 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/醤油",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "kudoyama-jisonin",
+   "en": "Jison-in and Sanada Museum",
+   "local": "慈尊院",
+   "he": "קודויאמה: ג'יסון-אין והסמוראים של סאנאדה",
+   "ll": [
+    34.29517,
+    135.54991
+   ],
+   "cat": "history",
+   "art": "museum",
+   "address": "和歌山県伊都郡九度山町慈尊院",
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 500,
+   "fame": 2,
+   "fit": 4,
+   "rank": 16,
+   "short": "A mothers' temple and a warrior museum",
+   "desc": "Below Mount Koya, this town is a good stop on the way up. Jison-in is where women pray for safe birth and health, hanging boards with cloth breasts. The small Sanada Museum tells of a father and son warriors exiled here.",
+   "do": [
+    {
+     "t": "Jison-in",
+     "x": "See the prayer boards and where the old marker-stone path to Koya begins."
+    },
+    {
+     "t": "Sanada Museum",
+     "x": "Watch the film, see the trap house and follow two brothers who chose different sides."
+    },
+    {
+     "t": "Persimmon orchards",
+     "x": "In autumn the trees turn fully orange. Walk this part slowly."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Fuyu persimmon",
+     "local": "富有柿",
+     "x": "Sweet and firm, at Kaki-no-sato roadside station in autumn."
+    }
+   ],
+   "story": "Kukai set up an office and gateway below Koya in 816. His old mother came to see it but, as women were barred from the mountain, stopped here. The story says he walked down nine times a month, over 20 km, giving Kudoyama its name.",
+   "best": "Wednesday to Sunday, when the museum is open. October and November for persimmons.",
+   "tip": "The museum shuts Monday and Tuesday, and from 28 December 2026 to 5 January.",
+   "skip": null,
+   "getThere": "Nankai Koya Line to Kudoyama. About 10 minutes on foot to the museum, then walk on to Jison-in.",
+   "hours": "Museum 9:00-17:00, last entry 16:30",
+   "closed": "Museum: Mondays and Tuesdays",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    },
+    {
+     "d": 2,
+     "part": true
+    }
+   ],
+   "price": "Museum ¥500, or ¥300 outside exhibition periods",
+   "time": "3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "九度山・真田ミュージアム",
+     "url": "https://www.kudoyama-kanko.jp/sanada/",
+     "lang": "ja"
+    },
+    {
+     "title": "慈尊院 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/慈尊院",
+     "lang": "ja"
+    },
+    {
+     "title": "九度山町 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/九度山町",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "wakayama-kuroshio",
+   "en": "Kuroshio Market",
+   "local": "黒潮市場",
+   "he": "שוק קורושיו ופירוק הטונה",
+   "ll": [
+    34.15332,
+    135.17752
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "和歌山県和歌山市毛見1527",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 2,
+   "fit": 3,
+   "rank": 17,
+   "short": "Whole tuna carved live, then lunch",
+   "desc": "A market built for visitors, but the tuna show is worth it: a chef with a sword-length knife takes a huge fish apart, explaining, and the cuts are sold on the spot. Prices are tourist-site prices, so set a limit and choose one good thing.",
+   "do": [
+    {
+     "t": "The show",
+     "x": "Daily at 12:30 and 15:00, plus 11:00 on weekends and holidays."
+    },
+    {
+     "t": "The stalls",
+     "x": "Buy from the cuts just carved."
+    },
+    {
+     "t": "The quay",
+     "x": "If the weather is kind, eat outside facing the boats."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Fresh tuna",
+     "local": "まぐろ",
+     "x": "As sashimi or on rice, from stalls by the show."
+    }
+   ],
+   "story": "The Kuroshio is the warm, dark current running up from the south along Wakayama's coast, bringing migrating fish such as tuna and bonito. It fed the peninsula's fishing villages for generations. The market tells that story with one fish, a knife and a table.",
+   "best": "A weekday at 12:30. Weekends add a show but far more families.",
+   "tip": "Arrive about 20 minutes early and stand on the knife side to see the cuts come apart.",
+   "skip": null,
+   "getThere": "In Marina City, south of central Wakayama, by bus from the city station area.",
+   "hours": "10:00-17:00, varies by season",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "黒潮市場 公式",
+     "url": "https://www.kuroshioichiba.co.jp/midokoro/",
+     "lang": "ja"
+    },
+    {
+     "title": "黒潮市場 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/黒潮市場",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "tanabe-ajikoji",
+   "en": "Ajikoji alley, Tanabe",
+   "local": "味光路",
+   "he": "טאנאבה: סמטאות אג'יקוג'י ומקדש התרנגולים",
+   "ll": [
+    33.7297,
+    135.38391
+   ],
+   "cat": "night",
+   "art": "village",
+   "address": "和歌山県田辺市湊",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 18,
+   "short": "Lantern-lit izakaya lanes and a rooster shrine",
+   "desc": "Most people just change to the Kumano bus here. Stay a night for Ajikoji, lanes near the station with almost 200 places to eat and drink, often a small counter where the owner asks where you are from. Good for practising Japanese.",
+   "do": [
+    {
+     "t": "Tokei Shrine",
+     "x": "Before dinner, see six halls in a row, part of the UNESCO-listed Kumano routes."
+    },
+    {
+     "t": "One full lap",
+     "x": "Walk all the lanes before you choose."
+    },
+    {
+     "t": "Sit at a counter",
+     "x": "Ask for the fish of the day."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Plums and local fish",
+     "local": "紀州の梅と地魚",
+     "x": "In any izakaya here. Try umeshu, a plum drink."
+    }
+   ],
+   "story": "Late in the 12th century Tanzo, head priest of Kumano, could not decide between the Taira and Minamoto clans. He staged a cockfight: the white Minamoto roosters beat the red, so he took his fleet to the decisive sea battle of Dan-no-ura.",
+   "best": "Thursday to Saturday evening, from 18:00. Some places shut on Sunday.",
+   "tip": "Some izakaya charge a small per-person appetiser fee. It is customary, not a mistake on the bill.",
+   "skip": null,
+   "getThere": "JR to Kii-Tanabe, then walk to the lanes and shrine.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [
+    {
+     "d": 0,
+     "part": true
+    }
+   ],
+   "price": null,
+   "time": "an evening",
+   "warn": "There are snack bars with karaoke and hostesses. If unsure what is behind a door, choose an izakaya with a menu outside.",
+   "sources": [
+    {
+     "title": "味光路｜田辺市熊野ツーリズムビューロー",
+     "url": "https://www.tanabe-kanko.jp/umai/ajikoji/",
+     "lang": "ja"
+    },
+    {
+     "title": "鬪雞神社 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鬪雞神社",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "kushimoto-hashigui-turkey",
-   "name": {
-    "he": "קושימוטו: עמודי הסלע והמוזיאון הטורקי",
-    "local": "橋杭岩・トルコ記念館",
-    "en": "Hashigui rocks and Turkish Memorial Museum"
-   },
-   "summary": "שורת סלעים מוזרה בים, ואי שבו כפריים יפנים הצילו מלחים טורקים ב-1890. קצה דרומי ושקט.",
-   "body": [
-    "קושימוטו היא כמעט הנקודה הדרומית של האי הראשי. ליד העיר עומדים **עמודי האשיגוי** (橋杭岩): בערך 40 סלעים בשורה ישרה אל תוך הים, כמו יסודות של גשר שלא נגמר. הזריחה מאחוריהם מפורסמת, ובשפל אפשר להתקרב.",
-    "משם נוסעים באוטובוס אל האי קיאי-אושימה, לקצה המזרחי, ל**מוזיאון הטורקי** (トルコ記念館): דגם של האונייה, חפצים של המלחים ומתנות מטורקיה, ומקומה השנייה רואים את השרטון שבו היא נשברה. הכניסה ¥500.",
-    "האוטובוס לאי לוקח כ-40 דקות ולא עובר הרבה. זה יום שלם, ולא כדאי בשביל הסלעים לבד.",
-    "זה מקום שלא הרבה זרים מגיעים אליו, ויש בו משהו מרגש: מוזיאון עירוני קטן ששומר על זיכרון של אנשים שעזרו לזרים בלי לדעת מילה בשפה שלהם."
-   ],
-   "tip": "רשמי את שעות האוטובוס חזרה מקאשינו לפני שנכנסים למוזיאון.",
-   "category": "history",
-   "tags": [
-    "ים",
-    "היסטוריה",
-    "מגדלור"
-   ],
-   "coords": [
+   "en": "Hashigui rocks and Turkish Memorial Museum",
+   "local": "橋杭岩・トルコ記念館",
+   "he": "קושימוטו: עמודי הסלע והמוזיאון הטורקי",
+   "ll": [
     33.48817,
     135.7944
    ],
+   "cat": "history",
+   "art": "sea",
    "address": "和歌山県東牟婁郡串本町",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 500,
+   "fame": 2,
+   "fit": 3,
+   "rank": 19,
+   "short": "Rocks in the sea and a rescue story",
+   "desc": "Near the southern tip of Japan's main island, about 40 rocks march into the sea like an unfinished bridge. On Kii-Oshima, a small museum remembers villagers who saved Turkish sailors. It takes a full day, and the rocks alone are not worth it.",
+   "do": [
+    {
+     "t": "Hashigui rocks",
+     "x": "A few minutes by bus from Kushimoto, or about 2 km walk. Closer at low tide."
+    },
+    {
+     "t": "Turkish museum",
+     "x": "See the ship model and, from upstairs, the reef where she broke."
+    },
+    {
+     "t": "Kashino lighthouse",
+     "x": "A few minutes' walk, near the memorial."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Lobster tempura bowl",
+     "local": "伊勢えび天丼",
+     "x": "Bentenmae Shokudo, Kashino port, October to January, ¥3,500. Shut Thursdays."
+    }
+   ],
+   "story": "In 1890 the Ottoman frigate Ertugrul was heading home from a visit to Japan's emperor when a storm wrecked it here. More than 500 died. Villagers, sharing no language with the survivors, searched for them, nursed and fed them.",
+   "best": "Early morning for the sunrise rocks, then straight to the island. The museum opens daily 9:00-17:00.",
+   "tip": "The island bus takes about 40 minutes and is infrequent. Note return times from Kashino before entering the museum.",
+   "skip": null,
+   "getThere": "JR Kisei Line to Kushimoto, then community bus. For the island, take the line to Kashino Todaiguchi.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Museum ¥500",
+   "time": null,
+   "warn": null,
    "sources": [
     {
      "title": "るるぶ: トルコ記念館",
@@ -1733,13 +1676,17 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "סיפור אנושי יפה בסוף העולם. כדאי רק אם את כבר בדרום.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  }
+ ],
+ "routes": [
+  {
+   "id": "wakayama-day",
+   "title": "A day in Wakayama city",
+   "summary": "Castle, ramen and a temple above the bay.",
    "months": [
-    1,
-    2,
     3,
     4,
     5,
@@ -1747,47 +1694,43 @@
     11,
     12
    ],
-   "access": "רכבת JR קו קיסיי לתחנת קושימוטו, ומשם אוטובוס קהילתי. לאי: הקו אל קאשינו טודאיגוצ'י.",
-   "story": "ב-1890 יצאה הפריגטה ארטוגרול של האימפריה העות'מאנית הביתה אחרי ביקור אצל קיסר יפן, ונתקלה בסופה מול האי. יותר מ-500 איש נספו. שומרי המגדלור לא דיברו איתם שפה משותפת וזיהו אותם בעזרת דגלי איתות, ותושבי הכפר יצאו לחפש, לטפל ולהאכיל את הניצולים. עד היום מזכירים את זה כתחילת הידידות בין המדינות.",
-   "do": [
+   "days": [
     {
-     "t": "עמודי הסלע",
-     "x": "מתחנת קושימוטו אוטובוס של כמה דקות, או כ-2 קילומטר ברגל."
-    },
-    {
-     "t": "אוטובוס לאושימה",
-     "x": "לתחנה האחרונה, מגדלור קאשינו."
-    },
-    {
-     "t": "המוזיאון",
-     "x": "לעלות לקומה השנייה ולראות את המקום עצמו."
-    },
-    {
-     "t": "המגדלור",
-     "x": "כמה דקות הליכה, ליד אתר הזיכרון."
+     "title": "Castle, ramen and bay",
+     "text": "Start at the castle at 9:00 and have ramen for lunch in town. Then take the train a few kilometres south to Kimiidera and be on the view terrace before 16:30.",
+     "stops": [
+      "wakayama-castle",
+      "wakayama-kimiidera"
+     ]
     }
+   ]
+  },
+  {
+   "id": "nachi-katsuura",
+   "title": "Nachi and Katsuura",
+   "summary": "Falls and pagoda in the morning, tuna and cave bath later. For when you have slept down south.",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
    ],
-   "best": "בוקר מוקדם לסלעים, ומשם ישר לאי. המוזיאון פתוח כל יום 9:00-17:00.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "נהגים יפנים שעוצרים לצלם, וקבוצות טורקיות מדי פעם. באי שקט.",
-   "eat": [
+   "days": [
     {
-     "he": "טנדון לובסטר",
-     "local": "伊勢えび天丼",
-     "x": "במסעדת הדייגים בנמל קאשינו (弁天前食堂), מאוקטובר עד ינואר, ¥3,500. סגור בחמישי."
+     "title": "Waterfall and cave",
+     "text": "Bus from Kii-Katsuura to Daimonzaka, climb the steps to shrine and falls, and ride back. In the afternoon take the shuttle boat to Boki-do, with last entry at 18:00.",
+     "stops": [
+      "nara-nachi",
+      "katsuura-urashima"
+     ]
     }
-   ],
-   "price": "המוזיאון ¥500",
-   "priceAmount": 500,
-   "hidden": true
-  }
- ],
- "routes": [
+   ]
+  },
   {
    "id": "koya-2d",
-   "title": "לילה על הר קויה",
-   "summary": "בדרך עוצרים בקודויאמה, אחר כך פגודה וחצר, לילה במקדש ובוקר באוקונואין.",
+   "title": "A night on Mount Koya",
+   "summary": "Kudoyama on the way, then pagoda and courtyard, a temple night and Okunoin at dawn.",
    "months": [
     4,
     5,
@@ -1797,48 +1740,26 @@
    ],
    "days": [
     {
-     "title": "קודויאמה ועלייה",
-     "main": "nara-koya-garan",
-     "also": [
+     "title": "Kudoyama and up",
+     "text": "Stop at Kudoyama for the Sanada Museum and Jison-in, Wednesday to Sunday. Continue by Nankai train and cable car to Koya, and fit in Danjo Garan before 16:30.",
+     "stops": [
+      "nara-koya-garan",
       "kudoyama-jisonin"
-     ],
-     "text": "בבוקר יורדים בקודויאמה למוזיאון סאנאדה ולג'יסון-אין, ימים רביעי עד ראשון. ממשיכים בנאנקאי וברכבל אל קויה ומספיקים את דאנג'ו גאראן לפני 16:30."
+     ]
     },
     {
-     "title": "אוקונואין בבוקר",
-     "main": "nara-koya-okunoin",
-     "also": [],
-     "text": "קמים מוקדם והולכים את השביל הישן מאיצ'י-נו-האשי, כשני קילומטרים. ב-6:00 או ב-10:30 רואים את הנזירים נושאים את הארוחה, וחוזרים באוטובוס."
-    }
-   ]
-  },
-  {
-   "id": "wakayama-day",
-   "title": "יום בוואקאיאמה העיר",
-   "summary": "טירה, ראמן, ומקדש מעל המפרץ. מי שמעדיפה דגים מסיימת את הבוקר בשוק.",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "days": [
-    {
-     "title": "טירה, ראמן ומפרץ",
-     "main": "wakayama-castle",
-     "also": [
-      "wakayama-kimiidera"
-     ],
-     "text": "פותחים בטירה ב-9:00, ארוחת צהריים של ראמן בעיר, ואחר כך רכבת לקימיידרה, כמה קילומטרים דרומה. לפני 16:30 על מרפסת התצפית."
+     "title": "Okunoin in the morning",
+     "text": "Rise early and walk the old path from Ichinohashi, about 2 km. See the monks carry the meal at 6:00 or 10:30, then ride the bus back.",
+     "stops": [
+      "nara-koya-okunoin"
+     ]
     }
    ]
   },
   {
    "id": "shirahama-kumano",
-   "title": "שירהאמה, טאנאבה והונגו",
-   "summary": "יום של צוקים ואמבט, ערב בסמטאות, ויום שני ביער של קומאנו.",
+   "title": "Shirahama, Tanabe and Hongu",
+   "summary": "Cliffs and a bath, an evening in the lanes, then Kumano's forest.",
    "months": [
     3,
     4,
@@ -1848,41 +1769,20 @@
    ],
    "days": [
     {
-     "title": "חוף וסמטאות",
-     "main": "shirahama-coast",
-     "also": [
+     "title": "Coast and lanes",
+     "text": "Lunch at Toretore Market, then bus to the cliffs and Saki-no-yu bath. In the evening take a short train ride to Tanabe, eat in Ajikoji and sleep near the station.",
+     "stops": [
+      "shirahama-coast",
       "shirahama-toretore",
       "tanabe-ajikoji"
-     ],
-     "text": "צהריים בשוק טורטורה, אחר כך באוטובוס לצוקים ולאמבט סאקינו-יו. בערב רכבת קצרה לטאנאבה, אוכלים באג'יקוג'י וישנים ליד התחנה."
+     ]
     },
     {
-     "title": "הונגו",
-     "main": "nara-hongu",
-     "also": [],
-     "text": "אוטובוס בוקר מקיי-טאנאבה, שעה וחצי עד שעתיים. מקדש, השער הגדול, ואם הקו עובר שם גם ביצים ביונומינה. את שעת החזרה בודקים מיד כשמגיעים."
-    }
-   ]
-  },
-  {
-   "id": "nachi-katsuura",
-   "title": "נאצ'י וקאצואורה",
-   "summary": "מפל ופגודה בבוקר, טונה ואמבט במערה אחר הצהריים. למי שכבר ישנה בדרום.",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11
-   ],
-   "days": [
-    {
-     "title": "מפל ומערה",
-     "main": "nara-nachi",
-     "also": [
-      "katsuura-urashima"
-     ],
-     "text": "מקיי-קאצואורה אוטובוס לדאימונזאקה, עולים במדרגות אל המקדש והמפל, וחוזרים באוטובוס. אחר הצהריים סירת ההסעה אל בוקידו, עם כניסה עד 18:00."
+     "title": "Hongu",
+     "text": "Catch a morning bus from Kii-Tanabe, 1.5 to 2 hours. See the shrine and great gate, plus eggs in Yunomine if your line passes. Check the return time on arrival.",
+     "stops": [
+      "nara-hongu"
+     ]
     }
    ]
   }

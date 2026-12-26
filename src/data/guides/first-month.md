@@ -1,7 +1,6 @@
 ---
-title: "30 הימים הראשונים"
-lead: "קודם סים וחדר זמני, אחר כך חדר קבוע, רישום בהגירה, ורק אז חשבון בנק מלא וטלפון רגיל."
-icon: "month"
+title: "Your first 30 days"
+lead: "First a SIM and a temporary room, then a longer-term room, immigration registration, and only then a full bank account and a regular phone plan."
 checked: "2026-12-25"
 sources:
   - {title: "Immigration Act article 36, change of address (Korean)", url: "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031822293", official: true}
@@ -15,134 +14,131 @@ sources:
   - {title: "Living in Korea - Cost of living", url: "https://livinginkorea.vercel.app/guides/daily-life/cost-of-living/", official: false}
   - {title: "Korea Herald - Goshiwon", url: "https://www.koreaherald.com/article/10444124", official: false}
   - {title: "Visit Seoul - Airport to Seoul", url: "https://english.visitseoul.net/airport-to-seoul", official: true}
-  - {title: "HiKorea - הודעה על השעיית הזמנת תורים", url: "https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_GB_CD=BS10&BBS_SEQ=1&NTCCTT_SEQ=2048&locale=ko", official: true}
+  - {title: "HiKorea - Notice on suspended appointment booking", url: "https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_GB_CD=BS10&BBS_SEQ=1&NTCCTT_SEQ=2048&locale=ko", official: true}
   - {title: "Seoul City - Climate Card Plus", url: "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=459855", official: true}
   - {title: "VisitKorea - Apps for travel in Korea", url: "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1594983", official: true}
   - {title: "Lacha - Climate Card short-term passes", url: "https://lacha.co.kr/korea-guide/en/climate-card-foreigner-seoul/", official: false}
   - {title: "The Soul of Seoul - T-money", url: "https://thesoulofseoul.net/where-to-buy-a-tmoney-card-for-korea/", official: false}
-  - {title: "Naver Map guide", url: "https://realkoreatrip.com/how-to-use-naver-map-korea/", official: false}
 ---
 
-הסדר חשוב, כי כל שלב פותח את הבא. קישורים לאתרים שאינם ממשלתיים או רשמיים, כמו מדריכים ובלוגים, הם לנוחות בלבד (לא מקור רשמי).
+Order matters, because each step opens the next. Links to non-government sites, such as guides and blogs, are for convenience only (not an official source).
 
-## התאריכים שלך
+## Your dates
 
-| מתי | מה |
+| When | What |
 | --- | --- |
-| ראשון, 21 בפברואר | את נוחתת. ירח מלא, יום הבורום |
-| שני, 22 בפברואר | משרדים ובנקים פתוחים |
-| שני, 1 במרץ | חג לאומי, משרדים סגורים |
-| שבת, 22 במאי | 90 יום. ==עד אז חייבים להירשם בהגירה==, אז תכווני לתור במרץ |
-| סוף אוגוסט | חצי שנה. מכאן ביטוח הבריאות הלאומי הוא חובה |
+| Sunday 21 February | You land. Full moon, Boreum day |
+| Monday 22 February | Offices and banks open |
+| Monday 1 March | National holiday, offices closed |
+| Saturday 22 May | Day 90. ==You must register with immigration by then==, so aim for an appointment in March |
+| End of August | Six months. National health insurance is compulsory from here |
 
-## יום הנחיתה: מהשדה לעיר
+## Landing day: airport to city
 
-[מטרמינל 1](https://english.visitseoul.net/airport-to-seoul), במחירים של יוני 2026:
+[From Terminal 1](https://english.visitseoul.net/airport-to-seoul), prices as of June 2026:
 
-| אפשרות | זמן | מחיר |
+| Option | Time | Price |
 | --- | --- | --- |
-| רכבת AREX רגילה לתחנת סיאול | כ-59 דקות | ₩4,750 בכרטיס תחבורה |
-| רכבת AREX אקספרס לתחנת סיאול | כ-43 דקות | ₩13,000 |
-| אוטובוס לימוזין | 60 עד 80 דקות | בערך ₩16,000 עד ₩18,000 |
+| AREX all-stop train to Seoul Station | About 59 minutes | ₩4,750 with a transport card |
+| AREX express train to Seoul Station | About 43 minutes | ₩13,000 |
+| Limousine bus | 60 to 80 minutes | About ₩16,000 to ₩18,000 |
 
-הרגילה היא הבחירה הזולה, והיא עוצרת גם בהונגדה. האוטובוס שווה אם יש לך מזוודה כבדה ועוצר ליד החדר.
+The all-stop train is the cheap choice and also stops at Hongdae. The bus is worth it with a heavy suitcase if it stops near your room.
 
-איפה קונים: לרכבת הרגילה במכונות ובחנויות נוחות, לאקספרס אונליין או בדלפק בקומה B1, ולאוטובוס בדלפקים ובמכונות בטרמינל.
+Tickets: machines and convenience stores for the all-stop train, online or the B1 counter for the express, counters and machines in the terminal for the bus.
 
-- **סים:** קני [סים או eSIM נטען בשדה התעופה](https://seoulstart.com/ko/guides/korea-sim-card-guide) עם הדרכון. העדיפי מספר שרשום על שמך, בדיוק כמו בדרכון.
-- **T-money:** כרטיס התחבורה הרגיל. [קונים אותו כבר בשדה](https://thesoulofseoul.net/where-to-buy-a-tmoney-card-for-korea/) וטוענים בתחנות ובחנויות נוחות. שיהיה לך קצת מזומן לטעינה.
-- **חדר:** סעי למקום הלינה הזמני שהזמנת מראש.
+- **SIM:** buy a [prepaid SIM or eSIM at the airport](https://seoulstart.com/ko/guides/korea-sim-card-guide) with your passport. Prefer a number registered in your name, exactly as in your passport.
+- **T-money:** the standard transport card. [Buy it at the airport](https://thesoulofseoul.net/where-to-buy-a-tmoney-card-for-korea/) and top up at stations and convenience stores. Keep a little cash for that.
+- **Room:** go to the temporary place you booked in advance.
 
-> **שימי לב:** eSIM לתיירים [לא תומך באימות זהות](https://seoulstart.com/ko/guides/korea-sim-card-guide) לבנק או לאתרים ממשלתיים.
+> **Careful:** A tourist eSIM [does not support identity verification](https://seoulstart.com/ko/guides/korea-sim-card-guide) for banks or government sites.
 
-אם נחתת בלילה, בדקי שעות לפני הטיסה ותאמי עם מקום הלינה איך נכנסים.
+If you land at night, check transport times before you fly and arrange with your lodging how you get in.
 
-## אפליקציות להתקין
+## Apps to install
 
-- **Naver Map:** ניווט ותחבורה ציבורית. [עובד באנגלית](https://realkoreatrip.com/how-to-use-naver-map-korea/), ו-Google Maps [מוגבל בקוריאה](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1594983).
-- **Papago:** [תרגום טקסט, קול ומצלמה](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1594983). הורידי את חבילת השפה לשימוש בלי רשת.
-- **k.ride:** [מוניות של Kakao לזרים](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1594983), עם כרטיס אשראי זר ותרגום בצ'אט עם הנהג.
+- **Google Maps:** search and public transport work in Korea. As of November 2026 walking and driving directions [did not work there yet](https://en.sedaily.com/economy/2026/11/16/korea-clears-google-to-export-detailed-map-data-after-20), with an upgrade expected during 2027.
+- **Papago:** [text, voice and camera translation](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1594983). Download the language pack for offline use.
+- **k.ride:** [Kakao taxis for foreigners](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1594983), with a foreign credit card and translated chat with the driver.
 
-## כרטיס חודשי לתחבורה
+## Monthly transport pass
 
-כרטיס האקלים הישן (기후동행카드) ל-30 יום הסתיים. במקומו יש [기후동행패스, שמשולב עם K-Pass](https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=459855): לבני 19 עד 39 יש החזר של 30%, ומעל ₩55,000 בחודש מוחזר מה שמעבר לזה. ההנחה היא למי שרשומה כתושבת סיאול בלבד, אז אחרי שיש לך ARC שאלי ב-1330 אם ואיך את יכולה להירשם.
+The old 30-day Climate Card (기후동행카드) has ended. Its replacement is the [Climate Card pass combined with K-Pass](https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=459855): ages 19 to 39 get 30% back, and anything above ₩55,000 a month is refunded. It is only for registered Seoul residents, so once you have your ARC, ask 1330 whether and how you can sign up.
 
-עד אז T-money מספיק. בימים עמוסים אפשר לקנות [כרטיס אקלים קצר](https://lacha.co.kr/korea-guide/en/climate-card-foreigner-seoul/): יום ב-₩5,000, שלושה ימים ב-₩10,000, שבוע ב-₩20,000. הוא לא כולל את הנסיעה לשדה התעופה, ובאייפון אין גרסה לנייד.
+Until then T-money is enough. On busy days you can buy a [short Climate Card](https://lacha.co.kr/korea-guide/en/climate-card-foreigner-seoul/): one day ₩5,000, three days ₩10,000, a week ₩20,000. It does not cover the airport ride, and there is no mobile version on iPhone.
 
-את הכרטיס הפיזי קונים במכונות בתחנות קווים 1 עד 8 ובחנויות נוחות. ספירת הימים מתחילה בטעינה הראשונה, אז טעני ביום שאת באמת נוסעת.
+Buy the physical card from machines at stations on lines 1 to 8 and at convenience stores. The days count from the first top-up, so load it on a day you will travel.
 
-## ימים 2 עד 7: למצוא חדר
+## Days 2 to 7: find a room
 
-גושיוון (고시원) הוא חדר קטן בבניין משותף. במרכז סיאול המחיר [בערך ₩400,000 עד ₩500,000 לחודש, והקירות דקים](https://www.koreaherald.com/article/10444124) (נכון ל-2025). תראי את החדר לפני שאת משלמת.
+A goshiwon (고시원) is a small room in a shared building. In central Seoul it costs [about ₩400,000 to ₩500,000 a month, and the walls are thin](https://www.koreaherald.com/article/10444124) (as of 2025). See the room before you pay.
 
-איפה מחפשים: כתבי 고시원 ב-Naver Map ליד התחנה שנוחה לך, התקשרי או תעברי ברגל, וקבעי ביקור.
+To find one, search 고시원 on Google Maps near a station that suits you, call or walk in, and arrange a viewing.
 
-מה לבדוק בביקור:
+Check on your visit:
 
-- **חלון:** יש? נפתח? פונה החוצה או למסדרון?
-- **רעש:** תעמדי בשקט דקה. שאלי על שעות שקט.
-- **מנעול:** בדלת החדר ובכניסה לבניין.
-- **קומה לנשים:** יש נפרדת? גם המקלחות והשירותים?
-- **חוזה:** בכתב, עם תנאי ביטול והחזר. [ההמלצה הרשמית](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf) היא לא לוותר על זה.
-- **רישום כתובת:** ==שאלי במפורש אם אפשר להירשם בכתובת ולקבל אישור מגורים== (숙소제공확인서).
+- **Window:** is there one? Does it open? Does it face outside or the corridor?
+- **Noise:** stand quietly for a minute. Ask about quiet hours.
+- **Lock:** on your door and on the building entrance.
+- **Women's floor:** is it separate? Showers and toilets too?
+- **Contract:** in writing, with cancellation and refund terms. The [official advice](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf) is not to skip it.
+- **Address registration:** ==ask directly whether you can register at the address and get proof of residence== (숙소제공확인서).
 
-> **טיפ:** אם שכר הדירה מעל ₩300,000 בחודש, [יש חובה לדווח על השכירות במרכז הקהילתי תוך 30 יום](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf). שאלי את בעל המקום אם זה חל על החדר.
+> **Tip:** If rent is over ₩300,000 a month, [the lease must be reported at the community centre within 30 days](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf). Ask the owner whether this applies to your room.
 
-לפני שמשלמים פיקדון:
+Before paying a deposit:
 
-- בקשי את שם בעל המקום ואת הכתובת המלאה בקוריאנית.
-- צלמי את החדר ביום הכניסה.
-- שמרי קבלה או אישור העברה על כל תשלום.
+- Ask for the owner's name and the full address in Korean.
+- Photograph the room on the day you move in.
+- Keep a receipt or transfer confirmation for every payment.
 
-## ימים 3 עד 14: הגירה
+## Days 3 to 14: immigration
 
-מי שנשארת יותר מ-90 יום [חייבת להירשם תוך 90 יום מהכניסה](https://www.incheon.go.kr/en/EN050102) ולקבל תעודת תושב (ARC). אל תחכי, כי בלעדיה הרבה דברים תקועים.
+If you stay more than 90 days you [must register within 90 days of entry](https://www.incheon.go.kr/en/EN050102) and get an Alien Registration Card (ARC). Do not wait, because many things are stuck without it.
 
-> **שימי לב:** ==ההזמנה המקוונת ב-HiKorea מושעית כרגע למי שעוד לא רשומה==. בינתיים [מגיעים בלי תור](https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_GB_CD=BS10&BBS_SEQ=1&NTCCTT_SEQ=2048&locale=ko) ללשכת ההגירה שאחראית על הכתובת שלך. נכון לדצמבר 2026 לא ידוע מתי ההזמנה תחזור.
+> **Careful:** ==Online booking on HiKorea is currently suspended for people not yet registered==. Meanwhile you [go without an appointment](https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_GB_CD=BS10&BBS_SEQ=1&NTCCTT_SEQ=2048&locale=ko) to the immigration office responsible for your address. As of December 2026 there is no date for booking to return.
 
-מה עושים:
+1. Open HiKorea and check whether appointments are back. If so, book one.
+2. If not, go to the office early in the morning without one, and expect a long wait.
+3. Your office depends on your district (구). Seoul has three, listed below. Unsure? Call 1345, and you may have to wait on the line.
 
-1. פתחי את HiKorea ובדקי אם התורים חזרו. אם כן, קבעי תור.
-2. אם לא, לכי ללשכה מוקדם בבוקר, בלי תור, וקחי בחשבון המתנה ארוכה.
-3. הלשכה נקבעת לפי הרובע (구) שבו את גרה. בסיאול יש שלוש, והן ברשימה למטה. יש ספק? התקשרי ל-1345, ואולי תצטרכי לחכות על הקו.
+- **Southern office** (subway line 5, Magok station): Mapo, Seodaemun, Yeongdeungpo, Gangseo, Yangcheon, Guro and Geumcheon. 서울특별시 강서구 마곡서1로 48
+- **Sejongno branch** (subway line 1, Jonggak station): Jongno, Jung, Eunpyeong, Dongdaemun, Jungnang, Dobong, Seongbuk, Gangbuk and Nowon. 서울특별시 종로구 종로 38
+- **Main office** (subway line 5, Omokgyo station): Yongsan, Seongdong, Gwangjin, Gangnam, Seocho, Songpa, Gangdong, Dongjak and Gwanak. 서울특별시 양천구 목동동로 151
 
-- **הלשכה הדרומית** (מטרו קו 5, תחנת מאגוק): למאפו, סודאמון, יונגדונגפו, קאנגסו, יאנגצ'ון, קורו וגומצ'ון. 서울특별시 강서구 마곡서1로 48
-- **סניף סג'ונגנו** (מטרו קו 1, תחנת ג'ונגגאק): לג'ונגנו, ג'ונג, אונפיונג, דונגדמון, ג'ונגנאנג, דובונג, סונגבוק, קאנגבוק ונואון. 서울특별시 종로구 종로 38
-- **הלשכה הראשית** (מטרו קו 5, תחנת אומוקגיו): ליונגסאן, סונגדונג, קוואנגג'ין, גנגנאם, סוצ'ו, סונגפא, קאנגדונג, דונגג'אק וקוואנאק. 서울특별시 양천구 목동동로 151
+This split follows [a Korean Ministry of Justice page](https://moj.go.kr/bbs/immigration/47/426384/download.do). Check with 1345 before you travel there, because areas change.
 
-החלוקה היא [לפי דף של משרד המשפטים הקוריאני](https://moj.go.kr/bbs/immigration/47/426384/download.do). תבדקי ב-1345 לפני שנוסעים, כי אזורים משתנים.
+[What to bring](https://seoulstart.com/ko/guides/arc-registration-guide):
 
-[מה להביא](https://seoulstart.com/ko/guides/arc-registration-guide):
+- Passport, plus copies of the photo page and visa.
+- A passport photo.
+- Proof of address: lease or proof of residence.
+- A fee of [₩35,000](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf) in cash.
 
-- דרכון, וצילום של עמוד התמונה והוויזה.
-- תמונת פספורט.
-- הוכחת כתובת: חוזה שכירות או אישור מגורים.
-- אגרה של [₩35,000](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf) במזומן.
+The card usually arrives after a few weeks. If you move, [report it within 15 days](https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031822293) of the move.
 
-הכרטיס מגיע בדרך כלל אחרי כמה שבועות. עברת דירה? [מדווחים תוך 15 יום](https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031822293) מיום המעבר.
+> **Tip:** Before you go, photograph every document and keep a printed copy too. If something is missing, you will at least know exactly what to bring next time.
 
-> **טיפ:** לפני שאת הולכת להגירה, צלמי כל מסמך ושמרי גם עותק מודפס. אם חסר משהו, לפחות תדעי בדיוק מה להביא בפעם הבאה.
+## Days 14 to 30: bank and phone
 
-## ימים 14 עד 30: בנק וטלפון
+For a bank account bring your [passport, ARC if you have it, a Korean number in your name, proof of address and a document explaining why you are in Korea](https://kowork.kr/blog/Opening-Bank-Account-as-Foreigner). Before the ARC you will usually get an account with limits on withdrawals and transfers, and some banks will not open one at all. Keep some cash until then.
 
-לחשבון בנק מביאים [דרכון, ARC אם יש, מספר קוריאני על שמך, הוכחת כתובת ומסמך שמסביר למה את בקוריאה](https://kowork.kr/blog/Opening-Bank-Account-as-Foreigner). לפני ה-ARC תקבלי לרוב חשבון עם הגבלות על משיכות והעברות, ויש בנקים שלא יפתחו בכלל. עד אז תשאירי קצת מזומן.
+With an ARC you can swap the prepaid SIM for a [monthly plan or a cheap virtual carrier](https://seoulstart.com/ko/guides/korea-sim-card-guide) (알뜰폰). You also need a Korean payment method, so open the account first. Register the line under the name on your ARC.
 
-אחרי שיש ARC אפשר להחליף את הסים הנטען ל[מסלול חודשי או לחברה וירטואלית זולה](https://seoulstart.com/ko/guides/korea-sim-card-guide) (알뜰폰). צריך גם אמצעי תשלום קוריאני, אז קודם פתחי חשבון. רשמי את הקו על השם שמופיע ב-ARC.
+## Before your first shift
 
-## לפני משמרת ראשונה
+If you plan to work, the [official rules](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf) are up to 25 hours a week and a written contract. The 2027 minimum wage is [₩10,700 an hour](https://www.epickor.com/blog/561). Tax, health insurance and pension come out of your pay, so keep your payslips.
 
-אם את מתכננת לעבוד, הכללים [הרשמיים](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf) הם עד 25 שעות בשבוע, וחוזה עבודה בכתב. שכר המינימום ב-2027 הוא [₩10,700 לשעה](https://www.epickor.com/blog/561). מהתלוש יורדים מס, ביטוח בריאות ופנסיה, אז שמרי את התלושים.
+## Money in month one
 
-## כסף בחודש הראשון
+For a frugal month in Korea, count on [₩1.2 to ₩1.5 million](https://livinginkorea.vercel.app/guides/daily-life/cost-of-living/). The first month also has one-off costs such as the ARC fee and a SIM, so leave a margin.
 
-בחודש חסכוני בקוריאה תחשבי על [₩1.2 עד ₩1.5 מיליון בחודש](https://livinginkorea.vercel.app/guides/daily-life/cost-of-living/). בחודש הראשון יש גם הוצאות חד פעמיות כמו אגרת ה-ARC וסים, אז השאירי מרווח.
+## Later: health insurance
 
-## אחר כך: ביטוח בריאות
+From the seventh month [national health insurance is compulsory](https://www.nhis.or.kr/english/wbheaa02900m01.do), on an H-1 visa too. In 2026 the minimum was [₩158,630 a month](https://www.epickor.com/blog/492). Budget for it, and do not count on an exemption for private insurance without an answer from NHIS.
 
-מהחודש השביעי [ביטוח הבריאות הלאומי הוא חובה](https://www.nhis.or.kr/english/wbheaa02900m01.do), גם בוויזה H-1. ב-2026 המינימום היה [₩158,630 בחודש](https://www.epickor.com/blog/492). תקצבי את זה מראש, ואל תבני על פטור בגלל ביטוח פרטי בלי תשובה מ-NHIS.
+## Numbers to save
 
-## מספרים לשמור
+Israeli embassy in Seoul: [+82-2-3210-8500, info@seoul.mfa.gov.il](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf). The official Korean guide suggests you consider registering with your embassy.
 
-שגרירות ישראל בסיאול: [+82-2-3210-8500, info@seoul.mfa.gov.il](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf). המדריך הקוריאני הרשמי מציע לשקול להירשם אצל השגרירות שלך.
-
-[112 משטרה, 119 אמבולנס וכיבוי, 1330 קו התיירות, 1345 הגירה](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140042).
+[112 police, 119 ambulance and fire, 1330 tourist helpline, 1345 immigration](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140042).

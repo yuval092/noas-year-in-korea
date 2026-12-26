@@ -1,7 +1,6 @@
 ---
-title: "קיי-פופ, דרמות ובילוי"
-lead: "יש לך שנה, אז לא צריך לרדוף. עוקבים אחרי ההודעות של הלהקה שאת אוהבת, ובינתיים יש צילומים, אתרי דרמה וקריוקי."
-icon: "night"
+title: "K-pop, dramas and fun"
+lead: "You have a year, so no need to chase. Follow your group's announcements, and meanwhile there are sets, drama locations and karaoke."
 checked: "2026-12-25"
 sources:
   - {title: "Seoul Mediahub: HiKR Ground (Korean)", url: "https://mediahub.seoul.go.kr/archives/2017923", official: true}
@@ -13,55 +12,53 @@ sources:
   - {title: "Suncheon city tourism booklet (PDF)", url: "https://new.suncheon.go.kr/tour/common/file/suncheon_tour_comprehensive_booklet_eng.pdf", official: true}
 ---
 
-## תוכניות מוזיקה
+## Music shows
 
-Music Bank, Inkigayo ודומיהן מצולמות מול קהל, אבל לא מוכרים אליהן כרטיס רגיל. להקות מפרסמות [הודעת השתתפות](https://weverse.io/txt/notice/37431) בפלטפורמת המעריצים שלהן, כמו Weverse, לכל הקלטה בנפרד.
+Music Bank, Inkigayo and the like are filmed with an audience, but no ordinary tickets are sold. Groups post a [participation notice](https://weverse.io/txt/notice/37431) on their fan platform, such as Weverse, for each recording.
 
-- בחרי להקה אחת או שתיים והפעילי התראות.
-- קראי כל הודעה עד הסוף: מה צריך להחזיק (חברות במועדון, אלבום), איזו תעודה, ואיפה מתייצבים.
-- קחי בחשבון שעות המתנה, לפעמים בשעות משונות.
+- Pick one or two groups and turn on notifications.
+- Read each notice to the end: what you must hold (fan club membership, album), which ID and where to report.
+- Expect hours of waiting, sometimes at odd times.
 
-התנאים משתנים מהקלטה להקלטה, ולכן אין כאן כלל אחד. **מי שמוכרת לך "כניסה מובטחת" בפרטי, תעברי הלאה.**
+Terms change with each recording, so there is no single rule. **If someone privately sells you "guaranteed entry", walk away.**
 
-## פאנסיינים וחנויות אלבומים
+## Fansigns and album shops
 
-בשיחות וידאו ובאירועי חתימה לרוב נכנסים להגרלה דרך קניית אלבומים בחנות מסוימת. כל אלבום הוא כרטיס בהגרלה ולא הבטחה. קבעי תקציב מראש, כי זה הבור שהכי קל ליפול אליו. לפני קנייה בדקי בהודעה שזרים יכולים להשתתף ואיזו תעודה דורשים.
+Video calls and signing events are usually a lottery entered by buying albums at a particular shop. Each album is a lottery entry, not a promise, and it adds up very fast. Before buying, check the notice says foreigners can take part and which ID is needed.
 
-## כרטיסים להופעות
+## Concert tickets
 
-מחפשים קודם אצל המוכר שמופיע בהודעה הרשמית, למשל NOL (לשעבר Interpark) או Melon. פתחי חשבון והשלימי אימות זמן רב לפני יום המכירה, והביאי דרכון לאיסוף. אל תקני מספסרים: כרטיס על שם מישהי אחרת עלול להיפסל בכניסה.
+Look first at the seller named in the official notice, such as NOL (formerly Interpark) or Melon. Open an account and verify it well before sale day, and bring your passport for pickup. Do not buy from scalpers: a ticket in someone else's name may be refused at the door.
 
-## להגיע לבד
+## Going alone
 
-אירועי מעריצים הם מקום נוח לבוא אליו לבד: יש על מה לדבר עם מי שעומדת לידך בתור. קחי סוללה ניידת, מים ושכבה חמה או מניפה לפי העונה, ובדקי מראש איך חוזרים אם זה נגמר מאוחר. אל תעקבי אחרי אידולים לבתים, לשדות תעופה או לחזרות. זה פוגע בהם, ובאירועים מסוימים גם מוציאים על זה מהרשימה.
+Fan events are easy to attend solo: you have something to talk about with whoever is next in the queue. Take a power bank, water, and a warm layer or a fan by season, and check your way home if it ends late. Do not follow idols to homes, airports or rehearsals. It hurts them, and some events remove people for it.
 
-## בחינם ובקלות
+## Free and easy
 
-- **[הייקר גראונד](/kr/seoul-west/seoul-hikr-ground/):** בקומה השנייה יש [תפאורות לצילום קליפ קיי-פופ](https://mediahub.seoul.go.kr/archives/2017923), בחינם. שלישי עד ראשון מ-10:00.
-- **[הונגדה](/kr/seoul-west/seoul-hongdae-busking/):** [הופעות רחוב](https://korean.visitseoul.net/attractions/HONGDAE-R1/KOPidz0r2), כולל ריקודי קאבר.
-- **קפה יום הולדת (생일카페):** מעריצים משתלטים על בית קפה לכמה ימים לכבוד אידול. מוצאים דרך חשבונות מעריצים. כניסה לרוב עם הזמנת משקה.
-- **שיעור ריקוד:** חפשי "K-pop dance class" בהונגדה ובגנגנאם, ובקשי שיעור ניסיון למתחילות.
+- **[HiKR Ground](/kr/seoul-west/seoul-hikr-ground/):** the 2nd floor has [K-pop music video sets](https://mediahub.seoul.go.kr/archives/2017923), free. Tuesday to Sunday from 10:00.
+- **[Hongdae](/kr/seoul-west/seoul-hongdae-busking/):** [street performances](https://korean.visitseoul.net/attractions/HONGDAE-R1/KOPidz0r2), including cover dances.
+- **Birthday café (생일카페, saengil kape):** fans take over a café for a few days for an idol. Find them through fan accounts. Entry usually means ordering a drink.
+- **Dance class:** search "K-pop dance class" in Hongdae and Gangnam, and ask for a beginner trial.
 
-## אתרי צילום ששווים נסיעה
+## Locations worth the trip
 
-| איפה | למה |
+| Where | Why |
 | --- | --- |
-| [באדארי, אינצ'ון](/kr/incheon/incheon-baedari/) | סמטת ספרים מהדרמה Goblin |
-| [ג'ומונג'ין](/kr/east-coast/gangneung-jumunjin/) | תחנת האוטובוס של BTS מול הים |
-| [סונצ'ון](/kr/south-coast/suncheon-drama-set/) | רחובות שנות ה-60 עד ה-80, עם מדים להשכרה |
+| [Baedari, Incheon](/kr/incheon/incheon-baedari/) | Book alley from the drama Goblin |
+| [Jumunjin](/kr/east-coast/gangneung-jumunjin/) | The BTS bus stop by the sea |
+| [Suncheon](/kr/south-coast/suncheon-drama-set/) | 1960s-80s streets, with uniforms for hire |
 
-באדארי הוא חצי יום מסיאול. לשני האחרים תבני על טיול של יום שלם ויותר, ותשלבי עם האזור ולא רק עם הצילום.
+Baedari is half a day from Seoul. The other two need a full day or more, so combine them with the area around.
 
-## תיאטרון, וובטון וקולנוע
+## Theatre, webtoons and cinema
 
-- **דאהאנגנו (대학로):** רובע התיאטראות הקטנים. יש הפקות עם כתוביות באנגלית, אבל לא כולן, אז בדקי לפני הקנייה. למחזמר גדול אותו כלל.
-- **וובטון:** הקריאה מהטלפון היא תרגול קוריאנית מצוין, כי התמונה מסבירה חצי. בחנויות מנהוואה (만화카페) משלמים לפי זמן ונשכבים עם ערימה.
-- **קולנוע:** סרט קוריאני לא מגיע אוטומטית עם כתוביות באנגלית. חפשי הקרנה שמסומנת English subtitles, ואל תניחי.
+- **Daehangno (대학로):** the small theatre district. Some productions have English surtitles, not all, so check before buying. Same for big musicals.
+- **Webtoons:** reading on your phone is great Korean practice, since the pictures explain half. In comic cafés (만화카페, manhwa kape) you pay by time and lounge with a stack.
+- **Cinema:** Korean films do not automatically have English subtitles. Look for a screening marked English subtitles.
 
-## PC bang וקריוקי
+## PC bang and karaoke
 
-**PC בנג (PC방)** הוא אולם מחשבים בתשלום לפי זמן, ואפשר להזמין אוכל לעמדה. בחלק מהמקומות ייתכן שההרשמה תבקש מספר קוריאני, אז שאלי בדלפק.
+A **PC bang (PC방)** is a computer hall paid by time, where you can order food to your seat. Some may ask for a Korean number to register, so ask at the desk.
 
-**קוין נוראבאנג (코인노래방):** תא קטן, משלמים לפי שיר, [מ-₩500](https://www.ivisitkorea.com/coin-noraebang-guide/). ==ללכת לבד זה רגיל לגמרי==, וזו אולי התרפיה הכי זולה בעיר.
-
-> **טיפ:** שמרי בצד תקציב חודשי ל"מעריצות" בנפרד מהאוכל. ככה הופעה גדולה היא תוכנית ולא תאונה.
+**Coin noraebang (코인노래방):** a small booth paid by the song, [from ₩500](https://www.ivisitkorea.com/coin-noraebang-guide/). Going alone is completely normal, and it may be the cheapest therapy in town.

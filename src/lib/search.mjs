@@ -1,25 +1,20 @@
 import MiniSearch from 'minisearch';
-const F={'ך':'כ','ם':'מ','ן':'נ','ף':'פ','ץ':'צ'};
-const norm=t=>t.normalize('NFKD').replace(/[\u0591-\u05C7]/g,'').normalize('NFC').replace(/[ךםןףץ]/g,c=>F[c]).replace(/["'׳״’`]/g,'').toLowerCase();
-const col=w=>w.replace(/וו/g,'ו').replace(/יי/g,'י');
-const SYN={'בתי':'בית','מסעדות':'מסעדה','ערים':'עיר','אמא':'','נשים':'אישה'};const SY=Object.fromEntries(Object.entries(SYN).map(([a,b])=>[col(norm(a)),col(norm(b))]));
-export const variants=w=>{const o=new Set();let x=w;for(let i=0;i<4;i++){const c=col(x);o.add(c);if(SY[c])o.add(SY[c]);if(x.length>3&&/[הת]$/.test(x))o.add(col(x.replace(/ו?ת$|ה$/,'')));if(!(x.length>3&&/^[ובהלכמש]/.test(x)))break;x=x.slice(1)}return[...o].filter(z=>z.length>1||/[\uac00-\ud7a3\u4e00-\u9fff]/.test(z))};
-export const tok=t=>norm(t).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
-// Korean to Latin letters, so "bibimbap" or "tteokbokki" finds the dish by its Korean name
+const strip=t=>t.normalize('NFKD').replace(/[\u0300-\u036f\u0591-\u05C7]/g,'').normalize('NFC').replace(/['’`"״׳]/g,'').toLowerCase();
+export const tok=t=>strip(t).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+const stem=w=>w.length>4&&/^[a-z]+$/.test(w)?w.replace(/ies$/,'y').replace(/(s|x|ch|sh)es$/,'$1').replace(/([^s])s$/,'$1'):w;
+const STOP=new Set('the a an of to in on at for and or is are my i me how do does what where can get with it be you your'.split(' '));
+// everyday words → the words the site uses
+const SYN={subway:['metro','line','transit','t-money','tmoney'],metro:['subway','t-money'],underground:['subway'],bus:['buses'],room:['goshiwon'],apartment:['goshiwon','room','deposit'],flat:['goshiwon','room'],rent:['goshiwon','room','deposit'],housing:['goshiwon','room'],goshiwon:['room'],doctor:['clinic','hospital'],pharmacy:['clinic','medicine'],sick:['doctor','clinic'],medicine:['pharmacy'],pill:['medicine'],laundry:['washing'],sim:['phone','esim'],phone:['sim'],atm:['cash','bank'],money:['cash','bank'],veggie:['vegetarian'],veg:['vegetarian'],vegan:['vegetarian'],kosher:['chabad'],shabbat:['chabad'],seder:['passover'],pesach:['passover'],bath:['hot','spring','onsen'],spa:['hot','spring','onsen','jjimjilbang'],sauna:['jjimjilbang'],onsen:['hot','spring'],blossom:['cherry'],sakura:['cherry','blossom'],leaves:['autumn'],foliage:['autumn'],snow:['winter'],beach:['coast'],hike:['trail','mountain'],hiking:['trail','mountain'],police:['112'],ambulance:['119'],emergency:['112','119'],embassy:['israel'],arc:['registration'],residence:['registration'],job:['work'],wage:['work'],friends:['meeting','people'],club:['going','bar'],bar:['going','out'],post:['ems','parcel','send'],haircut:['hair'],airport:['incheon','arex','limousine'],taxi:['taxis'],ramen:['ramyeon','noodles'],bbq:['grill','samgyeopsal','galbi'],barbecue:['samgyeopsal','galbi'],chicken:['jjimdak','chimaek'],karaoke:['noraebang'],passport:['visa']};
 const I=['g','kk','n','d','tt','r','m','b','pp','s','ss','','j','jj','ch','k','t','p','h'],V=['a','ae','ya','yae','eo','e','yeo','ye','o','wa','wae','oe','yo','u','wo','we','wi','yu','eu','ui','i'],E=['','k','k','k','n','n','n','t','l','k','m','l','l','l','p','l','m','p','p','t','t','ng','t','t','k','t','p','t'];
 const MV={1:'g',2:'kk',4:'n',7:'d',8:'r',16:'m',17:'b',19:'s',20:'ss',22:'j',23:'ch',24:'k',25:'t',26:'p'};
-export const roman=t=>t.replace(/[\uac00-\ud7a3]+/g,w=>{const c=[...w].map(x=>{const n=x.charCodeAt(0)-0xac00;return[Math.floor(n/588),Math.floor(n%588/28),n%28]});return c.map(([a,b,d],i)=>{const nx=c[i+1];const pv=c[i-1];const on=a===5&&pv&&pv[2]===8?'l':I[a];return on+V[b]+(nx&&nx[0]===11&&MV[d]?MV[d]:E[d])}).join('')});
-// what people type in English for dishes that are listed in Hebrew
-const EN={ramen:'ראמן',sushi:'סושי',udon:'אודון',soba:'סובה',gyoza:'גיוזה',mandu:'מאנדו',okonomiyaki:'אוקונומיאקי',takoyaki:'טאקויאקי',tempura:'טמפורה',tonkatsu:'טונקאצו',onsen:'אונסן',hanok:'האנוק',temple:'מקדש',palace:'ארמון',market:'שוק',beach:'חוף',coffee:'קפה',cafe:'קפה',boba:'בועות',hanbok:'האנבוק',visa:'ויזה'};
-// 전주비빔밥 is also found as 비빔밥
-const tails=t=>t.replace(/[\uac00-\ud7a3]{4,}/g,w=>[w,...Array.from({length:w.length-2},(_,i)=>w.slice(i+1)).filter(x=>x.length>=2)].join(' '));const geresh=t=>t.replace(/[׳’`]/g,"'").toLowerCase();
-const fold=t=>col(norm(t)).replace(/ג/g,'ק').replace(/ט/g,'ת').replace(/ק+/g,'ק').replace(/(?<=.)א/g,'');
-export function makeIndex(docs){const m=new MiniSearch({idField:'i',fields:['t','n','s','g'],storeFields:['t','n','s','k','u','c','l','e'],tokenize:tok,processTerm:variants});m.addAll(docs.map((d,i)=>({...d,n:/[\uac00-\ud7a3]/.test(d.n||'')?`${d.n} ${roman(tails(d.n))}`:d.n,i})));m.folded=docs.map((d,i)=>({...d,i,f:tok(d.t).map(fold)}));return m}
-export function find(m,q){const w=tok(q);if(!w.length)return[];const go=mode=>m.search({combineWith:mode,queries:w.map(x=>({combineWith:'OR',prefix:x.length>1||/[\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff]/.test(x),fuzzy:x.length>5?.15:false,boost:{t:4,n:3,g:1.5},tokenize:y=>[y],processTerm:y=>y,queries:[...variants(x),...(EN[x]?variants(norm(EN[x])):[])]}))});let r=go('AND');
- // the exact name as written, with its geresh, comes first; a region named that way comes before everything
- const g=geresh(q.trim());const ex=t=>{const x=' '+geresh(t).replace(/[^\p{L}\p{N}']+/gu,' ')+' ';return x.includes(` ${g} `)?2:x.includes(' '+g)?1:0};
- // forgives ג/ק, ט/ת, a missing א and an added "gung"
- const F=w.map(x=>fold(x).replace(/(?<=.{4})קונק$/,'')).filter(x=>x.length>2);const hits=F.length?m.folded.filter(d=>F.every(x=>d.f.some(y=>y===x||(x.length>3&&y.startsWith(x))))).slice(0,20).map(d=>({...d,id:d.i,score:1})).sort((a,b)=>(b.k==='אזור')-(a.k==='אזור')):[];
- if(r.length){const o=r.map(x=>{const y=ex(x.t);return{...x,hit:y,score:x.score*(y===2?3:y?1.6:1)*(y&&x.k==='אזור'?20:1)}}).sort((a,b)=>b.score-a.score);if(o.some(x=>x.hit)||!/[א-ת]/.test(q)||!hits.length)return o;const ids=new Set(hits.map(x=>x.id));return[...hits,...o.filter(x=>!ids.has(x.id))]}
- if(hits.length)return hits;
- r=go('OR').slice(0,10);return r}
+// Korean to Latin letters, so "bibimbap" finds the dish by its Korean name
+export const roman=t=>t.replace(/[\uac00-\ud7a3]+/g,w=>{const c=[...w].map(x=>{const n=x.charCodeAt(0)-0xac00;return[Math.floor(n/588),Math.floor(n%588/28),n%28]});return c.map(([a,b,d],i)=>{const nx=c[i+1],pv=c[i-1];const on=a===5&&pv&&pv[2]===8?'l':I[a];return on+V[b]+(nx&&nx[0]===11&&MV[d]?MV[d]:E[d])}).join('')});
+const tails=t=>t.replace(/[\uac00-\ud7a3]{4,}/g,w=>[w,...Array.from({length:w.length-2},(_,i)=>w.slice(i+1)).filter(x=>x.length>=2)].join(' '));
+const cjk=/[\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff]/;
+// doc: {t title, n other names, s line, g text, k kind, u url, a drawing}
+const W={Region:3.2,Country:3.4,Area:2.6,Guide:1.5,Living:1.7,Task:1.2,Place:1.25,Food:1,Route:.8,Festival:1};
+export function makeIndex(docs){const m=new MiniSearch({idField:'i',fields:['t','n','s','g'],storeFields:['t','s','k','u','a','l','c'],tokenize:tok,processTerm:w=>STOP.has(w)?null:stem(w)});m.addAll(docs.map((d,i)=>({...d,i,n:/[\uac00-\ud7a3]/.test(d.n||'')?`${d.n} ${roman(tails(d.n))}`:d.n})));return m}
+export function find(m,q){const all=tok(q).filter(w=>!STOP.has(w));if(!all.length)return[];const boost={t:6,n:4,s:2,g:1};
+ const one=w=>({combineWith:'OR',boost,queries:[{queries:[w],prefix:w.length>1||cjk.test(w),fuzzy:w.length>5&&!cjk.test(w)?.2:false,processTerm:stem,tokenize:x=>[x]},...(SYN[w]||SYN[stem(w)]?[{queries:(SYN[w]||SYN[stem(w)]).map(stem),boost:{t:2.4,n:1.4,s:.9,g:.35},prefix:false}]:[])]});
+ const go=c=>m.search({combineWith:c,queries:all.map(one)},{weights:{fuzzy:.25,prefix:.55}});let r=go('AND');if(!r.length)r=go('OR').slice(0,12);
+ const g=strip(q.trim());return r.map(x=>{const t=strip(x.t),l=strip(x.l||'');const ex=t===g||l===g?4:t.startsWith(g+' ')||t.startsWith(g)?1.8:(' '+t).includes(' '+g)?1.35:1;return{...x,score:x.score*(W[x.k]||1)*ex}}).sort((a,b)=>b.score-a.score)}

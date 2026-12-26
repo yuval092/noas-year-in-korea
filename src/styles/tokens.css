@@ -1,0 +1,12 @@
+/* Every colour, size and radius of the site. A new theme = a new set of these values. */
+:root{
+ --ink:#141416;--graphite:#1F1F22;--slate:#2A2A2E;--slate-2:#35353B;--line:#ffffff14;
+ --rose:#E3A1B2;--rose-deep:#B4667D;--rose-wash:#3A2830;--rose-wash-2:#4C3640;--on-rose:#2A1219;
+ --celadon:#8FB8A8;--celadon-deep:#5F8778;--lantern:#E8C48E;--blossom:#F3D3DA;--cream:#F1E8E3;
+ --text:#F4F1F2;--text-2:#B0ABB0;--text-3:#928D94;
+ --land:#26262B;--sea:#15171C;
+ --round:ui-rounded,"SF Pro Rounded","Nunito Variable",system-ui,sans-serif;
+ --read:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter Variable",system-ui,"Apple SD Gothic Neo","Hiragino Sans","PingFang TC","Noto Sans CJK KR","Malgun Gothic",sans-serif;
+ --edge:20px;--r-sheet:24px;--r-list:18px;--r-btn:14px;
+ --bar:62px;--bar-gap:calc(max(12px,env(safe-area-inset-bottom) - 8px));--top:calc(env(safe-area-inset-top) + 48px);
+ --ease:cubic-bezier(.32,.72,0,1);color-scheme:dark}

@@ -1,999 +1,1122 @@
 {
  "id": "kr",
- "tagline": "שנה שלמה לפי העונות: שלג וקרח, פריחה, קיץ דביק ושלכת",
- "intro": [
-  "תחשבי על קוריאה כארבע עונות ולא כרשימה של ערים. האביב והסתיו הם הזמן לצאת רחוק: ג'ונג'ו, קיונגג'ו, אנדונג, החוף הדרומי. ביולי ובאוגוסט חם, לח וגשום כמעט בכל מקום, אז שווה להוריד הילוך ולבחור מוזיאונים, בתי קפה וערבים. בחורף קר, ואז פסטיבלי הקרח והאורות עושים את העבודה.",
-  "סיאול היא בסיס נוח, אבל אל תתני לה לבלוע את כל השנה. יום ארוך או סוף שבוע פעם בכמה שבועות מספיקים כדי לראות הרבה. דבר גדול אחד ביום, והשאר לאט. שני חגים תסמני ביומן כבר עכשיו, כי הם משנים את כל התכנון סביבם: צ'וסוק, 14-16 בספטמבר, וסולאל, שחל שוב בסוף ינואר 2028.",
-  "את התאריכים של פסטיבלים באביב ובסתיו קחי כהערכה, כי רובם עוד לא פורסמו ל-2027. כשמתקרבים למועד, אתר הפסטיבל הוא שקובע. פריחה ושלכת זזות בכמה ימים משנה לשנה, אז אל תסגרי טיול שלם על תאריך אחד. תשאירי לעצמך גם שבועות ריקים, בשביל מקומות שתשמעי עליהם ממקומיים."
+ "tagline": "A year by season: ice, blossom, sticky summer, autumn colour",
+ "intro": "Think of Korea as four seasons, not a list of cities. Go far in spring and autumn, slow down in the wet summer heat, and use Seoul as a base without letting it swallow your year.",
+ "best": "Best in April, May and October. July and August are hot, humid and rainy.",
+ "months": [
+  {
+   "m": 1,
+   "headline": "Ice, lights and hot soup",
+   "text": "Cold. Time for ice fishing in Gangwon, chestnuts in Gongju, dried persimmons in Sangju and lanterns in Seoul. Dress in layers and plan each day around somewhere warm to eat.",
+   "avoid": null
+  },
+  {
+   "m": 2,
+   "headline": "You land as winter ends",
+   "text": "Still cold. You arrive on the 21st, after Seollal and most winter festivals. Meanwhile there are museums, covered markets and cafes.",
+   "avoid": "Going out without a warm coat"
+  },
+  {
+   "m": 3,
+   "headline": "Blossom starts in the south",
+   "text": "Slowly warming. Mid-month brings plum in Gwangyang and sansuyu in Gurye, then cherry begins down south, usually around 28 March in Busan. Mornings are still cold.",
+   "avoid": null
+  },
+  {
+   "m": 4,
+   "headline": "Cherry blossom moves north",
+   "text": "Good travel weather. Cherry usually reaches Jeonju around 3 April, Gangneung on the 4th and Seoul on the 8th. Great for villages, palaces and long days outside.",
+   "avoid": "Weekends at famous blossom spots"
+  },
+  {
+   "m": 5,
+   "headline": "Lotus lanterns and mild days",
+   "text": "One of the easiest months to get around. Buddha's Birthday on 13 May suits temples and lanterns. Early holidays cluster, so book ahead or go after them.",
+   "avoid": "Theme parks on Children's Day"
+  },
+  {
+   "m": 6,
+   "headline": "Before the rains",
+   "text": "Warmer and getting humid. Use early June for trips you keep postponing, as July is harder. Evenings at markets and streams beat midday. Carry an umbrella.",
+   "avoid": null
+  },
+  {
+   "m": 7,
+   "headline": "Heat, humidity and rain",
+   "text": "Plan small: one place in the morning, air conditioning at midday, a market after sunset. Museums, workshops and cafes help. For cooler air, try Hokkaido in Japan.",
+   "avoid": "Long walks at midday"
+  },
+  {
+   "m": 8,
+   "headline": "A month to rest",
+   "text": "Still hot and wet. Stay indoors, drink water all day and plan October. Dizziness or nausea means cool down and drink; call 119 if it persists. 14-16 August is a long weekend, so cool places fill up.",
+   "avoid": "Villages without shade in the heat"
+  },
+  {
+   "m": 9,
+   "headline": "Chuseok and early autumn",
+   "text": "The heat eases slowly. Chuseok falls on 14-16 September: book early to travel, or stay put. Andong's mask dance festival usually starts late in the month.",
+   "avoid": "Travelling at Chuseok without a ticket"
+  },
+  {
+   "m": 10,
+   "headline": "Festival month",
+   "text": "Fairly dry, comfortable and packed with festivals. Leaves start turning in the mountains, at Seoraksan around 20 October by the 2026 forecast. Pick two or three events.",
+   "avoid": null
+  },
+  {
+   "m": 11,
+   "headline": "Autumn colour down south",
+   "text": "Cool and pleasant for short walks. Colour reaches Naejangsan around 4 November and Hallasan around the 6th, by the 2026 forecast. The lower paths and temples are enough.",
+   "avoid": null
+  },
+  {
+   "m": 12,
+   "headline": "Lights and year's end",
+   "text": "Properly cold. Light and ice festivals begin, and Seoul glows at night. Jeonju celebrates midnight on the 31st and Ulsan greets the sunrise. Book that night early.",
+   "avoid": null
+  }
  ],
  "around": [
   {
-   "title": "רכבות מהירות: אפליקציה אחת",
-   "text": "מספטמבר 2026 כרטיסים לרכבות המהירות המאוחדות (KTX ו-SRT) נמכרים רק באפליקציה Korail+ (코레일+) ובאתר קוראיל. למשתמשים זרים חלון ההזמנה הוא חודשיים מראש. לפני סוף שבוע עמוס או חג, תזמיני מוקדם.",
+   "title": "Fast trains: one app",
+   "text": "Since September 2026, KTX and SRT tickets are sold only on the Korail+ app and the Korail website. Foreign users can book two months ahead. Book early before busy weekends and holidays.",
    "url": "https://www.hankyung.com/article/202608029616i"
   },
   {
-   "title": "אוטובוסים בין ערים",
-   "text": "לאוטובוסי האקספרס יש את אתר Kobus, שאמור לקבל כרטיסי אשראי זרים מאוגוסט 2026. באפליקציה Tmoney GO עדיין עובדים רק כרטיסים קוריאניים. באוטובוסים הבין-עירוניים הרגילים אפשרות דומה תוכננה לספטמבר 2026, אז אל תבני עליה בלי לבדוק.",
+   "title": "Buses between cities",
+   "text": "The Kobus express bus site was due to accept foreign cards from August 2026. Tmoney GO still takes only Korean cards. A similar change for intercity buses was planned for September 2026, so check first.",
    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/07/01/tourists-to-south-korea-can-book-express-bus-tickets-using-foreign-issued-cards-from-august"
   },
   {
-   "title": "T-money וההנחה החודשית",
-   "text": "לנסיעות יומיות קחי כרטיס T-money וטעני במזומן. כרטיס האקלים של 30 יום (기후동행카드) הופסק. במקומו יש 기후동행패스, שמחזיר כסף אחרי הנסיעה: לבני 19 עד 39 יש החזר של 30%, ומעל ₩55,000 בחודש מוחזר מה שמעבר לזה. הוא מיועד למי שרשומה כתושבת סיאול.",
+   "title": "T-money and monthly discount",
+   "text": "Top up a T-money card with cash for daily rides. The new Climate Pass refunds 30% for ages 19-39, plus anything above ₩55,000 a month. It is for registered Seoul residents.",
    "url": "https://www.make2t.kr/2026/12/climate-card-2027-youth-cost.html"
   },
   {
-   "title": "מפות ומוניות",
-   "text": "בקוריאה Naver Map ו-KakaoMap עובדות טוב יותר מ-Google Maps, אז תורידי אחת מהן כבר ביום הראשון. למוניות משתמשים ב-Kakao T. הרבה נהגים לא מדברים אנגלית, אז עדיף להזין את היעד באפליקציה.",
+   "title": "Maps and taxis",
+   "text": "Google Maps handles search and public transport in Korea. As of November 2026 walking and driving directions did not work there yet; an upgrade was expected during 2027. For taxis use Kakao T.",
    "url": "https://lametaylim.com/en/south-korea/tips/"
   },
   {
-   "title": "טיסה לג'ג'ו",
-   "text": "מגימפו (GMP) לג'ג'ו יש טיסות ישירות לאורך היום, בערך שעה ורבע, בין השאר של Korean Air ו-T'way. גימפו קרוב לעיר הרבה יותר מאינצ'ון. תשווי מחירים, כי בין שעה לשעה יש הבדל."
+   "title": "Flying to Jeju",
+   "text": "Direct flights run all day from Gimpo to Jeju, about 1 hour 15 minutes, with Korean Air and T'way among others. Gimpo is much closer to town than Incheon. Compare departure times.",
+   "url": null
   },
   {
-   "title": "אולונגדו (울릉도)",
-   "text": "אין דרך לקפוץ לשם ליום. מסיאול נוסעים ברכבת או באוטובוס לנמל ומשם במעבורת, בסך הכול בערך 7 עד 9 שעות לכיוון. תבני על כמה לילות, ותשאירי יום פנוי למקרה שהים יבטל הפלגה."
+   "title": "Ulleungdo island",
+   "text": "No day trip. From Seoul take a train or bus to the port, then a ferry, about 7 to 9 hours each way. Plan several nights and a spare day for cancelled sailings.",
+   "url": null
   },
   {
-   "title": "טיסות זולות ליפן ולטאיוואן",
-   "text": "לאוסקה טסות מאינצ'ון Jin Air ו-Peach, בערך שעתיים. לטאיפיי יש מאינצ'ון את Tigerair Taiwan, ומגימפו את Eastar Jet לשדה סונגשאן שבתוך העיר. גם מבוסאן טסים ישר לטאיפיי. בתעריפים הזולים תבדקי מה כלול בכבודה."
+   "title": "Flights to Japan and Taiwan",
+   "text": "Jin Air and Peach fly Incheon to Osaka, about 2 hours. To Taipei, Tigerair Taiwan flies from Incheon and Eastar Jet from Gimpo to central Songshan. Busan flies direct too. Check baggage allowance.",
+   "url": null
   },
   {
-   "title": "מעבורת בוסאן-פוקואוקה",
-   "text": "רק ה-New Camellia מפליגה בקו: יוצאת מבוסאן ב-22:30 ומגיעה ב-7:30. כרטיס זול לכיוון אחד עולה ₩150,000 לפני אגרות, אז טיסה יכולה לצאת משתלמת יותר. המעבורת המהירה בוטלה. מ-13 עד 28 באפריל 2027 אין הפלגות.",
+   "title": "Busan to Fukuoka ferry",
+   "text": "Only the New Camellia sails: 22:30 from Busan, arriving 7:30. A basic one-way ticket is ₩150,000 before fees, so flying may suit better. No sailings 13-28 April 2027.",
    "url": "https://www.epickor.com/blog/536"
   },
   {
-   "title": "מדריך התחבורה הרשמי",
-   "text": "ארגון התיירות הקוריאני הכין מדריך באנגלית לרכבות, לימוזינות מהשדה, רכבת תחתית, אוטובוסים ומוניות. יש בו טבלה איפה כרטיס אשראי זר עובד ושני תרשימי מסלול מהשדה. חפשי אותו ב-VISITKOREA.",
+   "title": "Official transport guide",
+   "text": "The Korea Tourism Organization has an English guide to trains, airport limousines, subway, buses and taxis, showing where foreign cards work and two airport routes. Look on VISITKOREA.",
    "url": "https://view.asiae.co.kr/en/article/2026052920314392477"
   },
   {
-   "title": "נסיעות בחגים",
-   "text": "צ'וסוק (14-16 בספטמבר) וסולאל (בסוף ינואר 2028) הם ימים שבהם חצי מדינה בדרכים. או שתסגרי כרטיסים הרבה לפני, או שתישארי בעיר ותטיילי ברגל.",
+   "title": "Holiday travel",
+   "text": "At Chuseok (14-16 September) and Seollal (late January 2028) half the country is on the move. Book well ahead, or stay in town and explore on foot.",
    "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027"
   }
  ],
  "practical": [
   {
-   "title": "כסף ותשלום",
-   "text": "כרטיס אשראי עובד כמעט בכל מקום, אבל תחזיקי מזומן לשווקים ולטעינת T-money. כשמושכים כסף, חפשי כספומט Global ATM ותסרבי להמרה לשקלים.",
+   "title": "Paying and cash",
+   "text": "Cards work almost everywhere, but carry cash for markets and T-money top-ups. To withdraw money, look for a Global ATM and decline conversion into shekels.",
    "url": "https://lametaylim.com/en/south-korea/tips/"
   },
   {
-   "title": "סים ו-eSIM",
-   "text": "eSIM או סים מקומי זולים יותר מנדידה של חברה ישראלית, והקליטה טובה. אם את נשארת שנה, כדאי לעבור למסלול מקומי כשתהיה לך תעודת תושב (ARC).",
+   "title": "SIM and eSIM",
+   "text": "A local SIM or eSIM beats roaming on an Israeli plan, and coverage is good. Staying a year, move to a local plan once you have your Alien Registration Card.",
    "url": "https://lametaylim.com/en/south-korea/tips/"
   },
   {
-   "title": "כניסה לקוריאה",
-   "text": "לפני הנחיתה ממלאים e-Arrival Card בחינם, עד 3 ימים מראש. אם ב-2027 את נכנסת בלי ויזה, תבדקי ב-k-eta.go.kr אם ישראל פטורה מ-K-ETA. אם לא, מגישים לפחות 72 שעות לפני הטיסה, ₩10,000.",
+   "title": "Entering Korea",
+   "text": "Fill in the free e-Arrival Card up to 3 days ahead. Entering visa-free in 2027, check k-eta.go.kr whether Israel is exempt. If not, apply at least 72 hours before flying, ₩10,000.",
    "url": "https://lametaylim.com/en/south-korea/tips/"
   },
   {
-   "title": "נימוסים שבאמת חשובים",
-   "text": "חולצים נעליים בבתים, במסעדות שיושבים בהן על הרצפה, באולמות מקדש ובבתי הארחה. מושבי העדיפות בקצות הקרון נשארים פנויים גם כשצפוף. לא משאירים טיפ. כסף, כרטיס או כוס מגישים ומקבלים בשתי ידיים.",
+   "title": "Manners that matter",
+   "text": "Take shoes off in homes, floor-seating restaurants, temple halls and guesthouses. Leave priority seats empty, even when crowded. No tipping. Give and receive money, cards and cups with both hands.",
    "url": "https://koreafirsthand.com/korean-etiquette/"
   },
   {
-   "title": "יום סגור בארמונות",
-   "text": "ארמון קיונגבוקגונג (경복궁) סגור בימי שלישי. אם יום שלישי הוא חג, הוא פתוח ונסגר ביום החול הראשון שאחרי החג. לכל ארמון ומוזיאון יש יום סגירה משלו, אז תציצי לפני שיוצאים.",
+   "title": "Palace closing days",
+   "text": "Gyeongbokgung closes on Tuesdays. If Tuesday is a holiday it opens, then closes the next working day. Every palace and museum has its own closing day, so check first.",
    "url": "https://www.heritage.go.kr/heri/html/HtmlPage.do?pg=%2Fpalaces%2Fwatch_info%2FpalacesRoyalGuide.jsp&pageNo=2_1_2_0"
   },
   {
-   "title": "עזרה בשפה וחירום",
-   "text": "קו התיירות 1330 עונה באנגלית. לתרגום תפריטים ושלטים יש את Papago. משטרה: 112. אמבולנס וכיבוי אש: 119.",
+   "title": "Language help and emergencies",
+   "text": "The 1330 tourist line answers in English. Papago translates menus and signs. Police: 112. Ambulance and fire: 119.",
    "url": "https://lametaylim.com/en/south-korea/tips/"
   },
   {
-   "title": "לוח השנה של 2027",
-   "text": "יום העבודה (1 במאי) ויום החוקה (17 ביולי) הם חגים, ושניהם נופלים בשבת עם יום חלופי ביום שני. תתחשבי בזה כשאת מזמינה לסופי שבוע ארוכים.",
+   "title": "The 2027 calendar",
+   "text": "Labour Day (1 May) and Constitution Day (17 July) are holidays. Both fall on Saturday, with a substitute Monday off. Remember this when booking long weekends.",
    "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027"
   }
  ],
  "holidays": [
   {
-   "name": "סולאל, ראש השנה הקוריאני",
+   "name": "Seollal, Lunar New Year",
    "local": "설날",
-   "date": "6-8 בפברואר 2027, ו-9 בפברואר יום חלופי",
+   "date": "6-8 February 2027, substitute day 9 February",
    "month": 2,
-   "confirmed": true,
-   "text": "ב-2027 זה עוד לפני הנחיתה שלך, והסולאל שתחווי חל בסוף ינואר 2028. זה החג המשפחתי הגדול: רכבות ואוטובוסים בין ערים מתמלאים, וחלק מהעסקים הקטנים עשויים לסגור. תכנני ימים רגועים בעיר ותקני אוכל מראש.",
+   "text": "Yours will be late January 2028. Trains and buses fill and small businesses may close. Plan quiet city days and buy food ahead.",
    "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027"
   },
   {
-   "name": "יום תנועת העצמאות",
+   "name": "Independence Movement Day",
    "local": "삼일절",
-   "date": "1 במרץ 2027 (שני)",
+   "date": "1 March 2027 (Monday)",
    "month": 3,
-   "confirmed": true,
-   "text": "חג לאומי שמציין את תנועת העצמאות של 1919. יוצא סוף שבוע של שלושה ימים, אז צפי ליותר אנשים ברכבות.",
+   "text": "Marks the 1919 independence movement. It makes a three-day weekend, so expect busier trains.",
    "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027"
   },
   {
-   "name": "יום העבודה",
+   "name": "Labour Day",
    "local": "노동절",
-   "date": "1 במאי 2027, יום חלופי ב-3 במאי",
+   "date": "1 May 2027, substitute day 3 May",
    "month": 5,
-   "confirmed": true,
-   "text": "שלושה ימי מנוחה ברצף. אם את רוצה לצאת מהעיר, תזמיני לינה ורכבת מראש.",
+   "text": "Three days off in a row. To leave town, book your bed and train ahead.",
    "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027"
   },
   {
-   "name": "יום הילדים",
+   "name": "Children's Day",
    "local": "어린이날",
-   "date": "5 במאי 2027 (רביעי)",
+   "date": "5 May 2027 (Wednesday)",
    "month": 5,
-   "confirmed": true,
-   "text": "פארקי שעשועים וגני חיות יהיו עמוסים במשפחות. עדיף לשמור אותם ליום אחר.",
+   "text": "Theme parks and zoos fill with families. Save them for another day.",
    "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027"
   },
   {
-   "name": "יום הולדתו של בודהה",
+   "name": "Buddha's Birthday",
    "local": "부처님오신날",
-   "date": "13 במאי 2027 (חמישי)",
+   "date": "13 May 2027 (Thursday)",
    "month": 5,
-   "confirmed": true,
-   "text": "זה היום ללכת למקדש. לקראתו תולים פנסי לוטוס צבעוניים, ובערב זה הכי יפה לצילום.",
+   "text": "The day to visit a temple. Coloured lotus lanterns go up beforehand and look lovely in the evening.",
    "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027"
   },
   {
-   "name": "יום הזיכרון",
+   "name": "Memorial Day",
    "local": "현충일",
-   "date": "6 ביוני 2027 (ראשון)",
+   "date": "6 June 2027 (Sunday)",
    "month": 6,
-   "confirmed": true,
-   "text": "יום לזכר הנופלים, באווירה שקטה. נופל ביום ראשון, כך שכמעט לא תרגישי בו בתכנון.",
+   "text": "A quiet day remembering the fallen. It lands on a Sunday, so it barely affects plans.",
    "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027"
   },
   {
-   "name": "יום החוקה",
+   "name": "Constitution Day",
    "local": "제헌절",
-   "date": "17 ביולי 2027, יום חלופי ב-19 ביולי",
+   "date": "17 July 2027, substitute day 19 July",
    "month": 7,
-   "confirmed": true,
-   "text": "סוף שבוע ארוך באמצע הקיץ החם. אם יוצאים, אז למקום ממוזג או צפוני יחסית, ומזמינים מראש.",
+   "text": "A long weekend in the heat. Go somewhere air-conditioned or further north, and book ahead.",
    "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027"
   },
   {
-   "name": "יום השחרור",
+   "name": "Liberation Day",
    "local": "광복절",
-   "date": "15 באוגוסט 2027, יום חלופי ב-16 באוגוסט",
+   "date": "15 August 2027, substitute day 16 August",
    "month": 8,
-   "confirmed": true,
-   "text": "מציין את השחרור מהשלטון היפני. עוד סוף שבוע ארוך, בחום של אוגוסט. מוזיאון להיסטוריה הוא בחירה טובה.",
+   "text": "Marks liberation from Japanese rule. A hot long weekend, when a history museum is a good choice.",
    "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027"
   },
   {
-   "name": "צ'וסוק, חג הקציר",
+   "name": "Chuseok, harvest festival",
    "local": "추석",
-   "date": "14-16 בספטמבר 2027",
+   "date": "14-16 September 2027",
    "month": 9,
-   "confirmed": true,
-   "text": "החג הגדול השני. התחבורה בין ערים עמוסה מאוד וחלק מהמקומות עשויים לסגור. או שמזמינים מוקדם, או שנשארים ונהנים מעיר רגועה יותר.",
+   "text": "The second big family holiday. Transport is very busy and some places may close. Book early or enjoy a calmer city.",
    "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027"
   },
   {
-   "name": "יום ייסוד האומה",
+   "name": "National Foundation Day",
    "local": "개천절",
-   "date": "3 באוקטובר 2027, יום חלופי ב-4 באוקטובר",
+   "date": "3 October 2027, substitute day 4 October",
    "month": 10,
-   "confirmed": true,
-   "text": "סוף שבוע ארוך בתחילת עונת הפסטיבלים של הסתיו. לינה בעיירות פסטיבל נתפסת מהר.",
+   "text": "A long weekend as autumn festivals begin. Beds in festival towns go fast.",
    "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027"
   },
   {
-   "name": "יום ההנגול",
+   "name": "Hangul Day",
    "local": "한글날",
-   "date": "9 באוקטובר 2027, יום חלופי ב-11 באוקטובר",
+   "date": "9 October 2027, substitute day 11 October",
    "month": 10,
-   "confirmed": true,
-   "text": "חג האלפבית הקוריאני. שוב שלושה ימים ברצף, שבוע אחרי הקודם, אז אוקטובר דורש תכנון.",
+   "text": "Celebrates the Korean alphabet. A second long weekend in a row, so plan October carefully.",
    "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027"
   },
   {
-   "name": "חג המולד",
+   "name": "Christmas",
    "local": "기독탄신일",
-   "date": "25 בדצמבר 2027, יום חלופי ב-27 בדצמבר",
+   "date": "25 December 2027, substitute day 27 December",
    "month": 12,
-   "confirmed": true,
-   "text": "חג רשמי. יוצא סוף שבוע ארוך, ורחובות מוארים ובתי קפה יהיו מלאים בערב.",
+   "text": "A public holiday and long weekend. Lit streets and cafes are full in the evening.",
    "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027"
   }
  ],
  "festivals": [
   {
    "id": "hwacheon-ice",
-   "name": "פסטיבל דג הקרח בהוואצ'ון",
+   "name": "Hwacheon Ice Fishing Festival",
+   "where": "Hwacheon, Gangwon",
+   "when": "Usually January. The 2027 edition, 9-31 January, ends before you land",
+   "text": "The biggest, best-known ice fishing festival, built around sancheoneo, a mountain trout. Expect big crowds.",
+   "tip": "Go on a weekday morning with layers, thick socks and non-slip shoes.",
    "local": "얼음나라화천 산천어축제",
    "en": "Hwacheon Sancheoneo Ice Festival",
-   "where": "הוואצ'ון, גאנגוון",
-   "region": "gangwon-inland",
    "months": [
     1
    ],
-   "when": "9-31 בינואר 2027, 9:00-18:00. ב-2027 זה לפני הנחיתה שלך, אבל הפסטיבל חוזר בדרך כלל בינואר.",
-   "confirmed2027": true,
    "type": "snow",
-   "text": "פסטיבל חורף על קרח סביב דג הסנצ'ון, סוג של טרוטה הרים. זה הגדול והמוכר מבין פסטיבלי הדיג בקרח, אז צפי להמון. בואי ביום חול ובבוקר, עם שכבות, גרביים עבות ונעליים שלא מחליקות.",
+   "region": "gangwon-inland",
    "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp?pCurrentPage=6"
   },
   {
    "id": "pyeongchang-trout",
-   "name": "פסטיבל הטרוטה בפיונגצ'אנג",
+   "name": "Pyeongchang Trout Festival",
+   "where": "Pyeongchang, Gangwon",
+   "when": "Next winter. The 2027 edition, 8 January to 9 February, ends before you land",
+   "text": "Trout fishing through the ice, with a season that stretches into February. Keep it for the following winter.",
+   "tip": null,
    "local": "평창송어축제",
    "en": "Pyeongchang Trout Festival",
-   "where": "פיונגצ'אנג, גאנגוון",
-   "region": "gangwon-inland",
    "months": [
     1,
     2
    ],
-   "when": "8 בינואר עד 9 בפברואר 2027, 9:00-17:00",
-   "confirmed2027": true,
    "type": "snow",
-   "text": "דיג טרוטות על קרח, עם חלון שנמשך לתוך פברואר. ב-2027 הוא נגמר לפני שאת נוחתת, אז הוא מועמד לחורף הבא.",
+   "region": "gangwon-inland",
    "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp?pCurrentPage=6"
   },
   {
    "id": "pocheon-winter",
-   "name": "פסטיבל החורף בעמק בקאון",
+   "name": "Baegun Valley Winter Festival",
+   "where": "Pocheon, Gyeonggi",
+   "when": "A winter event. The edition ending 9 February 2027 is over before you land",
+   "text": "A winter festival in a mountain valley in northern Gyeonggi, fairly close to Seoul. A day of ice and snow without sleeping over.",
+   "tip": "Dress warmly; it is colder than the city.",
    "local": "포천백운계곡 동장군축제",
    "en": "Pocheon Baegun Valley Dongjanggun Festival",
-   "where": "פוצ'ון, גיונגגי",
-   "region": "around-seoul",
    "months": [
     1,
     2
    ],
-   "when": "24 בדצמבר 2026 עד 9 בפברואר 2027, 9:00-17:00",
-   "confirmed2027": true,
    "type": "snow",
-   "text": "פסטיבל חורף בעמק הררי בצפון מחוז גיונגגי, קרוב יחסית לסיאול. זו אפשרות ליום של קרח ושלג בלי לישון בחוץ. קר שם יותר מבעיר, אז תתלבשי בהתאם. ב-2027 זה נגמר לפני הנחיתה שלך.",
+   "region": "around-seoul",
    "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp?pCurrentPage=6"
   },
   {
    "id": "cheorwon-ice-walk",
-   "name": "הליכה על הקרח בנהר האנטאן",
+   "name": "Hantan River Ice Trek",
+   "where": "Cheorwon, near the border",
+   "when": "A winter event. The 2027 edition, 16 January to 14 February, ends before you land",
+   "text": "Walk the frozen river between rock walls. It is a walk, not a sport, and plans can change if a warm winter leaves thin ice.",
+   "tip": "Choose a short section and wear shoes with good grip.",
    "local": "철원 한탄강 얼음트레킹 축제",
    "en": "Cheorwon Hantangang Ice Trekking Festival",
-   "where": "צ'ורוון, ליד הגבול",
-   "region": "dmz",
    "months": [
     1,
     2
    ],
-   "when": "16 בינואר עד 14 בפברואר 2027. הפרטים עוד עשויים להשתנות.",
-   "confirmed2027": true,
    "type": "snow",
-   "text": "הולכים על הנהר הקפוא בין קירות סלע. זו הליכה ולא ספורט, אבל היא על קרח, אז בחרי קטע קצר ונעליים עם אחיזה טובה. אם החורף חם והקרח דק, התוכנית יכולה להשתנות. ב-2027 זה נגמר שבוע לפני שאת נוחתת.",
+   "region": "dmz",
    "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp?pCurrentPage=7"
   },
   {
    "id": "yangpyeong-ice",
-   "name": "פסטיבל הטרוטה בקרח ביאנגפיונג",
+   "name": "Yangpyeong Ice Fishing Festival",
+   "where": "Yangpyeong, Gyeonggi",
+   "when": "5 December 2026 to 7 March 2027",
+   "text": "An unusually long winter fishing festival, handy if you miss the others. It should still be running when you land.",
+   "tip": "Late in the season, check online that the ice is open.",
    "local": "양평빙송어축제",
    "en": "Yangpyeong Ice Fishing Festival",
-   "where": "יאנגפיונג, גיונגגי",
-   "region": "around-seoul",
    "months": [
     1,
     2,
     3
    ],
-   "when": "5 בדצמבר 2026 עד 7 במרץ 2027",
-   "confirmed2027": true,
    "type": "snow",
-   "text": "פסטיבל דיג חורפי ארוך במיוחד, עד תחילת מרץ. נוח כגיבוי אם פספסת את השאר. כשתנחתי הוא עוד אמור להתקיים, אבל בסוף העונה תבדקי באתר שהקרח פתוח.",
+   "region": "around-seoul",
    "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp?pCurrentPage=7"
   },
   {
    "id": "busan-oncheon-lights",
-   "name": "אורות על נחל אונצ'ון",
+   "name": "Oncheoncheon Light Festival",
+   "where": "Dongnae, Busan",
+   "when": "A winter event. This edition, ending 10 February 2027, is over before you land",
+   "text": "Winter lights along a neighbourhood stream in Busan. A short, flat evening walk, not a whole day.",
+   "tip": "Pair it with dinner in Dongnae.",
    "local": "온천천 빛축제",
    "en": "Oncheoncheon Light Festival",
-   "where": "דונגנה, בוסאן",
-   "region": "busan",
    "months": [
     1,
     2
    ],
-   "when": "18 בדצמבר 2026 עד 10 בפברואר 2027",
-   "confirmed2027": true,
    "type": "lights",
-   "text": "תאורת חורף לאורך נחל שכונתי בבוסאן. זה טיול ערב קצר ושטוח. שלבי עם ארוחת ערב באזור דונגנה ואל תבני על זה יום שלם. בחורף 2027 האורות כבים לפני שתגיעי.",
+   "region": "busan",
    "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp?pCurrentPage=7"
   },
   {
-   "id": "seoul-lantern",
-   "name": "פסטיבל הפנסים של סיאול",
-   "local": "서울빛초롱축제",
-   "en": "Seoul Lantern Festival",
-   "where": "אזור נחל צ'ונגיצ'ון, ג'ונגנו",
-   "region": "seoul-historic",
-   "months": [
-    12,
-    1
-   ],
-   "when": "11 בדצמבר 2026 עד 31 בינואר 2027, 18:00-23:00",
-   "confirmed2027": true,
-   "type": "lights",
-   "text": "פנסים ומיצבי אור במרכז העיר, בערבים. קל לשלב אחרי יום בארמונות. בסופי שבוע צפוף, אז ביום חול יהיה לך נעים יותר. הוא חוזר בדרך כלל כל חורף, אז גם אם ב-2027 תפספסי, יהיה עוד אחד.",
-   "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp?pCurrentPage=6"
-  },
-  {
    "id": "gongju-chestnut",
-   "name": "ערמונים קלויים בגונגג'ו",
+   "name": "Gongju Roasted Chestnut Festival",
+   "where": "Gongju",
+   "when": "Usually January. The 2027 edition, 20-24 January, is before you land",
+   "text": "A small winter festival around roasted chestnuts in an old capital of the Baekje kingdom.",
+   "tip": "Combine it with the fortress and royal tombs.",
    "local": "겨울공주 군밤축제",
    "en": "Gongju Roasted Chestnut Festival",
-   "where": "גונגג'ו",
-   "region": "chungcheong",
    "months": [
     1
    ],
-   "when": "20-24 בינואר 2027. ב-2027 זה לפני הנחיתה שלך, אבל הפסטיבל חוזר בדרך כלל בינואר.",
-   "confirmed2027": true,
    "type": "food",
-   "text": "פסטיבל קטן של חורף סביב ערמונים קלויים, בעיר שהייתה בירה של ממלכת באקג'ה. שווה לחבר ביקור במבצר ובקברים המלכותיים עם משהו חם ביד.",
+   "region": "chungcheong",
    "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp?pCurrentPage=5"
   },
   {
    "id": "sangju-persimmon",
-   "name": "פסטיבל האפרסמון המיובש בסאנגג'ו",
+   "name": "Sangju Dried Persimmon Festival",
+   "where": "Sangju, North Gyeongsang",
+   "when": "Usually January. The 2027 edition, 22-24 January, is before you land",
+   "text": "Three days around gotgam, sweet and chewy dried persimmon, in a town foreign visitors rarely reach. Good for tasting.",
+   "tip": "Buy a small pack to take home.",
    "local": "상주곶감축제",
    "en": "Sangju Dried Persimmon Festival",
-   "where": "סאנגג'ו, צפון קיונגסאנג",
-   "region": "andong",
    "months": [
     1
    ],
-   "when": "22-24 בינואר 2027. ב-2027 זה לפני הנחיתה שלך, אבל הפסטיבל חוזר בדרך כלל בינואר.",
-   "confirmed2027": true,
    "type": "food",
-   "text": "שלושה ימים סביב גוטגאם (곶감), אפרסמון מיובש, מתוק ולעיס. זה אירוע מקומי בעיר שתיירים זרים כמעט לא מגיעים אליה. טוב לטעימות ולקנייה של חבילה קטנה.",
+   "region": "andong",
    "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp?pCurrentPage=5"
   },
   {
-   "id": "ganjeolgot-sunrise",
-   "name": "זריחה ראשונה בכף גאנג'ולגוט",
-   "local": "간절곶 해맞이",
-   "en": "Ganjeolgot Sunrise Festival",
-   "where": "אולג'ו, אולסאן",
-   "region": "ulsan",
-   "months": [
-    12,
-    1
-   ],
-   "when": "31 בדצמבר 2026 עד 1 בינואר 2027. כל שנה בסוף דצמבר.",
-   "confirmed2027": true,
-   "type": "culture",
-   "text": "קוריאנים יוצאים לראות את הזריחה הראשונה של השנה, וזה אחד המקומות שעושים מזה אירוע לילה שלם. קר מאוד ועמוס. אם זה מעניין אותך ב-31 בדצמבר 2027, סדרי הסעה חזרה מראש.",
-   "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp?pCurrentPage=3"
-  },
-  {
-   "id": "jeonju-new-year",
-   "name": "ערב השנה החדשה בג'ונג'ו",
-   "local": "전주제야축제",
-   "en": "Jeonju New Year's Eve Festival",
-   "where": "ג'ונג'ו",
-   "region": "jeonju",
-   "months": [
-    12
-   ],
-   "when": "כל שנה בליל 31 בדצמבר. ב-2026 זה 21:00-0:10, לפני הנחיתה שלך, אז התור שלך הוא סוף 2027.",
-   "confirmed2027": true,
-   "type": "culture",
-   "text": "חגיגת חצות בעיר האוכל, לילה שקל לשלב עם יום בכפר ההאנוק. תזמיני מקום לישון הרבה לפני, כי לצאת מהעיר אחרי חצות קשה בלי רכב.",
-   "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp?pCurrentPage=3"
-  },
-  {
    "id": "gwangyang-plum",
-   "name": "פריחת השזיף בגוואנגיאנג",
+   "name": "Gwangyang Plum Blossom Festival",
+   "where": "Gwangyang, South Jeolla",
+   "when": "Usually mid-March",
+   "text": "White and pink plum orchards, the first sign of spring. Roads jam at weekends. The lower part of the paths is enough for photos.",
+   "tip": "Leave early and go on a weekday.",
    "local": "광양매화축제",
    "en": "Gwangyang Maehwa Festival",
-   "where": "גוואנגיאנג, דרום ג'ולה",
-   "region": "south-coast",
    "months": [
     3
    ],
-   "when": "בדרך כלל באמצע מרץ",
-   "confirmed2027": false,
    "type": "flowers",
-   "text": "מטעי שזיף יפני (מאהווה) בלבן וורוד, ראשוני האביב. בסופי שבוע הדרכים נתקעות, אז צאי מוקדם וביום חול. לכי רק את החלק התחתון של השבילים, זה מספיק לתמונות.",
+   "region": "south-coast",
    "url": "https://kr.trip.com/blog/National_Flowerfestival_Info/"
   },
   {
    "id": "gurye-sansuyu",
-   "name": "פריחת הסאנסויו בגורייה",
+   "name": "Gurye Sansuyu Flower Festival",
+   "where": "Gurye, South Jeolla",
+   "when": "Usually mid-March",
+   "text": "Whole villages turn yellow with sansuyu, a flowering dogwood. It is calmer and more rural than the cherry festivals.",
+   "tip": "Buses between villages are sparse, so check the return times on arrival.",
    "local": "구례 산수유 꽃축제",
    "en": "Gurye Sansuyu Flower Festival",
-   "where": "גורייה, דרום ג'ולה",
-   "region": "jirisan",
    "months": [
     3
    ],
-   "when": "בדרך כלל באמצע מרץ",
-   "confirmed2027": false,
    "type": "flowers",
-   "text": "כפרים שלמים נצבעים בצהוב מפריחת הקרנית (סאנסויו). זה רגוע וכפרי יותר מפסטיבלי הדובדבן. התחבורה בין הכפרים דלילה, אז בדקי את שעות האוטובוס חזרה כשאת מגיעה.",
+   "region": "jirisan",
    "url": "https://kr.trip.com/blog/National_Flowerfestival_Info/"
   },
   {
    "id": "jinhae-cherry",
-   "name": "פסטיבל הדובדבן בג'ינהה",
+   "name": "Jinhae Cherry Blossom Festival",
+   "where": "Jinhae, Changwon",
+   "when": "Usually late March to early April",
+   "text": "One of Korea's most famous blossom events, in a navy port town. Beautiful and equally packed. If crowds drain you, pick Gyeongju or Gangneung instead.",
+   "tip": "Go early on a weekday.",
    "local": "진해군항제",
    "en": "Jinhae Gunhangje Festival",
-   "where": "ג'ינהה, צ'אנגוון",
-   "region": "changwon-gimhae",
    "months": [
     3,
     4
    ],
-   "when": "בדרך כלל מסוף מרץ לתחילת אפריל",
-   "confirmed2027": false,
    "type": "flowers",
-   "text": "אחד מאירועי הפריחה המפורסמים בקוריאה, בעיר נמל של חיל הים. יפה מאוד והמוני באותה מידה. אם הולכים, אז ביום חול ומוקדם בבוקר. אם קהל מעייף אותך, תוותרי ולכי לקיונגג'ו או לקאנגנונג.",
+   "region": "changwon-gimhae",
    "url": "https://www.insight.co.kr/news/547516"
   },
   {
    "id": "jeju-wangbeot",
-   "name": "פריחת המלך בג'ג'ו",
+   "name": "Jeju Cherry Blossom Festival",
+   "where": "Jeonnong-ro, Jeju City",
+   "when": "Usually late March",
+   "text": "Celebrates the large king cherry trees along Jeonnong-ro. Worth it only if you are already on the island, as the short dates do not always match the bloom.",
+   "tip": null,
    "local": "제주왕벚꽃축제",
    "en": "Jeju Cherry Blossom Festival",
-   "where": "רחוב ג'ונונג, העיר ג'ג'ו",
-   "region": "jeju",
    "months": [
     3,
     4
    ],
-   "when": "בדרך כלל בסוף מרץ",
-   "confirmed2027": false,
    "type": "flowers",
-   "text": "חגיגת פריחה של עצי הדובדבן המלכותיים לאורך רחוב ג'ונונג. כדאי רק אם את כבר באי באותם ימים, כי התאריך קצר והפריחה לא תמיד מתואמת איתו.",
+   "region": "jeju",
    "url": "https://www.insight.co.kr/news/547516"
   },
   {
    "id": "gyeongju-cherry",
-   "name": "דובדבנים בקיונגג'ו",
+   "name": "Gyeongju Cherry Blossom",
+   "where": "Stone wall road near Daereungwon",
+   "when": "Usually late March or early April",
+   "text": "Blossom along a stone wall beside royal burial mounds. History and flowers on a short, flat walk.",
+   "tip": "At weekends, sleep in town and go early.",
    "local": "경주 벚꽃축제",
    "en": "Gyeongju Cherry Blossom Festival",
-   "where": "דרך חומת האבן ליד דרֶאונגוון",
-   "region": "gyeongju",
    "months": [
     3,
     4
    ],
-   "when": "בדרך כלל בסוף מרץ או תחילת אפריל",
-   "confirmed2027": false,
    "type": "flowers",
-   "text": "פריחה לאורך חומת האבן ליד תלוליות הקבורה המלכותיות. שילוב של היסטוריה ופריחה בהליכה שטוחה וקצרה. בסוף שבוע עמוס, אז לינה בעיר ובוקר מוקדם עושים את ההבדל.",
+   "region": "gyeongju",
    "url": "https://kr.trip.com/blog/National_Flowerfestival_Info/"
   },
   {
    "id": "yeouido-spring",
-   "name": "פרחי האביב ביואידו",
+   "name": "Yeouido Spring Flower Festival",
+   "where": "Yeouiseo-ro, Seoul",
+   "when": "Usually early April",
+   "text": "A cherry avenue behind the National Assembly. Very handy because it is in the city, and very crowded for the same reason.",
+   "tip": "Go on a weekday morning, then sit by the Han River.",
    "local": "여의도 봄꽃축제",
    "en": "Yeouido Spring Flower Festival",
-   "where": "שדרת יואיסו-רו, סיאול",
-   "region": "seoul-west",
    "months": [
     4
    ],
-   "when": "בדרך כלל בתחילת אפריל",
-   "confirmed2027": false,
    "type": "flowers",
-   "text": "שדרת דובדבנים מאחורי האספה הלאומית. נוח מאוד כי זה בתוך העיר, ולכן גם עמוס מאוד. לכי ביום חול בבוקר ואז שבי ליד נהר ההאן.",
+   "region": "seoul-west",
    "url": "https://www.insight.co.kr/news/547516"
   },
   {
    "id": "seokchon-cherry",
-   "name": "דובדבנים סביב אגם סוקצ'ון",
+   "name": "Seokchon Lake Cherry Blossom",
+   "where": "Songpa, Seoul",
+   "when": "Usually early April",
+   "text": "A ring of blossom round a city lake next to Lotte World. The walk is flat and suits an evening after work or study.",
+   "tip": "Stop at a cafe when the queue wears thin.",
    "local": "석촌호수 벚꽃축제",
    "en": "Seokchon Lake Cherry Blossom Festival",
-   "where": "סונגפה, סיאול",
-   "region": "seoul-south",
    "months": [
     4
    ],
-   "when": "בדרך כלל בתחילת אפריל",
-   "confirmed2027": false,
    "type": "flowers",
-   "text": "טבעת פריחה סביב אגם עירוני, ליד לוטה וורלד. מתאים לערב אחרי עבודה או לימודים. ההליכה שטוחה, ואפשר לעצור בבית קפה כשנמאס מהתור.",
+   "region": "seoul-south",
    "url": "https://kr.trip.com/blog/National_Flowerfestival_Info/"
   },
   {
    "id": "gyeongpo-cherry",
-   "name": "פריחה באגם קיונגפו",
+   "name": "Gyeongpo Cherry Blossom Festival",
+   "where": "Gyeongpo Lake, Gangneung",
+   "when": "Usually the first two weeks of April",
+   "text": "Cherry trees round a lake by the sea. A good escape if you want thinner crowds than Seoul.",
+   "tip": "Take the train for a day and find a waterside cafe.",
    "local": "강릉 경포 벚꽃축제",
    "en": "Gangneung Gyeongpo Cherry Blossom Festival",
-   "where": "אגם קיונגפו, קאנגנונג",
-   "region": "east-coast",
    "months": [
     4
    ],
-   "when": "בדרך כלל בשבוע הראשון והשני של אפריל",
-   "confirmed2027": false,
    "type": "flowers",
-   "text": "דובדבנים סביב אגם ליד הים. שווה במיוחד אם בסיאול הפריחה עוד לא התחילה או כבר בשיאה ואת רוצה פחות צפיפות. יום נסיעה ברכבת ובית קפה על המים.",
+   "region": "east-coast",
    "url": "https://www.insight.co.kr/news/547516"
   },
   {
-   "id": "andong-mask",
-   "name": "פסטיבל ריקוד המסכות באנדונג",
-   "local": "안동국제탈춤페스티벌",
-   "en": "Andong International Mask Dance Festival",
-   "where": "אנדונג",
-   "region": "andong",
-   "months": [
-    9,
-    10
-   ],
-   "when": "בדרך כלל מסוף ספטמבר לתחילת אוקטובר",
-   "confirmed2027": false,
-   "type": "culture",
-   "text": "קבוצות ריקוד מסכות מקוריאה ומחוץ לה. זה הפסטיבל לבחור אם מסורת וכפרים מדברים אלייך. חברי אותו לכפר האהווה, ותזמיני לינה מוקדם.",
-   "url": "https://kbthink.com/life/card/traditional-festival.html",
-   "tip": "ב-2026 הוא נמשך מ-24 בספטמבר עד 4 באוקטובר."
-  },
-  {
-   "id": "gimje-horizon",
-   "name": "פסטיבל האופק בגימג'ה",
-   "local": "김제지평선축제",
-   "en": "Gimje Horizon Festival",
-   "where": "גימג'ה, צפון ג'ולה",
-   "region": "jeonbuk-coast",
-   "months": [
-    10
-   ],
-   "when": "בדרך כלל בתחילת אוקטובר",
-   "confirmed2027": false,
-   "type": "season",
-   "text": "חגיגת קציר באזור מישורי של שדות אורז, שבו רואים את קו האופק, דבר נדיר בקוריאה ההררית. אווירה כפרית וחקלאית. אפשר לשלב עם לילה בג'ונג'ו.",
-   "url": "https://kbthink.com/life/card/traditional-festival.html",
-   "tip": "ב-2026 הוא התקיים ב-1-5 באוקטובר."
-  },
-  {
-   "id": "jinju-lanterns",
-   "name": "פנסים על נהר נאמגאנג",
-   "local": "진주남강유등축제",
-   "en": "Jinju Namgang Yudeung Festival",
-   "where": "ג'ינג'ו",
-   "region": "tongyeong-geoje",
-   "months": [
-    10
-   ],
-   "when": "בדרך כלל במהלך שבועיים של אוקטובר",
-   "confirmed2027": false,
-   "type": "lights",
-   "text": "פנסים צפים על הנהר מתחת למבצר ג'ינג'ו. להגיע אחר הצהריים, לראות את המבצר באור, ולהישאר לחושך. בסופי שבוע צפוף על הגדות, אז עדיף ערב חול.",
-   "url": "https://kbthink.com/life/card/traditional-festival.html",
-   "tip": "ב-2026 הוא נמשך מ-3 עד 18 באוקטובר."
-  },
-  {
-   "id": "suwon-hwaseong",
-   "name": "פסטיבל מבצר הוואסונג",
-   "local": "수원화성문화제",
-   "en": "Suwon Hwaseong Cultural Festival",
-   "where": "סוון",
-   "region": "around-seoul",
-   "months": [
-    10
-   ],
-   "when": "בדרך כלל בתחילת אוקטובר",
-   "confirmed2027": false,
-   "type": "culture",
-   "text": "תהלוכות ומופעים בתוך חומות מבצר סוון ולידן. קרוב לסיאול, כך שלא צריך לישון. בואי אחר הצהריים, לכי קטע קצר של החומה ותאכלי בשוק לפני הערב.",
-   "url": "https://kbthink.com/life/card/traditional-festival.html",
-   "tip": "ב-2026 הוא התקיים ב-4-11 באוקטובר."
-  },
-  {
-   "id": "royal-palace-culture",
-   "name": "פסטיבל התרבות של הארמונות",
-   "local": "궁중문화축전",
-   "en": "K-Royal Culture Festival",
-   "where": "ארמונות סיאול",
-   "region": "seoul-historic",
-   "months": [
-    10
-   ],
-   "when": "בדרך כלל בתחילת אוקטובר",
-   "confirmed2027": false,
-   "type": "culture",
-   "text": "תוכניות בארמונות המלוכה, שמחזירות אליהם קצת חיים. אם ארמונות הם הקטע שלך, זה השבוע להגיע. חלק מהאירועים בהרשמה מוקדמת ומתמלאים מהר, אז תעקבי אחרי הפרסום.",
-   "url": "https://kbthink.com/life/card/traditional-festival.html",
-   "tip": "ב-2026 הוא התקיים ב-7-11 באוקטובר."
-  },
-  {
-   "id": "naju-river",
-   "name": "פסטיבל נהר יונגסאן בנאג'ו",
-   "local": "나주영산강축제",
-   "en": "Naju Yeongsan River Festival",
-   "where": "נאג'ו, דרום ג'ולה",
-   "region": "southwest",
-   "months": [
-    10
-   ],
-   "when": "בדרך כלל בתחילת אוקטובר",
-   "confirmed2027": false,
-   "type": "season",
-   "text": "פסטיבל עירוני על גדת הנהר, בעיר קטנה ליד גוואנגג'ו. פחות מתוירת, ולכן טוב אם את רוצה להיות בין מקומיים. לכי לקראת ערב ותשלבי עם ארוחה בעיר.",
-   "url": "https://kbthink.com/life/card/traditional-festival.html",
-   "tip": "ב-2026 הוא התקיים ב-7-11 באוקטובר."
-  },
-  {
-   "id": "silla-culture",
-   "name": "פסטיבל התרבות של שילה",
-   "local": "신라문화제",
-   "en": "Silla Cultural Festival",
-   "where": "קיונגג'ו",
-   "region": "gyeongju",
-   "months": [
-    10
-   ],
-   "when": "בדרך כלל בשבוע השני של אוקטובר",
-   "confirmed2027": false,
-   "type": "culture",
-   "text": "חגיגה של ממלכת שילה בעיר שהייתה בירתה. אירועים ליד האתרים העתיקים, כך שאפשר לשלב ביום אחד קברים מלכותיים, שוק וערב של מופעים. תזמיני לינה מראש.",
-   "url": "https://kbthink.com/life/card/traditional-festival.html",
-   "tip": "ב-2026 הוא התקיים ב-9-11 באוקטובר."
-  },
-  {
-   "id": "yeondeunghoe",
-   "name": "פסטיבל פנסי הלוטוס (יאונדונגהווה)",
-   "local": "연등회",
-   "en": "Yeondeunghoe Lotus Lantern Festival",
-   "where": "ג'ונגנו, מהונגינג'ימון עד מקדש ג'וגייסה",
-   "region": "seoul-historic",
-   "months": [
-    5
-   ],
-   "when": "יום הולדת בודהה ב-2027 חל ב-13 במאי. התהלוכה מתקיימת בדרך כלל בסוף שבוע שלפניו, והתאריך שלה ל-2027 עוד לא אושר.",
-   "confirmed2027": false,
-   "type": "temple",
-   "text": "תהלוכה ענקית של פנסים בלב סיאול. ב-2026 היא יצאה ב-19:00 מהשער הגדול המזרחי לאורך רחוב ג'ונגנו, ולמחרת היו דוכנים ליד מקדש ג'וגייסה ומסיבה באינסאדונג. תגיעי מוקדם ותתפסי מקום על המדרכה. הרחוב נסגר לרכב, אז בואי במטרו.",
-   "url": "https://www.newsis.com/view/NISX20260516_0003632233",
-   "tip": "ביום השני יש ליד ג'וגייסה התנסויות כמו אוכל מקדשים ומדיטציה."
-  },
-  {
-   "id": "boryeong-mud",
-   "name": "פסטיבל הבוץ בבוריונג",
-   "local": "보령머드축제",
-   "en": "Boryeong Mud Festival",
-   "where": "בוריונג, דרום צ'ונגצ'ונג",
-   "region": "taean-coast",
-   "months": [
-    7,
-    8
-   ],
-   "when": "בדרך כלל מסוף יולי ועד תחילת אוגוסט",
-   "confirmed2027": false,
-   "type": "season",
-   "text": "מורחים בוץ, מתגלשים בו ומתלכלכים עם המון אנשים, כולל הרבה זרים שגרים בקוריאה. צפוף שם מאוד. זה קיץ חם ולח, אז לכי רק אם בא לך להירטב. קחי בגדים להחלפה ושקית אטומה לטלפון, ואם קהל מעייף אותך, תוותרי. ב-2026 הוא נמשך מ-24 ביולי עד 9 באוגוסט.",
-   "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pSeq=12504"
-  },
-  {
-   "id": "gangneung-danoje",
-   "name": "פסטיבל דאנו בקאנגנונג",
-   "local": "강릉단오제",
-   "en": "Gangneung Danoje Festival",
-   "where": "קאנגנונג",
-   "region": "east-coast",
-   "months": [
-    6
-   ],
-   "when": "לפי הלוח הירחי, סביב היום החמישי בחודש החמישי, בדרך כלל ביוני. ב-2026 נמשך מ-15 עד 22 ביוני.",
-   "confirmed2027": false,
-   "type": "culture",
-   "text": "אחד הפסטיבלים העתיקים והגדולים בקוריאה: טקסים שאמאניים, מחזה מסכות בלי מילים (관노가면극), הופעות ודוכנים. אפשר להכין עוגות אורז ולמדוד האנבוק של דאנו. בואי ביום חול, תני לו אחר צהריים וערב, ותשלבי עם בית קפה ליד הים.",
-   "url": "https://www.wikitree.co.kr/articles/1141913"
-  },
-  {
-   "id": "daegu-chimaek",
-   "name": "פסטיבל העוף והבירה בדאגו",
-   "local": "대구치맥페스티벌",
-   "en": "Daegu Chimac Festival",
-   "where": "פארק דוריו, דאגו",
-   "region": "daegu",
-   "months": [
-    7
-   ],
-   "when": "בדרך כלל בתחילת יולי. ב-2026 נפתח ב-1 ביולי.",
-   "confirmed2027": false,
-   "type": "food",
-   "text": "צ'ימק (치맥) זה עוף מטוגן עם בירה, וכאן חוגגים אותו בפארק שלם עם במות, להקות אינדי ושוק פשפשים. המושבים בתשלום ליד הבמה הראשית נחטפים מהר, אבל יש גם אזורים חופשיים. דאגו ידועה בחום, אז תגיעי רק לקראת ערב.",
-   "url": "https://www.imaeil.com/page/view/2026062909000480016",
-   "tip": "ב-2026 היו באמפיתיאטרון הפתוח 1,000 מושבים חינם."
-  },
-  {
-   "id": "muju-firefly",
-   "name": "פסטיבל הגחליליות במוג'ו",
-   "local": "무주반딧불축제",
-   "en": "Muju Firefly Festival",
-   "where": "מוג'ו, צפון ג'ולה",
-   "region": "jeonju",
-   "months": [
-    9
-   ],
-   "when": "בדרך כלל בתחילת ספטמבר. ב-2026 נמשך עד 12 בספטמבר.",
-   "confirmed2027": false,
-   "type": "season",
-   "text": "פסטיבל קטן וכפרי סביב גחליליות. יש סיור ערב לראות אותן בטבע, תצוגה של גחליליות חיות ביום, ובלילה נאקחוואנורי (낙화놀이), ניצוצות שנושרים לאט במקום זיקוקים. הסיור הוא העיקר, אז בדקי הרשמה ותחבורה חזרה לפני שאת קונה כרטיס אוטובוס.",
-   "url": "https://www.ytn.co.kr/_ln/0103_202609051657359707"
-  },
-  {
-   "id": "seoul-winter-festival",
-   "name": "פסטיבל החורף של סיאול ושוק חג המולד בגוואנגהווהמון",
-   "local": "서울윈터페스티벌 (광화문 마켓)",
-   "en": "Seoul Winter Festival (Gwanghwamun Market)",
-   "where": "גוואנגהווהמון, כיכר העירייה ו-DDP",
-   "region": "seoul-historic",
-   "months": [
-    12,
-    1
-   ],
-   "when": "11 בדצמבר 2026 עד 31 בינואר 2027. שוק גוואנגהווהמון עד 10 בינואר.",
-   "confirmed2027": true,
-   "type": "lights",
-   "text": "שוק בסגנון כפר של סנטה, מופעי אור על הקירות בגוואנגהווהמון וב-DDP, והחלקה על הקרח בכיכר העירייה. הכניסה לשוק חופשית, והוא פתוח מ-17:30-22:00, ובשישי ושבת עד 22:30. תלכי ברגל משם לאורך צ'ונגיצ'ון ותקבלי גם את הפנסים. העונה הנוכחית נגמרת לפני הנחיתה שלך.",
-   "url": "https://mediahub.seoul.go.kr/archives/2020367"
-  },
-  {
-   "id": "bosingak-bell",
-   "name": "צלצול הפעמון בבוסינגאק בליל השנה החדשה",
-   "local": "보신각 제야의 종",
-   "en": "Bosingak Bell-Ringing Ceremony",
-   "where": "בוסינגאק, ג'ונגנו",
-   "region": "seoul-historic",
-   "months": [
-    12
-   ],
-   "when": "בליל 31 בדצמבר",
-   "confirmed2027": false,
-   "type": "culture",
-   "text": "בחצות מצלצלים בפעמון הגדול במרכז סיאול, וזה חלק מפסטיבל החורף של העיר. צפוף וקר מאוד. תגיעי מוקדם, תלבשי שכבות, ותבדקי לפני כן איזו תחנת מטרו פתוחה ואיך את חוזרת.",
-   "url": "https://mediahub.seoul.go.kr/archives/2020367"
-  },
-  {
-   "id": "seoul-con-ddp",
-   "name": "סיאול קון ומופעי האור ב-DDP",
-   "local": "서울콘 (DDP)",
-   "en": "SeoulCon (DDP)",
-   "where": "DDP, דונגדמון",
-   "region": "seoul-east",
-   "months": [
-    12,
-    1
-   ],
-   "when": "סיאול קון: 29 בדצמבר 2026 עד 1 בינואר 2027. האורות ב-DDP עד 31 בינואר 2027.",
-   "confirmed2027": true,
-   "type": "culture",
-   "text": "אירוע סוף שנה של תוכן ותרבות קוריאנית במתחם DDP, יחד עם מופעי אור על הבניין העגול. לאורות אפשר לבוא בכל ערב עד סוף ינואר, כלומר לא בעונה שלפני הנחיתה שלך. אחר כך יש בדונגדמון קניות ואוכל עד מאוחר. לגבי סיאול קון עצמו, בדקי את התוכנית לפני שאת מתכננת סביבו.",
-   "url": "https://mediahub.seoul.go.kr/archives/2020367"
-  },
-  {
-   "id": "ttukseom-christmas",
-   "name": "שוק חג מולד על גדת ההאן בטוקסום",
-   "local": "한강 크리스마스 마켓 (뚝섬)",
-   "en": "Hangang Christmas Market (Ttukseom)",
-   "where": "פארק ההאן טוקסום",
-   "region": "seoul-east",
-   "months": [
-    12
-   ],
-   "when": "ב-2026 מ-24 עד 27 בדצמבר. ל-2027 עוד אין תאריך.",
-   "confirmed2027": false,
-   "type": "season",
-   "text": "שוק חג מולד קצר על הנהר, חלק מפסטיבל החורף של סיאול. הוא נמשך רק כמה ימים, אז תשימי לב לפרסום בדצמבר. ליד המים קר הרבה יותר מאשר במרכז העיר, אז קחי כפפות ושתי משהו חם.",
-   "url": "https://mediahub.seoul.go.kr/archives/2020367"
-  },
-  {
    "id": "gyeongbok-starlight",
-   "name": "לילה בארמון קיונגבוק",
+   "name": "Gyeongbokgung Starlight Tour",
+   "where": "Gyeongbokgung Palace",
+   "when": "Usually spring and autumn. Special foreigner sessions ran 21-24 October 2026",
+   "text": "A guided night tour of the palace with separate sessions for foreigners. In 2026 these sold only through Creatrip and sold out on day one.",
+   "tip": "Set a booking reminder. Ordinary evening openings are a simpler option.",
    "local": "경복궁 별빛야행",
    "en": "Gyeongbokgung Starlight Tour",
-   "where": "ארמון קיונגבוק",
-   "region": "seoul-historic",
    "months": [
     4,
     5,
     9,
     10
    ],
-   "when": "בדרך כלל באביב ובסתיו. מופעים מיוחדים לזרים התקיימו ב-21-24 באוקטובר 2026.",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "סיור לילה מודרך בארמון, עם מועדים נפרדים לזרים. הכרטיסים לזרים נמכרו ב-2026 דרך פלטפורמת Create Trip בלבד, ואזלו ביום הראשון. יש גם ימי פתיחה רגילה בערב (야간관람), שהם פשוטים יותר. תקבעי תזכורת לפתיחת ההזמנות.",
+   "region": "seoul-historic",
    "url": "https://lady.khan.co.kr/travel/article/202610211150001"
   },
   {
    "id": "changdeok-moonlight",
-   "name": "סיור לאור ירח בארמון צ'אנגדוק",
+   "name": "Changdeokgung Moonlight Tour",
+   "where": "Changdeokgung Palace",
+   "when": "Usually spring and autumn",
+   "text": "A small group evening walk through the palace and garden, with music and dance. Demand is fierce, and worth the effort if you love palaces.",
+   "tip": "Watch for when booking opens; do not count on last-minute tickets.",
    "local": "창덕궁 달빛기행",
    "en": "Changdeokgung Moonlight Tour",
-   "where": "ארמון צ'אנגדוק",
-   "region": "seoul-historic",
    "months": [
     4,
     5,
     9,
     10
    ],
-   "when": "בדרך כלל באביב ובסתיו",
-   "confirmed2027": false,
    "type": "culture",
-   "text": "הולכים בערב בארמון ובגן שלו בקבוצה קטנה, עם מוזיקה וריקוד. הביקוש כל כך גבוה שקוריאנים קוראים למרוץ על הכרטיסים 궁케팅. אם ארמונות הם הדבר שלך, זה שווה את המאמץ. תעקבי אחרי מועד פתיחת ההרשמה, כי אי אפשר לסמוך על כרטיס ברגע האחרון.",
+   "region": "seoul-historic",
    "url": "https://www.newsis.com/view/NISX20260320_0003556422"
-  }
- ],
- "months": [
-  {
-   "m": 1,
-   "headline": "קרח, אורות ומרק חם",
-   "text": "החודש הקר. זה הזמן לפסטיבלי הדיג בקרח בגאנגוון, לערמונים בגונגג'ו ולאפרסמון המיובש בסאנגג'ו. בערבים פנסים בסיאול. תתלבשי בשכבות ותבני כל יום סביב מקום חם לאכול בו.",
-   "go": [
-    "gangwon-inland",
-    "chungcheong",
-    "seoul-historic"
-   ]
   },
   {
-   "m": 2,
-   "headline": "נוחתים בסוף החורף",
-   "text": "עדיין קר. את נוחתת ב-21, אחרי סולאל ואחרי רוב פסטיבלי החורף, ובינתיים יש מוזיאונים, שווקים מקורים ובתי קפה.",
-   "go": [
-    "seoul-historic",
-    "busan",
-    "dmz"
+   "id": "jeonju-film",
+   "name": "Jeonju International Film Festival",
+   "local": "전주국제영화제",
+   "en": "Jeonju IFF",
+   "where": "Jeonju, North Jeolla",
+   "region": "jeonju",
+   "months": [
+    4,
+    5
    ],
-   "avoid": "לצאת בלי מעיל חם"
+   "type": "culture",
+   "when": "Usually late April to early May",
+   "text": "Independent and art films, with a relaxed street mood close to the hanok village.",
+   "tip": "Book screenings and a bed early, especially around holidays.",
+   "url": "https://www.haniseoul.com/ko/travels/korea/korea-film-festivals"
   },
   {
-   "m": 3,
-   "headline": "הפריחה מתחילה בדרום",
-   "text": "מתחמם לאט. באמצע החודש שזיף בגוואנגיאנג וסאנסויו בגורייה, ובסופו הדובדבן מתחיל בדרום. בוסאן פורחת בדרך כלל סביב 28 במרץ. קחי מעיל, בבקרים עוד קר.",
-   "go": [
-    "south-coast",
-    "jirisan",
-    "changwon-gimhae"
-   ]
-  },
-  {
-   "m": 4,
-   "headline": "דובדבנים מדרום לצפון",
-   "text": "מזג אוויר נוח לטיולים. הדובדבן מגיע בדרך כלל לג'ונג'ו סביב 3 באפריל, לקאנגנונג ב-4 ולסיאול ב-8. אפשר לרדוף אחרי הפריחה צפונה. זה חודש טוב לכפרים, לארמונות ולימים בחוץ.",
-   "go": [
-    "jeonju",
-    "east-coast",
-    "gyeongju"
+   "id": "seogwipo-canola",
+   "name": "Seogwipo Canola Flower Festival",
+   "local": "서귀포유채꽃축제",
+   "en": "Seogwipo Canola Flower Festival",
+   "where": "Seogwipo, Jeju",
+   "region": "jeju-south",
+   "months": [
+    4
    ],
-   "avoid": "סופי שבוע באתרי פריחה מפורסמים"
+   "type": "spring",
+   "when": "Usually a weekend in late March or early April",
+   "text": "A short festival among Jeju's yellow canola fields, with cherry blossom often out too.",
+   "tip": "Go by bus or join a driver; roads and parking fill up.",
+   "url": "https://m.seoul.co.kr/news/2026/03/12/20260312500006"
   },
   {
-   "m": 5,
-   "headline": "פנסי לוטוס וימים נעימים",
-   "text": "אחד החודשים הנוחים להסתובב. ב-13 במאי יום הולדתו של בודהה, זמן טוב למקדשים ולפנסים. בתחילת החודש רצף של ימי חופש, אז תזמיני מראש או שתצאי אחריו.",
-   "go": [
-    "seoul-historic",
-    "andong",
-    "gyeongju"
+   "id": "yeondeunghoe",
+   "name": "Yeondeunghoe Lotus Lantern Festival",
+   "where": "Jongno, Heunginjimun to Jogyesa",
+   "when": "Usually the weekend before Buddha's Birthday, 13 May. 2027 date unconfirmed",
+   "text": "A huge lantern parade through central Seoul. In 2026 it left the Great East Gate at 19:00; next day brought stalls by Jogyesa Temple.",
+   "tip": "Come early by subway. On day two, try temple food and meditation near Jogyesa.",
+   "local": "연등회",
+   "en": "Yeondeunghoe Lotus Lantern Festival",
+   "months": [
+    5
    ],
-   "avoid": "פארקי שעשועים ביום הילדים"
+   "type": "temple",
+   "region": "seoul-historic",
+   "url": "https://www.newsis.com/view/NISX20260516_0003632233"
   },
   {
-   "m": 6,
-   "headline": "לפני הגשמים",
-   "text": "מתחמם ונהיה לח. כדאי לנצל את תחילת החודש לטיולים שאת דוחה, כי ביולי יהיה קשה יותר. ערבים בשווקים ובנחלים נעימים יותר מצהריים. תחזיקי מטרייה בתיק.",
-   "go": [
-    "chungcheong",
-    "jeonju",
-    "around-seoul"
-   ]
-  },
-  {
-   "m": 7,
-   "headline": "חום, לחות וגשם",
-   "text": "חם, לח וגשום. תקטיני תוכניות: בבוקר מקום אחד, בצהריים מזגן, בערב שוק. מוזיאונים, סדנאות ובתי קפה הם החברים שלך. אם בא לך לברוח רחוק, הוקאידו ביפן קרירה יותר. בימים חמים במיוחד עדיף מוזיאון או קניון בצהריים, ושוק אחרי השקיעה.",
-   "go": [
-    "seoul-historic",
-    "seoul-west"
+   "id": "seoul-jazz",
+   "name": "Seoul Jazz Festival",
+   "local": "서울재즈페스티벌",
+   "en": "Seoul Jazz Festival",
+   "where": "Olympic Park, Seoul",
+   "region": "seoul-south",
+   "months": [
+    5
    ],
-   "avoid": "הליכות ארוכות בצהריים"
+   "type": "music",
+   "when": "Usually late May. In 2027: 21-23 May",
+   "text": "Three days of jazz and pop on the grass at Olympic Park, with Korean and international acts.",
+   "tip": "Buy tickets early and bring sun cover.",
+   "url": "https://sports.khan.co.kr/en/article/202612152344007"
   },
   {
-   "m": 8,
-   "headline": "החודש לנוח בו",
-   "text": "עוד חם, לח וגשום כמעט בכל המדינה. תעדיפי דברים בפנים ויציאות ערב. ב-14-16 באוגוסט סוף שבוע ארוך, וכל מקום קריר יתמלא. זה גם זמן טוב לתכנן ולהזמין את אוקטובר. שתי מים כל היום, ובצהריים תהיי במזגן. סחרחורת או בחילה בחום הן סימן לעצור, להיכנס למקום קריר ולשתות. אם זה לא עובר, 119.",
-   "go": [
-    "seoul-west",
-    "seoul-east"
+   "id": "boseong-tea",
+   "name": "Boseong Tea Festival",
+   "local": "보성다향대축제",
+   "en": "Boseong Dahyang Festival",
+   "where": "Boseong, South Jeolla",
+   "region": "south-coast",
+   "months": [
+    5
    ],
-   "avoid": "כפרים בלי צל בשעות החום"
+   "type": "spring",
+   "when": "Usually early May",
+   "text": "Tea fields at their freshest, with leaf picking, tasting and matcha.",
+   "tip": "Check bus times; a day is easier with a night nearby.",
+   "url": "https://www.kpinews.kr/newsView/1065589934656325"
   },
   {
-   "m": 9,
-   "headline": "צ'וסוק ותחילת הסתיו",
-   "text": "החום יורד בהדרגה. באמצע החודש צ'וסוק, 14-16 בספטמבר, אז או שנוסעים עם כרטיסים מוקדמים או נשארים. בסוף החודש מתחיל בדרך כלל פסטיבל המסכות באנדונג.",
-   "go": [
-    "andong",
-    "seoul-historic"
+   "id": "gangneung-danoje",
+   "name": "Gangneung Danoje Festival",
+   "where": "Gangneung",
+   "when": "Around the fifth day of lunar month five. In 2026: 15-22 June",
+   "text": "One of Korea's oldest, biggest festivals: shaman rites, a wordless mask play, shows and stalls. You can make rice cakes and try the Dano hair wash.",
+   "tip": "Give it a weekday afternoon and evening, plus a seaside cafe.",
+   "local": "강릉단오제",
+   "en": "Gangneung Danoje Festival",
+   "months": [
+    6
    ],
-   "avoid": "נסיעה בלי כרטיס בצ'וסוק"
+   "type": "culture",
+   "region": "east-coast",
+   "url": "https://www.wikitree.co.kr/articles/1141913"
   },
   {
-   "m": 10,
-   "headline": "חודש הפסטיבלים",
-   "text": "יבש ונוח יחסית, והכי עמוס בפסטיבלים: ג'ינג'ו, סוון, קיונגג'ו, גימג'ה ונאג'ו. שלכת מתחילה בהרים, בסוראקסאן בערך ב-20 באוקטובר (לפי התחזית של 2026). תבחרי שניים או שלושה ואל תרדפי אחרי הכול.",
-   "go": [
-    "gyeongju",
-    "tongyeong-geoje",
-    "andong"
-   ]
+   "id": "seoul-queer",
+   "name": "Seoul Queer Culture Festival",
+   "local": "서울퀴어문화축제",
+   "en": "Seoul Queer Culture Festival",
+   "where": "Central Seoul",
+   "region": "seoul-historic",
+   "months": [
+    6
+   ],
+   "type": "culture",
+   "when": "Usually June",
+   "text": "A day of stalls, stages and a parade through the city centre. Protest groups often gather nearby.",
+   "tip": "Check the venue close to the date, as it can change.",
+   "url": "https://www.newsis.com/view/NISX20260613_0003668008"
   },
   {
-   "m": 11,
-   "headline": "שלכת בדרום",
-   "text": "קריר ונעים להליכות קצרות. הצבע מגיע לנאג'אנגסאן בערך ב-4 בנובמבר ולהאלאסאן ב-6 (לפי התחזית של 2026). לא צריך לטפס, מספיק להסתובב למטה ליד הכניסה והמקדשים.",
-   "go": [
-    "jeonbuk-coast",
-    "jeonju",
-    "jeju-south"
-   ]
+   "id": "seoul-book-fair",
+   "name": "Seoul International Book Fair",
+   "local": "서울국제도서전",
+   "en": "Seoul International Book Fair",
+   "where": "COEX, Gangnam, Seoul",
+   "region": "seoul-south",
+   "months": [
+    6
+   ],
+   "type": "culture",
+   "when": "Usually June",
+   "text": "Korea's big book fair, loved by young readers for its design, small presses and goods.",
+   "tip": "Reserve online and arrive early; queues can be long.",
+   "url": "https://www.segye.com/newsView/20260624515560"
   },
   {
-   "m": 12,
-   "headline": "אורות וסוף שנה",
-   "text": "נהיה קר באמת. מתחילים פסטיבלי האורות והקרח, וסיאול מוארת בערבים. בסוף החודש חגיגות חצות בג'ונג'ו וזריחה ראשונה באולסאן. את הלינה לליל 31 תסגרי מוקדם.",
-   "go": [
-    "seoul-historic",
-    "jeonju",
-    "busan"
-   ]
+   "id": "boryeong-mud",
+   "name": "Boryeong Mud Festival",
+   "where": "Boryeong, South Chungcheong",
+   "when": "Usually late July to early August. In 2026: 24 July to 9 August",
+   "text": "Smear, slide and get filthy with a very big crowd, including many foreigners living in Korea. Skip it if crowds tire you.",
+   "tip": "Bring spare clothes and a waterproof phone pouch.",
+   "local": "보령머드축제",
+   "en": "Boryeong Mud Festival",
+   "months": [
+    7,
+    8
+   ],
+   "type": "season",
+   "region": "taean-coast",
+   "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pSeq=12504"
+  },
+  {
+   "id": "daegu-chimaek",
+   "name": "Daegu Chimac Festival",
+   "where": "Duryu Park, Daegu",
+   "when": "Usually early July. In 2026 it opened on 1 July",
+   "text": "Fried chicken and beer across a whole park, with stages, indie bands and a flea market. Paid seats go fast, but there are free areas.",
+   "tip": "Daegu runs hot, so arrive towards evening. In 2026 the amphitheatre had 1,000 free seats.",
+   "local": "대구치맥페스티벌",
+   "en": "Daegu Chimac Festival",
+   "months": [
+    7
+   ],
+   "type": "food",
+   "region": "daegu",
+   "url": "https://www.imaeil.com/page/view/2026062909000480016"
+  },
+  {
+   "id": "bifan",
+   "name": "Bucheon Fantastic Film Festival",
+   "local": "부천국제판타스틱영화제",
+   "en": "BIFAN",
+   "where": "Bucheon, Gyeonggi",
+   "region": "around-seoul",
+   "months": [
+    7
+   ],
+   "type": "culture",
+   "when": "Usually early July",
+   "text": "Horror, fantasy and thriller films, an easy trip from Seoul and a cool escape in the rainy season.",
+   "tip": "Check which screenings have English subtitles.",
+   "url": "https://www.haniseoul.com/ko/travels/korea/korea-film-festivals"
+  },
+  {
+   "id": "pentaport",
+   "name": "Incheon Pentaport Rock Festival",
+   "local": "인천펜타포트 락 페스티벌",
+   "en": "Pentaport Rock Festival",
+   "where": "Songdo, Incheon",
+   "region": "incheon",
+   "months": [
+    7,
+    8
+   ],
+   "type": "music",
+   "when": "Usually the first weekend of August or just before",
+   "text": "A big outdoor rock weekend in Songdo with Korean bands and visiting headliners.",
+   "tip": "It is very hot: carry water, a towel and sunscreen.",
+   "url": "https://mobile.newsis.com/view/NISX20260731_0003730803"
+  },
+  {
+   "id": "andong-mask",
+   "name": "Andong Mask Dance Festival",
+   "where": "Andong",
+   "when": "Usually late September to early October",
+   "text": "Mask dance troupes from Korea and abroad. Pick this one if tradition and old villages speak to you.",
+   "tip": "Pair it with Hahoe village and book a bed early. In 2026: 24 September to 4 October.",
+   "local": "안동국제탈춤페스티벌",
+   "en": "Andong International Mask Dance Festival",
+   "months": [
+    9,
+    10
+   ],
+   "type": "culture",
+   "region": "andong",
+   "url": "https://kbthink.com/life/card/traditional-festival.html"
+  },
+  {
+   "id": "muju-firefly",
+   "name": "Muju Firefly Festival",
+   "where": "Muju, North Jeolla",
+   "when": "Usually early September. In 2026 it ran until 12 September",
+   "text": "A small rural festival with an evening firefly tour, live fireflies by day and slowly falling sparks at night instead of fireworks.",
+   "tip": "Check tour sign-up and your way back before buying a bus ticket.",
+   "local": "무주반딧불축제",
+   "en": "Muju Firefly Festival",
+   "months": [
+    9
+   ],
+   "type": "season",
+   "region": "jeonju",
+   "url": "https://www.ytn.co.kr/_ln/0103_202609051657359707"
+  },
+  {
+   "id": "seoul-fireworks",
+   "name": "Seoul International Fireworks Festival",
+   "local": "서울세계불꽃축제",
+   "en": "Seoul Fireworks Festival",
+   "where": "Yeouido, Seoul",
+   "region": "seoul-west",
+   "months": [
+    9,
+    10
+   ],
+   "type": "fire",
+   "when": "Usually September or early October",
+   "text": "A huge evening fireworks show over the Han River. Spectacular and extremely crowded.",
+   "tip": "Arrive by afternoon and expect stations to be packed or skipped.",
+   "url": "https://m.go.seoul.co.kr/news/society/2026/08/06/20260806500077"
+  },
+  {
+   "id": "gimje-horizon",
+   "name": "Gimje Horizon Festival",
+   "where": "Gimje, North Jeolla",
+   "when": "Usually early October",
+   "text": "A harvest celebration on flat rice fields where you can see the horizon, rare in mountainous Korea. Rural and farming in mood.",
+   "tip": "Combine with a night in Jeonju. In 2026: 1-5 October.",
+   "local": "김제지평선축제",
+   "en": "Gimje Horizon Festival",
+   "months": [
+    10
+   ],
+   "type": "season",
+   "region": "jeonbuk-coast",
+   "url": "https://kbthink.com/life/card/traditional-festival.html"
+  },
+  {
+   "id": "jinju-lanterns",
+   "name": "Jinju Namgang Lantern Festival",
+   "where": "Jinju",
+   "when": "Usually two weeks in October",
+   "text": "Lanterns float on the river below Jinju Fortress. Arrive in the afternoon to see the fortress in daylight, then stay for dark.",
+   "tip": "Choose a weekday evening. In 2026: 3-18 October.",
+   "local": "진주남강유등축제",
+   "en": "Jinju Namgang Yudeung Festival",
+   "months": [
+    10
+   ],
+   "type": "lights",
+   "region": "tongyeong-geoje",
+   "url": "https://kbthink.com/life/card/traditional-festival.html"
+  },
+  {
+   "id": "suwon-hwaseong",
+   "name": "Suwon Hwaseong Cultural Festival",
+   "where": "Suwon",
+   "when": "Usually early October",
+   "text": "Processions and shows in and around Suwon's fortress walls. Close to Seoul, so no overnight needed.",
+   "tip": "Arrive in the afternoon, walk some wall, eat at the market. In 2026: 4-11 October.",
+   "local": "수원화성문화제",
+   "en": "Suwon Hwaseong Cultural Festival",
+   "months": [
+    10
+   ],
+   "type": "culture",
+   "region": "around-seoul",
+   "url": "https://kbthink.com/life/card/traditional-festival.html"
+  },
+  {
+   "id": "royal-palace-culture",
+   "name": "K-Royal Culture Festival",
+   "where": "Seoul palaces",
+   "when": "Usually early October",
+   "text": "Programmes inside the royal palaces that bring them to life. If palaces are your thing, this is the week.",
+   "tip": "Some events need early sign-up and fill fast. In 2026: 7-11 October.",
+   "local": "궁중문화축전",
+   "en": "K-Royal Culture Festival",
+   "months": [
+    10
+   ],
+   "type": "culture",
+   "region": "seoul-historic",
+   "url": "https://kbthink.com/life/card/traditional-festival.html"
+  },
+  {
+   "id": "naju-river",
+   "name": "Naju Yeongsan River Festival",
+   "where": "Naju, South Jeolla",
+   "when": "Usually early October",
+   "text": "A town festival on the riverbank near Gwangju. Fewer tourists, so good for being among locals.",
+   "tip": "Go towards evening and eat in town. In 2026: 7-11 October.",
+   "local": "나주영산강축제",
+   "en": "Naju Yeongsan River Festival",
+   "months": [
+    10
+   ],
+   "type": "season",
+   "region": "southwest",
+   "url": "https://kbthink.com/life/card/traditional-festival.html"
+  },
+  {
+   "id": "silla-culture",
+   "name": "Silla Cultural Festival",
+   "where": "Gyeongju",
+   "when": "Usually the second week of October",
+   "text": "Celebrates the Silla kingdom in its old capital, with events near ancient sites. Fit royal tombs, a market and evening shows into one day.",
+   "tip": "Book a bed ahead. In 2026: 9-11 October.",
+   "local": "신라문화제",
+   "en": "Silla Cultural Festival",
+   "months": [
+    10
+   ],
+   "type": "culture",
+   "region": "gyeongju",
+   "url": "https://kbthink.com/life/card/traditional-festival.html"
+  },
+  {
+   "id": "biff",
+   "name": "Busan International Film Festival",
+   "local": "부산국제영화제",
+   "en": "BIFF",
+   "where": "Busan Cinema Center, Haeundae",
+   "region": "busan",
+   "months": [
+    10
+   ],
+   "type": "culture",
+   "when": "Usually early October",
+   "text": "Asia's best-known film festival, with premieres, outdoor talks and a lively seaside city.",
+   "tip": "Tickets sell fast online; book a bed in Haeundae early.",
+   "url": "https://www.busan.go.kr/eng/ai-translated-press-releases/1757396"
+  },
+  {
+   "id": "busan-rock",
+   "name": "Busan International Rock Festival",
+   "local": "부산국제록페스티벌",
+   "en": "Busan Rock Festival",
+   "where": "Samnak Ecological Park, Busan",
+   "region": "busan",
+   "months": [
+    10
+   ],
+   "type": "music",
+   "when": "Usually early October",
+   "text": "Three days of rock and indie music in a riverside park, in milder autumn weather.",
+   "tip": "Bring a mat and a warm layer for the evening.",
+   "url": "https://www.hankyung.com/article/2026090793691"
+  },
+  {
+   "id": "busan-fireworks",
+   "name": "Busan Fireworks Festival",
+   "local": "부산불꽃축제",
+   "en": "Busan Fireworks Festival",
+   "where": "Gwangalli Beach, Busan",
+   "region": "busan",
+   "months": [
+    11
+   ],
+   "type": "fire",
+   "when": "Usually early November",
+   "text": "Fireworks over Gwangan Bridge, seen from the beach. One of the city's biggest nights.",
+   "tip": "Book a bed early and leave plenty of time to get home.",
+   "url": "https://www.busan.go.kr/eng/bsnews01/1762434"
+  },
+  {
+   "id": "seoul-lantern",
+   "name": "Seoul Lantern Festival",
+   "where": "Around Cheonggyecheon, Jongno",
+   "when": "Usually every winter. This edition, ending 31 January 2027, is over before you land",
+   "text": "Lanterns and light installations in central Seoul in the evenings. Easy to add after a day at the palaces.",
+   "tip": "Go on a weekday; weekends are crowded.",
+   "local": "서울빛초롱축제",
+   "en": "Seoul Lantern Festival",
+   "months": [
+    12,
+    1
+   ],
+   "type": "lights",
+   "region": "seoul-historic",
+   "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp?pCurrentPage=6"
+  },
+  {
+   "id": "ganjeolgot-sunrise",
+   "name": "Ganjeolgot New Year Sunrise",
+   "where": "Ulju, Ulsan",
+   "when": "Every late December. Your chance is 31 December 2027 to 1 January",
+   "text": "Koreans go out to see the year's first sunrise, and this is one spot that makes a whole night of it. Very cold and crowded.",
+   "tip": "Arrange your ride back in advance.",
+   "local": "간절곶 해맞이",
+   "en": "Ganjeolgot Sunrise Festival",
+   "months": [
+    12,
+    1
+   ],
+   "type": "culture",
+   "region": "ulsan",
+   "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp?pCurrentPage=3"
+  },
+  {
+   "id": "jeonju-new-year",
+   "name": "Jeonju New Year's Eve",
+   "where": "Jeonju",
+   "when": "Every 31 December. The 2026 night is before you land, so aim for 2027",
+   "text": "Midnight celebrations in the food city, easy to combine with a day in the hanok village.",
+   "tip": "Book a bed well ahead; leaving after midnight without a car is hard.",
+   "local": "전주제야축제",
+   "en": "Jeonju New Year's Eve Festival",
+   "months": [
+    12
+   ],
+   "type": "culture",
+   "region": "jeonju",
+   "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp?pCurrentPage=3"
+  },
+  {
+   "id": "seoul-winter-festival",
+   "name": "Seoul Winter Festival and Market",
+   "where": "Gwanghwamun, City Hall Plaza and DDP",
+   "when": "Usually winter. This season, ending 31 January 2027, is over before you land",
+   "text": "A Santa village market, light shows at Gwanghwamun and DDP, and ice skating at City Hall. Market entry is free; 17:30-22:00, to 22:30 Friday and Saturday.",
+   "tip": "Walk along Cheonggyecheon from there to see the lanterns too.",
+   "local": "서울윈터페스티벌 (광화문 마켓)",
+   "en": "Seoul Winter Festival (Gwanghwamun Market)",
+   "months": [
+    12,
+    1
+   ],
+   "type": "lights",
+   "region": "seoul-historic",
+   "url": "https://mediahub.seoul.go.kr/archives/2020367"
+  },
+  {
+   "id": "bosingak-bell",
+   "name": "Bosingak New Year Bell Ringing",
+   "where": "Bosingak, Jongno",
+   "when": "The night of 31 December",
+   "text": "At midnight the great bell rings in central Seoul, part of the city's winter festival. Crowded and very cold.",
+   "tip": "Arrive early in layers, and check which subway station is open for getting home.",
+   "local": "보신각 제야의 종",
+   "en": "Bosingak Bell-Ringing Ceremony",
+   "months": [
+    12
+   ],
+   "type": "culture",
+   "region": "seoul-historic",
+   "url": "https://mediahub.seoul.go.kr/archives/2020367"
+  },
+  {
+   "id": "seoul-con-ddp",
+   "name": "SeoulCon and DDP Lights",
+   "where": "DDP, Dongdaemun",
+   "when": "Year's end. This edition, with lights to 31 January 2027, precedes your landing",
+   "text": "A year-end event of Korean content and culture at DDP, with light shows on the curved building. Dongdaemun shopping and food run late.",
+   "tip": "Check the SeoulCon programme before planning around it.",
+   "local": "서울콘 (DDP)",
+   "en": "SeoulCon (DDP)",
+   "months": [
+    12,
+    1
+   ],
+   "type": "culture",
+   "region": "seoul-east",
+   "url": "https://mediahub.seoul.go.kr/archives/2020367"
+  },
+  {
+   "id": "ttukseom-christmas",
+   "name": "Han River Christmas Market",
+   "where": "Ttukseom Hangang Park",
+   "when": "24-27 December in 2026, before you land. No 2027 date yet",
+   "text": "A short Christmas market on the river, part of Seoul's winter festival. It is far colder by the water than downtown.",
+   "tip": "Watch for December announcements. Bring gloves and drink something hot.",
+   "local": "한강 크리스마스 마켓 (뚝섬)",
+   "en": "Hangang Christmas Market (Ttukseom)",
+   "months": [
+    12
+   ],
+   "type": "season",
+   "region": "seoul-east",
+   "url": "https://mediahub.seoul.go.kr/archives/2020367"
   }
  ],
  "sources": [
   {
-   "title": "KASI: לוח החגים 2027",
+   "title": "KASI",
    "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027",
    "lang": "ko"
   },
   {
-   "title": "משרד התרבות הקוריאני: לוח הפסטיבלים",
+   "title": "mcst.go.kr",
    "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp?pCurrentPage=1",
    "lang": "ko"
   },
   {
-   "title": "KB: פסטיבלי סתיו 2026",
+   "title": "KB",
    "url": "https://kbthink.com/life/card/traditional-festival.html",
    "lang": "ko"
   },
   {
-   "title": "Insight: פסטיבלי דובדבן",
+   "title": "Insight",
    "url": "https://www.insight.co.kr/news/547516",
    "lang": "ko"
   },
   {
-   "title": "Trip.com: פסטיבלי פרחים",
+   "title": "Trip.com",
    "url": "https://kr.trip.com/blog/National_Flowerfestival_Info/",
    "lang": "ko"
   },
   {
-   "title": "VisasNews: פטור K-ETA ל-2027",
+   "title": "VisasNews",
    "url": "https://visasnews.com/en/south-korea-extends-k-eta-exemption-through-the-end-of-2027/",
    "lang": "en"
   },
   {
-   "title": "Asiae: מדריך תחבורה לתיירים",
+   "title": "Asiae",
    "url": "https://view.asiae.co.kr/en/article/2026052920314392477",
    "lang": "en"
   },
   {
-   "title": "Weatheri: תחזית פריחה 2026",
+   "title": "Weatheri",
    "url": "https://www.weatheri.co.kr/board/data/%5BWeatheri%5D2026_spring_flower2.pdf",
    "lang": "ko"
   },
   {
-   "title": "Wikitree: תחזית שלכת 2026",
+   "title": "Wikitree",
    "url": "https://www.wikitree.co.kr/articles/1161350",
    "lang": "ko"
   },

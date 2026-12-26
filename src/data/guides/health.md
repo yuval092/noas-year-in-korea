@@ -1,7 +1,6 @@
 ---
-title: "בריאות: רופאים, תרופות ונפש"
-lead: "במצב דחוף 119. לשאלה רפואית בלי לדעת לאן ללכת, 1339. ואת התרופות שלך מסדרים לפני הטיסה, לא בשדה."
-icon: "safety"
+title: "Health: doctors, medicines and your mind"
+lead: "In an emergency, 119. For a medical question when you do not know where to go, 1339. Sort out your own medicines before you fly, not at the airport."
 checked: "2026-12-25"
 sources:
   - {title: "Korea Times: sick after hours (1339, 119, pharmacies)", url: "https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260314/sick-in-korea-after-hours-heres-what-visitors-need-to-know", official: false}
@@ -17,68 +16,68 @@ sources:
   - {title: "EPIK: health insurance amount 2026", url: "https://www.epickor.com/blog/492", official: false}
 ---
 
-## למי מתקשרים
+## Who to call
 
-| מספר | למה | מתי |
+| Number | For | When |
 | --- | --- | --- |
-| 119 | אמבולנס | תמיד |
-| 1339 | ייעוץ רפואי, עם מתורגמן | 24 שעות |
-| 1330 | קו התיירות, באנגלית | 7:00-24:00 |
-| 1345 | הגירה | 9:00-18:00, אנגלית עד 22:00 |
+| 119 | Ambulance | Always |
+| 1339 | Medical advice, with an interpreter | 24 hours |
+| 1330 | Tourist helpline, in English | 7:00-24:00 |
+| 1345 | Immigration | 9:00-18:00, English until 22:00 |
 
-[1339 הוא קו המוקד לבקרת מחלות](https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260314/sick-in-korea-after-hours-heres-what-visitors-need-to-know): הוא יכול לצרף מתורגמן לשיחה ולעזור למצוא בית מרקחת או מרפאה בשעה מאוחרת. כאב חזה, קושי בנשימה, אובדן הכרה, דימום כבד או חבלה קשה: 119 או ישר לחדר מיון.
+[1339 is the disease control call centre](https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260314/sick-in-korea-after-hours-heres-what-visitors-need-to-know): it can add an interpreter to the call and help you find a pharmacy or clinic late at night. Chest pain, difficulty breathing, loss of consciousness, heavy bleeding or a serious injury: call 119 or go straight to an emergency room.
 
-## רופא ובית מרקחת
+## Doctor and pharmacy
 
-לדברים רגילים הולכים למרפאה שכונתית. מחפשים ב-Naver Map:
+For everyday problems go to a neighbourhood clinic. Search on Google Maps:
 
-- **내과** פנימית, **이비인후과** אף אוזן גרון, **피부과** עור.
-- **산부인과** (סאנבואינגווה) מרפאת נשים. אפשר לשאול מראש אם יש רופאה ואם מדברים אנגלית.
-- **치과** (צ'יגווה) שיניים. בקשי הצעת מחיר לפני טיפול.
-- **약국** (יאקגוק) בית מרקחת.
+- **내과** internal medicine, **이비인후과** ear, nose and throat, **피부과** skin.
+- **산부인과** (sanbuingwa) women's clinic. You can ask ahead whether there is a female doctor and English is spoken.
+- **치과** (chigwa) dentist. Ask for a price quote before treatment.
+- **약국** (yakguk) pharmacy.
 
-בחנות נוחות יש [תרופות בסיסיות לחום, להצטננות ולקיבה](https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260314/sick-in-korea-after-hours-heres-what-visitors-need-to-know), בלי רוקח.
+Convenience stores sell [basic medicine for fever, colds and stomach trouble](https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260314/sick-in-korea-after-hours-heres-what-visitors-need-to-know), with no pharmacist.
 
-בתי חולים גדולים עם מרכז בינלאומי, יקרים יותר ממרפאה:
+Large hospitals with international centres cost more than a clinic:
 
-- [Severance, סינצ'ון](https://sev.severance.healthcare/sev-en/patients/contact.do): 02-2228-5800.
-- [Samsung, גנגנאם](https://www.samsunghospital.com/en/patient-guide/contact.do): 02-3410-0200.
-- [Asan, סונגפה](https://eng.amc.seoul.kr/gb/lang/facilities/contents/contact.do): 02-3010-5001, עם תרגום לאנגלית.
+- [Severance, Sinchon](https://sev.severance.healthcare/sev-en/patients/contact.do): 02-2228-5800.
+- [Samsung, Gangnam](https://www.samsunghospital.com/en/patient-guide/contact.do): 02-3410-0200.
+- [Asan, Songpa](https://eng.amc.seoul.kr/gb/lang/facilities/contents/contact.do): 02-3010-5001, with English interpreting.
 
-## מה לקחת לביקור
+## What to take to a visit
 
-דרכון או תעודת תושב, פרטי ביטוח, אמצעי תשלום ורשימת התרופות שלך. כתבי מראש בטלפון מה כואב, ממתי, ומה כבר ניסית, ותרגמי ב-Papago. רופא עסוק מעריך משפט ברור, וגם את תצאי עם פחות "אולי הוא לא הבין". בסוף הביקור בקשי את שם האבחנה והתרופה בכתב.
+Passport or ARC, insurance details, a way to pay and a list of your medicines. Write on your phone what hurts, since when and what you have tried, and translate it with Papago. A busy doctor appreciates a clear sentence, and you leave with fewer doubts about being understood. At the end, ask for the diagnosis and medicine names in writing.
 
-## ביטוח: פרטי ואחר כך לאומי
+## Insurance: private, then national
 
-לוויזה צריך [ביטוח לכל השהות עם כיסוי של ₩40,000,000 לפחות](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf). לפני שקונים, בקשי תשובה בכתב:
+The visa requires [insurance for the whole stay with at least ₩40,000,000 cover](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf). Before buying, get written answers:
 
-- האם משלמים מראש ומקבלים החזר?
-- שיניים, מרפאת נשים, בריאות הנפש ומצב רפואי קיים: מכוסים?
-- מה ההשתתפות העצמית?
+- Do you pay first and claim back?
+- Are dental, women's health, mental health and existing conditions covered?
+- What is the excess?
 
-**[מהחודש השביעי ביטוח הבריאות הלאומי (NHIS) הוא חובה](https://www.nhis.or.kr/english/wbheaa02900m01.do)**, גם ב-H-1, ו[ב-2026 לפחות ₩158,630 בחודש](https://www.epickor.com/blog/492). אם הביטוח הפרטי פוטר מזה, לא ברור. שאלי את NHIS. בכל ביקור שמרי קבלה ואבחנה.
+**[From the seventh month national health insurance (NHIS) is compulsory](https://www.nhis.or.kr/english/wbheaa02900m01.do)**, on H-1 too, at [a minimum of ₩158,630 a month in 2026](https://www.epickor.com/blog/492). Whether private insurance exempts you is not clear. Ask NHIS. Keep the receipt and diagnosis from every visit.
 
-## תרופות מהארץ
+## Medicines from home
 
-**תרופה רגילה:** מביאים לשימוש אישי, עם [מרשם או אישור רופא, באריזה המקורית, עד 6 בקבוקים או אספקה לשלושה חודשים](https://overseas.mofa.go.kr/us-atlanta-en/brd/m_4842/view.do?seq=761460).
+**Ordinary medicine:** you may bring it for personal use, with a [prescription or doctor's letter, in the original packaging, up to 6 bottles or a three-month supply](https://overseas.mofa.go.kr/us-atlanta-en/brd/m_4842/view.do?seq=761460).
 
-**תרופה שנחשבת נרקוטית או פסיכוטרופית:** ==חייבים אישור מוקדם== מ[משרד המזון והתרופות הקוריאני (MFDS)](https://www.mfds.go.kr/eng/brd/m_60/view.do?seq=75669), ומגישים אונליין. זה יכול לכלול תרופות לקשב, לשינה, לחרדה ומשככי כאבים חזקים. בררי לפי שם החומר הפעיל, לא לפי שם המותג: +82-43-719-1564. תתחילי כמה חודשים מראש, כי ייתכן שחומר מסוים לא יאושר.
+**Medicine classed as narcotic or psychotropic:** ==you must get approval in advance== from the [Ministry of Food and Drug Safety (MFDS)](https://www.mfds.go.kr/eng/brd/m_60/view.do?seq=75669), applying online. This can include medicines for ADHD, sleep, anxiety and strong painkillers. Check by active ingredient, not brand name: +82-43-719-1564. Start a few months ahead, because a particular substance may not be approved.
 
-> **שימי לב:** [קנאביס ו-CBD אסורים, גם עם מרשם](https://www.7af.pacaf.af.mil/Portals/34/US%20EMBASSY%20ROK%20-%20INFORMATION%20ON%20CONTROLLED%20SUBSTANCES.pdf).
+> **Careful:** [Cannabis and CBD are banned, even with a prescription](https://www.7af.pacaf.af.mil/Portals/34/US%20EMBASSY%20ROK%20-%20INFORMATION%20ON%20CONTROLLED%20SUBSTANCES.pdf).
 
-בקשי מרופאת המשפחה מכתב באנגלית עם שם החומר, המינון והאבחנה. אם את לוקחת משהו קבוע, בררי לפני הנסיעה איך ממשיכים אותו אחרי שלושה חודשים.
+Ask your family doctor for a letter in English with the ingredient, dose and diagnosis. If you take something regularly, find out before you leave how to continue it after three months.
 
-## הנפש
+## Your mind
 
-שנה לבד בארץ אחרת מעייפת גם כשהיא טובה. לבקש עזרה מוקדם זה פשוט שכל ישר.
+A year alone in another country is tiring even when it is good. Asking for help early is simply sensible.
 
-| מספר | מה | שפה |
+| Number | What | Language |
 | --- | --- | --- |
-| [109](https://seoulstart.com/guides/mental-health-care-korea-guide) | מניעת אובדנות | אנגלית לא מובטחת |
-| 1577-0199 | משבר נפשי | להניח קוריאנית |
-| 1577-1366 | Danuri, בעיקר למהגרות | 13 שפות |
+| [109](https://seoulstart.com/guides/mental-health-care-korea-guide) | Suicide prevention | English not guaranteed |
+| 1577-0199 | Mental health crisis | Assume Korean |
+| 1577-1366 | Danuri, mainly for migrant women | 13 languages |
 
-בסכנה מיידית: 119 או 112. לטיפול קבוע חפשי **정신건강의학과** (פסיכיאטריה) או מטפלת שמדברת אנגלית, ותוודאי לפני הפגישה את השפה, המחיר ואם הביטוח מכסה. אפשרות שכדאי לבדוק עוד בארץ: להמשיך מרחוק עם מטפלת ישראלית.
+In immediate danger: 119 or 112. For ongoing care, search **정신건강의학과** (psychiatry) or an English-speaking therapist, and before the appointment confirm the language, the price and whether insurance covers it. Worth checking before you leave: continuing remotely with an Israeli therapist.
 
-> **טיפ:** שמרי בטלפון ובארנק דף אחד: אלרגיות, תרופות, פוליסה ואיש קשר.
+> **Tip:** Keep one page on your phone and in your wallet: allergies, medicines, insurance policy and an emergency contact.

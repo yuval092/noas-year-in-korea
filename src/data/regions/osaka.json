@@ -1,385 +1,162 @@
 {
  "id": "osaka",
- "vibe": "טאקויאקי וניאון ליד התעלה, טירה, מקדש מהמאה השישית ושוק קוריאני בן מאה שנה",
- "intro": [
-  "אוסקה היא העיר שבה אוכלים. רחוב קניות של קילומטרים, דוכנים ליד התעלה ושיפודים בצל מגדל ישן, והרבה מזה במנות קטנות, כך שאפשר לטעום הרבה. האנשים ישירים, והקצב רועש ושמח יותר מקיוטו. זה גם מקום קל להתחלה: שואלים, מצביעים על התמונה בתפריט, ומקבלים צלחת. ומי שאוהבת לאכול בדלפק תרגיש כאן בבית.",
-  "יש כאן גם עבר ארוך, גם אם פחות רואים אותו: שיטנוג'י, סומיושי וקבר ענק בסאקאי. בין כל אלה נוסעים במטרו, אז אזור אחד ביום ומנוחה אחר כך זה קצב נוח. הייתי נותנת לעיר שלושה או ארבעה ימים, ומוסיפה טיול יום לקיוטו או לנארה.",
-  "את הקיץ הלח הייתי מעבירה באקווריום, במוזיאון ובתיאטרון, ואת ההליכות שומרת לאביב ולסתיו."
+ "c": "jp",
+ "area": "kansai",
+ "en": "Osaka",
+ "local": "大阪",
+ "he": "אוסקה",
+ "pin": [
+  34.68,
+  135.48
  ],
- "forYou": {
-  "score": 5,
-  "why": "אוכל זול, שווקים, היסטוריה ופינות שקטות, הכול במטרו ובהליכה קצרה. פחות יתאים למי שמחפשת טבע, ובמרכז צפוף ורועש."
- },
- "climate": {
-  "station": "אוסקה",
-  "url": "https://en.wikipedia.org/wiki/Osaka",
-  "months": [
-   [
-    9.7,
-    61,
-    47
-   ],
-   [
-    10.5,
-    60,
-    60.5
-   ],
-   [
-    14.2,
-    59,
-    103.1
-   ],
-   [
-    19.9,
-    58,
-    101.9
-   ],
-   [
-    24.9,
-    61,
-    136.5
-   ],
-   [
-    28,
-    68,
-    185.1
-   ],
-   [
-    31.8,
-    70,
-    174.4
-   ],
-   [
-    33.7,
-    66,
-    113
-   ],
-   [
-    29.5,
-    67,
-    152.8
-   ],
-   [
-    23.7,
-    65,
-    136
-   ],
-   [
-    17.8,
-    64,
-    72.5
-   ],
-   [
-    12.3,
-    62,
-    55.5
-   ]
+ "tagline": "Japan's eating city, with a castle, ancient temples and Koreatown",
+ "intro": "Osaka is the city for eating, much of it in small portions, so you can taste widely. It is louder and merrier than Kyoto, and easy for beginners: point at the menu picture and get a plate. Give it three or four days.",
+ "weather": "June is rainy; July and August are humid at 32 to 34 degrees. Spend them indoors and save walking for April, May, October and November.",
+ "climate": [
+  [
+   9.7,
+   61,
+   47
   ],
-  "note": "אפריל, מאי, אוקטובר ונובמבר הכי נוחים. יוני גשום, יולי ואוגוסט חמים ולחים עם 32 עד 34 מעלות. בחורף קריר ויבש יחסית."
+  [
+   10.5,
+   60,
+   60.5
+  ],
+  [
+   14.2,
+   59,
+   103.1
+  ],
+  [
+   19.9,
+   58,
+   101.9
+  ],
+  [
+   24.9,
+   61,
+   136.5
+  ],
+  [
+   28,
+   68,
+   185.1
+  ],
+  [
+   31.8,
+   70,
+   174.4
+  ],
+  [
+   33.7,
+   66,
+   113
+  ],
+  [
+   29.5,
+   67,
+   152.8
+  ],
+  [
+   23.7,
+   65,
+   136
+  ],
+  [
+   17.8,
+   64,
+   72.5
+  ],
+  [
+   12.3,
+   62,
+   55.5
+  ]
+ ],
+ "station": {
+  "name": "אוסקה",
+  "url": "https://en.wikipedia.org/wiki/Osaka"
  },
- "gettingThere": [
+ "getThere": [
   {
-   "from": "סיאול",
-   "how": "טיסה ישירה מאינצ'ון או מגימפו לאוסקה, ומנמל התעופה קנסאי ממשיכים ברכבת לעיר."
+   "from": "Seoul",
+   "how": "Fly direct from Incheon or Gimpo to Osaka, then take the train from Kansai Airport into town."
   },
   {
-   "from": "טוקיו",
-   "how": "רכבת שינקנסן בקו טוקאידו לתחנת שין-אוסקה, או אוטובוס לילה, שזול יותר."
+   "from": "Tokyo",
+   "how": "Tokaido Shinkansen to Shin-Osaka Station, or the cheaper night bus."
   },
   {
-   "from": "קיוטו",
-   "how": "רכבות JR, האנקיו או קייהאן. נסיעה קצרה שאפשר לעשות כטיול יום."
+   "from": "Kyoto",
+   "how": "A short ride on JR, Hankyu or Keihan trains, easy as a day trip."
   }
  ],
- "gettingAround": "המטרו מגיע לרוב המקומות, ולטירה, ליוניברסל ולסאקאי נוח גם עם JR. לסומיושי נוסעים בחשמלית האנקאי, וזה נחמד בפני עצמו. לפארק אקספו מגיעים במונורייל, ולטונדאבאיאשי, לאיקדה ולמינו ברכבות פרטיות, אז כל אחד מהם הוא יציאה נפרדת.",
+ "getAround": "The metro reaches most places; JR also works for the castle, Universal and Sakai. The Hankai tram goes to Sumiyoshi, a monorail to Expo Park. Tondabayashi, Ikeda and Minoh are separate private-railway outings.",
  "stay": [
   {
-   "area": "מינאמי-מורימאצ'י וטנג'ינבאשי",
-   "why": "רחוב אוכל ליד הבית ושתי תחנות מטרו, בלי הרעש של נאמבה. בחרי מקום קרוב לתחנה ועל רחוב מואר."
+   "area": "Minami-Morimachi and Tenjinbashi",
+   "why": "A food street at home and two metro stations, without Namba's noise. Stay near a station, on a lit street."
   },
   {
-   "area": "נאמבה",
-   "why": "הכל ברגל ויש אנשים ברחוב עד מאוחר. רועש, ובסמטאות הברים לא הולכים אחרי כרוזים."
+   "area": "Namba",
+   "why": "Everything on foot and people out late. Noisy, and in the bar alleys don't follow touts."
   },
   {
-   "area": "אזור טנוג'י",
-   "why": "תחבורה טובה לשיטנוג'י, לסומיושי ולסאקאי, ולרוב רגוע יותר מנאמבה. עדיף הצד של התחנה ושל שיטנוג'י מאשר דרומית לשינסקאי."
+   "area": "Tennoji area",
+   "why": "Good links and usually calmer than Namba. Choose the station and Shitenno-ji side over south of Shinsekai."
   }
  ],
  "food": [
   {
-   "he": "טאקויאקי",
+   "name": "Takoyaki",
    "local": "たこ焼き",
-   "text": "כדורי בצק עם תמנון. בדוטונבורי ובטנג'ינבאשיסוג'י. חמים מאוד מבפנים, אז חוצים קודם."
+   "text": "Octopus batter balls, at Dotonbori and Tenjinbashi-suji. Very hot inside, so split them first."
   },
   {
-   "he": "קושיקאטסו",
+   "name": "Kushikatsu",
    "local": "串カツ",
-   "text": "שיפודים בציפוי פריך, בשינסקאי. טובלים ברוטב המשותף פעם אחת בלבד."
+   "text": "Crisp crumbed skewers in Shinsekai. Dip in the shared sauce only once."
   },
   {
-   "he": "בוטאמאן",
+   "name": "Butaman",
    "local": "豚まん",
-   "text": "לחמניית חזיר מאודה. 551 הוראי היא הכתובת המוכרת, בנאמבה."
+   "text": "Steamed pork bun. 551 Horai in Namba is the well-known address."
   },
   {
-   "he": "קרוקט",
+   "name": "Croquette",
    "local": "コロッケ",
-   "text": "קציצת תפוחי אדמה מטוגנת שאוכלים ביד. אצל נאקאמורה-יה בטנג'ינבאשיסוג'י."
+   "text": "Fried potato patty eaten by hand, at Nakamuraya on Tenjinbashi-suji."
   },
   {
-   "he": "טאקוסן",
+   "name": "Takosen",
    "local": "たこせん",
-   "text": "טאקויאקי בתוך קרקר דק, זול וכיפי לאכילה בהליכה."
+   "text": "Takoyaki inside a thin cracker, cheap and fun to eat walking."
   },
   {
-   "he": "קימצ'י של איקונו",
+   "name": "Ikuno kimchi",
    "local": "キムチ",
-   "text": "בקוריאה טאון, בעשרות סוגים. כדאי לטעום ולהשוות לזה שבקוריאה."
+   "text": "Dozens of kinds in Koreatown. Taste and compare with what you get in Korea."
   },
   {
-   "he": "איס דוג",
+   "name": "Ice dog",
    "local": "アイスドッグ",
-   "text": "לחמנייה חמה עם גלידה בפנים, באמריקה-מורה."
+   "text": "A hot bun with ice cream inside, in Amerikamura."
   }
  ],
- "meet": [],
  "places": [
   {
-   "id": "osaka-tenjinbashisuji",
-   "name": {
-    "he": "רחוב הקניות טנג'ינבאשיסוג'י",
-    "local": "天神橋筋商店街",
-    "en": "Tenjinbashi-suji Shopping Street"
-   },
-   "summary": "רחוב קניות באורך 2.6 קילומטר באוסקה, עם קרוקטים, טאקויאקי וסושי זול. אוכלים בדרך, בקצב שלך.",
-   "body": [
-    "במקום שוק קורומון, הייתי מבלה את אחר הצהריים כאן. **2.6 קילומטר של חנויות**, מתחנת מינאמי-מורימאצ'י בדרום ועד תחנת טנג'ינבאשי-סג'י רוקוצ'ומה בצפון. לא חייבים ללכת את הכול: בוחרים קצה, ויוצאים לרכבת כשמתעייפים. אוכלים בעמידה או בדלפק, בלי טקסים.",
-    "סדר אכילה שהייתי עושה: קרוקט, אחר כך ==טאקוסן==, ואם יש מקום, מנה של 8 כדורי טאקויאקי ב-¥460 באומאי-יה (うまい屋). לקינוח, פודינג חלב סויה מ-¥300 בחנות הטופו של מאדה.",
-    "לארוחה של ממש יש את סושי-מאסה (すし政) עם סט צהריים של שמונה חתיכות ב-¥650, או את הארוקומה (春駒), ששם טונה שמנה למחצה עולה ¥500. שימי לב לימים: סושי-מאסה סגורה בשני, אומאי-יה והארוקומה בשלישי. מחירים זזים, אז תסתכלי בשלט. אל תתמלאי בדוכן הראשון."
-   ],
-   "tip": "בהארוקומה אין הזמנות, והחנות נסגרת כשהדגים נגמרים. לכי בשעה לא עגולה, בין הצהריים לערב.",
-   "category": "food",
-   "tags": [
-    "אוכל רחוב",
-    "טאקויאקי",
-    "סושי",
-    "זול"
-   ],
-   "coords": [
-    34.70255,
-    135.5115
-   ],
-   "address": "大阪府大阪市北区天神橋",
-   "sources": [
-    {
-     "title": "長さ日本一 天神橋筋商店街食べ歩きさんぽ10選",
-     "url": "https://co-trip.jp/article/607836",
-     "lang": "ja"
-    },
-    {
-     "title": "日本一長い商店街・天神橋筋商店街で食べ歩き",
-     "url": "https://rurubu.jp/andmore/article/9492",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "אוכל זול, הליכה שטוחה ואפשר לעצור בכל רגע.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    10,
-    11,
-    12
-   ],
-   "access": "מטרו אוסקה לתחנת מינאמי-מורימאצ'י או טנג'ינבאשי-סג'י רוקוצ'ומה, שני הקצוות של הרחוב.",
-   "duration": "שעתיים שלוש",
-   "story": "הרחוב גדל כדרך אל מקדש טנמאנגו, ולידו פעל שוק הירקות של טנמה, אחד משלושת השווקים הגדולים של אוסקה. ב-1931 השוק עבר לשוק הסיטונאי העירוני, ואחרי המלחמה באו גם הקניונים. חנויות הרחוב התארגנו מחדש, ומאז שנות התשעים הוא מציג את עצמו כרחוב הקניות הארוך ביפן.",
-   "do": [
-    {
-     "t": "להתחיל בדרום",
-     "x": "יוצאים בתחנת מינאמי-מורימאצ'י ליד טנמאנגו והולכים צפונה. מספרי הגושים עולים ככל שמתקדמים, אז קל לדעת איפה את."
-    },
-    {
-     "t": "גוש 2",
-     "x": "כאן הקרוקט של נאקאמורה-יה. קונים אחד ואוכלים בצד, בלי לחסום את המעבר."
-    },
-    {
-     "t": "גוש 6",
-     "x": "בקצה הצפוני, ליד תחנת טנג'ינבאשי-סג'י רוקוצ'ומה, עולים למטרו. אין צורך לחזור את כל הדרך."
-    },
-    {
-     "t": "לקרוא שלטים",
-     "x": "בחנויות קטנות מחיר הצהריים כתוב בחוץ. נכנסים רק אחרי שרואים אותו."
-    }
-   ],
-   "eat": [
-    {
-     "he": "קרוקט",
-     "local": "コロッケ",
-     "x": "בנאקאמורה-יה בגוש 2, ¥90. סגור בראשון ובחגים."
-    },
-    {
-     "he": "טאקוסן",
-     "local": "たこせん",
-     "x": "טאקויאקי בתוך קרקר, בוואנאקה, ¥300."
-    }
-   ],
-   "best": "צהריים של יום רביעי עד שבת: יותר דוכנים פתוחים, כי ימי המנוחה של המקומות המוכרים נופלים בעיקר בראשון עד שלישי.",
-   "skip": "לא חייבים לגמור את כל 2.6 הקילומטרים. אם הרגליים עייפות, גוש 2 עד 4 מספיקים לארוחה.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "בעיקר תושבי השכונה וקונים מקומיים, ולצדם מטיילים שבאו לאכול. זה מרגיש כמו רחוב שעובד, לא כמו תפאורה."
-  },
-  {
-   "id": "osaka-tenmangu-hanjotei",
-   "name": {
-    "he": "אוסקה טנמאנגו ותיאטרון הסיפורים",
-    "local": "大阪天満宮・天満天神繁昌亭",
-    "en": "Osaka Tenmangu and Hanjotei Theatre"
-   },
-   "summary": "מקדש של אל הלימוד ליד רחוב הקניות, ושלוש דקות מהתחנה אולם קטן של ראקוגו, קומדיה יפנית בישיבה.",
-   "body": [
-    "כשהרגליים צריכות הפסקה מטנג'ינבאשיסוג'י, פונים לטנמאנגו. מהמולת הדוכנים לשקט של החצר זה כמה דקות.",
-    "ממש ליד נמצא טנמה טנג'ין האנג'וטיי (天満天神繁昌亭), אולם קבוע ל==ראקוגו==: מספר אחד יושב על כרית ומשחק לבדו את כל הדמויות. **מופע הצהריים בערך 13:30-16:10**, ושעות הבוקר והערב משתנות מיום ליום. כרטיס ביום המופע עולה ¥2,800, ולסטודנטים מתחת לגיל 25 עם תעודה ¥1,500. כל המקומות מסומנים, ויש כרטיסים גם בקופה.",
-    "בכנות: הכול ביפנית מהירה. אם את לא מבינה יפנית, תאבדי את רוב הבדיחות. זה שווה לך אם מעניין אותך לראות קהל מקומי צוחק ובן אדם אחד מחזיק אולם בלי תפאורה. אם לא, תסתפקי בחצר ותחזרי לאכול."
-   ],
-   "tip": "בהזמנה מראש הכרטיס זול יותר מאשר בקופה: ¥2,500 לרגיל ו-¥1,000 לסטודנטים. מזמינים באתר של האולם.",
-   "category": "art",
-   "tags": [
-    "ראקוגו",
-    "מקדש",
-    "תרבות",
-    "אוסקה"
-   ],
-   "coords": [
-    34.69609,
-    135.51276
-   ],
-   "address": "大阪府大阪市北区天神橋2-1-8",
-   "sources": [
-    {
-     "title": "天満天神繁昌亭 (Osaka Info)",
-     "url": "https://osaka-info.jp/special/dc/event/detail370/",
-     "lang": "ja"
-    },
-    {
-     "title": "長さ日本一 天神橋筋商店街食べ歩きさんぽ10選",
-     "url": "https://co-trip.jp/article/607836",
-     "lang": "ja"
-    },
-    {
-     "title": "大阪天満宮 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/大阪天満宮",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 2,
-   "fitWhy": "מעניין ומקורה, אבל המופע ביפנית בלבד.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "שלוש דקות הליכה מתחנת מינאמי-מורימאצ'י (南森町) במטרו או מתחנת JR אוסקה טנמאנגו.",
-   "hours": "מופע צהריים 13:30-16:10",
-   "duration": "חצי שעה, או 3 שעות עם מופע",
-   "rain": true,
-   "hidden": true,
-   "price": "המופע ¥2,800 ביום עצמו",
-   "priceAmount": 2800,
-   "closed": "האולם: סוף השבוע השלישי של מאי וימי תחזוקה",
-   "story": "לפי המסורת, ב-901, כשסוגאווארה נו מיצ'יזאנה גורש לקיושו, הוא עצר להתפלל כאן לדרך בטוחה. הוא מת בגלות, ובאמצע המאה העשירית הוקם לכבודו מקדש. המקדש נשרף שוב ושוב, והמבנים של היום הם מ-1843. בכל קיץ, ב-24 וב-25 ביולי, יוצא ממנו פסטיבל טנג'ין, אחד משלושת הגדולים ביפן.",
-   "do": [
-    {
-     "t": "האולם הראשי",
-     "x": "משתחווים פעמיים, מוחאים כפיים פעמיים, ומשתחווים עוד פעם. זה הנוהג במקדשי שינטו."
-    },
-    {
-     "t": "לוחות העץ",
-     "x": "מסתכלים על לוחות התפילה: סטודנטים מבקשים כאן להצליח בבחינות, כי האל הוא פטרון הלימוד."
-    },
-    {
-     "t": "לאולם ההאנג'וטיי",
-     "x": "כמה צעדים מהמקדש. בקופה שואלים על כרטיס ליום עצמו ומראים תעודת סטודנט אם יש."
-    }
-   ],
-   "best": "בוקר ביום חול לחצר שקטה. מי שרוצה ראקוגו מגיעה לפני 13:30. ב-24 וב-25 ביולי הפסטיבל מפוצץ את השכונה.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "תושבים שעוברים להתפלל, תלמידים לפני בחינות וקהל יפני מבוגר באולם. כמעט בלי קבוצות."
-  },
-  {
    "id": "osaka-castle",
-   "name": {
-    "he": "טירת אוסקה",
-    "local": "大阪城",
-    "en": "Osaka Castle"
-   },
-   "checked": "2026-12-26",
-   "category": "history",
-   "coords": [
+   "en": "Osaka Castle",
+   "local": "大阪城",
+   "he": "טירת אוסקה",
+   "ll": [
     34.68749,
     135.52588
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "大阪府大阪市中央区大阪城",
-   "summary": "מגדל לבן וירוק מעל חפירים וחומות אבן ענקיות. מבפנים זה מוזיאון מודרני, ומבחוץ זה אחד המראות של העיר.",
-   "body": [
-    "כדאי לדעת מראש: **המגדל של היום הוא שחזור מבטון מ-1931**, ובפנים מוזיאון עם תצוגות. מי שמחפשת אולמות עץ ישנים תתאכזב, ולזה עדיף הארמון בקיוטו או הטירה בהימג'י.",
-    "מה שכן שווה זה הסביבה. החפירים רחבים, האבנים בחומות עצומות, והפארק פתוח גם כשהמגדל סגור. הייתי עושה סיבוב שלם סביב החומה הפנימית, ורק אחר כך מחליטה אם להיכנס. הכרטיס, ¥1,200, כולל גם את ==אולם חומות האבן של טויוטומי==, שנפתח ב-2025 ומראה את מה שקבור מתחת לאדמה. בימי פריחה מספיק הפארק עצמו, עם ארוחת קופסה על ספסל.",
-    "השטח גדול והדרך מהתחנה אל המגדל כוללת מדרגות ועליות מתונות."
-   ],
-   "story": "טויוטומי הידיושי התחיל לבנות כאן ב-1583, על שטח שבו עמד קודם מבצר של מנזר בודהיסטי. הטירה שלו נפלה במצור של קיץ 1615, והשלטון החדש של בית טוקוגאווה קבר אותה ובנה מעליה מחדש. את המגדל הנוכחי הקימו תושבי העיר: ב-1931 קמפיין תרומות אסף את כל הסכום בתוך כחצי שנה.",
-   "do": [
-    {
-     "t": "להקיף את החפיר",
-     "x": "מגיעים מכיוון טאנימאצ'י 4 ועוברים את החפיר החיצוני. עוצרים ליד האבנים הגדולות בכניסה."
-    },
-    {
-     "t": "אולם חומות טויוטומי",
-     "x": "למטה מתחת לאדמה רואים את קטע החומה המקורי של הידיושי. נכלל באותו כרטיס."
-    },
-    {
-     "t": "המגדל",
-     "x": "עולים עד הקומה העליונה ואז יורדים בנחת דרך קומות התצוגה."
-    },
-    {
-     "t": "יציאה למזרח",
-     "x": "מסיימים לכיוון תחנת מורינומייה, דרך הפארק."
-    }
-   ],
-   "best": "ב-9:00, בפתיחה. בסופי שבוע ובעונת הפריחה והשלכת התור למגדל מתארך. הכניסה האחרונה ב-17:30.",
-   "skip": "כניסה למגדל אם התור ארוך ויש לך רק שעה. החומות והחפירים בחינם, והם החלק המרשים.",
-   "shot": "מהצד המערבי של החפיר הפנימי, עם החומה בחזית והמגדל מעליה, באור של אחר הצהריים.",
-   "fame": 5,
-   "touristy": 4,
-   "crowd": "תיירים זרים, בתי ספר ומשפחות יפניות. בפארק רצים ומטיילים מקומיים, ושם הרבה יותר רגוע.",
-   "tags": [
-    "טירה",
-    "היסטוריה",
-    "פארק",
-    "אתר חובה"
-   ],
-   "fit": 4,
-   "fitWhy": "היסטוריה מרכזית, אבל פנים מודרני והרבה קהל.",
-   "effort": "medium",
    "months": [
     1,
     2,
@@ -391,12 +168,41 @@
     11,
     12
    ],
-   "access": "מטרו לתחנת טאנימאצ'י 4 (谷町四丁目) או מורינומייה, או JR לתחנת אוסקאג'ו-קואן. מכל תחנה הליכה דרך הפארק.",
-   "price": "¥1,200 למגדל ולאולם החומות",
-   "priceAmount": 1200,
-   "hours": "9:00-18:00, כניסה אחרונה 17:30",
-   "closed": "28 בדצמבר עד 1 בינואר",
-   "duration": "שעתיים",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 1200,
+   "fame": 5,
+   "fit": 4,
+   "rank": 1,
+   "short": "Moats, giant stones and a museum keep",
+   "desc": "The keep is a 1931 concrete rebuild with a modern museum inside, so don't expect old wooden halls. The surroundings are the real thing: wide moats, huge wall stones and a park that stays open when the tower is shut. Expect steps and gentle climbs.",
+   "do": [
+    {
+     "t": "Circle the walls",
+     "x": "Walk round the inner wall before deciding whether to go in."
+    },
+    {
+     "t": "Toyotomi stone wall",
+     "x": "Underground, see Hideyoshi's original wall, opened in 2025 on the same ticket."
+    },
+    {
+     "t": "Climb the keep",
+     "x": "Go to the top, then come down slowly through the exhibits."
+    }
+   ],
+   "eat": [],
+   "story": "Toyotomi Hideyoshi began building in 1583 on the site of a fortified monastery. His castle fell in 1615, and the Tokugawa buried it and built over it. In 1931 Osaka's citizens paid for today's keep, raising the money in about six months.",
+   "best": "At 9:00 opening. Queues grow at weekends and in blossom and autumn leaf season.",
+   "tip": "Students with ID, including ISIC, pay ¥600. There is no re-entry, so see the keep and stone wall in one go.",
+   "skip": "The keep if the queue is long and you have only an hour. Walls and moats are free.",
+   "getThere": "Metro to Tanimachi 4-chome (谷町四丁目) or Morinomiya, or JR to Osakajokoen, then walk through the park.",
+   "hours": "9:00-18:00, last entry 17:30",
+   "closed": "28 December to 1 January",
+   "closedDays": [],
+   "price": "¥1,200 for keep and stone wall",
+   "time": "2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "報道発表資料 大阪城天守閣・豊臣石垣館へ大阪市民1万人を無料でご招待します",
@@ -414,267 +220,25 @@
      "lang": "ja"
     }
    ],
-   "tip": "סטודנטית עם תעודה משלמת ¥600 במקום ¥1,200, וגם כרטיס ISIC מתקבל. אין כניסה חוזרת, אז מסיימים את המגדל ואת אולם החומות ברצף."
-  },
-  {
-   "id": "osaka-dotonbori",
-   "name": {
-    "he": "דוטונבורי וסמטת הוזנג'י",
-    "local": "道頓堀・法善寺横丁",
-    "en": "Dotonbori and Hozenji Yokocho"
-   },
-   "checked": "2026-12-25",
-   "category": "night",
-   "coords": [
-    34.66818,
-    135.50225
-   ],
-   "address": "大阪府大阪市中央区道頓堀・難波",
-   "summary": "תעלה, שלטי ענק וניאון, ושני רחובות משם סמטת אבן צרה עם פסל מכוסה טחב. ערב אחד של אוסקה במלוא העוצמה.",
-   "body": [
-    "זה הרחוב שרואים בכל תמונה מאוסקה, ובערב הוא עמוס עד כדי כך שקשה ללכת. לכי בכל זאת, פעם אחת, אחרי שהשלטים נדלקים. **תאכלי מנה קטנה ותמשיכי**, כי המקום הזה טוב בתור טעימה ופחות טוב כארוחה ארוכה.",
-    "המסלול שלי: מתחילים בגשר אביסו מול שלט הרץ של גליקו, הולכים מזרחה, קונים טאקויאקי, ואז חוצים דרומה אל ==הוזנג'י יוקוצ'ו==. זו סמטה צרה עם ריצוף אבן ומסעדות קטנות, והשקט שם מפתיע אחרי הרעש. בקצה עומד פסל פודו שאנשים שופכים עליו מים, ומרוב מים הוא מכוסה טחב ירוק.",
-    "בערב, הרחובות הראשיים מוארים ונוחים להליכה. מי שמציע לך ברחוב להיכנס למקום, תגידי לא ותמשיכי, ואל תלכי אחרי אף אחד למדרגות או לקומה עליונה."
-   ],
-   "story": "את התעלה התחילו לחפור ב-1612 כמה סוחרים, מכספם. דוטון, שעל שמו היא קרויה, נהרג ב-1614 במלחמה על הטירה, ולפי אחת הגרסאות השליט החדש קרא לה כך מתוך רחמים עליו. אחר כך העבירו לכאן את אולמות התיאטרון, וחמישה מהם פעלו לאורך הגדה. בתקיפה האווירית של 1945 סמטת הוזנג'י נשרפה, ופסל הפודו נשאר.",
-   "do": [
-    {
-     "t": "גשר אביסו",
-     "x": "מסתכלים מערבה ומזרחה על התעלה ועל שלט גליקו. זו נקודת הפתיחה."
-    },
-    {
-     "t": "טיילת טונבורי",
-     "x": "יורדים אל הטיילת שלאורך המים והולכים עד גשר ניפונבאשי."
-    },
-    {
-     "t": "פודו עם טחב",
-     "x": "בהוזנג'י לוקחים מצקת, שופכים מים על הפסל, ומתפללים או סתם מצטלמים בשקט."
-    },
-    {
-     "t": "הסמטה",
-     "x": "עוברים את הוזנג'י יוקוצ'ו מקצה לקצה וקוראים את תפריטי החוץ לפני שמחליטים."
-    }
-   ],
-   "eat": [
-    {
-     "he": "טאקויאקי",
-     "local": "たこ焼き",
-     "x": "בהונקה אוטאקו (本家大たこ) בדוטונבורי, 6 כדורים ב-¥500."
-    },
-    {
-     "he": "בוטאמאן",
-     "local": "豚まん",
-     "x": "לחמניית חזיר מאודה של 551 הוראי, החנות הראשית. 6 יחידות ב-¥1,260."
-    },
-    {
-     "he": "קושיקאטסו",
-     "local": "串カツ",
-     "x": "בקושיקאטסו סאקורה בנאנקאי נאמבה, שיפוד שרימפס ¥380."
-    }
-   ],
-   "best": "מהשקיעה, בימי חול. בסופי שבוע ובחגים הגשרים והרחוב פקוקים.",
-   "skip": "לעמוד חצי שעה בתור לדוכן שיש עליו שלט ענק. כמה מטרים הלאה יש עוד טאקויאקי.",
-   "shot": "מגשר אביסו אחרי שהאורות נדלקים, כשהשלטים משתקפים במים.",
-   "fame": 5,
-   "touristy": 5,
-   "crowd": "תיירים מכל העולם ויפנים מחוץ לעיר. בסמטה הקהל קטן ומבוגר יותר.",
-   "tags": [
-    "ניאון",
-    "אוכל רחוב",
-    "ערב",
-    "תעלה"
-   ],
-   "fit": 4,
-   "fitWhy": "אוכל ואווירת לילה, עם צפיפות כבדה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מטרו או רכבת לתחנת נאמבה (なんば), ומשם כמה דקות הליכה צפונה אל התעלה.",
-   "duration": "שעתיים",
-   "sources": [
-    {
-     "title": "道頓堀 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/道頓堀",
-     "lang": "ja"
-    },
-    {
-     "title": "法善寺 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/法善寺",
-     "lang": "ja"
-    },
-    {
-     "title": "難波・道頓堀エリアの食べ歩き (るるぶ)",
-     "url": "https://rurubu.jp/andmore/article/22987",
-     "lang": "ja"
-    }
-   ],
-   "tip": "בהונקה אוטאקו פתוחים 10:00-23:00 או עד שנגמר, כך שאפשר לאכול כאן גם בבוקר, כשהגשרים כמעט ריקים."
-  },
-  {
-   "id": "osaka-shinsekai",
-   "name": {
-    "he": "שינסקאי ומגדל צוטנקאקו",
-    "local": "新世界・通天閣",
-    "en": "Shinsekai and Tsutenkaku"
-   },
-   "checked": "2026-12-25",
-   "category": "food",
-   "coords": [
-    34.65254,
-    135.50631
-   ],
-   "address": "大阪府大阪市浪速区恵美須東",
-   "summary": "שכונת בילוי ישנה סביב מגדל מ-1956: שיפודים מטוגנים, שלטים צעקניים ובובת מזל שמגרדים לה את כפות הרגליים.",
-   "body": [
-    "שינסקאי נראית כמו עתיד שמישהו דמיין לפני מאה שנה ואז שכח לעדכן. באים בשביל ה==קושיקאטסו==, שיפודים בציפוי פריך, ובשביל הרחוב עצמו. **כלל הרוטב: טובלים פעם אחת בלבד**, כי הכלי משותף. אם רוצים עוד, לוקחים רוטב עם עלה כרוב, שברוב המקומות מוגש בחינם.",
-    "המגדל עצמו נמוך ליד גורדי השחקים של היום, והעלייה עולה ¥1,500. הייתי עולה רק אם משעשע אותך לראות את בילקן, פסל החיוך המוזר בקומה החמישית. אם את רוצה נוף של ממש, תשמרי את הכסף לבניין אומדה סקיי.",
-    "בדרום-מזרח נמצאת סמטת ג'אן-ג'אן, צרה ומקורה במסעדות זולות. כדאי לעבור בה גם אם לא נכנסים. עד שנות התשעים האזור נחשב מוזנח ולא נעים, והיום הוא תיירותי ומלא אור. בלילה מאוחר הייתי נשארת ברחוב המגדל ולא מתרחקת לסמטאות הצדדיות, ובמיוחד לא דרומה."
-   ],
-   "story": "ב-1903 התקיימה כאן תערוכה לאומית גדולה. על חלק מהשטח נפתחה ב-1912 שכונת שעשועים בשם 'העולם החדש', עם לונה פארק ומגדל ראשון שהיה שער ניצחון פריזאי עם חצי מגדל אייפל מעליו. ב-1943 המגדל ניזוק בשריפה ופורק לברזל למלחמה. תושבי השכונה התעקשו להקים אותו שוב, ומי שתכנן את השני תכנן גם את מגדל טוקיו.",
-   "do": [
-    {
-     "t": "הרחוב מתחת למגדל",
-     "x": "מגיעים מצד תחנת אביסוצ'ו והולכים אל המגדל, כשהוא גדל מולך."
-    },
-    {
-     "t": "בילקן",
-     "x": "אם עולים, משפשפים לו את כפות הרגליים. זה מה שאומרים שמביא מזל."
-    },
-    {
-     "t": "ג'אן-ג'אן יוקוצ'ו",
-     "x": "עוברים בסמטה מצפון לדרום ומציצים על יושבי הדלפקים."
-    },
-    {
-     "t": "קושיקאטסו",
-     "x": "מתיישבים בדלפק, מזמינים שניים-שלושה שיפודים ואז עוד לפי חשק."
-    }
-   ],
-   "eat": [
-    {
-     "he": "קושיקאטסו",
-     "local": "串カツ",
-     "x": "שיפודי בשר, ים וירקות בציפוי, בדלפקים סביב המגדל ובג'אן-ג'אן. לא טובלים פעמיים."
-    }
-   ],
-   "best": "אחר הצהריים אל תוך הערב, כשהשלטים דולקים. בסופי שבוע יש תורים למסעדות המפורסמות.",
-   "skip": "את המגלשה והמרפסת החיצונית, אלא אם ממש בא לך. הן בתוספת תשלום.",
-   "shot": "מהרחוב שמצפון למגדל, כשהוא בסוף השדרה והשלטים משני הצדדים.",
-   "fame": 5,
-   "touristy": 4,
-   "crowd": "תיירים זרים, צעירים יפנים בסופי שבוע, ובדלפקים הישנים גברים מבוגרים מהאזור.",
-   "tags": [
-    "קושיקאטסו",
-    "רטרו",
-    "מגדל",
-    "ערב"
-   ],
-   "fit": 4,
-   "fitWhy": "אוכל זול ואופי חזק, בהליכה קצרה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מטרו לתחנת דובוטסואן-מאה (動物園前) או אביסוצ'ו (恵美須町), כמה דקות הליכה.",
-   "price": "עלייה למגדל ¥1,500, ו-¥1,800 מ-30 בדצמבר עד 3 בינואר",
-   "priceAmount": 1500,
-   "hours": "המגדל 9:00-21:45, כניסה אחרונה 21:15",
-   "duration": "שעתיים",
-   "sources": [
-    {
-     "title": "通天閣 営業案内",
-     "url": "https://www.tsutenkaku.co.jp/annai/index.html",
-     "lang": "ja"
-    },
-    {
-     "title": "通天閣 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/通天閣",
-     "lang": "ja"
-    },
-    {
-     "title": "新世界 (大阪) - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/新世界_(大阪)",
-     "lang": "ja"
-    }
-   ],
-   "tip": "מי שמתכננת עלייה למגדל, שתדע: מאפריל 2027 הכרטיס עולה ¥1,600. המרפסת החיצונית נסגרת לפעמים בלי הודעה במזג אוויר רע."
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000687376.html",
+    "title": "報道発表資料 大阪城天守閣・豊臣石垣館へ大阪市民1万人を無料でご招待します"
+   }
   },
   {
    "id": "osaka-usj",
-   "name": {
-    "he": "יוניברסל סטודיוס יפן",
-    "local": "ユニバーサル・スタジオ・ジャパン",
-    "en": "Universal Studios Japan"
-   },
-   "checked": "2026-12-25",
-   "category": "games",
-   "coords": [
+   "en": "Universal Studios Japan",
+   "local": "ユニバーサル・スタジオ・ジャパン",
+   "he": "יוניברסל סטודיוס יפן",
+   "ll": [
     34.66564,
     135.43245
    ],
+   "cat": "games",
+   "art": "city",
    "address": "大阪府大阪市此花区桜島",
-   "summary": "פארק שעשועים ענק עם עולם נינטנדו והארי פוטר. יום שלם, יקר ועמוס, ושווה רק אם את באמת רוצה אותו.",
-   "body": [
-    "זה לא משהו שעושים בדרך. **זה יום שלם**, עם כרטיס יקר ותורים ארוכים, והייתי מחליטה לפי שאלה אחת: האם עולם מריו, דונקי קונג או הארי פוטר ממש חשובים לך. אם התשובה היא 'נחמד', תוותרי ותשקיעי את הכסף באוכל.",
-    "אם כן, קונים כרטיס מראש באתר הרשמי, ובודקים שם אם בתאריך שלך צריך הרשמה מיוחדת כדי להיכנס לאזור נינטנדו. מגיעים לשער לפני שעת הפתיחה, ומחליטים מראש על שלושה מתקנים שחשובים לך.",
-    "מחיר הכרטיס משתנה לפי תאריך, אז יום חול רגיל יוצא זול ונוח יותר מסופי שבוע או חגים. כשבאים ביחיד, תשאלי בכניסה למתקנים אם יש תור לרוכבים בודדים, שיכול לקצר את ההמתנה. בסוף השנה ובחופשות בתי הספר הייתי נמנעת לגמרי. יש כאן הרבה עמידה, אז לא מתכננים כלום לערב."
-   ],
-   "story": "הפארק נפתח ב-31 במרץ 2001 על אדמה שהייתה מספנה ומפעלי פלדה, והיה פארק יוניברסל הראשון מחוץ לארצות הברית. בהתחלה הוא נשען על סרטים כמו מלתעות ופארק היורה. אחר כך הוסיף את הארי פוטר ב-2014, את עולם נינטנדו ב-2021 ואת דונקי קונג בסוף 2024. ב-2024 ביקרו בו כ-16 מיליון איש.",
-   "do": [
-    {
-     "t": "ישר לנינטנדו",
-     "x": "בפתיחה הולכים קודם לאזור שהכי חשוב לך, לפני שהתורים מתארכים."
-    },
-    {
-     "t": "הוגסמיד",
-     "x": "בעולם הארי פוטר כדאי לראות את הטירה גם בלי לעלות על המתקן."
-    },
-    {
-     "t": "תור לבודדים",
-     "x": "בכניסה למתקן בודקים אם יש Single Rider. אם יש, זה הקיצור של מי שלא אכפת לה לשבת ליד זרים."
-    },
-    {
-     "t": "צהריים מוקדם",
-     "x": "אוכלים לפני 11:30 או אחרי 14:00, כדי לא לשרוף שעה בתור לאוכל."
-    }
-   ],
-   "best": "יום חול מחוץ לחופשות בתי ספר. סופי שבוע, תקופת האלווין וסוף השנה הכי עמוסים.",
-   "skip": "כרטיס מעקף תורים, אם את מוכנה לעמוד ביום חול. הוא עולה הרבה.",
-   "shot": "הגלובוס בכניסה, מוקדם בבוקר או בערב כשהוא מואר.",
-   "fame": 5,
-   "touristy": 4,
-   "crowd": "צעירים יפנים בתחפושות, משפחות והרבה תיירים מאסיה. הצפיפות היא חלק קבוע מהיום.",
-   "tags": [
-    "פארק שעשועים",
-    "נינטנדו",
-    "הארי פוטר",
-    "יום שלם"
-   ],
-   "fit": 3,
-   "fitWhy": "כיף גדול למי שאוהבת, אבל יקר ומעייף.",
-   "effort": "hard",
    "months": [
     1,
     2,
@@ -684,8 +248,41 @@
     6,
     11
    ],
-   "access": "רכבת JR לתחנת יוניברסל סיטי (ユニバーサルシティ), מאוסקה או דרך תחנת נישיקוג'ו, ומשם כ-5 דקות הליכה.",
-   "duration": "יום שלם",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 8400,
+   "fame": 5,
+   "fit": 3,
+   "rank": 2,
+   "short": "Big theme park with Nintendo and Potter",
+   "desc": "A full, expensive day with long queues. Ask yourself one thing: do the Mario, Donkey Kong or Harry Potter worlds really matter to you? If the answer is only that it sounds nice, skip it and spend the money on food.",
+   "do": [
+    {
+     "t": "Nintendo first",
+     "x": "Head to your priority area at opening. Check online whether your date needs special registration."
+    },
+    {
+     "t": "Hogsmeade",
+     "x": "See the castle even without riding."
+    },
+    {
+     "t": "Single Rider",
+     "x": "Ask at ride entrances. It can cut the wait if you don't mind strangers."
+    }
+   ],
+   "eat": [],
+   "story": "Opened on 31 March 2001 on former shipyard and steelworks land, it was the first Universal park outside the United States. Harry Potter came in 2014, Nintendo in 2021 and Donkey Kong in late 2024. About 16 million visited in 2024.",
+   "best": "A weekday outside school holidays. Weekends, Halloween season and year end are the most crowded.",
+   "tip": "Buy on the official site, arrive before opening and pick three rides. Eat before 11:30 or after 14:00.",
+   "skip": "The pricey queue-skipping pass, if you can handle weekday waits.",
+   "getThere": "JR to Universal City (ユニバーサルシティ), direct or via Nishikujo, then about 5 minutes on foot.",
+   "hours": "Vary daily; check the park calendar",
+   "closed": null,
+   "closedDays": [],
+   "price": "Day ticket about ¥8,400 to ¥11,900 by date",
+   "time": "a full day",
+   "warn": null,
    "sources": [
     {
      "title": "ユニバーサル・スタジオ・ジャパン - Wikipedia",
@@ -703,59 +300,22 @@
      "lang": "ja"
     }
    ],
-   "tip": "תחליטי על התאריך לפי מחיר הכרטיס ולוח האירועים באתר הרשמי, ותזמיני את התחבורה כך שלא תגיעי אחרי שעת הפתיחה.",
-   "price": "כניסה ליום: בערך ¥8,400 עד ¥11,900, לפי התאריך",
-   "priceAmount": 8400,
-   "hours": "משתנות מיום ליום, לפי לוח הפארק"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "osaka-kaiyukan",
-   "name": {
-    "he": "אקווריום קאיוקאן",
-    "local": "海遊館",
-    "en": "Osaka Aquarium Kaiyukan"
-   },
-   "checked": "2026-12-25",
-   "category": "animals",
-   "coords": [
-    34.65516,
-    135.42939
+   "id": "osaka-dotonbori",
+   "en": "Dotonbori and Hozenji Yokocho",
+   "local": "道頓堀・法善寺横丁",
+   "he": "דוטונבורי וסמטת הוזנג'י",
+   "ll": [
+    34.66818,
+    135.50225
    ],
-   "address": "大阪府大阪市港区海岸通1-1-10",
-   "summary": "יורדים בו בספירלה סביב מכל ענק אחד, עם כריש לווייתן במרכז. פתרון טוב ליום גשום או חם.",
-   "body": [
-    "אם את אוהבת חיות, זה אחר צהריים טוב, ו**הוא כולו מקורה**. הרעיון פשוט וחכם: עולים במדרגות נעות לקומה 8, ואז יורדים בשיפוע עדין עד קומה 4. רואים את אותם מכלים מלמעלה, מהאמצע ומלמטה, וכמעט בלי מדרגות.",
-    "הלב של המקום הוא מכל האוקיינוס השקט, שבו שוחה ==כריש הלווייתן==. הייתי עוצרת מולו כמה פעמים, בכל קומה מזווית אחרת, ומוותרת על קריאה של כל שלט קטן בדרך.",
-    "המחיר משתנה לפי תאריך, **החל מ-¥2,700**, אז שווה להסתכל באתר על לוח המחירים לפני שבוחרים יום. זה לא זול, ומי שחיות בשבי מטרידות אותה תעדיף לדלג. אחרי הביקור נמצאים על הנמל של טנפוזאן, עם גלגל ענק וקניון לידו, אבל לא הייתי נשארת שם לאכול ערב. חוזרים במטרו למרכז, שם האוכל זול ומגוון יותר."
-   ],
-   "story": "האקווריום נפתח ב-1990 כחלק מחידוש אזור הנמל. הרעיון היה להראות את 'טבעת האש', החופים הגעשיים שסביב האוקיינוס השקט, ואת החיים שבתוכה. כדי לבנות את המכלים הענקיים נדרשה כמות אקריליק שעלתה אז על התפוקה השנתית בעולם כולו, ואקווריומים אחרים אימצו אחר כך את אותה שיטה.",
-   "do": [
-    {
-     "t": "קומה 8",
-     "x": "מתחילים ביער היפני עם החיות והצמחים, לפני שיורדים אל הים."
-    },
-    {
-     "t": "המכל הגדול",
-     "x": "בכל סיבוב בירידה חוזרים לחלון ומחפשים את כריש הלווייתן מזווית חדשה."
-    },
-    {
-     "t": "למטה",
-     "x": "בקומות התחתונות התאורה חלשה והקצב איטי. זה הזמן לשבת."
-    }
-   ],
-   "best": "יום חול, בבוקר או שעתיים לפני הסגירה. בסופי שבוע ובחופשות מגיעות הרבה משפחות.",
-   "shot": "מול המכל הגדול בלי פלאש, ומחכים שהכריש יעבור ליד הזכוכית.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "זוגות ומשפחות יפניות, שרבים מהם חוזרים, ולצדם תיירים זרים.",
-   "tags": [
-    "אקווריום",
-    "חיות",
-    "גשם"
-   ],
-   "fit": 3,
-   "fitWhy": "טוב לגשם ולחום, אבל לא זול.",
-   "effort": "easy",
+   "cat": "night",
+   "art": "palace",
+   "address": "大阪府大阪市中央区道頓堀・難波",
    "months": [
     1,
     2,
@@ -770,13 +330,299 @@
     11,
     12
    ],
-   "access": "מטרו לתחנת אוסקאקו (大阪港), יציאה 1, ומשם כ-5 דקות הליכה.",
-   "price": "מ-¥2,700, משתנה לפי תאריך",
-   "priceAmount": 2700,
-   "hours": "10:00-20:00 בדרך כלל, משתנה. כניסה אחרונה שעה לפני הסגירה",
-   "closed": "ימים לא קבועים",
-   "duration": "שעתיים שלוש",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 5,
+   "fit": 4,
+   "rank": 3,
+   "short": "Neon canal and a mossy stone alley",
+   "desc": "The street in every Osaka photo, so packed at night that walking is hard. Go once after the signs light up, eat one small thing and move on. Two streets away, stone-paved Hozenji Yokocho is surprisingly quiet. Say no to touts and don't follow anyone upstairs.",
+   "do": [
+    {
+     "t": "Ebisu Bridge",
+     "x": "Start facing the Glico running man, then take the waterside walk to Nipponbashi Bridge."
+    },
+    {
+     "t": "Mossy Fudo",
+     "x": "At Hozenji, ladle water over the moss-covered statue."
+    },
+    {
+     "t": "Hozenji alley",
+     "x": "Walk it end to end and read the menus outside before choosing."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Takoyaki",
+     "local": "たこ焼き",
+     "x": "Honke Otako, 6 balls ¥500."
+    },
+    {
+     "name": "Butaman",
+     "local": "豚まん",
+     "x": "551 Horai main shop, 6 for ¥1,260."
+    },
+    {
+     "name": "Kushikatsu",
+     "local": "串カツ",
+     "x": "Kushikatsu Sakura, Nankai Namba, shrimp skewer ¥380."
+    }
+   ],
+   "story": "Merchants began digging the canal in 1612 with their own money. Doton, its namesake, died in the 1614 war over the castle. Theatres later moved here. In the 1945 air raid Hozenji's alley burned, but the Fudo statue survived.",
+   "best": "From sunset on weekdays. Weekends and holidays jam the bridges and street.",
+   "tip": "Honke Otako opens 10:00-23:00 or until sold out, so come in the morning for almost empty bridges.",
+   "skip": "Half an hour in line under a giant sign. More takoyaki is metres away.",
+   "getThere": "Metro or train to Namba (なんば), then a few minutes' walk north.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "道頓堀 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/道頓堀",
+     "lang": "ja"
+    },
+    {
+     "title": "法善寺 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/法善寺",
+     "lang": "ja"
+    },
+    {
+     "title": "難波・道頓堀エリアの食べ歩き (るるぶ)",
+     "url": "https://rurubu.jp/andmore/article/22987",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "osaka-shinsekai",
+   "en": "Shinsekai and Tsutenkaku",
+   "local": "新世界・通天閣",
+   "he": "שינסקאי ומגדל צוטנקאקו",
+   "ll": [
+    34.65254,
+    135.50631
+   ],
+   "cat": "food",
+   "art": "city",
+   "address": "大阪府大阪市浪速区恵美須東",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 1500,
+   "fame": 5,
+   "fit": 4,
+   "rank": 4,
+   "short": "Retro tower district of fried skewers",
+   "desc": "It looks like a future imagined a century ago and never updated. Come for kushikatsu and the loud street. The shared sauce is for one dip only; for more, scoop with the usually free cabbage leaf. Late at night, avoid side alleys, especially southwards.",
+   "do": [
+    {
+     "t": "Tower street",
+     "x": "Come from Ebisucho and watch Tsutenkaku grow in front of you."
+    },
+    {
+     "t": "Billiken",
+     "x": "If you go up, rub the soles of the grinning fifth-floor statue for luck."
+    },
+    {
+     "t": "Janjan Yokocho",
+     "x": "A narrow covered alley of cheap counters, worth walking even without eating."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Kushikatsu",
+     "local": "串カツ",
+     "x": "Meat, seafood and vegetable skewers at counters by the tower and Janjan."
+    }
+   ],
+   "story": "An amusement district called New World opened here in 1912, with a tower like a Paris arch topped by half an Eiffel Tower. Damaged by fire in 1943, it was scrapped for the war. Locals insisted on rebuilding, using Tokyo Tower's designer.",
+   "best": "Late afternoon into evening, when the signs are lit. Famous restaurants queue at weekends.",
+   "tip": "From April 2027 the tower costs ¥1,600. The outdoor deck sometimes closes without notice in bad weather.",
+   "skip": "The tower, unless Billiken amuses you. For a real view, save the money for Umeda Sky.",
+   "getThere": "Metro to Dobutsuen-mae (動物園前) or Ebisucho (恵美須町), a few minutes' walk.",
+   "hours": "Tower 9:00-21:45, last entry 21:15",
+   "closed": null,
+   "closedDays": [],
+   "price": "Tower ¥1,500; ¥1,800 from 30 December to 3 January",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "通天閣 営業案内",
+     "url": "https://www.tsutenkaku.co.jp/annai/index.html",
+     "lang": "ja"
+    },
+    {
+     "title": "通天閣 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/通天閣",
+     "lang": "ja"
+    },
+    {
+     "title": "新世界 (大阪) - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/新世界_(大阪)",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "osaka-sumiyoshi",
+   "en": "Sumiyoshi Taisha",
+   "local": "住吉大社",
+   "he": "מקדש סומיושי",
+   "ll": [
+    34.613,
+    135.4931
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "大阪府大阪市住吉区住吉",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 4,
+   "fit": 4,
+   "rank": 5,
+   "short": "Sea gods and a steep arched bridge",
+   "desc": "The shrine Osaka people go to, free and reached by the little Hankai tram. A steep red arched bridge leads to four main halls in a very old style with straight roofs, three in a line and one beside. You can walk round the bridge.",
+   "do": [
+    {
+     "t": "Cross Sorihashi",
+     "x": "About 48 degrees with steps, so go slowly and hold the rail. Crossing is said to purify."
+    },
+    {
+     "t": "Compare four halls",
+     "x": "Look especially at the wooden beams at the roof ends."
+    },
+    {
+     "t": "Hunt power stones",
+     "x": "Find pebbles marked 五, 大 and 力, buy a pouch, and return them when your wish comes true."
+    }
+   ],
+   "eat": [],
+   "story": "Osaka's ancient harbour was right here, with the sea almost at the shrine. Missions sailing to China prayed before leaving, and poets later adopted it. In 1606 Toyotomi Hideyori, Hideyoshi's son, ordered the arched bridge; its stone piers remain.",
+   "best": "Early on a weekday; gates open 6:30. The first three days of January are extremely crowded.",
+   "tip": "On the first Dragon day of the month, people make a round of four small shrines. Forty-eight such visits in four years grants a wish.",
+   "skip": "The first days of January, unless you want a long queue.",
+   "getThere": "Hankai tram from Tennoji-ekimae to Sumiyoshi-toriimae, or Nankai to Sumiyoshitaisha, about 3 minutes' walk.",
+   "hours": "Gates from 6:30, shrine 9:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "住吉大社 (るるぶ)",
+     "url": "https://rurubu.jp/andmore/article/18329",
+     "lang": "ja"
+    },
+    {
+     "title": "住吉大社 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/住吉大社",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "osaka-kaiyukan",
+   "en": "Osaka Aquarium Kaiyukan",
+   "local": "海遊館",
+   "he": "אקווריום קאיוקאן",
+   "ll": [
+    34.65516,
+    135.42939
+   ],
+   "cat": "animals",
+   "art": "garden",
+   "address": "大阪府大阪市港区海岸通1-1-10",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
    "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 2700,
+   "fame": 4,
+   "fit": 3,
+   "rank": 6,
+   "short": "Spiral down around a whale shark tank",
+   "desc": "An indoor aquarium, ideal on wet or hot days. Escalators take you to floor 8, then a gentle ramp winds down to 4, showing the same tanks from top, middle and bottom. If captive animals bother you, skip it.",
+   "do": [
+    {
+     "t": "Start on floor 8",
+     "x": "See the Japanese forest animals and plants before heading down to the sea."
+    },
+    {
+     "t": "Whale shark",
+     "x": "Return to the Pacific tank's windows on each loop for a new angle."
+    },
+    {
+     "t": "Sit below",
+     "x": "The lower floors are dim and slow. Take a seat."
+    }
+   ],
+   "eat": [],
+   "story": "It opened in 1990 as part of the harbour's revival, themed on the Pacific's volcanic Ring of Fire. Its giant tanks needed more acrylic than the whole world then produced in a year, and other aquariums later copied the method.",
+   "best": "A weekday morning, or two hours before closing. Weekends and holidays bring many families.",
+   "tip": "Prices change by date, so check the calendar before choosing. Eat back in the centre, where food is cheaper and more varied.",
+   "skip": null,
+   "getThere": "Metro to Osakako (大阪港), exit 1, about 5 minutes' walk.",
+   "hours": "Usually 10:00-20:00, varies; last entry an hour before closing",
+   "closed": "Irregular days",
+   "closedDays": [],
+   "price": "From ¥2,700, by date",
+   "time": "2 to 3 hours",
+   "warn": null,
    "sources": [
     {
      "title": "海遊館 (るるぶ)",
@@ -789,151 +635,22 @@
      "lang": "ja"
     }
    ],
-   "tip": "בודקים באתר את לוח המחירים לפני שבוחרים יום, כי אותו ביקור עולה אחרת בתאריכים שונים."
-  },
-  {
-   "id": "osaka-umeda-sky",
-   "name": {
-    "he": "בניין אומדה סקיי",
-    "local": "梅田スカイビル 空中庭園展望台",
-    "en": "Umeda Sky Building"
-   },
-   "checked": "2026-12-25",
-   "category": "photo",
-   "coords": [
-    34.7053,
-    135.49014
-   ],
-   "address": "大阪府大阪市北区大淀中1丁目",
-   "summary": "שני מגדלים שמחוברים למעלה בטבעת פתוחה לשמיים. עולים במדרגות נעות שקופות ורואים את אוסקה בשקיעה.",
-   "body": [
-    "מכל התצפיות בעיר, זו שהייתי בוחרת. הגג פתוח, אז מרגישים רוח ומצלמים בלי זכוכית באמצע. **הכרטיס ¥2,000**, אז תעלי רק ביום בהיר.",
-    "החלק שזוכרים הוא דווקא הדרך: ==מדרגות נעות שקופות== שתלויות באוויר בין שני המגדלים, בערך בין קומה 35 ל-39. אם גבהים מפחידים אותך, תסתכלי קדימה ולא למטה. למעלה הולכים במסלול עגול סביב כל הגג, ובלילה נדלקות בריצפה אבנים זוהרות.",
-    "מי שלא רוצה לשלם יכולה להגיע עד קומה 39 בלי כרטיס, אבל המסלול הפתוח עצמו דורש כניסה. אחרי הירידה יש במרתף את טקימי-קוג'י, סמטת אוכל מעוצבת כמו יפן של אמצע המאה שעברה. היא חמודה לסיבוב ולצילום, גם אם אוכלים במקום אחר."
-   ],
-   "story": "את הבניין תכנן האדריכל הארה הירושי, שתכנן אחר כך גם את תחנת הרכבת של קיוטו, והוא נחנך ב-1993. את גשר הגג הרכיבו על הקרקע והרימו אותו בכבלים לגובה של כ-170 מטר, משקל של בערך אלף טון, במשך כשבע שעות. בתכנון המקורי היו שלושה מגדלים, והשלישי ירד משיקולי כסף.",
-   "do": [
-    {
-     "t": "להסתכל מלמטה",
-     "x": "לפני שנכנסים עומדים בחצר בין המגדלים ומרימים ראש אל הטבעת."
-    },
-    {
-     "t": "המדרגות התלויות",
-     "x": "עולים בהן לאט. אין איפה לעצור באמצע, אז מצלמים בתנועה."
-    },
-    {
-     "t": "סקיי ווק",
-     "x": "מקיפים את כל הגג ומחפשים את הנהר, את ההרים של רוקו ובימים צלולים את הגשר הגדול לאוואג'י."
-    }
-   ],
-   "eat": [
-    {
-     "he": "טקימי-קוג'י",
-     "local": "滝見小路",
-     "x": "סמטת מסעדות בסגנון שנות השוואה במרתף הבניין."
-    }
-   ],
-   "best": "להגיע כשעה לפני השקיעה ולהישאר עד שהאורות נדלקים. זו גם השעה העמוסה, אז ביום חול עדיף.",
-   "skip": "את מנעול הלב בתשלום. הוא מיועד לזוגות ונמכר רק בהזמנה מראש.",
-   "shot": "מהצד המערבי של הגג, מעל הנהר, בחצי השעה שאחרי השקיעה.",
-   "fame": 4,
-   "touristy": 4,
-   "crowd": "הרבה תיירים זרים, לצד זוגות יפנים בערב.",
-   "tags": [
-    "תצפית",
-    "שקיעה",
-    "אדריכלות",
-    "צילום"
-   ],
-   "fit": 3,
-   "fitWhy": "צילום ושקיעה, במחיר לא קטן.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "כ-7 דקות הליכה מתחנת JR אוסקה, דרך היציאה התת-קרקעית של אומקיטה, או כ-9 דקות מתחנות אומדה.",
-   "price": "¥2,000",
-   "priceAmount": 2000,
-   "hours": "9:30-22:30, כניסה אחרונה 22:00",
-   "duration": "שעה",
-   "sources": [
-    {
-     "title": "梅田スカイビル (JR東海ツアーズ)",
-     "url": "https://travel.jr-central.co.jp/plan/area/osaka/kankospot/umedaskybldg/",
-     "lang": "ja"
-    },
-    {
-     "title": "梅田スカイビル - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/梅田スカイビル",
-     "lang": "ja"
-    }
-   ],
-   "tip": "בימים מיוחדים ובימי בדיקה השעות משתנות, אז מציצים באתר באותו בוקר, במיוחד אם את באה בשביל השקיעה."
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "osaka-shitennoji",
-   "name": {
-    "he": "מקדש שיטנוג'י",
-    "local": "四天王寺",
-    "en": "Shitenno-ji"
-   },
-   "checked": "2026-12-26",
-   "category": "history",
-   "coords": [
+   "en": "Shitenno-ji",
+   "local": "四天王寺",
+   "he": "מקדש שיטנוג'י",
+   "ll": [
     34.65472,
     135.5168
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "大阪府大阪市天王寺区四天王寺1-11-18",
-   "summary": "אחד המקדשים הבודהיסטיים הוותיקים ביפן, באמצע העיר. ב-21 וב-22 בחודש הוא מתמלא בדוכנים.",
-   "body": [
-    "זה המקום להבין שאוסקה היא לא רק אוכל וניאון. נכנסים דרך ==שער האבן במערב==, ממשיכים לשער הגדול, ומשם למתחם הפנימי. המבנים שוחזרו אחרי המלחמה, אבל התוכנית נשארה כמו בהתחלה: שער, פגודה, אולם ראשי ואולם לימוד על קו ישר אחד.",
-    "**אם אפשר, תבואי ב-21 או ב-22**. אלה ימי השוק של המקדש, לזכר הנזיר קובו דאישי והנסיך שוטוקו, עם הרבה דוכנים וטקסים. בשאר הימים זה מקום שקט שבו אנשים מהשכונה עוברים להתפלל. בימי השוק כדאי להגיע עם מזומן ובלי מזוודה.",
-    "לשטח הכללי אפשר להיכנס ולהסתובב, והתשלום הוא רק על החלקים הפנימיים. הייתי משלמת על המתחם המרכזי, ¥500, ומוותרת על בית האוצר אלא אם פסלים ומגילות ממש מעניינים אותך. הגן קטן ונעים, ועולה ¥300. מכאן הולכים או נוסעים תחנה אל שינסקאי, והמעבר בין שני העולמות מצחיק."
-   ],
-   "story": "ב-587 נלחמו שתי משפחות אצולה על השאלה אם לקבל את הבודהיזם. הנסיך שוטוקו, אז בן 14, גילף דמויות של ארבעת מלכי השמיים ונדר שאם ינצח יקים להם מקדש. לפי דברי הימים של יפן הבנייה התחילה ב-593. מאוחר יותר האמינו ששער המערב פונה אל גן העדן של הבודהה, ואנשים באו לכאן למדוט מול השמש השוקעת.",
-   "do": [
-    {
-     "t": "טורי האבן",
-     "x": "נכנסים ממערב, דרך הטורי, ואז השער הגדול שנקרא גם שער גן העדן."
-    },
-    {
-     "t": "המתחם המרכזי",
-     "x": "עומדים בקצה הדרומי ומסתכלים צפונה: השער, הפגודה והאולם על ציר אחד."
-    },
-    {
-     "t": "רוקוג'י-דו",
-     "x": "אולם מתחילת תקופת אדו שפתוח עד 18:00, אחרי שהמתחם המרכזי כבר סגור."
-    },
-    {
-     "t": "שוק ה-21",
-     "x": "עוברים בין הדוכנים מקצה לקצה לפני שקונים."
-    }
-   ],
-   "best": "ה-21 או ה-22 בבוקר, לשוק. ביום רגיל כל בוקר שקט. שימי לב שהמתחם נסגר כבר ב-16:00 או 16:30.",
-   "shot": "מדרום למתחם, כשהפגודה והאולם הראשי מסתדרים זה מאחורי זה.",
-   "fame": 4,
-   "touristy": 2,
-   "crowd": "בעיקר מתפללים יפנים ותושבים. בימי שוק מגיעים הרבה מבוגרים, ותיירים זרים מעטים יחסית.",
-   "tags": [
-    "מקדש",
-    "שוק",
-    "היסטוריה",
-    "בוקר"
-   ],
-   "fit": 5,
-   "fitWhy": "היסטוריה ושוק חודשי, שטוח ורגוע.",
-   "effort": "easy",
    "months": [
     1,
     2,
@@ -945,11 +662,41 @@
     11,
     12
    ],
-   "access": "כ-5 דקות הליכה מתחנת שיטנוג'י-מאה יוהיגאוקה (四天王寺前夕陽ケ丘) בקו המטרו טאנימאצ'י.",
-   "price": "מתחם מרכזי ¥500, בית האוצר ¥500, גן ¥300",
-   "priceAmount": 500,
-   "hours": "אפריל עד ספטמבר 8:30-16:30, אוקטובר עד מרץ עד 16:00. ב-21 בחודש שעות ארוכות יותר",
-   "duration": "שעה וחצי",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 500,
+   "fame": 4,
+   "fit": 5,
+   "rank": 7,
+   "short": "Ancient temple with monthly market days",
+   "desc": "One of Japan's oldest Buddhist temples, in the middle of the city. The buildings were restored after the war but keep the original line of gate, pagoda, main hall and lecture hall. On the 21st and 22nd stalls fill it; other days it is quiet. Outer grounds are free.",
+   "do": [
+    {
+     "t": "Enter from west",
+     "x": "Pass the stone torii to the great gate, then see the inner buildings lined up."
+    },
+    {
+     "t": "Rokuji-do",
+     "x": "This early Edo hall stays open until 18:00, after the central precinct shuts."
+    },
+    {
+     "t": "Market days",
+     "x": "On the 21st and 22nd, walk all the stalls before buying. Bring cash."
+    }
+   ],
+   "eat": [],
+   "story": "In 587 two noble clans fought over accepting Buddhism. Prince Shotoku, then 14, carved the Four Heavenly Kings and vowed them a temple if he won. Building began in 593. Later people meditated here facing the setting sun, towards paradise.",
+   "best": "Morning on the 21st or 22nd for the market, any morning for quiet. Equinox weeks bring markets too.",
+   "tip": "The central precinct closes early. From 9 to 16 August about ten thousand memorial candles are lit in the evening.",
+   "skip": "The treasure house, unless statues and scrolls really interest you.",
+   "getThere": "About 5 minutes from Shitennoji-mae Yuhigaoka (四天王寺前夕陽ケ丘) on the Tanimachi line.",
+   "hours": "April to September 8:30-16:30, October to March until 16:00; longer on the 21st",
+   "closed": null,
+   "closedDays": [],
+   "price": "Central precinct ¥500, treasure house ¥500, garden ¥300",
+   "time": "1.5 hours",
+   "warn": null,
    "sources": [
     {
      "title": "拝観ご案内 | 四天王寺",
@@ -967,57 +714,25 @@
      "lang": "ja"
     }
    ],
-   "tip": "ימי השוק חוזרים גם בשבועות של יום השוויון באביב ובסתיו. מ-9 עד 16 באוגוסט מדליקים בערב כעשרת אלפים נרות זיכרון."
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://www.shitennoji.or.jp/admission.html",
+    "title": "拝観ご案内 | 四天王寺"
+   }
   },
   {
    "id": "osaka-kuromon",
-   "name": {
-    "he": "שוק קורומון",
-    "local": "黒門市場",
-    "en": "Kuromon Market"
-   },
-   "checked": "2026-12-25",
-   "category": "food",
-   "coords": [
+   "en": "Kuromon Market",
+   "local": "黒門市場",
+   "he": "שוק קורומון",
+   "ll": [
     34.66533,
     135.50698
    ],
+   "cat": "food",
+   "art": "food",
    "address": "大阪府大阪市中央区日本橋",
-   "summary": "שוק מקורה ליד נאמבה עם דגים ופירות ים. היסטוריה אמיתית, ומחירים לתיירים שצריך להיזהר מהם.",
-   "body": [
-    "קוראים לו המטבח של אוסקה, ופעם זה היה נכון. היום חלק גדול מהקהל הם תיירים, והיו ברשת תלונות חריפות על מחירים מנופחים של סרטנים, שרימפס ושיפודי בשר. אז לפני הכל: **לא מזמינים שום דבר בלי לראות מחיר**, ואם המספר גבוה, מניחים ומחייכים.",
-    "למה בכל זאת ללכת: זה שוק מקורה, נוח לעבור בו ביום גשם, והוא במרחק קצר מדוטונבורי ומתיאטרון הבונראקו. הולכים לאורך הרחוב הראשי, מסתכלים על דוכני הדגים, קונים דבר אחד קטן, ויוצאים.",
-    "אם המטרה שלך היא לאכול הרבה בזול, טנג'ינבאשיסוג'י עדיף בהרבה. אם את רוצה לראות איך שוק משתנה כשהתיירות מגיעה, זה שיעור מעניין, במיוחד אם את אוהבת את השווקים של סיאול. כדאי לעבור כאן בבוקר, כשהחנויות שמוכרות לתושבים ולמסעדות עוד בעניינים, ולשים לב מי קונה מה. חצי שעה מספיקה."
-   ],
-   "story": "בתחילת המאה ה-19 סוחרי דגים התחילו למכור מול השער השחור של מקדש בשם אנמיו-ג'י, ו'קורומון' פירושו שער שחור. המקדש נשרף בדליקה הגדולה של 1912 ועבר למקום אחר, והשם נשאר לשוק. ב-1945 הוא נשרף שוב, בהפצצות, וקם מהר. לקראת השנה החדשה תושבים עדיין באים לכאן לקניות.",
-   "do": [
-    {
-     "t": "הרחוב הראשי",
-     "x": "עוברים את כל הארקדה פעם אחת בלי לקנות, ומשווים מחירים."
-    },
-    {
-     "t": "דוכני הדגים",
-     "x": "מסתכלים מה נמכר לבישול ומה מוכן לאכילה במקום."
-    },
-    {
-     "t": "טעימה אחת",
-     "x": "בוחרים פריט אחד עם מחיר ברור ואוכלים ליד הדוכן."
-    }
-   ],
-   "best": "בבוקר, לפני שמתמלא. בצהריים ובסופי שבוע צפוף, ובסוף דצמבר במיוחד.",
-   "skip": "סרטן, בשר וואגיו על שיפוד ופירות ים בלי תג מחיר. שם נמצאות ההפתעות בחשבון.",
-   "fame": 4,
-   "touristy": 5,
-   "crowd": "בעיקר תיירים זרים, ובבוקר ובסוף השנה גם קונים מקומיים.",
-   "tags": [
-    "שוק",
-    "פירות ים",
-    "גשם",
-    "נאמבה"
-   ],
-   "fit": 2,
-   "fitWhy": "שוק מפורסם, אבל יקר ותיירותי.",
-   "effort": "easy",
    "months": [
     1,
     2,
@@ -1032,9 +747,40 @@
     11,
     12
    ],
-   "access": "מטרו או קינטצו לתחנת ניפונבאשי (日本橋), ומשם כמה דקות הליכה דרומה-מזרחה.",
-   "duration": "חצי שעה עד שעה",
    "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 2,
+   "rank": 8,
+   "short": "Covered seafood market with tourist prices",
+   "desc": "Once called Osaka's kitchen, it now draws many visitors, and there were sharp complaints online about inflated prices for crab, shrimp and meat skewers. Go if you are nearby or it rains. To eat a lot cheaply, choose Tenjinbashi-suji. Half an hour is enough.",
+   "do": [
+    {
+     "t": "Walk it once",
+     "x": "Go through the arcade without buying and compare prices."
+    },
+    {
+     "t": "Fish counters",
+     "x": "See what is sold for cooking and what is ready to eat."
+    },
+    {
+     "t": "One clear taste",
+     "x": "Pick one item with a marked price and eat it by the stall."
+    }
+   ],
+   "eat": [],
+   "story": "In the early 19th century fish sellers traded before the black gate of Enmyo-ji temple, and Kuromon means black gate. The temple burned in 1912 and moved, but the name stayed. The market burned again in 1945 and recovered fast.",
+   "best": "Morning, while shops serving residents and restaurants are busy. Midday, weekends and late December are crowded.",
+   "tip": "Order nothing without seeing the price. If a stall shows none, try its neighbour.",
+   "skip": "Crab, wagyu skewers and unpriced seafood. That is where bill surprises hide.",
+   "getThere": "Metro or Kintetsu to Nipponbashi (日本橋), then a few minutes southeast.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "30 to 60 minutes",
+   "warn": null,
    "sources": [
     {
      "title": "黒門市場 - Wikipedia",
@@ -1047,73 +793,22 @@
      "lang": "ja"
     }
    ],
-   "tip": "משלמים לפני שאוכלים ורק אחרי שראית את הסכום. אם דוכן לא מציג מחיר, יש לידו דוכן שכן."
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "osaka-amemura",
-   "name": {
-    "he": "שינסאיבאשי ואמריקה-מורה",
-    "local": "心斎橋・アメリカ村",
-    "en": "Shinsaibashi and Amerikamura"
-   },
-   "checked": "2026-12-25",
-   "category": "shop",
-   "coords": [
-    34.6721,
-    135.49793
+   "id": "osaka-umeda-sky",
+   "en": "Umeda Sky Building",
+   "local": "梅田スカイビル 空中庭園展望台",
+   "he": "בניין אומדה סקיי",
+   "ll": [
+    34.7053,
+    135.49014
    ],
-   "address": "大阪府大阪市中央区西心斎橋",
-   "summary": "רחוב קניות ראשי, ומצדו השני של השדרה רובע צעיר של יד שנייה סביב כיכר משולשת.",
-   "body": [
-    "שני עולמות צמודים. שינסאיבאשי-סוג'י הוא רחוב קניות הומה של רשתות, קוסמטיקה וכלבו, נוח אבל לא מיוחד. חוצים מערבה את שדרת מידוסוג'י, ומגיעים ל==אמריקה-מורה==, או בקיצור אמה-מורה: בגדי יד שנייה, תקליטים, ציורי קיר ומועדוני הופעות קטנים.",
-    "אם את אוהבת לחטט, תקציבי כאן אחר צהריים. **תקבעי סכום מראש**, כי חנויות הווינטג' הקטנות מצטברות מהר. מודדים ובודקים מחירים בנחת, ואם מישהו לוחץ לקנות, פשוט יוצאים. משנות ה-2000 חלק מהצעירים נדדו לשכונת הורייה הסמוכה, שם האווירה רגועה ומסודרת יותר, ושווה להציץ גם לשם.",
-    "באמצע נמצאת כיכר המשולש, סנקאקו קואן, שבה יושבים עם משהו ביד ומסתכלים על מי שעובר. בערב האזור נשאר ער, אבל בסמטאות עם כרוזים ושלטי ברים הייתי ממשיכה ישר ולא עוצרת."
-   ],
-   "story": "עד סוף שנות השישים זה היה אזור שקט של מחסנים, חניונים ומשרדים. ב-1969 פתחה אישה בשם היגירי מאריקו בית קפה בשם Loop מול הכיכר, ויוצרים צעירים התחילו להתאסף. גולשים ואחרים הפכו מחסנים לחנויות של בגדים שהביאו מקליפורניה ומהוואי, ומכאן השם.",
-   "do": [
-    {
-     "t": "רחוב שינסאיבאשי",
-     "x": "נכנסים מצד תחנת שינסאיבאשי והולכים דרומה, בלי לעצור בכל חנות."
-    },
-    {
-     "t": "חציית מידוסוג'י",
-     "x": "פונים מערבה אל אמה-מורה ומגיעים לכיכר המשולשת."
-    },
-    {
-     "t": "יד שנייה",
-     "x": "עולים גם לקומות העליונות, שם יש חנויות קטנות שלא רואים מהרחוב."
-    },
-    {
-     "t": "איס דוג",
-     "x": "עוצרים בחנות הוותיקה ליד הכיכר ואוכלים בעמידה."
-    }
-   ],
-   "eat": [
-    {
-     "he": "איס דוג",
-     "local": "アイスドッグ",
-     "x": "לחמנייה חמה עם גלידה, ב-Ganso Ice Dog. ¥500, ועם רוטב תות ¥550."
-    },
-    {
-     "he": "תפוח מסוכר",
-     "local": "りんご飴",
-     "x": "בחנות המתמחה ar. באמה-מורה, ¥650."
-    }
-   ],
-   "best": "אחר צהריים של יום חול. בסופי שבוע רחוב שינסאיבאשי כמעט לא זז.",
-   "skip": "קניות קוסמטיקה כאן לפני שהשווית למחירים בקוריאה.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "צעירים מאוסקה באמה-מורה, ומולם הרבה תיירים ברחוב שינסאיבאשי.",
-   "tags": [
-    "יד שנייה",
-    "אופנה",
-    "קניות",
-    "צעירים"
-   ],
-   "fit": 3,
-   "fitWhy": "טוב לקניות ולאווירה, פחות להיסטוריה.",
-   "effort": "easy",
+   "cat": "photo",
+   "art": "city",
+   "address": "大阪府大阪市北区大淀中1丁目",
    "months": [
     1,
     2,
@@ -1128,494 +823,75 @@
     11,
     12
    ],
-   "access": "מטרו לתחנת שינסאיבאשי (心斎橋) או יוצובאשי (四ツ橋).",
-   "duration": "שעתיים שלוש",
-   "sources": [
-    {
-     "title": "アメリカ村 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/アメリカ村",
-     "lang": "ja"
-    },
-    {
-     "title": "難波・アメリカ村の食べ歩き (るるぶ)",
-     "url": "https://rurubu.jp/andmore/article/22987",
-     "lang": "ja"
-    }
-   ],
-   "tip": "בחנות התה והקרפ Suitekiteki, בשינסאיבאשי המערבית, סגורים ברביעי. זו עצירה טובה כשהרגליים מבקשות לשבת."
-  },
-  {
-   "id": "osaka-nakanoshima-museum",
-   "name": {
-    "he": "מוזיאון נקאנושימה לאמנות",
-    "local": "大阪中之島美術館",
-    "en": "Nakanoshima Museum of Art"
-   },
-   "checked": "2026-12-25",
-   "category": "art",
-   "coords": [
-    34.69238,
-    135.49137
-   ],
-   "address": "大阪府大阪市北区中之島4-3-1",
-   "summary": "קובייה שחורה על אי בין שני נהרות, עם אמנות ועיצוב מהמאה ה-19 ועד היום. לובי פתוח לכולם.",
-   "body": [
-    "זה מוזיאון חדש, מ-2022, ו**התערוכות בו מתחלפות**, אז קודם בודקים באתר מה מוצג ומה המחיר, ורק אז מחליטים. לתערוכה שמעניינת אותך זה אחר צהריים מצוין ליום גשום. תערוכה שלא מדברת אלייך לא שווה את הכרטיס רק בגלל הבניין.",
-    "את הבניין אפשר לראות בחינם. בקומות 1 ו-2 ובאמצע יש חלל פתוח בשם ==פאסאז'==, פיר של אור שעולה לגובה של כשלושים מטר עם מדרגות נעות שחוצות אותו. זה מקום טוב לשבת, לצלם ולהסתכל על אנשים.",
-    "האוסף חזק בציירים מאוסקה, באמנים זרים ויפנים שפעלו בפריז, ובכרזות ועיצוב, כולל רהיטים ומוצרים תעשייתיים. לצדו עומד המוזיאון הלאומי לאמנות, ומסביב מדשאה ונהר. אחרי הביקור הייתי הולכת לאורך האי מזרחה, אם מזג האוויר מאפשר."
-   ],
-   "story": "ב-1983 משפחתו של אספן תרמה לעיר אוסף גדול, ובתוכו ציורים של סאאקי יוזו, צייר יליד אוסקה. ב-1989 העיר קנתה ציור עירום של מודיליאני ב-1.93 מיליארד ין ועוררה ויכוח. אחר כך נגמר הכסף, ראש עיר ביטל את התוכנית, והמוזיאון נפתח רק ב-2022, כמעט ארבעים שנה אחרי התרומה.",
-   "do": [
-    {
-     "t": "הקירות בחוץ",
-     "x": "מתקרבים לקיר השחור: הוא עשוי לוחות בטון עם אבנים שחורות, מעובדים במים כדי לשבור את האור."
-    },
-    {
-     "t": "הפאסאז'",
-     "x": "נכנסים ומסתכלים למעלה מהקומה השנייה, ואז עולים במדרגות הנעות."
-    },
-    {
-     "t": "תערוכה אחת",
-     "x": "קונים כרטיס רק למה שנבחר מראש באתר."
-    }
-   ],
-   "best": "באמצע השבוע. בתערוכות גדולות ומפורסמות יש תורים בסופי שבוע.",
-   "shot": "בתוך הפאסאז', מלמטה למעלה, כשהמדרגות הנעות חוצות את הפריים.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "בעיקר יפנים שבאים לתערוכה מסוימת. שקט יחסית לשאר העיר.",
-   "tags": [
-    "אמנות",
-    "עיצוב",
-    "אדריכלות",
-    "גשם"
-   ],
-   "fit": 3,
-   "fitWhy": "טוב ליום גשום, תלוי בתערוכה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "באי נקאנושימה. כמה דקות הליכה מתחנות המטרו והקייהאן שבאזור, למשל ואטאנאבה-באשי או היגובאשי.",
-   "duration": "שעה וחצי",
-   "rain": true,
-   "sources": [
-    {
-     "title": "大阪中之島美術館 (OSAKA INFO)",
-     "url": "https://osaka-info.jp/spot/nakanoshima-museum/",
-     "lang": "ja"
-    },
-    {
-     "title": "大阪中之島美術館 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/大阪中之島美術館",
-     "lang": "ja"
-    },
-    {
-     "title": "テート美術館 ターナー展",
-     "url": "https://nakka-art.jp/exhibition-post/turner2027/",
-     "lang": "ja"
-    }
-   ],
-   "tip": "מ-13 במרץ עד 27 ביוני 2027 מוצגת תערוכת טרנר מאוסף טייט: ¥2,300, ¥1,400 לסטודנטים, 10:00-17:00 ובשישי עד 20:00, סגור בשני (חוץ מ-22 במרץ ו-3 במאי) וב-23 במרץ. הפאסאז' פתוח גם בלי כרטיס."
-  },
-  {
-   "id": "osaka-koreatown",
-   "name": {
-    "he": "קוריאה טאון באיקונו",
-    "local": "大阪コリアタウン",
-    "en": "Osaka Korea Town, Ikuno"
-   },
-   "checked": "2026-12-25",
-   "category": "village",
-   "coords": [
-    34.66028,
-    135.53447
-   ],
-   "address": "大阪府大阪市生野区桃谷3〜5丁目",
-   "summary": "רחוב שוק קוריאני שקם לפני מאה שנה, בידי מהגרים מג'ג'ו. אחרי סיאול זה נראה אחרת לגמרי.",
-   "body": [
-    "אולי נראה לך מוזר לחפש אוכל קוריאני ביפן. בדיוק בגלל זה שווה: זו קוריאה כפי שהיא חיה ביפן כבר דורות, עם קימצ'י ליד מתוקים של אינסטגרם ושלטים בשתי שפות. **כמה מילים בקוריאנית יתקבלו כאן בחיוך**, אבל רבים מהמוכרים מדברים בעיקר יפנית.",
-    "יורדים בתחנת צורוהאשי והולכים כרבע שעה דרומה-מזרחה עד רחוב מיוקי-דורי. בדרך, ליד התחנה, יש שוק צפוף מתחת לפסים, שקם אחרי המלחמה בנפרד מהרחוב הוותיק. אל תעצרי רק שם ותחשבי שזה הכל.",
-    "ברחוב עצמו ==בית הקימצ'י ימאדה== מציע כ-80 סוגים. מי שרוצה לשבת תמצא בתי קפה עם פאטבינגסו ומנות בתנור ברזל. זה אזור מגורים, אז מצלמים אוכל ושלטים ולא אנשים בלי לשאול. אם את מגיעה ביום שלישי, חלק מהמקומות סגורים. הייתי באה רעבה אבל לא גוועת, אוכלת שני דברים קטנים ולוקחת קימצ'י להשוות למה שאת מכירה."
-   ],
-   "story": "ב-1922 נפתח קו אונייה ישיר מג'ג'ו לאוסקה, ורבים מתושבי האי באו לעבוד ולהתיישב בשכונה שנקראה אז איקאינו. 'שוק קוריאני' צמח כמאה מטר דרומה מהרחוב של היום. ב-1984 הוצע לקרוא לאזור קוריאה טאון, והתוכנית נפלה בגלל דעות קדומות ותלונות. השלט והשערים באו רק בשנות התשעים.",
-   "do": [
-    {
-     "t": "שער קודארה",
-     "x": "נכנסים לרחוב ומחפשים את השער הצבעוני. קודארה הוא השם היפני של פקצ'ה, ומזכיר את הקשר העתיק של האזור לממלכה."
-    },
-    {
-     "t": "מקדש מיוקי-מורי",
-     "x": "בקצה הרחוב, מקדש שינטו קטן של השכונה."
-    },
-    {
-     "t": "טעימות",
-     "x": "קונים בדוכנים מנה קטנה בכל פעם והולכים לגשר על נהר היראנו שבקצה השני."
-    }
-   ],
-   "eat": [
-    {
-     "he": "קימצ'י",
-     "local": "キムチ",
-     "x": "בהונקה ימאדה שוטן (本家山田商店), כ-80 סוגים, עם פינת ישיבה."
-    },
-    {
-     "he": "טפאניאקי של המורה הונג",
-     "local": "洪先生の鉄板めし",
-     "x": "במסעדת 流れる千年, ¥1,100. סגור בשלישי."
-    },
-    {
-     "he": "בינגסו מנגו",
-     "local": "マンゴーピンス",
-     "x": "בקפה de pojagi, ¥1,080. סגור בחמישי השני והרביעי."
-    }
-   ],
-   "best": "יום חול לפני הצהריים. בסופי שבוע הרחוב הצר מתמלא צעירים ותורים.",
-   "skip": "להשוות כל מנה לסיאול. באים בשביל הסיפור והגרסה המקומית.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "יפנים, בעיקר צעירים שאוהבים קיי-פופ, ותושבים קוריאנים ותיקים שקונים לבית.",
-   "tags": [
-    "קוריאה",
-    "ג'ג'ו",
-    "קימצ'י",
-    "שוק",
-    "הגירה"
-   ],
-   "fit": 5,
-   "fitWhy": "אוכל, שוק וסיפור שמתחבר ישר לקוריאה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    10,
-    11,
-    12
-   ],
-   "access": "JR, קינטצו או מטרו לתחנת צורוהאשי (鶴橋), ומשם כ-15 עד 20 דקות הליכה.",
-   "duration": "שעתיים",
-   "hidden": true,
-   "sources": [
-    {
-     "title": "鶴橋・生野コリアタウン (るるぶ)",
-     "url": "https://rurubu.jp/andmore/article/14200",
-     "lang": "ja"
-    },
-    {
-     "title": "大阪コリアタウン - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/大阪コリアタウン",
-     "lang": "ja"
-    }
-   ],
-   "tip": "ימאדה שוטן פתוחים מ-7:00 ובלי יום סגירה, אז אם הגעת מוקדם, מתחילים שם עוד לפני שהקפה והדוכנים האחרים נפתחים."
-  },
-  {
-   "id": "osaka-sumiyoshi",
-   "name": {
-    "he": "מקדש סומיושי",
-    "local": "住吉大社",
-    "en": "Sumiyoshi Taisha"
-   },
-   "checked": "2026-12-25",
-   "category": "history",
-   "coords": [
-    34.613,
-    135.4931
-   ],
-   "address": "大阪府大阪市住吉区住吉",
-   "summary": "מקדש ראשי של אלי הים, עם גשר קשת תלול וארבעה אולמות בסגנון עתיק. מגיעים בחשמלית.",
-   "body": [
-    "זה המקדש שתושבי אוסקה הולכים אליו, והוא חינם. מגיעים ב==חשמלית של קו האנקאי==, שעוצרת כמעט מול השער, וזה כבר חלק מהכיף.",
-    "**הגשר הקמור, סוריהאשי**, הוא הדבר הראשון שרואים. הוא תלול מאוד, בשיפוע של כ-48 מעלות, ויש בו מדרגות. עולים לאט ואוחזים במעקה, או עוקפים. מעבר לו עומדים ארבעה אולמות ראשיים עם גגות ישרים וצבע אדום-לבן, בסגנון עתיק מאוד שנקרא סומיושי-זוקורי. שלושה עומדים בטור, אחד לצד השלישי.",
-    "יש כאן גם משחק קטן: בחצר מגודרת צפונית לאולם הראשון מחפשים דרך הסורגים אבנים זעירות עם הסימנים 五, 大 ו-力. מוצאים אחת מכל סוג, קונים שקיק במשרד ושומרים. כשהמשאלה מתגשמת, מחזירים אותן עם עוד שתיים. בתחילת ינואר המוני אנשים באים לתפילה הראשונה של השנה, אז אם את לא רוצה תור ארוך, תדחי."
-   ],
-   "story": "הנמל העתיק של אוסקה היה ממש ליד, והים הגיע כמעט עד המקדש. משלחות ששטו לסין בתקופה העתיקה התפללו כאן לפני שיצאו, ומאוחר יותר הוא נעשה גם מקדש של משוררים. ב-1606 ציווה טויוטומי הידיורי, בנו של הידיושי, לבנות כאן את הגשר הקמור, ועמודי האבן שלו נשארו מאז.",
-   "do": [
-    {
-     "t": "סוריהאשי",
-     "x": "עולים על הגשר הקמור. אומרים שעצם המעבר מטהר."
-    },
-    {
-     "t": "ארבעת האולמות",
-     "x": "עוברים מאחד לשני ומשווים את הגגות, ובמיוחד את קורות העץ שבקצותיהם."
-    },
-    {
-     "t": "אבני חמשת הכוחות",
-     "x": "מתכופפים ליד הגדר ומחפשים את שלושת הסימנים."
-    },
-    {
-     "t": "יום הדרקון",
-     "x": "ביום הדרקון הראשון בחודש אנשים מקיפים ארבעה מקדשונים, מנהג שנקרא האטסוטאטסו."
-    }
-   ],
-   "best": "מוקדם בבוקר, ולא בסוף שבוע. שערי המתחם נפתחים ב-6:30. בשלושת הימים הראשונים של ינואר צפוף מאוד.",
-   "shot": "מצד הבריכה, כשהגשר האדום וההשתקפות שלו משלימים עיגול.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 2000,
    "fame": 4,
-   "touristy": 2,
-   "crowd": "משפחות ותושבים מאוסקה, שבאים לבקש ולהודות. תיירים זרים מעטים יחסית.",
-   "tags": [
-    "שינטו",
-    "גשר",
-    "חינם",
-    "חשמלית"
-   ],
-   "fit": 4,
-   "fitWhy": "היסטוריה מקומית, רגוע ובחינם.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    10,
-    11,
-    12
-   ],
-   "access": "חשמלית האנקאי מטנוג'י-אקימאה לתחנת סומיושי-טוריאימאה, או רכבת נאנקאי לסומיושי-טאישה, כ-3 דקות הליכה.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "שערים מ-6:30, המקדש 9:00-17:00",
-   "duration": "שעה וחצי",
-   "sources": [
-    {
-     "title": "住吉大社 (るるぶ)",
-     "url": "https://rurubu.jp/andmore/article/18329",
-     "lang": "ja"
-    },
-    {
-     "title": "住吉大社 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/住吉大社",
-     "lang": "ja"
-    }
-   ],
-   "tip": "לפי המסורת, מי שמשלימה 48 ביקורים בימי הדרקון בתוך ארבע שנים, משאלתה מתקיימת."
-  },
-  {
-   "id": "osaka-bunraku",
-   "name": {
-    "he": "תיאטרון הבונראקו הלאומי",
-    "local": "国立文楽劇場",
-    "en": "National Bunraku Theatre"
-   },
-   "checked": "2026-12-25",
-   "category": "art",
-   "coords": [
-    34.66734,
-    135.50869
-   ],
-   "address": "大阪府大阪市中央区日本橋1-12-10",
-   "summary": "הצגת בובות למבוגרים, אמנות שנולדה בעיר הזאת: שלושה מפעילים לבובה, קריין ששר את כל התפקידים ונגן שמיסן.",
-   "body": [
-    "זה הדבר הכי של אוסקה שאפשר לראות על במה. הבובות גדולות, ו**שלושה אנשים מפעילים כל דמות ראשית** לעיני הקהל. בצד יושבים הקריין, שמדבר ושר את כולם, ונגן השמיסן. אחרי כמה דקות מפסיקים לראות את המפעילים. הסיפורים הם על אהבה, חובה וכבוד, ולא לילדים.",
-    "בינואר 2027 רץ כאן מופע ראש השנה, מ-3 עד 24 בחודש, בלי ה-14, בשלושה חלקים. **חלק 3, מ-18:45 עד בערך 20:05, הוא הבחירה שלי**: הקצר והזול, ¥5,500, והיחיד עם ==כתוביות באנגלית באפליקציה==, שמורידים מראש. לחלקים 1 ו-2 יש רק תקציר כתוב באנגלית בחינם.",
-    "יש גם כרטיסים למערכה אחת במחיר נמוך יותר, ומי שלא בטוחה שתתחבר תתחיל מהם. הקצב איטי, והשפה ישנה וקשה גם ליפנים. אם הסבלנות שלך לתיאטרון קצרה, תוותרי. בחודשים אחרים התוכנייה שונה, אז בודקים באתר של התיאטרון הלאומי."
-   ],
-   "story": "ב-1684 פתח כאן באוסקה הזמר טקמוטו גידאיו תיאטרון משלו, והסגנון שלו נקרא על שמו עד היום. בהתחלה כל בובה הופעלה בידי אדם אחד, וב-1734 הומצאה השיטה של שלושה. השם 'בונראקו' בא ממשפחת אמרגנים מהאי אוואג'י. האולם הנוכחי, בתכנון קורוקאווה קישו, נפתח ב-1984.",
-   "do": [
-    {
-     "t": "להוריד את האפליקציה",
-     "x": "עוד בבית, לפני חלק 3, כדי לא להסתבך באולם."
-    },
-    {
-     "t": "לקרוא את התקציר",
-     "x": "לוקחים את הדף באנגלית בכניסה וקוראים את העלילה לפני שהאורות כבים."
-    },
-    {
-     "t": "להסתכל לצד",
-     "x": "כמה פעמים מזיזים את העיניים מהבובות אל הקריין. הפנים שלו הן חצי מההצגה."
-    }
-   ],
-   "best": "ערב של יום חול, לחלק 3. כרטיסים נמכרים באינטרנט ובקופה.",
-   "skip": "את המופע המלא של אחר הצהריים בפעם הראשונה. שלוש שעות וחצי זה הרבה.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "קהל יפני מבוגר שמכיר את הסיפורים, ומעט זרים.",
-   "tags": [
-    "תיאטרון",
-    "בובות",
-    "מסורת",
-    "ערב",
-    "גשם"
-   ],
    "fit": 3,
-   "fitWhy": "תרבות נדירה וקרובה, אבל איטית ולא זולה.",
-   "effort": "easy",
-   "months": [
-    1
-   ],
-   "access": "דקה הליכה מתחנת ניפונבאשי (日本橋), יציאה 7, במטרו או בקינטצו.",
-   "price": "חלק 3 ¥5,500, חלקים 1 ו-2 ¥6,700. לסטודנטים ¥3,900 ו-¥4,700",
-   "priceAmount": 5500,
-   "hours": "ינואר 2027: 11:00, 14:30 ו-18:45",
-   "closed": "14 בינואר 2027",
-   "duration": "שעה וחצי לחלק 3",
-   "rain": true,
-   "hidden": true,
-   "sources": [
-    {
-     "title": "令和9年初春文楽公演 (日本芸術文化振興会)",
-     "url": "https://www.ntj.jac.go.jp/schedule/bunraku/2026/2027bunraku01/?lan=e",
-     "lang": "en"
-    },
-    {
-     "title": "国立文楽劇場 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/国立文楽劇場",
-     "lang": "ja"
-    },
-    {
-     "title": "文楽 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/文楽",
-     "lang": "ja"
-    }
-   ],
-   "tip": "הכרטיסים לינואר כבר במכירה. אם התאריך חשוב לך, תזמיני באינטרנט ואל תסמכי על הקופה ביום המופע."
-  },
-  {
-   "id": "osaka-nakazakicho",
-   "name": {
-    "he": "שכונת נקאזאקיצ'ו",
-    "local": "中崎町",
-    "en": "Nakazakicho"
-   },
-   "checked": "2026-12-25",
-   "category": "cafe",
-   "coords": [
-    34.70723,
-    135.50562
-   ],
-   "address": "大阪府大阪市北区中崎",
-   "summary": "סמטאות של בתים ישנים עשר דקות מהמגדלים של אומדה, עם בתי קפה וחנויות קטנות בתוכם.",
-   "body": [
-    "כשאומדה גדולה מדי, הולכים לכאן. **בתי עץ נמוכים ששרדו את המלחמה** הפכו לבתי קפה, חנויות יד שנייה וגלריות זעירות. אין אתר מרכזי ואין מסלול. פשוט מסתובבים בסמטאות ממערב ומצפון לתחנה ונכנסים למה שמושך את העין.",
-    "זה המקום ליום שבו אין לך כוח לכלום. ==קפה אחד ארוך== בבית ישן, קצת חיטוט, וזהו. הרבה מקומות קטנים מאוד, לפעמים כמה כיסאות, ויש בהם מינימום הזמנה או איסור צילום, אז קוראים את השלט בכניסה. לפני שמצלמים בתוך חנות, שואלים.",
-    "שעות הפתיחה של המקומות משתנות ורבים נפתחים רק מהצהריים, אז אין טעם להגיע מוקדם. אנשים גרים כאן ממש, אז מדברים בשקט בסמטאות ולא מציצים לחצרות. מכאן אפשר להגיע ברגל אל טנג'ינבאשיסוג'י ולהמשיך לאכול, או לחזור לאומדה. אל תרדפי אחרי רשימות בתי קפה מהרשת, חצי מהכיף הוא למצוא לבד."
-   ],
-   "story": "האזור היה חלק מכפר בשם הונג'ו שצורף לעיר ב-1897. בתקופת המלחמה ההפצצות כמעט לא פגעו בו, בזמן שחלקים גדולים מאוסקה נשרפו. כך נשארו בתי השורה והסמטאות הצרות ממש ליד מה שנעשה אחר כך מרכז של מגדלי משרדים, ודור צעיר של בעלי עסקים נכנס אליהם.",
+   "rank": 9,
+   "short": "Open rooftop ring for the sunset",
+   "desc": "Two towers joined at the top by an open ring, the best of the city's viewpoints: wind in your hair and no glass in your photos. Go only on a clear day. See-through escalators hang between floors 35 and 39; if heights scare you, look ahead.",
    "do": [
     {
-     "t": "יציאה מהתחנה",
-     "x": "מתחנת נקאזאקיצ'ו פונים אל הסמטאות ומתרחקים מהכביש הראשי."
+     "t": "Look up first",
+     "x": "From the courtyard between the towers, gaze up at the ring."
     },
     {
-     "t": "להסתכל על הבתים",
-     "x": "מחפשים חלונות עץ ישנים, גגות רעפים ושלטים בכתב יד."
+     "t": "Hanging escalator",
+     "x": "Ride up slowly. There is nowhere to stop halfway."
     },
     {
-     "t": "קפה",
-     "x": "בוחרים בית קפה עם כיסא פנוי ותפריט בחוץ, ויושבים."
+     "t": "Sky walk",
+     "x": "Circle the roof for the river and Rokko mountains; floor stones glow at night."
     }
    ],
-   "best": "אחר צהריים של יום חול. בסופי שבוע המקומות הקטנים מתמלאים.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "צעירים מאוסקה, בעלי עסקים קטנים ותושבים ותיקים. תיירים יש, לא בהמוניהם.",
-   "tags": [
-    "בתי קפה",
-    "רטרו",
-    "יד שנייה",
-    "סמטאות"
+   "eat": [
+    {
+     "name": "Takimi-koji",
+     "local": "滝見小路",
+     "x": "Basement restaurant alley styled on mid twentieth century Japan."
+    }
    ],
-   "fit": 4,
-   "fitWhy": "רגוע, שטוח וטוב ליום חופשי.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    10,
-    11,
-    12
-   ],
-   "access": "מטרו קו טאנימאצ'י לתחנת נקאזאקיצ'ו (中崎町), או הליכה מאזור אומדה.",
-   "duration": "שעתיים",
-   "hidden": true,
+   "story": "Hara Hiroshi, who later designed Kyoto Station, was the architect, and it opened in 1993. The rooftop bridge, about a thousand tonnes, was assembled on the ground and hoisted roughly 170 metres by cables in about seven hours.",
+   "best": "Arrive about an hour before sunset and stay for the lights. It is busy then, so choose a weekday.",
+   "tip": "Hours change on special and inspection days, so check the site that morning, especially for sunset.",
+   "skip": "The paid heart lock. It is for couples and sold only by advance booking.",
+   "getThere": "About 7 minutes from JR Osaka via the Umekita underground exit, or about 9 from the Umeda stations.",
+   "hours": "9:30-22:30, last entry 22:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥2,000",
+   "time": "1 hour",
+   "warn": null,
    "sources": [
     {
-     "title": "中崎町駅 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/中崎町駅",
+     "title": "梅田スカイビル (JR東海ツアーズ)",
+     "url": "https://travel.jr-central.co.jp/plan/area/osaka/kankospot/umedaskybldg/",
      "lang": "ja"
     },
     {
-     "title": "中崎 (大阪市) - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/中崎_(大阪市)",
+     "title": "梅田スカイビル - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/梅田スカイビル",
      "lang": "ja"
     }
    ],
-   "tip": "תשמרי מזומן בשטרות קטנים. בחנויות זעירות לא תמיד מקבלים כרטיס, ועדיף לגלות את זה לפני שבחרת משהו."
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "osaka-sakai-kofun",
-   "name": {
-    "he": "סאקאי: קבר הענק וסכינים",
-    "local": "大仙陵古墳・堺打刃物",
-    "en": "Daisen Kofun and Sakai knives"
-   },
-   "checked": "2026-12-25",
-   "category": "history",
-   "coords": [
+   "en": "Daisen Kofun and Sakai knives",
+   "local": "大仙陵古墳・堺打刃物",
+   "he": "סאקאי: קבר הענק וסכינים",
+   "ll": [
     34.56078,
     135.48504
    ],
+   "cat": "history",
+   "art": "garden",
    "address": "大阪府堺市堺区大仙町",
-   "summary": "גבעה מיוערת מוקפת חפירים, שהיא קבר ענק מהמאה ה-5, בעיר שמייצרת סכיני מטבח כבר מאות שנים.",
-   "body": [
-    "צריך להגיד את זה ישר: **מהקרקע רואים מים ועצים, לא צורת מנעול**. אסור להיכנס, ומתקרבים רק עד ==נקודת התפילה בחזית==. זה מרשים כשמבינים את הגודל, ומאכזב את מי שציפתה לפירמידה.",
-    "מה שעושה את הנסיעה כדאית: יורדים בתחנת מוזו, הולכים כ-4 דקות אל החזית, ואם יש כוח ממשיכים חלק מהדרך לאורך החפיר. ההקפה המלאה היא כ-2.75 קילומטר. לתמונה מלמעלה נוסעים לבניין העירייה של סאקאי, שבקומה 21 שלו יש לובי תצפית. מוזיאון העיר סאקאי נמצא בפארק הסמוך ומסביר את התקופה.",
-    "החצי השני של סאקאי הוא להבים. אם את מבשלת, סכין מכאן היא מזכרת שמשתמשים בה. שימי לב שאסור לעלות איתה בתיק יד לטיסה, אז היא נכנסת למזוודה. זה טיול של חצי יום, ומתאים לך רק אם היסטוריה קדומה או מטבח מדליקים אותך."
-   ],
-   "story": "הקבר נבנה במאה ה-5, והוא הגדול ביפן, אורכו כחצי קילומטר. בית הקיסר מזהה אותו כקברו של הקיסר נינטוקו ולא מתיר חפירות, ולכן אף אחד לא יודע בוודאות מי שוכב שם. ב-2019 הוא נכנס לרשימת אונסק\"ו. להבי סאקאי התפרסמו במאה ה-16 בסכינים לקיצוץ טבק.",
-   "do": [
-    {
-     "t": "נקודת התפילה",
-     "x": "עומדים מול השער והחצץ ומסתכלים אל הגבעה שמעבר לחפיר."
-    },
-    {
-     "t": "לאורך החפיר",
-     "x": "הולכים רבע שעה על השביל ומרגישים כמה הצד ארוך."
-    },
-    {
-     "t": "תצפית העירייה",
-     "x": "קומה 21, ומשם רואים את הגבעות הירוקות בין הבתים."
-    },
-    {
-     "t": "סכינים",
-     "x": "בחנות להבים שואלים מה ההבדל בין פלדת פחמן לנירוסטה לפני שקונים."
-    }
-   ],
-   "best": "בוקר בהיר באביב או בסתיו. בקיץ חם ואין הרבה צל בדרך.",
-   "skip": "את ההקפה המלאה של החפיר.",
-   "fame": 4,
-   "touristy": 2,
-   "crowd": "תלמידים, מטיילים יפנים מבוגרים ותושבים בהליכת בוקר.",
-   "tags": [
-    "קבר עתיק",
-    "אונסק\"ו",
-    "סכינים",
-    "חצי יום"
-   ],
-   "fit": 3,
-   "fitWhy": "היסטוריה עתיקה וסכינים, אבל מעט לראות מהקרקע.",
-   "effort": "medium",
    "months": [
     1,
     2,
@@ -1626,8 +902,40 @@
     11,
     12
    ],
-   "access": "רכבת JR קו הנווה (阪和線) מטנוג'י לתחנת מוזו (百舌鳥), ומשם כ-4 דקות הליכה לחזית.",
-   "duration": "חצי יום",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 10,
+   "short": "Giant ancient tomb and famous kitchen knives",
+   "desc": "From the ground you see moats and trees, not the keyhole shape, and you only reach the front prayer point. The size impresses once you grasp it. Sakai's other draw is blades. Go only if ancient history or cooking excites you.",
+   "do": [
+    {
+     "t": "Prayer point",
+     "x": "Look past gate and gravel to the mound across the moat."
+    },
+    {
+     "t": "City Hall view",
+     "x": "The 21st floor lobby shows the green mounds among houses, and the museum by the park explains them."
+    },
+    {
+     "t": "Knife shop",
+     "x": "Ask about carbon versus stainless steel. A blade must travel in checked luggage."
+    }
+   ],
+   "eat": [],
+   "story": "Built in the 5th century, it is Japan's largest tomb, about half a kilometre long. The imperial household calls it Emperor Nintoku's and forbids digging, so nobody knows for sure. Sakai's blades made their name cutting tobacco in the 16th century.",
+   "best": "A clear morning in spring or autumn. Summer is hot with little shade.",
+   "tip": "City Hall is not beside the moat, so make it your second stop on the way back.",
+   "skip": "The full 2.75 kilometre loop of the moat. A quarter of an hour alongside gives the idea.",
+   "getThere": "JR Hanwa line from Tennoji to Mozu (百舌鳥), then about 4 minutes to the front.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "half a day",
+   "warn": null,
    "sources": [
     {
      "title": "大仙陵古墳 - Wikipedia",
@@ -1645,34 +953,66 @@
      "lang": "ja"
     }
    ],
-   "tip": "לתצפית בעירייה נוסעים בנפרד, היא לא ליד החפיר. מתכננים אותה כתחנה שנייה בדרך חזרה."
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "osaka-expo-park",
-   "name": {
-    "he": "פארק אקספו ומגדל השמש",
-    "local": "万博記念公園・太陽の塔",
-    "en": "Expo Park and Tower of the Sun"
-   },
-   "summary": "פסל ענק עם שלושה פרצופים משנת 1970, ולידו אחד ממוזיאוני התרבויות הגדולים ביפן. יום שלם ומפתיע, בלי הצפיפות של מרכז העיר.",
-   "body": [
-    "יש פסלים שרואים בתמונה ואומרים 'נחמד'. את ==מגדל השמש== צריך לראות מלמטה: **70 מטר** של בטון לבן עם ידיים פרושות, ופרצוף שנראה כאילו הוא לא מרוצה ממך. אני מתה על זה.",
-    "בתוך הפארק נמצא גם המוזיאון הלאומי לאתנולוגיה (国立民族学博物館), והוא הסיבה שהייתי מקדישה לכאן יום ולא שעתיים. מסכות, בגדים, כלי בישול וכלי נגינה מכל העולם, בכמות שאי אפשר לגמור. בוחרים שתיים שלוש יבשות, ואת אזור מזרח אסיה משאירים לסוף, כשכבר יודעים למה להשוות. **כניסה לפארק ¥450, ולתצוגה הקבועה במוזיאון ¥780**, בנפרד.",
-    "אם המוזיאון לא מדבר אלייך, נשאר פארק רחב עם מדשאות, גן יפני ופריחה בעונה."
-   ],
-   "tip": "מי שרוצה להיכנס אל תוך המגדל צריכה כרטיס נוסף, ואותו מסדרים באתר הנפרד של המגדל לפני שיוצאים.",
-   "category": "art",
-   "tags": [
-    "אמנות",
-    "אתנולוגיה",
-    "פארק",
-    "1970"
-   ],
-   "coords": [
+   "en": "Expo Park and Tower of the Sun",
+   "local": "万博記念公園・太陽の塔",
+   "he": "פארק אקספו ומגדל השמש",
+   "ll": [
     34.80964,
     135.53231
    ],
+   "cat": "art",
+   "art": "city",
    "address": "大阪府吹田市千里万博公園",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 450,
+   "fame": 4,
+   "fit": 4,
+   "rank": 11,
+   "short": "Huge 1970 sculpture and a world museum",
+   "desc": "The Tower of the Sun is 70 metres of white concrete with outstretched arms and a grumpy face. The park also holds the National Museum of Ethnology, with masks, clothes and instruments from everywhere, reason enough to give it a day.",
+   "do": [
+    {
+     "t": "Circle the tower",
+     "x": "Don't miss the black sun on the back, made of ceramic tiles."
+    },
+    {
+     "t": "Ethnology museum",
+     "x": "Pick two or three continents and leave East Asia last, for comparison."
+    },
+    {
+     "t": "Expo 70 pavilion",
+     "x": "¥500 extra, with parts of the original golden face."
+    }
+   ],
+   "eat": [],
+   "story": "For the 1970 world fair, artist Okamoto Taro answered the theme pavilion brief with a figure bursting through its roof. Gold face for the future, belly for the present, black sun for the past. The Tree of Life inside reopened in 2018.",
+   "best": "Midweek in spring or autumn. Blossom season and event weekends fill the park.",
+   "tip": "Going inside the tower needs a separate ticket, arranged in advance on the tower's own website.",
+   "skip": "The park on a rainy day. Go straight to the museum.",
+   "getThere": "Osaka Monorail to the Expo Park stop (万博記念公園), then walk to the gate.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Park ¥450, museum permanent display ¥780",
+   "time": "half a day to a full day",
+   "warn": null,
    "sources": [
     {
      "title": "太陽の塔 - Wikipedia",
@@ -1685,11 +1025,25 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "מוזיאון תרבויות גדול ופסל שאין כמוהו, בלי עליות.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "osaka-koreatown",
+   "en": "Osaka Korea Town, Ikuno",
+   "local": "大阪コリアタウン",
+   "he": "קוריאה טאון באיקונו",
+   "ll": [
+    34.66028,
+    135.53447
+   ],
+   "cat": "village",
+   "art": "village",
+   "address": "大阪府大阪市生野区桃谷3〜5丁目",
    "months": [
+    1,
+    2,
     3,
     4,
     5,
@@ -1698,78 +1052,89 @@
     11,
     12
    ],
-   "access": "מונורייל אוסקה לאזור פארק אקספו (万博記念公園). מהתחנה הולכים אל שער הפארק, והמגדל נראה כבר מהדרך.",
-   "story": "ב-1970 נערכה כאן התערוכה העולמית של אוסקה, והאמן אוקאמוטו טארו קיבל את ביתן הנושא. הוא ענה בפסל שפורץ דרך הגג. לפסל שלושה פרצופים: הזהב למעלה הוא העתיד, פרצוף הבטן הוא ההווה, והשמש השחורה בגב היא העבר. כשהתערוכה נגמרה הביתנים פורקו, והמגדל נשאר. בפנים מסתתר 'עץ החיים', שהיה סגור לקהל עשרות שנים ונפתח שוב ב-2018.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 5,
+   "rank": 12,
+   "short": "Century-old Korean market street in Ikuno",
+   "desc": "This is Korea as it has lived in Japan for generations: kimchi beside trendy sweets, signs in two languages. A few words of Korean get a smile, though many sellers mostly speak Japanese. It is residential, so ask before photographing people.",
    "do": [
     {
-     "t": "להקיף את המגדל",
-     "x": "מתחילים מלפנים ואז הולכים אל הגב. השמש השחורה שם עשויה אריחי קרמיקה, ורוב האנשים מפספסים אותה."
+     "t": "Miyuki-dori gate",
+     "x": "Enter under the colourful Kudara gate, named for the ancient Korean kingdom Baekje."
     },
     {
-     "t": "מוזיאון האתנולוגיה",
-     "x": "נכנסים ובוחרים אזורים לפי מפת הקומה. לא מנסים את הכול, אין לזה סוף."
+     "t": "Miyuki-mori shrine",
+     "x": "A small neighbourhood shrine at the end of the street."
     },
     {
-     "t": "ביתן אקספו 70",
-     "x": "ביתן קטן על התערוכה עצמה, ¥500 נוספים. שם מוצגים גם חלקים מפרצוף הזהב המקורי."
-    },
-    {
-     "t": "לשבת על הדשא",
-     "x": "קונים משהו ליד התחנה ואוכלים מול המגדל."
+     "t": "Snack to the river",
+     "x": "Buy small portions and stroll to the bridge over the Hirano River."
     }
    ],
-   "best": "באביב או בסתיו, באמצע השבוע. בעונת הפריחה ובסופי שבוע עם אירועים הפארק מתמלא.",
-   "fame": 4,
-   "touristy": 2,
-   "crowd": "משפחות, תלמידים וחובבי אמנות, רובם יפנים. השטח גדול כל כך שגם ביום עמוס לא דוחקים.",
-   "skip": "לא הייתי באה ביום גשם בשביל המגדל. אם יורד, הולכים ישר למוזיאון ומוותרים על הפארק.",
-   "shot": "מהשביל הראשי מול המגדל, נמוך, כשהשמיים כחולים והזהב למעלה תופס שמש.",
-   "duration": "חצי יום עד יום",
-   "price": "כניסה לפארק ¥450, מוזיאון האתנולוגיה ¥780",
-   "priceAmount": 450
-  },
-  {
-   "id": "osaka-konjakukan",
-   "name": {
-    "he": "מוזיאון החיים של אוסקה",
-    "local": "大阪くらしの今昔館",
-    "en": "Osaka Museum of Housing and Living"
-   },
-   "summary": "רחוב אוסקאי משנות ה-1830 בגודל אמיתי, בתוך בניין משרדים, כולל שקיעה וזריחה מלאכותיות. פתרון טוב ליום גשום.",
-   "body": [
-    "עולים במעלית בבניין אפור לגמרי, ופתאום את עומדת מעל ==עיירה שלמה== של גגות רעפים. בקומה 9 יורדים אל הרחוב עצמו: חנויות, בית מרקחת, ומאחור סמטה של דירות שורה קטנות, שם גרו מי שלא היה להם הרבה. **מותר להיכנס לבתים ולגעת ברוב החפצים**, וזה נדיר.",
-    "התאורה מתחלפת בין בוקר, ערב ולילה, אז כדאי לא לרוץ. כאן הייתי יושבת על קצה מחצלת ומחכה שיחשיך. קומה 8 עוסקת באוסקה של המאה ה-20, עם דגמים זזים של שכונות ורחוב קניות, והיא קצרה ומפתיעה.",
-    "**המוזיאון סגור לשיפוץ עד 5 בינואר 2027** ונפתח ב-6 בו. אחרי הביקור יורדים ישר אל טנג'ינבאשיסוג'י."
+   "eat": [
+    {
+     "name": "Kimchi",
+     "local": "キムチ",
+     "x": "Honke Yamada Shoten, about 80 kinds, with seating."
+    },
+    {
+     "name": "Hong's teppan rice",
+     "local": "洪先生の鉄板めし",
+     "x": "At Nagareru Sennen, ¥1,100. Closed Tuesdays."
+    },
+    {
+     "name": "Mango bingsu",
+     "local": "マンゴーピンス",
+     "x": "Cafe de pojagi, ¥1,080. Closed 2nd and 4th Thursdays."
+    }
    ],
-   "tip": "לפני הסגירה הוצעה כאן לבישת קימונו בתשלום להסתובב בו ברחוב. אם זה חשוב לך, בדקי באתר הרשמי שזה חזר אחרי השיפוץ.",
-   "category": "history",
-   "tags": [
-    "אדו",
-    "בתי מגורים",
-    "גשם",
-    "קימונו"
+   "story": "A direct ship from Jeju to Osaka opened in 1922, and many islanders settled here. In 1984 a plan to name the area Koreatown failed amid prejudice and complaints. The signs and gates arrived only in the nineties.",
+   "best": "A weekday before noon. Weekends fill the narrow street with young people and queues.",
+   "tip": "Yamada Shoten opens from 7:00 every day, so start there. The dense market by Tsuruhashi station is not the whole story.",
+   "skip": "Judging every dish against Seoul. Come for the story and the local version.",
+   "getThere": "JR, Kintetsu or metro to Tsuruhashi (鶴橋), then 15 to 20 minutes southeast.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [
+    {
+     "d": 2,
+     "part": true
+    }
    ],
-   "coords": [
-    34.71047,
-    135.51143
-   ],
-   "address": "大阪府大阪市北区天神橋6丁目",
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
    "sources": [
     {
-     "title": "大阪くらしの今昔館 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E3%81%8F%E3%82%89%E3%81%97%E3%81%AE%E4%BB%8A%E6%98%94%E9%A4%A8",
+     "title": "鶴橋・生野コリアタウン (るるぶ)",
+     "url": "https://rurubu.jp/andmore/article/14200",
      "lang": "ja"
     },
     {
-     "title": "大阪くらしの今昔館の見どころと再開",
-     "url": "https://www.kindtrust.co.jp/blog/entry-894481/",
+     "title": "大阪コリアタウン - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大阪コリアタウン",
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "רחוב שלם מתקופת אדו, מעל שוק האוכל, במחיר קטן.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "osaka-nakanoshima-museum",
+   "en": "Nakanoshima Museum of Art",
+   "local": "大阪中之島美術館",
+   "he": "מוזיאון נקאנושימה לאמנות",
+   "ll": [
+    34.69238,
+    135.49137
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "大阪府大阪市北区中之島4-3-1",
    "months": [
     1,
     2,
@@ -1784,63 +1149,622 @@
     11,
     12
    ],
-   "access": "ישירות מתחנת טנג'ינבאשי-סג'י רוקוצ'ומה (天神橋筋六丁目), יציאה 3, אל הבניין ומשם במעלית לקומה 8.",
-   "story": "אוסקה של תקופת אדו הייתה עיר של סוחרים יותר מאשר של סמוראים. המוזיאון, שנפתח ב-2001 בבניין המידע לדיור של העירייה, בחר להראות בדיוק את זה: לא טירה ולא ארמון, אלא איפה ישנו, מה מכרו ואיך קישטו את הבית לקראת פסטיבל טנג'ין. את הבתים בנו בשיטות מסורתיות, לפי מחקר של היסטוריונים.",
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 13,
+   "short": "Black cube of art between two rivers",
+   "desc": "Opened in 2022, with changing shows of art and design from the 19th century on, so check what is on before paying. The building is free to enter: the Passage is a light-filled shaft about thirty metres high. Good on a rainy afternoon.",
    "do": [
     {
-     "t": "להביט מלמעלה",
-     "x": "בקומה 10 רואים את כל גגות הרחוב לפני שיורדים אליו."
+     "t": "The black walls",
+     "x": "Look closely at concrete panels set with black stones to break the light."
     },
     {
-     "t": "ללכת עד הסוף",
-     "x": "אחרי הרחוב הראשי נכנסים לסמטה האחורית, אל הבאר והדירות הקטנות."
+     "t": "The Passage",
+     "x": "Look up from the second floor, then ride the escalators across it."
     },
     {
-     "t": "לחכות ללילה",
-     "x": "עומדים במקום אחד עד שהאור מתחלף ושומעים את קולות הרחוב."
-    },
-    {
-     "t": "קומה 8",
-     "x": "מסיימים בדגמים של אוסקה המודרנית, כולל לונה פארק ישן."
+     "t": "Island stroll",
+     "x": "Walk east along the island afterwards if the weather allows."
     }
    ],
-   "best": "בפתיחה ב-10:00 ביום חול, לפני שהקבוצות מגיעות והסמטאות מתמלאות.",
+   "eat": [],
+   "story": "A collector's family gave the city a large collection in 1983, including works by Osaka painter Saeki Yuzo. In 1989 the city bought a Modigliani nude for 1.93 billion yen, causing debate. Money ran out, and the museum opened only in 2022.",
+   "best": "Midweek. Big, famous exhibitions bring weekend queues.",
+   "tip": "Turner from Tate, 13 March to 27 June 2027: ¥2,300, students ¥1,400, 10:00-17:00, Fridays to 20:00, closed most Mondays.",
+   "skip": "Buying a ticket just for the building if the show doesn't speak to you.",
+   "getThere": "On Nakanoshima island, a few minutes from Watanabebashi or Higobashi stations.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [
+    {
+     "d": 1,
+     "m": [
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "大阪中之島美術館 (OSAKA INFO)",
+     "url": "https://osaka-info.jp/spot/nakanoshima-museum/",
+     "lang": "ja"
+    },
+    {
+     "title": "大阪中之島美術館 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大阪中之島美術館",
+     "lang": "ja"
+    },
+    {
+     "title": "テート美術館 ターナー展",
+     "url": "https://nakka-art.jp/exhibition-post/turner2027/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "osaka-tenjinbashisuji",
+   "en": "Tenjinbashi-suji Shopping Street",
+   "local": "天神橋筋商店街",
+   "he": "רחוב הקניות טנג'ינבאשיסוג'י",
+   "ll": [
+    34.70255,
+    135.5115
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "大阪府大阪市北区天神橋",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
    "fame": 3,
-   "touristy": 3,
-   "crowd": "מבקרים מחו״ל שבאים להצטלם ומשפחות יפניות. כשמגיעה קבוצה הרחוב הקטן מתמלא מהר.",
+   "fit": 5,
+   "rank": 14,
+   "short": "Very long shopping street made for snacking",
+   "desc": "Spend an afternoon eating along 2.6 kilometres of shops, standing or at counters. Pick one end and hop on a train when you tire. It beats Kuromon Market for eating cheaply. Don't fill up at the first stall.",
+   "do": [
+    {
+     "t": "Start south",
+     "x": "From Minami-Morimachi walk north; block numbers rise, so you always know where you are."
+    },
+    {
+     "t": "Proper lunch",
+     "x": "Sushi Masa does eight pieces for ¥650, closed Monday; Harukoma, closed Tuesday."
+    },
+    {
+     "t": "Finish at block 6",
+     "x": "Take the metro from Tenjinbashisuji 6-chome instead of walking back."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Croquette",
+     "local": "コロッケ",
+     "x": "Nakamuraya, block 2, ¥90. Closed Sundays and holidays."
+    },
+    {
+     "name": "Takosen",
+     "local": "たこせん",
+     "x": "Takoyaki in a cracker at Wanaka, ¥300."
+    }
+   ],
+   "story": "The street grew up as the approach to Tenmangu Shrine, beside Tenma vegetable market, one of Osaka's three great markets. The market moved in 1931 and malls followed after the war. Shops reorganised, and since the nineties it has billed itself Japan's longest.",
+   "best": "Lunchtime Wednesday to Saturday, as known spots mostly rest between Sunday and Tuesday.",
+   "tip": "Harukoma takes no bookings and closes when the fish runs out, so go between lunch and dinner. Check posted prices.",
+   "skip": "The full length if your legs are tired. Blocks 2 to 4 make a meal.",
+   "getThere": "Osaka Metro to Minami-Morimachi or Tenjinbashisuji 6-chome, the street's two ends.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    },
+    {
+     "d": 2,
+     "part": true
+    }
+   ],
+   "price": null,
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "長さ日本一 天神橋筋商店街食べ歩きさんぽ10選",
+     "url": "https://co-trip.jp/article/607836",
+     "lang": "ja"
+    },
+    {
+     "title": "日本一長い商店街・天神橋筋商店街で食べ歩き",
+     "url": "https://rurubu.jp/andmore/article/9492",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "osaka-dendentown",
+   "en": "Den Den Town",
+   "local": "でんでんタウン",
+   "he": "דן-דן טאון בניפונבאשי",
+   "ll": [
+    34.65975,
+    135.50514
+   ],
+   "cat": "games",
+   "art": "village",
+   "address": "大阪府大阪市浪速区日本橋3〜5丁目",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 15,
+   "short": "Anime figures and retro games district",
+   "desc": "Electronics shops remain on Sakaisuji, but the action is a street west on Ota Road: floors of figures, cards, used manga and old consoles. It is Osaka's smaller answer to Akihabara. If anime means nothing to you, skip on to Shinsekai next door.",
+   "do": [
+    {
+     "t": "Ota Road",
+     "x": "Walk north to south and look up; good shops are not always at street level."
+    },
+    {
+     "t": "Compare prices",
+     "x": "The same figure can cost differently in three shops. Check box condition on used ones."
+    },
+    {
+     "t": "Five-storey clue",
+     "x": "Find the building lettered for five storeys, a nod to the old tower."
+    }
+   ],
+   "eat": [],
+   "story": "A five-storey viewing tower stood here in the 19th century, with stalls around it. It vanished, the name stayed. After the war came radio part shops, then appliances and computers. When big chains moved away, the shops found a new crowd.",
+   "best": "Afternoon. Many shutters stay down early, and weekends are crowded.",
+   "tip": "Once a year, on a Sunday near the March equinox, the main street closes for a parade. Ask maid cafes about cover charges.",
+   "skip": "Upper floors with adult content, usually signposted.",
+   "getThere": "Sakaisuji line to Ebisucho (恵美須町), or walk from Nankai Namba.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "でんでんタウン - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%A7%E3%82%93%E3%81%A7%E3%82%93%E3%82%BF%E3%82%A6%E3%83%B3",
+     "lang": "ja"
+    },
+    {
+     "title": "五階百貨店 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E9%9A%8E%E7%99%BE%E8%B2%A8%E5%BA%97",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "osaka-cupnoodle-museum",
+   "en": "Cupnoodles Museum Osaka Ikeda",
+   "local": "カップヌードルミュージアム 大阪池田",
+   "he": "מוזיאון קאפ נודלס באיקדה",
+   "ll": [
+    34.81811,
+    135.42668
+   ],
+   "cat": "workshop",
+   "art": "food",
+   "address": "大阪府池田市満寿美町8-25",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
    "rain": true,
-   "price": "¥600, לסטודנטים ¥300",
-   "priceAmount": 600,
-   "hours": "10:00-17:00, כניסה אחרונה 16:30",
-   "closed": "ימי שלישי, 29 בדצמבר עד 3 בינואר, ושיפוץ עד 5 בינואר 2027",
-   "duration": "שעה וחצי"
+   "quiet": false,
+   "free": false,
+   "amount": 500,
+   "fame": 3,
+   "fit": 4,
+   "rank": 16,
+   "short": "Design your own instant noodle cup, free entry",
+   "desc": "It sounds like a joke and is one of the cheeriest hours around. Entry is free; for ¥500 you get a blank cup, markers and a choice of soup and toppings, then leave with a cup nobody else has. Exhibits tell how instant noodles changed eating.",
+   "do": [
+    {
+     "t": "Grab a ticket",
+     "x": "Go to the cup station first and take a queue ticket if issued."
+    },
+    {
+     "t": "Draw and fill",
+     "x": "Plan your design on the train, then choose soup and toppings."
+    },
+    {
+     "t": "Noodle workshop",
+     "x": "Make chicken ramen from scratch, ¥1,200 for adults. Book well ahead."
+    }
+   ],
+   "eat": [],
+   "story": "Ando Momofuku invented Chicken Ramen, the instant noodle behind a whole industry, and later noodles in a cup. The museum opened in Ikeda in 1999 and took his name in 2017. It has a twin in Yokohama.",
+   "best": "A weekday morning. Holidays and weekends bring long workshop queues.",
+   "tip": "The cup makes a good present but crushes easily, so carry it in your hand luggage.",
+   "skip": null,
+   "getThere": "Hankyu Takarazuka line to Ikeda (池田), then about 5 minutes' walk.",
+   "hours": "9:30-16:30, last entry 15:30",
+   "closed": "Tuesdays (next day if a holiday) and year end",
+   "closedDays": [
+    {
+     "d": 2
+    }
+   ],
+   "price": "Free; custom cup ¥500",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "カップヌードルミュージアム - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%83%E3%83%97%E3%83%8C%E3%83%BC%E3%83%89%E3%83%AB%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+     "lang": "ja"
+    },
+    {
+     "title": "カップヌードルミュージアム 大阪池田 - OSAKA INFO",
+     "url": "https://osaka-info.jp/spot/gastronomy-cupnoodle/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "osaka-bunraku",
+   "en": "National Bunraku Theatre",
+   "local": "国立文楽劇場",
+   "he": "תיאטרון הבונראקו הלאומי",
+   "ll": [
+    34.66734,
+    135.50869
+   ],
+   "cat": "art",
+   "art": "museum",
+   "address": "大阪府大阪市中央区日本橋1-12-10",
+   "months": [
+    1
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 5500,
+   "fame": 3,
+   "fit": 3,
+   "rank": 17,
+   "short": "Grown-up puppet theatre born in Osaka",
+   "desc": "Three visible handlers work each main puppet, while a chanter voices every role beside a shamisen player. Soon you stop seeing the handlers. Stories turn on love, duty and honour. The pace is slow and the language old, so skip it if theatre tries your patience.",
+   "do": [
+    {
+     "t": "Get subtitles",
+     "x": "Part 3 has English captions by app; download it at home."
+    },
+    {
+     "t": "Read the plot",
+     "x": "Parts 1 and 2 have only a free English summary. Read it before lights down."
+    },
+    {
+     "t": "Watch the chanter",
+     "x": "Glance sideways often; his face is half the show."
+    }
+   ],
+   "eat": [],
+   "story": "In 1684 the chanter Takemoto Gidayu opened his own theatre in Osaka, and the style still bears his name. Each puppet first had one handler; the three-person method came in 1734. The name Bunraku comes from a family of promoters.",
+   "best": "January 2027, 3 to 24. Choose a weekday evening and part 3, about 18:45 to 20:05.",
+   "tip": "Book January tickets online now if the date matters. Cheaper single-act tickets let you test whether you like it.",
+   "skip": "The full afternoon programme on a first visit. Three and a half hours is a lot.",
+   "getThere": "One minute from Nipponbashi (日本橋), exit 7, metro or Kintetsu.",
+   "hours": "January 2027 starts: 11:00, 14:30 and 18:45",
+   "closed": "14 January 2027",
+   "closedDays": [],
+   "price": "Part 3 ¥5,500, parts 1 and 2 ¥6,700; students ¥3,900 and ¥4,700",
+   "time": "1.5 hours for part 3",
+   "warn": null,
+   "sources": [
+    {
+     "title": "令和9年初春文楽公演 (日本芸術文化振興会)",
+     "url": "https://www.ntj.jac.go.jp/schedule/bunraku/2026/2027bunraku01/?lan=e",
+     "lang": "en"
+    },
+    {
+     "title": "国立文楽劇場 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/国立文楽劇場",
+     "lang": "ja"
+    },
+    {
+     "title": "文楽 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/文楽",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "osaka-konjakukan",
+   "en": "Osaka Museum of Housing and Living",
+   "local": "大阪くらしの今昔館",
+   "he": "מוזיאון החיים של אוסקה",
+   "ll": [
+    34.71047,
+    135.51143
+   ],
+   "cat": "history",
+   "art": "museum",
+   "address": "大阪府大阪市北区天神橋6丁目",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 600,
+   "fame": 3,
+   "fit": 5,
+   "rank": 18,
+   "short": "Life-size 1830s Osaka street indoors",
+   "desc": "A lift in a grey office block brings you above a whole town of tiled roofs. Walk down into shops, a pharmacy and a back lane of poor tenements. You may enter houses and touch most things, and the light cycles from morning to night.",
+   "do": [
+    {
+     "t": "View from above",
+     "x": "See the roofs from floor 10 before going down."
+    },
+    {
+     "t": "Back lane and night",
+     "x": "Find the well and tiny homes, then wait for dusk and street sounds."
+    },
+    {
+     "t": "Floor 8",
+     "x": "Moving models of 20th century Osaka, including an old amusement park."
+    }
+   ],
+   "eat": [],
+   "story": "Edo-period Osaka was more a merchants' city than a samurai one. The museum, opened in 2001, shows that: not a castle but where people slept, what they sold and how they decorated for the Tenjin festival, built with traditional methods.",
+   "best": "At 10:00 opening on a weekday, before groups fill the lanes.",
+   "tip": "Closed for renovation until 5 January 2027. Paid kimono wearing was offered before; check it is back.",
+   "skip": null,
+   "getThere": "From Tenjinbashisuji 6-chome (天神橋筋六丁目) exit 3, into the building and up to floor 8.",
+   "hours": "10:00-17:00, last entry 16:30",
+   "closed": "Tuesdays, 29 December to 3 January, and renovation until 5 January 2027",
+   "closedDays": [
+    {
+     "d": 2
+    }
+   ],
+   "price": "¥600, students ¥300",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "大阪くらしの今昔館 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E3%81%8F%E3%82%89%E3%81%97%E3%81%AE%E4%BB%8A%E6%98%94%E9%A4%A8",
+     "lang": "ja"
+    },
+    {
+     "title": "大阪くらしの今昔館の見どころと再開",
+     "url": "https://www.kindtrust.co.jp/blog/entry-894481/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "osaka-amemura",
+   "en": "Shinsaibashi and Amerikamura",
+   "local": "心斎橋・アメリカ村",
+   "he": "שינסאיבאשי ואמריקה-מורה",
+   "ll": [
+    34.6721,
+    135.49793
+   ],
+   "cat": "shop",
+   "art": "food",
+   "address": "大阪府大阪市中央区西心斎橋",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 19,
+   "short": "Main shopping drag and vintage quarter",
+   "desc": "Shinsaibashi-suji is a crowded street of chains and cosmetics. Cross Midosuji avenue west to Amerikamura for second-hand clothes, records, murals and small live venues. Set a budget, as vintage adds up. In alleys with touts and bar signs, keep walking.",
+   "do": [
+    {
+     "t": "Triangle Park",
+     "x": "Sit at Sankaku Koen with something in hand and watch people."
+    },
+    {
+     "t": "Go upstairs",
+     "x": "Small second-hand shops hide on upper floors."
+    },
+    {
+     "t": "Peek at Horie",
+     "x": "Next door, calmer and tidier, where some young shoppers moved from the 2000s."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Ice dog",
+     "local": "アイスドッグ",
+     "x": "Ganso Ice Dog, ¥500, or ¥550 with strawberry sauce."
+    },
+    {
+     "name": "Candy apple",
+     "local": "りんご飴",
+     "x": "At the specialist shop ar., ¥650."
+    }
+   ],
+   "story": "Until the late sixties this was warehouses, car parks and offices. In 1969 a woman, Higiri Mariko, opened a cafe called Loop facing the square. Young creatives gathered, and warehouses became shops selling clothes from California and Hawaii, hence the name.",
+   "best": "A weekday afternoon. At weekends Shinsaibashi-suji barely moves.",
+   "tip": "Suitekiteki, a tea and crepe shop in west Shinsaibashi, is a good rest stop, closed Wednesdays.",
+   "skip": "Buying cosmetics here before comparing with Korean prices.",
+   "getThere": "Metro to Shinsaibashi (心斎橋) or Yotsubashi (四ツ橋).",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "アメリカ村 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/アメリカ村",
+     "lang": "ja"
+    },
+    {
+     "title": "難波・アメリカ村の食べ歩き (るるぶ)",
+     "url": "https://rurubu.jp/andmore/article/22987",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "osaka-katsuoji",
-   "name": {
-    "he": "מקדש קאצואו-ג'י ומפלי מינו",
-    "local": "勝尾寺・箕面大滝",
-    "en": "Katsuo-ji and Minoh Falls"
-   },
-   "summary": "מקדש בהרים שמעל אוסקה, שבו בובות דארומה אדומות יושבות על כל מדרגה וגדר. באים בשביל המזל ונשארים בשביל היער.",
-   "body": [
-    "קאצואו-ג'י הוא מקדש של ניצחון. אנשים קונים כאן ==בובת דארומה==, בוחרים מטרה, ומציירים לה עין. על המדפים, בין האבנים ועל המעקות עומדות אלפי בובות קטנות, וזה מצחיק ונוגע באותה מידה.",
-    "**כניסה ¥500**. המתחם עולה במדרגות אבל בקצב נוח, עם בריכה, ערפל מלאכותי ליד הגשר ופגודה למעלה. בנובמבר האדום של העלים מתחרה באדום של הבובות, ויש תאורת לילה בחלק מהימים.",
-    "מפלי מינו, **33 מטר**, נמצאים באותו אזור אבל לא באותה תחנה: אליהם מגיעים בנפרד, מתחנת מינו של האנקיו, בדרך מתונה של 2.8 קילומטר לאורך הנחל. זו הליכה של ממש, אז הייתי בוחרת יום אחד למקדש או למפל, ולא דוחסת את שניהם. אוטובוס הסיבוב שחיבר בעבר את האזור הופסק ב-2025."
-   ],
-   "tip": "בובת דארומה היא מזכרת שחוזרת: כשהמשאלה מתגשמת, מציירים את העין השנייה. לפני שקונים, תחשבי אם יש לה מקום במזוודה.",
-   "category": "history",
-   "tags": [
-    "מקדש",
-    "בובות דארומה",
-    "שלכת",
-    "טבע"
-   ],
-   "coords": [
+   "en": "Katsuo-ji and Minoh Falls",
+   "local": "勝尾寺・箕面大滝",
+   "he": "מקדש קאצואו-ג'י ומפלי מינו",
+   "ll": [
     34.86583,
     135.49111
    ],
+   "cat": "history",
+   "art": "lake",
    "address": "大阪府箕面市粟生間谷2914-1",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 500,
+   "fame": 3,
+   "fit": 4,
+   "rank": 20,
+   "short": "Mountain temple crowded with red daruma dolls",
+   "desc": "A temple of winning above Osaka, with thousands of little daruma dolls on shelves, stones and railings. You pick a goal and paint one eye, then the other when it comes true. Steps climb gently past a pond, artificial mist and a pagoda.",
+   "do": [
+    {
+     "t": "Gate and pond",
+     "x": "Cross Benten pond; mist by the bridge makes a good picture."
+    },
+    {
+     "t": "Find the small ones",
+     "x": "Look in cracks and stone lanterns on the way up."
+    },
+    {
+     "t": "Set a goal",
+     "x": "Buy a daruma, paint one eye, and check it fits your suitcase."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Maple leaf tempura",
+     "local": "もみじの天ぷら",
+     "x": "Sweet, crisp fried leaf, sold along the way to the waterfall."
+    }
+   ],
+   "story": "Temple tradition says two monk brothers built a hut here in 727, and the temple was founded in 775. Its name meant king-beater after prayers healed an emperor; finding that cheeky, the monks changed a character. It burned down in 1184.",
+   "best": "At opening on a weekday. Autumn colour weekends and New Year bring long bus queues.",
+   "tip": "Pay the bus by transit card or advance ticket, not cash. Minoh Falls is a separate trip: 2.8 kilometres from Minoh station.",
+   "skip": "1 to 3 January, when roads jam and the bus may not run. Don't cram in the waterfall too.",
+   "getThere": "Train to Minoh-Kayano (箕面萱野), then the direct Hankyu bus, about 22 minutes, ¥800 each way.",
+   "hours": "Weekdays and Sunday 8:00-17:00, Saturday until 18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥500",
+   "time": "half a day",
+   "warn": null,
    "sources": [
     {
      "title": "勝尾寺 - Wikipedia",
@@ -1858,98 +1782,22 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "מקדש בהרים עם אלפי בובות אדומות, ויש אוטובוס עד השער.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת לתחנת מינו-קאיאנו (箕面萱野), ומשם אוטובוס ישיר של האנקיו, כ-22 דקות, ¥800 לכיוון. משלמים בכרטיס תחבורה או בכרטיס שקונים מראש, לא במזומן.",
-   "story": "לפי מסורת המקדש, שני אחים נזירים הקימו כאן בקתה בשנת 727, ובשנת 775 נוסד המקדש. שמו המקורי נשמע כמו 'מלך מנצח', שניתן אחרי תפילה להחלמת קיסר. הנזירים חשבו שזה חצוף מדי לנצח מלך, ושינו אות. ב-1184 המקדש נשרף כולו בקרבות, ונבנה מחדש בהוראת השוגון מינאמוטו נו יוריטומו.",
-   "do": [
-    {
-     "t": "לעבור בשער ובגשר",
-     "x": "אחרי שער הכניסה חוצים את בריכת בנטן. אם הערפל פועל, זה הרגע לצלם."
-    },
-    {
-     "t": "לחפש את הבובות",
-     "x": "בדרך למעלה מסתכלים בסדקים ובפנסי האבן, שם מסתתרות הקטנות."
-    },
-    {
-     "t": "לכתוב מטרה",
-     "x": "מי שקונה דארומה גדולה כותבת מטרה, מציירת עין אחת ומחליטה אם לקחת אותה או להשאיר."
-    },
-    {
-     "t": "לעלות לפגודה",
-     "x": "מלמעלה רואים את הגגות על רקע ההר."
-    }
-   ],
-   "best": "להגיע בפתיחה ביום חול. בסופי שבוע של שלכת ובראש השנה התורים לאוטובוס ארוכים.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "מאז 2023 הרבה מאוד תיירים זרים, לצד מאמינים יפנים. כשהאוטובוס מלא, מחכים לבא.",
-   "eat": [
-    {
-     "he": "טמפורת עלי מייפל",
-     "local": "もみじの天ぷら",
-     "x": "חטיף מתוק ופריך מעלה מטוגן, הסמל של מינו. מוכרים אותו באזור הדרך למפל."
-    }
-   ],
-   "skip": "בשלושת הימים הראשונים של ינואר הכבישים פקוקים והאוטובוס לא תמיד פועל. תדחי.",
-   "price": "¥500",
-   "priceAmount": 500,
-   "hours": "ימי חול וראשון 8:00-17:00, שבת עד 18:00",
-   "duration": "חצי יום"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "osaka-cupnoodle-museum",
-   "name": {
-    "he": "מוזיאון קאפ נודלס באיקדה",
-    "local": "カップヌードルミュージアム 大阪池田",
-    "en": "Cupnoodles Museum Osaka Ikeda"
-   },
-   "summary": "כניסה חינם לסיפור של האיש שהמציא את האטריות המיידיות, ועמדה שבה מציירים כוס ומרכיבים לה טעם משלך.",
-   "body": [
-    "אני יודעת, מוזיאון של מנה חמה נשמע כמו בדיחה. בפועל זו אחת השעות הכי משמחות באזור. **הכניסה חינם**, ובתשלום של ¥500 מקבלים כוס ריקה, טושים, ובחירה של מרק ותוספות. מציירים, ממלאים, אוטמים, ויוצאים עם ==כוס שאין לאף אחד אחר==.",
-    "מי שרוצה ללכלך ידיים תזמין מראש את סדנת הצ'יקין ראמן, שבה לשים, מרדדים ומטגנים את האטריות מההתחלה. לבוגרים היא עולה ¥1,200, והיא מתמלאת הרבה לפני, אז לא בונים עליה ברגע האחרון.",
-    "בשאר המוזיאון מספרים איך מנה מהירה אחת שינתה את הדרך שבה אוכלים בכל העולם, כולל בקוריאה, עם הראמיון. בסדנת הכוס אין הזמנה, מקבלים כרטיס תור במקום."
+   "id": "osaka-karahori",
+   "en": "Karahori Shopping Street",
+   "local": "空堀商店街",
+   "he": "רחוב הקניות קאראהורי",
+   "ll": [
+    34.67339,
+    135.51758
    ],
-   "tip": "כוס מוכנה היא מתנה טובה לחזור איתה. היא נמעכת בקלות, אז שתטוס בתיק היד ולא בתחתית המזוודה.",
-   "category": "workshop",
-   "tags": [
-    "אוכל",
-    "סדנה",
-    "אטריות",
-    "גשם"
-   ],
-   "coords": [
-    34.81811,
-    135.42668
-   ],
-   "address": "大阪府池田市満寿美町8-25",
-   "sources": [
-    {
-     "title": "カップヌードルミュージアム - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%83%E3%83%97%E3%83%8C%E3%83%BC%E3%83%89%E3%83%AB%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
-     "lang": "ja"
-    },
-    {
-     "title": "カップヌードルミュージアム 大阪池田 - OSAKA INFO",
-     "url": "https://osaka-info.jp/spot/gastronomy-cupnoodle/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "סדנה זולה וכיפית עם אוכל, ויוצאים עם מזכרת שאוכלים.",
-   "effort": "easy",
+   "cat": "village",
+   "art": "food",
+   "address": "大阪府大阪市中央区谷町6丁目",
    "months": [
     1,
     2,
@@ -1964,144 +1812,40 @@
     11,
     12
    ],
-   "access": "רכבת האנקיו, קו טקראזוקה, לתחנת איקדה (池田), ומשם כ-5 דקות הליכה.",
-   "story": "אנדו מומופוקו המציא את הצ'יקין ראמן, האטריות המיידיות שהפכו לבסיס של תעשייה שלמה, ואחר כך את הנודלס בכוס. המוזיאון נפתח ב-1999 בעיר איקדה, בשם 'מוזיאון המצאת הראמן המיידי', וב-2017 קיבל את שמו הנוכחי לכבוד הממציא. יש לו אח תאום ביוקוהמה.",
-   "do": [
-    {
-     "t": "לקחת תור",
-     "x": "מגיעים ישר לעמדת הכוסות ולוקחים כרטיס תור אם יש, ורק אחר כך מסתובבים."
-    },
-    {
-     "t": "לצייר בנחת",
-     "x": "הציור הוא החלק הארוך. תחשבי עליו כבר ברכבת."
-    },
-    {
-     "t": "לבחור תוספות",
-     "x": "בוחרים טעם למרק ותוספות. אין בחירה לא נכונה, וזה היופי."
-    },
-    {
-     "t": "לקרוא את הסיפור",
-     "x": "עוברים בתצוגה על ההמצאה ועל הכוסות לאורך השנים."
-    }
-   ],
-   "best": "יום חול בבוקר. בחופשות ובסופי שבוע התור לסדנה ארוך, והכניסה נסגרת ב-15:30.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "משפחות יפניות והרבה מטיילים מאסיה. זה רועש ושמח, בעיקר ליד שולחנות הציור.",
    "rain": true,
-   "price": "כניסה חינם, כוס אישית ¥500",
-   "priceAmount": 500,
-   "hours": "9:30-16:30, כניסה אחרונה 15:30",
-   "closed": "ימי שלישי (בחג, למחרת) וסוף השנה",
-   "duration": "שעה וחצי"
-  },
-  {
-   "id": "osaka-tondabayashi",
-   "name": {
-    "he": "טונדאבאיאשי, עיירת המקדש",
-    "local": "富田林寺内町",
-    "en": "Tondabayashi Jinaimachi"
-   },
-   "summary": "רובע של בתי סוחרים בקירות לבנים, שנבנה במאה ה-16 כעיירה עצמאית סביב מקדש. צד של אוסקה בלי דוכנים ובלי שלטי ענק.",
-   "body": [
-    "חצי שעה ברכבת מהניאון, ויש כאן ==רחובות של עץ וטיח לבן== שבהם שומעים את הצעדים שלך. **ההסתובבות חינם**, והרובע קטן: בערך 400 על 350 מטר, אז אי אפשר להתעייף באמת.",
-    "שימי לב לפינות. כמעט אף צומת לא ישר לגמרי, והרחובות מוסטים מעט כך שלא רואים עד הסוף. זה נעשה בכוונה, להקשות על מי שבא לתקוף.",
-    "הבית המפורסם הוא בית משפחת סוגייאמה, ממבשלי הסאקה העשירים, מהמאה ה-17. אפשר להתחיל במרכז המבקרים ג'ינאימאצ'י קוריוקאן, שהכניסה אליו חינם, ולקחת שם כיוון. אנשים גרים כאן, אז מסתכלים מבחוץ ולא פותחים דלתות. מי שמחפשת חנויות ובתי קפה בכל פינה תצא רעבה."
-   ],
-   "tip": "מביאים בקבוק מים ואוכלים לפני או אחרי, ליד התחנה. בתוך הרובע אין הרבה איפה לשבת.",
-   "category": "village",
-   "tags": [
-    "עיירה ישנה",
-    "אדו",
-    "סאקה",
-    "שקט"
-   ],
-   "coords": [
-    34.50033,
-    135.60275
-   ],
-   "address": "大阪府富田林市富田林町",
-   "sources": [
-    {
-     "title": "富田林寺内町 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E7%94%B0%E6%9E%97%E5%AF%BA%E5%86%85%E7%94%BA",
-     "lang": "ja"
-    },
-    {
-     "title": "富田林寺内町 - るるぶ",
-     "url": "https://rurubu.jp/andmore/spot/80028908",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
+   "quiet": true,
+   "free": false,
+   "fame": 2,
    "fit": 5,
-   "fitWhy": "רחובות מתקופת אדו כמעט בלי תיירים, ושטוח יחסית.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת קינטצו לתחנת טונדאבאיאשי (富田林), ומשם כ-5 דקות הליכה.",
-   "story": "בסביבות 1560 קנה נזיר מזרם ג'ודו שינשו, בשם שושו, שטח טרשים מעל נהר האישיקאווה במאה קאן. יחד עם שמונה ראשי כפרים בנה בו מקדש ורחובות, והעיירה ניהלה את עצמה. בתקופת אדו היא הפכה למרכז המסחר של דרום המחוז, עם הרבה מבשלות. ב-1997 הוכרזה כאזור שימור, היחיד מסוגו בכל מחוז אוסקה.",
+   "rank": 21,
+   "short": "Sloping everyday arcade and old alleys",
+   "desc": "An 800 metre covered street south of the castle where people actually live: fishmongers, greengrocers, kombu shops and loud neighbours. Side lanes escaped the 1945 bombing and keep row houses and stepped alleys. If you want neon, nothing happens here.",
    "do": [
     {
-     "t": "מרכז המבקרים",
-     "x": "לוקחים מפה ומתחילים מכאן. פתוח 10:00-17:00, סגור בימי שני."
+     "t": "Start at top",
+     "x": "From Tanimachi 6-chome walk west, downhill through the arcade."
     },
     {
-     "t": "רחוב ג'ונומון",
-     "x": "הציר המרכזי מצפון לדרום, שנבחר לאחת ממאה הדרכים היפות ביפן."
+     "t": "Side alleys",
+     "x": "Stone steps and old houses lie to the south. Walk quietly."
     },
     {
-     "t": "בית סוגייאמה",
-     "x": "הבית הגדול של הרובע, בית ילדותה של המשוררת איסונוקאמי צויוקו."
-    },
-    {
-     "t": "לחפש חלונות",
-     "x": "בקומות העליונות יש חלונות טיח מסורגים, וחלקם עגולים. כל בית אחרת."
+     "t": "Taste kombu",
+     "x": "Ask which kelp suits soup. It makes a light, cheap souvenir."
     }
    ],
-   "best": "בוקר או אחר צהריים של יום חול שאינו שני, כשמרכז המבקרים פתוח.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "מעט מאוד אנשים: תושבים, חובבי אדריכלות יפנים וצלמים. ביום חול אפשר ללכת רחוב שלם לבד.",
-   "hidden": true,
-   "skip": "לא לתכנן כאן יום שלם. שעתיים מספיקות, ואת הערב מסיימים בעיר.",
-   "shot": "בקצה רחוב ג'ונומון, לאורך קירות המחסנים, באור של אחר הצהריים.",
-   "duration": "שעתיים שלוש",
-   "price": "חינם"
-  },
-  {
-   "id": "osaka-karahori",
-   "name": {
-    "he": "רחוב הקניות קאראהורי",
-    "local": "空堀商店街",
-    "en": "Karahori Shopping Street"
-   },
-   "summary": "ארקדה של 800 מטר בגבעות שמדרום לטירה, עם חנויות יום-יום ובתי עץ ישנים בסמטאות. כאן אוסקה גרה.",
-   "body": [
-    "זה לא רחוב שבאים אליו בשביל אטרקציה. יש כאן מוכרי דגים, ירקנים, חנויות אצות קומבו, ושכנים שמדברים בקול. **800 מטר מתחת לגג**, ובירידה: הצד המזרחי גבוה מהמערבי, אז מתחילים ליד טאנימאצ'י וגולשים למטה.",
-    "מה שמיוחד נמצא בצדדים. האזור ==ניצל מההפצצות== של 1945, ולכן נשארו בו בתי שורה וסמטאות מדרגות, וחלקם הוסבו לבתי קפה ולחנויות קטנות. נכנסים לסמטה, חוזרים, נכנסים לבאה.",
-    "לצהריים אפשר לחפש את קיו יאם-טיי (旧ヤム邸), קארי תבלינים בבית ישן. הייתי באה לכאן ביום רגוע אחרי הטירה, לאכול ולא למהר. מי שרוצה ניאון ודוכנים בכל מטר תחשוב שלא קורה כאן כלום, וזה נכון."
-   ],
-   "tip": "קומבו טוב הוא מזכרת קלה וזולה, ואת הציר ממנו מכינים בקלות גם במטבח קטן. שואלים בחנות האצות איזה סוג מתאים למרק.",
-   "category": "village",
-   "tags": [
-    "ארקדה",
-    "בתים היסטוריים",
-    "שכונה",
-    "אוכל"
-   ],
-   "coords": [
-    34.67339,
-    135.51758
-   ],
-   "address": "大阪府大阪市中央区谷町6丁目",
+   "eat": [],
+   "story": "The name means dry moat. Osaka Castle's southern moat ran here until it was filled after the 1614 winter siege, when the attackers' demand sealed the castle's fate. Clay dug later for roof tiles left the ups and downs.",
+   "best": "A weekday afternoon, when locals shop. Each shop has its own day off.",
+   "tip": "For lunch, look for Kyu Yam Tei, spice curry in an old house.",
+   "skip": "Photographing into homes or sitting on people's steps.",
+   "getThere": "Metro to Tanimachi 6-chome (谷町六丁目), exit 3, one minute; or Matsuyamachi, three.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "空堀商店街 - Wikipedia",
@@ -2114,10 +1858,98 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "osaka-tondabayashi",
+   "en": "Tondabayashi Jinaimachi",
+   "local": "富田林寺内町",
+   "he": "טונדאבאיאשי, עיירת המקדש",
+   "ll": [
+    34.50033,
+    135.60275
+   ],
+   "cat": "village",
+   "art": "village",
+   "address": "大阪府富田林市富田林町",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
    "fit": 5,
-   "fitWhy": "שכונה אמיתית עם דגים, אצות ובתים ישנים, ליד הטירה.",
-   "effort": "easy",
+   "rank": 22,
+   "short": "White-walled merchant streets, no neon",
+   "desc": "Half an hour by train from the lights, a small quarter of wood and white plaster where you hear your own steps. Wandering is free. Streets jog slightly at corners, on purpose, to hinder attackers. There are few shops or cafes.",
+   "do": [
+    {
+     "t": "Visitor centre",
+     "x": "Get a map at Jinaimachi Koryukan, free, 10:00-17:00, closed Mondays."
+    },
+    {
+     "t": "Jonomon street",
+     "x": "The main north-south street, listed among Japan's hundred fine roads."
+    },
+    {
+     "t": "Sugiyama house",
+     "x": "A rich sake brewer's 17th century home. Also look for round plaster windows above."
+    }
+   ],
+   "eat": [],
+   "story": "Around 1560 a Jodo Shinshu monk, Shosho, bought stony land above the Ishikawa River. With eight village heads he built a temple and streets, and the town ran itself. It later became a trading and brewing centre, protected since 1997.",
+   "best": "A weekday that isn't Monday, morning or afternoon.",
+   "tip": "Bring water and eat before or after, near the station. Look from outside only; people live here.",
+   "skip": "Planning a whole day. Two hours is plenty.",
+   "getThere": "Kintetsu to Tondabayashi (富田林), then about 5 minutes' walk.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
+   "price": "Free",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "富田林寺内町 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E7%94%B0%E6%9E%97%E5%AF%BA%E5%86%85%E7%94%BA",
+     "lang": "ja"
+    },
+    {
+     "title": "富田林寺内町 - るるぶ",
+     "url": "https://rurubu.jp/andmore/spot/80028908",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "osaka-tenmangu-hanjotei",
+   "en": "Osaka Tenmangu and Hanjotei Theatre",
+   "local": "大阪天満宮・天満天神繁昌亭",
+   "he": "אוסקה טנמאנגו ותיאטרון הסיפורים",
+   "ll": [
+    34.69609,
+    135.51276
+   ],
+   "cat": "art",
+   "art": "palace",
+   "address": "大阪府大阪市北区天神橋2-1-8",
    "months": [
     1,
     2,
@@ -2132,61 +1964,209 @@
     11,
     12
    ],
-   "access": "מטרו לתחנת טאנימאצ'י 6 (谷町六丁目), יציאה 3, כדקה הליכה. או תחנת מאטסויאמאצ'י, כ-3 דקות.",
-   "story": "השם אומר 'חפיר יבש'. כאן עבר החפיר הדרומי של טירת אוסקה, שמולא אחרי מצור החורף של 1614, כשהתוקפים דרשו לסתום אותו ובכך הכריעו את גורל הטירה. בהמשך כרו באזור חימר לרעפים, ומכאן העליות והירידות. הרחוב צמח בתחילת המאה ה-20 סביב שוק קבוע ליד פסל ג'יזו.",
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 2800,
+   "fame": 2,
+   "fit": 2,
+   "rank": 23,
+   "short": "Shrine of learning and a comic storytelling theatre",
+   "desc": "A quiet courtyard minutes from the food street. Next door, Tenma Tenjin Hanjotei stages rakugo, where one seated storyteller plays every character. It is all fast Japanese, so without the language you miss most jokes. Go to watch a local audience, or just enjoy the shrine.",
    "do": [
     {
-     "t": "להתחיל למעלה",
-     "x": "מיציאה 3 של טאנימאצ'י 6 נכנסים לארקדה והולכים מערבה, בירידה."
+     "t": "Pray properly",
+     "x": "At the main hall bow twice, clap twice, bow once."
     },
     {
-     "t": "לסטות לסמטאות",
-     "x": "דרומה מהרחוב יש מדרגות אבן ובתים ישנים. הולכים בשקט."
+     "t": "Read the plaques",
+     "x": "Students hang prayers for exam success here."
     },
     {
-     "t": "לטעום קומבו",
-     "x": "בחנות אצות מבקשים לטעום. זה הבסיס של המטבח האוסקאי."
-    },
-    {
-     "t": "קפה בבית ישן",
-     "x": "בוחרים אחד לפי מה שפתוח, ויושבים."
+     "t": "Rakugo show",
+     "x": "Advance tickets online are ¥2,500, students ¥1,000. Same-day student price is ¥1,500 with ID."
     }
    ],
-   "best": "אחר צהריים של יום חול, כשהחנויות פתוחות והשכנים עושים קניות. כל חנות ויום המנוחה שלה.",
+   "eat": [],
+   "story": "Tradition says Sugawara no Michizane stopped here in 901 to pray for a safe journey into exile in Kyushu. He died there, and a shrine followed. It burned repeatedly; today's buildings date from 1843. It launches July's great Tenjin festival.",
+   "best": "A weekday morning for calm, or before 13:30 for the show. The 24 and 25 July festival packs the area.",
+   "tip": "Book the theatre online, as it is cheaper than the box office. All seats are numbered.",
+   "skip": "The show, if you don't follow Japanese. The courtyard is enough.",
+   "getThere": "Three minutes' walk from Minami-Morimachi metro (南森町) or JR Osaka-Tenmangu.",
+   "hours": "Afternoon show about 13:30-16:10; other shows vary",
+   "closed": "Theatre: third weekend of May and maintenance days",
+   "closedDays": [],
+   "price": "Show ¥2,800 on the day",
+   "time": "30 minutes, or 3 hours with a show",
+   "warn": null,
+   "sources": [
+    {
+     "title": "天満天神繁昌亭 (Osaka Info)",
+     "url": "https://osaka-info.jp/special/dc/event/detail370/",
+     "lang": "ja"
+    },
+    {
+     "title": "長さ日本一 天神橋筋商店街食べ歩きさんぽ10選",
+     "url": "https://co-trip.jp/article/607836",
+     "lang": "ja"
+    },
+    {
+     "title": "大阪天満宮 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大阪天満宮",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "osaka-nakazakicho",
+   "en": "Nakazakicho",
+   "local": "中崎町",
+   "he": "שכונת נקאזאקיצ'ו",
+   "ll": [
+    34.70723,
+    135.50562
+   ],
+   "cat": "cafe",
+   "art": "cafe",
+   "address": "大阪府大阪市北区中崎",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
    "fame": 2,
-   "touristy": 1,
-   "crowd": "תושבי השכונה בעיקר, ולצדם מעט צעירים שבאים לבתי הקפה.",
-   "hidden": true,
-   "rain": true,
-   "duration": "שעתיים",
-   "skip": "לא לצלם לתוך בתים ולא לשבת על מדרגות של אנשים. הסמטאות הן חצר של מישהו."
+   "fit": 4,
+   "rank": 24,
+   "short": "Old lanes of tiny cafes near Umeda",
+   "desc": "Ten minutes from Umeda's towers, low wooden houses that survived the war hold cafes, second-hand shops and tiny galleries. No main sight and no route. It is for a day with no energy: one long coffee, a little browsing, done.",
+   "do": [
+    {
+     "t": "Leave the main road",
+     "x": "Turn into the lanes west and north of the station."
+    },
+    {
+     "t": "Look at houses",
+     "x": "Spot old wooden windows, tiled roofs and handwritten signs."
+    },
+    {
+     "t": "Long coffee",
+     "x": "Pick a cafe with a free chair. Some require an order or ban photos, so read the door."
+    }
+   ],
+   "eat": [],
+   "story": "This was part of Honjo village, absorbed into the city in 1897. Wartime bombing barely touched it while large parts of Osaka burned, so the row houses and narrow lanes survived beside the office towers, and young shop owners moved in.",
+   "best": "A weekday afternoon, as many places open only from noon. Weekends fill the small spots.",
+   "tip": "Carry small notes, as tiny shops don't always take cards. Keep your voice down; people live here.",
+   "skip": "Chasing online cafe lists. Finding your own is half the fun.",
+   "getThere": "Tanimachi metro line to Nakazakicho (中崎町), or walk from Umeda.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "中崎町駅 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/中崎町駅",
+     "lang": "ja"
+    },
+    {
+     "title": "中崎 (大阪市) - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/中崎_(大阪市)",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "osaka-kizu-market",
-   "name": {
-    "he": "שוק קיזו הסיטונאי",
-    "local": "大阪木津卸売市場",
-    "en": "Osaka Kizu Wholesale Market"
-   },
-   "summary": "שוק שעובד משעות הלילה ומוכר גם לאנשים מן השורה. בשבתות מסוימות יש בו שוק בוקר עם מכירה פומבית למתחילים.",
-   "body": [
-    "אם קורומון אכזב אותך, זו התשובה. כאן קונים בעלי מסעדות, וגם לך מותר. כ-150 חנויות של דגים, בשר, ירקות ומזון יבש, ולידן מסעדות קטנות עם ==קערות טונה ואודון==.",
-    "**שוק הבוקר (朝市) מתקיים בשבת השנייה ובשבת האחרונה של כל חודש, 9:00-12:00**. אז יש מבצעים, הגרלות, ומכירה פומבית שגם מי שבאה בפעם הראשונה יכולה להשתתף בה, החל מ-¥100. כדאי להגיע עד 10:00.",
-    "ביום רגיל רוב החנויות פתוחות בערך מ-6:00-11:00, ואז זהו. בראשון ובחגים סגור, ובחלק מימי רביעי. הרצפה רטובה, העגלות לא עוצרות בשבילך, ורוב העסקאות במזומן. זה לא מקום מעוצב, ובגלל זה אני אוהבת אותו."
-   ],
-   "tip": "בתוך המתחם יש גם בית מרחץ גדול, טאהיי נו יו, שפתוח עד אחרי חצות. שימושי אם אחרי בוקר מוקדם בא לך להתפנק.",
-   "category": "food",
-   "tags": [
-    "שוק דגים",
-    "בוקר",
-    "שבת",
-    "מקומיים"
-   ],
-   "coords": [
+   "en": "Osaka Kizu Wholesale Market",
+   "local": "大阪木津卸売市場",
+   "he": "שוק קיזו הסיטונאי",
+   "ll": [
     34.65722,
     135.5
    ],
+   "cat": "food",
+   "art": "food",
    "address": "大阪府大阪市浪速区敷津東",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 5,
+   "rank": 25,
+   "short": "Working wholesale market open to anyone",
+   "desc": "If Kuromon disappoints, this is the answer. Restaurant owners shop here and you may too: about 150 shops and small eateries with tuna bowls and udon. It is wet, mostly cash, and trolleys don't stop for you.",
+   "do": [
+    {
+     "t": "Fish stalls",
+     "x": "Some will sell a single fish or a small portion."
+    },
+    {
+     "t": "Breakfast",
+     "x": "Pick an eatery inside for a tuna bowl or fish set."
+    },
+    {
+     "t": "Morning auction",
+     "x": "On market days watch one round, then raise your hand. Bids start at ¥100."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Tuna bowl",
+     "local": "まぐろ丼",
+     "x": "Breakfast at one of the eateries inside the market."
+    }
+   ],
+   "story": "People were selling produce standing in the fields here by 1714, with official approval in 1810. A 1923 law ordered it shut, and traders reopened. Bombed in 1945 and rebuilt, it welcomed the public after a 2010 renovation.",
+   "best": "Second or last Saturday of the month, when the morning market runs 9:00-12:00. Otherwise before 9:00.",
+   "tip": "Most shops trade about 6:00-11:00. There is a bathhouse inside, Taihei no Yu, open past midnight.",
+   "skip": "Afternoons, when most shops have closed.",
+   "getThere": "Metro to Daikokucho (大国町), exit 1, 3 minutes. About 15 minutes' walk from Namba.",
+   "hours": null,
+   "closed": "Sundays, holidays and some Wednesdays",
+   "closedDays": [
+    {
+     "d": 0
+    },
+    {
+     "d": 3,
+     "part": true
+    }
+   ],
+   "price": "Free entry",
+   "time": "1.5 hours",
+   "warn": null,
    "sources": [
     {
      "title": "木津卸売市場 - Wikipedia",
@@ -2199,151 +2179,16 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "שוק סיטונאי שפתוח לכולם, עם ארוחת בוקר ומכירה פומבית.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מטרו לתחנת דאיקוקוצ'ו (大国町), יציאה 1, כ-3 דקות הליכה. מנאמבה זה כרבע שעה ברגל.",
-   "story": "כבר ב-1714 מכרו כאן סחורה בעמידה בשדה, וב-1810 קיבל השוק אישור רשמי. ב-1923 חוק השווקים המרכזיים הורה לסגור אותו, והסוחרים חזרו ופתחו. ב-1945 הוא נשרף בהפצצות ונבנה מחדש. ב-2010, אחרי שיפוץ גדול, פתח את השערים גם לקהל הרחב, והוסיפו לו סופרמרקט ובית מרחץ.",
-   "do": [
-    {
-     "t": "להגיע מוקדם",
-     "x": "בין שמונה לעשר הדוכנים עוד מלאים והתורים למסעדות קצרים."
-    },
-    {
-     "t": "סיבוב דגים",
-     "x": "עוברים בין דוכני הדגים. חלקם מוכרים גם דג אחד או מנה קטנה."
-    },
-    {
-     "t": "ארוחת בוקר",
-     "x": "בוחרים מסעדה בתוך השוק ומזמינים קערת טונה או סט דגים."
-    },
-    {
-     "t": "מכירה פומבית",
-     "x": "בימי שוק הבוקר עומדים בצד סבב אחד כדי להבין, ואז מרימים יד."
-    }
-   ],
-   "best": "שבת שנייה או אחרונה בחודש, בין 9:00 ל-10:30. ביום חול רגיל, לפני 9:00.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "טבחים וסוחרים בימי חול, ומשפחות מהאזור בשוק הבוקר. מעט תיירים.",
-   "eat": [
-    {
-     "he": "קערת טונה",
-     "local": "まぐろ丼",
-     "x": "באחת המסעדות שבתוך השוק, כארוחת בוקר."
-    }
-   ],
-   "hidden": true,
-   "rain": true,
-   "duration": "שעה וחצי",
-   "closed": "ימי ראשון, חגים וחלק מימי רביעי",
-   "price": "כניסה חינם",
-   "skip": "לא לבוא אחרי הצהריים: רוב החנויות כבר סגורות."
-  },
-  {
-   "id": "osaka-dendentown",
-   "name": {
-    "he": "דן-דן טאון בניפונבאשי",
-    "local": "でんでんタウン",
-    "en": "Den Den Town"
-   },
-   "summary": "רובע החשמל של אוסקה שהפך לרובע של אנימה, דמויות ומשחקים ישנים. התשובה המקומית לאקיהבארה, בקנה מידה נוח.",
-   "body": [
-    "ברחוב הראשי, סאקאיסוג'י, עוד נשארו חנויות אלקטרוניקה, אבל העניין עבר רחוב אחד מערבה, אל מה שכולם קוראים לו ==אוטא-רוד== (オタロード): קומות על קומות של דמויות, קלפים, מנגה יד שנייה וקונסולות מילדות של מישהו אחר.",
-    "**ההסתובבות חינם**, והסיכון היחיד הוא לארנק. קובעים סכום מראש ומשווים מחירים, כי אותה דמות מופיעה בשלוש חנויות בשלושה מחירים. ברחוב יש גם בתי קפה של משרתות, ואם מישהי מזמינה אותך להיכנס, תשאלי על דמי כניסה לפני שאת יושבת.",
-    "בקומות העליונות של חלק מהחנויות יש תוכן למבוגרים, בדרך כלל עם שלט. אם אנימה לא אומרת לך כלום, הייתי מדלגת וממשיכה לשינסקאי, שנמצאת ממש ליד."
-   ],
-   "tip": "פעם בשנה, ביום ראשון סמוך ליום השוויון של מרץ, סוגרים את הרחוב הראשי לתהלוכה. אם את באזור אז, זה היום לבוא.",
-   "category": "games",
-   "tags": [
-    "אנימה",
-    "משחקים",
-    "אוטאקו",
-    "יד שנייה"
-   ],
-   "coords": [
-    34.65975,
-    135.50514
-   ],
-   "address": "大阪府大阪市浪速区日本橋3〜5丁目",
-   "sources": [
-    {
-     "title": "でんでんタウン - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E3%81%A7%E3%82%93%E3%81%A7%E3%82%93%E3%82%BF%E3%82%A6%E3%83%B3",
-     "lang": "ja"
-    },
-    {
-     "title": "五階百貨店 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E9%9A%8E%E7%99%BE%E8%B2%A8%E5%BA%97",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "כיף אם את בעניין של משחקים ואנימה, אחרת זה סתם רחוב.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מטרו קו סאקאיסוג'י לתחנת אביסוצ'ו (恵美須町), או הליכה מתחנת נאמבה של נאנקאי.",
-   "story": "במאה ה-19 עמד כאן מגדל תצפית בן חמש קומות, וסביבו צצו דוכנים שכונו 'כלבו חמש הקומות'. המגדל נעלם בתחילת המאה ה-20, השם נשאר. אחרי מלחמת העולם השנייה פתחו כאן חנויות של חלקי רדיו, ואחריהן מקררים, טלוויזיות ומחשבים. כשהרשתות הגדולות עברו לאומדה ולנאמבה, החנויות כאן מצאו קהל חדש.",
-   "do": [
-    {
-     "t": "אוטא-רוד",
-     "x": "הולכים ברחוב מצפון לדרום ומציצים למעלה: החנויות הטובות לא תמיד בקומת הקרקע."
-    },
-    {
-     "t": "מדפי היד השנייה",
-     "x": "בחנויות משומשים בודקים את מצב הקופסה לפני התשלום."
-    },
-    {
-     "t": "הפינה הישנה",
-     "x": "מחפשים את הבניין עם הכיתוב 'חמש הקומות', זכר למגדל."
-    },
-    {
-     "t": "להמשיך דרומה",
-     "x": "מסיימים בשינסקאי לשיפודים."
-    }
-   ],
-   "best": "אחר צהריים. בבוקר מוקדם הרבה תריסים עוד סגורים, ובסופי שבוע צפוף.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "אספנים וצעירים יפנים, והרבה מבקרים זרים שבאו עם רשימת קניות.",
-   "rain": false,
-   "duration": "שעה וחצי"
+   "checked": {
+    "d": "2026-12-25"
+   }
   }
  ],
  "routes": [
   {
    "id": "kansai-osaka-day",
-   "title": "יום אוכל באוסקה",
-   "summary": "טנג'ינבאשיסוג'י עם עצירה במקדש, וקפה בסמטאות ישנות. עדיף בין רביעי לשבת.",
+   "title": "An Osaka eating day",
+   "summary": "A food street, a shrine and old-lane coffee. Best Wednesday to Saturday.",
    "months": [
     3,
     4,
@@ -2354,70 +2199,38 @@
    ],
    "days": [
     {
-     "title": "טנג'ינבאשי ונקאזאקיצ'ו",
-     "main": "osaka-tenjinbashisuji",
-     "also": [
+     "title": "Tenjinbashi and Nakazakicho",
+     "text": "Start at Tenmangu, walk north and eat something small at each stop. From block 6, walk about a kilometre west, or ride one metro stop, for coffee. For rakugo, be at the theatre at 13:30 and take coffee later.",
+     "stops": [
+      "osaka-tenjinbashisuji",
       "osaka-tenmangu-hanjotei",
       "osaka-nakazakicho"
-     ],
-     "text": "מתחילים בטנמאנגו, הולכים צפונה ואוכלים מנה קטנה בכל עצירה. מגוש 6 ממשיכים כקילומטר מערבה לנקאזאקיצ'ו, או מטרו תחנה אחת, ויושבים לקפה. מי שרוצה ראקוגו מגיעה לאולם ב-13:30 ודוחה את הקפה."
-    }
-   ]
-  },
-  {
-   "id": "osaka-two-days",
-   "title": "יומיים: טירה, מקדשים וניאון",
-   "summary": "הסמלים המפורסמים עם שני מקומות שתושבים אוהבים. יום אחד בכל צד של העיר.",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "days": [
-    {
-     "title": "טירה ודוטונבורי",
-     "main": "osaka-castle",
-     "also": [
-      "osaka-dotonbori"
-     ],
-     "text": "בטירה ב-9:00, לפני התור. חוזרים לנוח, ובשקיעה נוסעים לנאמבה: גשר אביסו, טאקויאקי וסמטת הוזנג'י. זה יום של שני אזורים, אז לא מוסיפים כלום."
-    },
-    {
-     "title": "מסומיושי לשינסקאי",
-     "main": "osaka-shitennoji",
-     "also": [
-      "osaka-sumiyoshi",
-      "osaka-shinsekai"
-     ],
-     "text": "בבוקר בסומיושי, ואז חשמלית האנקאי צפונה לטנוג'י ומשם לשיטנוג'י. מסיימים בשינסקאי לקושיקאטסו, כקילומטר מערבה. שימי לב שהמתחם של שיטנוג'י נסגר מוקדם."
+     ]
     }
    ]
   },
   {
    "id": "osaka-rain",
-   "title": "יום גשום או לוהט",
-   "summary": "שוק מקורה בבוקר ותיאטרון בובות בערב, שניהם ליד ניפונבאשי. הבונראקו בתאריכי ינואר 2027.",
+   "title": "A rainy or sweltering day",
+   "summary": "Covered market and puppet theatre, both near Nipponbashi, in January 2027.",
    "months": [
     1
    ],
    "days": [
     {
-     "title": "ניפונבאשי",
-     "main": "osaka-bunraku",
-     "also": [
+     "title": "Nipponbashi",
+     "text": "Take a short morning round of Kuromon, minutes from the theatre. Rest, then see Bunraku part 3 from 18:45 with app captions. Performances run 3 to 24 January, except the 14th.",
+     "stops": [
+      "osaka-bunraku",
       "osaka-kuromon"
-     ],
-     "text": "סיבוב קצר בקורומון בבוקר, כמה דקות הליכה מהתיאטרון. חוזרים לנוח, ובערב חלק 3 של הבונראקו מ-18:45, עם הכתוביות באפליקציה. מופעים בין 3 ל-24 בינואר, חוץ מה-14."
+     ]
     }
    ]
   },
   {
    "id": "osaka-korea-art",
-   "title": "קוריאה ביפן",
-   "summary": "שוק קוריאני בבוקר ומקדש עתיק אחר הצהריים, שני מקומות שמספרים על מי שבא מעבר לים.",
+   "title": "Korea in Japan",
+   "summary": "A Korean market and an ancient temple, both shaped by arrivals from overseas.",
    "months": [
     3,
     4,
@@ -2428,12 +2241,44 @@
    ],
    "days": [
     {
-     "title": "איקונו ושיטנוג'י",
-     "main": "osaka-koreatown",
-     "also": [
+     "title": "Ikuno and Shitenno-ji",
+     "text": "Walk about 15 minutes from Tsuruhashi to Koreatown for an early lunch. Then go about 1.5 kilometres west to Shitenno-ji, arriving by 15:00 before it closes. Not on a Tuesday.",
+     "stops": [
+      "osaka-koreatown",
       "osaka-shitennoji"
-     ],
-     "text": "מצורוהאשי הולכים כרבע שעה לקוריאה טאון ואוכלים צהריים מוקדמים. אחר כך נוסעים לשיטנוג'י, כקילומטר וחצי מערבה. כדאי להגיע עד 15:00 כי המתחם נסגר ב-16:00 או 16:30. לא ביום שלישי."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osaka-two-days",
+   "title": "Castle, temples and neon",
+   "summary": "Famous landmarks plus two local favourites, one side of town daily.",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Castle and Dotonbori",
+     "text": "Reach the castle at 9:00, before the queue. Rest, then head to Namba at sunset for Ebisu Bridge, takoyaki and Hozenji alley. Add nothing else.",
+     "stops": [
+      "osaka-castle",
+      "osaka-dotonbori"
+     ]
+    },
+    {
+     "title": "Sumiyoshi to Shinsekai",
+     "text": "Morning at Sumiyoshi, Hankai tram north to Tennoji, then Shitenno-ji, which closes early. Walk about a kilometre west to Shinsekai for kushikatsu.",
+     "stops": [
+      "osaka-shitennoji",
+      "osaka-sumiyoshi",
+      "osaka-shinsekai"
+     ]
     }
    ]
   }

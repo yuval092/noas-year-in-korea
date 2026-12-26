@@ -1,0 +1,13 @@
+---
+import Base from '../../../layouts/Base.astro';import Row from '../../../components/Row.astro';import Sec from '../../../components/Sec.astro';import MapHead from '../../../components/MapHead.astro';import Months from '../../../components/Months.astro';import Names from '../../../components/Names.astro';import Icon from '../../../components/Icon.astro';import PaneMap from '../../../islands/PaneMap.svelte';import Weather from '../../../islands/Weather.svelte';import {regions,area,festivals,inRegion,COUNTRIES} from '../../../lib/data.mjs';import {why} from '../../../lib/months.mjs';import {area as gm} from '../../../lib/gmaps.mjs';
+export const getStaticPaths=()=>regions.map(r=>({params:{c:r.c,r:r.id},props:{r}}));const {r}=Astro.props;const a=area(r.area),P=inRegion(r.id),c=r.c;const F=festivals.filter(f=>f.region===r.id);const on={};for(const f of F)for(const m of f.months)(on[m]??=[]).push(f.name);
+const top=[...P].sort((x,y)=>(y.fit*1.2+y.fame)-(x.fit*1.2+x.fame)||x.rank-y.rank).slice(0,3);
+---
+<Base title={r.en} tab="explore" split over back={{href:a.url,label:a.short}} desc={r.intro}><a slot="acts" class="rb" href={gm(r.en,r.local)} target="_blank" rel="noopener" aria-label={`${r.en} on Google Maps, with photos`}><Icon n="images"/></a>
+<MapHead id={r.id} pins={P} href={`/map/?r=${r.id}`}/>
+<h1>{r.en}</h1><Names local={r.local} he={r.he.split(':')[0]} c={c}/><p class="lead">{r.intro}</p>
+<Sec t="When to go"><Months levels={r.levels} climate={r.climate} on={on}/><Weather client:visible ll={r.pin} k={r.id} calm={r.weather}/></Sec>
+<Sec t="Start here"><ul class="list pics">{top.map(p=><li><Row href={p.url} art={p.art} t={p.en} s={p.short} c={c} data-pid={p.id}/></li>)}<li><a class="row" href={`${r.url}places/`}><span class="th all"><Icon n="list-dashes"/></span><span class="b"><h3>All {P.length} places</h3></span><Icon n="caret-right-bold" c="ch"/></a></li></ul></Sec>
+<Sec t="Plan it"><div class="list"><Row href={`${r.url}routes/`} icon="path" t="Ready-made routes" v={String(r.routes.length)}/><Row href={`${r.url}eat/`} icon="bowl-food" t="What to eat" v={`${r.food.length} dishes`}/><Row href={`${r.url}go/`} icon="train-simple" t="Getting there and around"/><Row href={`${r.url}stay/`} icon="bed" t="Where to stay"/>{F.length>0&&<Row href={`/${c}/festivals/#${F[0].id}`} icon="calendar-dots" t={F.length===1?F[0].name:'Festivals here'} v={F.length>1?String(F.length):undefined}/>}</div></Sec>
+<PaneMap slot="pane" client:media="(min-width:1024px)" c={c} r={[r.id]} href={`/map/?r=${r.id}`}/></Base>
+<style>.all{display:grid;place-items:center;color:var(--rose)}</style>

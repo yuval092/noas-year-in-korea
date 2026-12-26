@@ -1,144 +1,1476 @@
 {
  "id": "okinawa-islands",
- "vibe": "כפרי רעפים אדומים, שווקים קטנים וים טורקיז, בקצה הדרומי והרחוק של יפן",
- "intro": [
-  "אלה לא עוד כמה ימים של אוקינאווה. אישיגאקי ומיאקו הם איים אחרים, רחוקים מנאהה בטיסה, וקרובים לטאיוואן יותר מאשר לטוקיו. יש להם שפה, שירים ואריגים משלהם, וזיכרון של מס כבד שהוטל עליהם במשך מאות שנים.",
-  "בלי רכב, אישיגאקי היא הבסיס הנוח: נמל הסירות, תחנת האוטובוס והשוק יושבים כמה דקות זה מזה, ומשם יוצאים לטאקטומי, לקוהאמה ולאירימוטה. מיאקו קשה יותר: האוטובוסים דלילים והמקומות מפוזרים.",
-  "כדאי לדעת מראש שזה יקר: טיסה, לינה, סירות. אם את באה, תני לזה לפחות ארבעה ימים, ואל תנסי לדלג בין מיאקו לאישיגאקי סתם כדי לסמן. בוחרים אחד, ועדיף אישיגאקי."
+ "c": "jp",
+ "area": "west-japan",
+ "en": "Ishigaki, Miyako and the Far Islands",
+ "local": "石垣島・竹富島・宮古島",
+ "he": "אישיגאקי, מיאקו והאיים הרחוקים",
+ "pin": [
+  24.5,
+  124.4
  ],
- "forYou": {
-  "score": 3,
-  "why": "כפרים, אריגה, היסטוריה וקצב איטי. פחות יתאים: הרבה מהאטרקציות הן ים וצלילה, זה רחוק ויקר, ובחורף הרוח מבטלת סירות."
- },
- "climate": {
-  "station": "אישיגאקי",
-  "url": "https://en.wikipedia.org/wiki/Ishigaki,_Okinawa",
-  "months": [
-   [
-    21.5,
-    72,
-    135
-   ],
-   [
-    22,
-    73,
-    124
-   ],
-   [
-    23.7,
-    74,
-    134.4
-   ],
-   [
-    26,
-    77,
-    146.9
-   ],
-   [
-    28.7,
-    79,
-    190.7
-   ],
-   [
-    30.9,
-    81,
-    208.2
-   ],
-   [
-    32.2,
-    77,
-    142.3
-   ],
-   [
-    32,
-    78,
-    249.8
-   ],
-   [
-    31,
-    76,
-    259.7
-   ],
-   [
-    28.8,
-    73,
-    211.2
-   ],
-   [
-    26.2,
-    73,
-    138.1
-   ],
-   [
-    23,
-    71,
-    155.2
-   ]
+ "tagline": "Red-tiled villages, small markets and turquoise sea at Japan's far south",
+ "intro": "Ishigaki, Miyako and their neighbours are a long flight from Naha, closer to Taiwan than Tokyo, with their own languages, songs and weaving. It is expensive, so give it at least four days, and pick one base, ideally Ishigaki.",
+ "weather": "November to April is pleasant, 21-26 degrees, though winter brings wind and high seas. June to September is hot, humid and typhoon-prone; better not come.",
+ "climate": [
+  [
+   21.5,
+   72,
+   135
   ],
-  "note": "נובמבר עד אפריל נעים, 21 עד 26 מעלות, אם כי בחורף יש רוח וים גבוה. מיוני עד ספטמבר חם, לח ועם טייפונים, ואז עדיף לא לבוא."
+  [
+   22,
+   73,
+   124
+  ],
+  [
+   23.7,
+   74,
+   134.4
+  ],
+  [
+   26,
+   77,
+   146.9
+  ],
+  [
+   28.7,
+   79,
+   190.7
+  ],
+  [
+   30.9,
+   81,
+   208.2
+  ],
+  [
+   32.2,
+   77,
+   142.3
+  ],
+  [
+   32,
+   78,
+   249.8
+  ],
+  [
+   31,
+   76,
+   259.7
+  ],
+  [
+   28.8,
+   73,
+   211.2
+  ],
+  [
+   26.2,
+   73,
+   138.1
+  ],
+  [
+   23,
+   71,
+   155.2
+  ]
+ ],
+ "station": {
+  "name": "אישיגאקי",
+  "url": "https://en.wikipedia.org/wiki/Ishigaki,_Okinawa"
  },
- "gettingThere": [
+ "getThere": [
   {
-   "from": "סיאול",
-   "how": "טיסה ישירה מאינצ'ון של Jin Air לאישיגאקי (כשעתיים ו-45 דקות) או לשדה שימוג'י במיאקו. בקיץ 2026 שני הקווים פעלו יומית; את לוח העונה שלך בדקי לפני שאת מתכננת."
+   "from": "Seoul",
+   "how": "Direct Jin Air flight from Incheon to Ishigaki, about 2 hours 45 minutes, or to Shimoji on Miyako. Both ran daily in summer 2026; check your season's schedule."
   },
   {
-   "from": "נאהה",
-   "how": "טיסה פנימית לאישיגאקי או למיאקו. אין מעבורת נוסעים מהאי הראשי."
+   "from": "Naha",
+   "how": "Domestic flight to Ishigaki or Miyako. There is no passenger ferry from the main island."
   },
   {
-   "from": "טוקיו",
-   "how": "טיסה ישירה לאישיגאקי או לשימוג'י, או דרך נאהה. רחוק: זה בערך כמו לטוס לטאיוואן."
+   "from": "Tokyo",
+   "how": "Direct flight to Ishigaki or Shimoji, or via Naha. It is far, about like flying to Taiwan."
   }
  ],
- "gettingAround": "באישיגאקי: אוטובוסים מהתחנה המרכזית, וסירות מהירות מהנמל שלידה לאיים. רוח צפון בחורף מבטלת הפלגות, בעיקר להאטרומה ולצפון אירימוטה. בין אישיגאקי, מיאקו, יונאגוני וטאראמה טסים. במיאקו האוטובוסים דלילים, וכדאי לתקצב מוניות.",
+ "getAround": "On Ishigaki, buses from the central terminal and fast boats from the port beside it. Winter north winds cancel sailings, especially to Hateruma and north Iriomote. Fly between Ishigaki, Miyako, Yonaguni and Tarama. Miyako buses are sparse, so budget for taxis.",
  "stay": [
   {
-   "area": "מרכז אישיגאקי, ליד הנמל",
-   "why": "הסירות, האוטובוסים, השוק והמסעדות ברגל. הבחירה הכי נוחה למי שלבד ובלי רכב."
+   "area": "Central Ishigaki, near the port",
+   "why": "Boats, buses, market and restaurants on foot. The easiest choice alone and without a car."
   },
   {
-   "area": "היראראה, מיאקו",
-   "why": "מרכז העיר ליד רחוב נישיזאטו, עם אוכל בערב וכמה קווי אוטובוס."
+   "area": "Hirara, Miyako",
+   "why": "The town centre by Nishizato Street, with evening food and a few bus lines."
   },
   {
-   "area": "לילה בטאקטומי",
-   "why": "מינשוקו, בית הארחה משפחתי, כדי לראות את הכפר אחרי שהסירה האחרונה לקחה את כולם. להזמין מראש."
+   "area": "A night on Taketomi",
+   "why": "A family guesthouse, minshuku, shows you the village after the last boat leaves. Book ahead."
   }
  ],
  "food": [
   {
-   "he": "סובה יאאיימה",
+   "name": "Yaeyama soba",
    "local": "八重山そば",
-   "text": "אטריות חיטה עגולות במרק, עם רצועות חזיר וקאמאבוקו. באישיגאקי מוסיפים לעתים פלפל מקומי. מנת צהריים פשוטה וזולה."
+   "text": "Round wheat noodles in broth with pork strips and fish cake, sometimes with local pepper. A simple, cheap lunch."
   },
   {
-   "he": "סובה מיאקו",
+   "name": "Miyako soba",
    "local": "宮古そば",
-   "text": "הגרסה של מיאקו, שבה לפי המנהג הישן התוספות מוסתרות מתחת לאטריות."
+   "text": "Miyako's version, where by old custom the toppings are hidden under the noodles."
   },
   {
-   "he": "בקר אישיגאקי",
+   "name": "Ishigaki beef",
    "local": "石垣牛",
-   "text": "בקר מקומי. יקר בארוחה שלמה, זול יותר כסושי או כשיפוד בדוכן."
+   "text": "Local beef. Pricey as a full meal, cheaper as sushi or a skewer from a stall."
   },
   {
-   "he": "סוכר חום",
+   "name": "Brown sugar",
    "local": "黒糖",
-   "text": "מקנה הסוכר של האיים הקטנים. קוביות ממנו הן המזכרת הקלה ביותר."
+   "text": "Made from the small islands' sugarcane. Cubes of it are the lightest souvenir."
   },
   {
-   "he": "אווהאמורי",
+   "name": "Awamori",
    "local": "泡盛",
-   "text": "משקה האורז של האיים. ביונאגוני יש גם גרסה של שישים אחוזים, בזהירות."
+   "text": "The islands' rice spirit. Yonaguni also has a 60 percent version, so go carefully."
   }
  ],
- "meet": [],
+ "places": [
+  {
+   "id": "okinawa-taketomi",
+   "en": "Taketomi Island",
+   "local": "竹富島",
+   "he": "האי טאקטומי",
+   "ll": [
+    24.32972,
+    124.08666
+   ],
+   "cat": "village",
+   "art": "sea",
+   "address": "沖縄県八重山郡竹富町竹富",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 2180,
+   "fame": 5,
+   "fit": 5,
+   "rank": 1,
+   "short": "Red-tile village and white sand lanes",
+   "desc": "The Okinawan village as you imagined it: low wooden houses, shisa on red roofs, coral walls and white sand lanes that residents sweep by hand. No rental cars, just bikes and water buffalo carts. Most visitors come 10:00-15:00, so be early or stay late.",
+   "do": [
+    {
+     "t": "Walk the village lanes",
+     "x": "Go slowly, before the groups arrive. It is small and flat."
+    },
+    {
+     "t": "Kaiji Beach",
+     "x": "Look for star-shaped sand, which is really tiny skeletons. No swimming, because of currents."
+    },
+    {
+     "t": "West Pier",
+     "x": "It runs straight out to sea and catches the evening light. Check the last boat first."
+    }
+   ],
+   "eat": [],
+   "story": "Residents honour Nishito, a man taken to Shuri who became a master stonemason and, according to the inscription, built a stone gate near Shuri Castle in 1519. Red tiles only arrived in 1905. The village became a national preservation district in 1987.",
+   "best": "The first boat of the day, or after 15:00.",
+   "tip": "Not comfortable with the buffalo carts? Walk instead. Keep out of private yards and prayer groves.",
+   "skip": "Taking sand from the beach. It is not allowed.",
+   "getThere": "Fly to Ishigaki, bus to the port, then a fast boat to Taketomi, about 10-15 minutes.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Boat ¥970 one way, ¥1,880 return, plus ¥300 island entry",
+   "time": "half a day to a day",
+   "warn": "No swimming at Kaiji Beach because of currents. Kondoi Beach allows swimming but has no lifeguard.",
+   "sources": [
+    {
+     "title": "離島定期航路｜八重山観光フェリー",
+     "url": "https://yaeyama.co.jp/operation.html",
+     "lang": "ja"
+    },
+    {
+     "title": "竹富島の行き方と歩き方 - 石垣ナビ",
+     "url": "https://ishigaki-navi.okinawa/article/taketomi/",
+     "lang": "ja"
+    },
+    {
+     "title": "竹富島 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%AF%8C%E5%B3%B6",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://yaeyama.co.jp/operation.html",
+    "title": "離島定期航路｜八重山観光フェリー"
+   }
+  },
+  {
+   "id": "miyako-irabu-bridge",
+   "en": "Irabu Bridge",
+   "local": "伊良部大橋",
+   "he": "גשר אירבו",
+   "ll": [
+    24.79917,
+    125.23333
+   ],
+   "cat": "photo",
+   "art": "lake",
+   "address": "沖縄県宮古島市平良久貝",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 2,
+   "short": "Long free bridge over turquoise water",
+   "desc": "Japan's longest toll-free bridge, 3,540 metres, curving up in the middle to let ships pass, where the sea looks best. Without a car you cross by bus. Do not walk it: it is long, windy and has no shade.",
+   "do": [
+    {
+     "t": "View from shore",
+     "x": "On the Miyako side, find a spot with the whole arch in view."
+    },
+    {
+     "t": "Cross by bus",
+     "x": "Sit by the window and wait for the rise in the middle."
+    },
+    {
+     "t": "Sarahama",
+     "x": "Get off at this Irabu port village, wander, then take the next bus back."
+    }
+   ],
+   "eat": [],
+   "story": "Before 2015 you could only reach Irabu by boat. Building started in 2006 and finished in January 2015, at about 40 billion yen. A pipe alongside carries water from Miyako's underground dams to Irabu. For residents it is a shortcut to hospital and school.",
+   "best": "A sunny day with the sun high. Under grey skies the colour disappears.",
+   "tip": "Landing at Shimoji? The bus to town crosses the bridge, the cheapest tour on Miyako.",
+   "skip": null,
+   "getThere": "Bus from Hirara (平良) to Irabu, or the Shimoji airport lines, about ¥600.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "The bridge is free",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "伊良部大橋 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%89%AF%E9%83%A8%E5%A4%A7%E6%A9%8B",
+     "lang": "ja"
+    },
+    {
+     "title": "宮古島の路線バス",
+     "url": "https://kaeru-miyakojima.com/transit-bus/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "okinawa-kabira",
+   "en": "Kabira Bay",
+   "local": "川平湾",
+   "he": "מפרץ קאבירה",
+   "ll": [
+    24.46032,
+    124.14246
+   ],
+   "cat": "photo",
+   "art": "sea",
+   "address": "沖縄県石垣市川平",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 3,
+   "short": "Shifting turquoise water and wooded islets",
+   "desc": "Ishigaki's best known view: you stand above the bay while the water moves between turquoise and green with the sun and tide. Swimming is banned, so this is a short look. If you prefer villages and food to scenery, put Taketomi first.",
+   "do": [
+    {
+     "t": "Park viewpoint",
+     "x": "Start from above, at the lookout in the park."
+    },
+    {
+     "t": "Walk the beach",
+     "x": "Go down and walk the sand, without swimming."
+    },
+    {
+     "t": "Glass-bottom boat",
+     "x": "The one thing that costs money. Take it if you want to see coral."
+    }
+   ],
+   "eat": [],
+   "story": "The bay in northwest Ishigaki was recognised as a national scenic site in 1997, together with Mount Omoto. Black pearl farming began here, and early on one of the islets even had a room where the seed cores were implanted into oysters.",
+   "best": "Around noon on a sunny day, when the sun is high. Without sun it looks greyish.",
+   "tip": "The bus is infrequent. Write down your return time when you get off.",
+   "skip": null,
+   "getThere": "From Ishigaki Bus Terminal (石垣バスターミナル), take the Azuma (東運輸) bus to Kabira.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "about an hour",
+   "warn": "Strong currents: swimming is not allowed.",
+   "sources": [
+    {
+     "title": "川平湾 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B9%B3%E6%B9%BE",
+     "lang": "ja"
+    },
+    {
+     "title": "Kabira Bay - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kabira_Bay",
+     "lang": "en"
+    },
+    {
+     "title": "東運輸 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E9%81%8B%E8%BC%B8",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "iriomote-nakama",
+   "en": "Nakama River Mangrove Cruise",
+   "local": "仲間川マングローブクルーズ",
+   "he": "שייט במנגרובים בנהר נאקאמה",
+   "ll": [
+    24.2719,
+    123.88411
+   ],
+   "cat": "photo",
+   "art": "sea",
+   "address": "沖縄県八重山郡竹富町南風見仲",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 16000,
+   "fame": 4,
+   "fit": 4,
+   "rank": 4,
+   "short": "Slow boat through Japan's largest mangroves",
+   "desc": "Iriomote is 90 percent forest, and much of what is sold there is paddling and waterfalls. This cruise is the easy way: you sit in a mostly covered boat while protected mangrove forest passes on both sides. Do not count on seeing the Iriomote wildcat.",
+   "do": [
+    {
+     "t": "Start at Ohara",
+     "x": "Step off the Ishigaki boat and carry on to the cruise pier."
+    },
+    {
+     "t": "Sit at the side",
+     "x": "Take a seat by the side for a clear view of the roots."
+    },
+    {
+     "t": "Listen on the way back",
+     "x": "Put the camera down for a few minutes and just listen."
+    }
+   ],
+   "eat": [],
+   "story": "Near the river mouth stood villages of settlers sent from the smaller islands in 1711. Malaria wiped them out and both were abandoned. Islanders kept coming by boat to farm rice and cut wood, then went home to sleep.",
+   "best": "Low tide shows more roots, high tide lets the boat go further. Check by date.",
+   "tip": "Go via Ohara in the east. In winter north winds often cancel the Uehara line.",
+   "skip": null,
+   "getThere": "Fast boat from Ishigaki to Ohara Port (大原港), about 35-40 minutes, or an organised day tour.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Boat ¥2,520 one way to Ohara, or a combined tour around ¥16,000",
+   "time": "a full day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "仲間川 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BB%B2%E9%96%93%E5%B7%9D",
+     "lang": "ja"
+    },
+    {
+     "title": "西表島 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E8%A1%A8%E5%B3%B6",
+     "lang": "ja"
+    },
+    {
+     "title": "西表島と由布島の日帰りコース",
+     "url": "https://book.yaeyama.co.jp/top/products/0d3302d4-0be2-5ea3-8aad-a3d6f0dad4e3?lng=ja-JP",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "yonaguni-island",
+   "en": "Yonaguni Island",
+   "local": "与那国島",
+   "he": "האי יונאגוני",
+   "ll": [
+    24.46714,
+    122.97976
+   ],
+   "cat": "village",
+   "art": "sea",
+   "address": "沖縄県八重山郡与那国町",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 2,
+   "rank": 5,
+   "short": "Japan's western edge, cliffs and strong liquor",
+   "desc": "An island for people who want to reach the end: cliffs hit by the sea, about 1,700 residents, close to Taiwan. It is further from Tokyo than anywhere else in Japan. Given the price and journey, it is almost certainly not first on your list.",
+   "do": [
+    {
+     "t": "Nishizaki",
+     "x": "The westernmost marker. On a very clear day, look for Taiwan's mountains."
+    },
+    {
+     "t": "Kubura Bari",
+     "x": "A deep cleft in the rock. Stay back from the edge in wind."
+    },
+    {
+     "t": "Awamori distillery",
+     "x": "Ask in the village where to buy a bottle straight from the maker."
+    }
+   ],
+   "eat": [],
+   "story": "Kubura Bari, 3.5 metres wide and 7 deep, carries a legend from the heavy-tax era: pregnant women were forced to jump it, and only those who made it lived. How much is true cannot be known, but the island remembers it that way.",
+   "best": "Spring and autumn. Winter winds are strong.",
+   "tip": "The local 60 percent hanazake, unique to Yonaguni, is very strong. Sip a drop, and check liquid rules before packing a bottle.",
+   "skip": null,
+   "getThere": "Fly RAC from Naha or Ishigaki, or take the twice-weekly ferry from Ishigaki. A town bus circles the island.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 to 2 days",
+   "warn": "Sleeping outdoors or in a car is not allowed. Some cliffs have no railing.",
+   "sources": [
+    {
+     "title": "与那国島 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%8E%E9%82%A3%E5%9B%BD%E5%B3%B6",
+     "lang": "ja"
+    },
+    {
+     "title": "Yonaguni - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Yonaguni",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "hateruma-island",
+   "en": "Hateruma Island",
+   "local": "波照間島",
+   "he": "האי האטרומה",
+   "ll": [
+    24.05917,
+    123.7825
+   ],
+   "cat": "village",
+   "art": "sea",
+   "address": "沖縄県八重山郡竹富町波照間",
+   "months": [
+    4,
+    5,
+    6,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 9670,
+   "fame": 3,
+   "fit": 3,
+   "rank": 6,
+   "short": "Japan's southernmost inhabited island, rough crossing",
+   "desc": "Sugarcane fields, a few hundred residents and a sea colour that is hard to believe. Getting there is half the story: the fast boat rocks hard and may not run. In some winters more than half of sailings were cancelled in certain months.",
+   "do": [
+    {
+     "t": "Nishi Beach",
+     "x": "White sand and remarkable water. Swim only with others and close to shore."
+    },
+    {
+     "t": "Southern point",
+     "x": "The stones and marker at the bottom end of the island."
+    },
+    {
+     "t": "Dark skies",
+     "x": "Stay the night and you may see the Southern Cross."
+    }
+   ],
+   "eat": [],
+   "story": "With no river on the island, water was always a problem: people drank stored rain, and a permanent desalination plant only came in recent decades. Cane is harvested by neighbours in groups, a mutual-help system called yuimaru. At Obon, processions walk from each village to the centre.",
+   "best": "Spring and autumn, when the sea is calmer.",
+   "tip": "Never go the day before a flight, and take a seasickness pill. No buses or taxis; since January 2026 a free shuttle meets boat passengers.",
+   "skip": null,
+   "getThere": "Anei fast boat from Ishigaki, about 60-90 minutes, three a day. A slow cargo ship runs Tuesday, Thursday and Saturday.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "¥4,990 one way, ¥9,670 return",
+   "time": "a full day or overnight",
+   "warn": "No lifeguards and there have been drownings from currents. A cancelled boat can leave you on the island overnight.",
+   "sources": [
+    {
+     "title": "波照間島 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B3%A2%E7%85%A7%E9%96%93%E5%B3%B6",
+     "lang": "ja"
+    },
+    {
+     "title": "石垣島の離島への行き方と運賃",
+     "url": "https://ishigakijima-rentacar.com/ishigaki-islands/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "kohama-island",
+   "en": "Kohama Island",
+   "local": "小浜島",
+   "he": "האי קוהאמה",
+   "ll": [
+    24.34111,
+    123.98083
+   ],
+   "cat": "village",
+   "art": "sea",
+   "address": "沖縄県八重山郡竹富町小浜",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 3340,
+   "fame": 3,
+   "fit": 3,
+   "rank": 7,
+   "short": "Quiet farm island with a lookout hill",
+   "desc": "For when you have seen Taketomi and want an island with no carts and no queues. There is a small village, fields, cows and two resorts. There has been no public bus since 2007 and it is hilly, so rent an electric bike. Nothing here is essential.",
+   "do": [
+    {
+     "t": "Climb Ufudaki",
+     "x": "Short, steep steps up the island's 99-metre high point, with most of Yaeyama in view."
+    },
+    {
+     "t": "The village",
+     "x": "Walk between the stone walls, staying out of private yards."
+    },
+    {
+     "t": "Sugar Road",
+     "x": "A road through fields, named after a TV series. Ride it back to the port."
+    }
+   ],
+   "eat": [],
+   "story": "In 2001 Japan's public broadcaster aired Churasan, a morning drama about a girl from Kohama, and the whole country suddenly learned where it was. The island sits at the heart of Yaeyama, so it is called Yaeyama's navel. Old stone fish traps still line the shore.",
+   "best": "A clear day, for the view. Take a morning boat.",
+   "tip": "The Oomori family house, home of the heroine in the series, is a real 1915 house. Look from the street only.",
+   "skip": "It, if hill cycling does not suit you.",
+   "getThere": "Fast boat from Ishigaki port, 25-30 minutes, several sailings a day.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Boat ¥1,720 one way, ¥3,340 return",
+   "time": "half a day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "小浜島 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B5%9C%E5%B3%B6",
+     "lang": "ja"
+    },
+    {
+     "title": "石垣島の離島への行き方と運賃",
+     "url": "https://ishigakijima-rentacar.com/ishigaki-islands/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "miyako-hennazaki",
+   "en": "Higashi-Hennazaki",
+   "local": "東平安名崎",
+   "he": "כף היגאשי הנאזאקי",
+   "ll": [
+    24.71917,
+    125.46861
+   ],
+   "cat": "photo",
+   "art": "sea",
+   "address": "沖縄県宮古島市城辺保良",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 8,
+   "short": "Long narrow cape with a lighthouse",
+   "desc": "Miyako's known view: a two-kilometre finger of rock, flat on top with cliffs all round and only a little over 100 metres wide in places. Getting there is the hard part. If you have seen Jeju's cliffs, you will not miss much.",
+   "do": [
+    {
+     "t": "Walk the cape",
+     "x": "Flat and easy, with sea on both sides."
+    },
+    {
+     "t": "Tsunami boulders",
+     "x": "Spot the huge rocks scattered in the sea from the railing."
+    },
+    {
+     "t": "Lighthouse",
+     "x": "Climb it, if it is open and stairs are fine, for sea almost all round."
+    }
+   ],
+   "eat": [],
+   "story": "The giant boulders in the sea did not fall from the cliff. The accepted explanation is that the great 1771 earthquake tsunami, and earlier quakes, threw them there. The local name, Agari Pyauna, means roughly the snake-like eastern cape.",
+   "best": "Sunrise if you sleep nearby, otherwise morning. April and May bring white lilies. Stormy days are very windy.",
+   "tip": "Check the southeast bus timetable at the station or with the company before you plan.",
+   "skip": null,
+   "getThere": "Local buses towards the Bora area are rare. Without a car, take a taxi or an organised tour.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "about an hour",
+   "warn": "Cliffs and wind. Stay on the path.",
+   "sources": [
+    {
+     "title": "東平安名岬 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B9%B3%E5%AE%89%E5%90%8D%E5%B2%AC",
+     "lang": "ja"
+    },
+    {
+     "title": "Higashi-hennazaki - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Higashi-hennazaki",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "ishigaki-euglena-market",
+   "en": "Euglena Mall and Ishigaki Public Market",
+   "local": "ユーグレナモール・石垣市公設市場",
+   "he": "ארקייד יוגלנה והשוק הציבורי",
+   "ll": [
+    24.33989,
+    124.15809
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "沖縄県石垣市大川208",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 9,
+   "short": "Covered arcades and a working market",
+   "desc": "Ishigaki's small centre: two parallel covered streets, 265 metres long, with the market building between them, and Japan's southernmost covered arcade. An hour covers it. Good between island trips and on windy days when boats are cancelled.",
+   "do": [
+    {
+     "t": "Lower market floor",
+     "x": "Go down first to the vegetables and fish, and see what residents buy for home."
+    },
+    {
+     "t": "Local produce centre",
+     "x": "Upstairs: brown sugar, spices and weavings you can carry home."
+    },
+    {
+     "t": "730 crossing",
+     "x": "A short walk towards the port, with a stone marking the day traffic switched sides."
+    }
+   ],
+   "eat": [],
+   "story": "On 30 July 1978 Okinawa switched in one morning from driving on the right, the American rule, to driving on the left. The campaign, called 730 after the date, was fronted by world champion boxer Gushiken Yoko, born in Ishigaki. The market has stood here since 1904.",
+   "best": "Morning, when the food stalls are full. By afternoon it is mostly souvenir shops.",
+   "tip": "Shop on your last day, once you have seen what the small islands sell.",
+   "skip": null,
+   "getThere": "A few minutes on foot from Ishigaki ferry port and the central bus terminal.",
+   "hours": "Market 9:00-21:00, produce centre 10:00-19:00",
+   "closed": "Market: 2nd and 4th Sunday of the month",
+   "closedDays": [
+    {
+     "d": 0,
+     "n": [
+      2,
+      4
+     ]
+    }
+   ],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "ユーグレナモール - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%BC%E3%82%B0%E3%83%AC%E3%83%8A%E3%83%A2%E3%83%BC%E3%83%AB",
+     "lang": "ja"
+    },
+    {
+     "title": "石垣市公設市場 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%9E%A3%E5%B8%82%E5%85%AC%E8%A8%AD%E5%B8%82%E5%A0%B4",
+     "lang": "ja"
+    },
+    {
+     "title": "730 (交通) - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/730_(%E4%BA%A4%E9%80%9A)",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "iriomote-yubu",
+   "en": "Yubu Island Water Buffalo Cart",
+   "local": "由布島水牛車",
+   "he": "האי יובו ועגלת הבאפלו",
+   "ll": [
+    24.34278,
+    123.93361
+   ],
+   "cat": "animals",
+   "art": "sea",
+   "address": "沖縄県八重山郡竹富町古見687",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 10,
+   "short": "Buffalo cart across shallows to a garden",
+   "desc": "A water buffalo pulls a cartload of people across half a kilometre of knee-deep sea to a tiny, flat garden island. It is thoroughly touristy and pleasantly odd. Busy days bring over a thousand visitors. Skip it if animal carts bother you.",
+   "do": [
+    {
+     "t": "The slow crossing",
+     "x": "Ten to fifteen minutes. Sit where you can see the buffalo and the water."
+    },
+    {
+     "t": "Loop the garden",
+     "x": "Follow the path around the palms and flowers, slowly."
+    },
+    {
+     "t": "Buffalo pond",
+     "x": "Visit the ones that are off duty."
+    }
+   ],
+   "eat": [],
+   "story": "Farmers from Taketomi and Kuroshima built huts here to avoid sleeping on malarial Iriomote. A village of over a hundred people grew after the war, until a typhoon flooded the island in September 1969. A few stayed, planted palms and opened the garden in 1981.",
+   "best": "Early morning or late afternoon, outside day-tour hours.",
+   "tip": "You can also wade across when the water is low and calm. It combines well with the Nakama cruise in one package.",
+   "skip": null,
+   "getThere": "Bus from Ohara Port to the 由布水牛車乗場 stop, about 23 minutes, then the cart. Or take a tour.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "由布島 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%94%B1%E5%B8%83%E5%B3%B6",
+     "lang": "ja"
+    },
+    {
+     "title": "西表島と由布島の日帰りコース",
+     "url": "https://book.yaeyama.co.jp/top/products/0d3302d4-0be2-5ea3-8aad-a3d6f0dad4e3?lng=ja-JP",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "miyako-german-village",
+   "en": "Ueno German Village",
+   "local": "うえのドイツ文化村",
+   "he": "כפר התרבות הגרמני",
+   "ll": [
+    24.71933,
+    125.32264
+   ],
+   "cat": "art",
+   "art": "village",
+   "address": "沖縄県宮古島市上野宮国",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 2,
+   "fit": 2,
+   "rank": 11,
+   "short": "Replica German castle and Berlin Wall pieces",
+   "desc": "An honest warning: this is a theme park from the nineties, built with government rural development money, with a copy of the Rhine's Marksburg castle. If kitsch is not for you, skip it without guilt. The draw is two 4.3-metre slabs of the Berlin Wall.",
+   "do": [
+    {
+     "t": "Berlin Wall",
+     "x": "In the children's building. Look at both sides; the western one keeps its graffiti."
+    },
+    {
+     "t": "The castle",
+     "x": "Go up to the viewing floor over Miyako's south coast."
+    },
+    {
+     "t": "Memorial stone",
+     "x": "Find the stone at the rescue site."
+    }
+   ],
+   "eat": [],
+   "story": "In 1873 a storm drove a German merchant ship onto the reef off the village. Residents rowed out, saved the captain and crew and cared for them for about a month. Kaiser Wilhelm I sent a warship to set a thank-you stone in Hirara harbour.",
+   "best": "A rainy or very hot day.",
+   "tip": "Ask at the entrance what your ticket includes before you pay. There is also a Brothers Grimm display and German wooden toys.",
+   "skip": "The whole thing, if you do not enjoy kitsch.",
+   "getThere": "In south Miyako. Buses towards Ueno are sparse, so in practice a taxi.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "うえのドイツ文化村 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%88%E3%81%AE%E3%83%89%E3%82%A4%E3%83%84%E6%96%87%E5%8C%96%E6%9D%91",
+     "lang": "ja"
+    },
+    {
+     "title": "うえのドイツ文化村 - じゃらんnet",
+     "url": "https://www.jalan.net/kankou/spt_47373ca3280126327/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "ishigaki-miyara-dunchi",
+   "en": "Miyara Dunchi",
+   "local": "宮良殿内",
+   "he": "בית מיארה דונצ'י",
+   "ll": [
+    24.34116,
+    124.15973
+   ],
+   "cat": "history",
+   "art": "village",
+   "address": "沖縄県石垣市大川178",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 12,
+   "short": "A Ryukyu official's house and rock garden",
+   "desc": "Behind a stone wall on an ordinary street stands a wooden, tile-roofed house from around 1819, home of one of Yaeyama's three district chiefs and built like a noble's house in Shuri. It is a short visit, not a whole day.",
+   "do": [
+    {
+     "t": "The gate and wall",
+     "x": "Stop at the four-pillar gate to see how big it is for the neighbourhood."
+    },
+    {
+     "t": "The hinpun wall",
+     "x": "The screen behind the gate. Walk around it, as ordinary guests did."
+    },
+    {
+     "t": "Rock garden",
+     "x": "A dry limestone garden, best seen from the first guest room."
+    }
+   ],
+   "eat": [],
+   "story": "Kingdom law gave each class a set size and style of house, and the Miyara family built far too grandly. Ordered five times to rebuild, they refused. Only in 1875 were they forced to swap the tiles for thatch. The tiles returned in 1899.",
+   "best": "Morning, before the heat and before you head out to the boats.",
+   "tip": "The small Yaeyama Museum rounds out the visit: ¥200, open 9:00-17:00, closed Mondays and holidays. Keep quiet and stay out of closed rooms.",
+   "skip": null,
+   "getThere": "About 400 metres north of Ishigaki port, a flat walk.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "half an hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "宮良殿内 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E8%89%AF%E6%AE%BF%E5%86%85",
+     "lang": "ja"
+    },
+    {
+     "title": "石垣島雨の日観光（八重山博物館の時間と料金）",
+     "url": "https://ishigakijima-rentacar.com/rainy-day/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "ishigaki-tojinbaka",
+   "en": "Tojin-baka",
+   "local": "唐人墓",
+   "he": "קבר הסינים, טוג'ינבאקה",
+   "ll": [
+    24.36572,
+    124.11325
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "沖縄県石垣市新川1625-9",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 3,
+   "rank": 13,
+   "short": "Colourful memorial to labourers who rebelled",
+   "desc": "A bright Chinese-style monument facing the sea, built in 1971 for hundreds of Chinese labourers who came to Ishigaki against their will. Without the story it is a two-minute stop. With it, one of the most moving places on the island.",
+   "do": [
+    {
+     "t": "The monument",
+     "x": "Walk around it and look at the wall paintings and roof."
+    },
+    {
+     "t": "Read the sign",
+     "x": "It tells of the revolt and then what happened on the beach."
+    },
+    {
+     "t": "The second memorial",
+     "x": "Find the stone for American prisoners executed on the island in 1945."
+    }
+   ],
+   "eat": [],
+   "story": "In 1852 the American ship Robert Bowne left Xiamen for California with about 400 Chinese labourers. Their braids were cut and the sick thrown overboard. They rebelled and ran aground off Ishigaki, and British and American ships came to hunt them ashore. Locals sheltered survivors; 172 returned to China.",
+   "best": "On the way to or from Kabira Bay. In the afternoon the light comes off the sea.",
+   "tip": "Accounts of the 1852 death toll differ, and a local newspaper argues many died of disease rather than gunfire.",
+   "skip": null,
+   "getThere": "Azuma bus on the Kabira line from the central terminal, about 20 minutes, stop 唐人の墓.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "half an hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "唐人墓 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%94%90%E4%BA%BA%E5%A2%93",
+     "lang": "ja"
+    },
+    {
+     "title": "唐人墓 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/%E5%94%90%E4%BA%BA%E5%A2%93",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "miyako-harimizu",
+   "en": "Harimizu Utaki",
+   "local": "漲水御嶽",
+   "he": "היראראה: מקדש היער הרימיזו",
+   "ll": [
+    24.80736,
+    125.27961
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "沖縄県宮古島市平良字西里",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 14,
+   "short": "Tiny sacred grove by the port",
+   "desc": "A small gate and old stone wall near Hirara port, where Miyako's two creator gods are believed to have come down. You see it in ten minutes. It is a living place of prayer, so be quiet and do not photograph worshippers.",
+   "do": [
+    {
+     "t": "Gate and wall",
+     "x": "A local ruler built the southern wall after winning a battle in 1500."
+    },
+    {
+     "t": "Old stone road",
+     "x": "A protected path beside the grove. Walk it instead of the road."
+    },
+    {
+     "t": "Nishizato Street",
+     "x": "Carry on up towards evening for restaurants and izakaya, and pick somewhere locals sit."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Miyako soba",
+     "local": "宮古そば",
+     "x": "Light broth and wheat noodles, usually with pork. Try Nishizato Street."
+    }
+   ],
+   "story": "A couple's daughter became pregnant by a night visitor, who turned out to be a great snake living in a cave in the grove. In her dream it said it was the island's creator. Three daughters were born, and at three they ran fearlessly to embrace it. It made them guardians and rose to heaven.",
+   "best": "Afternoon, so you can carry on to dinner.",
+   "tip": null,
+   "skip": null,
+   "getThere": "A few minutes on foot from Hirara port and the centre. From Miyako Airport, a bus or short taxi.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "half an hour, longer with dinner",
+   "warn": null,
+   "sources": [
+    {
+     "title": "漲水御嶽 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%BC%B2%E6%B0%B4%E5%BE%A1%E5%B6%BD",
+     "lang": "ja"
+    },
+    {
+     "title": "宮古島市 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%8F%A4%E5%B3%B6%E5%B8%82",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "ishigaki-yaima-village",
+   "en": "Ishigaki Yaima Village",
+   "local": "石垣やいま村",
+   "he": "כפר יאאיימה",
+   "ll": [
+    24.4039,
+    124.14467
+   ],
+   "cat": "animals",
+   "art": "village",
+   "address": "沖縄県石垣市名蔵",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 15,
+   "short": "Old houses, squirrel monkeys and mangroves",
+   "desc": "A small, touristy park, not a real village, and handy on the way to Kabira. Old houses were moved here, four of them registered cultural properties. Add squirrel monkeys and a boardwalk over mangroves. If you are going to Taketomi, you will see lived-in houses there.",
+   "do": [
+    {
+     "t": "The houses",
+     "x": "Sit on a veranda where someone is playing the sanshin, a three-stringed instrument."
+    },
+    {
+     "t": "Squirrel monkeys",
+     "x": "Buy the special food at the garden entrance and keep your bag closed."
+    },
+    {
+     "t": "Mangrove boardwalk",
+     "x": "Look down at the mud for red crabs and jumping fish."
+    }
+   ],
+   "eat": [],
+   "story": "It opened in 1981 as a folk garden owned by a railway company from faraway Nagoya. After the company left, island operators took over, moved in more houses until 2008 and renamed it. One house belonged to a mayor of Ishigaki.",
+   "best": "Morning, when the monkeys are awake and before the tour buses. Low tide is better for the mangroves.",
+   "tip": "Extra paid activities, such as painting a shisa or borrowing traditional dress, are all optional.",
+   "skip": null,
+   "getThere": "Azuma bus on the Kabira line from the central terminal, about 30 minutes, stop やいま村入口.",
+   "hours": "9:00-17:30, last entry 17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "石垣やいま村 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%9E%A3%E3%82%84%E3%81%84%E3%81%BE%E6%9D%91",
+     "lang": "ja"
+    },
+    {
+     "title": "名蔵アンパル - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E8%94%B5%E3%82%A2%E3%83%B3%E3%83%91%E3%83%AB",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "ishigaki-minsa",
+   "en": "Minsa Weaving Workshop",
+   "local": "みんさー工芸館",
+   "he": "סדנת אריגת מינסה",
+   "ll": [
+    24.33851,
+    124.16326
+   ],
+   "cat": "workshop",
+   "art": "museum",
+   "address": "沖縄県石垣市登野城909",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 2000,
+   "fame": 2,
+   "fit": 5,
+   "rank": 16,
+   "short": "Weave your own coaster on a handloom",
+   "desc": "Azamiya's workshop offers hand weaving: a coaster for ¥2,000 in 20-30 minutes, a small mat for ¥3,500, a large mat for ¥4,500 taking up to 90 minutes, or a recycled-thread coaster for ¥4,000. Book ahead by phone or online. Good for rainy or cancelled-boat days.",
+   "do": [
+    {
+     "t": "Read the pattern",
+     "x": "Before you sit down, find the fives, the fours and the little side stripes."
+    },
+    {
+     "t": "Pick your threads",
+     "x": "Choose your colours. Indigo blue is the traditional one."
+    },
+    {
+     "t": "Weave",
+     "x": "Start slowly and the instructors will correct you. The edges are the hard part."
+    }
+   ],
+   "eat": [],
+   "story": "By custom, a woman who received a proposal answered by weaving the man a sash. Dark squares in fives and fours stand for forever and ever, and small centipede-leg stripes ask him to visit often. It began when husbands visited their wives' homes.",
+   "best": "A weekday morning, with a reservation.",
+   "tip": "Ask whether a weaving is handmade. The pattern is also printed on cheap souvenirs.",
+   "skip": null,
+   "getThere": "Local bus to the みんさー工芸館前 stop, then a minute on foot.",
+   "hours": "9:00-18:00, all year",
+   "closed": null,
+   "closedDays": [],
+   "price": "From ¥2,000 for a coaster",
+   "time": "30 to 90 minutes",
+   "warn": null,
+   "sources": [
+    {
+     "title": "あざみ屋本店 みんさー工芸館 - おきなわ物語",
+     "url": "https://www.okinawastory.jp/spot/1043",
+     "lang": "ja"
+    },
+    {
+     "title": "八重山ミンサー - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E9%87%8D%E5%B1%B1%E3%83%9F%E3%83%B3%E3%82%B5%E3%83%BC",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "miyako-jofu",
+   "en": "Miyako Jofu Craft Centre",
+   "local": "宮古島市伝統工芸品センター",
+   "he": "מרכז הג'ופו של מיאקו",
+   "ll": [
+    24.76261,
+    125.32117
+   ],
+   "cat": "workshop",
+   "art": "museum",
+   "address": "沖縄県宮古島市上野野原1190-188",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
+   "fit": 4,
+   "rank": 17,
+   "short": "Fine ramie cloth, woven by hand",
+   "desc": "A small free centre for Miyako Jofu, a summer cloth of ramie so fine and glossy it is hard to believe it is a plant. It is awkward without a car. With one day on Miyako, skip it. With three and a love of textiles, go.",
+   "do": [
+    {
+     "t": "The explanation",
+     "x": "Follow the steps from plant to thread. Most fibres are split and joined by hand."
+    },
+    {
+     "t": "The loom",
+     "x": "If someone is working, watch quietly and ask."
+    },
+    {
+     "t": "A small item",
+     "x": "Full garments cost a lot. Compare small pieces and check what is handwoven."
+    }
+   ],
+   "eat": [],
+   "story": "Tradition says a woman named Inaishi wove the first cloth to thank the king, after her husband saved a ship of envoys to China in a storm. The gift became a burden: from 1637 a head tax was imposed, which Miyako's women paid in cloth until 1903.",
+   "best": "A weekday morning.",
+   "tip": "Phone ahead if you want to see work in progress.",
+   "skip": null,
+   "getThere": "Taxi from Hirara or Miyako Airport. The bus towards Ueno is infrequent.",
+   "hours": "9:00-18:00, reception until 17:00",
+   "closed": "New Year holiday",
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "宮古島市伝統工芸品センター - 宮古島観光協会",
+     "url": "https://miyako-island.net/beach_and_spot/beach_spot_028/",
+     "lang": "ja"
+    },
+    {
+     "title": "宮古上布 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%8F%A4%E4%B8%8A%E5%B8%83",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "tarama-island",
+   "en": "Tarama Island and August Odori",
+   "local": "多良間島・八月踊り",
+   "he": "האי טאראמה וריקודי אוגוסט",
+   "ll": [
+    24.66945,
+    124.7016
+   ],
+   "cat": "festival",
+   "art": "museum",
+   "address": "沖縄県宮古郡多良間村",
+   "months": [
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 1,
+   "fit": 2,
+   "rank": 18,
+   "short": "Flat farm island with an autumn dance festival",
+   "desc": "What the other islands once were: sugarcane, cows, about 1,100 residents and no resort. For most of the year there is little to do, so know that before you fly. The strong reason to come is the three-day August Odori festival.",
+   "do": [
+    {
+     "t": "Check the lunar date",
+     "x": "It starts on the 8th of the 8th lunar month, usually September or October."
+    },
+    {
+     "t": "The festival",
+     "x": "Arrive early at the stage grounds and sit with the locals. It is not a tourist show."
+    },
+    {
+     "t": "Cycle the island",
+     "x": "Ride between cane fields and tree belts the next morning."
+    }
+   ],
+   "eat": [],
+   "story": "The flat island, whose highest point is 34 metres, served the kingdom as a lookout: beacons on the northern hill warned of foreign ships. Fields were ringed with tree belts against wind and salt, now regarded as forestry heritage. The festival thanks the gods with dance and theatre.",
+   "best": "During the August Odori. The rest of the year, only if you want total quiet.",
+   "tip": "Book a bed well ahead for the festival. There are no taxis, only a village bus and bikes.",
+   "skip": null,
+   "getThere": "RAC flight from Miyako, 20 minutes, twice a day, or a ferry from Hirara port, about 2 hours.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 to 2 nights",
+   "warn": null,
+   "sources": [
+    {
+     "title": "多良間島 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E8%89%AF%E9%96%93%E5%B3%B6",
+     "lang": "ja"
+    },
+    {
+     "title": "Tarama (village) - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tarama_(village)",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  }
+ ],
  "routes": [
   {
    "id": "islands-rain-day",
-   "title": "יום של רוח או גשם",
-   "summary": "כשהסירות מבוטלות: שוק, נול ובית ישן, הכול בתוך העיר אישיגאקי.",
+   "title": "A windy or rainy day",
+   "summary": "When boats are cancelled: market, loom and an old house in Ishigaki town.",
    "months": [
     1,
     2,
@@ -155,20 +1487,20 @@
    ],
    "days": [
     {
-     "title": "העיר אישיגאקי",
-     "main": "ishigaki-minsa",
-     "also": [
+     "title": "Ishigaki town",
+     "text": "Morning at the loom (book ahead), then lunch and the arcade market. If the rain eases, walk to Miyara Dunchi, about 400 metres from the port. Avoid the 2nd and 4th Sunday, when the market closes.",
+     "stops": [
+      "ishigaki-minsa",
       "ishigaki-euglena-market",
       "ishigaki-miyara-dunchi"
-     ],
-     "text": "בוקר על הנול בהזמנה מראש, צהריים ושוק בארקייד, ואם הגשם נחלש, בית מיארה דונצ'י, כ-400 מטר מהנמל. לא ביום ראשון השני או הרביעי בחודש, אז השוק סגור."
+     ]
     }
    ]
   },
   {
-   "id": "islands-two-days",
-   "title": "יומיים מאישיגאקי",
-   "summary": "כפר על אי, ולמחרת המפרץ, הקופים והאנדרטה שבדרך.",
+   "id": "islands-miyako-day",
+   "title": "A day on Miyako",
+   "summary": "Long bridge, legend grove and dinner on a local street, close to town.",
    "months": [
     1,
     2,
@@ -180,28 +1512,52 @@
    ],
    "days": [
     {
-     "title": "טאקטומי",
-     "main": "okinawa-taketomi",
-     "also": [
+     "title": "Hirara and Irabu",
+     "text": "Bus to Irabu and back over the bridge while the sun is high. In the afternoon, see Harimizu Utaki and Nishizato Street. Do not try to reach the eastern cape the same day.",
+     "stops": [
+      "miyako-irabu-bridge",
+      "miyako-harimizu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "islands-two-days",
+   "title": "Two days from Ishigaki",
+   "summary": "An island village, then the bay, monkeys and a memorial on one bus line.",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Taketomi",
+     "text": "Early boat, the village before the groups, a rest, then West Pier. Head back before the last boat and eat near Ishigaki market.",
+     "stops": [
+      "okinawa-taketomi",
       "ishigaki-euglena-market"
-     ],
-     "text": "סירה מוקדמת, כפר לפני הקבוצות, מנוחה, והמזח המערבי. חוזרים לפני הסירה האחרונה, ואוכלים ליד השוק."
+     ]
     },
     {
-     "title": "קו קאבירה",
-     "main": "okinawa-kabira",
-     "also": [
+     "title": "The Kabira line",
+     "text": "One bus line links the Chinese memorial, Yaima Village and Kabira Bay. Note the times in the morning so you do not miss your way back.",
+     "stops": [
+      "okinawa-kabira",
       "ishigaki-yaima-village",
       "ishigaki-tojinbaka"
-     ],
-     "text": "אותו קו אוטובוס עובר בשלושתם: קבר הסינים, כפר יאאיימה ומפרץ קאבירה. כותבים את השעות בבוקר ולא מפספסים את החזרה."
+     ]
     }
    ]
   },
   {
    "id": "islands-three-days",
-   "title": "שלושה ימים של איים",
-   "summary": "טאקטומי, ג'ונגל מהסירה באירימוטה, ויום שקט בקוהאמה.",
+   "title": "Three days of islands",
+   "summary": "Taketomi, Iriomote's jungle from a boat, and a quiet day on Kohama.",
    "months": [
     3,
     4,
@@ -210,50 +1566,27 @@
    ],
    "days": [
     {
-     "title": "טאקטומי",
-     "main": "okinawa-taketomi",
-     "also": [],
-     "text": "מתחילים בכפר. סירה של הבוקר, ובצהריים, כשמגיע ההמון, יושבים בצל או חוזרים לאישיגאקי לנוח."
+     "title": "Taketomi",
+     "text": "Start with the village on a morning boat. When the crowd arrives around noon, sit in the shade or head back to Ishigaki to rest.",
+     "stops": [
+      "okinawa-taketomi"
+     ]
     },
     {
-     "title": "אירימוטה",
-     "main": "iriomote-nakama",
-     "also": [
+     "title": "Iriomote",
+     "text": "Organised day tour from Ishigaki: the Nakama River cruise, the buffalo cart to Yubu, and back in the afternoon. This is the expensive day, so compare prices.",
+     "stops": [
+      "iriomote-nakama",
       "iriomote-yubu"
-     ],
-     "text": "טיול יום מאורגן מאישיגאקי: שייט בנאקאמה, עגלת באפלו ליובו, וחזרה אחר הצהריים. זה היום היקר, אז משווים מחירים."
+     ]
     },
     {
-     "title": "קוהאמה",
-     "main": "kohama-island",
-     "also": [
+     "title": "Kohama",
+     "text": "An easy day: half-hour boat, electric bike, the lookout and back. In the afternoon, visit the old house in Ishigaki town.",
+     "stops": [
+      "kohama-island",
       "ishigaki-miyara-dunchi"
-     ],
-     "text": "יום קל: סירה של חצי שעה, אופניים חשמליים, תצפית, וחזרה. אחר הצהריים בית ישן בעיר."
-    }
-   ]
-  },
-  {
-   "id": "islands-miyako-day",
-   "title": "יום במיאקו",
-   "summary": "גשר ארוך, חורשת אגדה וארוחת ערב ברחוב המקומי, בלי להתרחק מהעיר.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "days": [
-    {
-     "title": "היראראה ואירבו",
-     "main": "miyako-irabu-bridge",
-     "also": [
-      "miyako-harimizu"
-     ],
-     "text": "באוטובוס לאירבו ובחזרה על הגשר כשהשמש גבוהה, ואחר הצהריים חורשת הרימיזו ורחוב נישיזאטו. ביום כזה לא מנסים להגיע לכף."
+     ]
     }
    ]
   }
@@ -288,1410 +1621,6 @@
    "title": "宮古島の路線バス",
    "url": "https://kaeru-miyakojima.com/transit-bus/",
    "lang": "ja"
-  }
- ],
- "places": [
-  {
-   "id": "okinawa-taketomi",
-   "name": {
-    "he": "האי טאקטומי",
-    "local": "竹富島",
-    "en": "Taketomi Island"
-   },
-   "summary": "כפר עם גגות רעפים אדומים, חומות אבן ושבילי חול לבן, רבע שעה בסירה מאישיגאקי.",
-   "body": [
-    "טאקטומי הוא **הכפר האוקינאווי כמו שדמיינת**: בתי עץ נמוכים, שיסות על הגגות, חומות אלמוגים ודרכים של חול לבן, שהתושבים מטאטאים ביד. אין באי מכוניות להשכרה. יש אופניים להשכרה ועגלות שמושך באפלו מים.",
-    "רוב המבקרים באים בין 10:00 ל-15:00, עושים עגלה, תמונה וגלידה, וחוזרים. ==תהיי שם מוקדם או תישארי עד אחר הצהריים==, וההבדל עצום. המזח המערבי (西桟橋) יוצא ישר אל הים והוא המקום לאור של ערב. רק תבדקי קודם מתי הסירה האחרונה.",
-    "בחוף קאייג'י יש חול בצורת כוכבים, שהוא בעצם שלדים זעירים. אסור לקחת אותו, ואסור לשחות שם בגלל זרמים. בחוף קונדוי אפשר להיכנס למים, בלי מציל. זה מקום שאנשים חיים בו: לא נכנסים לחצרות ולא לחורשות התפילה.",
-    "הסירה ודמי הכניסה זולים יחסית, והיקר הוא הטיסה לאישיגאקי. לכן אם כבר טסת, אל תעשי את טאקטומי בשעתיים."
-   ],
-   "tip": "אם באפלו לא עושה לך טוב, ותרי על העגלה ולכי ברגל. הכפר קטן ושטוח.",
-   "category": "village",
-   "tags": [
-    "אי",
-    "כפר",
-    "אופניים"
-   ],
-   "coords": [
-    24.32972,
-    124.08666
-   ],
-   "address": "沖縄県八重山郡竹富町竹富",
-   "sources": [
-    {
-     "title": "離島定期航路｜八重山観光フェリー",
-     "url": "https://yaeyama.co.jp/operation.html",
-     "lang": "ja"
-    },
-    {
-     "title": "竹富島の行き方と歩き方 - 石垣ナビ",
-     "url": "https://ishigaki-navi.okinawa/article/taketomi/",
-     "lang": "ja"
-    },
-    {
-     "title": "竹富島 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%AF%8C%E5%B3%B6",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-26",
-   "fit": 5,
-   "fitWhy": "כפר, צילום והליכה קלה. הדבר שהכי הייתי רוצה שתראי כאן.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    11,
-    12
-   ],
-   "access": "טיסה לאישיגאקי, אוטובוס לנמל, וסירה מהירה מנמל אישיגאקי לטאקטומי, כ-10-15 דקות.",
-   "story": "באי כבדו איש בשם נישיטו, שנלקח לשורי, נהפך לבנאי אבן מומחה, ולפי הכתובת בנה ב-1519 את שער האבן סונוהיאן שליד הטירה. רעפים אדומים הגיעו לאי רק ב-1905, ורוב הגגות נהיו כאלה משנות השבעים. ב-1987 הוכרז הכפר כאזור שימור לאומי, והתושבים שומרים עליו בכללים משלהם.",
-   "do": [
-    {
-     "t": "מהנמל לכפר",
-     "x": "ברגל או באופניים מושכרים."
-    },
-    {
-     "t": "שבילי הכפר",
-     "x": "הולכים לאט לפני שמגיעות הקבוצות."
-    },
-    {
-     "t": "חוף קאייג'י",
-     "x": "חול הכוכבים, רק להסתכל."
-    },
-    {
-     "t": "המזח המערבי",
-     "x": "לקראת הערב, בודקים קודם מתי הסירה."
-    }
-   ],
-   "best": "בסירה הראשונה, או אחרי 15:00.",
-   "fame": 5,
-   "touristy": 4,
-   "crowd": "הרבה תיירים יפנים, טאיוואנים ואחרים באמצע היום. בבוקר ובערב כמעט רק תושבים ומי שלנה.",
-   "price": "סירה ¥970 לכיוון, ¥1,880 הלוך ושוב, ועוד ¥300 דמי כניסה לאי",
-   "priceAmount": 2180,
-   "duration": "חצי יום עד יום",
-   "skip": "לקחת חול מהחוף. זה אסור.",
-   "shot": "פינת רחוב עם חומת אבן, בוגנוויליה וגג אדום, בבוקר."
-  },
-  {
-   "id": "okinawa-kabira",
-   "name": {
-    "he": "מפרץ קאבירה",
-    "local": "川平湾",
-    "en": "Kabira Bay"
-   },
-   "summary": "מים שמחליפים צבע עם הגאות והשמש, ואיים קטנים מיוערים. התמונה הכי מוכרת של אישיגאקי.",
-   "body": [
-    "זה נוף, וזה כל העניין. עומדים בתצפית מעל המפרץ, והמים נעים בין טורקיז לירוק לפי השעה והגאות. **אסור לשחות כאן**, בגלל זרמים חזקים, אז אל תארזי בגד ים במיוחד.",
-    "אם את רוצה לראות את האלמוגים, יש סירות עם תחתית זכוכית. זה הדבר היחיד שעולה כסף, ואפשר גם בלעדיו. כאן מגדלים פנינים שחורות, אבל הן קנייה יקרה.",
-    "הדרך מהעיר אישיגאקי היא באוטובוס מקומי, והוא לא תדיר, אז תכתבי לעצמך את שעת החזרה כשאת יורדת. הביקור עצמו קצר, שעה מספיקה, ולכן הייתי מסיימת את היום בעיר, בשוק ובארקייד.",
-    "אם את מעדיפה כפרים ואוכל על פני נוף, טאקטומי חשוב יותר, וקאבירה היא התוספת ליום השני."
-   ],
-   "tip": "בדקי תחזית ולכי ביום של שמש, כשהשמש גבוהה. בלי שמש זה מפרץ אפרפר.",
-   "category": "photo",
-   "tags": [
-    "נוף",
-    "צילום",
-    "אישיגאקי"
-   ],
-   "coords": [
-    24.46032,
-    124.14246
-   ],
-   "address": "沖縄県石垣市川平",
-   "sources": [
-    {
-     "title": "川平湾 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B9%B3%E6%B9%BE",
-     "lang": "ja"
-    },
-    {
-     "title": "Kabira Bay - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Kabira_Bay",
-     "lang": "en"
-    },
-    {
-     "title": "東運輸 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E9%81%8B%E8%BC%B8",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "יפה, קצר, וההגעה באוטובוס דורשת תזמון.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "מאישיגאקי: אוטובוס של חברת אזומה (東運輸) מהתחנה המרכזית (石垣バスターミナル) לקאבירה.",
-   "story": "המפרץ נמצא בצפון-מערב אישיגאקי, והוכר ב-1997 כאתר נוף לאומי יחד עם הר אומוטו. שמו קשור גם לפנינים: כאן התחילו לגדל פנינים שחורות, ובאחד האיים הקטנים שבמפרץ היה בראשית הדרך חדר שבו השתילו את הגרעינים בצדפות. בשנות החמישים חקרו אנתרופולוגים אמריקאים את תרבות הכפר.",
-   "do": [
-    {
-     "t": "תצפית הפארק",
-     "x": "מתחילים מלמעלה, מהתצפית שבפארק."
-    },
-    {
-     "t": "ירידה לחוף",
-     "x": "ללכת על החול, בלי להיכנס לשחות."
-    },
-    {
-     "t": "סירת זכוכית",
-     "x": "אם בא לך לראות אלמוגים."
-    }
-   ],
-   "best": "בצהריים ביום שמשי.",
-   "fame": 4,
-   "touristy": 4,
-   "crowd": "תיירים יפנים וזרים, רבים עם רכב שכור.",
-   "duration": "שעה במקום",
-   "shot": "מהתצפית שמעל, כשסירות קטנות במים והאי הירוק בפריים."
-  },
-  {
-   "id": "ishigaki-euglena-market",
-   "name": {
-    "he": "ארקייד יוגלנה והשוק הציבורי",
-    "local": "ユーグレナモール・石垣市公設市場",
-    "en": "Euglena Mall and Ishigaki Public Market"
-   },
-   "category": "food",
-   "tags": [
-    "שוק",
-    "גשם",
-    "ליד הנמל"
-   ],
-   "coords": [
-    24.33989,
-    124.15809
-   ],
-   "address": "沖縄県石垣市大川208",
-   "fit": 4,
-   "fame": 3,
-   "touristy": 3,
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "checked": "2026-12-25",
-   "summary": "שתי סמטאות מקורות עם שוק באמצע, כמה דקות מנמל הסירות. המקום לאכול ולקנות בין אי לאי, וגם בגשם.",
-   "body": [
-    "זה המרכז של אישיגאקי, והוא קטן: **265 מטר** של רחוב מקורה בשני רחובות מקבילים, וביניהם בניין השוק. זו הקשת המקורה הדרומית ביותר ביפן, ובשעה אחת רואים את כולה.",
-    "הסדר הנכון הוא מלמטה למעלה. בקומה החצי-תת-קרקעית מוכרים ירקות, פירות, דגים ובשר לתושבים, ושם מבינים מה אוכלים כאן. בקומה שמעליה מרכז תוצרת מקומית, עם המזכרות שאפשר באמת לסחוב: סוכר חום, תבלינים, אריגים.",
-    "החנויות ברחובות עצמם מעורבות, חלקן לתיירים וחלקן משפחתיות. הייתי משאירה את הקניות ליום האחרון, כשכבר ראית מה יש באיים הקטנים ומה לא. כאן גם הפתרון ליום של רוח, כשהסירות להאטרומה לא יוצאות."
-   ],
-   "tip": "על הדרך לנמל עוברים בצומת 730, עם אבן הזיכרון. זה גם קילומטר אפס של כביש 390, הדרומי והמערבי ביותר ביפן.",
-   "story": "ב-30 ביולי 1978 עברה אוקינאווה בבוקר אחד מנסיעה בצד ימין, שהנהיגו האמריקאים, לנסיעה בצד שמאל כמו בשאר יפן. המבצע נקרא 730 על שם התאריך, ואת המסע להסברה הוביל בטלוויזיה מתאגרף אלוף עולם שנולד באישיגאקי, גושיקן יוקו, עם הסיסמה שאנשים הולכים בימין ומכוניות בשמאל. השוק עצמו ותיק בהרבה: הוא עומד באתר הזה מ-1904.",
-   "do": [
-    {
-     "t": "קומת הדוכנים",
-     "x": "יורדים קודם לדגים ולירקות, ומסתכלים מה תושבים קונים לבית."
-    },
-    {
-     "t": "מרכז התוצרת",
-     "x": "בקומה שמעל, לפי הסדר: מתוקים, תבלינים, אריגי מינסה."
-    },
-    {
-     "t": "אריחי הרצפה",
-     "x": "רצפת הארקייד מעוצבת בדוגמת אריג המינסה, ריבועים של חמש וארבע."
-    },
-    {
-     "t": "צומת 730",
-     "x": "הליכה קצרה לכיוון הנמל, לאבן שמציינת את יום החלפת הצדדים."
-    }
-   ],
-   "best": "בבוקר, כשדוכני המזון מלאים. אחר הצהריים נשארות בעיקר חנויות המזכרות.",
-   "crowd": "תושבים בקומה התחתונה, ותיירים יפנים, טאיוואנים וקוריאנים ברחובות שמסביב, בעיקר לפני ואחרי הסירות.",
-   "fitWhy": "שוק ואוכל במרכז, בלי הליכה ועם גג.",
-   "access": "כמה דקות ברגל מנמל הסירות של אישיגאקי ומתחנת האוטובוס המרכזית.",
-   "hours": "השוק 9:00-21:00, מרכז התוצרת 10:00-19:00",
-   "closed": "ימי ראשון השני והרביעי בחודש (השוק)",
-   "duration": "שעה",
-   "rain": true,
-   "sources": [
-    {
-     "title": "ユーグレナモール - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%BC%E3%82%B0%E3%83%AC%E3%83%8A%E3%83%A2%E3%83%BC%E3%83%AB",
-     "lang": "ja"
-    },
-    {
-     "title": "石垣市公設市場 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%9E%A3%E5%B8%82%E5%85%AC%E8%A8%AD%E5%B8%82%E5%A0%B4",
-     "lang": "ja"
-    },
-    {
-     "title": "730 (交通) - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/730_(%E4%BA%A4%E9%80%9A)",
-     "lang": "ja"
-    }
-   ]
-  },
-  {
-   "id": "ishigaki-miyara-dunchi",
-   "name": {
-    "he": "בית מיארה דונצ'י",
-    "local": "宮良殿内",
-    "en": "Miyara Dunchi"
-   },
-   "category": "history",
-   "tags": [
-    "בית אציל",
-    "גן",
-    "עיר עתיקה"
-   ],
-   "coords": [
-    24.34116,
-    124.15973
-   ],
-   "address": "沖縄県石垣市大川178",
-   "fit": 4,
-   "fame": 2,
-   "touristy": 2,
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "checked": "2026-12-25",
-   "summary": "בית של פקיד בכיר מימי ממלכת ריוקיו, עם חומת אבן וגן סלעים, ארבע מאות מטר מהנמל.",
-   "body": [
-    "בלב רחובות רגילים עומדת חומת אבן, ומאחוריה בית עץ עם גג רעפים מ-1819 בקירוב. זה **בית של אחד משלושת ראשי המחוזות** של יאאיימה, שנבנה כמו בית אציל בשורי.",
-    "כדאי לשים לב לקיר הקטן שעומד מיד מאחורי השער. קוראים לו הינפון: הוא מסתיר את הבית מהרחוב, נותן לרוח הדרום לעבור, ולפי האמונה עוצר רוחות רעות. הפתח שבאמצעו נפתח רק לאירועים חשובים, ושאר הזמן עוקפים מהצד.",
-    "מול חדר האורחים יש גן יבש מאבני גיר, שתכנן גנן משורי. זה ביקור קצר, ולא יום. אנשים קשורים לבית הזה עד היום, אז שקט, ובלי להיכנס לחדרים שלא מזמינים אליהם."
-   ],
-   "tip": "מוזיאון יאאיימה הקטן משלים את הביקור: ¥200, פתוח 9:00-17:00, וסגור בימי שני ובחגים.",
-   "story": "לפי חוקי הממלכה, לכל מעמד היה מותר בית בגודל ובסגנון שלו. משפחת מיארה בנתה בית מפואר מדי לראש מחוז באי רחוק. השלטונות דרשו ממנה לבנות מחדש חמש פעמים, והיא לא צייתה. רק ב-1875 אילצו אותה להוריד את הרעפים ולכסות את הגג בקש. ב-1899 הרעפים חזרו, ושם הם עד היום.",
-   "do": [
-    {
-     "t": "השער והחומה",
-     "x": "עוצרים מול שער ארבעת העמודים לפני שנכנסים, כדי להבין כמה זה גדול ביחס לשכונה."
-    },
-    {
-     "t": "ההינפון",
-     "x": "מסתכלים על הקיר שמאחורי השער ועוקפים אותו, כמו שעשו אורחים רגילים."
-    },
-    {
-     "t": "גן הסלעים",
-     "x": "עומדים מול חדר האורחים הראשון, שממנו הגן נועד להיראות."
-    }
-   ],
-   "best": "בבוקר, לפני החום ולפני שיוצאים לסירות.",
-   "crowd": "מעט מבקרים יפנים שמתעניינים בהיסטוריה. לרוב תהיי כמעט לבד.",
-   "fitWhy": "היסטוריה בקנה מידה של בית, עם סיפור של עקשנות.",
-   "access": "כ-400 מטר צפונה מנמל אישיגאקי, הליכה שטוחה.",
-   "duration": "חצי שעה",
-   "hidden": true,
-   "sources": [
-    {
-     "title": "宮良殿内 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E8%89%AF%E6%AE%BF%E5%86%85",
-     "lang": "ja"
-    },
-    {
-     "title": "石垣島雨の日観光（八重山博物館の時間と料金）",
-     "url": "https://ishigakijima-rentacar.com/rainy-day/",
-     "lang": "ja"
-    }
-   ]
-  },
-  {
-   "id": "ishigaki-tojinbaka",
-   "name": {
-    "he": "קבר הסינים, טוג'ינבאקה",
-    "local": "唐人墓",
-    "en": "Tojin-baka"
-   },
-   "category": "history",
-   "tags": [
-    "אנדרטה",
-    "סיפור",
-    "ליד הים"
-   ],
-   "coords": [
-    24.36572,
-    124.11325
-   ],
-   "address": "沖縄県石垣市新川1625-9",
-   "fit": 3,
-   "fame": 2,
-   "touristy": 2,
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "checked": "2026-12-25",
-   "summary": "אנדרטה צבעונית בסגנון סיני לפועלים שמרדו על אונייה אמריקאית וירדו לחוף ב-1852. עצירה קצרה עם סיפור גדול.",
-   "body": [
-    "מבנה צבעוני מול הים, בסגנון שאין בשום מקום אחר באי. הוא לא עתיק: הוקם ב-1971, לזכר **מאות פועלים סינים** שהגיעו לאישיגאקי שלא מרצונם.",
-    "בלי הסיפור זו תחנת צילום של שתי דקות, ואיתו זה אחד המקומות הנוגעים באי. תושבי יאאיימה, שחיו אז תחת מס כבד בעצמם, בנו לניצולים מחנה, והממלכה הגנה על מי שהצליח להתחבא עד שהוחזר לסין.",
-    "בשטח הפארק יש גם אבן זיכרון לשבויים אמריקאים שהוצאו להורג באי ב-1945. שני הסיפורים זה ליד זה, וזה לא נוח, ובגלל זה שווה לקרוא את שניהם. הגרסאות על מספר ההרוגים ב-1852 לא אחידות, ועיתון מקומי טוען שרבים מתו ממחלות ולא מירי.",
-    "מגיעים באוטובוס של קו קאבירה, אז נוח לרדת כאן בדרך למפרץ."
-   ],
-   "tip": "מצבות חרס מהקברים הישנים של הפועלים שמורות היום במוזיאון יאאיימה, ליד הנמל.",
-   "story": "ב-1852 הפליגה האונייה האמריקאית רוברט באון משיאמן לקליפורניה עם כ-400 פועלים סינים. על הסיפון גזרו להם את הצמות, וחולים הושלכו לים. הם מרדו, הרגו את הקפטן, והאונייה עלתה על שרטון מול אישיגאקי. אוניות בריטיות ואמריקאיות באו בעקבותיהם וצדו אותם בחוף. מתוך 380 שירדו, 172 הוחזרו לסין בשנה שאחר כך.",
-   "do": [
-    {
-     "t": "האנדרטה",
-     "x": "מקיפים אותה ומסתכלים על ציורי הקיר והגג."
-    },
-    {
-     "t": "שלט ההסבר",
-     "x": "קוראים על המרד ועל מה שקרה בחוף, בסדר הזה."
-    },
-    {
-     "t": "האנדרטה השנייה",
-     "x": "מוצאים בפארק את אבן הזיכרון לאירוע מ-1945."
-    }
-   ],
-   "best": "בדרך למפרץ קאבירה או ממנו. אחר הצהריים האור נופל מהים.",
-   "crowd": "תיירים עם רכב ותלמידים בטיולים. רגעים של שקט מוחלט ביניהם.",
-   "fitWhy": "היסטוריה שלא פוגשים במדריך, בלי הליכה.",
-   "access": "אוטובוס אזומה בקו קאבירה מהתחנה המרכזית של אישיגאקי, כ-20 דקות, תחנת 唐人の墓.",
-   "price": "בחינם",
-   "duration": "חצי שעה",
-   "hidden": true,
-   "sources": [
-    {
-     "title": "唐人墓 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%94%90%E4%BA%BA%E5%A2%93",
-     "lang": "ja"
-    },
-    {
-     "title": "唐人墓 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/%E5%94%90%E4%BA%BA%E5%A2%93",
-     "lang": "zh"
-    }
-   ]
-  },
-  {
-   "id": "ishigaki-yaima-village",
-   "name": {
-    "he": "כפר יאאיימה",
-    "local": "石垣やいま村",
-    "en": "Ishigaki Yaima Village"
-   },
-   "category": "animals",
-   "tags": [
-    "בתים היסטוריים",
-    "קופים",
-    "מנגרובים"
-   ],
-   "coords": [
-    24.4039,
-    124.14467
-   ],
-   "address": "沖縄県石垣市名蔵",
-   "fit": 4,
-   "fame": 2,
-   "touristy": 4,
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "checked": "2026-12-25",
-   "summary": "בתי עץ ישנים שהועברו לכאן, גן קופי סנאי ומדרך עץ מעל מנגרובים. תיירותי וחמוד, ונוח בדרך לקאבירה.",
-   "body": [
-    "זה פארק קטן ולא כפר אמיתי, וכדאי לבוא עם הציפייה הזאת. **ארבעה מהבתים** כאן רשומים כנכסי תרבות: הם נבנו בתחילת המאה העשרים בעיר, ופורקו והורכבו כאן.",
-    "החלק שבגללו הייתי באה הוא השילוב. אפשר לשבת במרפסת של בית ולשמוע סנשין, הגיטרה בת שלושת המיתרים, אחר כך להאכיל קופי סנאי במזון שקונים במקום, ולסיים על מדרך העץ מעל אזור ביצות מוגן, עם מנגרובים, סרטנים אדומים ודגים שקופצים בבוץ.",
-    "יש גם פעילויות בתשלום, כמו צביעת אריה שיסה, טיגון כדורי בצק סאטה אנדגי והשאלת בגד מסורתי. לא חייבים אף אחת. אם את מתכננת את טאקטומי, שם תראי בתים כאלה שאנשים גרים בהם, ואז הכפר הזה הוא בעיקר הקופים והביצה."
-   ],
-   "tip": "בכלוב ליד המתחם חי עיט נחשים מצויץ שנפגע בתאונת דרכים ולא יכול לחזור לטבע. זו הזדמנות נדירה לראות אחד מקרוב.",
-   "story": "המקום נפתח ב-1981 כגן פולקלור של חברת רכבות מהעיר נגויה, אלפיים קילומטרים מכאן. אחרי שהחברה יצאה מהעסק לקחו אותו מפעילים מהאי, ועד 2008 העבירו אליו עוד בתים והחליפו את שמו. אחד הבתים היה של ראש עיריית אישיגאקי, ואחר של נשיא אוניברסיטת ואסדה, שנולד באי.",
-   "do": [
-    {
-     "t": "הבתים",
-     "x": "עוברים מבית לבית, ויושבים איפה שמנגנים."
-    },
-    {
-     "t": "בית האיכר",
-     "x": "מחפשים את ההדגמה של באפלו שמסובב מסחטת עץ לקנה סוכר."
-    },
-    {
-     "t": "קופי הסנאי",
-     "x": "קונים את המזון המיוחד בכניסה לגן, ומחזיקים את התיק סגור."
-    },
-    {
-     "t": "מדרך המנגרובים",
-     "x": "יוצאים לדק ומסתכלים למטה על הבוץ, שם נמצאים החיים."
-    }
-   ],
-   "best": "בבוקר, כשהקופים ערים ולפני אוטובוסי הטיולים. למנגרובים עדיף בשפל.",
-   "crowd": "משפחות יפניות, קבוצות מאורגנות ותיירים מטאיוואן ומקוריאה.",
-   "fitWhy": "חיות, בתים וטבע בהליכה קלה. פחות אמיתי מטאקטומי.",
-   "access": "אוטובוס אזומה בקו קאבירה מהתחנה המרכזית, כ-30 דקות, תחנת やいま村入口.",
-   "hours": "9:00-17:30, כניסה אחרונה 17:00",
-   "duration": "שעה וחצי",
-   "sources": [
-    {
-     "title": "石垣やいま村 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%9E%A3%E3%82%84%E3%81%84%E3%81%BE%E6%9D%91",
-     "lang": "ja"
-    },
-    {
-     "title": "名蔵アンパル - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E8%94%B5%E3%82%A2%E3%83%B3%E3%83%91%E3%83%AB",
-     "lang": "ja"
-    }
-   ]
-  },
-  {
-   "id": "ishigaki-minsa",
-   "name": {
-    "he": "סדנת אריגת מינסה",
-    "local": "みんさー工芸館",
-    "en": "Minsa Weaving Workshop"
-   },
-   "category": "workshop",
-   "tags": [
-    "אריגה",
-    "מזכרת",
-    "מוקה גשם"
-   ],
-   "coords": [
-    24.33851,
-    124.16326
-   ],
-   "address": "沖縄県石垣市登野城909",
-   "fit": 5,
-   "fame": 2,
-   "touristy": 3,
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "checked": "2026-12-25",
-   "summary": "שעה על נול יד, ואת יוצאת עם תחתית או מפית בדוגמה שנשים ביאאיימה ארגו כהבטחת אהבה.",
-   "body": [
-    "אם את רוצה להביא מהאיים משהו שעשית בעצמך, זה המקום. באולם המלאכה של אזאמיה יש **שלושה מסלולים על נול יד**: תחתית כוס ב-¥2,000 בתוך 20-30 דקות, מפה קטנה ב-¥3,500 בתוך 40-50 דקות, ומפה גדולה ב-¥4,500 שלוקחת עד שעה וחצי. יש גם תחתית מחוטים ממוחזרים ב-¥4,000.",
-    "התחתית מספיקה לגמרי: מבינים את הקצב, וזה נכנס לכיס. מזמינים מראש בטלפון או באתר.",
-    "זה פתוח כל יום, ולכן זה הקלף ליום של גשם או לבוקר שבו הסירות מבוטלות. גם בלי לארוג שווה להיכנס ולהבין את הדוגמה, ואז מזהים אותה בכל האי, מהמדרכות ועד ארנקים. אריג מקורי עולה הרבה, ולא כל מה שנמכר ברחוב עם הדוגמה נארג ביד."
-   ],
-   "tip": "כשקונים אריג, שואלים אם נארג ביד. הדוגמה מודפסת גם על מזכרות זולות, והן משהו אחר.",
-   "story": "מינסה פירושו בערך רצועה צרה מכותנה. לפי המנהג, אישה שקיבלה הצעה מגבר לא ענתה במילים אלא ארגה לו אבנט. חמישה ריבועים כהים מסמלים 'לתמיד', ארבעה מסמלים 'עולם', ופסים קטנים בצדדים, שנקראים רגלי הנדל, מבקשים ממנו לבוא לעתים קרובות. כלומר: בוא אליי שוב ושוב, לעד. זה נולד בתקופה שבה הבעל היה מבקר בבית אשתו.",
-   "do": [
-    {
-     "t": "להבין את הדוגמה",
-     "x": "לפני שיושבים לנול, מחפשים את החמישה, הארבעה ורגלי הנדל."
-    },
-    {
-     "t": "לבחור צבעים",
-     "x": "בוחרים חוטים. כחול אינדיגו הוא המסורתי."
-    },
-    {
-     "t": "לארוג",
-     "x": "מתחילים לאט, והמדריכות מתקנות. הקצוות הם החלק הקשה."
-    },
-    {
-     "t": "החנות",
-     "x": "מסתכלים על אבנטים שנארגו ביד כדי לראות לאן זה יכול להגיע."
-    }
-   ],
-   "best": "בבוקר ביום חול, ובהזמנה מראש.",
-   "crowd": "תיירים יפנים, זוגות ומשפחות. בימי גשם מתמלא.",
-   "fitWhy": "סדנה עם סיפור, קצרה ובמחיר סביר.",
-   "access": "אוטובוס מקומי לתחנת みんさー工芸館前, ומשם דקה ברגל.",
-   "price": "מ-¥2,000 לתחתית",
-   "priceAmount": 2000,
-   "hours": "9:00-18:00, כל השנה",
-   "duration": "חצי שעה עד שעה וחצי",
-   "rain": true,
-   "sources": [
-    {
-     "title": "あざみ屋本店 みんさー工芸館 - おきなわ物語",
-     "url": "https://www.okinawastory.jp/spot/1043",
-     "lang": "ja"
-    },
-    {
-     "title": "八重山ミンサー - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E9%87%8D%E5%B1%B1%E3%83%9F%E3%83%B3%E3%82%B5%E3%83%BC",
-     "lang": "ja"
-    }
-   ]
-  },
-  {
-   "id": "iriomote-nakama",
-   "name": {
-    "he": "שייט במנגרובים בנהר נאקאמה",
-    "local": "仲間川マングローブクルーズ",
-    "en": "Nakama River Mangrove Cruise"
-   },
-   "category": "photo",
-   "tags": [
-    "טבע",
-    "שייט",
-    "אירימוטה"
-   ],
-   "coords": [
-    24.2719,
-    123.88411
-   ],
-   "address": "沖縄県八重山郡竹富町南風見仲",
-   "fit": 4,
-   "fame": 4,
-   "touristy": 4,
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "checked": "2026-12-25",
-   "summary": "סירה איטית בתוך יער המנגרובים הגדול ביפן, בלי ללכת כמעט צעד. כך רואים את אירימוטה בלי לטפס.",
-   "body": [
-    "אירימוטה היא אי של ג'ונגל: תשעים אחוז ממנה יער. רוב מה שמוכרים עליה הוא חתירה ומפלים, וזה לא בשבילך. **שייט בנהר נאקאמה** הוא הדרך הרגועה: יושבים בסירה מקורה יחסית, והיער עובר משני הצדדים.",
-    "בחלק התחתון של הנהר נמצא שטח המנגרובים הגדול ביפן, והוא שמורה. רואים שורשים באוויר, עצים שגדלים במים מליחים, ולפעמים עופות. את החתול הבר של אירימוטה כמעט בטוח לא תראי, הוא פעיל בעיקר כשאת לא שם.",
-    "הכי פשוט לקנות מאישיגאקי טיול יום שכולל סירה הלוך ושוב, אוטובוס באי, את השייט ואת האי יובו. חבילה כזו עם ארוחת צהריים יכולה לעלות סביב ¥16,000, ויש גם גרסאות חצי יום, אז משווים. זה היום היקר ביותר ברשימה, חוץ מהטיסות."
-   ],
-   "tip": "קחי את המסלול דרך נמל אוהארה במזרח. בחורף, כשיש רוח צפון, קו אוּאֶהארה (上原) שבצפון מתבטל לא מעט.",
-   "story": "ליד שפך הנהר היו פעם כפרים של מתיישבים מהאיים הקטנים, שנשלחו לכאן ב-1711. המלריה חיסלה אותם, ושניהם ננטשו. אנשי האיים המשיכו לבוא בסירה לעבד אורז ולכרות עצים, ולחזור לישון בבית. רק באמצע המאה העשרים נוסדו על שתי הגדות הכפרים שרואים היום, אוהארה ואוטומי.",
-   "do": [
-    {
-     "t": "נמל אוהארה",
-     "x": "יורדים מהסירה מאישיגאקי וממשיכים לרציף השייט."
-    },
-    {
-     "t": "להתיישב בצד",
-     "x": "בוחרים מקום בדופן, כדי לצלם שורשים בלי ראשים בפריים."
-    },
-    {
-     "t": "בדרך במעלה",
-     "x": "מחפשים את מדרון דקלי יאאיימה, גן טבעי מוגן."
-    },
-    {
-     "t": "בדרך חזרה",
-     "x": "שמים את המצלמה בצד לכמה דקות ומקשיבים."
-    }
-   ],
-   "best": "בשפל רואים יותר שורשים, ובגאות הסירה מגיעה רחוק יותר. בדקי לפי התאריך.",
-   "crowd": "קבוצות טיולי יום מאישיגאקי, יפנים וזרים.",
-   "fitWhy": "טבע גדול בלי מאמץ, אבל לא זול.",
-   "access": "סירה מהירה מאישיגאקי לנמל אוהארה (大原港), כ-35-40 דקות, או טיול יום מאורגן.",
-   "price": "¥2,520 סירה לכיוון לאוהארה, או טיול משולב סביב ¥16,000",
-   "priceAmount": 16000,
-   "duration": "יום שלם",
-   "sources": [
-    {
-     "title": "仲間川 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E4%BB%B2%E9%96%93%E5%B7%9D",
-     "lang": "ja"
-    },
-    {
-     "title": "西表島 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E8%A1%A8%E5%B3%B6",
-     "lang": "ja"
-    },
-    {
-     "title": "西表島と由布島の日帰りコース",
-     "url": "https://book.yaeyama.co.jp/top/products/0d3302d4-0be2-5ea3-8aad-a3d6f0dad4e3?lng=ja-JP",
-     "lang": "ja"
-    }
-   ]
-  },
-  {
-   "id": "iriomote-yubu",
-   "name": {
-    "he": "האי יובו ועגלת הבאפלו",
-    "local": "由布島水牛車",
-    "en": "Yubu Island Water Buffalo Cart"
-   },
-   "category": "animals",
-   "tags": [
-    "באפלו",
-    "גן",
-    "אירימוטה"
-   ],
-   "coords": [
-    24.34278,
-    123.93361
-   ],
-   "address": "沖縄県八重山郡竹富町古見687",
-   "fit": 3,
-   "fame": 3,
-   "touristy": 5,
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "checked": "2026-12-25",
-   "summary": "עגלה שבאפלו מושך על פני ים רדוד, אל אי זעיר שכולו גן טרופי. תיירותי לגמרי, ומוזר בצורה נחמדה.",
-   "body": [
-    "בין אירימוטה לאי יובו יש חצי קילומטר של מים בגובה הברך, ובאפלו מושך על פניהם עגלה עמוסת אנשים. **הדרך היא העניין**: עשר עד חמש עשרה דקות איטיות מאוד.",
-    "באי עצמו גן בוטני של דקלים, פרחים ופינות צילום. ההיקף שלו שני קילומטרים, שטוח לגמרי, ושעה מספיקה. ביום עמוס מגיעים אליו יותר מאלף איש, אז אל תצפי לאי בודד.",
-    "שאלת הבאפלו אמיתית: אם לא נוח לך שחיה מושכת עשרים תיירים בשמש, אפשר לחצות ברגל כשהמים נמוכים ושקטים, או לדלג על כל היום הזה ולהשקיע בטאקטומי. אם את כן הולכת, זה משתלב היטב עם השייט בנאקאמה באותה חבילה."
-   ],
-   "tip": "יש באי הרבה יותר באפלו מתושבים, ושמונה אנשים רשומים בו. שווה לשאול את העגלון איך קוראים לבאפלו שלך.",
-   "story": "איכרים מהאיים טאקטומי וקורושימה בנו כאן סוכות כדי לא לישון באירימוטה, שהייתה נגועה במלריה. אחרי המלחמה קם כאן כפר עם בית ספר ויותר ממאה תושבים. בספטמבר 1969 טייפון כיסה את האי כולו במים, ורוב המשפחות עברו לצד השני. מעטים נשארו, שתלו דקלים אחד אחד, וב-1981 פתחו את הגן.",
-   "do": [
-    {
-     "t": "העגלה",
-     "x": "יושבים בצד שממנו רואים את הבאפלו והמים."
-    },
-    {
-     "t": "הגן",
-     "x": "מקיפים את האי בשביל, לאט."
-    },
-    {
-     "t": "בריכת הבאפלו",
-     "x": "מסתכלים על מי שלא בתור לעבודה."
-    }
-   ],
-   "best": "בבוקר המוקדם או אחר הצהריים, מחוץ לשעות של קבוצות היום.",
-   "crowd": "קבוצות מאורגנות, משפחות ותיירים זרים. זה אחד המוקדים העמוסים באירימוטה.",
-   "fitWhy": "חמוד ומצטלם, אבל מתוזמר לתיירים.",
-   "access": "אוטובוס מנמל אוהארה לתחנת 由布水牛車乗場, כ-23 דקות, ומשם בעגלה. או בטיול מאורגן.",
-   "duration": "שעה וחצי",
-   "sources": [
-    {
-     "title": "由布島 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E7%94%B1%E5%B8%83%E5%B3%B6",
-     "lang": "ja"
-    },
-    {
-     "title": "西表島と由布島の日帰りコース",
-     "url": "https://book.yaeyama.co.jp/top/products/0d3302d4-0be2-5ea3-8aad-a3d6f0dad4e3?lng=ja-JP",
-     "lang": "ja"
-    }
-   ]
-  },
-  {
-   "id": "kohama-island",
-   "name": {
-    "he": "האי קוהאמה",
-    "local": "小浜島",
-    "en": "Kohama Island"
-   },
-   "category": "village",
-   "tags": [
-    "קנה סוכר",
-    "אופניים",
-    "תצפית"
-   ],
-   "coords": [
-    24.34111,
-    123.98083
-   ],
-   "address": "沖縄県八重山郡竹富町小浜",
-   "fit": 3,
-   "fame": 3,
-   "touristy": 2,
-   "effort": "medium",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    11,
-    12
-   ],
-   "checked": "2026-12-25",
-   "summary": "אי חקלאי של שדות ומרעה, חצי שעה בסירה. שקט מטאקטומי, עם גבעה שממנה רואים את כל האיים.",
-   "body": [
-    "קוהאמה מתאים למי שכבר ראתה את טאקטומי ורוצה אי **בלי עגלות ובלי תורים**. יש בו כפר קטן, שדות, פרות ושני מתחמי נופש, וזהו.",
-    "הנקודה המרכזית היא אופדאקי, הגבעה הגבוהה באי, 99 מטר. המדרגות אליה קצרות אבל תלולות, ומלמעלה רואים את רוב איי יאאיימה. יש גם כביש בין שדות שנקרא שוגר רואד, מהסדרה ששודרה כאן, אם כי היום יש בו יותר מרעה מקנה סוכר.",
-    "אין אוטובוס ציבורי באי מאז 2007, והאי גבעי, אז משכירים אופניים חשמליים ליד הנמל. אם רכיבה בעליות לא באה לך טוב, זה לא האי שלך. אין כאן שום דבר שאסור לפספס, וזה בדיוק מה שנעים בו."
-   ],
-   "tip": "בית משפחת אוֹמוֹרי, שבסדרה שימש כבית הגיבורה, הוא בית אמיתי מ-1915. מסתכלים מהרחוב בלבד.",
-   "story": "ב-2001 שידרה הטלוויזיה הציבורית היפנית את 'צ'וראסאן', דרמת בוקר על בחורה מקוהאמה, וכל יפן למדה פתאום איפה האי. הוא יושב בלב ארכיפלג יאאיימה, ולכן קוראים לו הטבור של יאאיימה. על החוף עדיין יש חומות אבן באורך של כקילומטר, מלכודות שבהן הדגים נשארו כשהים ירד.",
-   "do": [
-    {
-     "t": "אופניים בנמל",
-     "x": "שוכרים חשמליים ליד הרציף ושואלים מתי להחזיר."
-    },
-    {
-     "t": "אופדאקי",
-     "x": "עולים במדרגות לתצפית, לאט."
-    },
-    {
-     "t": "הכפר",
-     "x": "עוברים ברחובות בין חומות האבן, בלי להיכנס לחצרות."
-    },
-    {
-     "t": "שוגר רואד",
-     "x": "רוכבים בדרך חזרה לנמל."
-    }
-   ],
-   "best": "ביום בהיר, לתצפית. בסירה של הבוקר.",
-   "crowd": "אורחי הנופשונים ומעט מטיילים יומיים.",
-   "fitWhy": "כפר ושקט, אבל צריך לדווש בעליות.",
-   "access": "סירה מהירה מנמל אישיגאקי, 25-30 דקות, כמה הפלגות ביום.",
-   "price": "סירה ¥1,720 לכיוון, ¥3,340 הלוך ושוב",
-   "priceAmount": 3340,
-   "duration": "חצי יום",
-   "sources": [
-    {
-     "title": "小浜島 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B5%9C%E5%B3%B6",
-     "lang": "ja"
-    },
-    {
-     "title": "石垣島の離島への行き方と運賃",
-     "url": "https://ishigakijima-rentacar.com/ishigaki-islands/",
-     "lang": "ja"
-    }
-   ]
-  },
-  {
-   "id": "hateruma-island",
-   "name": {
-    "he": "האי האטרומה",
-    "local": "波照間島",
-    "en": "Hateruma Island"
-   },
-   "category": "village",
-   "tags": [
-    "הכי דרומי",
-    "כוכבים",
-    "קנה סוכר"
-   ],
-   "coords": [
-    24.05917,
-    123.7825
-   ],
-   "address": "沖縄県八重山郡竹富町波照間",
-   "fit": 3,
-   "fame": 3,
-   "touristy": 2,
-   "effort": "medium",
-   "months": [
-    4,
-    5,
-    6,
-    10,
-    11
-   ],
-   "checked": "2026-12-25",
-   "summary": "האי המיושב הדרומי ביותר ביפן: שדות קנה, כמה מאות תושבים וים בצבע שקשה להאמין לו. ההגעה לא מובטחת.",
-   "body": [
-    "זה הסוף של יפן, תרתי משמע, ולהגיע אליו הוא חצי מהסיפור. הסירה המהירה יוצאת לים פתוח ומתנדנדת חזק, ובחורף היו חודשים שבהם **יותר מחצי ההפלגות בוטלו**. ספינה גדולה יותר שהוכנסה ב-2017 שיפרה את המצב, אבל לא פתרה.",
-    "לכן שני כללים: לא ביום שלפני טיסה, ועם כדור נגד בחילה. באי אין אוטובוסים ואין מוניות. מינואר 2026 יש הסעה חינם מהנמל למרכז למגיעים בסירה, ושאר הדרכים הן אופניים מושכרים או טיול מאורגן.",
-    "מה יש שם: חוף נישי הלבן (בלי מציל, ועם זרמים שכבר הטביעו), אנדרטת הנקודה הדרומית, ובלילה שמיים חשוכים שבהם אפשר לראות את צלב הדרום. את השמיים האלה מקבלים רק אם ישנים באי."
-   ],
-   "tip": "מצפה הכוכבים באי סגור מ-2022. את השמיים רואים בחינם מכל מקום רחוק מאור.",
-   "story": "באי אין נחל, והמים היו תמיד בעיה: שתו מי גשם שנאגרו, ומתקן התפלה קבוע הגיע רק בעשורים האחרונים. היום רוב השדות הם קנה סוכר, ובקציר השכנים עובדים בקבוצות, בשיטה שנקראת יוימארו, עזרה הדדית. בחג האובון יוצאות תהלוכות מכל כפר אל מרכז האי, בטקס שנקרא מושאמה.",
-   "do": [
-    {
-     "t": "מהנמל למרכז",
-     "x": "עולים להסעה או שוכרים אופניים."
-    },
-    {
-     "t": "הכפר",
-     "x": "עוברים בין בתים נמוכים וחומות אבן."
-    },
-    {
-     "t": "חוף נישי",
-     "x": "מסתכלים על המים. מי שנכנסת, רק עם עוד אנשים וקרוב לחוף."
-    },
-    {
-     "t": "הנקודה הדרומית",
-     "x": "בקצה הדרומי של האי, עם האבנים ושלט הציון."
-    }
-   ],
-   "best": "באביב ובסתיו, כשהים רגוע יחסית.",
-   "crowd": "מטיילים יפנים, הרבה מהם לבדם. פחות מעשירית ממספר המבקרים בטאקטומי.",
-   "fitWhy": "רחוק ואמיתי, אבל תלוי לגמרי בים.",
-   "access": "סירה מהירה של אנאיי מאישיגאקי, כ-60-90 דקות, שלוש ביום; ספינת משא איטית בימי שלישי, חמישי ושבת.",
-   "price": "¥4,990 לכיוון, ¥9,670 הלוך ושוב",
-   "priceAmount": 9670,
-   "duration": "יום שלם או לילה",
-   "hidden": false,
-   "safety": "אין מציל בחופים, והיו טביעות. ביטולי סירה יכולים להשאיר אותך בלילה באי.",
-   "sources": [
-    {
-     "title": "波照間島 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%B3%A2%E7%85%A7%E9%96%93%E5%B3%B6",
-     "lang": "ja"
-    },
-    {
-     "title": "石垣島の離島への行き方と運賃",
-     "url": "https://ishigakijima-rentacar.com/ishigaki-islands/",
-     "lang": "ja"
-    }
-   ]
-  },
-  {
-   "id": "yonaguni-island",
-   "name": {
-    "he": "האי יונאגוני",
-    "local": "与那国島",
-    "en": "Yonaguni Island"
-   },
-   "category": "village",
-   "tags": [
-    "הכי מערבי",
-    "מצוקים",
-    "אווהאמורי"
-   ],
-   "coords": [
-    24.46714,
-    122.97976
-   ],
-   "address": "沖縄県八重山郡与那国町",
-   "fit": 2,
-   "fame": 3,
-   "touristy": 2,
-   "effort": "medium",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11
-   ],
-   "checked": "2026-12-25",
-   "summary": "הקצה המערבי של יפן, קרוב לטאיוואן: מצוקים, משקה של 60 אחוז ואגדות קשות. יפה למי שכבר ראתה את השאר.",
-   "body": [
-    "יונאגוני הוא אי לאנשים שרוצים **להגיע לקצה**. 28 קילומטרים רבועים, כ-1,700 תושבים, ומצוקים שהים מכה בהם. הוא רחוק מטוקיו יותר מכל מקום אחר ביפן.",
-    "לשם טסים מנאהה או מאישיגאקי. יש גם מעבורת מאישיגאקי פעמיים בשבוע. באי פועל אוטובוס עירוני שמקיף אותו, אז אפשר בלי רכב, אבל צריך לבנות את היום סביב השעות שלו.",
-    "יש שם שלוש נקודות: אבן הנקודה המערבית ביותר בנישיזאקי, הנקיק קוברה בארי, ותעשיית האווהאמורי. כאן מייצרים את הנאסאקי, משקה בן שישים אחוזים שלא מייצרים בשום מקום אחר ביפן, בבקבוקים עטופים בעלי דקל. את המבנים התת-ימיים שהאי מפורסם בהם רואים בעיקר צוללנים.",
-    "ביחס למחיר ולדרך, זה כמעט בטוח לא ראשון ברשימה."
-   ],
-   "tip": "נאסאקי חזק מאוד. טועמים טיפה, לא כוסית, ובודקים את כללי הנוזלים לפני שמכניסים בקבוק למזוודה.",
-   "story": "בקוברה בארי, נקיק בסלע ברוחב שלושה וחצי מטרים ובעומק שבעה, מספרת אגדה על ימי המס הכבד: נשים בהיריון הוכרחו לקפוץ מעליו, ורק מי שעברה נשארה לחיות וללדת. אין לדעת כמה מזה קרה באמת, אבל האי זוכר את זה כך. בשנים האחרונות הוצב באי בסיס של כוחות ההגנה, והחיילים ומשפחותיהם הם חלק ניכר מהתושבים.",
-   "do": [
-    {
-     "t": "נישיזאקי",
-     "x": "אבן הציון של המערב, וביום צלול מאוד מחפשים את הרי טאיוואן באופק."
-    },
-    {
-     "t": "קוברה בארי",
-     "x": "עומדים ליד הנקיק. בלי להתקרב לקצה ברוח."
-    },
-    {
-     "t": "מזקקה",
-     "x": "שואלים בכפר איפה אפשר לקנות בקבוק ישירות מהיצרן."
-    }
-   ],
-   "best": "באביב ובסתיו. בחורף רוח חזקה.",
-   "crowd": "צוללנים, חובבי קצוות ומעט תיירים. רוב היום ריק.",
-   "fitWhy": "רחוק ויקר, ומה שהופך אותו למפורסם הוא צלילה.",
-   "access": "טיסה של RAC מנאהה או מאישיגאקי, או מעבורת מאישיגאקי פעמיים בשבוע. באי אוטובוס עירוני.",
-   "duration": "יום עד יומיים",
-   "safety": "אסור לישון בחוץ או ברכב. מצוקים בלי מעקה.",
-   "sources": [
-    {
-     "title": "与那国島 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E4%B8%8E%E9%82%A3%E5%9B%BD%E5%B3%B6",
-     "lang": "ja"
-    },
-    {
-     "title": "Yonaguni - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Yonaguni",
-     "lang": "en"
-    }
-   ]
-  },
-  {
-   "id": "miyako-hennazaki",
-   "name": {
-    "he": "כף היגאשי הנאזאקי",
-    "local": "東平安名崎",
-    "en": "Higashi-Hennazaki"
-   },
-   "category": "photo",
-   "tags": [
-    "כף",
-    "מגדלור",
-    "זריחה"
-   ],
-   "coords": [
-    24.71917,
-    125.46861
-   ],
-   "address": "沖縄県宮古島市城辺保良",
-   "fit": 3,
-   "fame": 3,
-   "touristy": 3,
-   "effort": "medium",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "checked": "2026-12-25",
-   "summary": "לשון סלע באורך שני קילומטרים עם מגדלור בקצה, וים משני הצדדים. הנוף הידוע של מיאקו.",
-   "body": [
-    "הכף יוצא מהפינה הדרום-מזרחית של מיאקו: **שני קילומטרים**, במקומות רק מאה וכמה מטרים רוחב, שטוח מלמעלה וצוקים מסביב. הרוח לא נותנת לעצים לגדול, ולכן שום דבר לא מסתיר.",
-    "מגדלור פתוח לביקור עומד בקצה, ומלמעלה רואים ים כמעט מכל כיוון, ואפשר להבין למה אומרים שהאופק עגול. ההליכה שטוחה וקלה.",
-    "הקושי הוא להגיע. זה הקצה הרחוק מהעיר, והאוטובוסים דלילים. לפני שאת מתכננת, בדקי את לוח הזמנים של קווי דרום-מזרח בתחנה או אצל החברה, ואם השעות לא מסתדרות, מונית או סיור מאורגן. אפשר גם לוותר: מי שראתה מצוקים בג'ג'ו לא תפסיד הרבה. מי שאוהבת לעמוד בקצה של משהו, כן."
-   ],
-   "tip": "באפריל ובמאי כל הכף מתמלא בשושנים לבנות. זו העונה שבגללה באים.",
-   "story": "הסלעים הענקיים שמפוזרים בים ליד הקצה לא נפלו מהצוק. לפי ההסבר המקובל, הצונאמי של 1771, שהכה את יאאיימה ואת מיאקו ברעידת אדמה גדולה, ורעידות לפניו, השליכו אותם לשם. השם המקומי, אגארי פיאונה, אומר בערך הכף המזרחי שדומה לנחש, על שם הצורה הארוכה והדקה.",
-   "do": [
-    {
-     "t": "השביל",
-     "x": "הולכים מהבסיס לקצה, ומסתכלים לשני הצדדים."
-    },
-    {
-     "t": "סלעי הצונאמי",
-     "x": "מחפשים אותם בים מהמעקה."
-    },
-    {
-     "t": "המגדלור",
-     "x": "עולים אם הוא פתוח ואם המדרגות לא מפריעות."
-    }
-   ],
-   "best": "בזריחה אם ישנים קרוב, אחרת בבוקר. ביום סוער הרוח כאן חזקה מאוד.",
-   "crowd": "תיירים יפנים וזרים עם רכב. ברגל ובאוטובוס מגיעים מעטים.",
-   "fitWhy": "נוף גדול והליכה קלה, אבל ההגעה מסובכת.",
-   "access": "אוטובוסים מקומיים לאזור בורה נדירים. בלי רכב עדיף מונית או סיור מאורגן.",
-   "duration": "שעה במקום",
-   "safety": "צוקים ורוח. לא יורדים מהשביל.",
-   "sources": [
-    {
-     "title": "東平安名岬 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B9%B3%E5%AE%89%E5%90%8D%E5%B2%AC",
-     "lang": "ja"
-    },
-    {
-     "title": "Higashi-hennazaki - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Higashi-hennazaki",
-     "lang": "en"
-    }
-   ]
-  },
-  {
-   "id": "miyako-irabu-bridge",
-   "name": {
-    "he": "גשר אירבו",
-    "local": "伊良部大橋",
-    "en": "Irabu Bridge"
-   },
-   "category": "photo",
-   "tags": [
-    "גשר",
-    "ים",
-    "שימוג'י"
-   ],
-   "coords": [
-    24.79917,
-    125.23333
-   ],
-   "address": "沖縄県宮古島市平良久貝",
-   "fit": 3,
-   "fame": 4,
-   "touristy": 4,
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "checked": "2026-12-25",
-   "summary": "שלושה וחצי קילומטרים של גשר מעל מים טורקיז, בחינם. רואים אותו באוטובוס בדרך לאי אירבו.",
-   "body": [
-    "זה הדבר המצולם ביותר במיאקו היום. **3,540 מטר**, הגשר הארוך ביפן שלא גובים עליו תשלום. הוא מתעקל ועולה באמצע כדי לתת לאוניות לעבור, ומהנקודה הגבוהה הזאת הים נראה הכי טוב.",
-    "בלי רכב הדרך לחצות אותו היא באוטובוס: קו של חברת קיוואה מהעיר לאי אירבו, או קווי שדה התעופה שימוג'י, שאליו מגיעות טיסות מסיאול. לא כדאי ללכת אותו ברגל: זה ארוך, בלי צל, ורוח חזקה. באמצע גם אסור לעצור עם רכב, אם כי רבים עושים את זה.",
-    "את התמונה של הגשר כולו מקבלים מהחוף בצד מיאקו, לא מעליו. אם את טסה לשימוג'י, קחי מקום בחלון באוטובוס וכבר קיבלת את רוב מה שיש לו לתת."
-   ],
-   "tip": "אם את נוחתת בשימוג'י, האוטובוס לעיר עולה כ-¥600 ועובר על הגשר. זה הסיור הכי זול במיאקו.",
-   "story": "לפני 2015 הגיעו לאירבו רק בסירה. הבנייה התחילה ב-2006 והסתיימה בינואר 2015, בעלות של כ-40 מיליארד ין. הגשר לא רק מחבר אנשים: לצידו עובר צינור שמביא לאירבו מים מהסכרים התת-קרקעיים של מיאקו, אי שאין בו נהרות. לתושבי אירבו זה קיצור דרך לבית חולים ולבית ספר, ולא אטרקציה.",
-   "do": [
-    {
-     "t": "מבט מהחוף",
-     "x": "בצד מיאקו, מוצאים נקודה שממנה רואים את כל הקשת."
-    },
-    {
-     "t": "לחצות באוטובוס",
-     "x": "יושבים בצד החלון, ומחכים לעלייה באמצע."
-    },
-    {
-     "t": "באירבו",
-     "x": "יורדים בכפר הנמל סאראהאמה, מסתובבים וחוזרים באוטובוס הבא."
-    }
-   ],
-   "best": "ביום שמשי כשהשמש גבוהה. בשמיים אפורים הצבע נעלם.",
-   "crowd": "תיירים יפנים וזרים עם רכב שכור, ותושבים שנוסעים לעבודה.",
-   "fitWhy": "יפה וקל, בלי להשקיע יום.",
-   "access": "אוטובוס מתחנות בעיר היראראה (平良) לאירבו, או קווי שדה התעופה שימוג'י, כ-¥600.",
-   "price": "הגשר בחינם",
-   "duration": "שעה-שעתיים",
-   "sources": [
-    {
-     "title": "伊良部大橋 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%89%AF%E9%83%A8%E5%A4%A7%E6%A9%8B",
-     "lang": "ja"
-    },
-    {
-     "title": "宮古島の路線バス",
-     "url": "https://kaeru-miyakojima.com/transit-bus/",
-     "lang": "ja"
-    }
-   ]
-  },
-  {
-   "id": "miyako-harimizu",
-   "name": {
-    "he": "היראראה: מקדש היער הרימיזו",
-    "local": "漲水御嶽",
-    "en": "Harimizu Utaki"
-   },
-   "category": "history",
-   "tags": [
-    "אגדה",
-    "עיר עתיקה",
-    "ליד הנמל"
-   ],
-   "coords": [
-    24.80736,
-    125.27961
-   ],
-   "address": "沖縄県宮古島市平良字西里",
-   "fit": 4,
-   "fame": 2,
-   "touristy": 1,
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "checked": "2026-12-25",
-   "summary": "חורשת תפילה קטנה ליד הנמל, שבה לפי האגדה ירדו האלים למיאקו. לידה רחוב נישיזאטו, לארוחת ערב.",
-   "body": [
-    "בקצה מרכז העיר היראראה, ליד הנמל, עומד שער קטן וחומת אבן ישנה. זה **המקום שאליו ירדו, לפי האמונה, שני אלי הבריאה** של מיאקו. הוא קטן מאוד, ובעשר דקות ראית אותו.",
-    "מה שעושה אותו שווה הוא ההקשר. אוטאקי באוקינאווה אינו מקדש עם פסלים אלא מקום של עצים ואבנים, ואנשים באים לכאן להתפלל עד היום. אז בשקט, ובלי לצלם מי שמתפלל.",
-    "משם מטפסים קצת לרחובות העיר. רחוב נישיזאטו הוא ציר המסעדות, החנויות והאיזקאיות, והמקום ההגיוני לאכול סובה מיאקו, שבה לפי המנהג המקומי התוספות מסתתרות מתחת לאטריות. בחרי מקום שיושבים בו תושבים."
-   ],
-   "tip": "ליד החורשה יש דרך אבן ישנה, מוגנת גם היא. שווה לרדת ולעלות בה במקום בכביש.",
-   "story": "לפי הסיפור, בת של זוג מכובדים נכנסה להריון ממבקר לילי. אביה גילה שהמבקר הוא נחש גדול שגר במערה שבחורשה. הנחש הופיע בחלומה ואמר שהוא האל שברא את האי. נולדו שלוש בנות, ובגיל שלוש הן רצו אליו בלי פחד וחיבקו אותו. הוא בכה משמחה, הפך אותן לשומרות האי ועלה לשמיים.",
-   "do": [
-    {
-     "t": "השער והחומה",
-     "x": "את החומה הדרומית בנה שליט מקומי אחרי ניצחון בקרב ב-1500."
-    },
-    {
-     "t": "דרך האבן",
-     "x": "הולכים בה מהחורשה למעלה."
-    },
-    {
-     "t": "רחוב נישיזאטו",
-     "x": "ממשיכים אליו לקראת ערב, ובוחרים מקום לאכול."
-    }
-   ],
-   "best": "אחר הצהריים, כדי להמשיך ממנה לארוחת ערב.",
-   "crowd": "תושבים שבאים להתפלל, ומעט מטיילים.",
-   "fitWhy": "אגדה, היסטוריה ואוכל באותה הליכה.",
-   "access": "כמה דקות ברגל מנמל היראראה וממרכז העיר. משדה התעופה מיאקו, אוטובוס או מונית קצרה.",
-   "price": "בחינם",
-   "duration": "חצי שעה, ועם ארוחה ערב",
-   "hidden": true,
-   "eat": [
-    {
-     "he": "סובה מיאקו",
-     "local": "宮古そば",
-     "x": "מרק קל ואטריות חיטה, ברוב המקרים עם חזיר. מחפשים במסעדות שברחוב נישיזאטו."
-    }
-   ],
-   "sources": [
-    {
-     "title": "漲水御嶽 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%BC%B2%E6%B0%B4%E5%BE%A1%E5%B6%BD",
-     "lang": "ja"
-    },
-    {
-     "title": "宮古島市 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%8F%A4%E5%B3%B6%E5%B8%82",
-     "lang": "ja"
-    }
-   ]
-  },
-  {
-   "id": "miyako-jofu",
-   "name": {
-    "he": "מרכז הג'ופו של מיאקו",
-    "local": "宮古島市伝統工芸品センター",
-    "en": "Miyako Jofu Craft Centre"
-   },
-   "category": "workshop",
-   "tags": [
-    "אריגה",
-    "בד",
-    "חינם"
-   ],
-   "coords": [
-    24.76261,
-    125.32117
-   ],
-   "address": "沖縄県宮古島市上野野原1190-188",
-   "fit": 4,
-   "fame": 2,
-   "touristy": 2,
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "checked": "2026-12-25",
-   "summary": "איפה שמבינים למה בד אחד לוקח חודשיים: מרכז קטן וחינם לאריג הרמי הדק של מיאקו.",
-   "body": [
-    "מיאקו ג'ופו הוא אריג קיץ מסיבי רמי (צמח ממשפחת הסרפד), דק ומבריק עד כדי כך שקשה להאמין שזה צמח. ביפן אומרים **במזרח אצ'יגו, במערב מיאקו**, כשמדברים על שני הבדים הטובים ביותר מהסוג הזה.",
-    "המרכז הוא המקום ללמוד את ההיסטוריה והמלאכה ולקנות מוצרים, והכניסה חינם. בגד שלם מהבד הזה יקר מאוד, אבל יש פריטים קטנים. אם מישהי אורגת כשתגיעי, תעמדי ותסתכלי: את רוב החוטים קורעים ומחברים ביד, וזה החלק שאף מכונה לא עושה.",
-    "בלי רכב הוא לא נוח: הוא באזור חקלאי באמצע האי. כדאי לקחת מונית, או לבדוק קו אוטובוס לכיוון אואנו. אם את באה למיאקו ליום אחד, דלגי. אם יש לך שלושה ימים ואת אוהבת טקסטיל, כן."
-   ],
-   "tip": "להתקשר לפני אם את רוצה לראות עבודה בפועל.",
-   "story": "לפי המסורת, אישה בשם אינאיישי ארגה את הבד הראשון כתודה למלך, אחרי שבעלה קפץ לים בסערה והציל את אונייתם של שליחים לסין, וקיבל על כך תואר. אחר כך המתנה הפכה לגזרה: מ-1637 הוטל על האיים מס גולגולת, ובמיאקו הנשים שילמו אותו באריג, בבתי מלאכה בכפרים. המס בוטל רק ב-1903.",
-   "do": [
-    {
-     "t": "ההסבר",
-     "x": "עוברים על שלבי ההכנה, מהצמח לחוט."
-    },
-    {
-     "t": "הנול",
-     "x": "אם מישהי עובדת, מסתכלים בשקט ושואלים."
-    },
-    {
-     "t": "פריט קטן",
-     "x": "משווים מחירים ובודקים מה נארג ביד."
-    }
-   ],
-   "best": "בבוקר ביום חול.",
-   "crowd": "מעט מאוד מבקרים, בעיקר חובבי טקסטיל.",
-   "fitWhy": "מלאכה והיסטוריה של נשים, אבל מרוחק.",
-   "access": "מונית מהיראראה או משדה התעופה מיאקו. אוטובוס לכיוון אואנו דליל.",
-   "price": "בחינם",
-   "priceAmount": 0,
-   "hours": "9:00-18:00, קבלה עד 17:00",
-   "closed": "ימי ראש השנה",
-   "duration": "שעה",
-   "rain": true,
-   "hidden": true,
-   "sources": [
-    {
-     "title": "宮古島市伝統工芸品センター - 宮古島観光協会",
-     "url": "https://miyako-island.net/beach_and_spot/beach_spot_028/",
-     "lang": "ja"
-    },
-    {
-     "title": "宮古上布 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%8F%A4%E4%B8%8A%E5%B8%83",
-     "lang": "ja"
-    }
-   ]
-  },
-  {
-   "id": "miyako-german-village",
-   "name": {
-    "he": "כפר התרבות הגרמני",
-    "local": "うえのドイツ文化村",
-    "en": "Ueno German Village"
-   },
-   "category": "art",
-   "tags": [
-    "מוזר",
-    "טירה",
-    "חומת ברלין"
-   ],
-   "coords": [
-    24.71933,
-    125.32264
-   ],
-   "address": "沖縄県宮古島市上野宮国",
-   "fit": 2,
-   "fame": 2,
-   "touristy": 4,
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "checked": "2026-12-25",
-   "summary": "טירה גרמנית מועתקת על חוף טרופי, עם שני קטעים מחומת ברלין. מוזר, ויש לזה סיבה טובה.",
-   "body": [
-    "צריך להגיד ביושר: זה **פארק נושא משנות התשעים**, שנבנה מכספי תוכנית ממשלתית לפיתוח כפרים, עם העתק של טירת מארקסבורג שעל הריין. אם את לא אוהבת קיטש, תדלגי בלי רגשות אשם.",
-    "מה שמעניין בו הוא למה הוא קיים, ושני קטעי חומת ברלין שמוצגים בבניין הילדים. הם בגובה 4.3 מטר, ובצד המערבי עדיין הגרפיטי. לראות אותם על אי באוקיינוס השקט זה רגע משונה.",
-    "יש גם תערוכה על האחים גרים וצעצועי עץ מגרמניה, וקומת תצפית בראש הטירה. ביום גשם זו אפשרות סבירה אם כבר יש לך דרך להגיע. בכניסה שאלי מה כלול בכרטיס לפני שאת משלמת."
-   ],
-   "tip": "ראש ממשלת גרמניה שרדר ביקר כאן ב-2000, בזמן פסגת המדינות התעשייתיות באוקינאווה.",
-   "story": "ב-1873 נסחפה בסופה אל השרטון מול הכפר אוניית סוחר גרמנית. תושבים יצאו בסירות קטנות לים סוער, הצילו את הקפטן והצוות, וטיפלו בהם כחודש עד שחזרו הביתה. הקיסר וילהלם הראשון התרגש, ושלח אוניית מלחמה להציב אבן תודה בנמל היראראה. הסיפור נשכח, נשלף אחרי טייפון קשה, ונהפך לסמל של עזרה.",
-   "do": [
-    {
-     "t": "אבן הזיכרון",
-     "x": "מוצאים את האבן במקום ההצלה."
-    },
-    {
-     "t": "חומת ברלין",
-     "x": "עומדים משני הצדדים ומשווים."
-    },
-    {
-     "t": "הטירה",
-     "x": "עולים לקומת התצפית ומסתכלים על החוף הדרומי של מיאקו."
-    }
-   ],
-   "best": "ביום גשם או חם מאוד.",
-   "crowd": "משפחות יפניות ואורחי מלונות באזור.",
-   "fitWhy": "קוריוז עם סיפור יפה, לא יעד.",
-   "access": "בדרום מיאקו. אוטובוסים לכיוון אואנו דלילים, ובפועל מונית.",
-   "duration": "שעה",
-   "rain": true,
-   "sources": [
-    {
-     "title": "うえのドイツ文化村 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%88%E3%81%AE%E3%83%89%E3%82%A4%E3%83%84%E6%96%87%E5%8C%96%E6%9D%91",
-     "lang": "ja"
-    },
-    {
-     "title": "うえのドイツ文化村 - じゃらんnet",
-     "url": "https://www.jalan.net/kankou/spt_47373ca3280126327/",
-     "lang": "ja"
-    }
-   ]
-  },
-  {
-   "id": "tarama-island",
-   "name": {
-    "he": "האי טאראמה וריקודי אוגוסט",
-    "local": "多良間島・八月踊り",
-    "en": "Tarama Island and August Odori"
-   },
-   "category": "festival",
-   "tags": [
-    "ריקוד",
-    "אי קטן",
-    "עזים"
-   ],
-   "coords": [
-    24.66945,
-    124.7016
-   ],
-   "address": "沖縄県宮古郡多良間村",
-   "fit": 2,
-   "fame": 1,
-   "touristy": 1,
-   "effort": "medium",
-   "months": [
-    9,
-    10
-   ],
-   "checked": "2026-12-25",
-   "summary": "אי שטוח בין מיאקו לאישיגאקי, כמעט בלי תיירות. שלושה ימים בשנה הכפר כולו עולה על הבמה.",
-   "body": [
-    "טאראמה הוא מה שהאיים האחרים היו פעם: שדות סוכר, פרות, **כאלף ומאה תושבים** ואף לא מלון נופש אחד. רוב השנה אין בו הרבה לעשות, וזו בדיוק הנקודה שצריך לדעת לפני שטסים.",
-    "הסיבה החזקה לבוא היא ריקודי החודש השמיני, שנמשכים שלושה ימים מ-8 בחודש השמיני לפי לוח הירח, בדרך כלל בספטמבר או אוקטובר. זה טקס תודה לאלים שהוכר כנכס תרבות לאומי, עם ריקוד ותיאטרון שהתושבים עצמם מעלים. זה לא מופע לתיירים.",
-    "לינה באי מעטה ונתפסת מראש בימי החג. מגיעים ממיאקו בטיסה של עשרים דקות, פעמיים ביום, או במעבורת של שעתיים. מוניות אין, יש אוטובוס כפרי ואופניים."
-   ],
-   "tip": "טועמים את מתוקי האי: פאנאפאנבין וסוכר חום. טאראמה מפיק יותר סוכר לדונם מכל מקום באוקינאווה.",
-   "story": "האי השטוח, שהנקודה הגבוהה בו היא 34 מטר, שימש את הממלכה כתחנת תצפית: בגבעה הצפונית הדליקו משואות להתריע על אוניות זרות. את השדות הקיפו ברצועות עצים נגד רוח ומלח, והן מוגדרות היום מורשת של ייעור. בחג מתכנסים בשני הכפרים, וביום השלישי חוגגים יחד.",
-   "do": [
-    {
-     "t": "לוח הירח",
-     "x": "מחשבים את תאריך החג לשנה הזאת לפני שקונים כרטיס."
-    },
-    {
-     "t": "החג",
-     "x": "מגיעים מוקדם למתחם הבמה ויושבים עם המקומיים."
-    },
-    {
-     "t": "אופניים",
-     "x": "בבוקר שאחרי, מקיפים את האי ברכיבה בין שדות הסוכר ורצועות העצים."
-    }
-   ],
-   "best": "בימי ריקודי החודש השמיני. בשאר השנה רק למי שמחפשת שקט מוחלט.",
-   "crowd": "תושבים, קרובים שחזרו לביקור ומעט חוקרי פולקלור.",
-   "fitWhy": "פסטיבל כפרי אמיתי, אבל קשה לתזמן ורחוק.",
-   "access": "טיסה של RAC מנמל מיאקו, 20 דקות, פעמיים ביום; או מעבורת מנמל היראראה, כשעתיים.",
-   "duration": "לילה-שניים",
-   "hidden": true,
-   "sources": [
-    {
-     "title": "多良間島 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E8%89%AF%E9%96%93%E5%B3%B6",
-     "lang": "ja"
-    },
-    {
-     "title": "Tarama (village) - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Tarama_(village)",
-     "lang": "en"
-    }
-   ]
   }
  ]
 }

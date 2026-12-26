@@ -1,0 +1,11 @@
+---
+// A picture of the map with live links on it. It needs no script and works offline. Made by scripts/headers.mjs.
+import heads from '../data/heads.json';import Icon from './Icon.astro';import {pinClass,pinIcon} from '../lib/data.mjs';const {id,pins=[],labels=[],href,label}=Astro.props;const H=heads[id];const r=Math.PI/180;
+const xy=([la,ln])=>{const w=512*2**H.z;const X=x=>(x+180)/360*w,Y=y=>(.5-Math.log(Math.tan(Math.PI/4+y*r/2))/(2*Math.PI))*w;return[(X(ln)-X(H.c[0]))/H.w*100+50,(Y(la)-Y(H.c[1]))/H.h*100+50]};const at=ll=>{const [x,y]=xy(ll);return`left:${x.toFixed(2)}%;top:${y.toFixed(2)}%`};
+// place each name under, above or beside its dot, wherever it does not cover another one
+const box=[],LB=[...labels].map(l=>{const [x,y]=xy(l.ll),X=x*4.6,Y=y*3.45,w=l.t.length*7.6+14,h=20;return{...l,X,Y,w,h}});const hit=(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1];for(const l of LB)box.push([l.X-8,l.Y-8,l.X+8,l.Y+8]);
+for(const l of LB){const o={s:[l.X-l.w/2,l.Y+9,l.X+l.w/2,l.Y+9+l.h],n:[l.X-l.w/2,l.Y-9-l.h,l.X+l.w/2,l.Y-9],e:[l.X+10,l.Y-10,l.X+10+l.w,l.Y+10],w:[l.X-10-l.w,l.Y-10,l.X-10,l.Y+10]};l.p=Object.keys(o).find(k=>o[k][0]>16&&o[k][2]<444&&!box.some(b=>hit(o[k],b)))||'';if(l.p)box.push(o[l.p])}
+const P=[...pins].sort((a,b)=>b.rank-a.rank);
+---
+<div class="mh"><div class="fr"><img src={`/maps/${id}.webp`} width="1200" height="900" alt="" decoding="async"/>{P.map(p=>p.rank<=8?<span class={`pt pin ${pinClass(p.art)}`} style={at(p.ll)}><Icon n={pinIcon(p.art)}/></span>:<span class="pt dot" style={at(p.ll)}></span>)}{LB.map(l=><a class={`pt lb ${l.p}`} href={l.url} style={at(l.ll)} aria-label={l.t}><span class="dot"></span>{l.p&&<b>{l.t}</b>}</a>)}</div>{href&&<a class="chip go" href={href}><Icon n="map-trifold"/>{label||'Open map'}</a>}<span class="cr">© OpenMapTiles © OpenStreetMap</span></div>
+<style>.lb{width:36px;height:36px;display:grid;place-items:center}.lb b{position:absolute}.s b{top:27px}.n b{bottom:27px}.e b{left:28px}.w b{right:28px}.lb .dot{width:16px;height:16px;background:var(--rose)}.lb b{font:700 .8125rem/1.35 var(--round);background:#26262BD9;border-radius:8px;padding:0 7px;white-space:nowrap}.go{position:absolute;z-index:3;right:14px;bottom:26px;background:var(--ink)}</style>

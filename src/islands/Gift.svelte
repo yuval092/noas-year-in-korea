@@ -1,9 +1,5 @@
 <script>
-import {pack} from '../lib/gift.mjs';let n=$state(''),f=$state(''),msg=$state('');const ok=$derived(n.trim());const link=$derived(ok?(typeof location==='undefined'?'':location.origin)+'/'+pack({n,f}):'');
-async function copy(){try{await navigator.clipboard.writeText(link);msg='הקישור הועתק. אפשר לשלוח.'}catch{msg='ההעתקה לא הצליחה. אפשר לסמן את הקישור ולהעתיק ידנית.'}}
+import {pack} from '../lib/gift.mjs';import {icon} from '../lib/icons.mjs';let n=$state(''),f=$state(''),msg=$state('');const ok=$derived(n.trim());const link=$derived(ok&&typeof location!=='undefined'?location.origin+'/'+pack({n,f}):'');async function copy(){try{await navigator.clipboard.writeText(link);msg='The link is copied. Send it to her in a private message.'}catch{msg='Could not copy. Select the link below instead.'}}
 </script>
-<label for="gn">כמה מילים בשבילה</label><textarea id="gn" class="field" rows="7" maxlength="1500" bind:value={n}></textarea>
-<label for="gf">חתימה</label><input id="gf" class="field d" maxlength="40" bind:value={f}>
-<p style="margin-top:18px"><button class="btn" type="button" disabled={!ok} onclick={copy}>להעתיק את הקישור</button></p><p aria-live="polite"><b>{msg}</b></p>
-{#if link}<p class="lk" dir="ltr">{link}</p>{/if}
-<style>label{display:block;font-weight:700;margin:16px 0 4px}.d{max-width:280px}.lk{overflow-wrap:anywhere;font:500 .85rem/1.5 ui-monospace,Menlo,monospace;background:var(--card);border-radius:14px;padding:14px;max-height:9em;overflow:auto;user-select:all}</style>
+<label for="gn">Your words</label><textarea id="gn" class="field" rows="8" maxlength="1500" dir="auto" bind:value={n}></textarea><label for="gf">Signed</label><input id="gf" class="field" maxlength="40" dir="auto" bind:value={f}><p style="margin-top:18px"><button class="btn" type="button" disabled={!ok} onclick={copy}>{@html icon('copy')}Copy the link</button></p><p aria-live="polite" style="margin-top:12px">{msg}</p>{#if link}<p class="lk">{link}</p>{/if}
+<style>label{display:block;font:700 1rem/1.3 var(--round);margin:18px 0 6px}.lk{overflow-wrap:anywhere;font:500 .8125rem/1.5 ui-monospace,Menlo,monospace;background:var(--graphite);border-radius:14px;padding:14px;max-height:9em;overflow:auto;user-select:all;margin-top:10px;color:var(--text-2)}</style>

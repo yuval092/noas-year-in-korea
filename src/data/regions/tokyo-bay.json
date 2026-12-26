@@ -1,255 +1,192 @@
 {
  "id": "tokyo-bay",
- "vibe": "שוק הדגים החדש, דיסני, ומעבר להם צ'יבה: מקדשים, שווקי בוקר ורכבות קטנות",
- "intro": [
-  "האזור הזה הוא כל מה שפונה אל המפרץ: האיים המלאכותיים של טויוסו ואודאיבה, שינגאווה והאנדה בדרום, אוראיאסו עם שני פארקי דיסני, ומזרחה משם מחוז צ'יבה כולו, שרוב המטיילים רואים רק מהמטוס.",
-  "בתוך העיר המרחקים קצרים, וכל מקום הוא חצי יום: מונג'ה בצוקישימה, שקיעה באודאיבה, מקדש שועלים לפני טיסה. צ'יבה היא סיפור אחר. נאריטה קרובה יחסית ונוחה, אבל קצואורה, צ'ושי והר המסור הם ימים שלמים, ושווה לבחור אחד.",
-  "האביב והסתיו נוחים. בקיץ חם ולח, וקשה להסתובב באיים החשופים או בתור לדיסני. בחורף יבש ובהיר, וזו עונה טובה לתצפיות, רק עם רוח מהמים."
+ "c": "jp",
+ "area": "tokyo",
+ "en": "Tokyo Bay, Disney and Chiba",
+ "local": "豊洲・お台場・舞浜・千葉",
+ "he": "מפרץ טוקיו, דיסני וצ'יבה",
+ "pin": [
+  35.55,
+  140.1
  ],
- "forYou": {
-  "score": 3,
-  "why": "נאריטה, שווקים, אוכל וכמה פינות היסטוריה שאף אחד לא מגיע אליהן. מה שפחות: החלק שעל המפרץ חדש ומסחרי, דיסני יקר, וצ'יבה הרחוקה דורשת שעות ברכבת."
- },
- "climate": {
-  "station": "טוקיו (פארק קיטאנומארו)",
-  "url": "https://en.wikipedia.org/wiki/Tokyo",
-  "months": [
-   [
-    9.8,
-    51,
-    59.7
-   ],
-   [
-    10.9,
-    52,
-    56.5
-   ],
-   [
-    14.2,
-    57,
-    116
-   ],
-   [
-    19.4,
-    62,
-    133.7
-   ],
-   [
-    23.6,
-    68,
-    139.7
-   ],
-   [
-    26.1,
-    75,
-    167.8
-   ],
-   [
-    29.9,
-    76,
-    156.2
-   ],
-   [
-    31.3,
-    74,
-    154.7
-   ],
-   [
-    27.5,
-    75,
-    224.9
-   ],
-   [
-    22,
-    71,
-    234.8
-   ],
-   [
-    16.7,
-    64,
-    96.3
-   ],
-   [
-    12,
-    56,
-    57.9
-   ]
+ "tagline": "Reclaimed islands, Disney, airport neighbourhoods and Chiba's temples and coast",
+ "intro": "Everything facing Tokyo Bay: Toyosu, Odaiba, Shinagawa and Haneda, Disney's two parks at Urayasu, and Chiba beyond. City spots are half a day each. Katsuura, Choshi and Mount Nokogiri take whole days, so pick one.",
+ "weather": "Spring and autumn are comfortable. Summer is hot and humid on exposed islands and in Disney queues. Winter is dry and clear, with wind off the water.",
+ "climate": [
+  [
+   9.8,
+   51,
+   59.7
   ],
-  "note": "אפריל, נובמבר ותחילת דצמבר נוחים. יוני עד ספטמבר לחים, ספטמבר ואוקטובר הגשומים ביותר. בינואר קריר ויבש, ומצוין להליכות."
+  [
+   10.9,
+   52,
+   56.5
+  ],
+  [
+   14.2,
+   57,
+   116
+  ],
+  [
+   19.4,
+   62,
+   133.7
+  ],
+  [
+   23.6,
+   68,
+   139.7
+  ],
+  [
+   26.1,
+   75,
+   167.8
+  ],
+  [
+   29.9,
+   76,
+   156.2
+  ],
+  [
+   31.3,
+   74,
+   154.7
+  ],
+  [
+   27.5,
+   75,
+   224.9
+  ],
+  [
+   22,
+   71,
+   234.8
+  ],
+  [
+   16.7,
+   64,
+   96.3
+  ],
+  [
+   12,
+   56,
+   57.9
+  ]
+ ],
+ "station": {
+  "name": "טוקיו (פארק קיטאנומארו)",
+  "url": "https://en.wikipedia.org/wiki/Tokyo"
  },
- "gettingThere": [
+ "getThere": [
   {
-   "from": "סיאול",
-   "how": "טיסה מאינצ'ון להאנדה או לנאריטה. שני השדות נמצאים בתוך האזור הזה, עם רכבות ישירות אל העיר."
+   "from": "Seoul",
+   "how": "Fly from Incheon to Haneda or Narita. Both airports are inside this region, with direct trains into the city."
   },
   {
-   "from": "תחנת טוקיו",
-   "how": "קו JR קייו למאיהאמה ולקסאי, קו JR ורכבות קייסיי לנאריטה ולצ'יבה. לבוסו ולצ'ושי יוצאים ברכבות JR."
+   "from": "Tokyo Station",
+   "how": "JR Keiyo line to Maihama and Kasai. JR and Keisei trains to Narita and Chiba. JR trains to the Boso peninsula and Choshi."
   }
  ],
- "gettingAround": "בתוך העיר: יוריקאמומה לטויוסו ולאודאיבה, מטרו לצוקישימה, קייקיו לשינגאווה-שוקו ולאנאמורי, קו קייו לדיסני ולקסאי. בצ'יבה הרכבות נדירות יותר, וחלק מהמקומות מסתיימים באוטובוס או בהליכה. בודקים שעת חזרה לפני שיוצאים.",
+ "getAround": "In the city use the Yurikamome, subway, Keikyu and Keiyo lines. In Chiba trains are sparser and some places end with a bus or a walk. Check your return time before you set out.",
  "stay": [
   {
-   "area": "טוקיו, ליד תחנה מרכזית",
-   "why": "רוב המקומות כאן הם טיולי יום, אז נוח לישון איפה שכבר ישנים בטוקיו ולצאת מתחנת טוקיו או שינגאווה."
+   "area": "Tokyo, near a main station",
+   "why": "Most places here are day trips, so stay where you already are and leave from Tokyo or Shinagawa station."
   },
   {
-   "area": "נאריטה, ליד תחנת הרכבת",
-   "why": "ללילה לפני טיסה מוקדמת: רחוב המקדש, צלופח לארוחת צהריים ודרך קצרה לשדה. העיר שקטה בערב, אז עדיף חדר ליד התחנה."
+   "area": "Narita, near the station",
+   "why": "For the night before an early flight: temple street, eel lunch and a short hop. Quiet in the evening."
   },
   {
-   "area": "שינגאווה",
-   "why": "רכבת להאנדה ורכבות מהירות, רחובות מוארים ושירותים פתוחים עד מאוחר. נוח למי שמגיעה או ממשיכה."
+   "area": "Shinagawa",
+   "why": "Trains to Haneda and fast trains, lit streets and services open late. Handy if arriving or moving on."
   }
  ],
  "food": [
   {
-   "he": "מונג'ה",
+   "name": "Monja",
    "local": "もんじゃ焼き",
-   "text": "בלילה דלילה עם כרוב על פלטה, אוכלים במרית קטנה. ברחוב נישינאקה בצוקישימה."
+   "text": "Thin batter with cabbage cooked on a hotplate and eaten with a tiny spatula, on Nishinaka Street in Tsukishima."
   },
   {
-   "he": "צלופח על אורז",
+   "name": "Eel on rice",
    "local": "うな重",
-   "text": "בנאריטה צולים אותו בחזית החנויות ברחוב הגישה. ארוחה של פעם בטיול."
+   "text": "In Narita they grill it in the shopfronts on the temple approach. A once-a-trip meal."
   },
   {
-   "he": "נורה-סנבאי",
+   "name": "Nure senbei",
    "local": "ぬれ煎餅",
-   "text": "קרקר אורז לח וספוג סויה, של רכבת צ'ושי. אוכלים טרי בתחנת אינובו."
+   "text": "A moist, soy-soaked rice cracker from the Choshi railway. Eat it fresh at Inubo Station."
   },
   {
-   "he": "צוקודאני",
+   "name": "Tsukudani",
    "local": "佃煮",
-   "text": "דגיגים ואצות מבושלים בסויה, מתוקים-מלוחים. המאכל שנקרא על שם צוקודה."
+   "text": "Tiny fish and seaweed simmered sweet and salty in soy, named after Tsukuda."
   },
   {
-   "he": "בוניטו",
+   "name": "Bonito",
    "local": "カツオ",
-   "text": "דג של החוף הפתוח בבוסו. בשוק של קצואורה מוכרים אותו טרי מהסירות, ובסתיו חוזרת העונה שלו."
+   "text": "The fish of Boso's open coast, sold fresh from the boats at Katsuura market. Its season returns in autumn."
   }
  ],
- "meet": [],
  "places": [
   {
-   "id": "tokyo-teamlab",
-   "name": {
-    "he": "טימלאב פלאנטס בטויוסו",
-    "local": "チームラボプラネッツ",
-    "en": "teamLab Planets"
-   },
-   "category": "art",
-   "tags": [
-    "אמנות דיגיטלית",
-    "יחפות",
-    "צילום",
-    "גשם"
+   "id": "urayasu-disneyland",
+   "en": "Tokyo Disneyland",
+   "local": "東京ディズニーランド",
+   "he": "טוקיו דיסנילנד",
+   "ll": [
+    35.63278,
+    139.88056
    ],
-   "coords": [
-    35.64938,
-    139.78973
-   ],
-   "address": "東京都江東区豊洲6-1-16",
-   "sources": [
-    {
-     "title": "teamLab Planets 公式",
-     "url": "https://www.teamlab.art/jp/e/planets",
-     "lang": "ja"
-    },
-    {
-     "title": "チームラボプラネッツ TOKYO DMM.com - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%BC%E3%83%A0%E3%83%A9%E3%83%9C%E3%83%97%E3%83%A9%E3%83%8D%E3%83%83%E3%83%84%20TOKYO%20DMM.com",
-     "lang": "ja"
-    },
-    {
-     "title": "チームラボのチケット比較",
-     "url": "https://powertraveler.jp/teamlab-tokyo-tickets/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "effort": "easy",
+   "cat": "games",
+   "art": "city",
+   "address": "千葉県浦安市舞浜",
    "months": [
     1,
-    2,
     3,
     4,
     5,
-    6,
-    7,
-    8,
-    9,
     10,
     11,
     12
    ],
-   "summary": "מוזיאון שהולכים בו יחפים, בתוך מים, אור ופרחים. כיפי ומצטלם מעולה, ויקר.",
-   "body": [
-    "זה פחות מוזיאון ויותר מגרש משחקים של אור. מורידים נעליים, נכנסים למים שמגיעים במקומות מסוימים עד הברך, הולכים דרך חדרים של מראות, ויוצאים אל גינות. **כרטיס למבוגרת מתחיל בסביבות ¥3,800 ומשתנה לפי יום ושעה**, וזה לא בילוי זול. אם את אוהבת צילום ומשחק, זה שווה פעם אחת. אם המחיר צורב, תוותרי בלי רגשות.",
-    "כדאי ללבוש מכנסיים שאפשר להפשיל. חלק מהרצפות הן מראה, ולכן שמלה וחצאית פחות נוחות, ויש מכנסיים קצרים להשאלה בחינם. תיקים נכנסים ללוקר בחינם, ומגבות מחכות ביציאה מהמים.",
-    "התערוכה מתוכננת עד סוף 2027. כדאי לדעת שפתוח מוקדם ומאוחר, 8:00-22:00. הייתי מזמינה את השעה הראשונה, לפני שהחדרים מתמלאים באנשים בתוך הפריים. בחדרים עצמם אסור להחזיק תיק, וסנדלים פתוחים או עקבים לא מתאימים לחלק מהמתקנים, אז נעלי ספורט. שווה לקחת את הזמן בשני חדרים שאהבת במקום לרוץ בין כולם."
-   ],
-   "story": "טימלאב הוא קולקטיב אמנים יפני שעובד עם מחשבים, אור וחלל. ב-2016 הם הקימו באי אודאיבה מיצב קיץ זמני, וב-2018 פתחו אותו בגדול כאן, בטויוסו, עם תאריך סגירה ב-2020. ההצלחה דחתה את הסגירה שוב ושוב, ובדרך נוספו ב-2021 שתי גינות, אחת מהן של אלפי סחלבים תלויים.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 8900,
+   "fame": 5,
+   "fit": 3,
+   "rank": 1,
+   "short": "The classic castle park, long and pricey",
+   "desc": "The first Disney park built outside the United States: seven areas around a castle. Some rides will be familiar; the crowd is the difference, with ears, matching outfits, popcorn buckets and amazing patience. Never been to Disney and picking one? Take this. Otherwise choose DisneySea.",
    "do": [
     {
-     "t": "לוקרים",
-     "x": "מורידים נעליים וגרביים ומשאירים הכול. לוקחים רק טלפון."
+     "t": "Pick three rides",
+     "x": "Decide at home, and take the rest when queues are short."
     },
     {
-     "t": "אזור המים",
-     "x": "מתקדמים לאט, הרצפה משתנה. בחדר המים לא ממהרים החוצה."
+     "t": "Parade",
+     "x": "Claim a spot on the kerb. People sit on mats and do not stand in front."
     },
     {
-     "t": "הגינות",
-     "x": "בגינת הסחלבים הפרחים תלויים ועולים ויורדים סביבך. יושבים על הרצפה ומחכים."
-    },
-    {
-     "t": "החלק הפתוח",
-     "x": "באוויר הפתוח ובאזור היער ננעלים שוב. שם אפשר לטפס ולשחק."
+     "t": "Castle at night",
+     "x": "Come back to the plaza when the lights go on."
     }
    ],
-   "eat": [
-    {
-     "he": "ראמן טבעוני",
-     "local": "UZU",
-     "x": "ליד הכניסה, 10:30-21:30, למי שיש כרטיס כניסה לאותו יום."
-    }
-   ],
-   "best": "יום חול, הכניסה של 8:00. בסופי שבוע ובחופשות יש תורים.",
-   "skip": "את הפס היקר ללא שעה (¥12,000). לך מספיק כרטיס עם שעה.",
-   "shot": "בתוך חדר הפרחים, כשהטלפון נמוך והמראה מכפילה הכול.",
-   "fame": 4,
-   "touristy": 5,
-   "crowd": "בעיקר תיירים זרים וצעירים יפנים בדייט. כולם מצלמים, אז רגע לבד בפריים דורש סבלנות.",
-   "fit": 3,
-   "fitWhy": "כיף ומצטלם מצוין, אבל המחיר גבוה.",
-   "duration": "שעתיים",
-   "rain": true,
-   "price": "מ-¥3,800 בערך, לפי יום ושעה",
-   "priceAmount": 3800,
-   "hours": "8:00-22:00, כניסה עד שעה לפני הסגירה",
-   "closed": "14 בינואר ו-4 בפברואר 2027",
-   "access": "3 דקות ברגל מתחנת שין-טויוסו (קו יוריקאמומה), או כעשר דקות מתחנת טויוסו בקו יוראקוצ'ו.",
-   "tip": "כרטיסים למרץ נפתחים לקראת סוף דצמבר, כלומר מזמינים כמה חודשים קדימה. אין קופה במקום, אז קונים באתר, ומוודאים שזה לא אחד מימי הסגירה."
-  },
-  {
-   "id": "urayasu-disneyland",
-   "name": {
-    "he": "טוקיו דיסנילנד",
-    "local": "東京ディズニーランド",
-    "en": "Tokyo Disneyland"
-   },
-   "category": "games",
-   "tags": [
-    "פארק שעשועים",
-    "דיסני",
-    "יום שלם"
-   ],
-   "coords": [
-    35.63278,
-    139.88056
-   ],
-   "address": "千葉県浦安市舞浜",
+   "eat": [],
+   "story": "Oriental Land was set up in 1960, when this was mostly sea awaiting reclamation. Management courted Disney for years against a rival group that wanted a site below Mount Fuji. The Americans who came in 1974 toured by helicopter and chose Urayasu, close to Tokyo. The park opened on 15 April 1983.",
+   "best": "A weekday in mid-January. School holidays and weekends are very crowded.",
+   "tip": "Check the price calendar before fixing a date: a January weekday can be ¥3,000 cheaper than a busy day.",
+   "skip": null,
+   "getThere": "JR Keiyo line from Tokyo Station to Maihama (舞浜), then a few minutes' walk to the gate.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Adult day ticket ¥8,900-12,400 by date",
+   "time": "a full day",
+   "warn": null,
    "sources": [
     {
      "title": "東京ディズニーランド - Wikipedia",
@@ -267,8 +204,22 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "urayasu-disneysea",
+   "en": "Tokyo DisneySea",
+   "local": "東京ディズニーシー",
+   "he": "טוקיו דיסני-סי",
+   "ll": [
+    35.62667,
+    139.88806
+   ],
+   "cat": "games",
+   "art": "city",
+   "address": "千葉県浦安市舞浜",
    "months": [
     1,
     3,
@@ -278,61 +229,41 @@
     11,
     12
    ],
-   "summary": "פארק הדיסני הראשון שנבנה מחוץ לארצות הברית, עם טירה, מצעדים ויפנים בתחפושות. יום שלם ויקר, ששווה למי שגדלה על זה.",
-   "body": [
-    "זה הפארק הקלאסי: שבעה אזורים סביב טירה, מהמערב הפרוע ועד עולם המחר. אם היית פעם בדיסנילנד אחר, חלק מהמתקנים יהיו מוכרים, וההבדל הוא בעיקר בקהל. יפנים מגיעים עם אוזניים, תלבושות תואמות ודלי פופקורן על הצוואר, ועומדים בתור בסבלנות שקשה להאמין לה.",
-    "**כרטיס ליום למבוגרת נע בין ¥8,900 ל-¥11,900** בין ינואר לאפריל 2027, לפי התאריך. אם את בוחרת רק פארק אחד ולא ראית דיסני מעולם, קחי את זה. אם ראית, דיסני-סי השכן ייתן לך משהו שאין בשום מקום אחר. אני הייתי בוחרת את הים.",
-    "ביום כזה נוח לבוא גם לבד, כי את היחידה שמחליטה מתי לאכול ועל מה לוותר."
-   ],
-   "tip": "המחיר משתנה מיום ליום. לפני שקובעים תאריך, פתחי את לוח המחירים: יום חול בינואר יכול להיות זול ב-¥3,000 מיום עמוס.",
-   "story": "כשהוקמה כאן ב-1960 חברת Oriental Land, היה פה בעיקר ים שחיכה לייבוש. ההנהלה חיזרה אחרי דיסני שנים, והתחרתה בקבוצה שרצתה לבנות למרגלות הר פוג'י. את האמריקאים שהגיעו ב-1974 לקחו לסיור במסוק, והם בחרו באוראיאסו, קרוב לטוקיו. הפארק נפתח ב-15 באפריל 1983.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 8900,
+   "fame": 4,
+   "fit": 3,
+   "rank": 2,
+   "short": "Sea-themed Disney park found only here",
+   "desc": "Eight ports around a volcano: Italian canals, old New York, an Arabian courtyard, a mermaid world and the new Fantasy Springs. Good for adults, since it works as a stroll: sit on a quay, eat, look at the sets. Pick one park per day.",
    "do": [
     {
-     "t": "להחליט מראש על שלושה",
-     "x": "בוחרים בבית שלושה מתקנים שחשובים לך, ואת השאר לוקחים כשהתור קצר."
+     "t": "Italian harbour",
+     "x": "Start at the entrance port and peek at the canals before they fill."
     },
     {
-     "t": "מצעד",
-     "x": "תופסים מקום על המדרכה לאורך המסלול. יפנים יושבים על יריעה ולא עומדים מלפנים."
+     "t": "Loop the volcano",
+     "x": "Walk a full circle to know where to return."
     },
     {
-     "t": "פופקורן",
-     "x": "עגלות שונות מוכרות טעמים שונים. מחפשים ריח לפני ששואלים."
-    },
-    {
-     "t": "הטירה בערב",
-     "x": "חוזרים לרחבה שמול הטירה כשהאורות נדלקים."
+     "t": "Evening on the water",
+     "x": "Claim a rail early for the lagoon shows."
     }
    ],
-   "best": "יום חול באמצע ינואר. חופשות בית ספר וסופי שבוע עמוסים מאוד.",
-   "fame": 5,
-   "touristy": 3,
-   "crowd": "בעיקר יפנים, משפחות, זוגות וחבורות בתחפושות, ולצדם הרבה תיירים מאסיה. התורים ארוכים אבל מסודרים.",
-   "fit": 3,
-   "fitWhy": "כיף גדול, אבל מחיר של כמה ימי אוכל ושוק.",
-   "access": "רכבת JR קייו מתחנת טוקיו לתחנת מאיהאמה (舞浜), ומשם כמה דקות ברגל לשער.",
-   "duration": "יום שלם",
-   "price": "כרטיס יום למבוגרת ¥8,900-12,400, לפי התאריך",
-   "priceAmount": 8900
-  },
-  {
-   "id": "urayasu-disneysea",
-   "name": {
-    "he": "טוקיו דיסני-סי",
-    "local": "東京ディズニーシー",
-    "en": "Tokyo DisneySea"
-   },
-   "category": "games",
-   "tags": [
-    "פארק שעשועים",
-    "דיסני",
-    "ערב"
-   ],
-   "coords": [
-    35.62667,
-    139.88806
-   ],
-   "address": "千葉県浦安市舞浜",
+   "eat": [],
+   "story": "After Disneyland's success the company had spare land, and first planned a film studio park. Japanese management doubted it would speak to visitors and dropped it in 1992 for a sea idea originally drawn for California and never built. It opened in 2001.",
+   "best": "A weekday, from opening until after dark. The bay wind is cold in winter.",
+   "tip": "Stalls and counters in every port are cheaper than booked restaurants and keep you outside. Boats and the train rest your legs.",
+   "skip": "Trying to do both parks in one day.",
+   "getThere": "JR Keiyo line from Tokyo Station to Maihama (舞浜), then the resort monorail to DisneySea.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Adult day ticket ¥8,900-12,400 by date",
+   "time": "a full day",
+   "warn": null,
    "sources": [
     {
      "title": "東京ディズニーシー - Wikipedia",
@@ -350,82 +281,22 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "effort": "easy",
-   "months": [
-    1,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "summary": "פארק דיסני בנושא הים, שקיים רק כאן. נמלים, תעלות והר געש, ומספיק יפה כדי להסתובב בו גם בלי לעלות על כלום.",
-   "body": [
-    "שמונה נמלים במקום אזורים: איטליה עם תעלות, נמל ניו יורקי ישן, חצר ערבית, עולם בת הים, ובאמצע הר געש. החדש שבהם, Fantasy Springs, הוא זה שעליו כולם מדברים. זה הפארק שהייתי שולחת אליו מבוגרת, כי הוא עובד גם כטיול: לשבת על המזח, לאכול, להסתכל על התפאורה.",
-    "**המחיר כמו בדיסנילנד, ¥8,900-11,900 ליום** בחודשים הראשונים של 2027. שני פארקים ביום אחד זה בזבוז. בוחרים אחד, באים מוקדם ונשארים עד החושך, כי הנמל הראשי יפה בערב הרבה יותר מבצהריים.",
-    "לאוכל אין צורך במסעדה עם הזמנה: דוכנים ומזנונים מפוזרים בכל נמל, ואוכלים על ספסל מול המים. זה גם זול יותר וגם משאיר אותך בחוץ, שם התפאורה. אם הרגליים נגמרות, הסירות והרכבת הפנימית הן דרך טובה לראות ולשבת."
-   ],
-   "tip": "מתלבטת בין השניים? מתקנים לילדים ומצעדים הם בדיסנילנד. נוף, אוכל ואווירה של עיר נמל הם כאן.",
-   "story": "אחרי הצלחת דיסנילנד נשארו לחברה שטחים ריקים, והתוכנית הראשונה הייתה פארק של אולפני קולנוע. ההנהלה היפנית חששה שהנושא לא ידבר לקהל, וביטלה אותו ב-1992. במקומו אימצו רעיון ימי שתוכנן במקור לקליפורניה ולא נבנה. ביום שלפני הפתיחה, ב-2001, דאגו כולם מגשם, והשמש יצאה באמצע הטקס.",
-   "do": [
-    {
-     "t": "הנמל בכניסה",
-     "x": "מתחילים בנמל האיטלקי, ומציצים לתעלות לפני שהן מתמלאות."
-    },
-    {
-     "t": "להקיף",
-     "x": "עושים סיבוב שלם סביב ההר, כדי לדעת לאן חוזרים בערב."
-    },
-    {
-     "t": "ערב ליד המים",
-     "x": "מופעי הערב על הלגונה. תופסים מקום על המעקה מראש."
-    }
-   ],
-   "best": "יום חול, מהפתיחה ועד אחרי החשכה. בחורף הרוח מהמפרץ קרה, אז מוסיפים שכבה.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "יותר זוגות ומבוגרים מאשר בדיסנילנד, הרבה יפנים ותיירים מאסיה.",
-   "fit": 3,
-   "fitWhy": "היפה מבין השניים, ויקר באותה מידה.",
-   "access": "רכבת JR קייו מתחנת טוקיו לתחנת מאיהאמה (舞浜), ומשם ברכבת המונורייל של המתחם לתחנת DisneySea.",
-   "duration": "יום שלם",
-   "price": "כרטיס יום למבוגרת ¥8,900-12,400, לפי התאריך",
-   "priceAmount": 8900
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "tokyo-toyosu-market",
-   "name": {
-    "he": "שוק טויוסו וסנקיאקו באנראי",
-    "local": "豊洲市場",
-    "en": "Toyosu Market"
-   },
-   "category": "food",
-   "tags": [
-    "שוק",
-    "טונה",
-    "בוקר מוקדם"
-   ],
-   "coords": [
+   "en": "Toyosu Market",
+   "local": "豊洲市場",
+   "he": "שוק טויוסו וסנקיאקו באנראי",
+   "ll": [
     35.64516,
     139.78539
    ],
+   "cat": "food",
+   "art": "food",
    "address": "東京都江東区豊洲6丁目",
-   "sources": [
-    {
-     "title": "豊洲市場 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E6%B4%B2%E5%B8%82%E5%A0%B4",
-     "lang": "ja"
-    },
-    {
-     "title": "豊洲市場協会: 早朝セリ見学",
-     "url": "https://www.toyosu-market.or.jp/tuna-auction/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "effort": "easy",
    "months": [
     1,
     2,
@@ -440,59 +311,200 @@
     11,
     12
    ],
-   "summary": "מכרז הטונה של טוקיו, שאפשר לראות בחינם ממסדרון מעל האולם, וליד השוק רחוב אוכל ובית מרחץ.",
-   "body": [
-    "מי שמוכנה לקום בחושך מקבלת את אחד המחזות המוזרים בעיר: שורות של דגים קפואים וסוחרים שמרימים אצבעות. הכניסה נפתחת ב-5:00, **מכרז הטונה מתקיים בערך בין 5:30 ל-6:30**, והצפייה מהמסדרון לא דורשת הזמנה. רואים מאחורי זכוכית ומגובה, ובעיקר את הטונה הקפואה. זה לא מחזה שרואים מקרוב.",
-    "בפברואר 2024 נפתח ליד השוק מתחם סנקיאקו באנראי (千客万来), עם סמטת חנויות בסגנון אדו ובית מרחץ. הוא בנוי לאורחים, והמחירים בהתאם. את השוק עצמו הייתי עושה בשביל הסקרנות, ואת ארוחת הבוקר היקרה שוקלת פעמיים. לביסים זולים צוקיג'י עדיף.",
-    "מה שאני אוהבת כאן הוא שזה מקום עבודה. אף אחד לא מציג בשבילך, והעבודה ממשיכה בקצב שלה. מתלבשים חם, גם באביב, כי שעה כזאת ליד המים קרה. אחרי המכרז יש זמן לקפה, ואז לחזור למיטה בלי נקיפות מצפון."
-   ],
-   "tip": "יש ימים בלי מסחר, בעיקר ראשון וחלק מימי רביעי. תבדקי את לוח השוק לפני שאת מכוונת שעון ל-4:30.",
-   "story": "שוק צוקיג'י הזדקן: הוא תוכנן לרכבות משא והתקשה עם משאיות. כשהוחלט לעבור לטויוסו התגלה שהקרקע, שבה עמד מפעל גז, מזוהמת. הפתיחה נדחתה שוב ושוב, ורבים מסוחרי צוקיג'י התנגדו למעבר. בסוף, באוקטובר 2018, נפתח כאן המסחר, והרחובות של צוקיג'י נשארו עם החנויות בלבד.",
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 3,
+   "short": "Watch the dawn tuna auction for free",
+   "desc": "Get up in the dark and you see one of the city's odder sights: rows of frozen tuna and traders raising fingers. No booking needed, though you watch from above, behind glass. It is a working place. The costly breakfast next door deserves a second thought.",
    "do": [
     {
-     "t": "מסדרון הטונה",
-     "x": "עולים לבניין של סיטונאות הדגים ועוקבים אחרי השלטים אל חלונות הצפייה."
+     "t": "Tuna corridor",
+     "x": "In the fish wholesale building, follow signs to the viewing windows."
     },
     {
-     "t": "מכרז הירקות",
-     "x": "בבניין הירקות והפירות יש מרפסת צפייה, והמכרז שם מתחיל ב-6:30."
+     "t": "Vegetable auction",
+     "x": "A viewing balcony in the produce building; bidding starts at 6:30."
     },
     {
-     "t": "סנקיאקו באנראי",
-     "x": "חוצים אל הסמטה, מסתובבים, ומחליטים אם המחירים שווים."
+     "t": "Senkyaku Banrai",
+     "x": "An Edo-style shopping lane with a bathhouse, opened in February 2024."
     }
    ],
-   "best": "יום חול או שבת שיש בה מסחר, לפני 6:00. אחרי 6:30 אולם הטונה מתרוקן.",
+   "eat": [],
+   "story": "Tsukiji market had grown old, built for freight trains and struggling with lorries. The move to Toyosu was decided, then the ground, once a gasworks, proved contaminated. Opening was repeatedly delayed and many traders opposed it. Trading finally began here in October 2018.",
+   "best": "A trading weekday or Saturday, before 6:00. After 6:30 the tuna hall empties.",
+   "tip": "No trading most Sundays and some Wednesdays: check the market calendar. Dress warmly, even in spring.",
+   "skip": null,
+   "getThere": "Yurikamome line to Shijo-mae (市場前) and a footbridge. Before the trains start, check buses or arrive a little later.",
+   "hours": "Entry from 5:00; tuna auction about 5:30-6:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Viewing corridor free",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "豊洲市場 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E6%B4%B2%E5%B8%82%E5%A0%B4",
+     "lang": "ja"
+    },
+    {
+     "title": "豊洲市場協会: 早朝セリ見学",
+     "url": "https://www.toyosu-market.or.jp/tuna-auction/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "tokyo-teamlab",
+   "en": "teamLab Planets",
+   "local": "チームラボプラネッツ",
+   "he": "טימלאב פלאנטס בטויוסו",
+   "ll": [
+    35.64938,
+    139.78973
+   ],
+   "cat": "art",
+   "art": "village",
+   "address": "東京都江東区豊洲6-1-16",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 3800,
    "fame": 4,
-   "touristy": 3,
-   "crowd": "סוחרים שעובדים, ולצדם תיירים זרים ויפנים שקמו במיוחד.",
    "fit": 3,
-   "fitWhy": "שוק אמיתי ומרתק, אבל מוקדם מאוד ומרחוק.",
-   "access": "רכבת יוריקאמומה לתחנת שיג'ו-מאה (市場前), וגשר הולכי רגל אל הבניינים. לפני תחילת הרכבות בודקים אוטובוס או מגיעים קצת אחרי.",
-   "duration": "שעתיים",
-   "price": "הצפייה מהמסדרון בחינם",
-   "hours": "כניסה מ-5:00, מכרז הטונה בערך 5:30-6:30",
-   "rain": true
+   "rank": 4,
+   "short": "Barefoot walk through water, light, flowers",
+   "desc": "A playground of light: you take your shoes off, wade through water up to your knees in places, cross mirror rooms and reach gardens. Fun and very photogenic, but not cheap. If the price stings, skip it without regret. The show is planned to run to the end of 2027.",
+   "do": [
+    {
+     "t": "Water area",
+     "x": "Go slowly, as the floor changes."
+    },
+    {
+     "t": "Orchid garden",
+     "x": "Flowers hang and move up and down around you. Sit on the floor and wait."
+    },
+    {
+     "t": "Outdoor section",
+     "x": "Shoes come off again for the forest area, where you can climb and play."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Vegan ramen",
+     "local": "UZU",
+     "x": "At UZU by the entrance, 10:30-21:30, for same-day ticket holders."
+    }
+   ],
+   "story": "teamLab is a Japanese art collective working with computers, light and space. They set up a temporary summer installation on Odaiba in 2016, then opened big here in Toyosu in 2018 with a closing date of 2020. Success kept postponing it, and two gardens were added in 2021.",
+   "best": "A weekday at the 8:00 entry. Weekends and holidays bring queues.",
+   "tip": "Book online months ahead; there is no ticket desk. Wear trousers you can roll up and trainers. Free shorts, lockers and towels.",
+   "skip": "The pricey untimed pass (¥12,000). A timed ticket is enough.",
+   "getThere": "3 minutes' walk from Shin-Toyosu (Yurikamome line), or about 10 minutes from Toyosu on the Yurakucho line.",
+   "hours": "8:00-22:00, last entry an hour before closing",
+   "closed": "14 January and 4 February 2027",
+   "closedDays": [],
+   "price": "From about ¥3,800, by day and time",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "teamLab Planets 公式",
+     "url": "https://www.teamlab.art/jp/e/planets",
+     "lang": "ja"
+    },
+    {
+     "title": "チームラボプラネッツ TOKYO DMM.com - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%BC%E3%83%A0%E3%83%A9%E3%83%9C%E3%83%97%E3%83%A9%E3%83%8D%E3%83%83%E3%83%84%20TOKYO%20DMM.com",
+     "lang": "ja"
+    },
+    {
+     "title": "チームラボのチケット比較",
+     "url": "https://powertraveler.jp/teamlab-tokyo-tickets/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "tokyo-odaiba-daiba",
-   "name": {
-    "he": "אודאיבה ופארק התותחים",
-    "local": "お台場・台場公園",
-    "en": "Odaiba and Daiba Park"
-   },
-   "category": "photo",
-   "tags": [
-    "שקיעה",
-    "נוף",
-    "מפרץ",
-    "בחינם"
-   ],
-   "coords": [
+   "en": "Odaiba and Daiba Park",
+   "local": "お台場・台場公園",
+   "he": "אודאיבה ופארק התותחים",
+   "ll": [
     35.63353,
     139.77154
    ],
+   "cat": "photo",
+   "art": "garden",
    "address": "東京都港区台場1丁目",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 5,
+   "short": "Sunset by the bay and an old battery",
+   "desc": "An artificial island of nineties towers and malls, much of it like anywhere. What is worth it is the water: a small sand beach, the Rainbow Bridge with the city behind, and Daiba Park, a stone fort most visitors miss. Two hours towards evening are right.",
+   "do": [
+    {
+     "t": "The beach",
+     "x": "Walk towards the bridge. It is for sitting, not swimming."
+    },
+    {
+     "t": "Daiba Park",
+     "x": "Climb the rampart and find the restored gun bases and magazine remains."
+    },
+    {
+     "t": "Sunset",
+     "x": "Return to the beach as the bridge lights up."
+    }
+   ],
+   "eat": [],
+   "story": "When American ships appeared in 1853, the shogunate hurriedly built artificial gun islands to guard Edo. The third is a square with 160-metre sides and walls 5 to 7 metres high. Most others were dismantled or swallowed by reclamation; the sixth remains closed, home only to birds.",
+   "best": "Towards sunset on a clear day, especially in winter. Malls fill at weekends.",
+   "tip": "The giant Gundam statue came down in late August 2026, and the Miraikan science museum is closed until 23 April 2027.",
+   "skip": "A rainy day. There is little here then.",
+   "getThere": "Yurikamome line to Odaiba-kaihinkoen, then about 12 minutes' walk to Daiba Park.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Park and beach free",
+   "time": "2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "台場公園 - Wikipedia",
@@ -510,500 +522,72 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "summary": "אי מלאכותי עם קניונים וחוף קטן, ובקצהו מבצר תותחים מ-1853. באים לשקיעה מול גשר הקשת.",
-   "body": [
-    "אודאיבה היא טוקיו של שנות התשעים: מגדלים עם כדור כסוף, קניונים, רכבת בלי נהג. רוב מה שיש בה אפשר למצוא בכל עיר. מה שכן שווה הוא המים: חוף חול קטן, מפרץ, וגשר הקשת עם העיר מאחוריו. בקצה החוף יושב פארק דאיבה, ריבוע של חומות אבן שרוב המבקרים בכלל לא מבינים שהוא מבצר.",
-    "שני שינויים שכדאי לדעת. **פסל הגנדאם הענק שעמד מול קניון DiverCity ירד בסוף אוגוסט 2026**, אז אל תבואי בשבילו. ומוזיאון המדע מיראיקאן סגור לשיפוץ עד 23 באפריל 2027. אחרי כל זה, שעתיים לקראת ערב הן בדיוק המידה.",
-    "ביום גשום אין כאן מה לחפש. ביום יפה אפשר להגיע גם בסירה לפארק קסאי שמעבר למפרץ, ולראות את קו הרקיע מהמים במקום מקניון."
-   ],
-   "tip": "את שם האזור נתנו התותחים: דאיבה (台場) הן סוללות החוף. כשמבינים את זה, ריבוע האבן בקצה החוף נהיה מעניין.",
-   "story": "ב-1853 הופיעו ספינות אמריקאיות ביפן, והשוגונות בנתה בבהלה איים מלאכותיים עם תותחים בכניסה לאדו. השלישי שבהם הוא ריבוע שאורך צלעו 160 מטר, עם חומות בגובה 5 עד 7 מטר. מהשאר רובם פורקו או נבלעו בייבוש, והשישי נשאר אי סגור שרק ציפורים גרות בו.",
-   "do": [
-    {
-     "t": "החוף",
-     "x": "הולכים לאורכו לכיוון הגשר. לרחוץ לא באים לכאן, לשבת כן."
-    },
-    {
-     "t": "פארק דאיבה",
-     "x": "עולים על הסוללה, מקיפים את המשטח ומחפשים את בסיסי התותחים המשוחזרים ושרידי מחסן התחמושת."
-    },
-    {
-     "t": "שקיעה",
-     "x": "חוזרים לחוף כשהגשר נדלק."
-    }
-   ],
-   "best": "לקראת שקיעה ביום בהיר, בחורף במיוחד. בסופי שבוע הקניונים מלאים.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "משפחות וזוגות יפנים ותיירים זרים בקניונים. על המבצר כמעט ריק.",
-   "fit": 3,
-   "fitWhy": "ערב רגוע מול המים, בלי הרבה תוכן.",
-   "access": "רכבת יוריקאמומה לתחנת אודאיבה-קאיהין-קואן, ומשם כ-12 דקות ברגל לפארק דאיבה.",
-   "shot": "מהחוף לכיוון גשר הקשת, אחרי שהשמש ירדה ועוד נשאר צבע בשמיים.",
-   "duration": "שעתיים",
-   "price": "הפארק והחוף בחינם"
-  },
-  {
-   "id": "tokyo-kasai-rinkai",
-   "name": {
-    "he": "פארק קסאי רינקאי",
-    "local": "葛西臨海公園",
-    "en": "Kasai Rinkai Park"
-   },
-   "category": "animals",
-   "tags": [
-    "אקווריום",
-    "פארק",
-    "חינם",
-    "ציפורים"
-   ],
-   "coords": [
-    35.64286,
-    139.86257
-   ],
-   "address": "東京都江戸川区臨海町6丁目",
-   "sources": [
-    {
-     "title": "葛西臨海公園 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E8%91%9B%E8%A5%BF%E8%87%A8%E6%B5%B7%E5%85%AC%E5%9C%92",
-     "lang": "ja"
-    },
-    {
-     "title": "葛西臨海水族園 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E8%91%9B%E8%A5%BF%E8%87%A8%E6%B5%B7%E6%B0%B4%E6%97%8F%E5%9C%92",
-     "lang": "ja"
-    },
-    {
-     "title": "東京都公園協会: 葛西臨海公園",
-     "url": "https://www.tokyo-park.or.jp/park/format/index026.html",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "summary": "פארק גדול על המפרץ עם אקווריום, גלגל ענק ותצפית חינם. יום זול ונינוח, דקה מהרכבת.",
-   "body": [
-    "כשטוקיו נהיית צפופה מדי, זה המקום לנשום. דשא רחב, שדות פרחים לפי עונה, אגמים של ציפורים נודדות, ובקצה בניין זכוכית שקוף על הים. **התצפית Crystal View בחינם ופתוחה 9:00-17:00**. גם מרכז הצפרות חינם.",
-    "האקווריום ידוע במכל טבעתי ענק שבו טונות שוחות סביבך, ויש גם פינגווינים. הוא סגור בימי רביעי, ובונים לו מבנה חדש שאמור להיפתח ב-2028. ואם בא לך נוף מלמעלה, הגלגל הענק מהגדולים ביפן. יום כאן לא יסעיר אותך, והוא לא מנסה. כאן הייתי שוכבת על הדשא שעה.",
-    "תביאי אוכל מהקונביני ותאכלי מול המים. זה הפיקניק הכי זול עם הנוף הכי רחב ברשימה."
-   ],
-   "tip": "בין ינואר לפברואר פורחים בפארק נרקיסים בכמות גדולה, ויש להם פסטיבל קטן. הם הנושא הכי יפה לתמונות בחורף.",
-   "story": "כל מה שתחתייך כאן הוא קרקע חדשה. הפארק נולד מפרויקט ייבוש גדול בחוף קסאי שנמשך מ-1972 עד 2004, והחלק הראשון נפתח ב-1989 יחד עם האקווריום. מול החוף השאירו מישורי בוץ, ושם נחות היום ציפורים נודדות. היום זה אחד הפארקים הגדולים בטוקיו.",
-   "do": [
-    {
-     "t": "טיילת הים",
-     "x": "יוצאים מהתחנה והולכים ישר אל הבניין השקוף."
-    },
-    {
-     "t": "אקווריום",
-     "x": "מתעכבים מול מכל הטונות, ואז יוצאים אל הפינגווינים."
-    },
-    {
-     "t": "אגמי הציפורים",
-     "x": "במזרח הפארק, עם מצפורים שקטים."
-    },
-    {
-     "t": "גשר לחוף",
-     "x": "חוצים אל החוף הקטן ומסתכלים בחזרה על העיר."
-    }
-   ],
-   "best": "בבוקר של יום רגיל. בסופי שבוע מלא במשפחות.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "משפחות יפניות, זוגות וצפרים. מעט מאוד תיירים זרים.",
-   "fit": 3,
-   "fitWhy": "בעלי חיים ושקט במחיר נמוך. פחות אוכל והיסטוריה.",
-   "access": "רכבת JR קייו לתחנת קסאי-רינקאי-קואן, כדקה ברגל. אפשר גם בסירה מאודאיבה, כ-50 דקות.",
-   "duration": "חצי יום",
-   "price": "הכניסה לפארק בחינם"
-  },
-  {
-   "id": "tokyo-tsukishima",
-   "name": {
-    "he": "צוקישימה: רחוב המונג'ה והאי צוקודה",
-    "local": "月島もんじゃストリート・佃",
-    "en": "Tsukishima and Tsukuda"
-   },
-   "category": "food",
-   "tags": [
-    "מונג'ה",
-    "אוכל",
-    "שכונה"
-   ],
-   "coords": [
-    35.66214,
-    139.77946
-   ],
-   "address": "東京都中央区月島",
-   "sources": [
-    {
-     "title": "月島 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E5%B3%B6",
-     "lang": "ja"
-    },
-    {
-     "title": "佃 (東京都中央区) - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E4%BD%83_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%29",
-     "lang": "ja"
-    },
-    {
-     "title": "もんじゃ焼き - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E3%82%82%E3%82%93%E3%81%98%E3%82%83%E7%84%BC%E3%81%8D",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "summary": "רחוב שלם של מסעדות מונג'ה, בלילה נוזלית שמטגנים על פלטה, ולידו שכונת דייגים ישנה בצל המגדלים.",
-   "body": [
-    "מונג'ה נראית, בואי נודה, כמו תאונה. קמח דליל, כרוב ורוטב שנשפכים על פלטת ברזל ונשארים דביקים. אוכלים ישר מהברזל עם מרית קטנה, ומגרדים את הקצוות השרופים, שהם החלק הטוב. ברחוב נישינאקה (西仲通り) יש **יותר מ-70 מסעדות** של מונג'ה ואוקונומיאקי.",
-    "אחרי האוכל עוברים לצוקודה, כמה דקות צפונה: סמטאות צרות, בתי עץ, ומעליהם מגדלי מגורים. זה השילוב שאני הכי אוהבת בטוקיו, והוא לא עולה כלום. למי שאוכלת לבד: חלק מהמקומות מעדיפים זוגות בשעות העומס, אז בואי בצהריים של יום חול.",
-    "המחיר לאדם נוח, בעיקר כשחולקים. מזמינים מנה אחת, לוקחים את הזמן ומנסים לא להישרף. הריח נשאר בבגדים עד הערב, אז לא לפני ערב חשוב."
-   ],
-   "tip": "הטעם שהכי מזמינים כאן הוא ביצי דג חריפות, מוצ'י וגבינה (明太もちチーズ). מנה ראשונה בטוחה.",
-   "story": "בתחילת המאה ה-17 הגיעו לכאן דייגים מהכפר צוקודה באוסקה, שקיבלו מהשוגון שרטון בפתח הנהר ובנו עליו אי. צוקישימה שלידו יובשה הרבה אחר כך ושימשה למפעלים ולמחסנים. המונג'ה עצמה התחילה כחטיף ילדים: בחנויות הממתקים של העיר עמדה פלטה, והילדים רבו על השטח.",
-   "do": [
-    {
-     "t": "ללכת ואז לבחור",
-     "x": "עוברים את הרחוב פעם אחת ומשווים תפריטים."
-    },
-    {
-     "t": "להכין",
-     "x": "בחלק מהמקומות הצוות מטגן בשבילך אם מבקשים. כדאי בפעם הראשונה."
-    },
-    {
-     "t": "סמטאות",
-     "x": "מציצים לסמטאות הצד הצרות של צוקישימה."
-    },
-    {
-     "t": "צוקודה",
-     "x": "ממשיכים צפונה אל המים ואל המקדש סומיושי."
-    }
-   ],
-   "best": "צהריים מאוחרים ביום חול. בערבי סופי שבוע יש תורים.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "טוקיואים, משרדים אחרי העבודה ומשפחות. תיירים זרים פחות.",
-   "fit": 4,
-   "fitWhy": "מאכל מקומי שקשה למצוא מחוץ ליפן, ושכונה ישנה ליד.",
-   "access": "מטרו לתחנת צוקישימה (קו יוראקוצ'ו או אואדו), והרחוב מתחיל ליד היציאות.",
-   "eat": [
-    {
-     "he": "מונג'ה",
-     "local": "もんじゃ焼き",
-     "x": "ברחוב נישינאקה. מזמינים מנה אחת, אוכלים מהפלטה, ומוסיפים אם נשאר מקום."
-    },
-    {
-     "he": "צוקודאני",
-     "local": "佃煮",
-     "x": "דגיגים ואצות מבושלים בסויה, שנקראים על שם צוקודה. מזכרת שהולכת מצוין עם אורז."
-    }
-   ],
-   "duration": "שעתיים וחצי",
-   "rain": true
-  },
-  {
-   "id": "tokyo-shinagawa-shuku",
-   "name": {
-    "he": "שינגאווה-שוקו, תחנת הטוקאידו הראשונה",
-    "local": "旧東海道品川宿",
-    "en": "Shinagawa-shuku"
-   },
-   "category": "village",
-   "tags": [
-    "טוקאידו",
-    "שכונה",
-    "היסטוריה",
-    "בחינם"
-   ],
-   "coords": [
-    35.61997,
-    139.74215
-   ],
-   "address": "東京都品川区北品川",
-   "sources": [
-    {
-     "title": "品川宿 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%AE%BF",
-     "lang": "ja"
-    },
-    {
-     "title": "旧東海道品川宿周辺まちづくり協議会",
-     "url": "https://www.toukaido-shinagawashuku.com/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "summary": "רחוב צר שהיה הדרך הראשית לקיוטו. היום זה רחוב קניות שכונתי עם מקדשים קטנים, חצי שעה של טוקיו שאף אחד לא מצטלם בה.",
-   "body": [
-    "ליד תחנת שינגאווה הענקית, עם הרכבות המהירות, נמצא רחוב שאפשר לחצות בשני צעדים. זו הדרך הישנה מאדו לקיוטו, וברוחב הזה עברו כאן דאימיו עם פמליות של מאות איש. מה שנשאר הוא לא מוזיאון. יש חנויות שכונתיות ותיקות ושלטים קטנים שמסבירים איפה עמד מה.",
-    "מתחילים בתחנת קיטא-שינגאווה והולכים דרומה. בדרך יש את מקדש הונסן-ג'י (品川寺) עם עץ גינקו שמוערך בכ-300 שנה ופעמון ענק שנדד לאירופה וחזר. **זה טיול למי שאוהבת לקרוא רחוב**, לא למי שמחפשת אתרים. אם זה לא את, תדלגי בלי חרטה.",
-    "אין כאן חובה להגיע עד הסוף. שעה של הליכה איטית, משהו קטן לאכול, וחזרה ברכבת מאיזו תחנה שקרובה. הרחוב מקביל לפסי קייקיו, אז קשה ללכת לאיבוד."
-   ],
-   "tip": "בסוף נובמבר הגינקו במקדש מצהיב, וזה הרגע שבו כדאי ללכת עד לשם.",
-   "story": "ב-1601 קבעה השוגונות כאן את התחנה הראשונה בדרך טוקאידו. היו בה פונדקים, בתי תה, ו'נשות הגשה' שהיו בפועל זונות: ב-1844 עצרו במבצע אחד 1,348 מהן. העסק הזה נגמר רק ב-1958, עם החוק נגד זנות. הרובע כמעט לא נפגע במלחמה, ולכן קו הרחוב הישן שרד בזמן שהעיר סביבו נבנתה מחדש.",
-   "do": [
-    {
-     "t": "להתחיל בצפון",
-     "x": "מקיטא-שינגאווה הולכים דרומה לאורך הרחוב הצר."
-    },
-    {
-     "t": "שלטי ההסבר",
-     "x": "עוצרים ליד הסימונים של פונדקים שנעלמו."
-    },
-    {
-     "t": "הונסן-ג'י",
-     "x": "בחצר עומדים פסל ג'יזו גדול, הראשון משישה סביב אדו, והעץ הזקן."
-    },
-    {
-     "t": "גשר הנהר",
-     "x": "ממשיכים עד נהר מגורו, שחילק את התחנה לצפון ולדרום."
-    }
-   ],
-   "best": "שבת או יום חול אחר הצהריים, כשהחנויות פתוחות.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "תושבי השכונה, וחובבי היסטוריה יפנים בסופי שבוע.",
-   "fit": 4,
-   "fitWhy": "היסטוריה שקטה ברחוב חי, בלי קהל.",
-   "access": "רכבת קייקיו מתחנת שינגאווה תחנה אחת לקיטא-שינגאווה (北品川), ומשם ברגל אל הרחוב.",
-   "hidden": true,
-   "duration": "שעה וחצי",
-   "price": "בחינם"
-  },
-  {
-   "id": "tokyo-anamori",
-   "name": {
-    "he": "מקדש אנאמורי אינארי, השכן של האנדה",
-    "local": "穴守稲荷神社",
-    "en": "Anamori Inari Shrine"
-   },
-   "category": "history",
-   "tags": [
-    "שועלים",
-    "שערים אדומים",
-    "שדה תעופה"
-   ],
-   "coords": [
-    35.55039,
-    139.74964
-   ],
-   "address": "東京都大田区羽田5-2-7",
-   "sources": [
-    {
-     "title": "穴守稲荷神社 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E7%A9%B4%E5%AE%88%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE",
-     "lang": "ja"
-    },
-    {
-     "title": "穴守稲荷神社 公式",
-     "url": "https://anamori.jp/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "summary": "מקדש שועלים קטן רבע שעה מהטרמינל, עם שערים אדומים ומסורת של חול שמביא מזל. טוב לשעה לפני טיסה.",
-   "body": [
-    "אם יש לך כמה שעות בהאנדה, אל תשבי בקניון. שתי תחנות משם יש שכונה נמוכה ומקדש אינארי עם שורות של שערים אדומים, ושועלים, סימן ההיכר של אינארי. **החצר פתוחה כל הזמן**, ופנים המקדש האחורי (奥之宮) בערך 6:00-16:30.",
-    "זה לא פושימי אינארי מקיוטו, וההיקף צנוע. מה שמיוחד הוא הסיפור והקהל: אנשי שדה התעופה באים לכאן לבקש טיסות בטוחות, וגם מי שקונה כרטיס הגרלה. שילוב כזה של דיילות ומהמרים יש רק כאן. שווה לבקש משהו קטן לפני הטיסה חזרה.",
-    "זה ביקור קצר, ארבעים דקות בערך, ואחריו חוזרים לטרמינל רגועים יותר. אני הייתי משאירה את המזוודה בלוקר ובאה עם הידיים פנויות."
-   ],
-   "tip": "את הקמעות והחותמת (גושואין) מקבלים בדלפק 8:30-17:00, אז בטיסת לילה תגיעי לפני כן.",
-   "story": "בשנות ה-80 של המאה ה-18 ייבש איש בשם סוזוקי יגואמון ביצה בפתח הנהר, בנה סוללה, והציב עליה מקדשון שישמור מפני פרצות. אנאמורי פירושו 'שומר החור'. המקדש נהיה להיט, וב-1918 עמדו בדרך אליו יותר מ-60,000 שערים. אחרי 1945 פינו כוחות הכיבוש את כל השכונה לטובת שדה התעופה, והמקדש עבר לכאן.",
-   "do": [
-    {
-     "t": "האולם הראשי",
-     "x": "קדה, שתי מחיאות כפיים, קדה. כאן זה שינטו."
-    },
-    {
-     "t": "שערים אדומים",
-     "x": "עוברים בשורה אל המקדש האחורי."
-    },
-    {
-     "t": "החול",
-     "x": "שואלים בדלפק על החול המקודש, שלפי האמונה מזמין ברכה הביתה."
-    }
-   ],
-   "best": "בבוקר, או בדרך לטיסה. בראש השנה עמוס.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "תושבים, עובדי תעופה וחובבי מקדשים. כמעט בלי תיירים זרים.",
-   "fit": 4,
-   "fitWhy": "מקדש שקט עם סיפור טוב, קרוב לנחיתה.",
-   "access": "רכבת קייקיו, קו שדה התעופה, לתחנת אנאמורי-אינארי (穴守稲荷), וכמה דקות ברגל.",
-   "hidden": true,
-   "duration": "45 דקות",
-   "price": "בחינם",
-   "hours": "החצר פתוחה תמיד, פנים המקדש האחורי בערך 6:00-16:30"
-  },
-  {
-   "id": "urayasu-museum",
-   "name": {
-    "he": "מוזיאון אוראיאסו, כפר הדייגים שמתחת לדיסני",
-    "local": "浦安市郷土博物館",
-    "en": "Urayasu Museum"
-   },
-   "category": "history",
-   "tags": [
-    "מוזיאון",
-    "דייגים",
-    "חינם",
-    "גשם"
-   ],
-   "coords": [
-    35.65522,
-    139.90108
-   ],
-   "address": "千葉県浦安市猫実1丁目",
-   "sources": [
-    {
-     "title": "浦安市郷土博物館 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%AE%89%E5%B8%82%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8",
-     "lang": "ja"
-    },
-    {
-     "title": "浦安市: 郷土博物館",
-     "url": "https://www.city.urayasu.lg.jp/kanko/kyodo/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "summary": "רחוב דייגים משוחזר משנות החמישים, עם בתים, סירות ומתנדבים ותיקים. בחינם, ורבע שעה מהטירה של דיסני.",
-   "body": [
-    "זה הניגוד הכי טוב שאני מכירה בטוקיו: בבוקר אוראיאסו כפר עניים של אספני צדפות ואצות, ואחר הצהריים, אם תרצי, דיסנילנד על הקרקע שיובשה מהמים שלהם. בחוץ שוחזרה עיירה מ-1952, ונכנסים לבתים. בפנים אקוואריומים, דגמים וסירות עץ, ובחדר הסירות יש גם סדנת נגרות.",
-    "**הכניסה בחינם, 9:30-17:00, סגור בימי שני** וביום שאחרי חג. ההסברים בעיקר ביפנית, ומה שעובד כאן הוא החומר: הקטנות של החדרים, ריח העץ, המתנדבים המבוגרים. מי שמחפשת תצוגה מבריקה תשתעמם.",
-    "תני לזה שעה וחצי, ואל תדלגי על התמונות הישנות של המקום לפני הייבוש. משם קל להבין גם את קו החוף הישר והמשונה שרואים מהרכבת בדרך לדיסני."
-   ],
-   "tip": "ימי סגירה מפתיעים כאן: גם היום שאחרי חג לאומי. ביפן יש הרבה חגים, אז תבדקי את הלוח.",
-   "story": "עד אמצע המאה ה-20 חיה אוראיאסו מהים. ב-1949 טייפון סחף בתים, סירות וחוות אצות, והעיירה קמה מחדש. ב-1958 זיהום ממפעל נייר צבע את הנהר בשחור והרג את המדגה. הדייגים ויתרו בהמשך על זכויות הדיג, הים יובש, ועל הקרקע החדשה נבנו שכונות ופארק שעשועים. המוזיאון נפתח ב-2001, אחרי מאבק פוליטי שלם סביב השאלה אם בכלל לפתוח אותו.",
-   "do": [
-    {
-     "t": "העיירה בחוץ",
-     "x": "נכנסים לבתים ולחנויות ומסתכלים על הגדלים."
-    },
-    {
-     "t": "סירת בקה",
-     "x": "הסירה השטוחה של הדייגים. לפעמים מדגימים איך בונים אותה."
-    },
-    {
-     "t": "חדר 'עם הים'",
-     "x": "אקוואריום ודגמים שמסבירים מה חי בשוניות הבוץ."
-    },
-    {
-     "t": "המים השחורים",
-     "x": "מחפשים את החלק על 1958, שמסביר לאן נעלם הכפר."
-    }
-   ],
-   "best": "יום חול, שקט מאוד. בסופי שבוע יש יותר הדגמות וילדים.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "משפחות ותלמידים מהעיר, וקשישים שזוכרים. תיירים כמעט אין.",
-   "fit": 4,
-   "fitWhy": "היסטוריה של אנשים פשוטים, בחינם ובלי קהל.",
-   "access": "אוטובוס מתחנות אוראיאסו, שין-אוראיאסו או מאיהאמה לתחנת העירייה (市役所前).",
-   "hidden": true,
-   "rain": true,
-   "duration": "שעה וחצי",
-   "price": "בחינם",
-   "hours": "9:30-17:00",
-   "closed": "ימי שני, יום אחרי חג וסוף השנה"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "chiba-narita-shinshoji",
-   "name": {
-    "he": "נאריטה-סאן שינשוג'י ורחוב הצלופח",
-    "local": "成田山新勝寺・表参道",
-    "en": "Naritasan Shinshoji"
-   },
-   "category": "history",
-   "tags": [
-    "מקדש",
-    "צלופח",
-    "שדה תעופה",
-    "רחוב ישן"
-   ],
-   "coords": [
+   "en": "Naritasan Shinshoji",
+   "local": "成田山新勝寺・表参道",
+   "he": "נאריטה-סאן שינשוג'י ורחוב הצלופח",
+   "ll": [
     35.78567,
     140.31953
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "千葉県成田市成田1",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 5,
+   "rank": 6,
+   "short": "Great fire-god temple and eel street",
+   "desc": "Fifteen minutes by train from the airport is a real temple town: a winding street sloping down, wooden houses, eel over charcoal, then halls, pagodas and a big garden. Over 10 million visit a year, yet weekdays feel calm. Ideal for a long layover.",
+   "do": [
+    {
+     "t": "Walk down slowly",
+     "x": "Station to temple, marking your eel shop for the return."
+    },
+    {
+     "t": "Fire rite",
+     "x": "If you hear drums, go in quietly and sit at the back."
+    },
+    {
+     "t": "Garden and pond",
+     "x": "Carry on behind the halls; most visitors skip it."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Eel on rice",
+     "local": "うな重",
+     "x": "At Kawatoyo (川豊) on the approach, last order 17:00, no bookings."
+    }
+   ],
+   "story": "In 939 the warrior Taira no Masakado rebelled in the east, and the Kyoto court sent a monk with a statue of Fudo Myoo to pray against him. Masakado died, and legend says the statue refused to move back. Some still will not visit both here and Kanda Myojin.",
+   "best": "A midweek morning. Not the first week of January, when millions come.",
+   "tip": "The old Surugaya eel shop was damaged by fire in July 2026 and trades elsewhere for now. Leave big luggage at the airport.",
+   "skip": null,
+   "getThere": "JR or Keisei train to Narita Station, then about 12 minutes' walk down the approach street.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "half a day",
+   "warn": null,
    "sources": [
     {
      "title": "成田山新勝寺 - Wikipedia",
@@ -1021,326 +605,72 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "summary": "מקדש ענק של אל האש, ורחוב ירידה אליו שבו צולים צלופח בחלונות. קרוב לשדה התעופה, ויפה הרבה יותר ממה שמצפים.",
-   "body": [
-    "רוב האנשים מכירים מנאריטה רק את הטרמינל. רבע שעה ברכבת משם יש עיר מקדש של ממש: רחוב מתפתל בירידה, בתי עץ, ריח של צלופח על גחלים, ובסופו מדרגות אל אולמות, פגודות וגן גדול. **יותר מ-10 מיליון איש באים לכאן בשנה**, ובכל זאת מרגיש רגוע ביום חול.",
-    "צלופח הוא הסיבה לעצור לצהריים. אצל קאוואטויו (川豊) אין הזמנות, ובעומס מחלקים מספרים. זו לא ארוחה זולה. גם אם מוותרים, שווה לעצור ליד החלון ולראות איך מפלטים צלופח בתנועה אחת. ליום עם קונקשן ארוך זה הבילוי הכי טוב שיש.",
-    "ועם מזוודה, עדיף להשאיר אותה בשדה התעופה."
-   ],
-   "tip": "חנות הצלופח סורוגאיה (駿河屋) הוותיקה ברחוב נפגעה משרפה ביולי 2026 ופועלת בינתיים בכתובת אחרת. אל תלכי לפי מדריך ישן.",
-   "story": "ב-939 מרד הלוחם טאירה נו מסאקאדו במזרח, והחצר בקיוטו שלחה נזיר עם פסל של פודו מיו'ו להתפלל נגדו. מסאקאדו נהרג, ולפי האגדה הפסל סירב לזוז חזרה. כך נולד המקדש. עד היום יש מי שלא מבקר גם כאן וגם בקנדה מיוג'ין בטוקיו, שם מסאקאדו עצמו נערץ.",
-   "do": [
-    {
-     "t": "לרדת לאט",
-     "x": "מהתחנה אל המקדש, ולסמן את חנות הצלופח לדרך חזרה."
-    },
-    {
-     "t": "השער והמדרגות",
-     "x": "עולים אל האולם הראשי."
-    },
-    {
-     "t": "טקס האש",
-     "x": "אם שומעים תופים, נכנסים בשקט ויושבים מאחור."
-    },
-    {
-     "t": "הגן",
-     "x": "ממשיכים אחורה אל הגן והאגם, שרוב המבקרים מוותרים עליו."
-    }
-   ],
-   "best": "בבוקר באמצע השבוע. לא בשבוע הראשון של ינואר, כשמגיעים מיליונים.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "יפנים שבאים להתברך, ותיירים בקונקשן משדה התעופה.",
-   "fit": 5,
-   "fitWhy": "מקדש, היסטוריה ורחוב אוכל ביום אחד.",
-   "access": "רכבת JR או קייסיי לתחנת נאריטה, וכ-12 דקות ברגל ברחוב הגישה אל המקדש.",
-   "eat": [
-    {
-     "he": "צלופח על אורז",
-     "local": "うな重",
-     "x": "צלופח צלוי על אורז בקופסה. 川豊本店, ברחוב הגישה (仲町386), 10:00-17:00 הזמנה אחרונה."
-    }
-   ],
-   "duration": "חצי יום"
-  },
-  {
-   "id": "chiba-boso-mura",
-   "name": {
-    "he": "בוסו נו מורה, כפר האומנויות",
-    "local": "千葉県立房総のむら",
-    "en": "Boso no Mura"
-   },
-   "category": "workshop",
-   "tags": [
-    "סדנאות",
-    "כפר",
-    "אדו",
-    "מלאכה"
-   ],
-   "coords": [
-    35.82286,
-    140.27317
-   ],
-   "address": "千葉県印旛郡栄町龍角寺1028",
-   "sources": [
-    {
-     "title": "千葉県立房総のむら - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E7%9C%8C%E7%AB%8B%E6%88%BF%E7%B7%8F%E3%81%AE%E3%82%80%E3%82%89",
-     "lang": "ja"
-    },
-    {
-     "title": "房総のむら 公式",
-     "url": "https://www.chiba-muse.or.jp/MURA/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "summary": "מוזיאון פתוח עם רחוב סוחרים מתקופת אדו, בית סמוראי וחוות, ובכל בית מישהו שמלמד מלאכה.",
-   "body": [
-    "זה מהמקומות שיפנים מהאזור מכירים ותיירים לא. משחזרים כאן חיים ולא מציגים אותם: נפח, צובעים, מבשלים, בתי קש ששופצו. **בערך 460 הדגמות וסדנאות בשנה**, וחלקן אפשר לעשות ביום עצמו, אחרות בהזמנה. לפי העונה מבשלים אורז בתנור עצים או מכינים ממתקים.",
-    "מעבר לכפר יש גבעה עם תלי קבורה עתיקים ומבני עץ שהועברו לכאן. ההליכה רגועה אבל ארוכה, אז לא חייבים הכול. הדרך מטוקיו ארוכה ומסתיימת באוטובוס, ולכן זה יום שלם. **9:00-16:30, סגור בימי שני**. אם את מתכוונת לבוא לסדנה, תבדקי באתר מה פתוח באותו יום.",
-    "אוכל במקום תלוי בעונה ובפעילויות, אז כדאי להביא משהו מהתחנה. בדרך חזרה בודקים את שעת האוטובוס האחרון לפני שנכנסים, כי קל להיתקע בסדנה ולפספס אותו. מי שמחפשת תמונות ברחוב ריק תמצא אותן כאן בבוקר של יום חול."
-   ],
-   "tip": "האתר מסמן כל פעילות: הדגמה, בהזמנה מראש, או באותו יום. מחפשים 当日体験 כדי להשתתף בלי לתאם.",
-   "story": "ב-1976 נפתח כאן מוזיאון ארכיאולוגי סביב 78 תלי קבורה עתיקים. ב-1986 הוסיפו לידו את 'הכפר', עם חנויות, בית לוחם מהעיר סאקורה ובית איכרים, והשניים אוחדו ב-2004. כשנבנו הבתים אסר החוק על גג קש, והם כוסו בפח. רק ב-2008 קיבלו בחזרה קש.",
-   "do": [
-    {
-     "t": "רחוב הסוחרים",
-     "x": "עוברים בין החנויות ובודקים איפה מדגימים עכשיו."
-    },
-    {
-     "t": "בית הסמוראי",
-     "x": "חולצים נעליים ומשווים את הגודל לבית האיכרים."
-    },
-    {
-     "t": "סדנה",
-     "x": "בוחרים אחת קטנה, ונרשמים מוקדם כי המקומות מוגבלים."
-    },
-    {
-     "t": "גבעת התלים",
-     "x": "אם נשאר כוח, הולכים אל בית הספר הישן מ-1899 והתלים."
-    }
-   ],
-   "best": "ימי חג ופסטיבל של המקום, בעיקר באוקטובר, מלאים יותר ועשירים יותר. ביום חול שקט.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "משפחות יפניות ותלמידים, צלמים, ולפעמים צוותי צילום של דרמות.",
-   "fit": 5,
-   "fitWhy": "כפר, מלאכה ואוכל שמכינים בידיים, בלי המוני אדם.",
-   "access": "רכבת JR לתחנת אג'יקי (安食), אוטובוס כ-8 דקות לתחנת 房総のむら ועוד כ-8 דקות ברגל. או אוטובוס מהיציאה המערבית של תחנת נאריטה, כ-22 דקות.",
-   "hidden": true,
-   "duration": "יום שלם",
-   "hours": "9:00-16:30",
-   "closed": "ימי שני (בחג, למחרת) וסוף השנה"
-  },
-  {
-   "id": "chiba-nokogiriyama",
-   "name": {
-    "he": "הר המסור ומקדש ניהון-ג'י",
-    "local": "鋸山・日本寺",
-    "en": "Mount Nokogiri and Nihon-ji"
-   },
-   "category": "photo",
-   "tags": [
-    "תצפית",
-    "בודהה",
-    "בוסו",
-    "יום טיול"
-   ],
-   "coords": [
-    35.15658,
-    139.83328
-   ],
-   "address": "千葉県安房郡鋸南町元名",
-   "sources": [
-    {
-     "title": "鋸山 (千葉県) - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E9%8B%B8%E5%B1%B1_%28%E5%8D%83%E8%91%89%E7%9C%8C%29",
-     "lang": "ja"
-    },
-    {
-     "title": "日本寺 (千葉県鋸南町) - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E5%AF%BA_%28%E5%8D%83%E8%91%89%E7%9C%8C%E9%8B%B8%E5%8D%97%E7%94%BA%29",
-     "lang": "ja"
-    },
-    {
-     "title": "鋸山日本寺 公式",
-     "url": "http://www.nihonji.jp/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "effort": "medium",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "summary": "מחצבה ישנה שהפכה להר של קירות אבן ישרים, בודהה ענק חצוב ומצוק עם תצפית על המפרץ.",
-   "body": [
-    "עולים ברכבל ומגיעים לנוף שנראה מלאכותי, כי הוא באמת כזה: קירות חתוכים בסרגל, שנשארו אחרי דורות של חציבה. מעליהם 'הצצה לגיהינום' (地獄のぞき), לשון סלע מעל התהום, ובהמשך דמות קאנון חצובה בקיר ובודהה גדול. ביום בהיר רואים מכאן את המפרץ כולו.",
-    "צריך להיות כנה: **יש כאן הרבה מדרגות**, גם כשעולים ברכבל. לא טיפוס, אבל גם לא טיילת. אם הברכיים או מצב הרוח לא בעניין, עשי את התצפית ואת הקאנון וחזרי באותה דרך. אם כן, זה אחד הימים היפים מחוץ לטוקיו. ביום גשום או ברוח חזקה תוותרי.",
-    "תביאי מים, ותשאירי זמן לשבת על ספסל למעלה."
-   ],
-   "tip": "התכנון הקל: ברכבל למעלה, סיבוב קצר בתצפיות, ושוב ברכבל למטה. הירידה ברגל עד תחנת הוטה ארוכה.",
-   "story": "לפי מסורת המקדש הוא נוסד ב-725. מהאבן של ההר בנו את נמלי יוקוסוקה ויוקוהמה, והחציבה נמשכה עד 1985. בסוף המאה ה-18 גילף כאן הסתת אונו ג'ינגורו עם 27 תלמידים, במשך כעשרים שנה, יותר מ-1,500 פסלים של תלמידי בודהה. רבים מהם יושבים עד היום בנישות בסלע.",
-   "do": [
-    {
-     "t": "רכבל",
-     "x": "עולים ומסתכלים אחורה על קו החוף."
-    },
-    {
-     "t": "הקאנון החצוב",
-     "x": "עומדים מתחתיו ומבינים את גובה קיר המחצבה."
-    },
-    {
-     "t": "לשון הסלע",
-     "x": "תור קצר ביום חול. לא מטפסים על המעקה."
-    },
-    {
-     "t": "הפסלים",
-     "x": "אם יורדים דרך המקדש, עוברים בין נישות הפסלים אל הבודהה."
-    }
-   ],
-   "best": "יום חול בהיר, בנובמבר או באפריל. בסופי שבוע תור ברכבל ובתצפית.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "מטיילים יפנים, ותיירים שהגיעו בעקבות תמונות של המצוק.",
-   "fit": 3,
-   "fitWhy": "נוף ומקדש מרשימים, אבל הרבה מדרגות.",
-   "access": "רכבת JR אוצ'יבו לתחנת האמה-קאנאיה (浜金谷), ומשם ברגל לרכבל. מתחנת הוטה (保田) למקדש כ-45 דקות ברגל.",
-   "shot": "את לשון הסלע מהצד, עם המפרץ מאחוריה, ולא כשעומדים עליה.",
-   "duration": "יום שלם",
-   "safety": "יש מדרגות תלולות וחלקות אחרי גשם. ביום רוח הרכבל עלול להיעצר."
-  },
-  {
-   "id": "chiba-katsuura-asaichi",
-   "name": {
-    "he": "שוק הבוקר של קצואורה",
-    "local": "勝浦朝市",
-    "en": "Katsuura Morning Market"
-   },
-   "category": "food",
-   "tags": [
-    "שוק",
-    "דייגים",
-    "אוכל",
-    "בוקר"
-   ],
-   "coords": [
-    35.14847,
-    140.31472
-   ],
-   "address": "千葉県勝浦市仲本町・下本町朝市通り",
-   "sources": [
-    {
-     "title": "勝浦朝市 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%8B%9D%E6%B5%A6%E6%9C%9D%E5%B8%82",
-     "lang": "ja"
-    },
-    {
-     "title": "勝浦市観光協会: 朝市",
-     "url": "https://www.katsuura-kankou.net/asaichitop/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    10,
-    11,
-    12
-   ],
-   "summary": "שוק בוקר בעיירת דייגים שפועל לפי המסורת מ-1591, עם דגים מיובשים, ירקות ודוכני אוכל ביתי.",
-   "body": [
-    "זה שוק של עיירה, לא של תיירות: שולחנות ברחוב, סבתות שמוכרות מה שקטפו הבוקר, דגים שעלו מהסירות, אוכל מבושל ולחם ביתי. **פתוח בערך 6:30-11:00, סגור בימי רביעי** וב-1 בינואר. יש פרט שמבלבל את כולם: מ-1 עד 15 בחודש השוק ברחוב שימו-הונמאצ'י, ומ-16 ועד סוף החודש ברחוב נאקה-הונמאצ'י.",
-    "קצואורה רחוקה, על החוף הפתוח של חצי האי בוסו. לכן זה מתאים למי שאוהבת שווקים באמת, או כחלק מלילה בבוסו. אם יוצאים מטוקיו בבוקר, מגיעים כשחלק מהדוכנים כבר מתקפלים.",
-    "המוכרות מדברות יפנית בלבד, ובדרך כלל שמחות להסביר בידיים איך אוכלים את מה שקנית. תביאי מזומן ושקית. אחרי השוק אפשר לרדת לנמל, לשבת מול הסירות ולאכול את מה שאספת. זה הבוקר שאני הייתי לוקחת כשנמאס לי מהעיר."
-   ],
-   "tip": "דוכנים שנגמרה להם הסחורה סוגרים מוקדם, ובגשם חלק לא באים. כדאי להגיע לפני 9:00.",
-   "story": "המסורת מספרת שב-1591 פתח אדון הטירה המקומי, אואמורה יאסוטאדה, מקום להחלפת תוצרת בין איכרים לדייגים. השוק נמנה היום עם שלושת שווקי הבוקר הגדולים של יפן, לצד ואג'ימה וטאקאיאמה. ב-1987 עבר לרחובות שבהם הוא יושב היום. הדוכנים של היום הם לעתים של אותן משפחות שמוכרות גם בשווקים שכנים.",
-   "do": [
-    {
-     "t": "לבדוק תאריך",
-     "x": "לפי היום בחודש הולכים לשימו-הונמאצ'י או לנאקה-הונמאצ'י."
-    },
-    {
-     "t": "סיבוב ראשון",
-     "x": "עוברים פעם אחת בלי לקנות."
-    },
-    {
-     "t": "אוכל חם",
-     "x": "מחפשים תבשילים ביתיים ואוכלים במקום."
-    },
-    {
-     "t": "דגים מיובשים",
-     "x": "קונים רק אם יש לך איפה לבשל."
-    }
-   ],
-   "best": "בוקר של שבת, כשהדוכנים רבים יותר. בסתיו עונת הבוניטו החוזר.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "תושבים, קשישים מהסביבה ומטיילים יפנים בסופי שבוע.",
-   "fit": 4,
-   "fitWhy": "שוק אמיתי בעיירה קטנה, אבל דרך ארוכה.",
-   "access": "רכבת JR סוטובו לתחנת קצואורה (勝浦), וכ-10 דקות ברגל.",
-   "hidden": true,
-   "duration": "שעתיים",
-   "hours": "6:30-11:00 בערך",
-   "closed": "ימי רביעי ו-1 בינואר",
-   "price": "הכניסה בחינם"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "chiba-choshi-dentetsu",
-   "name": {
-    "he": "רכבת צ'ושי, שניצלה בזכות קרקרים",
-    "local": "銚子電気鉄道",
-    "en": "Choshi Electric Railway"
-   },
-   "category": "village",
-   "tags": [
-    "רכבת",
-    "מגדלור",
-    "כפר",
-    "קרקרים"
-   ],
-   "coords": [
+   "en": "Choshi Electric Railway",
+   "local": "銚子電気鉄道",
+   "he": "רכבת צ'ושי, שניצלה בזכות קרקרים",
+   "ll": [
     35.72889,
     140.8335
    ],
+   "cat": "village",
+   "art": "train",
    "address": "千葉県銚子市",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 7,
+   "short": "Tiny local railway to lighthouse cape",
+   "desc": "A 6.4-kilometre line at Chiba's eastern tip: one or two old carriages crawling past cabbage plots, ten stations each in its own style, a lighthouse and cliffs, and a small fishing port at the end. Nothing big, just a pace. A long trip from Tokyo.",
+   "do": [
+    {
+     "t": "Ride to Tokawa",
+     "x": "Sit by the window, then stroll the port lanes."
+    },
+    {
+     "t": "Inubo Station",
+     "x": "Built like a Portuguese castle. Buy a cracker and walk to Inubosaki lighthouse."
+    },
+    {
+     "t": "Cliffs",
+     "x": "Follow the coast by the lighthouse when it is not too windy."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Nure senbei",
+     "local": "ぬれ煎餅",
+     "x": "The railway's soy-soaked soft cracker, sold at Inubo."
+    }
+   ],
+   "story": "The line reopened in 1923 and nearly closed several times. In 2006, with no money to repair carriages, the company wrote on its website that it had to earn repair money for the train. People ordered crackers in bulk and saved it. Food still helps pay the way.",
+   "best": "A clear day in winter or spring.",
+   "tip": "Transport cards are not accepted, so bring cash. Check the timetable before getting off, as trains are infrequent.",
+   "skip": null,
+   "getThere": "JR train to Choshi (銚子) Station, where the little line starts.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "a full day",
+   "warn": null,
    "sources": [
     {
      "title": "銚子電気鉄道 - Wikipedia",
@@ -1358,8 +688,22 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "tokyo-kasai-rinkai",
+   "en": "Kasai Rinkai Park",
+   "local": "葛西臨海公園",
+   "he": "פארק קסאי רינקאי",
+   "ll": [
+    35.64286,
+    139.86257
+   ],
+   "cat": "animals",
+   "art": "garden",
+   "address": "東京都江戸川区臨海町6丁目",
    "months": [
     1,
     2,
@@ -1370,67 +714,442 @@
     11,
     12
    ],
-   "summary": "קו זעיר של 6.4 קילומטר בקצה המזרחי של צ'יבה, עם קרונות ישנים, תחנות משונות וכף עם מגדלור.",
-   "body": [
-    "רכבת של קרון או שניים שמזדחלת בין גינות כרוב ובתים, עם עשר תחנות ומהירות מרבית של 40 קילומטר בשעה. בתחנת אינובו (犬吠), שנבנתה בסגנון טירה פורטוגלית, מוכרים את הנורה-סנבאי (ぬれ煎餅), קרקר אורז רך וספוג בסויה. ממנה הולכים אל מגדלור אינובוסאקי ואל המצוקים, ובסוף הקו, בטוקאווה, נמל דייגים קטן.",
-    "מטוקיו זו נסיעה ארוכה, ואין כאן שום דבר 'גדול'. יש קצב. **אין תשלום בכרטיס תחבורה**, אז תביאי מזומן. אם את אוהבת רכבות מקומיות וסופי עולם, זה יום טוב. אם לא, יש לך יעדים קרובים יותר.",
-    "מי שמגיעה בשביל התמונות תמצא אותן בתחנות הקטנות, כל אחת בסגנון משלה. כדאי לבדוק את לוח הזמנים לפני שיורדים, כי הרכבת לא באה כל כמה דקות."
-   ],
-   "tip": "תקנו נורה-סנבאי ותאכלו טרי. זה לא קרקר פריך, וכל מי שמצפה לפריך מופתע.",
-   "story": "הקו נפתח מחדש ב-1923, וכמעט נסגר כמה פעמים. ב-2006, כשלא היה כסף לתקן קרונות, פרסמה החברה באתר שלה: 'אנחנו חייבים להרוויח כסף לתיקון הרכבת'. הגולשים התחילו להזמין קרקרים בכמויות, והרכבת ניצלה. מאז החברה מתפרנסת גם ממזון. המנהלים לא התביישו לצחוק על עצמם, וזה הפך לסגנון של החברה.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 8,
+   "short": "Bayside lawns, aquarium and free viewpoint",
+   "desc": "Somewhere to breathe: broad lawns, seasonal flowers, lagoons with migratory birds and a glass building on the sea. The aquarium has a ring-shaped tuna tank and penguins, and the giant Ferris wheel is among Japan's biggest. Nothing thrilling, and it does not try.",
    "do": [
     {
-     "t": "נסיעה עד הסוף",
-     "x": "יושבים ליד החלון עד טוקאווה."
+     "t": "Crystal View",
+     "x": "Free glass viewpoint, open 9:00-17:00."
     },
     {
-     "t": "טוקאווה",
-     "x": "סיבוב קצר בסמטאות הנמל."
+     "t": "Tuna tank",
+     "x": "Linger at the aquarium, then see the penguins. Closed Wednesdays."
     },
     {
-     "t": "אינובו",
-     "x": "יורדים, קונים קרקר, והולכים אל המגדלור."
-    },
-    {
-     "t": "מצוקים",
-     "x": "לאורך החוף ליד המגדלור, ביום בלי רוח חזקה."
+     "t": "Bird lagoons",
+     "x": "Quiet hides in the east of the park, with a free bird centre."
     }
    ],
-   "best": "יום בהיר בחורף או באביב.",
+   "eat": [],
+   "story": "All of this is new ground. The park came out of a big reclamation project on the Kasai shore that ran from 1972 to 2004, and its first part opened in 1989 with the aquarium. Mudflats were left offshore, where migrating birds rest today.",
+   "best": "An ordinary morning. Families fill it at weekends. Daffodils bloom in quantity in January and February.",
+   "tip": "Bring convenience-store food and picnic by the water.",
+   "skip": null,
+   "getThere": "JR Keiyo line to Kasai-rinkai-koen, about a minute's walk. Or a boat from Odaiba, about 50 minutes.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [
+    {
+     "d": 3,
+     "part": true
+    }
+   ],
+   "price": "Park entry free",
+   "time": "half a day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "葛西臨海公園 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%91%9B%E8%A5%BF%E8%87%A8%E6%B5%B7%E5%85%AC%E5%9C%92",
+     "lang": "ja"
+    },
+    {
+     "title": "葛西臨海水族園 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%91%9B%E8%A5%BF%E8%87%A8%E6%B5%B7%E6%B0%B4%E6%97%8F%E5%9C%92",
+     "lang": "ja"
+    },
+    {
+     "title": "東京都公園協会: 葛西臨海公園",
+     "url": "https://www.tokyo-park.or.jp/park/format/index026.html",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "chiba-katsuura-asaichi",
+   "en": "Katsuura Morning Market",
+   "local": "勝浦朝市",
+   "he": "שוק הבוקר של קצואורה",
+   "ll": [
+    35.14847,
+    140.31472
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "千葉県勝浦市仲本町・下本町朝市通り",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
    "fame": 3,
-   "touristy": 2,
-   "crowd": "חובבי רכבות ומשפחות יפניות בסופי שבוע. כמעט בלי זרים.",
-   "fit": 3,
-   "fitWhy": "מקסים ומוזר, ורחוק מאוד.",
-   "access": "רכבת JR לתחנת צ'ושי (銚子), והקו הקטן יוצא ממנה.",
+   "fit": 4,
+   "rank": 9,
+   "short": "Fishing-town morning market, centuries old",
+   "desc": "A town market, not a tourist one: tables in the street, grandmothers selling what they picked that morning, fish off the boats, home cooking and bread. Vendors speak only Japanese and are usually happy to mime. Far out on the Boso coast, so for real market lovers.",
+   "do": [
+    {
+     "t": "Check the date",
+     "x": "1st-15th on Shimo-Honmachi street, 16th to month end on Naka-Honmachi."
+    },
+    {
+     "t": "Hot food",
+     "x": "Find home-cooked dishes and eat there."
+    },
+    {
+     "t": "Harbour picnic",
+     "x": "Sit facing the boats with what you collected."
+    }
+   ],
+   "eat": [],
+   "story": "Tradition says the local castle lord, Uemura Yasutada, opened a place in 1591 for farmers and fishers to swap produce. It now counts among Japan's three great morning markets with Wajima and Takayama, and moved to its present streets in 1987.",
+   "best": "Saturday morning, with more stalls. Autumn is returning-bonito season.",
+   "tip": "Arrive before 9:00; sold-out stalls close and some skip rain. Bring cash and a bag.",
+   "skip": null,
+   "getThere": "JR Sotobo line to Katsuura (勝浦), then about 10 minutes' walk.",
+   "hours": "About 6:30-11:00",
+   "closed": "Wednesdays and 1 January",
+   "closedDays": [
+    {
+     "d": 3
+    }
+   ],
+   "price": "Free",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "勝浦朝市 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8B%9D%E6%B5%A6%E6%9C%9D%E5%B8%82",
+     "lang": "ja"
+    },
+    {
+     "title": "勝浦市観光協会: 朝市",
+     "url": "https://www.katsuura-kankou.net/asaichitop/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "tokyo-tsukishima",
+   "en": "Tsukishima and Tsukuda",
+   "local": "月島もんじゃストリート・佃",
+   "he": "צוקישימה: רחוב המונג'ה והאי צוקודה",
+   "ll": [
+    35.66214,
+    139.77946
+   ],
+   "cat": "food",
+   "art": "sea",
+   "address": "東京都中央区月島",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 10,
+   "short": "Monja street and an old fishing quarter",
+   "desc": "Monja looks like an accident: thin batter and cabbage spread on an iron plate, scraped up with a tiny spatula. Nishinaka Street has more than 70 places for it and okonomiyaki. Then wander Tsukuda's narrow lanes and wooden houses under residential towers, free.",
+   "do": [
+    {
+     "t": "Compare menus",
+     "x": "Walk the street once before choosing."
+    },
+    {
+     "t": "Let them cook",
+     "x": "Some staff will make it if asked, wise the first time."
+    },
+    {
+     "t": "Into Tsukuda",
+     "x": "Carry on north to the water and Sumiyoshi shrine."
+    }
+   ],
    "eat": [
     {
-     "he": "נורה-סנבאי",
-     "local": "ぬれ煎餅",
-     "x": "קרקר אורז ספוג סויה של חברת הרכבת, בתחנת אינובו."
+     "name": "Monja",
+     "local": "もんじゃ焼き",
+     "x": "Order one, eat off the plate, add more if there is room."
+    },
+    {
+     "name": "Tsukudani",
+     "local": "佃煮",
+     "x": "Soy-simmered tiny fish and seaweed, a good souvenir with rice."
     }
    ],
-   "duration": "יום שלם"
+   "story": "In the early 17th century fishermen from Tsukuda village in Osaka were given a sandbank at the river mouth by the shogun and built an island on it. Monja began as a children's snack: sweet shops kept a hotplate, and children fought over the space.",
+   "best": "A late weekday lunch. Weekend evenings have queues.",
+   "tip": "Spicy fish roe, mochi and cheese is a safe first order. Alone, come weekday lunch. The smell stays in your clothes.",
+   "skip": null,
+   "getThere": "Subway to Tsukishima (Yurakucho or Oedo line); the street starts by the exits.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "月島 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E5%B3%B6",
+     "lang": "ja"
+    },
+    {
+     "title": "佃 (東京都中央区) - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BD%83_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%29",
+     "lang": "ja"
+    },
+    {
+     "title": "もんじゃ焼き - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%82%E3%82%93%E3%81%98%E3%82%83%E7%84%BC%E3%81%8D",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "chiba-nokogiriyama",
+   "en": "Mount Nokogiri and Nihon-ji",
+   "local": "鋸山・日本寺",
+   "he": "הר המסור ומקדש ניהון-ג'י",
+   "ll": [
+    35.15658,
+    139.83328
+   ],
+   "cat": "photo",
+   "art": "palace",
+   "address": "千葉県安房郡鋸南町元名",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 11,
+   "short": "Sheer quarry walls and a cliff ledge",
+   "desc": "Ride the ropeway to a landscape that looks artificial because it is: straight walls left by generations of quarrying, the Hell Peek rock over the drop, a carved Kannon and a great Buddha. There are many stairs even with the ropeway. Skip in rain or strong wind.",
+   "do": [
+    {
+     "t": "Carved Kannon",
+     "x": "Stand below to grasp the height of the quarry wall."
+    },
+    {
+     "t": "Hell Peek",
+     "x": "A short queue on weekdays. Do not climb the rail."
+    },
+    {
+     "t": "Statue niches",
+     "x": "On the temple route, pass them on the way to the Buddha."
+    }
+   ],
+   "eat": [],
+   "story": "Temple tradition dates it to 725. The mountain's stone built the ports of Yokosuka and Yokohama, and quarrying went on until 1985. In the late 18th century the mason Ono Jingoro and 27 pupils spent about twenty years carving over 1,500 statues of Buddha's disciples.",
+   "best": "A clear weekday in November or April. Weekends mean queues for ropeway and viewpoint.",
+   "tip": "Easy plan: ropeway up, short round of viewpoints, ropeway down. Walking down to Hota Station is long. Bring water.",
+   "skip": null,
+   "getThere": "JR Uchibo line to Hama-kanaya (浜金谷), walk to the ropeway. From Hota (保田) Station the temple is about 45 minutes on foot.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "a full day",
+   "warn": "Stairs are steep and slippery after rain. The ropeway may stop on windy days.",
+   "sources": [
+    {
+     "title": "鋸山 (千葉県) - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%8B%B8%E5%B1%B1_%28%E5%8D%83%E8%91%89%E7%9C%8C%29",
+     "lang": "ja"
+    },
+    {
+     "title": "日本寺 (千葉県鋸南町) - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E5%AF%BA_%28%E5%8D%83%E8%91%89%E7%9C%8C%E9%8B%B8%E5%8D%97%E7%94%BA%29",
+     "lang": "ja"
+    },
+    {
+     "title": "鋸山日本寺 公式",
+     "url": "http://www.nihonji.jp/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "tokyo-anamori",
+   "en": "Anamori Inari Shrine",
+   "local": "穴守稲荷神社",
+   "he": "מקדש אנאמורי אינארי, השכן של האנדה",
+   "ll": [
+    35.55039,
+    139.74964
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "東京都大田区羽田5-2-7",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 12,
+   "short": "Small fox shrine near Haneda airport",
+   "desc": "With hours to spare at Haneda, ride two stops to rows of red gates and Inari's foxes. It is modest, not Kyoto's Fushimi Inari. The charm is the crowd: airport staff praying for safe flights alongside lottery-ticket buyers. About forty minutes.",
+   "do": [
+    {
+     "t": "Main hall",
+     "x": "Bow, clap twice, bow. This is Shinto."
+    },
+    {
+     "t": "Red gates",
+     "x": "Follow the row to the rear shrine."
+    },
+    {
+     "t": "Lucky sand",
+     "x": "Ask at the desk about the sacred sand said to bring blessing home."
+    }
+   ],
+   "eat": [],
+   "story": "In the eighties of the 18th century a man named Suzuki Yagoemon drained a marsh at the river mouth, built an embankment and put a small shrine on it against breaches; Anamori means hole guard. By 1918 over 60,000 gates lined the way. After 1945 occupation forces cleared the district for the airport.",
+   "best": "Morning, or on the way to a flight. Busy at New Year.",
+   "tip": "Charms and shrine stamps are handed out 8:30-17:00. Leave luggage in a locker.",
+   "skip": null,
+   "getThere": "Keikyu Airport line to Anamori-inari (穴守稲荷), then a few minutes' walk.",
+   "hours": "Grounds always open; rear shrine interior about 6:00-16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "45 minutes",
+   "warn": null,
+   "sources": [
+    {
+     "title": "穴守稲荷神社 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A9%B4%E5%AE%88%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE",
+     "lang": "ja"
+    },
+    {
+     "title": "穴守稲荷神社 公式",
+     "url": "https://anamori.jp/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "chiba-kasori",
-   "name": {
-    "he": "תלי הצדפים של קאסורי",
-    "local": "加曽利貝塚",
-    "en": "Kasori Shell Mounds"
-   },
-   "category": "history",
-   "tags": [
-    "ארכיאולוגיה",
-    "ג'ומון",
-    "בחוץ",
-    "היסטוריה"
-   ],
-   "coords": [
+   "en": "Kasori Shell Mounds",
+   "local": "加曽利貝塚",
+   "he": "תלי הצדפים של קאסורי",
+   "ll": [
     35.62333,
     140.16472
    ],
+   "cat": "history",
+   "art": "garden",
    "address": "千葉県千葉市若葉区桜木8丁目",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 3,
+   "rank": 13,
+   "short": "Huge ancient shell mounds under lawn",
+   "desc": "It looks like a park with trees, but underfoot are centuries of shells, bones and pottery: a 13.4-hectare figure eight of two Jomon village rings, among the world's largest. Only for real history fans, with mostly Japanese captions and nothing very photogenic.",
+   "do": [
+    {
+     "t": "Finds display",
+     "x": "Start with the pottery, bones and tools from the mound."
+    },
+    {
+     "t": "Rebuilt houses",
+     "x": "See the dwelling remains and picture how small a home was."
+    },
+    {
+     "t": "Walk the ring",
+     "x": "Look for white shell in the grass."
+    }
+   ],
+   "eat": [],
+   "story": "In 1963 a prefab builder bought part of the land and began levelling it, destroying some of the southern mound. A high school teacher and archaeologist, Takeda Munehisa, led a fight the public joined. The city bought the land, and in 2017 it became a Special Historic Site.",
+   "best": "Spring and autumn. Summer is hot and exposed.",
+   "tip": "It is about 15 minutes' walk from the monorail. Save the map and bring water and food; no restaurants around.",
+   "skip": "The trip, if archaeology does not speak to you.",
+   "getThere": "Chiba monorail (line 2) to Sakuragi (桜木), then about 15 minutes' walk.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
    "sources": [
     {
      "title": "加曽利貝塚 - Wikipedia",
@@ -1443,8 +1162,22 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "chiba-boso-mura",
+   "en": "Boso no Mura",
+   "local": "千葉県立房総のむら",
+   "he": "בוסו נו מורה, כפר האומנויות",
+   "ll": [
+    35.82286,
+    140.27317
+   ],
+   "cat": "workshop",
+   "art": "village",
+   "address": "千葉県印旛郡栄町龍角寺1028",
    "months": [
     1,
     2,
@@ -1455,44 +1188,218 @@
     11,
     12
    ],
-   "summary": "מדשאה שקטה שמתחתיה כפרים מלפני 5,000 שנה וערימות צדפים ענקיות. מתלי הצדפים הגדולים בעולם.",
-   "body": [
-    "מבחוץ זה פארק עם עצים. מתחת לרגליים יש שכבות של צדפים, עצמות ושברי חרס, שאנשים זרקו במשך מאות שנים. זה תל של **13.4 הקטר בצורת הספרה 8**, שתי טבעות של כפרים מתקופת ג'ומון.",
-    "זה מקום לחובבות היסטוריה באמת. אין טירה ואין שום דבר שמצטלם יפה, ורוב ההסברים ביפנית. אבל יש משהו בלעמוד על ערימת ארוחות של אנשים מלפני הפירמידות שעושה סדר בפרופורציות. מוזיאון חדש מתוכנן לקום ליד האתר רק לקראת 2030, אז אל תצפי לתצוגה מודרנית.",
-    "מביאים מים ומשהו לאכול, כי אין סביבך רחוב מסעדות. ביום חורף בהיר, עם דשא צהוב ואף אחד באופק, זה אחד המקומות השקטים שתמצאי ליד טוקיו. ואם ארכיאולוגיה לא מדברת אלייך, אין סיבה לנסוע עד כאן."
-   ],
-   "tip": "תחנת המונורייל נושאת גם את שם האתר. משם עוד כרבע שעה ברגל, אז כדאי לשמור את המפה בטלפון.",
-   "story": "ב-1963 קנתה חברת בנייה טרומית חלק מהשטח והתחילה ליישר אותו, וחלק מהתל הדרומי נהרס. מורה לתיכון בשם טאקדה מונהיסה, ארכיאולוג בעצמו, הוביל מאבק, והציבור הצטרף. העירייה קנתה את הקרקע, וב-2017 זה נהיה תל הצדפים הראשון ביפן בדרגת 'אתר היסטורי מיוחד'. בין הממצאים: כלבים שנקברו עם אנשים.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 5,
+   "rank": 14,
+   "short": "Open-air Edo village with craft classes",
+   "desc": "Known to locals, not tourists: an Edo merchant street, samurai house and farms where life is re-enacted, with smiths, dyers, cooks and about 460 demonstrations and workshops a year. Getting there ends with a bus ride, so give it a whole day.",
    "do": [
     {
-     "t": "תצוגת הממצאים",
-     "x": "מתחילים בכלי החרס, העצמות והכלים שנמצאו בתל."
+     "t": "Merchant street",
+     "x": "Check which shops are demonstrating now."
     },
     {
-     "t": "בתים משוחזרים",
-     "x": "מחפשים את שרידי המגורים ומדמיינים כמה קטן היה בית."
+     "t": "Samurai house",
+     "x": "Shoes off, and compare its size with the farmhouse."
     },
     {
-     "t": "הליכה על הטבעת",
-     "x": "מחפשים על הדשא את הלבן של הצדפים."
+     "t": "Workshop",
+     "x": "Pick a small one and sign up early; places are limited."
     }
    ],
-   "best": "באביב ובסתיו. בקיץ חם וחשוף.",
+   "eat": [],
+   "story": "An archaeology museum opened here in 1976 around 78 ancient burial mounds. The village was added in 1986, and the two merged in 2004. When the houses were built the law banned thatch, so they were roofed in tin, and only in 2008 did they get straw back.",
+   "best": "A quiet weekday. Festival days, mainly in October, are fuller and richer.",
+   "tip": "Look for 当日体験 to join without booking. Bring food and check the last bus before you start a workshop.",
+   "skip": null,
+   "getThere": "JR to Ajiki (安食), bus about 8 minutes to 房総のむら and 8 on foot. Or a 22-minute bus from Narita Station's west exit.",
+   "hours": "9:00-16:30",
+   "closed": "Mondays (if a holiday, the next day) and year-end",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": null,
+   "time": "a full day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "千葉県立房総のむら - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E7%9C%8C%E7%AB%8B%E6%88%BF%E7%B7%8F%E3%81%AE%E3%82%80%E3%82%89",
+     "lang": "ja"
+    },
+    {
+     "title": "房総のむら 公式",
+     "url": "https://www.chiba-muse.or.jp/MURA/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "urayasu-museum",
+   "en": "Urayasu Museum",
+   "local": "浦安市郷土博物館",
+   "he": "מוזיאון אוראיאסו, כפר הדייגים שמתחת לדיסני",
+   "ll": [
+    35.65522,
+    139.90108
+   ],
+   "cat": "history",
+   "art": "museum",
+   "address": "千葉県浦安市猫実1丁目",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
    "fame": 2,
-   "touristy": 1,
-   "crowd": "תלמידים, תושבים עם כלבים וחובבי ארכיאולוגיה.",
-   "fit": 3,
-   "fitWhy": "עתיק ושקט, אבל דורש דמיון.",
-   "access": "מונורייל צ'יבה (קו 2) לתחנת סאקוראגי (桜木), וכ-15 דקות ברגל.",
-   "hidden": true,
-   "duration": "שעה וחצי"
+   "fit": 4,
+   "rank": 15,
+   "short": "Recreated fishing town minutes from Disney",
+   "desc": "A fifties fishing town rebuilt outdoors, with houses you enter, wooden boats, aquariums and veteran volunteers. It shows the poor shellfish and seaweed village that Disneyland's land replaced. Captions are mostly Japanese; the small rooms and smell of wood do the work.",
+   "do": [
+    {
+     "t": "Old town",
+     "x": "Go into the houses and shops and notice the sizes."
+    },
+    {
+     "t": "Beka boat",
+     "x": "The fishers' flat boat; building is sometimes demonstrated."
+    },
+    {
+     "t": "The black water",
+     "x": "Find the part about 1958 that explains where the village went."
+    }
+   ],
+   "eat": [],
+   "story": "Until the mid-20th century Urayasu lived off the sea. A 1949 typhoon swept away houses, boats and seaweed farms. In 1958 pollution from a paper mill turned the river black and killed the catch. Fishers later gave up their rights, and the reclaimed sea became neighbourhoods and a theme park.",
+   "best": "A weekday is very quiet. Weekends bring more demonstrations and children.",
+   "tip": "It also closes the day after a national holiday, and Japan has many, so check the calendar.",
+   "skip": "A visit if you want slick displays.",
+   "getThere": "Bus from Urayasu, Shin-Urayasu or Maihama station to the city hall stop (市役所前).",
+   "hours": "9:30-17:00",
+   "closed": "Mondays, the day after a holiday and year-end",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "Free",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "浦安市郷土博物館 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%AE%89%E5%B8%82%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8",
+     "lang": "ja"
+    },
+    {
+     "title": "浦安市: 郷土博物館",
+     "url": "https://www.city.urayasu.lg.jp/kanko/kyodo/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "tokyo-shinagawa-shuku",
+   "en": "Shinagawa-shuku",
+   "local": "旧東海道品川宿",
+   "he": "שינגאווה-שוקו, תחנת הטוקאידו הראשונה",
+   "ll": [
+    35.61997,
+    139.74215
+   ],
+   "cat": "village",
+   "art": "village",
+   "address": "東京都品川区北品川",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 16,
+   "short": "Narrow old highway beside a giant station",
+   "desc": "Next to huge Shinagawa Station runs the old Edo to Kyoto road, so narrow you cross it in two steps, once used by lords with hundreds of attendants. Now it has old local shops and small explanatory signs. For people who like reading a street, not collecting sights.",
+   "do": [
+    {
+     "t": "Start north",
+     "x": "Walk south from Kita-Shinagawa."
+    },
+    {
+     "t": "Honsen-ji temple",
+     "x": "A big Jizo, a travelled bell and a ginkgo estimated at 300 years."
+    },
+    {
+     "t": "River bridge",
+     "x": "Carry on to the Meguro River, which split the post town in two."
+    }
+   ],
+   "eat": [],
+   "story": "In 1601 the shogunate made this the first station on the Tokaido road, with inns, tea houses and serving women who were in fact prostitutes; one 1844 sweep arrested 1,348. The trade ended only in 1958. War barely touched the quarter, so the old street line survived.",
+   "best": "Saturday or a weekday afternoon, with the shops open.",
+   "tip": "The temple ginkgo turns yellow in late November. The street runs alongside the Keikyu tracks, so it is hard to get lost.",
+   "skip": "The whole walk, if you want sights rather than atmosphere.",
+   "getThere": "Keikyu line one stop from Shinagawa to Kita-Shinagawa (北品川), then walk.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "品川宿 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%AE%BF",
+     "lang": "ja"
+    },
+    {
+     "title": "旧東海道品川宿周辺まちづくり協議会",
+     "url": "https://www.toukaido-shinagawashuku.com/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   }
  ],
  "routes": [
   {
    "id": "tokyo-bay-one-day",
-   "title": "יום אחד: מכרז, מונג'ה ושקיעה",
-   "summary": "בוקר בשוק טויוסו, צהריים בצוקישימה, וערב מול גשר הקשת.",
+   "title": "One day: auction, monja, sunset",
+   "summary": "Morning at Toyosu, lunch in Tsukishima, evening facing the Rainbow Bridge.",
    "months": [
     1,
     2,
@@ -1505,20 +1412,20 @@
    ],
    "days": [
     {
-     "title": "המפרץ מבוקר עד ערב",
-     "main": "tokyo-toyosu-market",
-     "also": [
+     "title": "The bay, dawn to dusk",
+     "text": "See the tuna auction before 6:30, then take a long break. Monja in Tsukishima and a turn around Tsukuda, then the Yurikamome to Odaiba's fort and beach. Not Sunday, when the market is usually shut.",
+     "stops": [
+      "tokyo-toyosu-market",
       "tokyo-tsukishima",
       "tokyo-odaiba-daiba"
-     ],
-     "text": "מכרז הטונה לפני 6:30, ואז הפסקה ארוכה. בצהריים מונג'ה בצוקישימה וסיבוב בצוקודה. לקראת ערב יוריקאמומה לאודאיבה, אל המבצר והחוף. לא ביום ראשון, כשהשוק לרוב סגור."
+     ]
     }
    ]
   },
   {
    "id": "tokyo-bay-rain",
-   "title": "יום גשם",
-   "summary": "אמנות דיגיטלית יחפה ואחריה צלחת חמה על פלטה.",
+   "title": "Rainy day",
+   "summary": "Barefoot digital art, then something hot off the griddle.",
    "months": [
     1,
     2,
@@ -1535,48 +1442,19 @@
    ],
    "days": [
     {
-     "title": "אור ומונג'ה",
-     "main": "tokyo-teamlab",
-     "also": [
+     "title": "Light and monja",
+     "text": "Morning at teamLab Planets with a ticket bought ahead, then subway to Tsukishima for a long, covered meal on the monja street. Check it is not a teamLab closing day.",
+     "stops": [
+      "tokyo-teamlab",
       "tokyo-tsukishima"
-     ],
-     "text": "בבוקר טימלאב פלאנטס, עם כרטיס שקנית מראש. אחר כך מטרו לצוקישימה לארוחה ארוכה ומקורה ברחוב המונג'ה. בודקים שאינו יום סגירה של טימלאב."
-    }
-   ]
-  },
-  {
-   "id": "tokyo-bay-two-days",
-   "title": "יומיים: נאריטה והכפר",
-   "summary": "מקדש וצלופח ביום אחד, כפר סדנאות ביום השני.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "days": [
-    {
-     "title": "נאריטה-סאן",
-     "main": "chiba-narita-shinshoji",
-     "also": [],
-     "text": "מגיעים בבוקר, יורדים ברחוב הגישה, מקדש, גן וצלופח. ישנים ליד תחנת נאריטה."
-    },
-    {
-     "title": "בוסו נו מורה",
-     "main": "chiba-boso-mura",
-     "also": [],
-     "text": "אוטובוס מהיציאה המערבית של תחנת נאריטה, כ-22 דקות ועוד 10 דקות ברגל. יום רגוע עם סדנה. לא ביום שני."
+     ]
     }
    ]
   },
   {
    "id": "tokyo-bay-quiet",
-   "title": "טוקיו הדרומית השקטה",
-   "summary": "רחוב הדרך הישנה ואחריו מקדש שועלים ליד שדה התעופה.",
+   "title": "Quiet south Tokyo",
+   "summary": "The old highway street, then a fox shrine by the airport.",
    "months": [
     1,
     2,
@@ -1589,12 +1467,43 @@
    ],
    "days": [
     {
-     "title": "שוקו ושועלים",
-     "main": "tokyo-shinagawa-shuku",
-     "also": [
+     "title": "Old road and foxes",
+     "text": "Late morning, walk the old street from Kita-Shinagawa. In the afternoon take the Keikyu to Anamori Inari. Works on a Haneda flight day, with your suitcase in a station locker.",
+     "stops": [
+      "tokyo-shinagawa-shuku",
       "tokyo-anamori"
-     ],
-     "text": "לפני הצהריים הולכים מקיטא-שינגאווה לאורך הרחוב הישן. אחר הצהריים קייקיו לאנאמורי-אינארי. מתאים ליום של טיסה מהאנדה, עם מזוודה בלוקר בתחנה."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tokyo-bay-two-days",
+   "title": "Two days: Narita and the village",
+   "summary": "Temple and eel one day, a craft village the next.",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Naritasan",
+     "text": "Arrive in the morning, walk down the approach for temple, garden and eel. Sleep near Narita Station.",
+     "stops": [
+      "chiba-narita-shinshoji"
+     ]
+    },
+    {
+     "title": "Boso no Mura",
+     "text": "Take the bus from Narita Station's west exit, about 22 minutes, plus a 10-minute walk. A relaxed day with a workshop. Not on a Monday.",
+     "stops": [
+      "chiba-boso-mura"
+     ]
     }
    ]
   }

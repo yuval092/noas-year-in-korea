@@ -1,0 +1,6 @@
+---
+// The one list row. A drawing or an icon, a title, a quiet line, a value, and a chevron when it leads somewhere.
+import Icon from './Icon.astro';import Art from './Art.astro';import Rich from './Rich.astro';
+const {href,art,icon,t,s,v,c='kr',ext=false,h='h3',flag,...rest}=Astro.props;const T=href?'a':'div';const H=h;
+---
+<T class="row" href={href} {...(ext?{target:'_blank',rel:'noopener'}:{})} {...rest}>{art&&<span class="th"><Art n={art}/></span>}{icon&&<Icon n={icon}/>}<span class="b"><H style="display:block">{t}</H>{s&&<p><Rich t={s} c={c}/></p>}<slot/></span>{v&&<span class="v"><Rich t={v} c={c}/></span>}{href&&<Icon n={ext?'arrow-square-out':'caret-right-bold'} c="ch"/>}</T>

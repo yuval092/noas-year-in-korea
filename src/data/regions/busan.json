@@ -1,397 +1,282 @@
 {
  "id": "busan",
- "vibe": "עיר נמל של שווקים, סמטאות על מדרונות ואוכל זול, עם מקדש בהר כשנמאס מהרעש",
- "intro": [
-  "בוסאן היא עיר הנמל הגדולה של קוריאה, ומרגישים את זה באוכל. שוק הדגים, שוק גוקג'ה, שוק הלילה ומגדל בוסאן נמצאים במרחק הליכה זה מזה, ומשם קצר לאי יונגדו, לחוף סונגדו ולשכונות הצבעוניות על המדרונות.",
-  "העיר ארוכה ומפוזרת בין הים להרים, אז כדאי לחלק אותה לפי אזורים: המרכז הישן סביב נמפו ותחנת בוסאן, סומיון וג'ונפו באמצע, גוואנגאלי והאאונדה במזרח, ובומאוסה בצפון. הסאבוויי עושה את רוב העבודה, והמדרגות עושות את השאר.",
-  "רוב האנשים באים בשביל החופים. את יכולה לבוא בשביל ארוחת בוקר בשוק, שכונה שנבנתה מעל מצבות, מקדש עם שביל אורנים ורחוב של בתי קפה בתוך חנויות כלי עבודה."
+ "c": "kr",
+ "area": "southeast-korea",
+ "en": "Busan",
+ "local": "부산",
+ "he": "בוסאן",
+ "pin": [
+  35.16,
+  129.06
  ],
- "forYou": {
-  "score": 4,
-  "why": "שווקים, אוכל, סמטאות ומקדש, במחירים נוחים. פחות יתאים: הרבה מדרגות בשכונות ההר, ובקיץ מזג האוויר לח וגשום מאוד."
- },
- "climate": {
-  "station": "בוסאן",
-  "url": "https://en.wikipedia.org/wiki/Busan",
-  "months": [
-   [
-    8.2,
-    47,
-    35
-   ],
-   [
-    10.2,
-    49,
-    50
-   ],
-   [
-    13.8,
-    56,
-    90
-   ],
-   [
-    18.2,
-    61,
-    141
-   ],
-   [
-    22,
-    68,
-    156
-   ],
-   [
-    24.6,
-    77,
-    188
-   ],
-   [
-    27.5,
-    83,
-    327
-   ],
-   [
-    29.5,
-    79,
-    267
-   ],
-   [
-    26.4,
-    73,
-    161
-   ],
-   [
-    22.5,
-    63,
-    80
-   ],
-   [
-    16.6,
-    56,
-    50
-   ],
-   [
-    10.4,
-    48,
-    34
-   ]
+ "tagline": "Port city of markets, hillside alleys, cheap food and a mountain temple",
+ "intro": "Korea's big port city, and you taste it in the food. It is long and spread between sea and mountains, so plan by area and let the subway do most of the work. From Seoul the KTX takes about two to two and a half hours.",
+ "weather": "October, November and April are best. Skip hot, humid, very wet July and August. January and February are cool and dry, good for markets and hot baths.",
+ "climate": [
+  [
+   8.2,
+   47,
+   35
   ],
-  "note": "אוקטובר ונובמבר הכי נוחים, וגם אפריל. יולי ואוגוסט חמים, לחים וגשומים מאוד, אז עדיף לדלג. ינואר ופברואר קרירים ויבשים, נוחים לשווקים ולמים חמים."
+  [
+   10.2,
+   49,
+   50
+  ],
+  [
+   13.8,
+   56,
+   90
+  ],
+  [
+   18.2,
+   61,
+   141
+  ],
+  [
+   22,
+   68,
+   156
+  ],
+  [
+   24.6,
+   77,
+   188
+  ],
+  [
+   27.5,
+   83,
+   327
+  ],
+  [
+   29.5,
+   79,
+   267
+  ],
+  [
+   26.4,
+   73,
+   161
+  ],
+  [
+   22.5,
+   63,
+   80
+  ],
+  [
+   16.6,
+   56,
+   50
+  ],
+  [
+   10.4,
+   48,
+   34
+  ]
+ ],
+ "station": {
+  "name": "בוסאן",
+  "url": "https://en.wikipedia.org/wiki/Busan"
  },
- "gettingThere": [
+ "getThere": [
   {
-   "from": "סיאול",
-   "how": "KTX לתחנת בוסאן, בערך שעתיים עד שעתיים וחצי, בסביבות ₩59,800. רכבות סאמאול ומוגונגהווה זולות ואיטיות יותר."
+   "from": "Seoul",
+   "how": "KTX to Busan Station, about two to two and a half hours, around ₩59,800. Saemaeul and Mugunghwa trains are cheaper and slower."
   },
   {
-   "from": "נמל התעופה גימהה",
-   "how": "סאבוויי, אוטובוס לימוזינה, אוטובוס עירוני או מונית. תחנת ה-KTX הקרובה לנמל היא Gupo."
+   "from": "Gimhae Airport",
+   "how": "Subway, limousine bus, city bus or taxi. The nearest KTX station to the airport is Gupo."
   }
  ],
- "gettingAround": "הסאבוויי הוא הבסיס, ועם כרטיס תחבורה (T-money) זול יותר מאשר במזומן. לשכונות ההר ולקצה יונגדו משלימים באוטובוס או במונית (מחיר פתיחה ₩4,800).",
+ "getAround": "The subway is your base, and cheaper with a T-money card than cash. Add a bus or taxi (from ₩4,800) for hill neighbourhoods and the far end of Yeongdo.",
  "stay": [
   {
-   "area": "נמפו וג'ונגאנג, על קו 1",
-   "why": "הכי נוח לשווקים, ליונגדו ולגאמצ'ון, ויש באזור בתי הארחה. הולכים ברגל לארוחת ערב וחוזרים בלי להיות תלויה ברכבת האחרונה."
+   "area": "Nampo and Jungang, line 1",
+   "why": "Easiest for markets, Yeongdo and Gamcheon, with guesthouses. Walk to dinner and back without depending on the last train."
   },
   {
-   "area": "סומיון",
-   "why": "לב הבילויים והקניות של העיר ותחנת החלפה מרכזית. טוב אם את רוצה ערבים עם חיי לילה וגישה מהירה צפונה ודרומה."
+   "area": "Seomyeon",
+   "why": "Nightlife, shopping and a main transfer station. Good if you want lively evenings and quick access north and south."
   },
   {
-   "area": "ליד תחנת בוסאן",
-   "why": "מתאים ללילה לפני רכבת מוקדמת. העיר נחשבת בטוחה מאוד, אבל סביב התחנה כדאי להיות ערנית בלילה."
+   "area": "Near Busan Station",
+   "why": "Handy before an early train. The city is considered very safe, but stay alert around the station at night."
   }
  ],
  "food": [
   {
-   "he": "מרק חזיר עם אורז",
+   "name": "Pork soup with rice",
    "local": "돼지국밥",
-   "text": "המנה שבוסאן מזוהה איתה: ציר חזיר לבן וחם עם פרוסות בשר ואורז. מתבלים בשולחן לפי הטעם. ארוחה זולה ומשביעה לאדם אחד."
+   "text": "Busan's signature dish: hot white pork broth with meat and rice. Season it yourself. Cheap and filling for one."
   },
   {
-   "he": "מילמיון",
+   "name": "Milmyeon",
    "local": "밀면",
-   "text": "אטריות חיטה במרק קר, התשובה המקומית לקיץ. אם את לא רוצה מרק קר, אפשר לבקש גרסה חריפה בלי מרק (비빔밀면)."
+   "text": "Wheat noodles in cold broth, the local answer to summer. A spicy brothless version is 비빔밀면."
   },
   {
-   "he": "דג צלוי ומרק בוקר בג'אגאלצ'י",
+   "name": "Grilled fish and morning soup",
    "local": "생선구이 · 해장국",
-   "text": "ארוחת בוקר בסביבות 7:00 בשוק הדגים, כשהכול טרי והמקום עוד לא עמוס."
+   "text": "Breakfast around 7:00 at the fish market, when all is fresh and it is not yet crowded."
   },
   {
-   "he": "אודן",
+   "name": "Eomuk fish cakes",
    "local": "어묵",
-   "text": "עוגות דגים על שיפוד עם ציר חם. קונים בדוכנים בשווקים, למשל בגופו, ושותים את הציר מהכוס בחינם."
+   "text": "Skewers in hot broth from market stalls, for example at Gupo. The cup of broth is free."
   },
   {
-   "he": "רגל חזיר",
+   "name": "Jokbal",
    "local": "족발",
-   "text": "פרוסות רגל חזיר מבושלת ברוטב. בשוק בופיונג כדאי לשאול על מנה קטנה, כי הרגילה מיועדת לכמה אנשים."
+   "text": "Sliced braised pig's trotter. At Bupyeong market ask for a small portion, as the usual one serves several."
   },
   {
-   "he": "אטריות גופו",
+   "name": "Gupo noodles",
    "local": "구포국수",
-   "text": "אטריות חיטה מלוחות ולעיסות מאזור שוק גופו, אוכל של פליטי המלחמה. אוכלים בדוכני השוק, עם ציר חם."
-  }
- ],
- "meet": [
-  {
-   "title": "שיעורי קוריאנית ב-KLIFF",
-   "text": "בית ספר שמציע שיעורי קוריאנית בתשלום בהאאונדה וליד אוניברסיטת בוסאן הלאומית. שיעור קבוצתי הוא דרך קלה להכיר אנשים אם את נשארת כמה ימים.",
-   "url": "https://en.wikivoyage.org/wiki/Busan"
+   "text": "Salty, chewy wheat noodles from the Gupo market area, a war refugee food, served with hot broth."
   }
  ],
  "places": [
   {
-   "id": "busan-jagalchi",
-   "name": {
-    "he": "שוק הדגים ג'אגאלצ'י",
-    "local": "자갈치시장",
-    "en": "Jagalchi Fish Market"
-   },
-   "summary": "המקום הגדול בבוסאן לדגים, ואוכלים בו מה ששחה רק לפני רגע. שווה להגיע מוקדם, לדג צלוי ולמרק בוקר.",
-   "body": [
-    "ג'אגאלצ'י הוא לא בניין אחד. זו רצועה ארוכה של שווקים ודוכנים לאורך הנמל הדרומי, משוק הדגים המיובשים ליד גשר יונגדו ועד שוק השחר של צ'ונגמו-דונג. הבניין המודרני שנושא את השם הוא רק חלק ממנה, ואם נכנסים רק אליו מפספסים את העיקר.",
-    "הייתי מתחילה בדוכנים שברחוב, שם יושבות המוכרות ליד גיגיות של מקרל ואננס ים (멍게), ורק אחר כך נכנסת לאולמות. יש גם בשר לווייתן, ועליו הייתי מדלגת. השוק של סינדונג-אה (신동아수산물시장) צמוד, ושם הדגים עוד חיים.",
-    "לאדם אחד דג נא משתלם פחות, כי קונים דג שלם ומשלמים גם על ההכנה. הרצפה רטובה, אז נעליים שלא אכפת לך מהן."
+   "id": "busan-haeundae",
+   "en": "Haeundae Beach and Dongbaek Island",
+   "local": "해운대해수욕장 · 동백섬",
+   "he": "חוף האאונדה ואי הקמליות",
+   "ll": [
+    35.15918,
+    129.15903
    ],
-   "tip": "השוק סגור ביום שלישי הראשון והשלישי בכל חודש, ולפי חלק מהמקורות גם בחמישי. אם נפלת על אחד מהם, תתחילי בגוקג'ה ותחזרי למחרת.",
-   "category": "food",
-   "tags": [
-    "שוק",
-    "דגים",
-    "בוקר",
-    "נמל"
-   ],
-   "coords": [
-    35.09673,
-    129.03099
-   ],
-   "address": "부산광역시 중구 자갈치해안로 52",
-   "sources": [
-    {
-     "title": "부산 전통시장 안내",
-     "url": "https://www.yugacrew.com/crewletter/busan-traditional-markets",
-     "lang": "ko"
-    },
-    {
-     "title": "Busan travel guide",
-     "url": "https://asianwanderlust.com/en/busan-korea/",
-     "lang": "en"
-    },
-    {
-     "title": "Busan (Wikivoyage)",
-     "url": "https://en.wikivoyage.org/wiki/Busan",
-     "lang": "en"
-    },
-    {
-     "title": "자갈치시장 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/%EC%9E%90%EA%B0%88%EC%B9%98%EC%8B%9C%EC%9E%A5",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-26",
-   "fit": 5,
-   "fitWhy": "אוכל ושוק אמיתי על המים, בלי טיפוס ובלי כרטיס.",
-   "effort": "easy",
+   "cat": "photo",
+   "art": "sea",
+   "address": "부산광역시 해운대구 우동 해운대해수욕장",
    "months": [
     1,
     2,
     3,
     4,
     5,
-    6,
-    7,
-    8,
-    9,
     10,
     11,
     12
    ],
-   "access": "סאבוויי קו 1 לתחנת Jagalchi, יציאה 10, ומשם ברגל לכיוון המים.",
-   "hours": "5:00-22:00",
-   "closed": "ימי שלישי: הראשון והשלישי בחודש, ולפי חלק מהמקורות גם החמישי",
-   "duration": "שעה עד שעתיים",
-   "rain": true,
-   "story": "כשנפתח נמל בוסאן, סוחרים יפנים בנו כאן שוק דגים מסודר, ולידו נשים קוריאניות מכרו מהדוכן. אחרי 1945 חזרו קוריאנים מיפן ופתחו כאן באסטות, ובמלחמת קוריאה הגיעו הפליטים. את הדגים מכרו בעיקר נשים שנשארו לפרנס לבד: אלמנות מלחמה, פליטות, חוזרות. כשתעברי ליד מוכרת מבוגרת עם מגפי גומי, זו המסורת שהיא ממשיכה.",
-   "do": [
-    {
-     "t": "להתחיל ברחוב החוף",
-     "x": "מיציאה 10 יורדים למים והולכים לאורך הדוכנים. לפני תמונה מקרוב מבקשים רשות."
-    },
-    {
-     "t": "לשבת לארוחת בוקר",
-     "x": "בסביבות 7:00 מזמינים דג צלוי ומרק חם. השוק עסוק אז בעבודה ולא בתיירים."
-    },
-    {
-     "t": "להציץ לסינדונג-אה",
-     "x": "בשוק הצמוד רואים את האקווריומים והגיגיות. אין חובה לקנות."
-    },
-    {
-     "t": "לסיים בדגים המיובשים",
-     "x": "בנמפו-דונג מוכרים אנשובי, דיונון ואצות. חבילה קטנה היא מתנה קלה לקחת לסיאול."
-    }
-   ],
-   "eat": [
-    {
-     "he": "דג צלוי",
-     "local": "생선구이",
-     "x": "ארוחה עם אורז ותוספות בדוכני ובמסעדות השוק, טובה במיוחד בבוקר."
-    },
-    {
-     "he": "מרק בוקר",
-     "local": "해장국",
-     "x": "המרק החם שסוחרים ועובדי לילה אוכלים על הבוקר."
-    },
-    {
-     "he": "צלופח ים על הגריל",
-     "local": "꼼장어",
-     "x": "סמטאות סביב השוק ידועות בו. הדוכנים עם האש עברו לכאן אחרי שריפות גדולות בשנות ה-50."
-    },
-    {
-     "he": "קרביים על הגריל",
-     "local": "양곱창",
-     "x": "סמטה שלמה מאחורי השוק, במקור למלחים שחזרו מהים. נוח יותר לשניים."
-    }
-   ],
-   "best": "בוקר של יום חול, סביב 7:00. בצהריים ובסופי שבוע המעברים מתמלאים בקבוצות.",
-   "skip": "אל תצביעי על דג באקווריום לפני שסיכמת מחיר לקילו ומחיר להכנה.",
-   "shot": "מהטיילת מאחורי הבניין, בבוקר, כשסירות הדיג קשורות ויונגדו מאחור.",
+   "rain": false,
+   "quiet": false,
+   "free": true,
    "fame": 5,
-   "touristy": 3,
-   "crowd": "מקומיים שקונים לבית, תיירים קוריאנים וקבוצות מחו\"ל. בבוקר מוקדם יש בעיקר סוחרים."
-  },
-  {
-   "id": "busan-bupyeong-night-market",
-   "name": {
-    "he": "שוק הפחיות בופיונג ושוק הלילה",
-    "local": "부평깡통야시장",
-    "en": "Bupyeong Kkangtong Night Market"
-   },
-   "summary": "ביום שוק מקומי, בערב דוכני אוכל קוריאני ואסייתי עד מאוחר. כאן כדאי לאכול את ארוחת הערב הראשונה בעיר.",
-   "body": [
-    "שוק הפחיות (깡통시장) הוא שוק רגיל ביום ושוק אוכל בערב. **משבע וחצי בערב** נפתחים דוכני הלילה, עם אוכל רחוב מקומי לצד מנות מיפן, מהפיליפינים וממקומות נוספים. יש גם הופעות קסמים וגיטרה פעמיים ביום.",
-    "הייתי עושה סיבוב אחד בלי לקנות, מסתכלת איפה עומדים קוריאנים, ואז קונה שלוש מנות קטנות במקום אחת גדולה.",
-    "בלי קשר לדוכני הלילה, שני הדברים שהשוק מפורסם בהם הם אטריות זכוכית מעורבבות (비빔당면) ותבשיל של כיסוני טופו ממולאים (유부주머니전골). הסאבוויי לא פועל כל הלילה, אז תבדקי באפליקציה את הרכבת האחרונה לפני שאת מתיישבת לסיבוב שני. אוכלים בעמידה, כך שאין צורך בשותפה לשולחן."
+   "fit": 3,
+   "rank": 1,
+   "short": "Famous beach and a short island loop",
+   "desc": "A 1.5 kilometre strip of sand facing towers and hotels. In summer it is packed, hot and humid. From late autumn to spring it is a wide, free promenade, nearly empty in the morning. The reward is the west end, where a path circles Camellia Island.",
+   "do": [
+    {
+     "t": "Circle Camellia Island",
+     "x": "Views of the beach, Gwangan Bridge and bay, the mermaid statue and APEC Nurimaru House."
+    },
+    {
+     "t": "Eat at the market",
+     "x": "Haeundae Market behind the beach saves you paying seafront hotel prices."
+    },
+    {
+     "t": "Carry on to Mipo",
+     "x": "Walk from the east end to the beach train station."
+    }
    ],
-   "tip": "תביאי שטרות קטנים. את המנה הראשונה קני בדוכן עם תור קצר, כשעוד לא ברור מה הכי מפתה.",
-   "category": "night",
-   "tags": [
-    "שוק לילה",
-    "אוכל",
-    "זול",
-    "ערב"
-   ],
-   "coords": [
-    35.10138,
-    129.02574
-   ],
-   "address": "부산광역시 중구 부평1길 48",
+   "eat": [],
+   "story": "A fishermen's beach until the late 19th century, it was where Japanese taught their children to swim, later held US troops, and officially opened in 1965. The sea is eating it: over half the sand vanished between 1947 and 2004, so more is added yearly.",
+   "best": "A winter or spring weekday morning. Summer weekends are crammed.",
+   "tip": "Winter wind off the sea cuts, so add a layer. January has a polar bear swim and mid-May a sand sculpture festival.",
+   "skip": "July and August. If you swim, stay in the marked area, as there are rip currents.",
+   "getThere": "Subway line 2 to Haeundae, then straight down to the beach.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1.5 to 3 hours",
+   "warn": null,
    "sources": [
     {
-     "title": "부산 전통시장 안내",
-     "url": "https://www.yugacrew.com/crewletter/busan-traditional-markets",
+     "title": "해운대해수욕장 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%B4%EC%9A%B4%EB%8C%80%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5",
      "lang": "ko"
     },
     {
-     "title": "Busan travel guide",
-     "url": "https://asianwanderlust.com/en/busan-korea/",
+     "title": "해운대 동백섬 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8F%99%EB%B0%B1%EC%84%AC_%28%EB%B6%80%EC%82%B0%29",
+     "lang": "ko"
+    },
+    {
+     "title": "Haeundae Beach (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Haeundae_Beach",
      "lang": "en"
     },
     {
-     "title": "부평깡통시장 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/%EB%B6%80%ED%8F%89%EA%B9%A1%ED%86%B5%EC%8B%9C%EC%9E%A5",
+     "title": "해운대시장 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%B4%EC%9A%B4%EB%8C%80%EC%8B%9C%EC%9E%A5",
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-26",
-   "fit": 5,
-   "fitWhy": "ארוחת ערב זולה של כמה מנות קטנות, במרכז ובקלות.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "ברגל משוק גוקג'ה, או סאבוויי קו 1 לתחנת Jagalchi ומשם הליכה צפונה.",
-   "hours": "שוק היום 8:00-20:00, שוק הלילה בערך 19:30-24:00",
-   "duration": "שעה וחצי",
-   "story": "ביריד הקטן שהיה כאן התחילו לקנות התושבים היפנים אחרי 1876, וב-1915 הוא הוכרז שוק עירוני. אחרי השחרור התחילו למכור בו אספקה מהצבא האמריקאי, ובעיקר קופסאות שימורים. מאז הוא 'שוק הפחיות', גם כשבקושי רואים בו פחית. חלק מהאוכל של בוסאן נולד ככה, ממה שהיה זמין אחרי המלחמה.",
-   "do": [
-    {
-     "t": "סיבוב סריקה",
-     "x": "עוברים את כל שורת הדוכנים פעם אחת ומסמנים בראש שלושה."
-    },
-    {
-     "t": "לאכול אטריות זכוכית",
-     "x": "מחפשים דוכן של 비빔당면, מתיישבים ומערבבים את הרוטב לבד."
-    },
-    {
-     "t": "להזמין כיסוני טופו",
-     "x": "קערה של 유부주머니 במרק חם, טובה במיוחד בערב קר."
-    },
-    {
-     "t": "שיפוד לדרך",
-     "x": "מסיימים בדוכני הלילה ומשלמים במזומן קטן."
-    }
-   ],
-   "eat": [
-    {
-     "he": "אטריות זכוכית מעורבבות",
-     "local": "비빔당면",
-     "x": "מנת הבית של השוק: אטריות, ירקות ורוטב חריף-מתוק."
-    },
-    {
-     "he": "כיסוני טופו בתבשיל",
-     "local": "유부주머니전골",
-     "x": "שקיות טופו מטוגן ממולאות, במרק. השוק מפורסם בהן."
-    }
-   ],
-   "best": "ערב, אחרי 19:30. בסופי שבוע התורים ארוכים, ביום חול מגיעים לדוכן בקלות.",
-   "skip": "אל תתחילי בתור הארוך ביותר. הוא יחכה לסיבוב השני, אם עוד תהיי רעבה.",
-   "shot": "מקצה שורת הדוכנים, כשהפנסים דולקים והאדים עולים.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "ביום תושבי השכונה. בערב צעירים קוריאנים ותיירים זרים, והמעבר צר.",
-   "closed": "שוק הלילה: לא פועל בחגים הגדולים"
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://bear.busan.com/html/about/intro.php",
+    "title": "행사개요 (해운대 북극곰축제)"
+   }
   },
   {
    "id": "busan-gamcheon",
-   "name": {
-    "he": "גאמצ'ון ושכונת המצבות אמי-דונג",
-    "local": "감천문화마을",
-    "en": "Gamcheon Culture Village"
-   },
-   "summary": "בתים צבעוניים על מדרון, ציורי קיר ומבוך מדרגות. ליד נמצאת שכונה שנבנתה מעל בית קברות יפני.",
-   "body": [
-    "גאמצ'ון הוא הדבר המצולם ביותר בבוסאן, ואפשר לצאת ממנו עם תמונה בתור או עם חצי יום טוב. ההבדל הוא לאן הולכים אחרי התצפית העמוסה באזור Gamnae 2-ro: סמטאות המדרגות שמתחתיה שקטות בהרבה, ושם יש סדנאות קטנות של קדרות, עץ והדפסה על תיקים, וגם ציור קיר של ג'ימין וג'ונגקוק.",
-    "החלק שהכי הייתי מתעקשת עליו הוא ==אמי-דונג==, שכונת המצבות (비석문화마을), השכנה. יש שם גם תצפית על שוק ג'אגאלצ'י.",
-    "אין שלטים ליד רוב אבני המצבות, אז הולכים לאט ומסתכלים נמוך. בשני המקומות גרים אנשים. מדברים בשקט, לא מצלמים לתוך חלונות ולא נכנסים לחצרות.",
-    "**מינואר 2027 הביקור בסמטאות המגורים מותר רק בין 9:00 ל-18:00**, אז תכנני לצאת לפני כן. מוניות עם תיירים לא נכנסות לכביש Gamnae 2-ro, ולכן עולים וחוזרים באוטובוס השכונתי."
-   ],
-   "tip": "בקיץ כמעט אין צל, אז קחי מים.",
-   "category": "village",
-   "tags": [
-    "סמטאות",
-    "ציורי קיר",
-    "היסטוריה",
-    "BTS",
-    "צילום"
-   ],
-   "coords": [
+   "en": "Gamcheon Culture Village",
+   "local": "감천문화마을",
+   "he": "גאמצ'ון ושכונת המצבות אמי-דונג",
+   "ll": [
     35.09634,
     129.00879
    ],
+   "cat": "village",
+   "art": "village",
    "address": "부산광역시 사하구 감내2로 일대",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 2000,
+   "fame": 5,
+   "fit": 4,
+   "rank": 2,
+   "short": "Colourful hillside houses and a maze of stairs",
+   "desc": "Busan's most photographed place. You can leave with one queued-for photo or a good half day: go beyond the busy Gamnae 2-ro lookout into quieter stair alleys with small workshops. Then visit neighbouring Ami-dong, a district built over gravestones. People live in both.",
+   "do": [
+    {
+     "t": "Buy a stamp map",
+     "x": "₩2,000 at the entrance information centre. It leads to corners most people miss."
+    },
+    {
+     "t": "Explore side stairs",
+     "x": "Look for small pottery, wood and printing workshops and the Jimin and Jungkook mural."
+    },
+    {
+     "t": "Ami-dong gravestones",
+     "x": "Look low as you walk. These marked graves, so do not step or sit on them."
+    }
+   ],
+   "eat": [],
+   "story": "In the 50s followers of a Korean religion called Taegeukdo settled this slope with war refugees. It stayed poor for years, until artists and residents began painting walls in 2009 instead of demolishing. In Ami-dong refugees built over an old Japanese cemetery.",
+   "best": "Midweek close to 9:00, before the buses. Weekend photo queues are long.",
+   "tip": "There is almost no shade in summer, so take water. Keep quiet, stay out of yards and do not photograph into windows.",
+   "skip": "A long queue for the photo with the famous statue. The same view opens from several places.",
+   "getThere": "Line 1 to Toseong, exit 6, then the neighbourhood bus. Taxis with tourists cannot use the village main road.",
+   "hours": "From January 2027 residential alleys are open to visitors 9:00-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free; stamp map ₩2,000",
+   "time": "2 to 3 hours",
+   "warn": "Stairs are steep, and slippery in rain or ice.",
    "sources": [
     {
      "title": "서울신문: 감천문화마을",
@@ -419,174 +304,274 @@
      "lang": "ko"
     },
     {
-     "title": "בוסאן אילבו: גאמצ'ון כאזור בניהול מיוחד",
+     "title": "busan.com",
      "url": "https://www.busan.com/view/busan/view.php?code=2026080418191411440",
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-26",
-   "fit": 4,
-   "fitWhy": "כפר צבעוני מפורסם ולידו שכונה שמעטים מגיעים אליה.",
-   "effort": "medium",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי קו 1 לתחנת Toseong, יציאה 6, ומשם אוטובוס שכונתי. מונית עם תיירים לא נכנסת לכביש הראשי של הכפר. מאמי-דונג אפשר להמשיך ברגל, עם הרבה מדרגות.",
-   "price": "הכניסה חינם, מפת חותמות ₩2,000",
-   "priceAmount": 2000,
-   "duration": "שעתיים עד שלוש",
-   "safety": "מדרגות תלולות, ובגשם או בקרח הן חלקות.",
-   "story": "בשנות ה-50 התיישבו כאן על המדרון מאמיני דת קוריאנית חדשה בשם טגוקדו יחד עם פליטי המלחמה, והמרכז שלה עדיין בשכונה. במשך שנים זו הייתה שכונת עוני. ב-2009 התחילו אמנים ותושבים לצייר על הקירות במקום להרוס. באמי-דונג השכנה פליטים בנו על בית קברות יפני ישן, ואבני מצבות נכנסו ליסודות ולמדרגות.",
-   "do": [
-    {
-     "t": "לקנות מפת חותמות",
-     "x": "במרכז המידע בכניסה, ₩2,000. היא מובילה גם לפינות שרוב האנשים מדלגים עליהן."
-    },
-    {
-     "t": "לעבור את התצפית",
-     "x": "עושים את הנקודה העמוסה ב-Gamnae 2-ro ולא נתקעים בתור יותר מדי."
-    },
-    {
-     "t": "לרדת לסמטאות",
-     "x": "בוחרים מדרגות צדדיות, מחפשים סדנה קטנה ואת ציור הקיר של BTS."
-    },
-    {
-     "t": "לחפש מצבות באמי-דונג",
-     "x": "ממשיכים לשכונה הסמוכה. אלה מצבות של קברים, אז לא דורכים עליהן ולא מצטלמים בישיבה עליהן."
-    }
-   ],
-   "best": "באמצע השבוע, סמוך ל-9:00, לפני האוטובוסים. בסוף שבוע התורים לצילום ארוכים.",
-   "skip": "את התור לתמונה עם הפסל המפורסם, אם הוא ארוך. אותו נוף נפתח מכמה מקומות.",
-   "shot": "מלמעלה, בשעות הבוקר, עם שורות הבתים בירידה לכיוון הים.",
-   "fame": 5,
-   "touristy": 5,
-   "crowd": "הרבה תיירים זרים וקבוצות, חנויות מזכרות ברחוב הראשי. הסמטאות התחתונות ואמי-דונג ריקות יחסית.",
-   "hours": "באזורי המגורים: מ-2027 ביקורים 9:00-18:00"
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.metroseoul.co.kr/article/20260731500039",
+    "title": "부산시 사하구, 감천마을 특별관리지역 지정 고시"
+   }
   },
   {
-   "id": "busan-haeundae",
-   "name": {
-    "he": "חוף האאונדה ואי הקמליות",
-    "local": "해운대해수욕장 · 동백섬",
-    "en": "Haeundae Beach and Dongbaek Island"
-   },
-   "summary": "החוף המפורסם בקוריאה, מוקף מגדלים. גם בלי לשחות יש בו טיול קצר ושטוח אל אי קטן ושוק ותיק מאחור.",
-   "body": [
-    "גם מי שלא אוהבת חופים תשמע 'האאונדה' בכל שיחה על בוסאן. זה קילומטר וחצי של חול מול שורה של מגדלים ומלונות. בקיץ הוא מתכסה בשמשיות וחם ולח, ואז הייתי מוותרת. ==מסוף הסתיו ועד האביב== הוא טיילת רחבה, כמעט ריקה בבוקר, ובחינם.",
-    "החלק ששווה את ההגעה הוא הקצה המערבי, שם החוף נגמר באי הקמליות (동백섬). היום הוא מחובר ליבשה, ושביל מקיף אותו ונותן מבט על החוף, על גשר גוואנגאן ועל המפרץ. ההקפה קצרה ומתאימה בדיוק להליכה שאת אוהבת.",
-    "מאחורי החוף יש שוק האאונדה (해운대시장), מקום טוב לאכול בלי לשלם מחיר של מלון מול הים. ומהקצה המזרחי ממשיכים למיפו, לרכבת החוף. בחורף הרוח מהים חודרת, אז תביאי שכבה נוספת."
+   "id": "busan-jagalchi",
+   "en": "Jagalchi Fish Market",
+   "local": "자갈치시장",
+   "he": "שוק הדגים ג'אגאלצ'י",
+   "ll": [
+    35.09673,
+    129.03099
    ],
-   "tip": "בינואר נערכת כאן שחיית 'דובי הקוטב' ובאמצע מאי פסטיבל פיסול בחול. שווה לבדוק תאריכים אם את בעיר.",
-   "category": "photo",
-   "tags": [
-    "חוף",
-    "טיילת",
-    "שוק",
-    "קל"
-   ],
-   "coords": [
-    35.15918,
-    129.15903
-   ],
-   "address": "부산광역시 해운대구 우동 해운대해수욕장",
-   "sources": [
-    {
-     "title": "해운대해수욕장 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/%ED%95%B4%EC%9A%B4%EB%8C%80%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5",
-     "lang": "ko"
-    },
-    {
-     "title": "해운대 동백섬 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/%EB%8F%99%EB%B0%B1%EC%84%AC_%28%EB%B6%80%EC%82%B0%29",
-     "lang": "ko"
-    },
-    {
-     "title": "Haeundae Beach (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/Haeundae_Beach",
-     "lang": "en"
-    },
-    {
-     "title": "해운대시장 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/%ED%95%B4%EC%9A%B4%EB%8C%80%EC%8B%9C%EC%9E%A5",
-     "lang": "ko"
-    }
-   ],
-   "fit": 3,
-   "fitWhy": "טיילת נוחה ושוק ליד, גם אם חופים פחות מדברים אלייך.",
-   "effort": "easy",
+   "cat": "food",
+   "art": "food",
+   "address": "부산광역시 중구 자갈치해안로 52",
    "months": [
     1,
     2,
     3,
     4,
     5,
+    6,
+    7,
+    8,
+    9,
     10,
     11,
     12
    ],
-   "access": "סאבוויי קו 2 לתחנת Haeundae, ומשם הליכה ישרה אל החוף.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "duration": "שעה וחצי עד שלוש",
-   "story": "עד סוף המאה ה-19 זה היה חוף של דייגים. בתקופה היפנית לימדו כאן היפנים את ילדיהם לשחות, ובמלחמת קוריאה ישב בו צבא אמריקאי. כחוף רשמי הוא נפתח ב-1965. הים אוכל אותו: בין 1947 ל-2004 נעלם יותר ממחצית החול, ומאז מוסיפים חול כל שנה. על אבן באי הקמליות חרוטות המילים 'האאונדה', שמיוחסות למלומד צ'ואה צ'יוון משושלת שילה.",
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 5,
+   "fit": 5,
+   "rank": 3,
+   "short": "Big fish market, best at breakfast",
+   "desc": "Busan's great fish market is a long strip of markets and stalls along the south harbour, not just the modern building bearing the name. Start with the street stalls, then go inside. Raw fish is poorer value alone, since you buy a whole one. Wear shoes that can get wet.",
    "do": [
     {
-     "t": "ללכת על קו המים",
-     "x": "מהכיכר המרכזית מערבה, עד סוף החול."
+     "t": "Walk the shore street",
+     "x": "From exit 10 head to the water and follow the stalls. Ask before close-up photos."
     },
     {
-     "t": "להקיף את אי הקמליות",
-     "x": "בשביל ההיקפי. מחפשים את הכתובת החרוטה, פסל בת הים ואת בית נורימארו של ועידת APEC."
+     "t": "Breakfast around 7:00",
+     "x": "Grilled fish and hot soup while the market is busy working, not hosting tourists."
     },
     {
-     "t": "לחזור דרך השוק",
-     "x": "עוברים בשוק האאונדה ואוכלים שם."
-    },
-    {
-     "t": "להמשיך למיפו",
-     "x": "מהקצה המזרחי הולכים לתחנת רכבת החוף."
+     "t": "Peek at Sindong-a",
+     "x": "The next-door market keeps fish alive in tanks. No need to buy, and skip the whale meat."
     }
    ],
-   "best": "בוקר של יום חול בחורף או באביב. בסופי שבוע של קיץ החוף והסאבוויי דחוסים.",
-   "skip": "את יולי ואוגוסט. ואם את נכנסת למים, רק באזור המסומן: יש כאן זרמי סחיפה.",
-   "shot": "מאי הקמליות בחזרה אל החוף והמגדלים, לקראת שקיעה.",
-   "fame": 5,
-   "touristy": 4,
-   "crowd": "בקיץ המוני קוריאנים וזרים. מחוץ לעונה תושבים שרצים והולכים, ותיירים.",
-   "checked": "2026-12-26"
+   "eat": [
+    {
+     "name": "Grilled fish",
+     "local": "생선구이",
+     "x": "With rice and sides, especially good in the morning."
+    },
+    {
+     "name": "Morning soup",
+     "local": "해장국",
+     "x": "The hot soup traders and night workers eat."
+    },
+    {
+     "name": "Hagfish on the grill",
+     "local": "꼼장어",
+     "x": "Alleys around the market are known for it."
+    }
+   ],
+   "story": "Japanese merchants built an orderly fish market here when the port opened, while Korean women sold from stalls beside it. Refugees arrived during the Korean War. Much of the selling was done by women left to earn alone: war widows, refugees, returnees.",
+   "best": "A weekday morning around 7:00. Groups fill the aisles at noon and weekends.",
+   "tip": "If you land on a closed day, start at Gukje Market and come back the next day.",
+   "skip": "Pointing at a tank fish before agreeing the price per kilo and preparation fee.",
+   "getThere": "Subway line 1 to Jagalchi, exit 10, then walk toward the water.",
+   "hours": "5:00-22:00",
+   "closed": "First and third Tuesday of the month, and by some accounts the fifth",
+   "closedDays": [
+    {
+     "d": 2,
+     "n": [
+      1,
+      3
+     ]
+    }
+   ],
+   "price": null,
+   "time": "1 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "부산 전통시장 안내",
+     "url": "https://www.yugacrew.com/crewletter/busan-traditional-markets",
+     "lang": "ko"
+    },
+    {
+     "title": "Busan travel guide",
+     "url": "https://asianwanderlust.com/en/busan-korea/",
+     "lang": "en"
+    },
+    {
+     "title": "Busan (Wikivoyage)",
+     "url": "https://en.wikivoyage.org/wiki/Busan",
+     "lang": "en"
+    },
+    {
+     "title": "자갈치시장 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%90%EA%B0%88%EC%B9%98%EC%8B%9C%EC%9E%A5",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://xn--ok0b236bp0a.com/place/29115",
+    "title": "부산자갈치시장"
+   }
+  },
+  {
+   "id": "busan-yonggungsa",
+   "en": "Haedong Yonggungsa Temple",
+   "local": "해동용궁사",
+   "he": "מקדש האדונג יונגגונגסה על הים",
+   "ll": [
+    35.18844,
+    129.22298
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "부산광역시 기장군 기장읍 용궁길 86",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 4,
+   "fit": 4,
+   "rank": 4,
+   "short": "Temple on sea rocks, beautiful and busy",
+   "desc": "Most Korean temples sit in mountains; this one sits on rocks by the sea in Gijang, and it looks like no other. Everyone comes for that, so do not expect calm. For prayer and forest choose Beomeosa. It is far out, so make it your day's main thing.",
+   "do": [
+    {
+     "t": "Zodiac statues",
+     "x": "Find your birth year animal on the way in."
+    },
+    {
+     "t": "108 steps",
+     "x": "Go down slowly past the lanterns, stopping midway for the view. Then see the small cave hall."
+    },
+    {
+     "t": "Sea Goddess statue",
+     "x": "Climb to the large Gwaneum figure facing the sea, beside a pagoda on four lions."
+    }
+   ],
+   "eat": [],
+   "story": "The temple says the monk Naong founded it in 1376. That is disputed: in 1999 residents and the Gijang culture centre argued it is far younger, and the district office corrected its publication. It is devoted to Gwaneum, goddess of compassion, whom people ask for one wish.",
+   "best": "When the gate opens, not at weekends. Weekends and New Year are very crowded.",
+   "tip": "It opens at 4:30. Even without sunrise, an early weekday gives you the best chance before it fills.",
+   "skip": "The 1 January sunrise, unless you love huge crowds.",
+   "getThere": "To Osiria station, exit 1, bus 1001 to 용궁사·국립수산과학원, then a short walk. A taxi saves time.",
+   "hours": "From 4:30. In the evening arrive before 18:50",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1.5 hours",
+   "warn": "Many steps by the sea, slippery in rain and rough weather.",
+   "sources": [
+    {
+     "title": "기장 가볼 만한 곳",
+     "url": "https://www.yugacrew.com/crewletter/gijang-places-to-visit",
+     "lang": "ko"
+    },
+    {
+     "title": "오시리아역에서 해동용궁사 가는 법",
+     "url": "https://koreaexperience.com/ko/blog/osiria-to-haedong-yonggungsa-temple",
+     "lang": "ko"
+    },
+    {
+     "title": "Busan complete guide (The Soul of Seoul)",
+     "url": "https://thesoulofseoul.net/busan-korea-complete-guide/",
+     "lang": "en"
+    },
+    {
+     "title": "해동용궁사 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%B4%EB%8F%99%EC%9A%A9%EA%B6%81%EC%82%AC",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://mom-mom.net/travel/places/651cf7d5caa4390924c221c1",
+    "title": "해동용궁사 - 맘맘"
+   }
   },
   {
    "id": "busan-beomeosa",
-   "name": {
-    "he": "מקדש בומאוסה",
-    "local": "범어사",
-    "en": "Beomeosa Temple"
-   },
-   "summary": "מקדש גדול על צלע הר בצפון העיר, עם שערים, פגודה משלהי תקופת שילה ושלושה בודהות מוזהבים.",
-   "body": [
-    "אם את בוחרת מקדש אחד בבוסאן ושקט חשוב לך יותר מתמונות, זה המקום. הוא יושב על הר גומג'ונג, וביחד עם טונגדו והאינסה הוא נחשב לאחד משלושת המקדשים הגדולים בדרום-מזרח קוריאה.",
-    "אחרי המתחם המרכזי הייתי ממשיכה מהחצר האחורית לאשרם מיוריאונאם (묘련암), **כרבע שעה בשביל מחטי אורן**, עם בודהה חצוב בסלע מתקופת שילה המאוחדת.",
-    "מכסים כתפיים וברכיים באולמות, ולוקחים שכבה נוספת, כי בהר קריר יותר מבעיר. בבקרים של חורף השביל עלול להיות קפוא לפני 9:00. את הרגליים שמרי לשביל האורנים: עדיף לקחת אוטובוס 90 או מונית עד למעלה."
-   ],
-   "tip": "תצאי בבוקר של יום חול. בסופי שבוע מגיעים הרבה מטיילים בדרך להר.",
-   "category": "history",
-   "tags": [
-    "מקדש",
-    "הרים",
-    "שילה",
-    "שקט"
-   ],
-   "coords": [
+   "en": "Beomeosa Temple",
+   "local": "범어사",
+   "he": "מקדש בומאוסה",
+   "ll": [
     35.28408,
     129.06867
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "부산광역시 금정구 범어사 일대",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 4,
+   "fit": 5,
+   "rank": 5,
+   "short": "Mountain temple with pine path and golden Buddhas",
+   "desc": "If you choose one Busan temple and care more about quiet than photos, this is it. On Geumjeong Mountain, it is counted with Tongdosa and Haeinsa as the southeast's three great temples. Cover shoulders and knees in the halls, and bring a layer.",
+   "do": [
+    {
+     "t": "One Pillar Gate",
+     "x": "Iljumun's four pillars stand in a single row on tall stone bases."
+    },
+    {
+     "t": "Main hall",
+     "x": "Three golden statues inside 대웅전, and a three-storey late Silla pagoda."
+    },
+    {
+     "t": "Walk to Myoryeonam",
+     "x": "About 15 minutes on pine needles to a hermitage with a rock-carved Buddha."
+    }
+   ],
+   "eat": [],
+   "story": "The monk Uisang founded the temple in 678. Tradition says a golden fish came down from heaven and swam in a spring on the mountain, giving both their names. It keeps one of the old copies of Samguk Yusa, the book of Three Kingdoms legends and history.",
+   "best": "Midweek mornings. Late spring for wisteria in the stream valley, November for leaves.",
+   "tip": "Take bus 90 or a taxi up and save your legs for the pine path, which can be icy before 9:00 in winter.",
+   "skip": "The route to Geumjeong fortress, if you came for the temple. It takes several hours.",
+   "getThere": "Line 1 to Beomeosa, exit 5 or 7, then bus 90 or taxi and a few minutes' walk.",
+   "hours": "8:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "부산광역시 (위키백과)",
@@ -609,10 +594,25 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-26",
-   "fit": 5,
-   "fitWhy": "מקדש הרים גדול וקל להגעה, עם היסטוריה בתוך יער.",
-   "effort": "medium",
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.trvlogue.com/ko/busan-beomeosa-fall-foliage",
+    "title": "busan beomeosa fall foliage"
+   }
+  },
+  {
+   "id": "busan-gukje-market",
+   "en": "Gukje Market",
+   "local": "국제시장",
+   "he": "שוק גוקג'ה",
+   "ll": [
+    35.10137,
+    129.02818
+   ],
+   "cat": "shop",
+   "art": "food",
+   "address": "부산광역시 중구 신창로4가 일원",
    "months": [
     3,
     4,
@@ -623,61 +623,62 @@
     11,
     12
    ],
-   "access": "סאבוויי קו 1 לתחנת Beomeosa, יציאה 5 או 7, ומשם אוטובוס 90 או מונית אל המקדש, ועוד כמה דקות הליכה.",
-   "hours": "8:00-17:00",
-   "duration": "שעתיים",
-   "story": "הנזיר אויסאנג ייסד את המקדש ב-678. לפי המסורת, דג זהוב ירד מהשמיים ושחה בבאר שעל ההר, ומכאן שמו של ההר, 'באר הזהב', ושמו של המקדש, 'דג מהשמיים של ברהמה'. נשמר כאן אחד העותקים הוותיקים של סאמגוק יוסה, ספר האגדות וההיסטוריה של שלוש הממלכות.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 6,
+   "short": "Big grid of lanes for rummaging",
+   "desc": "A whole district of stalls and shops selling electronics, cosmetics, kitchenware and countless small things, with no single must. Pick two or three lanes, because trying to cover it all leaves you tired and empty-handed. Bupyeong is a few steps away for the night market.",
    "do": [
     {
-     "t": "לעבור בשער הראשון",
-     "x": "בשער איליג'ומון (일주문) ארבעה עמודים בשורה אחת על בסיסי אבן גבוהים. תעצרי להסתכל איך הגג מוחזק."
+     "t": "Secondhand lane first",
+     "x": "Find 구제시장 골목 while you still have patience to try things on."
     },
     {
-     "t": "לעלות אל האולם הראשי",
-     "x": "ב-대웅전 שלושה פסלים מוזהבים. מול הכניסה עומדת פגודת אבן בת שלוש קומות משלהי שילה."
+     "t": "Food alley break",
+     "x": "Sit on a stool in 먹자골목 for a small plate."
     },
     {
-     "t": "ללכת למיוריאונאם",
-     "x": "מהחצר האחורית, בשביל האורנים, אל הבודהה החצוב."
-    },
-    {
-     "t": "לשבת ליד הנחל",
-     "x": "לפני הירידה, בעמק הוויסטריה. בסוף האביב הוא פורח בסגול."
+     "t": "Top up winter kit",
+     "x": "Socks, gloves, a bag. Compare two or three stalls; cash makes haggling easier."
     }
    ],
-   "best": "באמצע השבוע, בשעות הבוקר. סופי שבוע מלאים במטיילים בדרך להר. סוף האביב לוויסטריה, נובמבר לעלווה.",
-   "skip": "את המסלול לכיוון מבצר גומג'ונג, אם באת בשביל המקדש: הוא דורש כמה שעות.",
-   "shot": "שער העמודים מלמטה, בבוקר, כשהאור עובר בין העצים.",
-   "fame": 4,
-   "touristy": 2,
-   "crowd": "מתפללים, מטיילים מבוסאן ומעט זרים. זה מקדש פעיל והאווירה שקטה."
-  },
-  {
-   "id": "busan-gukje-market",
-   "name": {
-    "he": "שוק גוקג'ה",
-    "local": "국제시장",
-    "en": "Gukje Market"
-   },
-   "summary": "רשת סמטאות של בגדים, חפצים ואוכל במרכז העיר הישנה. באים לחטט, לאכול משהו קטן ולהמשיך לשוק הבא.",
-   "body": [
-    "גוקג'ה הוא שכונה שלמה של דוכנים וחנויות, ואין בו נקודה אחת ש'חייבים'. מוכרים בו אלקטרוניקה, קוסמטיקה, כלים והמון דברים קטנים, ומי שמנסה לכסות הכול יוצאת עייפה ובלי כלום.",
-    "תבחרי שתיים או שלוש סמטאות. אני הייתי מתחילה ביד שנייה (구제시장 골목), כשיש עוד סבלנות למדוד, עוברת לסמטת האוכל (먹자골목) ומשאירה לסוף את חפצי הנוי. יש גם סמטה של קינוחי קרח עם שעועית אדומה (팥빙수), ששווה לזכור ביום חם.",
-    "זה גם מקום טוב להשלים גרביים, כפפות או תיק לחורף. במזומן קל יותר להתמקח, ובופיונג במרחק כמה צעדים, כך שאפשר להמשיך משם ישר לשוק הלילה."
+   "eat": [
+    {
+     "name": "Red bean shaved ice",
+     "local": "팥빙수",
+     "x": "A dedicated lane inside the market, for hot days."
+    },
+    {
+     "name": "Food alley stalls",
+     "local": "먹자골목",
+     "x": "Small cheap plates eaten on a stool. Point and order."
+    }
    ],
-   "tip": "**עדיף לא לבוא ביום ראשון**: לפי אתר התיירות הלאומי השוק סגור אז, אם כי יש מקורות שמדברים רק על הראשון והשלישי בחודש.",
-   "category": "shop",
-   "tags": [
-    "שוק",
-    "קניות",
-    "וינטג'",
-    "אוכל רחוב"
+   "story": "A spontaneous market sprang up on open ground when the Japanese left in 1945. The Korean War swelled it with US army gear and smuggled goods sold in bulk. Koreans still use its old nickname to mean chaos, and a hit 2014 film took the market's name.",
+   "best": "A weekday afternoon. Saturday is crowded, so go early.",
+   "tip": "Avoid Sundays: the national tourism site says it is closed, though some sources say only the first and third.",
+   "skip": "Souvenir shops at the main entrance. The same things are cheaper inside.",
+   "getThere": "Line 1 to Jagalchi, exit 7, then about 700 metres on foot.",
+   "hours": "About 9:00-20:00, varies by stall",
+   "closed": "Sundays (some sources say only the first and third)",
+   "closedDays": [
+    {
+     "d": 0,
+     "n": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
    ],
-   "coords": [
-    35.10137,
-    129.02818
-   ],
-   "address": "부산광역시 중구 신창로4가 일원",
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
    "sources": [
     {
      "title": "관광지·명소(상세): 국제시장",
@@ -705,87 +706,74 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-26",
-   "fit": 4,
-   "fitWhy": "קניות ואוכל זול בין הסמטאות, בקצב שלך.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=b26b8175-7953-4512-9f52-89299eded395",
+    "title": "관광지·명소(상세): 국제시장"
+   }
+  },
+  {
+   "id": "busan-yongdusan-biff",
+   "en": "Yongdusan Park, Busan Tower and BIFF Square",
+   "local": "용두산공원 · BIFF 광장",
+   "he": "מגדל בוסאן, פארק יונגדוסאן וכיכר BIFF",
+   "ll": [
+    35.10049,
+    129.03263
+   ],
+   "cat": "history",
+   "art": "city",
+   "address": "부산광역시 중구 용두산길 37-30",
    "months": [
+    1,
+    2,
     3,
     4,
     5,
     6,
+    7,
+    8,
     9,
     10,
     11,
     12
    ],
-   "access": "סאבוויי קו 1 לתחנת Jagalchi, יציאה 7, ומשם בערך 700 מטר ברגל.",
-   "hours": "בערך 9:00-20:00, משתנה בין דוכנים",
-   "duration": "שעה וחצי",
-   "story": "כשהיפנים עזבו ב-1945 צמח כאן שוק ספונטני על שטח פנוי. במלחמת קוריאה הוא התנפח עם ציוד צבאי אמריקאי וסחורה מוברחת מהנמל, וקנו אותה בתפזורת, מכל הבא ליד. מכאן הכינוי דוטגי (도떼기시장), שהקוריאנים עדיין משתמשים בו לבלגן. ב-2014 יצא סרט קוריאני מצליח על השם הזה, על דור שחייו עברו כאן.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 12000,
+   "fame": 4,
+   "fit": 3,
+   "rank": 7,
+   "short": "Hilltop tower above the old cinema street",
+   "desc": "Two spots minutes apart that join the markets without transport. Yongdusan Park is a low hill in Nampo, reached by four free up-only escalators, with Busan Tower on top. BIFF Square below is mostly stalls and shops now, so do not expect a film museum.",
    "do": [
     {
-     "t": "יד שנייה ראשונה",
-     "x": "מחפשים את 구제시장 골목, מודדים ומשווים לפני שקונים."
+     "t": "Ride the escalators",
+     "x": "From Gwangbok Street to the park, then see Admiral Yi's statue facing the sea."
     },
     {
-     "t": "להפסקה בסמטת האוכל",
-     "x": "ב-먹자골목 יושבים על שרפרף ליד דוכן ואוכלים מנה קטנה."
+     "t": "Go up the tower",
+     "x": "Best in the evening with harbour and bridges lit, if visibility is good."
     },
     {
-     "t": "להשלים ציוד חורף",
-     "x": "גרביים, כפפות ותיק. משווים בין שניים-שלושה דוכנים לפני שמשלמים."
-    },
-    {
-     "t": "לחצות לבופיונג",
-     "x": "ממשיכים מערבה ישר אל שוק הפחיות."
+     "t": "Drop to BIFF Square",
+     "x": "Browse the stalls on your way to the market."
     }
    ],
-   "eat": [
-    {
-     "he": "קרח עם שעועית אדומה",
-     "local": "팥빙수",
-     "x": "בסמטה ייעודית בתוך השוק, לימים חמים."
-    },
-    {
-     "he": "דוכני סמטת האוכל",
-     "local": "먹자골목",
-     "x": "מנות קטנות וזולות בישיבה על שרפרף. מצביעים ומזמינים."
-    }
-   ],
-   "best": "יום חול אחר הצהריים. בשבת צפוף, אז עדיף להגיע מוקדם.",
-   "skip": "את חנויות המזכרות שבכניסה הראשית: אותם דברים זולים יותר בפנים.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "בוסאנים שבאים לקנות, תיירים קוריאנים שמכירים מהסרט, וזרים. צפוף בסופי שבוע.",
-   "closed": "ימי ראשון (יש מקורות שרק הראשון והשלישי בחודש)"
-  },
-  {
-   "id": "busan-yongdusan-biff",
-   "name": {
-    "he": "מגדל בוסאן, פארק יונגדוסאן וכיכר BIFF",
-    "local": "용두산공원 · BIFF 광장",
-    "en": "Yongdusan Park, Busan Tower and BIFF Square"
-   },
-   "summary": "גבעה ירוקה עם מגדל תצפית בלב העיר הישנה, ולמטה רחוב הקולנוע שבו נולד פסטיבל הסרטים.",
-   "body": [
-    "שני מקומות שיושבים כמה דקות זה מזה ומתחברים לשווקים בלי תחבורה. פארק יונגדוסאן הוא גבעה נמוכה באמצע נמפו, והדרך למעלה קלה: **ארבע מדרגות נעות בחינם** עולות מרחוב גוואנגבוק סביב השעון. הן רק עולות, אז יורדים במדרגות רגילות או בכביש.",
-    "למטה נמצאת כיכר BIFF, קטע מדרחוב שהוא היום בעיקר דוכנים וחנויות. אל תצפי למוזיאון קולנוע או לכוכבים.",
-    "אם את עולה למגדל, עדיף בערב, כשהנמל והגשרים מוארים. מי שמדלגת על הכרטיס מקבלת נוף לנמל גם מהפארק. בסביבה נמצאים גם 40 המדרגות ובית ההיסטוריה המודרנית של בוסאן, שניהם בהליכה."
-   ],
-   "tip": "את העלייה עושים מתחנת Nampo, יציאה 7: המדרגות הנעות מימין לאורך רחוב גוואנגבוק, בתוך עשר דקות.",
-   "category": "history",
-   "tags": [
-    "תצפית",
-    "קולנוע",
-    "מרכז",
-    "ערב"
-   ],
-   "coords": [
-    35.10049,
-    129.03263
-   ],
-   "address": "부산광역시 중구 용두산길 37-30",
+   "eat": [],
+   "story": "This was the heart of the Joseon-era Japanese merchant quarter. In colonial times a Shinto shrine crowned the hill, and tram riders had to stand and bow toward it. A Korean set it alight in November 1945. The first film festival opened below in 1996.",
+   "best": "A clear day or evening. The park is calm in the morning; the street below is busy at weekends.",
+   "tip": "Take Nampo exit 7: the escalators are on the right along Gwangbok Street, within ten minutes.",
+   "skip": "A tower ticket on a hazy day. The park view is enough.",
+   "getThere": "Line 1 to Nampo exit 7, or Jungang exit 1 and about six minutes uphill.",
+   "hours": "Tower 10:00-22:00, last entry 21:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Park free; tower ₩12,000",
+   "time": "1 to 2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "남포동 가볼만한곳 부산타워와 BIFF 광장",
@@ -808,9 +796,98 @@
      "lang": "ko"
     }
    ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "busan-taejongdae",
+   "en": "Taejongdae Park",
+   "local": "태종대",
+   "he": "פארק הצוקים טאג'ונגדה",
+   "ll": [
+    35.05851,
+    129.08769
+   ],
+   "cat": "photo",
+   "art": "garden",
+   "address": "부산광역시 영도구 전망로 24",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
    "fit": 3,
-   "fitWhy": "עצירה קצרה עם היסטוריה, בדרך בין השווקים.",
-   "effort": "easy",
+   "rank": 8,
+   "short": "Cliffs, lighthouse and a little park train",
+   "desc": "Forest and cliffs at the southern tip of Yeongdo, free to enter, with a small paid train that saves a long walk. With only two days in Busan, choose markets and Huinnyeoul first. With three clear days in spring or autumn, it earns the trip.",
+   "do": [
+    {
+     "t": "Ride the Danubi train",
+     "x": "Board at the entrance and hop on and off along the loop."
+    },
+    {
+     "t": "Lighthouse stop",
+     "x": "The main stop, with a view to open sea."
+    },
+    {
+     "t": "Look for footprints",
+     "x": "Steps lead to Sinseon Rock and hollows nearby. Only if you feel like it."
+    }
+   ],
+   "eat": [],
+   "story": "One tradition says King Taejong Muyeol of Silla came here to practise archery, giving the name. In Joseon times a county official held rain rites here in droughts. Older still are dinosaur footprints by Sinseon Rock, among the latest found in Korea.",
+   "best": "A clear weekday morning.",
+   "tip": "Leave the centre early and eat beforehand, as park food is not good. At weekends reach the train before noon.",
+   "skip": "The whole trip in fog. Without views it is just a wood.",
+   "getThere": "Bus 101 from Busan Station, about 45 minutes.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free entry, train extra",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "영도 가볼 만한 곳",
+     "url": "https://www.yugacrew.com/crewletter/yeongdo-places-to-visit",
+     "lang": "ko"
+    },
+    {
+     "title": "Busan travel guide",
+     "url": "https://asianwanderlust.com/en/busan-korea/",
+     "lang": "en"
+    },
+    {
+     "title": "태종대 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/%ED%83%9C%EC%A2%85%EB%8C%80",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "busan-bupyeong-night-market",
+   "en": "Bupyeong Kkangtong Night Market",
+   "local": "부평깡통야시장",
+   "he": "שוק הפחיות בופיונג ושוק הלילה",
+   "ll": [
+    35.10138,
+    129.02574
+   ],
+   "cat": "night",
+   "art": "night",
+   "address": "부산광역시 중구 부평1길 48",
    "months": [
     1,
     2,
@@ -825,64 +902,134 @@
     11,
     12
    ],
-   "access": "סאבוויי קו 1 לתחנת Nampo, יציאה 7, או מתחנת Jungang, יציאה 1, בעלייה של כשש דקות.",
-   "price": "הפארק חינם. מגדל ₩12,000",
-   "priceAmount": 12000,
-   "hours": "המגדל 10:00-22:00, כניסה אחרונה 21:30",
-   "duration": "שעה עד שעתיים",
-   "story": "כאן היה לב רובע הסוחרים היפנים של תקופת ג'וסון, ובתקופה הקולוניאלית עמד בראש הגבעה מקדש שינטו, ונוסעי החשמלית למטה נדרשו לקום ולהשתחוות לכיוונו. בנובמבר 1945 קוריאני בשם מין יונגסוק הצית אותו. המגדל, בגובה 120 מטר, נבנה ב-1973. כיכר BIFF היא זכר לרובע עם כעשרים בתי קולנוע, ושם נפתח ב-1996 פסטיבל הסרטים הראשון.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 5,
+   "rank": 9,
+   "short": "Day market that turns into evening food stalls",
+   "desc": "A good place for your first dinner in the city. Kkangtong (tin can) Market is ordinary by day, then night stalls open from 19:30 with Korean street food alongside dishes from Japan, the Philippines and elsewhere. You eat standing, so no table companion needed.",
    "do": [
     {
-     "t": "לעלות במדרגות הנעות",
-     "x": "מרחוב גוואנגבוק אל הפארק."
+     "t": "Do a scouting lap",
+     "x": "Walk every stall once, see where Koreans queue, then buy three small things."
     },
     {
-     "t": "לפגוש את האדמירל",
-     "x": "פסל יי סון-שין עומד למרגלות המגדל ופונה אל הים."
+     "t": "Eat glass noodles",
+     "x": "Find a 비빔당면 stall, sit down and mix the sauce yourself."
     },
     {
-     "t": "לעלות למגדל",
-     "x": "אם הראות טובה. מחפשים את ג'אגאלצ'י, את גשר יונגדו ואת הנמל."
-    },
-    {
-     "t": "לרדת לכיכר BIFF",
-     "x": "עוברים בין הדוכנים בדרך לשוק."
+     "t": "Order tofu pouches",
+     "x": "A bowl of 유부주머니 in hot broth, especially good on a cold evening."
     }
    ],
-   "best": "ביום בהיר או בערב. בסופי שבוע המדרחוב למטה עמוס, והפארק עצמו רגוע בבוקר.",
-   "skip": "את הכרטיס למגדל ביום אובך. מהפארק רואים מספיק.",
-   "shot": "המגדל מרחבת הפארק עם פסל האדמירל, בשעה הכחולה.",
-   "fame": 4,
-   "touristy": 4,
-   "crowd": "תיירים זרים וקוריאנים בכיכר, ובפארק גם קשישים מהשכונה.",
-   "checked": "2026-12-25"
+   "eat": [
+    {
+     "name": "Mixed glass noodles",
+     "local": "비빔당면",
+     "x": "The market's own dish: noodles, vegetables and sweet-spicy sauce."
+    },
+    {
+     "name": "Stuffed tofu pouch stew",
+     "local": "유부주머니전골",
+     "x": "Fried tofu bags, filled and served in broth."
+    }
+   ],
+   "story": "Japanese residents shopped at a small fair here after 1876, and it became a city market in 1915. After liberation it sold US military supplies, above all tinned food, hence the name, though you barely see a can now.",
+   "best": "Evening after 19:30. Weekend queues are long.",
+   "tip": "Bring small notes. Check the last subway in an app before settling into a second round.",
+   "skip": "Starting with the longest queue. It can wait for your second round.",
+   "getThere": "Walk from Gukje Market, or subway line 1 to Jagalchi and walk north.",
+   "hours": "Day market 8:00-20:00, night market about 19:30-24:00",
+   "closed": "Night market is off on major holidays",
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "부산 전통시장 안내",
+     "url": "https://www.yugacrew.com/crewletter/busan-traditional-markets",
+     "lang": "ko"
+    },
+    {
+     "title": "Busan travel guide",
+     "url": "https://asianwanderlust.com/en/busan-korea/",
+     "lang": "en"
+    },
+    {
+     "title": "부평깡통시장 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B6%80%ED%8F%89%EA%B9%A1%ED%86%B5%EC%8B%9C%EC%9E%A5",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://visitbusan.app/ko/place/bupyeong-kkangtong-market-jung",
+    "title": "부평깡통야시장 · 비짓부산"
+   }
   },
   {
    "id": "busan-blueline",
-   "name": {
-    "he": "רכבת החוף והקפסולות, מיפו עד צ'ונגסאפו",
-    "local": "해운대블루라인파크 · 청사포",
-    "en": "Haeundae Blueline Park and Cheongsapo"
-   },
-   "summary": "מסילה ישנה על הים שהפכה לרכבת איטית ולקפסולות צבעוניות, עם עצירה בכפר דייגים קטן.",
-   "body": [
-    "בלו ליין פארק הוא מה שרואים בכל תמונה של בוסאן: קרונות קטנים וצבעוניים על מסילה מעל הים. יש בו שני דברים שונים, וכדאי לדעת לפני שמזמינים. הקפסולה (스카이캡슐) היא תא פרטי שנוסע לאט בגובה, ומחירה לפי תא. התעריף מתחיל בתא לשניים, ₩50,000, ולכן לאדם אחד הוא פחות משתלם.",
-    "**רכבת החוף (해변열차)** היא הבחירה שלי: נסיעה אחת ממיפו או מסונגג'ונג עולה ₩10,000, ומצ'ונגסאפו ₩8,000. כרטיס לשתי נסיעות ₩14,000 מאפשר לרדת פעם אחת ולהמשיך. כרטיס לכל התחנות, עם ירידה בכל אחת, עולה ₩16,000.",
-    "יורדים בצ'ונגסאפו (청사포), כפר דייגים עם נמל קטן ומגדלורים, אוכלים או שותים משהו, ועולים על הרכבת הבאה. שתי הנסיעות מקורות, כך שזה עובד גם ביום קר. בגשם כבד או בטייפון הקו לא פועל."
-   ],
-   "tip": "את הקפסולה הזמיני מראש באתר הרשמי. ביטול עד שלושה ימים לפני הנסיעה הוא בחינם, וביום הנסיעה מחזירים רק חצי.",
-   "category": "photo",
-   "tags": [
-    "רכבת",
-    "ים",
-    "כפר דייגים",
-    "קל"
-   ],
-   "coords": [
+   "en": "Haeundae Blueline Park and Cheongsapo",
+   "local": "해운대블루라인파크 · 청사포",
+   "he": "רכבת החוף והקפסולות, מיפו עד צ'ונגסאפו",
+   "ll": [
     35.15808,
     129.17293
    ],
+   "cat": "photo",
+   "art": "sea",
    "address": "부산광역시 해운대구 미포 (해운대블루라인파크 미포정거장)",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 14000,
+   "fame": 4,
+   "fit": 4,
+   "rank": 10,
+   "short": "Slow seaside train on an old railway",
+   "desc": "Small coloured cars run above the sea in two forms. The Sky Capsule is a private cabin priced per cabin from two seats, so poor value alone. The beach train is the better pick, sees the same water, and is covered, so it works on cold days.",
+   "do": [
+    {
+     "t": "Board at Mipo",
+     "x": "Choose one ride, two or all stops, depending on how often you want to get off."
+    },
+    {
+     "t": "Get off at Cheongsapo",
+     "x": "A fishing village with a small harbour and lighthouses. Eat or drink, then reboard."
+    },
+    {
+     "t": "Continue to Songjeong",
+     "x": "Or return to Mipo. From Songjeong the Donghae line goes back to town."
+    }
+   ],
+   "eat": [],
+   "story": "These rails carried the Donghae Nambu line, opened in 1934 under Japanese rule to haul coal, timber, minerals and fish, and known for its sea view. In 2013 trains moved into a tunnel, leaving the coastal track empty until the slow cars arrived.",
+   "best": "A weekday morning or an hour before sunset. Weekends bring queues and sold-out capsules. The line stops in heavy rain or typhoons",
+   "tip": "Book a capsule ahead on the official site. Cancelling up to three days before is free; on the day you get half.",
+   "skip": "The capsule, if you have nobody to share it with.",
+   "getThere": "Line 2 to Haeundae or Jungdong, then walk to Mipo station at the beach's east end.",
+   "hours": "November to February: train 9:00-19:00, capsule 8:30-18:00. Other seasons differ",
+   "closed": null,
+   "closedDays": [],
+   "price": "Train ₩10,000 from Mipo or Songjeong (₩8,000 from Cheongsapo), ₩14,000 two rides, ₩16,000 all stops. Capsule ₩50,000 for two",
+   "time": "2 to 3 hours",
+   "warn": null,
    "sources": [
     {
      "title": "해운대블루라인파크 요금",
@@ -905,9 +1052,25 @@
      "lang": "ko"
     }
    ],
-   "fit": 4,
-   "fitWhy": "נוף וים בלי ללכת, וכפר קטן באמצע.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://www.bluelinepark.com/fare.do",
+    "title": "해운대블루라인파크 요금"
+   }
+  },
+  {
+   "id": "busan-gwangalli-drones",
+   "en": "Gwangalli M Drone Light Show",
+   "local": "광안리 M 드론 라이트쇼",
+   "he": "מופע הרחפנים בחוף גוואנגאלי",
+   "ll": [
+    35.15485,
+    129.12273
+   ],
+   "cat": "night",
+   "art": "night",
+   "address": "부산광역시 수영구 광안해변로 일대",
    "months": [
     1,
     2,
@@ -920,60 +1083,59 @@
     11,
     12
    ],
-   "access": "סאבוויי קו 2 לתחנת Haeundae או Jungdong, ומשם ברגל לתחנת מיפו בקצה המזרחי של החוף.",
-   "price": "רכבת החוף ₩10,000 לנסיעה, ₩14,000 לשתיים, ₩16,000 לכל התחנות. קפסולה ₩50,000 לתא זוגי",
-   "priceAmount": 14000,
-   "hours": "נובמבר עד פברואר: רכבת 9:00-19:00, קפסולה 8:30-18:00. בעונות אחרות השעות משתנות",
-   "duration": "שעתיים עד שלוש",
-   "story": "על הפסים האלה עבר קו הדרום-מזרחי, שנפתח ב-1934 בתקופה היפנית כדי להוביל פחם, עץ, מחצבים ודגים. הקטע שלאורך הים היה מפורסם בנוף שלו. ב-2013 העבירו את הרכבת למנהרה שחוצה את ההר, והמסילה החופית נשארה ריקה, עד שקיבלה את הקרונות האיטיים של היום.",
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 4,
+   "fit": 5,
+   "rank": 11,
+   "short": "Saturday drone shapes over the sea and bridge",
+   "desc": "Build your Busan Saturday around this. All year, drones draw shapes over the water in front of the lit Gwangan Bridge, in two shows of about 12 minutes. Watch from the sand with no ticket. Arrive early, buy snacks nearby and claim a spot.",
    "do": [
     {
-     "t": "לעלות במיפו",
-     "x": "מחליטים בקופה בין נסיעה אחת, שתיים או כל התחנות, לפי כמה פעמים תרצי לרדת."
+     "t": "Claim your spot",
+     "x": "Mid-beach, facing the bridge, about half an hour before."
     },
     {
-     "t": "לרדת בצ'ונגסאפו",
-     "x": "הולכים אל הנמל ואל המגדלורים ומסתכלים על הסירות."
+     "t": "Stock up",
+     "x": "Grab something hot or cold at a convenience store and sit on the sand."
     },
     {
-     "t": "להמשיך לסונגג'ונג",
-     "x": "או לחזור למיפו. מסונגג'ונג אפשר לקחת את קו דונגהה בחזרה לעיר."
+     "t": "Stay for both",
+     "x": "Stretch your legs on the promenade between shows and watch from a new angle."
     }
    ],
-   "best": "בוקר של יום חול, או שעה לפני השקיעה. בסופי שבוע יש תורים והקפסולות אוזלות.",
-   "skip": "את הקפסולה, אם אין עם מי לחלק את התא. מהרכבת רואים את אותו ים.",
-   "shot": "קפסולה צבעונית על רקע הים, מצ'ונגסאפו, כשאחת מתקרבת.",
-   "fame": 4,
-   "touristy": 4,
-   "crowd": "זוגות ומשפחות קוריאנים והרבה תיירים זרים. התור לקפסולה ארוך יותר מלרכבת.",
-   "checked": "2026-12-26"
-  },
-  {
-   "id": "busan-gwangalli-drones",
-   "name": {
-    "he": "מופע הרחפנים בחוף גוואנגאלי",
-    "local": "광안리 M 드론 라이트쇼",
-    "en": "Gwangalli M Drone Light Show"
-   },
-   "summary": "בכל שבת בערב רחפנים מציירים צורות מעל הים, מול גשר גוואנגאן המואר. רואים מהחול, בלי כרטיס.",
-   "body": [
-    "זה הערב שהייתי בונה סביבו את השבת בבוסאן. **המופע מתקיים בכל שבת, כל השנה**, בשני סבבים של כ-12 דקות: ==מאוקטובר עד פברואר ב-19:00 וב-21:00==, וממרץ עד ספטמבר ב-20:00 וב-22:00. רואים מהחול, בלי כרטיס.",
-    "מגיעים לפני הסבב הראשון, קונים משהו לאכול ולשתות באחת החנויות סביב החוף ותופסים מקום. אם איחרת או שצפוף מדי, נשארים לסבב השני ובינתיים יושבים בבית קפה מול המים. תחזיקי את התיק והטלפון קרוב כשהחוף מתמלא.",
-    "גשם, רוח חזקה, טייפון או תקלת תקשורת יכולים לדחות או לבטל, ולפעמים מודיעים רק באותו יום. תבדקי לפני שאת יוצאת. בסוף כולם קמים יחד והדרך לתחנה נסתמת, אז שווה לשבת עוד רבע שעה. בחורף קר על החול: מעיל ומשהו לשבת עליו."
+   "eat": [],
+   "story": "The backdrop is Korea's largest double-deck sea bridge, 7.4 kilometres long. Construction began in 1994, it opened briefly for the 2002 Asian Games and officially in early 2003. It was designed for typhoons and seven metre waves, and its lights change colour at night.",
+   "best": "Saturday. In winter catch the 19:00 show; in summer arrive early as the beach fills.",
+   "tip": "Check that day, as weather or signal faults can cancel: 051-610-4882. Linger 15 minutes afterwards while the station crush clears.",
+   "skip": "A paid window table high up. The sand gives a fine view.",
+   "getThere": "Subway line 2 to Gwangan, then walk toward the beach.",
+   "hours": "Saturdays: 19:00 and 21:00 (October to February), 20:00 and 22:00 (March to September)",
+   "closed": "No show Sunday to Friday",
+   "closedDays": [
+    {
+     "d": 0
+    },
+    {
+     "d": 1
+    },
+    {
+     "d": 2
+    },
+    {
+     "d": 3
+    },
+    {
+     "d": 4
+    },
+    {
+     "d": 5
+    }
    ],
-   "tip": "לשאלות ביום עצמו יש מספר טלפון עירוני: 051-610-4882.",
-   "category": "night",
-   "tags": [
-    "שבת",
-    "רחפנים",
-    "חוף",
-    "חינם"
-   ],
-   "coords": [
-    35.15485,
-    129.12273
-   ],
-   "address": "부산광역시 수영구 광안해변로 일대",
+   "price": "Free",
+   "time": "about 12 minutes per show",
+   "warn": null,
    "sources": [
     {
      "title": "비짓부산: 광안리 M 드론 라이트쇼",
@@ -996,518 +1158,81 @@
      "lang": "ko"
     }
    ],
-   "fit": 5,
-   "fitWhy": "ערב שבת מיוחד, בחינם ובלי הליכה.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי קו 2 לתחנת Gwangan, ומשם הליכה לכיוון החוף.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "שבת: 19:00 ו-21:00 (אוקטובר עד פברואר), 20:00 ו-22:00 (מרץ עד ספטמבר)",
-   "duration": "כ-12 דקות לסבב",
-   "checked": "2026-12-26",
-   "effort": "easy",
-   "story": "גשר גוואנגאן שברקע הוא הגשר הימי הדו-קומתי הגדול בקוריאה, 7.4 קילומטרים. בנו אותו משנת 1994, הוא נפתח לזמן קצר למשחקי אסיה ב-2002 ונחנך רשמית בתחילת 2003. תוכנן לעמוד בטייפונים ובגלים של שבעה מטרים, ובלילה התאורה שלו מחליפה צבעים. כשהרחפנים עולים, הוא הרקע שלהם.",
-   "do": [
-    {
-     "t": "לתפוס מקום",
-     "x": "במרכז החוף, מול הגשר, כחצי שעה לפני."
-    },
-    {
-     "t": "להצטייד",
-     "x": "קונים בחנות נוחות משהו חם או קר ויושבים על החול."
-    },
-    {
-     "t": "לראות את שני הסבבים",
-     "x": "בין הסבבים קמים לסיבוב בטיילת, ואז חוזרים מזווית אחרת."
-    }
-   ],
-   "best": "שבת. בחורף הסבב של 19:00, ובקיץ להגיע מוקדם כי החוף מתמלא.",
-   "skip": "שולחן בתשלום ליד חלון בקומה גבוהה. מהחול רואים מצוין.",
-   "shot": "מהחול, עם הגשר בתחתית הפריים והרחפנים מעליו. מצב לילה וטלפון יציב.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "צעירים ומשפחות מבוסאן, תיירים קוריאנים והרבה זרים. בשבתות יפות החוף דחוס."
-  },
-  {
-   "id": "busan-yonggungsa",
-   "name": {
-    "he": "מקדש האדונג יונגגונגסה על הים",
-    "local": "해동용궁사",
-    "en": "Haedong Yonggungsa Temple"
-   },
-   "summary": "מקדש שיושב על סלעים מעל הים, במקום על הר. יפה מאוד, עמוס בהתאם, ורחוק מהמרכז.",
-   "body": [
-    "רוב המקדשים בקוריאה יושבים בהרים, וזה יושב על הסלעים מול הים בגיג'אנג. המראה באמת לא דומה לשום מקדש אחר, ובגלל זה גם כולם באים. מי שמגיעה בתשע בבוקר בשבת פוגשת תור על המדרגות.",
-    "בדרך פנימה עוברים דוכני אוכל ופסלים של שנים עשר בעלי החיים של גלגל המזלות, ואז **108 מדרגות** עם פנסים יורדות אל המתחם. מה שיורדים צריך גם לעלות, אבל זה קצר.",
-    "אל תצפי לשקט של מקדש הרים. לאווירה של תפילה ויער, בומאוסה עדיף בהרבה. למראה שלא תקבלי במקום אחר, הנסיעה שווה, בתנאי שתגיעי מוקדם ביום חול. הנסיעה מהמרכז ארוכה, אז זה הדבר הגדול של אותו יום."
-   ],
-   "tip": "המקדש נפתח ב-4:30. גם בלי זריחה, בוקר מוקדם ביום חול הוא ההימור הטוב ביותר להספיק לצלם לפני שמתמלא.",
-   "category": "history",
-   "tags": [
-    "מקדש",
-    "ים",
-    "צילום"
-   ],
-   "coords": [
-    35.18844,
-    129.22298
-   ],
-   "address": "부산광역시 기장군 기장읍 용궁길 86",
-   "sources": [
-    {
-     "title": "기장 가볼 만한 곳",
-     "url": "https://www.yugacrew.com/crewletter/gijang-places-to-visit",
-     "lang": "ko"
-    },
-    {
-     "title": "오시리아역에서 해동용궁사 가는 법",
-     "url": "https://koreaexperience.com/ko/blog/osiria-to-haedong-yonggungsa-temple",
-     "lang": "ko"
-    },
-    {
-     "title": "Busan complete guide (The Soul of Seoul)",
-     "url": "https://thesoulofseoul.net/busan-korea-complete-guide/",
-     "lang": "en"
-    },
-    {
-     "title": "해동용궁사 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/%ED%95%B4%EB%8F%99%EC%9A%A9%EA%B6%81%EC%82%AC",
-     "lang": "ko"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "מקדש מעל הים, מראה נדיר, אבל עם קהל.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "effort": "medium",
-   "access": "לתחנת Osiria, ומשם מיציאה 1 אוטובוס 1001 לתחנת 용궁사·국립수산과학원 ועוד קצת הליכה. מונית מהתחנה חוסכת זמן.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "מ-4:30. בערב כדאי להגיע לפני 18:50",
-   "duration": "שעה וחצי",
-   "safety": "מדרגות רבות ליד הים, חלקות בגשם ובמזג אוויר סוער.",
-   "checked": "2026-12-26",
-   "story": "המקדש מספר שהנזיר נאונג ייסד אותו ב-1376. זה שנוי במחלוקת: ב-1999 תושבים ומרכז התרבות של גיג'אנג טענו שהמקדש הנוכחי צעיר בהרבה, ומשרד המחוז תיקן את מה שפרסם. מה שברור הוא שזה מקום שמוקדש לגואנאום, אלת החמלה, ושאנשים באים לבקש ממנה משאלה אחת.",
-   "do": [
-    {
-     "t": "לעבור בין המזלות",
-     "x": "בכניסה מחפשים את בעל החיים של שנת הלידה שלך."
-    },
-    {
-     "t": "לרדת ב-108 המדרגות",
-     "x": "לאט, ולעצור באמצע לתצפית."
-    },
-    {
-     "t": "להיכנס למערה",
-     "x": "אולם המערה (굴법당) קטן ונמוך."
-    },
-    {
-     "t": "לעלות לגואנאום",
-     "x": "הפסל הגדול (해수관음대불) עומד מעל המתחם ופונה לים. לידו פגודה על ארבעה אריות."
-    }
-   ],
-   "best": "עם פתיחת השער, לא בסוף שבוע. סופי שבוע וראש השנה עמוסים מאוד.",
-   "skip": "את הזריחה של 1 בינואר, אלא אם את אוהבת קהל ענק.",
-   "shot": "מהמדרגות לפני הכניסה למתחם, עם המקדש, הסלעים והים בפריים אחד. אור בוקר.",
-   "fame": 4,
-   "touristy": 4,
-   "crowd": "תיירים זרים, אוטובוסים וקוריאנים שבאים להתפלל. בשעות היום צפוף מאוד."
-  },
-  {
-   "id": "busan-huinnyeoul",
-   "name": {
-    "he": "כפר התרבות הינייאול",
-    "local": "흰여울문화마을",
-    "en": "Huinnyeoul Culture Village"
-   },
-   "summary": "סמטאות לבנות על צוק מעל הים באי יונגדו, ששימשו לצילומי סרטים ודרמות. הליכה קצרה, קפה ונוף.",
-   "body": [
-    "הינייאול היא שורת בתים על קצה צוק באי יונגדו, עם שביל צר ושטוח יחסית, ומתחתיו הים והאוניות שמחכות בעוגן. אם גאמצ'ון עושה לך עומס, כאן ההליכה קצרה יותר והנוף פתוח. היא הופיעה בדרמות ובסרטים, וזה מסביר את כמות המצלמות.",
-    "הסדר שעובד: מתחילים בשביל העליון בין הבתים, נכנסים לסמטה או שתיים, ואז יורדים לטיילת ולמנהרת החוף. לתצפית בקצה הולכים רק אם נשאר חשק, ואם המדרגות נמאסו עלייך, תוותרי בלי לחשוב פעמיים. בסוף יושבים לקפה מול המים.",
-    "ביום בהיר בחורף הראות טובה והאור חד. בקיץ כמעט אין צל, אז רק לקראת ערב. ביום גשום או סוער הייתי דוחה, כי הכול כאן בחוץ. גרים כאן אנשים, אז מדברים בשקט ולא נעצרים באמצע השביל הצר."
-   ],
-   "tip": "באוטובוס מנמפו תשבי בצד שפונה למים. אחרי השביל אפשר להמשיך באותו יום לגשר יונגדו ולכפר המספנות.",
-   "category": "photo",
-   "tags": [
-    "ים",
-    "דרמות",
-    "סרטים",
-    "בתי קפה"
-   ],
-   "coords": [
-    35.0774,
-    129.04565
-   ],
-   "address": "부산광역시 영도구 절영로 194",
-   "sources": [
-    {
-     "title": "영도 가볼 만한 곳",
-     "url": "https://www.yugacrew.com/crewletter/yeongdo-places-to-visit",
-     "lang": "ko"
-    },
-    {
-     "title": "부산 영도 문화 투어",
-     "url": "https://www.trvlogue.com/ko/busan-yeongdo-culture-tour",
-     "lang": "ko"
-    },
-    {
-     "title": "흰여울문화마을 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/%ED%9D%B0%EC%97%AC%EC%9A%B8%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "שביל קצר מעל הים, עם רקע מוכר מסרטים ודרמות.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "אוטובוס 6 מאזור תחנת Nampo ישירות לשכונה באי יונגדו.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "פתוח תמיד",
-   "duration": "שעה וחצי",
-   "story": "השם פירושו בערך 'אשד לבן': זרמי המים שירדו מהר בונגנה אל הים נראו כמו שלג מתפתל. הבתים הישנים על הצוק שופצו ב-2011, והשכונה קיבלה חיים חדשים כמקום של אמנות ותרבות, בלי לרוקן אותה מתושביה. מהשביל רואים את אוניות הסוחר שממתינות בעוגן מחוץ לנמל.",
-   "do": [
-    {
-     "t": "ללכת בשביל העליון",
-     "x": "בין הבתים, עם הים מצד אחד. זה החלק הקל."
-    },
-    {
-     "t": "לרדת לטיילת",
-     "x": "מדרגות מובילות אל קו המים ואל מנהרת החוף."
-    },
-    {
-     "t": "לשבת לקפה",
-     "x": "בוחרים בית קפה קטן עם חלון לים ומחכים לאור של אחר הצהריים."
-    }
-   ],
-   "best": "אחר הצהריים ביום חול בהיר. בסוף שבוע השביל הצר נסתם.",
-   "skip": "את התור בפתח מנהרת החוף, אם הוא ארוך. הים נראה אותו דבר מהטיילת.",
-   "shot": "ממנהרת החוף כלפי חוץ, כשהפתח ממסגר את הים. לקראת ערב האור רך.",
-   "fame": 3,
-   "touristy": 4,
-   "crowd": "זוגות וצעירים קוריאנים עם מצלמות, וגם זרים. בתי הקפה מלאים בסופי שבוע."
-  },
-  {
-   "id": "busan-choryang",
-   "name": {
-    "he": "צ'וריאנג: 168 המדרגות ורחוב הסיפורים",
-    "local": "초량 이바구길 · 168계단",
-    "en": "Choryang Ibagu-gil and 168 Stairs"
-   },
-   "summary": "שכונת פליטים על מדרון מול תחנת בוסאן, עם גרם מדרגות מפורסם, מעלית משופעת ותצפית על הנמל.",
-   "body": [
-    "'איבאגו' בניב של בוסאן זה סיפור, ו**איבאגו-גיל** הוא מסלול של סיפורים בסמטאות שמעל תחנת הרכבת. הוא פחות צבעוני מגאמצ'ון, ובגלל זה נראה כמו שכונה ולא כמו תפאורה. מתחנת בוסאן הולכים כעשר דקות.",
-    "הלב הוא 168 המדרגות, בשיפוע של בערך 40 מעלות. לא צריך לטפס: על המקום של הקרונית הישנה נפתחה ב-2026 מעלית משופעת, עם עצירה בתחתית, באמצע ליד תצפית קים מינבו ולמעלה. עולים בה ויורדים ברגל אם בא לך.",
-    "בדרך יש את בית המלאכה לסיפורים (이바구공작소), עם חפצים מחיי היום-יום של התושבים, ציורי קיר, ותצפית תיבת הדואר על שם המשורר יו צ'יהואן, שממנה שולחים מכתב שמגיע אחרי שנה. כמה מהשבילים תלולים. יש כאן גם מקום למי שאוהבת אוכל עם סיפור: ביצי פולק מלוחות הן אחד הסמלים הקולינריים של העיר, ובקומה העליונה יש מקום שלם שמוקדש להן."
-   ],
-   "tip": "על הגלויה לעצמך תכתבי כתובת שתהיה שלך גם בעוד שנה.",
-   "category": "village",
-   "tags": [
-    "שכונה",
-    "מדרגות",
-    "פליטים",
-    "תצפית"
-   ],
-   "coords": [
-    35.11717,
-    129.03489
-   ],
-   "address": "부산광역시 동구 초량동 168계단",
-   "sources": [
-    {
-     "title": "부산역 168계단 하늘길",
-     "url": "https://www.news-wa.com/article/travel/tour-korea/2026/07/18/20260718500022",
-     "lang": "ko"
-    },
-    {
-     "title": "168 stairs (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/168_stairs",
-     "lang": "en"
-    },
-    {
-     "title": "초량 168계단 모노레일 (부산일보)",
-     "url": "https://www.busan.com/view/busan/view.php?code=2020022618481865066",
-     "lang": "ko"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "שכונה עם היסטוריה, נוף לנמל, וחינם.",
-   "effort": "medium",
-   "months": [
-    3,
-    4,
-    5,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי קו 1 לתחנת Busan Station, יציאה 7, ומשם כ-10 דקות ברגל.",
-   "price": "המדרגות והמסלול חינם",
-   "priceAmount": 0,
-   "duration": "שעה וחצי",
-   "story": "במלחמת קוריאה התיישבו פליטים רבים על המדרון הזה, קרוב לנמל ולרכבת, איפה שהייתה עבודה. המדרגות היו הדרך מהבתים למטה ובחזרה, כמה פעמים ביום. הקרונית שהותקנה ב-2016 כדי להקל על התושבים התקלקלה והוחלפה, ומה שבמקומה נקרא 'דרך השמיים'. מהמדרגות רואים את הנמל שפרנס אותם.",
-   "do": [
-    {
-     "t": "לעלות במעלית המשופעת",
-     "x": "מתחתית 168 המדרגות, עד תצפית קים מינבו ומשם למעלה."
-    },
-    {
-     "t": "להציץ בבית המלאכה לסיפורים",
-     "x": "חפצים ישנים של תושבי צ'וריאנג וגלריית קיר."
-    },
-    {
-     "t": "לשלוח מכתב איטי",
-     "x": "בתצפית תיבת הדואר, עם גלויה לעצמך."
-    },
-    {
-     "t": "לשבת בקומה העליונה",
-     "x": "ב-168 The Deck, שבו מוקרנים לפעמים סרטים בחוץ ונמכרים מוצרים מקומיים."
-    }
-   ],
-   "eat": [
-    {
-     "he": "מנות ביצי דג",
-     "local": "명란",
-     "x": "במכון המחקר לביצי פולק (명란브랜드연구소) שלמעלה: פסטה ובאגט עם ביצי דג, מאכל מזוהה עם בוסאן."
-    }
-   ],
-   "best": "בוקר, או לקראת ערב כשהנמל נדלק.",
-   "skip": "את הטיפוס ברגל, אלא אם את רוצה להרגיש מה עבר על התושבים.",
-   "shot": "מתצפית קים מינבו אל הנמל וגשר הנמל.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "תושבי השכונה ומטיילים קוריאנים. הרבה פחות זרים מגאמצ'ון.",
-   "hidden": true,
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "busan-jeonpo",
-   "name": {
-    "he": "רחוב בתי הקפה של ג'ונפו",
-    "local": "전포카페거리",
-    "en": "Jeonpo Cafe Street"
-   },
-   "summary": "רחוב של חנויות כלי עבודה שהתמלא בתי קפה קטנים וחנויות חמודות, כמה צעדים מסומיון.",
-   "body": [
-    "ג'ונפו היא התשובה לאחר צהריים בלי תוכנית. יש בה **בערך 30 בתי קפה**, רובם קטנים ובבעלות פרטית, כל אחד עם עיצוב משלו, ולידם חנויות אביזרים ומתנות. זה לא רחוב רשתות, וזו הסיבה ללכת לכאן ולא לשבת בסומיון.",
-    "אל תבואי עם רשימה. הולכים, מציצים פנימה ובוחרים לפי מה שמוכרים בחלון ולפי כמה תור יש. בתי קפה קטנים כאלה נוטים לקבוע ימי סגירה משלהם, אז אם סימנת מקום מסוים, תבדקי אותו באפליקציית מפות באותו יום.",
-    "זה גם מקום נוח לשבת עם מחשב או ספר, או לקבוע עם מישהי מחילופי שפות. קפה אחד טוב ואחריו שיטוט בחלונות ראווה. ביום גשום קופצים מדלת לדלת, ומסומיון מגיעים ברגל."
-   ],
-   "tip": "הרחוב פתוח תמיד אבל לכל מקום שעות משלו. תגיעי אחר הצהריים, ולא ליד הפתיחה בבוקר.",
-   "category": "cafe",
-   "tags": [
-    "בתי קפה",
-    "מעצבים",
-    "סומיון",
-    "אחר צהריים"
-   ],
-   "coords": [
-    35.15505,
-    129.06449
-   ],
-   "address": "부산광역시 부산진구 동천로 92 일대",
-   "sources": [
-    {
-     "title": "부산전포카페거리 (visitkorea)",
-     "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=3d99344a-2836-4379-bfef-2ae7806b43db",
-     "lang": "ko"
-    },
-    {
-     "title": "전포동 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%ED%8F%AC%EB%8F%99",
-     "lang": "ko"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "קפה וחנויות קטנות, שטוח ובמרכז.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי קו 2 לתחנת Jeonpo, או הליכה מאזור סומיון.",
-   "price": "חינם לטייל",
-   "priceAmount": 0,
-   "duration": "שעתיים",
-   "story": "זה היה רחוב של כלי עבודה וחומרי בניין. מאז 2010 לערך נכנסו בתי קפה לחנויות שהתפנו, בזה אחר זה, ויצרו שכונה שאף אחד לא תכנן. בין החנויות החדשות עדיין מסתתרים שלטים של בתי מלאכה, ושווה לחפש אותם. הם מזכירים מה היה כאן קודם.",
-   "do": [
-    {
-     "t": "לעשות סיבוב בסמטאות",
-     "x": "לא רק ברחוב הראשי. המקומות המעניינים בצדדים."
-    },
-    {
-     "t": "לבחור בית קפה אחד",
-     "x": "לפי מה שמושך אותך. אין צורך לעשות סיור קפה."
-    },
-    {
-     "t": "להיכנס לחנות אביזרים",
-     "x": "מדבקות ודברים קטנים שקל לשלוח הביתה."
-    },
-    {
-     "t": "להמשיך לסומיון",
-     "x": "לארוחת ערב וחנויות קוסמטיקה."
-    }
-   ],
-   "best": "אחר הצהריים של יום חול. בסופי שבוע יש תורים בבתי הקפה הפופולריים.",
-   "skip": "תור של חצי שעה לבית קפה מהרשתות החברתיות, כשליד יש מקום פנוי.",
-   "shot": "חזית ישנה של חנות כלים לצד בית קפה מעוצב, באור אחר צהריים.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "צעירים קוריאנים, סטודנטים וזוגות. מעט זרים.",
-   "rain": true,
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "busan-bosu-books",
-   "name": {
-    "he": "סמטת הספרים בוסו-דונג",
-    "local": "보수동 책방골목",
-    "en": "Bosu-dong Book Street"
-   },
-   "summary": "סמטה צרה של חנויות ספרים משומשים שנולדה בימי מלחמת קוריאה, ליד שוק גוקג'ה. באים לחטט בין ערימות ישנות.",
-   "body": [
-    "זו סמטה צרה של חנויות ספרים משומשים כמה דקות צפונה מגוקג'ה. בשיא היו בה בערך 70 חנויות, **והיום בסביבות 30**, וזו סיבה טובה לא לדחות אותה.",
-    "לא צריך לקרוא קוריאנית כדי ליהנות. יש ערימות עד התקרה, מגזינים ישנים, ספרי ציור וילדים, ולפעמים מדף באנגלית. ספר ילדים או חוברת קומיקס ישנה הם מזכרת זולה וקלה לסחוב, וגם דרך נעימה לתרגל קוריאנית.",
-    "הביקור קצר, בין חצי שעה לשעה, אז כדאי לצרף אותו לדבר נוסף. באוקטובר נערך כאן לפעמים פסטיבל, עם הופעות וקליגרפיה בין החנויות. ב-2026 הוא התפרס על כמה ימי סוף שבוע וחג בתחילת החודש, ואם את בעיר אז, כדאי לבדוק אם הוא חוזר. אחר צהריים עם גוקג'ה הוא השילוב הטבעי."
-   ],
-   "tip": "עוברים את כל הסמטה פעם אחת לפני שקונים. אם מחפשים משהו מסוים, מראים תמונה של הכריכה בטלפון למוכר.",
-   "category": "history",
-   "tags": [
-    "ספרים",
-    "יד שנייה",
-    "היסטוריה"
-   ],
-   "coords": [
-    35.10335,
-    129.02691
-   ],
-   "address": "부산광역시 중구 보수동 책방골목",
-   "sources": [
-    {
-     "title": "다음 뉴스: 부산의 골목들",
-     "url": "https://v.daum.net/v/20260522070223127",
-     "lang": "ko"
-    },
-    {
-     "title": "비바100: 보수동 책방골목 공공예술축제",
-     "url": "https://viva100.com/article/20261011500531",
-     "lang": "ko"
-    },
-    {
-     "title": "보수동 책방골목 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EC%88%98%EB%8F%99_%EC%B1%85%EB%B0%A9%EA%B3%A8%EB%AA%A9",
-     "lang": "ko"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "היסטוריה קטנה ושקטה, צמודה לשווקים.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "hidden": true,
-   "access": "ברגל משוק גוקג'ה, כמה דקות צפונה. מגיעים לאזור בסאבוויי קו 1, תחנת Jagalchi.",
-   "duration": "חצי שעה עד שעה",
-   "checked": "2026-12-25",
-   "effort": "easy",
-   "story": "בתחילת שנות ה-50 צצו כאן ארבע חנויות שמכרו מגזינים משומשים של חיילים אמריקאים וספרי לימוד של תלמידים. בוסאן הייתה אז עיר פליטים, ובתי ספר ואוניברסיטאות שברחו מהצפון לימדו באוהלים על ההרים שמסביב. התלמידים עברו בסמטה הזו בדרך, מכרו ספרים כדי לאכול וקנו אחרים. חלק מהחנויות עוד מוכרות ספרי לימוד משומשים, בדיוק כמו אז.",
-   "do": [
-    {
-     "t": "ללכת את כל הסמטה",
-     "x": "פעם אחת בלי לקנות, כולל המדרגות בצד."
-    },
-    {
-     "t": "לחפש ספר ילדים",
-     "x": "זול, קל ועם ציורים שעוזרים להבין את הטקסט."
-    },
-    {
-     "t": "לשאול את המוכר",
-     "x": "מראים בטלפון כריכה או שם של ספר. לפני צילום בתוך חנות מבקשים רשות."
-    }
-   ],
-   "best": "אחר צהריים של יום חול, כשהמוכרים פנויים לדבר.",
-   "skip": "את ימי ראשון וחגים, כשחלק מהחנויות סגורות.",
-   "shot": "ערימות הספרים בפתח חנות, אחרי שביקשת רשות.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "קוראים ותיקים, סטודנטים ומטיילים קוריאנים. שקט יחסית לשוק שלידה."
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://visitbusan.net/index.do?menuCd=DOM_000000202008001000&uc_seq=1769&lang_cd=ko",
+    "title": "비짓부산: 광안리 M 드론 라이트쇼"
+   }
   },
   {
    "id": "busan-songdo",
-   "name": {
-    "he": "סונגדו: רכבל מעל הים וגשר הענן",
-    "local": "송도해상케이블카",
-    "en": "Songdo Sea Cable Car"
-   },
-   "summary": "רכבל שחוצה מפרץ בגובה, וגשר להולכי רגל אל אי סלעי. קרוב למרכז ואפשר לשלב עם בוקר בשוק.",
-   "body": [
-    "סונגדו נמצאת רק קצת דרומית לג'אגאלצ'י, ומציעה מה שקשה לקבל במרכז: ים פתוח מלמעלה. הרכבל חוצה כ-1.6 קילומטרים, בגובה של בערך 86 מטר, וכל כיוון לוקח 8 עד 10 דקות. **קרון רגיל הלוך ושוב עולה ₩19,000**, וקרון עם רצפת זכוכית ₩24,000.",
-    "הייתי לוקחת את הרגיל. מההפרש קונים ארוחה, והנוף מהחלון זהה. הרכבל מתחיל ליד פארק סונגנים בקצה החוף ומגיע לפארק אמנאם, ושם מחכה גשר הענן (용궁구름다리), כ-127 מטר אל אי קטן לא מיושב. הוא עולה ₩1,000 ויש בו כמה מדרגות ושיפועים.",
-    "הגשר סגור ביום שני הראשון והשלישי בכל חודש, בסולאל ובצ'וסוק. ביום של רוח חזקה תבדקי לפני שאת יוצאת, כי גם הרכבל וגם הגשר עלולים להיסגר. סדר נוח: בוקר בג'אגאלצ'י, אוטובוס לפארק אמנאם, גשר הענן, ואז רכבל אל החוף ובחזרה."
-   ],
-   "tip": "עולים לקראת שקיעה וחוזרים אחרי שנדלקים האורות. בינואר, פברואר ודצמבר הרכבל פועל עד 20:00.",
-   "category": "photo",
-   "tags": [
-    "רכבל",
-    "ים",
-    "תצפית",
-    "ערב"
-   ],
-   "coords": [
+   "en": "Songdo Sea Cable Car",
+   "local": "송도해상케이블카",
+   "he": "סונגדו: רכבל מעל הים וגשר הענן",
+   "ll": [
     35.07244,
     129.02275
    ],
+   "cat": "photo",
+   "art": "mountain",
    "address": "부산광역시 서구 암남동 (송도해상케이블카)",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 19000,
+   "fame": 4,
+   "fit": 3,
+   "rank": 12,
+   "short": "Cable car over the bay, bridge to islet",
+   "desc": "Just south of Jagalchi, you get open sea from above, hard to find in the centre. Cars cross about 1.6 kilometres, roughly 86 metres up, in 8 to 10 minutes each way. Take the standard cabin, not glass-floored: the view through the window is identical.",
+   "do": [
+    {
+     "t": "Board at Songnim",
+     "x": "At the end of the beach. Buy a return."
+    },
+    {
+     "t": "Cloud Bridge",
+     "x": "From Amnam Park, about 127 metres to a small uninhabited islet with a loop path."
+    },
+    {
+     "t": "Stroll the beach",
+     "x": "Back down, walk the promenade facing Turtle Island."
+    }
+   ],
+   "eat": [],
+   "story": "In 1913 a Japanese residents' company opened what is considered Korea's first swimming beach. The islet then held a rest house until waves and building wore it down. A first cable car in 1964 became a honeymoon symbol; today's opened in 2017.",
+   "best": "A clear weekday afternoon. Weekends mean queues, and strong wind can close cable car and bridge.",
+   "tip": "Go up near sunset and return once the lights are on. In December to February the cable car runs until 20:00.",
+   "skip": null,
+   "getThere": "Line 1 to Jagalchi, then bus 7, 30 or 71 toward Amnam Park.",
+   "hours": "Cable car 9:00-21:00, to 20:00 in winter, 22:00 July and August. Bridge 9:00-17:30 winter, to 18:00 summer",
+   "closed": "Bridge only: first and third Monday, Seollal and Chuseok",
+   "closedDays": [
+    {
+     "d": 1,
+     "n": [
+      1,
+      3
+     ],
+     "part": true
+    }
+   ],
+   "price": "Return ₩19,000, glass floor ₩24,000. Bridge ₩1,000",
+   "time": "2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "부산 송도해상케이블카 총정리",
@@ -1525,9 +1250,22 @@
      "lang": "ko"
     }
    ],
-   "fit": 3,
-   "fitWhy": "נוף גדול בלי מאמץ, אבל הרכבל לא זול.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "busan-centum",
+   "en": "Shinsegae Centum City and Spa Land",
+   "local": "신세계 센텀시티 스파랜드",
+   "he": "שינסגה סנטום סיטי וספא לנד",
+   "ll": [
+    35.16876,
+    129.12964
+   ],
+   "cat": "shop",
+   "art": "city",
+   "address": "부산광역시 해운대구 센텀남대로 35",
    "months": [
     1,
     2,
@@ -1535,64 +1273,118 @@
     4,
     5,
     6,
+    7,
+    8,
     9,
     10,
     11,
     12
    ],
-   "access": "סאבוויי קו 1 לתחנת Jagalchi, ומשם אוטובוס 7, 30 או 71 לכיוון פארק אמנאם.",
-   "price": "רכבל הלוך ושוב ₩19,000, עם רצפת זכוכית ₩24,000. גשר הענן ₩1,000",
-   "priceAmount": 19000,
-   "hours": "רכבל: 9:00-21:00, בחורף עד 20:00, ביולי ואוגוסט עד 22:00. גשר: 9:00-17:30 בחורף, עד 18:00 בקיץ",
-   "duration": "שעתיים",
-   "story": "ב-1913 פתחה כאן חברה של תושבים יפנים את מה שנחשב לחוף הרחצה הראשון בקוריאה. האי הקטן במפרץ נקרא אז סונגדו, 'אי האורנים', והם בנו עליו בית מנוחה עד שהגלים והבנייה כרסמו אותו. ב-1964 נמתח כאן רכבל ראשון, סמל של ירחי דבש וטיולים, שפורק בהמשך. הרכבל הנוכחי נפתח ב-2017.",
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 26000,
+   "fame": 4,
+   "fit": 3,
+   "rank": 13,
+   "short": "Giant store with a Korean bathhouse inside",
+   "desc": "A whole day without seeing the sun, a big plus in August: shops, a food floor, a fourth-floor ice rink and, the real reason, Spa Land on the first floor. It is a tidy jjimjilbang, a good first one, though pricier than a neighbourhood bathhouse.",
    "do": [
     {
-     "t": "לעלות בתחנת סונגנים",
-     "x": "בקצה החוף. קונים הלוך ושוב."
+     "t": "Bathe first",
+     "x": "Women bathe separately, unclothed. Shower before the pools, then wear the outfit provided."
     },
     {
-     "t": "לחצות את גשר הענן",
-     "x": "מהתחנה העליונה בפארק אמנאם אל האי, ובשביל ההיקפי סביבו."
+     "t": "Tour the heat rooms",
+     "x": "13 themed rooms. Go from gentle to hot, drinking water between."
     },
     {
-     "t": "לרדת אל החוף",
-     "x": "בחזרה למטה הולכים על הטיילת מול אי הצב."
+     "t": "Outdoor foot bath",
+     "x": "Save it for last, with something cold. Lovely in winter."
     }
    ],
-   "best": "אחר הצהריים של יום חול עם ראות טובה. בסופי שבוע יש תור לקרונות.",
-   "shot": "מהקרון לכיוון העיר ומגדליה, בשעה הכחולה.",
-   "fame": 4,
-   "touristy": 4,
-   "crowd": "משפחות וזוגות קוריאנים ותיירים זרים. בסופי שבוע ובחגים עמוס.",
-   "checked": "2026-12-25"
+   "eat": [],
+   "story": "A jjimjilbang is more social institution than spa: families, couples and friends sweat in hot rooms, lie on the floor, snack and chat for hours. Spa Land sits inside a Shinsegae, one of Korea's big department store chains, in the riverside Centum district.",
+   "best": "A weekday morning. Weekend and holiday afternoons can queue.",
+   "tip": "Check Shinsegae's closure calendar first, as the store shuts on a few days a year.",
+   "skip": "Going with only an hour. You pay for four, so use them.",
+   "getThere": "Line 2 to Centum City, with a direct passage into the building.",
+   "hours": "Spa Land 9:00-22:00, last entry 21:00. Store 10:30-20:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Spa Land ₩26,000 for 4 hours, then ₩5,000 an hour",
+   "time": "half a day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "Busan Trip Note: Centum City guide",
+     "url": "https://busantripnote.com/centum-city-shopping-guide/",
+     "lang": "en"
+    },
+    {
+     "title": "부산 스파랜드 가이드",
+     "url": "https://miinblog.co.kr/2026-%EB%B6%80%EC%82%B0%EC%8A%A4%ED%8C%8C%EB%9E%9C%EB%93%9C-%ED%95%A0%EC%9D%B8-%EA%B0%80%EA%B2%A9-%EB%B0%8F-%EC%8B%9C%EA%B0%84-%EC%A4%80%EB%B9%84%EB%AC%BC-%EC%99%84%EB%B2%BD-%EA%B0%80%EC%9D%B4/",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "busan-un-cemetery",
-   "name": {
-    "he": "בית הקברות של האו\"ם",
-    "local": "재한유엔기념공원",
-    "en": "UN Memorial Cemetery in Korea"
-   },
-   "summary": "גנים שקטים שבהם קבורים חיילי מלחמת קוריאה מ-11 מדינות. חצי יום קצר שמסביר את העיר.",
-   "body": [
-    "זה בית הקברות היחיד של האו\"ם בעולם, והוא שוכן בשכונה רגילה בנאם-גו. **הכניסה חינם**, והוא פתוח כל ימות השנה. המדשאות שטוחות, השקט מוחלט, ואחרי יום של שווקים זה שינוי קצב גדול.",
-    "הייתי נכנסת בשער הראשי, עוברת באולם הזיכרון, ממשיכה בין שורות הקברים והדגלים ומסיימת בקיר השמות. לא צריך להתעניין בהיסטוריה צבאית. מה שנשאר הוא הגילים על הלוחות, והמרחק של המדינות שמהן באו.",
-    "יש כאן קוד לבוש: בגדים מסודרים ומכובדים, בלי כפכפים ונעלי בית, ובגדי ספורט לא רצויים. מדברים בשקט. ביקור של שעה מספיק. אחריו אפשר להמשיך לגוואנגאלי, שקרובה יחסית, ואם זו שבת, להגיע לרחפנים. ביום גשום כמעט הכול כאן בחוץ, אז עדיף לדחות."
-   ],
-   "tip": "שימי לב לשעת הכניסה האחרונה: 16:45 מאוקטובר עד אפריל, 17:45 ממאי עד ספטמבר.",
-   "category": "history",
-   "tags": [
-    "זיכרון",
-    "מלחמת קוריאה",
-    "גנים",
-    "חינם"
-   ],
-   "coords": [
+   "en": "UN Memorial Cemetery in Korea",
+   "local": "재한유엔기념공원",
+   "he": "בית הקברות של האו\"ם",
+   "ll": [
     35.12739,
     129.09606
    ],
+   "cat": "history",
+   "art": "museum",
    "address": "부산광역시 남구 유엔평화로 93",
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 3,
+   "fit": 3,
+   "rank": 14,
+   "short": "Quiet lawns for Korean War dead",
+   "desc": "The only UN cemetery in the world, in an ordinary Nam-gu neighbourhood, free and open all year. Flat lawns and complete quiet make a real change of pace after market days. You need no interest in military history: the ages on the plaques stay with you.",
+   "do": [
+    {
+     "t": "Memorial hall",
+     "x": "Stained glass on both sides and 16 ceiling lines for the 16 nations that fought."
+    },
+    {
+     "t": "Among the graves",
+     "x": "Walk slowly between rows and flags, keeping to the paths."
+    },
+    {
+     "t": "Wall of names",
+     "x": "A black wall reflected in a pool, with an eternal flame above."
+    }
+   ],
+   "eat": [],
+   "story": "Graves were prepared here in January 1951, mid-war, and the site was dedicated in April. In 1955 Korea gave the land to the UN for good. About 11,000 were buried then, many later repatriated; about 2,300 from 11 countries remain.",
+   "best": "A midweek morning is nearly empty. Gardens peak in spring and autumn.",
+   "tip": "Last entry is 16:45 October to April, 17:45 May to September. Dress neatly: no flip-flops, slippers or sportswear.",
+   "skip": null,
+   "getThere": "Line 2 to Daeyeon, exit 3, then about 15 minutes on foot. From Busan Station, bus 134.",
+   "hours": "9:00-18:00 May to September, 9:00-17:00 October to April",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 hour",
+   "warn": null,
    "sources": [
     {
      "title": "UNMCK FAQ",
@@ -1610,95 +1402,22 @@
      "lang": "ko"
     }
    ],
-   "fit": 3,
-   "fitWhy": "היסטוריה חזקה, שטוח ובחינם, אבל שקט וכבד.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    9,
-    10,
-    11
-   ],
-   "access": "סאבוויי קו 2 לתחנת Daeyeon, יציאה 3, ומשם כ-15 דקות ברגל. מתחנת בוסאן אוטובוס 134.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "9:00-18:00 ממאי עד ספטמבר, 9:00-17:00 מאוקטובר עד אפריל",
-   "duration": "שעה",
-   "story": "בינואר 1951, באמצע המלחמה, התחילו להכין כאן קברים, ובאפריל נחנך המקום. ב-1955 החליטה קוריאה לתת את הקרקע לאו\"ם לתמיד. כ-11,000 חללים נקברו כאן בזמנו, ורבים הוחזרו למולדתם. היום קבורים בו כ-2,300 מ-11 מדינות. את השער ואת אולם הזיכרון תכנן קים ג'ונגאופ, מחשובי האדריכלים של קוריאה.",
-   "do": [
-    {
-     "t": "להיכנס בשער של קים ג'ונגאופ",
-     "x": "גרסה מופשטת של שער קוריאני מסורתי."
-    },
-    {
-     "t": "לשבת באולם הזיכרון",
-     "x": "ויטראז'ים משני הצדדים ו-16 קווים בתקרה, כנגד 16 המדינות שלחמו."
-    },
-    {
-     "t": "ללכת בין הקברים",
-     "x": "לאט, ועל השבילים בלבד."
-    },
-    {
-     "t": "להגיע לקיר השמות",
-     "x": "שמות הנופלים חקוקים בקיר שחור שמשתקף בבריכה, ומעליה להבה שלא כבה."
-    }
-   ],
-   "best": "בבוקר באמצע השבוע כמעט אין אנשים. באביב ובסתיו הגנים בשיאם.",
-   "shot": "קיר השמות והשתקפותו בבריכה. בלי לצלם אנשים שבאו לזכור.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "משלחות, משפחות קוריאניות, תלמידים ומבקרים ממדינות הלוחמים. שקט תמיד.",
-   "checked": "2026-12-25"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "busan-taejongdae",
-   "name": {
-    "he": "פארק הצוקים טאג'ונגדה",
-    "local": "태종대",
-    "en": "Taejongdae Park"
-   },
-   "summary": "פארק צוקים בקצה האי יונגדו, עם מגדלור ותצפיות. רכבת קטנה חוסכת את רוב ההליכה.",
-   "body": [
-    "טאג'ונגדה הוא יער וצוקים בקצה הדרומי של יונגדו, עם מגדלור ותצפית. הכניסה חינם, ומה שהופך אותו לאפשרי בלי הליכה ארוכה הוא **רכבון דאנובי** (다누비열차), בתשלום קטן, שמקיף את הפארק ועוצר בנקודות העיקריות.",
-    "אין שום סיבה לעשות את ההקפה ברגל. עולים על הרכבון, יורדים בתחנת המגדלור, מסתובבים בנחת ומחכים לבא. השבילים אל הסלעים שליד הים כוללים מדרגות, אז תחליטי במקום כמה לרדת.",
-    "באוגוסט החום מורגש גם ליד המים. בביקור של יומיים בבוסאן הייתי נותנת עדיפות לשווקים ולהינייאול. כשיש שלושה ימים בעיר, בסתיו או באביב, עם שמיים נקיים, הסדר מתהפך וזה שווה את הנסיעה. אוכל טוב אין בפארק, אז תאכלי לפני."
+   "id": "busan-huinnyeoul",
+   "en": "Huinnyeoul Culture Village",
+   "local": "흰여울문화마을",
+   "he": "כפר התרבות הינייאול",
+   "ll": [
+    35.0774,
+    129.04565
    ],
-   "tip": "צאי מוקדם מהמרכז, ובסופי שבוע עדיף להגיע לרכבון לפני הצהריים.",
-   "category": "photo",
-   "tags": [
-    "צוקים",
-    "מגדלור",
-    "ים",
-    "רכבת קטנה"
-   ],
-   "coords": [
-    35.05851,
-    129.08769
-   ],
-   "address": "부산광역시 영도구 전망로 24",
-   "sources": [
-    {
-     "title": "영도 가볼 만한 곳",
-     "url": "https://www.yugacrew.com/crewletter/yeongdo-places-to-visit",
-     "lang": "ko"
-    },
-    {
-     "title": "Busan travel guide",
-     "url": "https://asianwanderlust.com/en/busan-korea/",
-     "lang": "en"
-    },
-    {
-     "title": "태종대 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/%ED%83%9C%EC%A2%85%EB%8C%80",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "נוף גדול בלי טיפוס, אם לוקחים את הרכבת הקטנה.",
-   "effort": "easy",
+   "cat": "photo",
+   "art": "village",
+   "address": "부산광역시 영도구 절영로 194",
    "months": [
     3,
     4,
@@ -1706,59 +1425,726 @@
     6,
     9,
     10,
-    11
+    11,
+    12
    ],
-   "access": "אוטובוס 101 מתחנת בוסאן, בערך 45 דקות.",
-   "price": "כניסה חינם, הרכבון בתשלום",
-   "duration": "שעתיים עד שלוש",
-   "story": "לפי אחת המסורות, המלך טאג'ונג מויול משושלת שילה בא לכאן לירות בקשת, ומכאן השם. בתקופת ג'וסון, כשהייתה בצורת, פקיד המחוז היה עורך כאן טקס להורדת גשם. והסלעים עתיקים הרבה יותר: ליד סלע שינסון יש עקבות דינוזאורים, מהמאוחרות ביותר שנמצאו בקוריאה.",
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 3,
+   "fit": 4,
+   "rank": 15,
+   "short": "White clifftop lanes above anchored ships",
+   "desc": "A row of houses on a Yeongdo cliff edge with a narrow, fairly flat path, sea below and ships waiting at anchor. Dramas and films were shot here. If Gamcheon feels too much, this walk is shorter and more open. Everything is outdoors, so postpone in rain.",
    "do": [
     {
-     "t": "לעלות על הדאנובי",
-     "x": "בכניסה לפארק. קונים כרטיס ועולים ויורדים לאורך המסלול."
+     "t": "Upper path",
+     "x": "Between the houses with sea on one side. The easy part."
     },
     {
-     "t": "לרדת במגדלור",
-     "x": "זו התחנה העיקרית. ממנה תצפית אל הים הפתוח."
+     "t": "Down to the shore",
+     "x": "Steps lead to the waterline walkway and coastal tunnel."
     },
     {
-     "t": "לחפש עקבות",
-     "x": "בדרך לסלע שינסון (신선바위) מחפשים את השקעים בסלע. יש מדרגות, אז רק אם בא לך."
+     "t": "Coffee with a view",
+     "x": "Pick a small café with a sea window and wait for afternoon light."
     }
    ],
-   "best": "בוקר של יום חול בהיר.",
-   "skip": "את כל היום הזה כשיש ערפל: בלי ראות זה סתם יער.",
-   "shot": "ממרפסות התצפית ליד המגדלור. ביום צלול במיוחד אפשר לראות את האי צושימה היפני.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "משפחות ומטיילים קוריאנים, וגם זרים. בחגים ובסופי שבוע יש תור לרכבון."
+   "eat": [],
+   "story": "The name means roughly white rapids: streams rushing down from Bongnae Mountain to the sea looked like twisting snow. The old cliff houses were renovated in 2011, giving the neighbourhood a new life for art and culture without emptying it of residents.",
+   "best": "A clear weekday afternoon. Weekends clog the narrow path.",
+   "tip": "Sit on the sea side of the bus from Nampo. Speak quietly and do not stop mid-path, as people live here.",
+   "skip": "A long queue at the coastal tunnel mouth. The sea looks the same from the walkway.",
+   "getThere": "Bus 6 from the Nampo station area, straight to the village on Yeongdo.",
+   "hours": "Always open",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "영도 가볼 만한 곳",
+     "url": "https://www.yugacrew.com/crewletter/yeongdo-places-to-visit",
+     "lang": "ko"
+    },
+    {
+     "title": "부산 영도 문화 투어",
+     "url": "https://www.trvlogue.com/ko/busan-yeongdo-culture-tour",
+     "lang": "ko"
+    },
+    {
+     "title": "흰여울문화마을 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/%ED%9D%B0%EC%97%AC%EC%9A%B8%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "busan-choryang",
+   "en": "Choryang Ibagu-gil and 168 Stairs",
+   "local": "초량 이바구길 · 168계단",
+   "he": "צ'וריאנג: 168 המדרגות ורחוב הסיפורים",
+   "ll": [
+    35.11717,
+    129.03489
+   ],
+   "cat": "village",
+   "art": "village",
+   "address": "부산광역시 동구 초량동 168계단",
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 3,
+   "fit": 4,
+   "rank": 16,
+   "short": "Refugee hillside of stories and 168 stairs",
+   "desc": "Ibagu means story in Busan dialect, and this is a route of stories through lanes above the station. Less colourful than Gamcheon, it feels like a neighbourhood, not a set. The 168 Stairs rise at about 40 degrees, but an inclined lift opened in 2026.",
+   "do": [
+    {
+     "t": "Ride the inclined lift",
+     "x": "Stops at the bottom, Kim Min-bu lookout and top. Walk down if you like."
+    },
+    {
+     "t": "Story Workshop",
+     "x": "Everyday objects from residents' lives, plus murals."
+    },
+    {
+     "t": "Send a slow letter",
+     "x": "At the Yu Chi-hwan mailbox lookout, a postcard to yourself arrives in a year."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Pollock roe dishes",
+     "local": "명란",
+     "x": "Pasta and baguette with the salted roe at 명란브랜드연구소, up top."
+    }
+   ],
+   "story": "During the Korean War many refugees settled this slope, near the port and railway where work was. The stairs were the way down and back, several times a day. A small funicular added in 2016 to help residents broke down and was replaced.",
+   "best": "Morning, or toward evening when the harbour lights up.",
+   "tip": "On the postcard, write an address that will still be yours in a year.",
+   "skip": "Climbing on foot, unless you want to feel what residents went through.",
+   "getThere": "Line 1 to Busan Station, exit 7, then about 10 minutes on foot.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Stairs and route free",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "부산역 168계단 하늘길",
+     "url": "https://www.news-wa.com/article/travel/tour-korea/2026/07/18/20260718500022",
+     "lang": "ko"
+    },
+    {
+     "title": "168 stairs (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/168_stairs",
+     "lang": "en"
+    },
+    {
+     "title": "초량 168계단 모노레일 (부산일보)",
+     "url": "https://www.busan.com/view/busan/view.php?code=2020022618481865066",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "busan-jeonpo",
+   "en": "Jeonpo Cafe Street",
+   "local": "전포카페거리",
+   "he": "רחוב בתי הקפה של ג'ונפו",
+   "ll": [
+    35.15505,
+    129.06449
+   ],
+   "cat": "cafe",
+   "art": "cafe",
+   "address": "부산광역시 부산진구 동천로 92 일대",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": true,
+   "fame": 3,
+   "fit": 4,
+   "rank": 17,
+   "short": "Small independent cafés in old tool shops",
+   "desc": "The answer to an afternoon with no plan. About 30 cafés, mostly small and privately owned, each designed differently, sit among accessory and gift shops a few steps from Seomyeon. No chains. A comfortable place to sit with a book or meet a language exchange partner.",
+   "do": [
+    {
+     "t": "Loop the side lanes",
+     "x": "The interesting places are off the main street."
+    },
+    {
+     "t": "Choose one café",
+     "x": "Go by what draws you and how long the queue is. No need for a tour."
+    },
+    {
+     "t": "Browse accessory shops",
+     "x": "Stickers and small things that are easy to post home."
+    }
+   ],
+   "eat": [],
+   "story": "This was a street of tools and building supplies. From around 2010, cafés moved into vacated shops one after another, making a neighbourhood nobody planned. Old workshop signs still hide between the new fronts and are worth looking for.",
+   "best": "A weekday afternoon. Popular cafés queue at weekends.",
+   "tip": "Each place keeps its own hours and closing days, so check any favourite on the map that day. Morning is too early.",
+   "skip": "Half an hour in line for a social media café when the next one has a free seat.",
+   "getThere": "Line 2 to Jeonpo, or walk from Seomyeon.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free to wander",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "부산전포카페거리 (visitkorea)",
+     "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=3d99344a-2836-4379-bfef-2ae7806b43db",
+     "lang": "ko"
+    },
+    {
+     "title": "전포동 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%ED%8F%AC%EB%8F%99",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "busan-seomyeon-gukbap",
+   "en": "Seomyeon Market and pork soup alley",
+   "local": "서면시장 돼지국밥골목",
+   "he": "שוק סומיון וסמטת מרק החזיר",
+   "ll": [
+    35.15567,
+    129.05815
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "부산광역시 부산진구 부전동 서면시장 일대",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 5,
+   "rank": 18,
+   "short": "Row of pork soup shops behind a market",
+   "desc": "Behind Seomyeon Market, amid malls, subway lines and bars, stands a line of pork soup shops. A boiling bowl of broth, seasoned yourself, is ideal on a cold day, and eating alone here is completely normal. It pairs well with an evening after Jeonpo.",
+   "do": [
+    {
+     "t": "Take exit 7",
+     "x": "Go into the market between the office blocks to the soup row at the back."
+    },
+    {
+     "t": "Order and season",
+     "x": "Ask for 돼지국밥 and add from the bowls on the table."
+    },
+    {
+     "t": "Snack on the way out",
+     "x": "Get 물떡 at a stall and drink the broth from the cup."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Pork soup with rice",
+     "local": "돼지국밥",
+     "x": "In the restaurant row behind the market."
+    },
+    {
+     "name": "Knife-cut noodles",
+     "local": "칼국수",
+     "x": "Chewy wheat noodles in broth, inside the market."
+    },
+    {
+     "name": "Rice cake in broth",
+     "local": "물떡",
+     "x": "A soft stick soaked in fish stock, at snack stalls."
+    }
+   ],
+   "story": "A pork soup shop was open in Busan by 1938, but today's bowl took shape after 1950, when refugees brought northern cooking habits and a taste for pork. Another version says bones from US army bases were boiled.",
+   "best": "A late lunch or cold evening. At office lunch hour you may wait.",
+   "tip": "Taste before salting. Add salted shrimp (새우젓) half a spoon at a time.",
+   "skip": "Boiling soup on a humid summer day, if it does not appeal. Have cold milmyeon.",
+   "getThere": "Line 1 or 2 to Seomyeon, exit 7. The market is right there.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "국제뉴스: 서면시장",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3516706",
+     "lang": "ko"
+    },
+    {
+     "title": "서면 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%A9%B4_(%EB%B6%80%EC%82%B0)",
+     "lang": "ko"
+    },
+    {
+     "title": "돼지국밥 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "busan-momos-yeongdo",
+   "en": "Momos Coffee Yeongdo Roastery",
+   "local": "모모스커피 영도 로스터리",
+   "he": "מומוס קופי ביונגדו",
+   "ll": [
+    35.09619,
+    129.04235
+   ],
+   "cat": "cafe",
+   "art": "cafe",
+   "address": "부산광역시 영도구 봉래나루로 160",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 19,
+   "short": "Coffee roastery in an old harbour warehouse",
+   "desc": "Momos, a known Busan coffee company, turned a Bongnae quay warehouse into a roastery and café. Glass walls let you watch green beans arrive, get roasted, packed and shipped, a free lesson with your cup. It is a big industrial room, not a quiet reading nook.",
+   "do": [
+    {
+     "t": "Order and wander",
+     "x": "Follow the glass walls to see where each stage happens."
+    },
+    {
+     "t": "Watch a roast",
+     "x": "Sit where you can see the machines."
+    },
+    {
+     "t": "Walk the quay",
+     "x": "A short stroll among warehouses and moored boats."
+    }
+   ],
+   "eat": [
+    {
+     "name": "House-roasted coffee",
+     "local": "커피",
+     "x": "At the bar, from beans roasted behind the glass."
+    }
+   ],
+   "story": "Bongnae is Yeongdo's harbour side, which lived on shipbuilding: yard workers in small houses up the hill, warehouses along the quay below. As the industry weakened many stood empty. Cafés and workshops have moved in, and this roastery marks the change.",
+   "best": "Early, when there are seats by the glass and the roasters are working.",
+   "tip": "There are public tastings (와요커핑) and guided process tours. Check dates before you come.",
+   "skip": null,
+   "getThere": "Bus or short taxi from Nampo over the bridge to 봉래나루로 160 on Yeongdo.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "29CM: 모모스커피",
+     "url": "https://www.29cm.co.kr/content/29-around-showroom/2026/06/momoscoffee",
+     "lang": "ko"
+    },
+    {
+     "title": "부산일보: 봉래동 물양장 창고",
+     "url": "https://www.busan.com/view/busan/view.php?code=20210103000075",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "busan-provisional-capital",
+   "en": "Provisional Capital Memorial Hall",
+   "local": "임시수도기념관",
+   "he": "בית הזיכרון לבירה הזמנית",
+   "ll": [
+    35.10334,
+    129.01737
+   ],
+   "cat": "history",
+   "art": "museum",
+   "address": "부산광역시 서구 임시수도기념로 45",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
+   "fit": 4,
+   "rank": 20,
+   "short": "Wartime presidential house with restored rooms",
+   "desc": "To understand why Busan looks this way, with neighbourhoods climbing hills and markets out of nowhere, start here. A small, quiet, free museum that needs no prior history. It is modest next to palaces, but the full-size refugee shack, school and market stall stick.",
+   "do": [
+    {
+     "t": "President's house",
+     "x": "Parlour, study with a wax figure, kitchen, and witnesses speaking in the testimony room."
+    },
+    {
+     "t": "Upstairs memory room",
+     "x": "Videos about Busan as capital."
+    },
+    {
+     "t": "Exhibition hall",
+     "x": "War, daily life and the thousand days as capital, with the shack and stall."
+    }
+   ],
+   "eat": [],
+   "story": "Built in 1926 as the provincial governor's residence, it became the president's home when war broke out in June 1950 and the government fled south. For about a thousand days Busan was the capital and Syngman Rhee worked here. It opened as a museum in 1984.",
+   "best": "In the morning, before Gukje Market, which looks different afterwards.",
+   "tip": "A tent classroom stands in the yard behind the building. It is easy to miss on the way out.",
+   "skip": null,
+   "getThere": "Line 1 to Toseong, exit 2, then about 6 minutes on foot.",
+   "hours": "9:00-18:00",
+   "closed": "Mondays (the next day if a holiday) and 1 January",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "Free",
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "FAM타임스: 임시수도기념관",
+     "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=706905",
+     "lang": "ko"
+    },
+    {
+     "title": "대한민국 구석구석: 부산 원도심",
+     "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=86197d1e-dc2e-414b-aecb-ff228c00cfd4",
+     "lang": "ko"
+    },
+    {
+     "title": "임시수도기념관 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%84%EC%8B%9C%EC%88%98%EB%8F%84%EA%B8%B0%EB%85%90%EA%B4%80",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "busan-bosu-books",
+   "en": "Bosu-dong Book Street",
+   "local": "보수동 책방골목",
+   "he": "סמטת הספרים בוסו-דונג",
+   "ll": [
+    35.10335,
+    129.02691
+   ],
+   "cat": "history",
+   "art": "cafe",
+   "address": "부산광역시 중구 보수동 책방골목",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 21,
+   "short": "Narrow alley of secondhand books piled high",
+   "desc": "Used bookshops a few minutes north of Gukje Market. There were once about 70, now around 30, a good reason not to put it off. You need no Korean: old magazines, picture books and sometimes an English shelf. A children's book is a cheap, light souvenir.",
+   "do": [
+    {
+     "t": "Walk the whole alley",
+     "x": "Once without buying, including the side stairs."
+    },
+    {
+     "t": "Find a children's book",
+     "x": "Cheap, light, with pictures that help you follow the Korean."
+    },
+    {
+     "t": "Ask the seller",
+     "x": "Show a cover or title on your phone. Ask before photographing inside."
+    }
+   ],
+   "eat": [],
+   "story": "In the early 50s four shops appeared here selling American soldiers' used magazines and pupils' textbooks. Busan was a refugee city where displaced schools and universities taught in tents on the hills. Students sold books here to eat and bought others.",
+   "best": "A weekday afternoon, when sellers have time to talk.",
+   "tip": "A festival sometimes runs here in early October. If you are around, check whether it returns.",
+   "skip": "Sundays and holidays, when some shops are shut.",
+   "getThere": "A few minutes' walk north of Gukje Market. Nearest subway: Jagalchi, line 1.",
+   "hours": null,
+   "closed": "Some shops: Sundays and holidays",
+   "closedDays": [
+    {
+     "d": 0,
+     "part": true
+    }
+   ],
+   "price": null,
+   "time": "30 to 60 minutes",
+   "warn": null,
+   "sources": [
+    {
+     "title": "다음 뉴스: 부산의 골목들",
+     "url": "https://v.daum.net/v/20260522070223127",
+     "lang": "ko"
+    },
+    {
+     "title": "비바100: 보수동 책방골목 공공예술축제",
+     "url": "https://viva100.com/article/20261011500531",
+     "lang": "ko"
+    },
+    {
+     "title": "보수동 책방골목 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EC%88%98%EB%8F%99_%EC%B1%85%EB%B0%A9%EA%B3%A8%EB%AA%A9",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "busan-gupo-market",
+   "en": "Gupo Market",
+   "local": "구포시장",
+   "he": "שוק גופו",
+   "ll": [
+    35.20887,
+    129.00449
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "부산광역시 북구 구포시장1길 17",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 5,
+   "rank": 22,
+   "short": "Huge locals' market, doubled on market days",
+   "desc": "For when you have seen Jagalchi and Gukje and want where locals really shop. About 870 shops, split into lanes by goods, including the only medicinal herb street in the city's traditional markets. Hardly any tourism. Come on a market day: dates ending in 3 or 8.",
+   "do": [
+    {
+     "t": "Check the date",
+     "x": "On the 3rd, 8th, 13th, 18th, 23rd or 28th hundreds of street stalls join."
+    },
+    {
+     "t": "Herb street",
+     "x": "Find 약초거리, look into the sacks of roots and maybe buy some tea."
+    },
+    {
+     "t": "Bowl of noodles",
+     "x": "Sit at a 구포국수 stall for a quick hot meal."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Gupo noodles",
+     "local": "구포국수",
+     "x": "The local speciality, at the food street stalls."
+    },
+    {
+     "name": "Jokbal",
+     "local": "족발",
+     "x": "A market favourite. Ask for a small portion."
+    }
+   ],
+   "story": "Boats on the Nakdong River met the road to Dongnae here, and tax rice storehouses opened in 1682. A record from 1770 already mentions a market on the 3rd and 8th. An independence protest took place on 29 March 1919, and the market became permanent in 1932.",
+   "best": "Morning to noon on a market day. Weekend market days are very crowded.",
+   "tip": "By train, use Gupo station: the hall outside the gates overlooks the Nakdong River, worth five minutes.",
+   "skip": "Summer noon. The roof blocks sun, not humidity.",
+   "getThere": "Line 2 or 3 to Deokcheon, then about 5 minutes on foot.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "구포시장 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B5%AC%ED%8F%AC%EC%8B%9C%EC%9E%A5",
+     "lang": "ko"
+    },
+    {
+     "title": "부산 구포시장 오일장 안내",
+     "url": "https://mapsgo.co.kr/busan/busan-oiljang-2",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "busan-f1963",
-   "name": {
-    "he": "F1963: מפעל כבלים שהפך למרכז תרבות",
-    "local": "F1963 복합문화공간",
-    "en": "F1963"
-   },
-   "summary": "מפעל לשעבר לכבלי פלדה, ועכשיו גלריה, ספריית אמנות, חנות ספרים יד שנייה ובתי קפה תחת גג אחד.",
-   "body": [
-    "F1963 הוא הפתרון שלי ליום גשום, או ליום שאין לך כוח לשווקים: הכול קרוב, שטוח ומקורה ברובו, ואפשר להעביר כאן כמה שעות בקצב איטי. יש בו גלריה, ספריית אמנות, חנות ספרים משומשים ובית קפה, ואין צורך לקנות משהו כדי להסתובב.",
-    "הייתי מתחילה בגלריה קוקג'ה (국제갤러리), הסניף של אחת הגלריות המוכרות בקוריאה, עוברת לחנות של Yes24 ומסיימת בקפה של Terarosa. מי שאוהבת ספרי צילום, אדריכלות ומוזיקה תמצא אותם בספריית האמנות. הספרייה עובדת בשיטת מנויים, ומי שאינה מנויה משלמת כניסה יומית.",
-    "לכל פינה שעות משלה. **הספרייה סגורה ביום שני**, וגם בחגים הגדולים, בראשון בינואר ובחג המולד, אז אם היא העיקר בשבילך, תבחרי יום אחר."
-   ],
-   "tip": "בשבת תתחילי כאן אחר הצהריים ותמשיכי לחוף לפני הסבב הראשון של הרחפנים.",
-   "category": "art",
-   "tags": [
-    "גלריה",
-    "ספרים",
-    "בתי קפה",
-    "גשם"
-   ],
-   "coords": [
+   "en": "F1963",
+   "local": "F1963 복합문화공간",
+   "he": "F1963: מפעל כבלים שהפך למרכז תרבות",
+   "ll": [
     35.17746,
     129.11469
    ],
+   "cat": "art",
+   "art": "museum",
    "address": "부산광역시 수영구 구락로123번길 20",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 23,
+   "short": "Old cable factory full of art and books",
+   "desc": "For a rainy day or when markets are too much: everything is close, flat and mostly covered. A former steel wire rope plant now holds a gallery, an art library, a secondhand bookshop and coffee, and you can wander without buying anything.",
+   "do": [
+    {
+     "t": "Spot factory traces",
+     "x": "Beams, floors and machine parts left from the plant."
+    },
+    {
+     "t": "Kukje Gallery",
+     "x": "Branch of a well-known Korean gallery, with changing shows."
+    },
+    {
+     "t": "Books and art library",
+     "x": "Browse Yes24's used shop. The library is for members or takes a day fee."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Coffee",
+     "local": "테라로사",
+     "x": "Terarosa, a known Korean roaster, in a big hall."
+    }
+   ],
+   "story": "F is for factory, and 1963 is a year from the history of Kiswire, a wire rope maker founded in 1945. Cables were made here until 2008. In 2016 the building hosted the Busan Biennale and reopened for culture. Kiswire contracted to supply Gwangan Bridge's suspension cables.",
+   "best": "A weekday afternoon, Tuesday to Friday. The café fills at weekends.",
+   "tip": "On a Saturday start here in the afternoon, then head to the beach for the first drone show.",
+   "skip": null,
+   "getThere": "Line 3 to Mangmi, exit 2, then neighbourhood bus 2. Or Suyeong exit 5 and bus 54.",
+   "hours": null,
+   "closed": "Library only: Mondays, major holidays, 1 January and Christmas",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "Busan City: F1963 Art Library",
@@ -1781,519 +2167,16 @@
      "lang": "ko"
     }
    ],
-   "fit": 4,
-   "fitWhy": "אמנות, ספרים וקפה מתחת לגג, בקצב רגוע.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי קו 3 לתחנת Mangmi, יציאה 2, ומשם אוטובוס שכונתי 2. או קו 2 לתחנת Suyeong, יציאה 5, ואוטובוס 54.",
-   "closed": "הספרייה: ימי שני וחגים",
-   "duration": "שעתיים",
-   "rain": true,
-   "checked": "2026-12-25",
-   "effort": "easy",
-   "story": "F זה Factory, ו-1963 היא שנה מתולדות המפעל של Kiswire, יצרנית כבלי פלדה שנוסדה ב-1945. כאן ייצרו כבלים עד 2008, וב-2016 המבנה שימש את הביאנלה של בוסאן ונפתח כמרכז תרבות. אותה חברה חתמה על חוזה לאספקת כבלי התלייה לגשר גוואנגאן, זה שתראי בערב.",
-   "do": [
-    {
-     "t": "להסתכל על המבנה",
-     "x": "לפני הגלריה מחפשים את מה שנשאר מהמפעל: קורות, רצפות וחלקי מכונות."
-    },
-    {
-     "t": "לבקר בגלריה",
-     "x": "בגלריה קוקג'ה. התערוכות מתחלפות."
-    },
-    {
-     "t": "לחטט בספרים",
-     "x": "בחנות המשומשים של Yes24, גם אם את לא קוראת קוריאנית."
-    },
-    {
-     "t": "לשבת לקפה",
-     "x": "ב-Terarosa, באולם הגדול."
-    }
-   ],
-   "eat": [
-    {
-     "he": "קפה",
-     "local": "테라로사",
-     "x": "בית קפה של רשת קלייה קוריאנית מוכרת, בתוך המתחם."
-    }
-   ],
-   "best": "אחר צהריים ביום חול, שלישי עד שישי. בסופי שבוע בית הקפה מלא.",
-   "shot": "בתוך אולם בית הקפה, עם שאריות המפעל ברקע.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "בוסאנים: סטודנטים, משפחות וזוגות בסוף שבוע. תיירים זרים מעטים.",
-   "hidden": true
-  },
-  {
-   "id": "busan-provisional-capital",
-   "name": {
-    "he": "בית הזיכרון לבירה הזמנית",
-    "local": "임시수도기념관",
-    "en": "Provisional Capital Memorial Hall"
-   },
-   "summary": "בית לבנים אדומות ששימש את הנשיא כשבוסאן הייתה בירת המדינה במלחמה. חדרים משוחזרים, בחינם.",
-   "body": [
-    "אם את רוצה להבין למה בוסאן נראית ככה, עם שכונות שמטפסות על ההרים ושווקים שצמחו משום מקום, תתחילי כאן. זה מוזיאון קטן ושקט, ולא צריך לדעת כלום על ההיסטוריה של קוריאה כדי לעקוב אחריו.",
-    "יש שני חלקים. **בית הנשיא** שומר על סדר החדרים: חדר אורחים, חדר עבודה עם דמות שעווה, חדר פנימי עם האנבוק ורהיטים, מטבח ופינת אוכל. מאחוריו אולם תצוגה שמספר על חיי הפליטים, ושם נמצאים הדברים שנשארים בראש: ==צריף, בית ספר של פליטים ודוכן משוק גוקג'ה בגודל אמיתי==.",
-    "שעה מספיקה. הייתי באה לכאן בבוקר של אותו יום שבו את הולכת לגוקג'ה, כי אחרי הדוכן המשוחזר השוק האמיתי נראה אחרת. מי שאוהבת רק ארמונות מפוארים תמצא כאן משהו צנוע בהרבה."
-   ],
-   "tip": "מאחורי הבניין יש כיתת אוהל בחצר. קל לפספס אותה אם יוצאים ישר מאולם התצוגה.",
-   "category": "history",
-   "tags": [
-    "מוזיאון",
-    "מלחמת קוריאה",
-    "חינם",
-    "גשם"
-   ],
-   "coords": [
-    35.10334,
-    129.01737
-   ],
-   "address": "부산광역시 서구 임시수도기념로 45",
-   "sources": [
-    {
-     "title": "FAM타임스: 임시수도기념관",
-     "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=706905",
-     "lang": "ko"
-    },
-    {
-     "title": "대한민국 구석구석: 부산 원도심",
-     "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=86197d1e-dc2e-414b-aecb-ff228c00cfd4",
-     "lang": "ko"
-    },
-    {
-     "title": "임시수도기념관 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/%EC%9E%84%EC%8B%9C%EC%88%98%EB%8F%84%EA%B8%B0%EB%85%90%EA%B4%80",
-     "lang": "ko"
-    }
-   ],
-   "fit": 4,
-   "fitWhy": "היסטוריה שמסבירה את העיר, בבית קטן, בחינם ובלי עומס.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי קו 1 לתחנת Toseong, יציאה 2, ומשם כ-6 דקות ברגל.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "9:00-18:00",
-   "closed": "ימי שני (אם שני הוא חג, למחרת) ו-1 בינואר",
-   "duration": "שעה",
-   "rain": true,
-   "hidden": true,
-   "story": "הבית נבנה ב-1926 כמעון למושל מחוז גיונגסאנג הדרומי. ביוני 1950 פרצה מלחמה, הממשלה ברחה דרומה, ובמשך כאלף ימים בוסאן הייתה בירת קוריאה. אי סונגמאן, הנשיא הראשון, גר ועבד כאן, ובחדרים האלה התקבלו החלטות של מדיניות, צבא ויחסי חוץ. כשהממשלה חזרה לסיאול המושל חזר לגור בבית, וב-1984 הוא נפתח כמוזיאון.",
-   "do": [
-    {
-     "t": "קומת הקרקע",
-     "x": "חדר האורחים, חדר העבודה והמטבח. ב'חדר העדויות' שומעים אנשים שהיו שם."
-    },
-    {
-     "t": "הקומה השנייה",
-     "x": "חדר העבודה וחדר האורחים של הנשיא הפכו ל'חדר הזיכרון', עם סרטונים על בוסאן הבירה."
-    },
-    {
-     "t": "אולם התצוגה",
-     "x": "שתי תערוכות קבועות, על המלחמה וחיי היום-יום ועל אלף הימים של הבירה. כאן עומדים הצריף והדוכן."
-    }
-   ],
-   "best": "כדאי בבוקר. לא ביום שני, כשהמקום סגור.",
-   "shot": "חזית הלבנים האדומות מהחצר, באור בוקר.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "משפחות וקבוצות תלמידים קוריאניים ומעט זרים. שקט.",
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "busan-seomyeon-gukbap",
-   "name": {
-    "he": "שוק סומיון וסמטת מרק החזיר",
-    "local": "서면시장 돼지국밥골목",
-    "en": "Seomyeon Market and pork soup alley"
-   },
-   "summary": "שורה של מסעדות מרק חזיר מאחורי שוק בלב רובע הבילויים, צמוד לסאבוויי. ארוחה חמה לאדם אחד בכל מזג אוויר.",
-   "body": [
-    "סומיון הוא הצומת של העיר: שני קווי סאבוויי, קניונים, קניות תת-קרקעיות ורחובות של ברים. בתוך כל זה, מאחורי שוק סומיון, עומדות בשורה חנויות **מרק חזיר עם אורז** (돼지국밥), המנה שבוסאן הכי מזוהה איתה.",
-    "זה האוכל האידיאלי ליום קר. מגיעה קערה רותחת של ציר, לפעמים לבן וסמיך, ואת מתקנת אותה בעצמך עם שרימפס כבושים, עירית ופלפל. לאכול לבד כאן זה הדבר הכי רגיל בעולם. בדוכנים שבשוק יש גם אטריות סכין (칼국수), טוקבוקי ו**מולטוק** (물떡), מקל של עוגת אורז רכה שנשרתה בציר דגים, חטיף שמזוהה עם בוסאן.",
-    "הייתי משאירה את המקום לערב שאחרי יום בג'ונפו, שנמצאת במרחק הליכה. אוכלים מרק, ואז מחליטים אם יש כוח לקניות או שנוסעים לישון."
-   ],
-   "tip": "אל תמליחי לפני שטעמת. שרימפס כבושים (새우젓) מוסיפים חצי כפית בכל פעם.",
-   "category": "food",
-   "tags": [
-    "מרק",
-    "שוק",
-    "ערב",
-    "ליחידה"
-   ],
-   "coords": [
-    35.15567,
-    129.05815
-   ],
-   "address": "부산광역시 부산진구 부전동 서면시장 일대",
-   "sources": [
-    {
-     "title": "국제뉴스: 서면시장",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3516706",
-     "lang": "ko"
-    },
-    {
-     "title": "서면 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%A9%B4_(%EB%B6%80%EC%82%B0)",
-     "lang": "ko"
-    },
-    {
-     "title": "돼지국밥 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5",
-     "lang": "ko"
-    }
-   ],
-   "fit": 5,
-   "fitWhy": "המנה של העיר, זולה, קערה לאדם, ובלב התחבורה.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי קו 1 או 2 לתחנת Seomyeon, יציאה 7, והשוק צמוד.",
-   "duration": "שעה",
-   "rain": true,
-   "story": "המנה היא ילידת מלחמה. חנות מרק חזיר פעלה בבוסאן כבר ב-1938, אבל הקערה של היום עוצבה אחרי 1950, כשפליטים הגיעו עם הרגלי בישול מהצפון, שם אהבו חזיר. יש גם גרסה שלפיה בישלו עצמות שיצאו מבסיסי הצבא האמריקאי. גם השווקים של סומיון צמחו אז: פליטים התיישבו ליד תחנת בוג'ון, שאליה הגיעו ירקות ודגים.",
-   "do": [
-    {
-     "t": "לצאת ביציאה 7",
-     "x": "נכנסים לשוק שבין בנייני המשרדים והולכים אל צדו האחורי, שם שורת מסעדות המרק."
-    },
-    {
-     "t": "להזמין ולתבל",
-     "x": "מבקשים 돼지국밥, ומתבלים מהקערות שעל השולחן."
-    },
-    {
-     "t": "קינוח מלוח",
-     "x": "בדרך החוצה עוצרים בדוכן למולטוק ושותים את הציר מהכוס."
-    }
-   ],
-   "eat": [
-    {
-     "he": "מרק חזיר עם אורז",
-     "local": "돼지국밥",
-     "x": "בשורת המסעדות מאחורי השוק."
-    },
-    {
-     "he": "אטריות סכין",
-     "local": "칼국수",
-     "x": "אטריות חיטה לעיסות בציר, בתוך השוק."
-    },
-    {
-     "he": "עוגת אורז בציר",
-     "local": "물떡",
-     "x": "בדוכני החטיפים, לצד טוקבוקי."
-    }
-   ],
-   "best": "ארוחת צהריים מאוחרת או ערב קר. בשעת הארוחה של עובדי המשרדים אפשר לחכות למקום.",
-   "skip": "מרק רותח ביום קיץ לח, אם הוא לא מדבר אלייך. אז עדיף מילמיון קר.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "עובדי משרדים, סטודנטים וקוריאנים שבאו לעיר. זרים יש, אבל הם לא הקהל.",
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "busan-gupo-market",
-   "name": {
-    "he": "שוק גופו",
-    "local": "구포시장",
-    "en": "Gupo Market"
-   },
-   "summary": "שוק ענק של תושבים בצפון-מערב העיר, שמכפיל את עצמו בתאריכים שנגמרים ב-3 וב-8. אטריות, תבלינים ודוכנים.",
-   "body": [
-    "זה השוק למי שכבר ראתה את ג'אגאלצ'י וגוקג'ה ורוצה לדעת איפה בוסאנים קונים באמת. יש כאן בערך 870 חנויות, **וביום שוק נוספים מאות דוכני רחוב** והוא נראה אחרת לגמרי. ימי השוק הם תאריכים שנגמרים ב-3 וב-8, ואם את יכולה לבחור, בואי רק אז.",
-    "השוק מחולק לרחובות לפי סחורה: אוכל, ירקות ופירות, דגים, בגדים, וגם רחוב של צמחי מרפא, היחיד מסוגו בשווקים המסורתיים של העיר. הריח שם שונה מכל דבר אחר, ושורשים מיובשים בשקים הם תמונה טובה.",
-    "לאכול תלכי על ==אטריות גופו== (구포국수). הפליטים אכלו אותן במלחמה כי היו זולות ומשביעות, והרוח מנהר נאקדונג ייבשה אותן וגרמה להן לצאת מלוחות ולעיסות. ליד זה יש מרק עם אורז, רגל חזיר ודוכני עוגות אורז. תיירות כאן כמעט לא מרגישים."
-   ],
-   "tip": "אפשר להגיע גם ברכבת לתחנת Gupo. באולם שמחוץ למחסומי התחנה יש תצפית על נהר נאקדונג, שווה חמש דקות לפני הרכבת.",
-   "category": "food",
-   "tags": [
-    "שוק ימים",
-    "אטריות",
-    "מקומיים",
-    "צמחי מרפא"
-   ],
-   "coords": [
-    35.20887,
-    129.00449
-   ],
-   "address": "부산광역시 북구 구포시장1길 17",
-   "sources": [
-    {
-     "title": "구포시장 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/%EA%B5%AC%ED%8F%AC%EC%8B%9C%EC%9E%A5",
-     "lang": "ko"
-    },
-    {
-     "title": "부산 구포시장 오일장 안내",
-     "url": "https://mapsgo.co.kr/busan/busan-oiljang-2",
-     "lang": "ko"
-    }
-   ],
-   "fit": 5,
-   "fitWhy": "שוק ימים גדול ואמיתי, אוכל זול וכמעט בלי תיירים.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי קו 2 או 3 לתחנת Deokcheon, ומשם כ-5 דקות ברגל.",
-   "duration": "שעתיים",
-   "hidden": true,
-   "story": "גופו ישבה על נהר נאקדונג, במקום שבו סירות פגשו את הדרך לדונגנה. ב-1682 הוקמו כאן מחסני אורז המס, והמסחר פרח. רשומה מ-1770 כבר מזכירה שוק ב-3 וב-8 בחודש, אותם תאריכים של היום. ב-29 במרץ 1919 הייתה כאן הפגנת עצמאות נגד השלטון היפני. ב-1932 ייבש ראש הכפר ביצה, בנה מבני עץ, והשוק הפך לקבוע.",
-   "do": [
-    {
-     "t": "לבדוק תאריך",
-     "x": "3, 8, 13, 18, 23 או 28 בחודש. בימים אחרים השוק פתוח, אבל בלי דוכני הרחוב."
-    },
-    {
-     "t": "רחוב צמחי המרפא",
-     "x": "מחפשים את 약초거리 ומסתכלים על השקים. אפשר לקנות תה קטן."
-    },
-    {
-     "t": "קערת אטריות",
-     "x": "מתיישבים בדוכן של 구포국수. ציר חם, תוספות פשוטות, ארוחה מהירה."
-    }
-   ],
-   "eat": [
-    {
-     "he": "אטריות גופו",
-     "local": "구포국수",
-     "x": "ההתמחות המקומית, בדוכני רחוב האוכל."
-    },
-    {
-     "he": "רגל חזיר",
-     "local": "족발",
-     "x": "אחד המאכלים שהשוק ידוע בהם. כדאי לשאול על מנה קטנה."
-    }
-   ],
-   "best": "בוקר עד צהריים ביום שוק. בסוף שבוע שהוא גם יום שוק צפוף מאוד.",
-   "skip": "צהריים בקיץ. הגג מגן מהשמש, לא מהלחות.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "תושבי מערב בוסאן ומבוגרים מהסביבה, הרבה עגלות קניות. כמעט בלי שפות זרות.",
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "busan-centum",
-   "name": {
-    "he": "שינסגה סנטום סיטי וספא לנד",
-    "local": "신세계 센텀시티 스파랜드",
-    "en": "Shinsegae Centum City and Spa Land"
-   },
-   "summary": "כלבו ענק עם מסעדות, החלקה על קרח ובית מרחץ קוריאני בתוכו. תוכנית שלמה ליום של גשם או לחות.",
-   "body": [
-    "זה קניון שאפשר להעביר בו יום בלי לראות את השמש, ובאוגוסט של בוסאן זה יתרון גדול. יש קניות, קומת מסעדות, משטח החלקה בקומה 4, ובקומה 1 את **ספא לנד**, שהוא הסיבה שאני שולחת אותך לכאן.",
-    "ספא לנד הוא ג'ימג'ילבאנג, בית מרחץ וחדרי חום, בגרסה מסודרת ונקייה. מתרחצים בנפרד לנשים, בלי בגדים, ואז לובשים את הבגדים שמקבלים ועוברים לאזור המשותף: ==13 חדרי חום בנושאים שונים==, בריכות מים מעיינות חמים, אמבט רגליים בחוץ וחדר מנוחה עם כיסאות. אם לא היית אף פעם בג'ימג'ילבאנג, זה מקום נוח להתחלה.",
-    "**כניסה למבוגרת ₩26,000 לארבע שעות**, וכל שעה נוספת ₩5,000. זה יקר ביחס לבית מרחץ שכונתי, אז תבואי כשיש לך זמן לנצל את זה. על הקניות אפשר לדלג בלי נקיפות מצפון."
-   ],
-   "tip": "לפני שקובעים יום, תבדקי בלוח הסגירות של שינסגה. לכלבו יש ימי סגירה בודדים בשנה.",
-   "category": "shop",
-   "tags": [
-    "ג'ימג'ילבאנג",
-    "קניון",
-    "גשם",
-    "מזגן"
-   ],
-   "coords": [
-    35.16876,
-    129.12964
-   ],
-   "address": "부산광역시 해운대구 센텀남대로 35",
-   "sources": [
-    {
-     "title": "Busan Trip Note: Centum City guide",
-     "url": "https://busantripnote.com/centum-city-shopping-guide/",
-     "lang": "en"
-    },
-    {
-     "title": "부산 스파랜드 가이드",
-     "url": "https://miinblog.co.kr/2026-%EB%B6%80%EC%82%B0%EC%8A%A4%ED%8C%8C%EB%9E%9C%EB%93%9C-%ED%95%A0%EC%9D%B8-%EA%B0%80%EA%B2%A9-%EB%B0%8F-%EC%8B%9C%EA%B0%84-%EC%A4%80%EB%B9%84%EB%AC%BC-%EC%99%84%EB%B2%BD-%EA%B0%80%EC%9D%B4/",
-     "lang": "ko"
-    }
-   ],
-   "fit": 3,
-   "fitWhy": "לא שוק ולא היסטוריה, אבל פתרון טוב ליום חם או רטוב.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "סאבוויי קו 2 לתחנת Centum City, עם מעבר ישיר לבניין.",
-   "price": "ספא לנד: ₩26,000 למבוגרת, עד 4 שעות",
-   "priceAmount": 26000,
-   "hours": "ספא לנד: 9:00-22:00, כניסה אחרונה 21:00. הכלבו: 10:30-20:00",
-   "duration": "חצי יום",
-   "rain": true,
-   "story": "ג'ימג'ילבאנג הוא מוסד חברתי יותר מאשר ספא: משפחות, זוגות וחברות באים, מזיעים בחדר חום, שוכבים על הרצפה, אוכלים משהו ומפטפטים שעות. את ספא לנד הקימו בתוך כלבו של שינסגה, אחת מרשתות הכלבו הגדולות בקוריאה, ברובע סנטום שליד הנהר, אזור של מגדלים ומרכזי כנסים.",
-   "do": [
-    {
-     "t": "להתחיל ברחצה",
-     "x": "באגף הנשים מתקלחים לפני הבריכות, ואז לובשים את בגדי המקום."
-    },
-    {
-     "t": "סיבוב בחדרי החום",
-     "x": "עוברים מחדר לחדר, מהעדין אל החם, ושותים מים בין לבין."
-    },
-    {
-     "t": "אמבט רגליים בחוץ",
-     "x": "לסוף, עם משהו קר ביד. בחורף זה הרגע הטוב של היום."
-    }
-   ],
-   "best": "יום חול בבוקר. אחר צהריים של סוף שבוע וחג יכול להיות תור.",
-   "skip": "את הביקור אם יש לך רק שעה. ארבע שעות בתשלום ראוי לנצל.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "בוסאנים בסוף שבוע, תיירים קוריאנים והרבה זרים, במיוחד ביום גשם.",
-   "checked": "2026-12-25"
-  },
-  {
-   "id": "busan-momos-yeongdo",
-   "name": {
-    "he": "מומוס קופי ביונגדו",
-    "local": "모모스커피 영도 로스터리",
-    "en": "Momos Coffee Yeongdo Roastery"
-   },
-   "summary": "בית קלייה ובית קפה בתוך מחסן נמל ישן ביונגדו. שותים מול קירות זכוכית ורואים את הקפה נקלה ונארז.",
-   "body": [
-    "יונגדו הוא אי של מספנות ומחסנים, ובשנים האחרונות חלק מהמחסנים ברובע בונגנה קיבלו חיים חדשים. **מומוס** היא חברת קפה מוכרת מבוסאן, והיא פתחה כאן, ברציף בונגנה, בית קלייה שהוא גם בית קפה.",
-    "מה שעושה אותו שונה מעוד בית קפה יפה הוא הזכוכית. תקרה גבוהה, חלל פתוח, ומבעד לקירות רואים את כל הדרך: שקי ==פולים ירוקים נכנסים, קלייה, אריזה ומשלוח==. אם קפה מעניין אותך, זה שיעור חינם תוך כדי הכוס.",
-    "הייתי משלבת אותו עם הינייאול באותו יום: בוקר על הצוק, ואחר כך ירידה לצד הצפוני של האי לקפה. מי שמחפשת פינה קטנה ושקטה עם ספר לא תמצא אותה כאן, זה חלל תעשייתי גדול."
-   ],
-   "tip": "יש כאן טעימות קפה פתוחות לקהל (와요커핑) וסיורים מודרכים בתהליך. אם זה מעניין אותך, בודקים מועדים לפני שמגיעים.",
-   "category": "cafe",
-   "tags": [
-    "בתי קפה",
-    "קלייה",
-    "מחסן ישן",
-    "יונגדו"
-   ],
-   "coords": [
-    35.09619,
-    129.04235
-   ],
-   "address": "부산광역시 영도구 봉래나루로 160",
-   "sources": [
-    {
-     "title": "29CM: 모모스커피",
-     "url": "https://www.29cm.co.kr/content/29-around-showroom/2026/06/momoscoffee",
-     "lang": "ko"
-    },
-    {
-     "title": "부산일보: 봉래동 물양장 창고",
-     "url": "https://www.busan.com/view/busan/view.php?code=20210103000075",
-     "lang": "ko"
-    }
-   ],
-   "fit": 3,
-   "fitWhy": "קפה טוב במקום עם אופי של נמל, בקצב איטי.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מאזור Nampo באוטובוס או במונית קצרה אל 봉래나루로 160, מעבר לגשר, ביונגדו.",
-   "duration": "שעה",
-   "rain": true,
-   "story": "בונגנה הוא צד הנמל של יונגדו, שכונה שחיה מבניית אוניות. עובדי המספנות גרו בבתים קטנים במעלה הגבעה, ולמטה עמדו מחסנים לאורך הרציף. כשהענף נחלש נשארו עשרות בתים ומחסנים ריקים. בשנים האחרונות נכנסו אליהם בתי קפה, סדנאות וחנויות, ובית הקלייה הזה הוא אחד הסימנים הבולטים לשינוי.",
-   "do": [
-    {
-     "t": "להזמין ולהסתובב",
-     "x": "לפני שמתיישבים עוברים לאורך קירות הזכוכית ורואים איפה כל שלב קורה."
-    },
-    {
-     "t": "לשבת מול הקלייה",
-     "x": "בוחרים מקום שממנו רואים את המכונות, ומחכים לסבב קלייה."
-    },
-    {
-     "t": "ללכת על הרציף",
-     "x": "אחרי הקפה יוצאים להליכה קצרה בין המחסנים והסירות הקשורות."
-    }
-   ],
-   "eat": [
-    {
-     "he": "קפה מהקלייה של המקום",
-     "local": "커피",
-     "x": "בבר, מפולים שנקלים מעבר לזכוכית."
-    }
-   ],
-   "best": "כשעוד מוקדם: יש מקום ליד הזכוכית ועובדים בקלייה.",
-   "shot": "מתוך החלל אל אזור הקלייה, עם התקרה הגבוהה של המחסן.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "חובבי קפה, צעירים קוריאנים ומטיילים שממשיכים מהינייאול.",
-   "checked": "2026-12-25"
+   "checked": {
+    "d": "2026-12-25"
+   }
   }
  ],
  "routes": [
   {
    "id": "busan-one-day",
-   "title": "יום אחד: המרכז הישן והשווקים",
-   "summary": "הכול בין תחנות Jagalchi ו-Nampo, בלי תחבורה. לא כדאי לצאת אליו ביום שלישי או ראשון שהוא הראשון או השלישי בחודש, כי אז ג'אגאלצ'י או גוקג'ה סגורים.",
+   "title": "One day: old centre and markets",
+   "summary": "All on foot. Avoid Sundays and Tuesdays falling first or third, when a market is shut.",
    "months": [
     3,
     4,
@@ -2306,93 +2189,21 @@
    ],
    "days": [
     {
-     "title": "מהדגים לשוק הלילה",
-     "main": "busan-jagalchi",
-     "also": [
+     "title": "Fish to night market",
+     "text": "Breakfast at Jagalchi, through BIFF Square and up the escalators to Yongdusan Park. Rest at midday, then Gukje Market and, from 19:00, Bupyeong night market. Everything lies within about a kilometre.",
+     "stops": [
+      "busan-jagalchi",
       "busan-yongdusan-biff",
       "busan-gukje-market",
       "busan-bupyeong-night-market"
-     ],
-     "text": "ארוחת בוקר בג'אגאלצ'י. עוברים דרך כיכר BIFF ועולים במדרגות הנעות לפארק יונגדוסאן. מנוחה בצהריים, אחר כך גוקג'ה, ומ-19:00 שוק הלילה של בופיונג. כל הנקודות בטווח של כקילומטר."
-    }
-   ]
-  },
-  {
-   "id": "busan-two-days",
-   "title": "יומיים: המזרח על הים ואז העיר הישנה",
-   "summary": "יום אחד של חוף, רכבת וכפר דייגים, ויום של שווקים. שני הימים קלים ברגליים.",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "days": [
-    {
-     "title": "האאונדה והמסילה",
-     "main": "busan-blueline",
-     "also": [
-      "busan-haeundae"
-     ],
-     "text": "בבוקר טיילת החוף והקפת אי הקמליות, ואוכל בשוק האאונדה. משם ברגל למיפו, ברכבת החוף לצ'ונגסאפו, עצירה בנמל וחזרה."
-    },
-    {
-     "title": "שווקים וסמטת ספרים",
-     "main": "busan-jagalchi",
-     "also": [
-      "busan-bosu-books",
-      "busan-gukje-market",
-      "busan-bupyeong-night-market"
-     ],
-     "text": "בוקר בשוק הדגים, אחר הצהריים בסמטת הספרים ובגוקג'ה, וערב בשוק הלילה. לא ביום שלישי או ראשון שהוא הראשון או השלישי בחודש."
-    }
-   ]
-  },
-  {
-   "id": "busan-three-days",
-   "title": "שלושה ימים: מצבות, פליטים והר",
-   "summary": "המפורסמים יחד עם שכונות שמעטים מגיעים אליהן. דבר גדול אחד בכל יום.",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11
-   ],
-   "days": [
-    {
-     "title": "צ'וריאנג והמרכז",
-     "main": "busan-jagalchi",
-     "also": [
-      "busan-choryang",
-      "busan-bupyeong-night-market"
-     ],
-     "text": "בבוקר מתחנת בוסאן ל-168 המדרגות. בצהריים בג'אגאלצ'י (לא בשלישי הראשון או השלישי בחודש), שתי תחנות סאבוויי ומעט יותר, ובערב בשוק הלילה."
-    },
-    {
-     "title": "מדרגות ומצבות",
-     "main": "busan-gamcheon",
-     "also": [
-      "busan-songdo"
-     ],
-     "text": "בבוקר גאמצ'ון ואמי-דונג. אוטובוס שכונתי חזרה למטה, מנוחה, ואם נשאר כוח, אוטובוס מג'אגאלצ'י לסונגדו לרכבל לקראת ערב."
-    },
-    {
-     "title": "מקדש וקפה",
-     "main": "busan-beomeosa",
-     "also": [
-      "busan-jeonpo"
-     ],
-     "text": "קו 1 צפונה לבומאוסה בבוקר. בדרך חזרה מחליפים בסומיון לקו 2 ויורדים בג'ונפו. זו נסיעה של כמה עשרות דקות, אז היא גם המנוחה."
+     ]
     }
    ]
   },
   {
    "id": "busan-saturday-rain",
-   "title": "שבת: זיכרון, אמנות ורחפנים",
-   "summary": "בוקר שקט, אחר צהריים מקורה ב-F1963 וערב על החוף. ביום גשום ותרי על בית הקברות ועל החוף, ומ-F1963 המשיכי לג'ונפו.",
+   "title": "Saturday: memory, art and drones",
+   "summary": "If wet, skip cemetery and beach and go from F1963 to Jeonpo.",
    "months": [
     3,
     4,
@@ -2403,20 +2214,20 @@
    ],
    "days": [
     {
-     "title": "מהגנים אל הים",
-     "main": "busan-gwangalli-drones",
-     "also": [
+     "title": "Gardens to the sea",
+     "text": "Morning at the UN cemetery, afternoon at F1963 with books and coffee, then on to Gwangalli a few kilometres away. Eat by the beach and wait for the drones. If cancelled, enjoy the lit bridge.",
+     "stops": [
+      "busan-gwangalli-drones",
       "busan-un-cemetery",
       "busan-f1963"
-     ],
-     "text": "בבוקר בית הקברות של האו\"ם. אחר הצהריים ב-F1963 עם ספרים וקפה, ואז לגוואנגאלי, במרחק כמה קילומטרים. אוכלים ליד החוף ומחכים לרחפנים. אם המופע בוטל, נשארים לראות את הגשר המואר."
+     ]
     }
    ]
   },
   {
    "id": "busan-rain",
-   "title": "יום גשום או לח",
-   "summary": "בית מרחץ וקניון ביום, מרק חזיר בערב. כמעט בלי להיות בחוץ.",
+   "title": "A wet or humid day",
+   "summary": "Bathhouse and mall by day, pork soup at night. Hardly any time outside.",
    "months": [
     1,
     2,
@@ -2427,12 +2238,84 @@
    ],
    "days": [
     {
-     "title": "מתחת לגג",
-     "main": "busan-centum",
-     "also": [
+     "title": "Under a roof",
+     "text": "Morning at Spa Land, four unhurried hours, then lunch on the food floor or coffee in the mall. Take line 2 straight to Seomyeon for pork soup. Rain barely touches you.",
+     "stops": [
+      "busan-centum",
       "busan-seomyeon-gukbap"
-     ],
-     "text": "בבוקר ספא לנד, ארבע שעות בלי למהר, וצהריים בקומת המסעדות או קפה בקניון. אחר כך סאבוויי קו 2 ישר לסומיון לקערת מרק חזיר. שתי הנקודות על אותו קו, אז הגשם כמעט לא נוגע בך."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "busan-two-days",
+   "title": "Two days: seaside, then old town",
+   "summary": "A day of beach, train and fishing village, then a day of markets.",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Haeundae and the rails",
+     "text": "Morning on the promenade and around Camellia Island, with food at Haeundae Market. Walk to Mipo, ride the beach train to Cheongsapo, stop at the harbour and head back.",
+     "stops": [
+      "busan-blueline",
+      "busan-haeundae"
+     ]
+    },
+    {
+     "title": "Markets and book alley",
+     "text": "Morning at the fish market, afternoon in the book alley and Gukje, evening at the night market. Not on a first or third Tuesday or Sunday.",
+     "stops": [
+      "busan-jagalchi",
+      "busan-bosu-books",
+      "busan-gukje-market",
+      "busan-bupyeong-night-market"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "busan-three-days",
+   "title": "Three days: refugees, stairs, temple",
+   "summary": "Famous spots plus neighbourhoods few reach. One big thing a day.",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Choryang and the centre",
+     "text": "Morning from Busan Station to the 168 Stairs. Lunch at Jagalchi, not on a first or third Tuesday, just over two subway stops away, then the night market in the evening.",
+     "stops": [
+      "busan-jagalchi",
+      "busan-choryang",
+      "busan-bupyeong-night-market"
+     ]
+    },
+    {
+     "title": "Stairs and gravestones",
+     "text": "Gamcheon and Ami-dong in the morning. Take the neighbourhood bus down, rest, and if you have energy, ride a bus from Jagalchi to Songdo's cable car toward evening.",
+     "stops": [
+      "busan-gamcheon",
+      "busan-songdo"
+     ]
+    },
+    {
+     "title": "Temple and coffee",
+     "text": "Line 1 north to Beomeosa in the morning. On the way back change to line 2 at Seomyeon and get off at Jeonpo. The long ride doubles as your rest.",
+     "stops": [
+      "busan-beomeosa",
+      "busan-jeonpo"
+     ]
     }
    ]
   }

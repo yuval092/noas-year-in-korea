@@ -1,9 +1,0 @@
----
-// The drawn header. Phones show one picture; wide screens open it into a three-panel folding screen, so nothing tall is cut.
-import {art} from '../lib/art.mjs';const {id,k='peak',c='kr',more,ids=[],same=false}=Astro.props;
-const NEXT={peak:['lane','tea'],lane:['market','palace'],market:['bowl','night'],train:['peak','beach'],flower:['palace','tea'],cable:['peak','lane'],island:['temple','market'],ferris:['bowl','cat'],boat:['light','island'],cat:['lane','market'],bridge:['lake','temple'],light:['lane','bridge'],cafe:['book','lane'],night:['bowl','bridge'],bowl:['market','tea'],book:['cafe','palace'],tea:['onsen','flower'],pop:['night','cafe'],museum:['pot','cafe'],torii:['castle','deer'],temple:['palace','flower'],fall:['snow','lake'],pot:['lane','drums'],lake:['flower','peak'],palace:['lane','flower']};
-const p=(same?more:[...(more||[]),...(NEXT[k]||[]),'lane','flower'].filter((x,i,a)=>x!==k&&a.indexOf(x)===i)).slice(0,2);
----
-<div class="bp"><div set:html={art(id,k,c)}/>{p.map((x,i)=><div class="xt" set:html={art(ids[i]||id+'-'+i,x,c)}/>)}</div>
-<style>.bp{height:clamp(150px,min(50vw,34svh),250px);overflow:hidden}.bp>div{height:100%;overflow:hidden}.bp :global(svg){width:100%;height:100%}.xt{display:none}
-@media(min-width:900px){.bp{height:clamp(200px,min(32vw,38svh),300px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;background:var(--acc-d)}.xt{display:block}}</style>

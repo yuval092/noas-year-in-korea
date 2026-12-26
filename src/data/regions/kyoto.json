@@ -1,197 +1,152 @@
 {
  "id": "kyoto",
- "vibe": "ארמון שוגונים, שערים אדומים, סמטאות של גיישות ושווקים חודשיים, ממרכז העיר ועד פושימי",
- "intro": [
-  "קיוטו הייתה בירת יפן יותר מאלף שנה, וזה מרגיש ברחוב. החלק הזה של העיר הוא הצפוף בדברים לראות: המקדשים של היגאשיאמה במזרח, טירת ניג'ו והארמון הקיסרי במרכז, פושימי בדרום, וביניהם שוטנגאי, מוזיאונים ונהר שיושבים על גדותיו.",
-  "הבעיה היחידה היא הקהל. הפתרון שלי: אתר גדול אחד מוקדם בבוקר, ואחר כך שכונה, שוק או קפה במקום שבו תושבים באמת נמצאים. את הערב תשאירי לגיון, לפונטוצ'ו או לגדת קאמוגאווה.",
-  "תסתכלי ביומן לפני שמסדרים ימים: ב-15 יריד יצירה בצ'יון-ג'י וב-21 יריד קובו בטוג'י. את אראשיאמה, קיבונה ואוהרה תמצאי בעמוד של צפון ומערב קיוטו. ואם התאריכים לא מסתדרים, לא נורא, השוטנגאי פתוחים בשאר הימים."
+ "c": "jp",
+ "area": "kansai",
+ "en": "Central and East Kyoto",
+ "local": "東山・中京・伏見",
+ "he": "מרכז ומזרח קיוטו",
+ "pin": [
+  35.02,
+  135.75
  ],
- "forYou": {
-  "score": 5,
-  "why": "ארמון, מקדשים, שווקים, ירידים ושכונות ישנות, ואפשר בקצב רגוע. פחות יתאים בקיץ החם, באתרים הגדולים צפוף, והאוטובוסים מתמלאים."
- },
- "climate": {
-  "station": "קיוטו",
-  "url": "https://en.wikipedia.org/wiki/Kyoto",
-  "months": [
-   [
-    9.1,
-    67,
-    53.3
-   ],
-   [
-    10,
-    65,
-    65.1
-   ],
-   [
-    14.1,
-    61,
-    106.2
-   ],
-   [
-    20.1,
-    59,
-    117
-   ],
-   [
-    25.1,
-    60,
-    151.4
-   ],
-   [
-    28.1,
-    66,
-    199.7
-   ],
-   [
-    32,
-    69,
-    223.6
-   ],
-   [
-    33.7,
-    66,
-    153.8
-   ],
-   [
-    29.2,
-    67,
-    178.5
-   ],
-   [
-    23.4,
-    68,
-    143.2
-   ],
-   [
-    17.3,
-    68,
-    73.9
-   ],
-   [
-    11.6,
-    68,
-    57.3
-   ]
+ "tagline": "Temples, a shogun's palace, geisha lanes and monthly markets",
+ "intro": "Japan's capital for over a thousand years, and this part is the densest with sights, from Higashiyama's temples to Fushimi in the south. Crowds are the catch: see one big sight early, then drift to a neighbourhood, market or cafe.",
+ "weather": "April, May, October and November are best. June is rainy, July and August reach a humid 32 to 34 degrees. Winter is cool and fairly dry.",
+ "climate": [
+  [
+   9.1,
+   67,
+   53.3
   ],
-  "note": "אפריל, מאי, אוקטובר ונובמבר הכי נוחים. יוני גשום, ביולי ובאוגוסט מגיעים ל-32 עד 34 מעלות עם לחות. בחורף קריר ויבש יחסית, ומתאים להליכה."
+  [
+   10,
+   65,
+   65.1
+  ],
+  [
+   14.1,
+   61,
+   106.2
+  ],
+  [
+   20.1,
+   59,
+   117
+  ],
+  [
+   25.1,
+   60,
+   151.4
+  ],
+  [
+   28.1,
+   66,
+   199.7
+  ],
+  [
+   32,
+   69,
+   223.6
+  ],
+  [
+   33.7,
+   66,
+   153.8
+  ],
+  [
+   29.2,
+   67,
+   178.5
+  ],
+  [
+   23.4,
+   68,
+   143.2
+  ],
+  [
+   17.3,
+   68,
+   73.9
+  ],
+  [
+   11.6,
+   68,
+   57.3
+  ]
+ ],
+ "station": {
+  "name": "קיוטו",
+  "url": "https://en.wikipedia.org/wiki/Kyoto"
  },
- "gettingThere": [
+ "getThere": [
   {
-   "from": "סיאול",
-   "how": "טיסה מאינצ'ון או מגימפו לאוסקה, נמל התעופה קנסאי, ומשם רכבת לקיוטו."
+   "from": "Seoul",
+   "how": "Fly from Incheon or Gimpo to Osaka's Kansai airport, then take the train to Kyoto."
   },
   {
-   "from": "טוקיו",
-   "how": "רכבת השינקנסן בקו טוקאידו לתחנת קיוטו. יש גם אוטובוסי לילה."
+   "from": "Tokyo",
+   "how": "Tokaido Shinkansen to Kyoto station. There are also night buses."
   },
   {
-   "from": "אוסקה",
-   "how": "רכבות JR, האנקיו או קייהאן. האנקיו וקייהאן מגיעות ישר למרכז ולגיון."
+   "from": "Osaka",
+   "how": "JR, Hankyu or Keihan trains. Hankyu and Keihan run straight into the centre and Gion."
   }
  ],
- "gettingAround": "רכבות עוקפות את הפקקים: קו JR נארה לטופוקוג'י ולפושימי אינארי, קייהאן לגיון, לפושימי ולדמאצ'י, והמטרו לניג'ו, לארמון ולננזנג'י. אוטובוסים עירוניים משלימים, ובעונות העומס הם מלאים ואיטיים. העירייה מתכננת משנת הכספים 2027 תעריף גבוה יותר למי שלא תושבת, עד כפול.",
+ "getAround": "Trains beat traffic: JR Nara line, Keihan and the subway cover most of it. City buses fill up and crawl in busy seasons. The city plans up to double fares for non-residents from fiscal 2027.",
  "stay": [
   {
-   "area": "סביב תחנת קיוטו",
-   "why": "הכי נוח ליציאה מוקדמת לפושימי ולנסיעה הלאה. פחות אופי, אבל מואר ועמוס גם בערב."
+   "area": "Around Kyoto station",
+   "why": "Best for early starts to Fushimi and onward travel. Less character, but lit and busy in the evening."
   },
   {
-   "area": "קוואראמאצ'י-קאראסומה",
-   "why": "במרכז, ליד נישיקי ובמרחק הליכה מגיון. נוח לחזור ברגל בערב ברחובות ראשיים. על כל לילה נוסף מס עירוני לאדם: ¥200 לחדר עד ¥6,000 ו-¥400 לחדר שבין ¥6,000 ל-¥20,000."
+   "area": "Kawaramachi-Karasuma",
+   "why": "Central, walkable to Nishiki and Gion. City tax per person per night: ¥200 up to a ¥6,000 room, ¥400 up to ¥20,000."
   },
   {
-   "area": "דמאצ'יינאגי",
-   "why": "שכונה רגועה ליד הנהר והשוק, טובה למי שמעדיפה ערבים שקטים."
+   "area": "Demachiyanagi",
+   "why": "A calm neighbourhood by the river and market, good if you prefer quiet evenings."
   }
  ],
  "food": [
   {
-   "he": "ביצה מגולגלת בציר",
+   "name": "Rolled omelette with broth",
    "local": "だし巻き",
-   "text": "חביתה עסיסית בסגנון קיוטו. בנישיקי אצל מיקי קייראן, או בסוגיאיצ'י שבסאנג'ו-קאי."
+   "text": "Juicy Kyoto-style omelette. Try Miki Keiran at Nishiki or Sugiichi on Sanjo-kai."
   },
   {
-   "he": "יובה",
+   "name": "Yuba",
    "local": "湯葉",
-   "text": "הקרום הדק שנוצר על חלב סויה חם. בשוק נישיקי יש גם בגרסת קרוקט."
+   "text": "The thin skin that forms on hot soy milk. Nishiki also sells it as a croquette."
   },
   {
-   "he": "חמוצים של קיוטו",
+   "name": "Kyoto pickles",
    "local": "京漬物",
-   "text": "ירקות כבושים מגידולי הסביבה. קונים בנישיקי או ביריד קובו חבילה קטנה לאכול עם אורז."
+   "text": "Local vegetables, pickled. Buy a small pack at Nishiki or the Kobo market to eat with rice."
   },
   {
-   "he": "וואגשי",
+   "name": "Wagashi sweets",
    "local": "和菓子",
-   "text": "ממתקים טריים ליום אחד. קונים בדמאצ'י פוטאבה במזומן, או מכינים בעצמך בקנשונדו."
+   "text": "Fresh sweets made to last a day. Buy at Demachi Futaba, cash only, or make your own at Kanshundo."
   },
   {
-   "he": "סאקה של פושימי",
+   "name": "Fushimi sake",
    "local": "伏見の酒",
-   "text": "טעימה במוזיאון אוקורה, בתוך מבשלה ישנה ליד התעלה."
+   "text": "Taste it at the Okura museum, inside an old brewery beside the canal."
   }
  ],
- "meet": [],
  "places": [
   {
    "id": "kyoto-kiyomizu",
-   "name": {
-    "he": "קיומיזו-דרה",
-    "local": "清水寺",
-    "en": "Kiyomizu-dera"
-   },
-   "category": "history",
-   "coords": [
+   "en": "Kiyomizu-dera",
+   "local": "清水寺",
+   "he": "קיומיזו-דרה",
+   "ll": [
     34.9943,
     135.78444
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "京都府京都市東山区清水",
-   "checked": "2026-12-26",
-   "fame": 5,
-   "touristy": 5,
-   "fit": 4,
-   "effort": "medium",
-   "summary": "המרפסת המפורסמת שמעל העצים, מפל של שלושה זרמים ורחובות ישנים בירידה. הכול תלוי בשעה שתגיעי.",
-   "body": [
-    "לפי סקר העירייה מ-2025, זה המקום בקיוטו שהכי הרבה תיירים זרים מגיעים אליו. יש גם אוטובוסים של טיולים שנתיים מבתי ספר. לא הייתי מוותרת, אבל הייתי משנה את השעון: **השער נפתח ב-6:00**, ובשעה הזאת העלייה עוד שקטה והחנויות סגורות.",
-    "מה שעושה את הביקור זה הרצף: שער, מרפסת, ירידה אל המפל, ומשם למטה ברחובות האבן. יש עליות ומדרגות, אז קחי את זה לאט. בתקופות מסוימות באביב, בקיץ ובסתיו פותחים גם בערב עד 21:30. אז רואים את המקום מואר, אבל לא כל השטח פתוח, ולכן את המפל עדיף לתפוס ביום.",
-    "בגשם כבד אבני הרחוב חלקות והמדרגות תלולות, אז עדיף לדחות."
-   ],
-   "story": "ב-778 הגיע לכאן נזיר בשם קנשין בעקבות חלום, ומצא מפל ומתבודד זקן שמסר לו גזע עץ לגילוף. שנתיים אחר כך עלה להר הלוחם סקאנואה נו טאמוראמארו, לצוד אייל בשביל אשתו החולה, כי האמינו שדמו מרפא. הנזיר נזף בו על ההרג, והלוחם תרם את ביתו כאולם הראשון. המקדש נשרף שוב ושוב, והאולם שעומד היום נבנה ב-1633 בתרומת השוגון טוקוגאווה אימיצו.",
-   "do": [
-    {
-     "t": "המרפסת",
-     "x": "מהאולם הראשי יוצאים אל המרפסת, ואז ממשיכים בשביל ומסתכלים עליה בחזרה מבחוץ. משם מבינים כמה היא גבוהה."
-    },
-    {
-     "t": "מפל אוטווה",
-     "x": "למטה, שלושה זרמים דקים ומצקות. לפי ההסבר הרשמי זה מים של טיהור. הסיפורים על זרם לאהבה או ללימודים באים ממדריכי טיולים."
-    },
-    {
-     "t": "אולם זויגו-דו",
-     "x": "ליד הכניסה, מקדש קטן שבו יורדים למעבר חשוך לגמרי. תשאלי בכניסה אם הוא פתוח."
-    },
-    {
-     "t": "הירידה בסאנאנזאקה",
-     "x": "יוצאים דרך רחובות המדרגות סאנאנזאקה ונינאנזאקה, לכיוון גיון."
-    }
-   ],
-   "best": "לפני 8:00 בכל יום. באמצע היום, בסופי שבוע ובעונות הפריחה והשלכת הרחוב שמוביל למעלה פקוק באנשים.",
-   "skip": "לקנות מזכרות בדרך למעלה. תסחבי אותן כל הביקור, ובירידה יש עוד הרבה חנויות.",
-   "shot": "מהשביל שמול האולם הראשי, כשהמרפסת והעצים בפריים והעיר מאחור.",
-   "crowd": "תיירים זרים, משפחות יפניות ותלמידים במדים. בבוקר המוקדם בעיקר מתפללים וצלמים.",
-   "tags": [
-    "אתר חובה",
-    "בוקר",
-    "רחובות ישנים",
-    "מפל"
-   ],
-   "fitWhy": "קלאסיקה אמיתית, עם קהל גדול ועלייה.",
-   "access": "אוטובוס עירוני 206 או 100 לתחנת גוג'וזאקה (五条坂), או 207 לשימיזומיצ'י, ומשם כעשר דקות בעלייה.",
-   "hours": "פתיחה ב-6:00. סגירה ב-18:00, בקיץ ב-18:30, ובתקופות ההארה עד 21:30",
-   "duration": "שעה וחצי עד שעתיים",
    "months": [
     1,
     2,
@@ -202,6 +157,40 @@
     11,
     12
    ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 5,
+   "fit": 4,
+   "rank": 1,
+   "short": "Wooden terrace above trees and old lanes",
+   "desc": "In a 2025 city survey this was the top Kyoto spot for foreign tourists, and school trips come too. Go anyway, but early. The sequence makes it: gate, terrace, down to the waterfall, then the stone lanes. There are stairs, so take it slowly.",
+   "do": [
+    {
+     "t": "The terrace",
+     "x": "Step out from the main hall, then follow the path and look back to grasp its height."
+    },
+    {
+     "t": "Otowa waterfall",
+     "x": "Three thin streams with ladles; officially purifying water. Tales of love or study come from guidebooks."
+    },
+    {
+     "t": "Walk down Sannenzaka",
+     "x": "Leave by the stepped Sannenzaka and Ninenzaka lanes towards Gion."
+    }
+   ],
+   "eat": [],
+   "story": "In 778 a monk, Kenshin, followed a dream to a waterfall here. Two years later the warrior Sakanoue no Tamuramaro came hunting deer for his sick wife; scolded for killing, he gave his house as the first hall. Today's hall dates to 1633.",
+   "best": "Before 8:00. Midday, weekends, blossom and autumn leaf seasons jam the lane up the hill.",
+   "tip": "Night openings show only part of the grounds, so see the waterfall by day. Illumination dates change yearly. Postpone in heavy rain, when stones are slippery.",
+   "skip": "Buying souvenirs on the way up. You'd carry them all visit, and there are plenty on the way down.",
+   "getThere": "City bus 206 or 100 to Gojozaka (五条坂), or 207 to Kiyomizu-michi, then about 10 minutes uphill.",
+   "hours": "Opens 6:00, closes 18:00, in summer 18:30, during illuminations 21:30",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 to 2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "拝観時間のご案内｜清水寺",
@@ -224,36 +213,69 @@
      "lang": "ja"
     }
    ],
-   "tip": "אם את באה לצפייה הלילית, תראי את המפל ביום: בלילה רק חלק מהשטח פתוח. תאריכי ההארה משתנים משנה לשנה, אז בודקים באתר."
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://www.kiyomizudera.or.jp/news/open-hour.php",
+    "title": "拝観時間のご案内｜清水寺"
+   }
   },
   {
    "id": "kyoto-fushimi-inari",
-   "name": {
-    "he": "פושימי אינארי טאישה",
-    "local": "伏見稲荷大社",
-    "en": "Fushimi Inari Taisha"
-   },
-   "summary": "מנהרות של שערים אדומים על ההר, פתוחות כל היום ובחינם. שווה מוקדם בבוקר, ובלי לטפס עד הפסגה.",
-   "body": [
-    "זה המקדש עם **שורות השערים האדומים** מהתמונות, ולכן כולם שם. הפתרון הוא השעה: ==להגיע לפני 8:00==. לא חייבים לעלות את כל ההר. עד תחנת התפילה הפנימית, אוקושה, וחזרה זה 30 עד 45 דקות, וזה מה שהייתי בוחרת לרגליים שלא אוהבות מדרגות.",
-    "אם יש חשק, ממשיכים לצומת יוטסוג'י (四ツ辻) עם המבט על קיוטו, בערך שעה עד שעה וחצי הלוך ושוב מהאולם הראשי. על הסיבוב המלא, שעתיים שלוש, הייתי מוותרת. אפשר להסתובב אחורה בכל רגע, ואחר כך יש זמן לרכבת לאוג'י.",
-    "מה שמפתיע כאן זה כמה מהר הקהל נעלם. מי שבאה בשביל התמונה עוצרת ליד הכניסה, ומי שממשיכה עוד קצת במעלה ההר מוצאת מקדשונים קטנים, פסלי שועלים ואבנים מכוסות שערים זעירים שאנשים השאירו. לא חייבים להגיע רחוק כדי לראות את זה.",
-    "בערב השטח פתוח, אבל ההר חשוך ושקט מאוד. הייתי נשארת למטה ליד האולם הראשי ובתחילת השערים, ולא עולה אחרי השקיעה."
-   ],
-   "tip": "בתחנת JR אינארי יוצאים ישר מול המקדש. בקו קייהאן, תחנת פושימי אינארי נמצאת כחמש דקות הליכה. בשטח אוכלים ושותים רק איפה שמסומן.",
-   "category": "history",
-   "tags": [
-    "שינטו",
-    "שערים אדומים",
-    "חינם",
-    "צילום",
-    "בוקר"
-   ],
-   "coords": [
+   "en": "Fushimi Inari Taisha",
+   "local": "伏見稲荷大社",
+   "he": "פושימי אינארי טאישה",
+   "ll": [
     34.96707,
     135.77255
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "京都府京都市伏見区深草薮之内町68番地",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 5,
+   "fit": 4,
+   "rank": 2,
+   "short": "Tunnels of red gates up a mountain",
+   "desc": "The rows of red gates from the photos, free and open all day, so everyone comes. Arrive early. You needn't climb the whole mountain: to the inner station, Okusha, and back is 30 to 45 minutes. Past the entrance the crowd thins fast.",
+   "do": [
+    {
+     "t": "Senbon Torii",
+     "x": "Behind the main hall, two dense rows of gates begin. This is the most crowded part."
+    },
+    {
+     "t": "Yotsutsuji viewpoint",
+     "x": "A view over Kyoto, about 1 to 1.5 hours return from the main hall."
+    },
+    {
+     "t": "Look back",
+     "x": "Donors' names are written on the backs of the gates. Read the dates walking down."
+    }
+   ],
+   "eat": [],
+   "story": "This is the head shrine of about 30,000 Inari shrines in Japan. Inari began as a god of rice and farming and became a patron of business too. Worshippers donate the gates, a custom that grew after 1868. Sei Shonagon wrote of her climb a thousand years ago.",
+   "best": "Before 8:00. Very crowded from noon. After dark the mountain is very quiet, so stay by the main hall and first gates.",
+   "tip": "Eat and drink only where marked. Keihan's Fushimi Inari station is about five minutes away, while JR Inari faces the shrine.",
+   "skip": "The full loop to the summit, 2 to 3 hours. There is no big view up there to justify it.",
+   "getThere": "JR Nara line from Kyoto station to Inari, about 5 minutes; the shrine is right at the exit.",
+   "hours": "Grounds open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "45 minutes to 1.5 hours",
+   "warn": null,
    "sources": [
     {
      "title": "伏見稲荷大社 アクセス",
@@ -276,110 +298,25 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-26",
-   "fit": 4,
-   "fitWhy": "אתר גדול באמת, אבל יש מדרגות וקהל. הגרסה הקצרה מתאימה.",
-   "effort": "medium",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנת קיוטו קו JR נארה לתחנת אינארי, בערך 5 דקות, והמקדש ממש ביציאה.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "שטח המקדש פתוח כל היום",
-   "duration": "45 דקות עד שעה וחצי",
-   "story": "זה מקדש האם של כ-30,000 מקדשי אינארי ביפן. אינארי התחיל כאל של אורז וחקלאות, ועם הזמן נהפך גם לפטרון של עסקים ופרנסה, והמקדש נמצא למרגלות ההר שנחשב קדוש בעצמו. השערים הם תרומות של מאמינים, והמנהג לתרום שער ולהקים אבנים פרטיות על ההר התחזק במיוחד אחרי 1868. סיי שונאגון כבר כתבה לפני אלף שנה על העלייה שלה לכאן.",
-   "do": [
-    {
-     "t": "האולם הראשי",
-     "x": "מתחנת הרכבת עוברים את השער הגדול ומגיעים אליו. השועלים שומרים בכניסה."
-    },
-    {
-     "t": "סנבון טורי",
-     "x": "מאחורי האולם מתחילות שתי שורות שערים צפופות. זה החלק הצפוף ביותר."
-    },
-    {
-     "t": "אוקושה",
-     "x": "בקצה השורות, תחנת תפילה פנימית. מכאן אפשר לחזור."
-    },
-    {
-     "t": "להסתכל לאחור",
-     "x": "על גב השערים כתובים שמות התורמים. הולכים בחזרה וקוראים תאריכים."
-    }
-   ],
-   "best": "לפני 8:00 או אחרי רדת החשכה, כי השטח פתוח כל היום. מהצהריים צפוף מאוד.",
-   "skip": "הסיבוב המלא עד הפסגה. למעלה אין נוף גדול שמצדיק אותו.",
-   "shot": "קצת אחרי תחילת המנהרה, ומחכים בסבלנות לרגע ריק.",
-   "fame": 5,
-   "touristy": 5,
-   "crowd": "תיירים זרים ומשפחות יפניות, ובתחילת ינואר המוני מתפללים. ככל שעולים נשארים פחות."
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://inari.jp/access/",
+    "title": "伏見稲荷大社 アクセス"
+   }
   },
   {
-   "id": "kyoto-gion",
-   "name": {
-    "he": "גיון",
-    "local": "祇園",
-    "en": "Gion"
-   },
-   "category": "night",
-   "coords": [
-    35.00442,
-    135.77514
+   "id": "kyoto-nijo",
+   "en": "Nijo Castle",
+   "local": "二条城",
+   "he": "טירת ניג'ו",
+   "ll": [
+    35.01401,
+    135.74853
    ],
-   "address": "京都府京都市東山区祇園町",
-   "checked": "2026-12-26",
-   "fame": 5,
-   "touristy": 4,
-   "fit": 4,
-   "effort": "easy",
-   "summary": "רובע בתי התה של קיוטו: סורגי עץ, תעלת שיראקאווה ומקדש שפתוח גם בלילה.",
-   "body": [
-    "גיון הוא לא אתר עם כניסה אלא שכונה שבה עובדים. **הכי יפה בין אחר הצהריים לערב**, כשנדלקים הפנסים. הרחוב שכולם מכירים הוא האנאמיקוג'י, והחלק היפה שלו הוא זה שמדרום לשדרת שיג'ו. מצפון לה יש בעיקר בניינים של ברים ומועדונים.",
-    "אם תראי מאיקו או גייקו, הן בדרך לעבודה. לא עוצרים אותן, לא רצים אחריהן ולא מצלמים מקרוב. **בסמטאות הפרטיות עם שלט אין מעבר לא נכנסים, הקנס ¥10,000.** מי שמחפשת חיי לילה ממש תמשיך מעבר לנהר, לסמטת פונטוצ'ו.",
-    "אפשר לבוא בלי תוכנית. מתחילים במקדש, נסחפים לסמטאות, ומסיימים על הגשר מעל נהר קאמו. אין כניסה ואין שעות סגירה לרחובות, אז זה ממלא יפה את הערב אחרי יום של מקדשים.",
-    "אוכל ברחוב הראשי יקר יחסית. הייתי אוכלת לפני, באזור קוואראמאצ'י, ובאה לכאן רק להסתובב. מי שרוצה להיכנס לתיאטרון או להופעה תבדוק מראש מה מוצג, כי זה משתנה לפי עונה."
-   ],
-   "story": "השם בא מהמקדש הגדול בקצה הרחוב, שנקרא פעם גיון-שה, והרובע צמח כשוק למבקרים שלו. החלק הדרומי של האנאמיקוג'י היה אדמה של מקדש קנינג'י, שהוחרמה במאה ה-19, ואז עבר לכאן רובע הגיישות. בפינה של שיג'ו עומד בית התה איצ'יריקי, שלא מקבל אורחים בלי המלצה, והתפרסם בזכות סיפור ארבעים ושבעת הרונינים. התושבות עצמן קוראות לעצמן גייקו ולא גיישה.",
-   "do": [
-    {
-     "t": "מקדש יאסאקה",
-     "x": "מתחילים בקצה המזרחי של שיג'ו. השער לא נסגר, ואפשר להיכנס גם בלילה."
-    },
-    {
-     "t": "האנאמיקוג'י דרום",
-     "x": "מאיצ'יריקי הולכים דרומה בין בתי העץ עד מקדש קנינג'י."
-    },
-    {
-     "t": "שיראקאווה",
-     "x": "חוזרים צפונה לאזור שינבאשי, רחוב שמור לאורך תעלה ועצי ערבה."
-    },
-    {
-     "t": "תיאטרון מינאמיזה",
-     "x": "ליד הנהר, אתר תיאטרון שפועל ברציפות מתחילת המאה ה-17."
-    }
-   ],
-   "best": "מ-17:00 ביום חול. בשעה הזאת יש סיכוי לראות מאיקו בדרך לעבודה, ובסופי שבוע צפוף.",
-   "skip": "צילום בתחפושת מאיקו יקר. וגם לא צריך לחכות שעה בפינה כדי לראות אחת.",
-   "shot": "שיראקאווה בדמדומים, כשהחלונות מוארים והתעלה בפריים.",
-   "crowd": "הרבה תיירים זרים בהאנאמיקוג'י, ובערב גם יפנים שיוצאים לאכול. שיראקאווה שקטה יותר.",
-   "tags": [
-    "ערב",
-    "בתי תה",
-    "גייקו",
-    "צילום"
-   ],
-   "fitWhy": "ערב יפה בחינם, בהליכה קצרה.",
-   "access": "רכבת קייהאן לתחנת גיון-שיג'ו, או ברגל בהמשך לירידה מקיומיזו.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "duration": "שעתיים",
+   "cat": "history",
+   "art": "palace",
+   "address": "京都府京都市中京区二条通堀川西入二条城町",
    "months": [
     1,
     2,
@@ -394,7 +331,143 @@
     11,
     12
    ],
-   "safety": "פונטוצ'ו ורחובות הברים מוארים ומלאים בערב, אבל אל תלכי אחרי מי שמזמין אותך לבר מהמדרכה.",
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 1300,
+   "fame": 5,
+   "fit": 5,
+   "rank": 3,
+   "short": "Painted shogun halls where their rule ended",
+   "desc": "Not a towered castle but Ninomaru Palace: hall after hall with paintings on doors and walls, giant nature scenes on gold, made to impress people waiting for the ruler. It is flat, central and mostly under a roof. Shoes come off, so wear thick socks in winter.",
+   "do": [
+    {
+     "t": "Karamon gate",
+     "x": "A carved, gilded gate. Get close and hunt for the animals."
+    },
+    {
+     "t": "Ninomaru Palace",
+     "x": "One route, hall by hall, to the inner rooms. Look up at the ceilings."
+    },
+    {
+     "t": "Inner moat",
+     "x": "Circle it and climb the old keep base for a small view."
+    }
+   ],
+   "eat": [],
+   "story": "Tokugawa Ieyasu, founder of the shogunate, built it as his Kyoto base and a show of strength towards the imperial court. More than 260 years later, in 1867, the last shogun, Yoshinobu, gathered his men here and announced that power would return to the emperor.",
+   "best": "At the 8:45 opening. Weekend middays bring a queue. The gardens have little shade, so cut them short on hot days.",
+   "tip": "A higher ¥2,000 price for non-residents is reportedly planned during 2027. The inner Honmaru Palace needs a timed booking, closed third Mondays and next day.",
+   "skip": "Tuesdays in January, July, August or December, when Ninomaru Palace is shut and you get only gardens.",
+   "getThere": "Tozai subway line to Nijojo-mae station (二条城前).",
+   "hours": "8:45-17:00, last entry 16:00",
+   "closed": "29-31 December. Ninomaru Palace also Tuesdays in January, July, August and December, 26-28 December and 1-3 January",
+   "closedDays": [
+    {
+     "d": 2,
+     "m": [
+      1,
+      7,
+      8,
+      12
+     ],
+     "part": true
+    },
+    {
+     "d": 1,
+     "n": [
+      3
+     ],
+     "part": true
+    }
+   ],
+   "price": "¥1,300 including Ninomaru Palace",
+   "time": "1.5 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "チケット｜元離宮二条城",
+     "url": "https://nijo-jocastle.city.kyoto.lg.jp/admission/ticket/",
+     "lang": "ja"
+    },
+    {
+     "title": "二条城 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E6%9D%A1%E5%9F%8E",
+     "lang": "ja"
+    },
+    {
+     "title": "世界遺産 元離宮二条城",
+     "url": "https://nijo-jocastle.city.kyoto.lg.jp/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://nijo-jocastle.city.kyoto.lg.jp/admission/ticket/",
+    "title": "チケット｜元離宮二条城"
+   }
+  },
+  {
+   "id": "kyoto-gion",
+   "en": "Gion",
+   "local": "祇園",
+   "he": "גיון",
+   "ll": [
+    35.00442,
+    135.77514
+   ],
+   "cat": "night",
+   "art": "night",
+   "address": "京都府京都市東山区祇園町",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 5,
+   "fit": 4,
+   "rank": 4,
+   "short": "Lattice-fronted tea houses and lanterns at dusk",
+   "desc": "Not a ticketed sight but a working neighbourhood, best from late afternoon when lanterns come on. The lovely part of Hanamikoji is south of Shijo. If you see a maiko or geiko, she is going to work: don't stop, follow or photograph her up close.",
+   "do": [
+    {
+     "t": "Yasaka Shrine",
+     "x": "Start at the east end of Shijo. The gate never shuts, even at night."
+    },
+    {
+     "t": "Hanamikoji south",
+     "x": "From Ichiriki walk south between wooden houses to Kenninji temple."
+    },
+    {
+     "t": "Shirakawa canal",
+     "x": "Head back north to Shinbashi, a preserved street of willows along water."
+    }
+   ],
+   "eat": [],
+   "story": "The name comes from the big shrine at the end of the street, once called Gion-sha, and the quarter grew up serving its visitors. Southern Hanamikoji was Kenninji temple land, seized in the 19th century. Ichiriki tea house, famous from the tale of the 47 ronin, takes no unintroduced guests.",
+   "best": "From 17:00 on a weekday, when you may see a maiko on her way. Weekends are crowded.",
+   "tip": "Don't enter private alleys with no-entry signs: the fine is ¥10,000. Photograph houses, not people, and eat first around Kawaramachi.",
+   "skip": "Paying for a maiko dress-up photo shoot, which is pricey, or waiting an hour on a corner to spot one.",
+   "getThere": "Keihan train to Gion-Shijo station, or walk on down from Kiyomizu.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "2 hours",
+   "warn": "Bar streets are lit and busy at night, but don't follow anyone who invites you into a bar from the pavement.",
    "sources": [
     {
      "title": "祇園 - Wikipedia",
@@ -417,67 +490,25 @@
      "lang": "ja"
     }
    ],
-   "tip": "תכיני מראש מצלמה בלי פלאש ותצלמי בתים, לא אנשים. ככה אין אי נעימות ויוצאות תמונות טובות יותר."
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.travelvoice.jp/20240311-155262",
+    "title": "京都・祇園の私道に「通行禁止、罰金1万円」の看板設置へ"
+   }
   },
   {
-   "id": "kyoto-nijo",
-   "name": {
-    "he": "טירת ניג'ו",
-    "local": "二条城",
-    "en": "Nijo Castle"
-   },
-   "category": "history",
-   "coords": [
-    35.01401,
-    135.74853
+   "id": "kyoto-station",
+   "en": "Kyoto Station Building",
+   "local": "京都駅ビル",
+   "he": "תחנת קיוטו: מדרגות, גג ותצפית",
+   "ll": [
+    34.98546,
+    135.75776
    ],
-   "address": "京都府京都市中京区二条通堀川西入二条城町",
-   "checked": "2026-12-26",
-   "fame": 5,
-   "touristy": 4,
-   "fit": 5,
-   "effort": "easy",
-   "summary": "ארמון השוגונים עם קירות מצוירים, וכאן נגמר שלטונם. שטוח, מרכזי, ורובו תחת גג.",
-   "body": [
-    "לא טירה של מגדלים אלא **ארמון נינומארו: אולמות בזה אחר זה עם ציורים על הדלתות והקירות**.",
-    "הכול שטוח, ובפנים חולצים נעליים, אז בחורף קחי גרביים עבות. שימי לב לימים: בינואר, ביולי, באוגוסט ובדצמבר ארמון נינומארו סגור בימי שלישי. בארמון הפנימי, הונמארו, יש ביקור נפרד בהזמנת שעה. **לפי הפרסומים מתוכנן במהלך 2027 מחיר גבוה יותר, ¥2,000, למי שלא גרה בקיוטו.**",
-    "בתוך הארמון תסתכלי גם למעלה, על התקרות. הציורים הם טבע בגודל ענק על רקע זהב. הם נועדו להרשים אנשים שחיכו לשליט, וזה עדיין עובד. לכי לאט, המסלול קצר ואין לאן למהר.",
-    "אחרי הארמון הגנים רחבים ושטוחים, עם ספסלים. באביב יש פריחה ובסתיו שלכת, ובקיץ הם חשופים לשמש ואין הרבה צל, אז ביום חם תקצרי ותלכי מהר לצל או לרחוב הקניות המקורה שמדרום."
-   ],
-   "story": "טוקוגאווה איאיאסו, מייסד השוגונות, בנה את הטירה כבסיס בקיוטו וכהצגת כוח מול חצר הקיסר. יותר מ-260 שנה אחר כך, ב-1867, כינס כאן השוגון האחרון, יושינובו, את אנשיו והודיע על החזרת השלטון לקיסר. הבניין שהציג את תחילת המשפחה ראה גם את סופה. אחר כך הפך לארמון קיסרי, וב-1939 ניתן לעיר.",
-   "do": [
-    {
-     "t": "שער קאראמון",
-     "x": "אחרי הכניסה, שער מגולף ומוזהב. שווה להתקרב ולחפש את בעלי החיים."
-    },
-    {
-     "t": "ארמון נינומארו",
-     "x": "הולכים במסלול אחד, אולם אחרי אולם, עד החדרים הפנימיים."
-    },
-    {
-     "t": "גן נינומארו",
-     "x": "גן בריכה עם אבנים גדולות, נמצא ביציאה מהארמון."
-    },
-    {
-     "t": "החפיר הפנימי",
-     "x": "מקיפים אותו ועולים לבסיס המגדל שנשאר, לתצפית קטנה."
-    }
-   ],
-   "best": "בפתיחה ב-8:45. הכניסה נסגרת ב-16:00, ובסופי שבוע בצהריים יש תור לארמון.",
-   "skip": "לבוא ביום שלישי בחודשים שבהם הארמון סגור, כי תישארי עם גנים בלבד.",
-   "crowd": "תיירים זרים, זוגות יפנים ותלמידים. בתוך הארמון זזים בטור.",
-   "tags": [
-    "ארמון",
-    "שוגונים",
-    "ציורי קיר",
-    "מרכז"
-   ],
-   "fitWhy": "ארמון, היסטוריה וגנים בלי שום עלייה קשה.",
-   "access": "מטרו קו טוזאי לתחנת ניג'ו-ג'ו מאה (二条城前).",
-   "hours": "8:45-17:00, כניסה אחרונה ב-16:00",
-   "closed": "29 עד 31 בדצמבר. ארמון נינומארו: גם ימי שלישי בינואר, ביולי, באוגוסט ובדצמבר, 26 עד 28 בדצמבר ו-1 עד 3 בינואר",
-   "duration": "שעה וחצי עד שעתיים",
-   "rain": true,
+   "cat": "photo",
+   "art": "train",
+   "address": "京都市下京区東塩小路町",
    "months": [
     1,
     2,
@@ -492,86 +523,144 @@
     11,
     12
    ],
-   "sources": [
-    {
-     "title": "チケット｜元離宮二条城",
-     "url": "https://nijo-jocastle.city.kyoto.lg.jp/admission/ticket/",
-     "lang": "ja"
-    },
-    {
-     "title": "二条城 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E6%9D%A1%E5%9F%8E",
-     "lang": "ja"
-    },
-    {
-     "title": "世界遺産 元離宮二条城",
-     "url": "https://nijo-jocastle.city.kyoto.lg.jp/",
-     "lang": "ja"
-    }
-   ],
-   "tip": "את ארמון הונמארו מזמינים לשעה מסוימת, והוא סגור ביום שני השלישי בחודש ולמחרתו. אם זה חשוב לך, תזמיני באתר לפני שאת באה.",
-   "price": "¥1,300 כולל ארמון נינומארו",
-   "priceAmount": 1300
-  },
-  {
-   "id": "kyoto-ginkakuji-path",
-   "name": {
-    "he": "גינקאקוג'י ודרך הפילוסופים",
-    "local": "銀閣寺・哲学の道",
-    "en": "Ginkaku-ji and Philosopher's Path"
-   },
-   "category": "history",
-   "coords": [
-    35.0269,
-    135.79837
-   ],
-   "address": "京都府京都市左京区銀閣寺町",
-   "checked": "2026-12-25",
+   "rain": true,
+   "quiet": false,
+   "free": true,
    "fame": 4,
-   "touristy": 4,
-   "fit": 4,
-   "effort": "easy",
-   "summary": "מקדש שקט עם גן חול ואזוב, ומשם קילומטר וחצי לאורך תעלה. אחר צהריים רגוע בלי לרוץ.",
-   "body": [
-    "הייתי בוחרת בו לפני מקדש הזהב אם יש רק אחד. אין כאן ברק, יש **ביתן עץ כהה, ערוגות חול ואזוב**, ושביל קצר שעולה קצת ונותן מבט מלמעלה. זה מקום שבו מאטים.",
-    "אחרי היציאה מתחילה דרך הפילוסופים, שביל של כקילומטר וחצי לאורך תעלת ביווה, מגשר גינקאקוג'י בצפון ועד גשר ניאקואוג'י בדרום. החלק עם העצים והיער נמצא בדרום. אין חובה לגמור, אפשר לרדת לרחוב בכל גשר. בפריחה זה מהמקומות העמוסים בעיר, ובשאר השנה זה סתם טיול נעים בין בתים.",
-    "ההבדל ממקדש הזהב הוא בקצב. כאן המבט זז בין הביתן, החול והאזוב, והשביל בנוי כך שרואים את אותו מקום מכמה גבהים. תני לזה לפחות חצי שעה.",
-    "אחרי השביל אפשר לגמור במקדש איקאנדו או ננזנג'י שבקצה הדרומי, אבל רק אם יש כוח. מי שרוצה לאכול, תמצא בתי קפה קטנים בסמטאות שלאורך התעלה, ולא בכולם יש מקום בעונת הפריחה."
-   ],
-   "story": "השוגון אשיקאגה יושימאסה פרש אחרי מלחמת אונין, שהחריבה את קיוטו, והתחיל ב-1482 לבנות לעצמו בית להתמסר בו לתה ולציור. כדי לממן אותו הטיל מסים על העם. הוא מת ב-1490 לפני שהכול הושלם, והבית הפך למקדש. מלחמה מאוחרת יותר שרפה כמעט הכול, ורק שני מבנים מקוריים שרדו. את שם השביל נתנו פרופסורים לפילוסופיה מאוניברסיטת קיוטו שהלכו בו וחשבו.",
+   "fit": 3,
+   "rank": 5,
+   "short": "Giant steel hall with a rooftop stairway",
+   "desc": "You will pass through anyway, so look up. A grand stairway with escalators climbs from an open hall to a terrace, with the city seen through glass walls. Free, good for an evening, rain or the hour before a train.",
    "do": [
     {
-     "t": "גן החול",
-     "x": "מיד בכניסה, ערוגת חול בפסים ולידה ערימה בצורת חרוט. תקיפי אותן לפני שמסתכלים על הביתן."
+     "t": "Central hall",
+     "x": "Start at the Karasuma exit and look at the steel roof."
     },
     {
-     "t": "העלייה הקטנה",
-     "x": "שביל מדרגות קצר מאחורי הגן נותן מבט על הגגות ועל העיר."
+     "t": "The great stairs",
+     "x": "Climb slowly at the west end, then find Kyoto Tower and the hills."
     },
     {
-     "t": "לאורך התעלה",
-     "x": "מגשר גינקאקוג'י הולכים דרומה, בגדה המערבית, שהיא המסודרת."
-    },
-    {
-     "t": "עצירה בדרום",
-     "x": "ממשיכים עד אזור איקאנדו וחוזרים לאוטובוס מתי שנמאס."
+     "t": "Food floors",
+     "x": "Go down to the department store basement for a bento dinner."
     }
    ],
-   "best": "מוקדם ביום חול. בשבועות הפריחה השביל מלא מקצה לקצה.",
-   "skip": "אם חם ולח, תראי את המקדש ותוותרי על רוב השביל.",
-   "crowd": "תיירים זרים ויפנים, ובשביל גם תושבי השכונה. מתמעט ככל שמתרחקים מהמקדש.",
-   "tags": [
-    "זן",
-    "גן",
-    "הליכה",
-    "פריחה"
+   "eat": [],
+   "story": "This is the station's fourth building, opened in 1997 to a design by Hara Hiroshi. Its size and style stirred argument in a city careful about building heights. The great stairway has 171 steps, as tall as an 11 storey building.",
+   "best": "Evening, when the stairs and tower are lit.",
+   "tip": "Station lockers fill up in busy seasons, so look early. The Porta underground mall sits below.",
+   "skip": null,
+   "getThere": "Kyoto station itself: JR, shinkansen, Kintetsu and the Karasuma subway line.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "京都駅 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E9%A7%85",
+     "lang": "ja"
+    },
+    {
+     "title": "Kyōto Station - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ky%C5%8Dto_Station",
+     "lang": "en"
+    }
    ],
-   "fitWhy": "הליכה קלה ומקדש רגוע, מתאים לקצב שלך.",
-   "access": "אוטובוס עירוני לגינקאקוג'י-מיצ'י (銀閣寺道), בקווים 204, 5, 7 או 203.",
-   "price": "¥1,000",
-   "priceAmount": 1000,
-   "hours": "מרץ עד נובמבר 8:30-17:00, דצמבר עד פברואר 9:00-16:30",
-   "duration": "שעתיים שלוש",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "kyoto-sanjusangendo",
+   "en": "Sanjusangendo",
+   "local": "三十三間堂",
+   "he": "סנג'וסנגן-דו",
+   "ll": [
+    34.98817,
+    135.77178
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "京都府京都市東山区三十三間堂廻り町657",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 6,
+   "short": "1,001 golden statues in one long hall",
+   "desc": "Take your shoes off and walk a long corridor past rows of golden Kannon. There is no famous garden or view, so it suits a rainy, very hot or low-energy day. Go slowly: the faces differ, and after a few minutes you see it.",
+   "do": [
+    {
+     "t": "The guardians",
+     "x": "Stop at the fierce figures in front; each looks like a character from a story."
+    },
+    {
+     "t": "Compare faces",
+     "x": "Pick one row and compare three or four statues."
+    },
+    {
+     "t": "Outside",
+     "x": "The traditional archery contests run along the building, showing its full length."
+    }
+   ],
+   "eat": [],
+   "story": "Retired emperor Go-Shirakawa built the hall in 1165. Legend says his long headaches came from his skull in a past life as a monk, lying in a river with a willow through the eye socket. He placed it inside a statue and recovered. Today's building is from 1266.",
+   "best": "At opening. The willow blessing ceremony on 17 January 2027 makes a busy day.",
+   "tip": "Bring thick socks, the floor is freezing in winter. Read the photo signs at the entrance. Pair it with Kiyomizu in one day.",
+   "skip": null,
+   "getThere": "City bus to Sanjusangendo-mae (三十三間堂前).",
+   "hours": "1 April to 15 November 8:30-17:00, otherwise 9:00-16:00, last entry half an hour before",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "三十三間堂 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%8D%81%E4%B8%89%E9%96%93%E5%A0%82",
+     "lang": "ja"
+    },
+    {
+     "title": "三十三間堂 公式",
+     "url": "https://www.sanjusangendo.jp/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "kyoto-tofukuji",
+   "en": "Tofuku-ji",
+   "local": "東福寺",
+   "he": "טופוקוג'י",
+   "ll": [
+    34.97705,
+    135.77409
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "京都市東山区本町15丁目778",
    "months": [
     1,
     2,
@@ -582,6 +671,205 @@
     11,
     12
    ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 7,
+   "short": "Vast Zen temple with a maple valley bridge",
+   "desc": "Huge gates, halls and wooden bridges, with 25 sub-temples around. The grounds are free; you pay only for Tsutenkyo Bridge with the Founder's Hall and the abbot's gardens. It is still a training monastery. Outside autumn you can sit hearing only birds.",
+   "do": [
+    {
+     "t": "Sanmon gate",
+     "x": "A colossal National Treasure that survived the fire. Stand under it."
+    },
+    {
+     "t": "Tsutenkyo Bridge",
+     "x": "Cross above the maples to the Founder's Hall."
+    },
+    {
+     "t": "Hojo gardens",
+     "x": "A different garden on each side, including squares of stone and moss."
+    }
+   ],
+   "eat": [],
+   "story": "The regent Kujo Michiie decided in 1236 to build a family temple with a Buddha about 15 metres tall, borrowing its name from Nara's Todaiji and Kofukuji. Building took over thirty years. The Buddha burned in 1881, leaving one hand two metres long, still kept here.",
+   "best": "A weekday morning outside leaf season. November is very crowded, with earlier opening in autumn.",
+   "tip": "In autumn each area costs ¥1,000 with no combined ticket, so pick one if you don't want to pay twice.",
+   "skip": "Queuing for a bridge photo at peak season. You are asked not to stop there.",
+   "getThere": "JR Nara or Keihan line to Tofukuji station, then about 10 minutes on foot.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": null,
+   "warn": null,
+   "sources": [
+    {
+     "title": "東福寺 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E7%A6%8F%E5%AF%BA",
+     "lang": "ja"
+    },
+    {
+     "title": "東福寺紅葉ガイド",
+     "url": "https://touchthejapan.jp/2026/10/16/tofukuji-koyo-2026-migoro-haikanryo-tsutenkyo-konzatsu-kaihi-access-guide/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "kyoto-nishiki",
+   "en": "Nishiki Market",
+   "local": "錦市場",
+   "he": "שוק נישיקי",
+   "ll": [
+    35.00502,
+    135.76557
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "京都府京都市中京区錦小路通",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 8,
+   "short": "Covered food market for a few tastes",
+   "desc": "Called Kyoto's kitchen, about 390 metres under a roof. Today some stalls sell skewers to tourists and prices aren't low, so taste two or three local things: broth omelette, tofu and yuba, pickles. Do your real cooking shopping in a neighbourhood street.",
+   "do": [
+    {
+     "t": "East to west",
+     "x": "Enter from the Teramachi end by little Nishiki Tenmangu shrine."
+    },
+    {
+     "t": "Look first",
+     "x": "Walk it once without buying, compare prices, then go back."
+    },
+    {
+     "t": "Choose well",
+     "x": "Look for stalls where Japanese shoppers stop, not big English signs."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Rolled omelette",
+     "local": "だし巻き",
+     "x": "At Miki Keiran, open daily 9:00-17:00."
+    },
+    {
+     "name": "Soy milk doughnuts",
+     "local": "豆乳ドーナツ",
+     "x": "At Konnamonja, a tofu shop, 10:00-18:00."
+    },
+    {
+     "name": "Yuba cream croquette",
+     "local": "湯葉クリームコロッケ",
+     "x": "A creamy croquette with tofu skin, at the Hana yori Kiyoe stall."
+    }
+   ],
+   "story": "Fishmongers supplying the palace gathered here as early as the Heian period, since cold groundwater kept fish fresh. A dropping water table, a wholesale market and later supermarkets nearly finished it, and it turned to retail. The painter Ito Jakuchu came from a greengrocer family here.",
+   "best": "Around 10:00 on a weekday. Afternoons, weekends and late December hardly move.",
+   "tip": "Don't eat while walking: eat at the stall and leave rubbish there. Bring small notes. Some shops close Wednesday or Sunday.",
+   "skip": "Luxury seafood and meat skewers. They are expensive and nothing to do with Kyoto.",
+   "getThere": "One street north of Shijo, a short walk from Karasuma and Hankyu Kawaramachi stations.",
+   "hours": "About 9:00-17:00, varies by shop",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "錦市場 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%8C%A6%E5%B8%82%E5%A0%B4",
+     "lang": "ja"
+    },
+    {
+     "title": "錦市場の食べ歩きは買った店の前で",
+     "url": "https://www.freelife-freework.com/travell/japan/kyoto/nishiki_ichiba.html",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "kyoto-ginkakuji-path",
+   "en": "Ginkaku-ji and Philosopher's Path",
+   "local": "銀閣寺・哲学の道",
+   "he": "גינקאקוג'י ודרך הפילוסופים",
+   "ll": [
+    35.0269,
+    135.79837
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "京都府京都市左京区銀閣寺町",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 1000,
+   "fame": 4,
+   "fit": 4,
+   "rank": 9,
+   "short": "Quiet temple, sand garden and canal walk",
+   "desc": "If you pick only one, choose this over the Golden Pavilion. No glitter: a dark wooden pavilion, raked sand, moss and a short climbing path. Then the Philosopher's Path runs about 1.5 kilometres south along a canal, and you can leave at any bridge.",
+   "do": [
+    {
+     "t": "Sand garden",
+     "x": "A striped sand bed and a cone beside it, right at the entrance."
+    },
+    {
+     "t": "The small climb",
+     "x": "A short stepped path behind the garden looks over roofs and city."
+    },
+    {
+     "t": "Follow the canal",
+     "x": "Head south from Ginkakuji Bridge on the tidier west bank."
+    }
+   ],
+   "eat": [],
+   "story": "Shogun Ashikaga Yoshimasa retired after the Onin War wrecked Kyoto, and in 1482 began a house for tea and painting, taxing the people to pay for it. He died in 1490 before it was finished, and it became a temple. Only two original buildings survive.",
+   "best": "Early on a weekday. In blossom weeks the path is full end to end.",
+   "tip": "In winter the temple closes at 16:30, so do it before the path.",
+   "skip": "Most of the path if it is hot and humid. See the temple only.",
+   "getThere": "City bus 204, 5, 7 or 203 to Ginkakuji-michi (銀閣寺道).",
+   "hours": "March to November 8:30-17:00, December to February 9:00-16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥1,000",
+   "time": "2 to 3 hours",
+   "warn": null,
    "sources": [
     {
      "title": "慈照寺 - Wikipedia",
@@ -599,571 +887,76 @@
      "lang": "ja"
     }
    ],
-   "tip": "בחורף המקדש נסגר ב-16:30, אז קודם המקדש ואחר כך השביל."
-  },
-  {
-   "id": "kyoto-nishiki",
-   "name": {
-    "he": "שוק נישיקי",
-    "local": "錦市場",
-    "en": "Nishiki Market"
-   },
-   "category": "food",
-   "coords": [
-    35.00502,
-    135.76557
-   ],
-   "address": "京都府京都市中京区錦小路通",
-   "checked": "2026-12-25",
-   "fame": 4,
-   "touristy": 5,
-   "fit": 3,
-   "effort": "easy",
-   "summary": "כ-390 מטר מקורים של דגים, חמוצים, טופו וביצים. שוק ותיק שהיום פונה הרבה לתיירים.",
-   "body": [
-    "המטבח של קיוטו, ככה קוראים לו. היום חלק מהדוכנים מוכרים שיפודים לתיירים והמחירים לא נמוכים, אז בואי לטעום שניים שלושה דברים ולא לעשות כאן ארוחה. מה ששווה הוא **מה שמקומי: ביצים מגולגלות בציר, טופו ויובה, חמוצים**.",
-    "כלל אחד חשוב: ==לא אוכלים תוך כדי הליכה==. אוכלים ליד הדוכן שבו קנית, או בתוכו. הרבה חנויות נפתחות רק סביב 9:00 או 10:00, וחלק סגורות ברביעי או בראשון. ביום גשום זה מקום טוב להתחיל בו, כי יש גג לכל האורך.",
-    "איך לא להישאב: מחליטים מראש על סכום קטן, למשל שלוש טעימות, ומחפשים דוכנים שבהם עומדים גם יפנים. שלט גדול באנגלית ותמונות של שיפוד נוצץ הם סימן להמשיך הלאה. קניות לבישול עדיף לעשות בשוטנגאי שכונתי.",
-    "בקצה המזרחי השוק נפגש עם שדרת קניות מקורה נוספת, שינקיוגוקו, אז ביום גשם אפשר להמשיך להסתובב בלי מטרייה."
-   ],
-   "story": "כבר בתקופת הייאן התרכזו כאן מוכרי דגים שסיפקו לארמון, כי מי התהום הקרים שמרו על הסחורה טרייה. כשהמים התדלדלו ונפתח שוק סיטונאי, ובהמשך הגיעו רשתות המזון, השוק כמעט נעלם ועבר ממכירה סיטונאית לקמעונאית. מכאן יצא גם הצייר איטו ג'אקוצ'ו, בן למשפחה של סוחרי ירקות, שהתרנגולים שלו הם היום מהציורים האהובים ביפן.",
-   "do": [
-    {
-     "t": "ממזרח למערב",
-     "x": "נכנסים מצד טראמאצ'י, ליד המקדש הקטן נישיקי טנמאנגו, והולכים מערבה."
-    },
-    {
-     "t": "סיבוב ראשון בלי לקנות",
-     "x": "השוק קצר, ואפשר להשוות מחירים ואז לחזור."
-    },
-    {
-     "t": "לטעום ליד הדוכן",
-     "x": "בוחרים מקום עם פינת ישיבה או עומדים בצד, מחוץ לזרם."
-    }
-   ],
-   "eat": [
-    {
-     "he": "ביצה מגולגלת",
-     "local": "だし巻き",
-     "x": "במיקי קייראן (三木鶏卵), פתוחה 9:00-17:00 בלי יום סגירה."
-    },
-    {
-     "he": "דונאטס מחלב סויה",
-     "local": "豆乳ドーナツ",
-     "x": "בקונאמונג'ה (こんなもんじゃ), חנות טופו, 10:00-18:00."
-    },
-    {
-     "he": "קרוקט יובה",
-     "local": "湯葉クリームコロッケ",
-     "x": "קרוקט קרמי עם עלי טופו, בדוכן חאנה יורי קיואה (花よりキヨエ)."
-    }
-   ],
-   "best": "סביב 10:00 ביום חול. אחר הצהריים ובסופי שבוע כמעט לא זזים, ובסוף דצמבר קניות החג דוחסות את המקום.",
-   "skip": "שיפודי פירות ים ובשר יוקרתיים. הם יקרים ולא מיוחדים לקיוטו.",
-   "crowd": "הרבה תיירים זרים, לצד טבחים ותושבים שקונים חומרי גלם בשעות הבוקר.",
-   "tags": [
-    "שוק",
-    "אוכל",
-    "גשם",
-    "מרכז"
-   ],
-   "fitWhy": "כיף לטעימות, אבל יקר ותיירותי.",
-   "access": "במרכז העיר, רחוב אחד צפונה משדרת שיג'ו, הליכה קצרה מתחנות קאראסומה וקוואראמאצ'י של האנקיו.",
-   "hours": "בערך 9:00-17:00, משתנה בין חנויות",
-   "duration": "שעה",
-   "rain": true,
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "sources": [
-    {
-     "title": "錦市場 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E9%8C%A6%E5%B8%82%E5%A0%B4",
-     "lang": "ja"
-    },
-    {
-     "title": "錦市場の食べ歩きは買った店の前で",
-     "url": "https://www.freelife-freework.com/travell/japan/kyoto/nishiki_ichiba.html",
-     "lang": "ja"
-    }
-   ],
-   "tip": "תביאי מזומן בשטרות קטנים, ואת הזבל תשאירי אצל הדוכן שבו קנית."
-  },
-  {
-   "id": "kyoto-sanjusangendo",
-   "name": {
-    "he": "סנג'וסנגן-דו",
-    "local": "三十三間堂",
-    "en": "Sanjusangendo"
-   },
-   "category": "history",
-   "coords": [
-    34.98817,
-    135.77178
-   ],
-   "address": "京都府京都市東山区三十三間堂廻り町657",
-   "checked": "2026-12-25",
-   "fame": 4,
-   "touristy": 3,
-   "fit": 4,
-   "effort": "easy",
-   "summary": "אולם עץ ארוך עם 1,001 פסלים של אלת הרחמים. שקט, מקורה, ופחות עמוס ממה שמגיע לו.",
-   "body": [
-    "נכנסים, חולצים נעליים, והולכים במסדרון אחד מול **שורות של קאנון מוזהבים, 1,001 במספר**. אין גן מפורסם ואין תצפית, ולכן הוא טוב ליום גשום או חם מאוד או ליום שבו אין כוח.",
-    "אל תעברי מהר. הפסלים נראים זהים, אבל הפנים שונות, ואחרי כמה דקות מתחילים לראות את זה. השיפוץ של כל הפסלים הושלם ב-2017 אחרי 45 שנה. הוא קרוב מספיק לקיומיזו כדי לשלב את שניהם ביום אחד: קיומיזו בבוקר, ומשם ירידה או אוטובוס.",
-    "במרכז השורה יושב פסל קאנון גדול, ומשני צדיו נמשכים הקטנים. לפניהם עומדים שומרים בעלי פרצופים חזקים, ומולם הייתי עוצרת, כי כל אחד נראה כמו דמות מסיפור.",
-    "לפני שמוציאים טלפון בתוך האולם, קראי את השלטים בכניסה לגבי צילום. בכל מקרה הייתי משאירה אותו בתיק ומסתכלת. בחוץ יש גינה ובה בריכות קטנות, מקום נוח לשבת כמה דקות ולחמם את הרגליים לפני שיוצאים לרחוב."
-   ],
-   "story": "הקיסר הפורש גו-שיראקאווה בנה את האולם ב-1165 בחצר ארמונו, בעזרת הלוחם טאירה נו קיומורי. האגדה מספרת שהקיסר סבל מכאבי ראש שנים, עד שנודע לו שבגלגול קודם היה נזיר, ושהגולגולת הישנה שלו מונחת בנהר עם ערבה שצומחת מארובת העין. הוא הניח אותה בתוך אחד הפסלים, והכאב עבר. הבניין הראשון נשרף ב-1249, והנוכחי הוא מ-1266.",
-   "do": [
-    {
-     "t": "המסדרון הארוך",
-     "x": "הולכים מצפון לדרום. תעמדי באמצע ותסתכלי לשני הכיוונים."
-    },
-    {
-     "t": "פנים",
-     "x": "בוחרים שורה אחת ומשווים שלושה ארבעה פסלים."
-    },
-    {
-     "t": "החצר המזרחית",
-     "x": "בחוץ, לאורך הבניין, מתקיימות תחרויות הקשתות המסורתיות. משם רואים את כל האורך."
-    }
-   ],
-   "best": "בפתיחה. ב-17 בינואר 2027 מתקיים טקס ברכת הערבה (楊枝のお加持), וזה יום עמוס.",
-   "shot": "מהחצר, מקצה הבניין, כשקו הגג בורח למרחק.",
-   "crowd": "תיירים יפנים וזרים, פחות צפוף מקיומיזו. בפנים מדברים בשקט.",
-   "tags": [
-    "פסלים",
-    "גשם",
-    "שקט",
-    "היסטוריה"
-   ],
-   "fitWhy": "מרשים, קל ומתאים לכל מזג אוויר.",
-   "access": "אוטובוס עירוני לתחנת סנג'וסנגן-דו מאה (三十三間堂前).",
-   "hours": "1 באפריל עד 15 בנובמבר 8:30-17:00, בשאר השנה 9:00-16:00. כניסה עד חצי שעה לפני",
-   "duration": "שעה",
-   "rain": true,
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "sources": [
-    {
-     "title": "三十三間堂 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%8D%81%E4%B8%89%E9%96%93%E5%A0%82",
-     "lang": "ja"
-    },
-    {
-     "title": "三十三間堂 公式",
-     "url": "https://www.sanjusangendo.jp/",
-     "lang": "ja"
-    }
-   ],
-   "tip": "הרצפה קרה מאוד בחורף, ונכנסים בגרביים. קחי זוג עבה בתיק."
-  },
-  {
-   "id": "kyoto-manga-museum",
-   "name": {
-    "he": "מוזיאון המנגה",
-    "local": "京都国際マンガミュージアム",
-    "en": "Kyoto International Manga Museum"
-   },
-   "category": "art",
-   "coords": [
-    35.01169,
-    135.75918
-   ],
-   "address": "京都府京都市中京区",
-   "checked": "2026-12-25",
-   "fame": 3,
-   "touristy": 3,
-   "fit": 3,
-   "effort": "easy",
-   "summary": "בית ספר ישן שהפך לספריית מנגה ענקית. לוקחים כרך מהמדף ויושבים לקרוא.",
-   "body": [
-    "זה פחות מוזיאון ויותר **ספרייה שמותר להתפרק בה**. לאורך המסדרונות עומד 'קיר המנגה', כ-200 מטר מדפים עם 50,000 כרכים, ואפשר לקחת כרך ולשבת. יש גם מדף של תרגומים מרחבי העולם, אז לא חייבים לדעת יפנית.",
-    "לבוקר גשום או לאחר צהריים חם זה פתרון טוב, ובימים יפים אנשים יוצאים עם הספר לדשא שבחוץ. הכרטיס תקף לאותו יום, אפשר לצאת לאכול ולחזור. אם מנגה לא מעניינת אותך, תדלגי בלי להסס.",
-    "בתוך הבניין יש גם בית קפה וחנות, ובחלק מהימים פעילויות או הדגמה של ציירים, תלוי בלוח. באים בשביל המדפים. ביקור שתכננת לשעה נמשך בקלות שלוש.",
-    "ביום שבו הרגליים גמורות מהמקדשים, זו הפעילות הכי נוחה בעיר, ויושבים כמה שרוצים. אם את לומדת שפות, נסי לקרוא כרך שאת כבר מכירה בגרסה היפנית, ותראי כמה מילים את מזהה מהתמונות."
-   ],
-   "story": "במקום עמד בית הספר היסודי טאטסואיקה. כשנסגר, העיר קיוטו נתנה את הבניין ואוניברסיטת סייקה, שיש בה פקולטה למנגה, נתנה את הידע, וב-2006 נפתח כאן המוזיאון. המבנים הישנים רשומים כנכס תרבות, אז את קוראת קומיקס בתוך כיתות ומסדרונות של פעם. באוסף גם מגזינים מהמאה ה-19 וחוברות השאלה מהשנים שאחרי המלחמה.",
-   "do": [
-    {
-     "t": "קיר המנגה",
-     "x": "מתחילים במדפים, ומוצאים את סדרת הילדות שלך."
-    },
-    {
-     "t": "מדף התרגומים",
-     "x": "מנגה בשפות זרות, שם יש מה לקרוא בלי יפנית."
-    },
-    {
-     "t": "התערוכה המתחלפת",
-     "x": "בודקים מה מוצג. זה החלק שבו יש הסברים והקשר."
-    },
-    {
-     "t": "הדשא",
-     "x": "ביום יבש לוקחים כרך החוצה ויושבים."
-    }
-   ],
-   "best": "ביום חול בבוקר. סגור בימי רביעי, ובסופי שבוע המקומות הנוחים תפוסים.",
-   "skip": "לבוא בין 26 בדצמבר ל-6 בינואר, בין 25 ל-29 בינואר או בין 28 ביוני ל-2 ביולי 2027, כי אז סגור.",
-   "crowd": "משפחות ותלמידים מקומיים לצד תיירים זרים שאוהבים אנימה. קהל שקוע וקורא.",
-   "tags": [
-    "מנגה",
-    "גשם"
-   ],
-   "fitWhy": "כיף אם את בעניין, מנוחה מצוינת ביום חם.",
-   "access": "במרכז העיר, הליכה קצרה מתחנת המטרו קאראסומה-אויקה.",
-   "hours": "10:00-17:00, כניסה אחרונה ב-16:30",
-   "closed": "ימי רביעי (מלבד חריגים בלוח השנה) וסגירות שנתיות",
-   "duration": "שעתיים שלוש",
-   "rain": true,
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "sources": [
-    {
-     "title": "京都国際マンガミュージアム - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%9B%BD%E9%9A%9B%E3%83%9E%E3%83%B3%E3%82%AC%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
-     "lang": "ja"
-    },
-    {
-     "title": "開館カレンダー - 京都国際マンガミュージアム",
-     "url": "https://kyotomm.jp/calendar/",
-     "lang": "ja"
-    }
-   ],
-   "tip": "בודקים את לוח הפתיחה באתר לפני שיוצאים, ימי הסגירה משתנים כמה פעמים בשנה."
-  },
-  {
-   "id": "kyoto-sanjokai",
-   "name": {
-    "he": "רחוב הקניות סאנג'ו-קאי",
-    "local": "京都三条会商店街",
-    "en": "Sanjo-kai Shopping Street"
-   },
-   "category": "food",
-   "coords": [
-    35.00856,
-    135.74313
-   ],
-   "address": "京都府京都市中京区三条通",
-   "checked": "2026-12-25",
-   "fame": 2,
-   "touristy": 1,
-   "fit": 4,
-   "effort": "easy",
-   "summary": "800 מטר מקורים של חנויות שכונתיות מדרום לטירת ניג'ו. אוכל זול של תושבים.",
-   "body": [
-    "אחרי הטירה הולכים כמה דקות דרומה ומגיעים לרחוב אחר לגמרי: **קצבים, ירקנים, חנויות אוכל מוכן ואופניים**, תחת גג רציף של כ-800 מטר. קוראים לו 'העיר של 365 ימי שמש', כי גם כשיורד גשם לא נרטבים.",
-    "כאן קונים ארוחת צהריים בחתיכות: משהו מחנות האוכל המוכן, משהו מתוק, ויושבים איפה שמותר. 14:00-21:00 אין כלי רכב ברחוב, אז ההליכה נוחה יותר אחר הצהריים. יש חנויות שפועלות יותר ממאה שנה, לצד בתי קפה ומסעדות שנפתחו בעשור האחרון.",
-    "זה לא אתר, ולא צריך לתכנן כאן כלום. הולכים מקצה לקצה, קוראים שלטים, נכנסים לחנות שנראית מעניינת. מי שרוצה לראות איך נראה יום רגיל בקיוטו תקבל כאן יותר מבנישיקי, ובמחיר נמוך יותר.",
-    "בערב, 16:30-23:00, יש תאורה כחולה לאורך הרחוב, שנוספה בתקופת הקורונה כתודה לצוותים הרפואיים. חלק מהחנויות כבר סגורות אז, אבל מקומות האוכל פתוחים, וזה יכול להיות ערב נוח וזול אם את ישנה באזור."
-   ],
-   "story": "ב-1914 התאגדו כאן 72 חנויות. תחנת ניג'ו הסמוכה הייתה אז התחנה האחרונה של הרכבות מהצפון, והאנשים שירדו ממנה קנו כאן. עד אמצע המאה הקודמת זה היה רחוב של בדים, חוטים וקימונו, ששירת את צובעי היוזן של הסביבה. היום יש בו אוכל יותר מבדים. לפני אולימפיאדת אתונה 2004 התאמנה כאן בימי גשם המרתוניסטית מיזוקי נוגוצ'י, ואחרי שזכתה בזהב ערכו לה מצעד.",
-   "do": [
-    {
-     "t": "ממזרח",
-     "x": "נכנסים מרחוב הוריקאווה והולכים מערבה לכיוון רחוב סנבון."
-    },
-    {
-     "t": "המקדשון",
-     "x": "באמצע הרחוב עומד מקדש קטן של יאסאקה, שאליו חוזרות נושאות הקודש בפסטיבל גיון ב-24 ביולי."
-    },
-    {
-     "t": "חנות החותמות",
-     "x": "אינפו (印舗) חורטת חותמות ביד. אפשר להציץ בימי חול."
-    }
-   ],
-   "eat": [
-    {
-     "he": "ביצה מגולגלת",
-     "local": "だし巻き",
-     "x": "בסוגיאיצ'י (杉市), חנות אוכל מוכן ותיקה, בערך ¥700. סגורה ברביעי."
-    },
-    {
-     "he": "קרפ שומשום",
-     "local": "胡麻くれぇぷ",
-     "x": "בגומה-יה קרפ-דו, עם ירקות קיוטו, בערך ¥430. סגורה בראשון."
-    }
-   ],
-   "best": "אחר הצהריים ביום חול, אחרי 14:00 כשהרחוב בלי רכבים. בראשון חלק מהחנויות סגורות.",
-   "crowd": "תושבי השכונה על אופניים וקצת מבקרים שמגיעים מהטירה.",
-   "tags": [
-    "שוטנגאי",
-    "גשם",
-    "זול",
-    "שכונה"
-   ],
-   "fitWhy": "אוכל מקומי זול ליד אתר גדול, בלי מאמץ.",
-   "access": "כשש עד שמונה דקות ברגל מתחנת ניג'ו-ג'ו מאה, או מתחנת JR ניג'ו.",
-   "duration": "שעה",
-   "rain": true,
-   "hidden": true,
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "sources": [
-    {
-     "title": "京都三条会商店街",
-     "url": "https://www.homes.co.jp/satei/media/entry/list/0006",
-     "lang": "ja"
-    },
-    {
-     "title": "三条通 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9D%A1%E9%80%9A",
-     "lang": "ja"
-    }
-   ],
-   "tip": "אם את מחפשת מזכרת קטנה, קני ביום חול. חלק מהחנויות הוותיקות סגורות בשבת, בראשון ובחגים."
-  },
-  {
-   "id": "kyoto-demachi-masugata",
-   "name": {
-    "he": "שוק דמאצ'י מסוגאטה",
-    "local": "出町桝形商店街",
-    "en": "Demachi Masugata Shopping Street"
-   },
-   "summary": "רחוב חנויות שכונתי ליד תחנת דמאצ'יינאגי, שבקצה שלו חנות ממתקים ותיקה. שם קונים ארוחת בוקר לדרך.",
-   "body": [
-    "רוב מי שמחפשות שוק בקיוטו הולכות לנישיקי. אני הייתי באה לכאן: ארקייד שכונתי באורך **164 מטר עם 44 חנויות**, בעיקר אוכל ובגדים. קונים, מסתכלים על מה שהשכנים לוקחים לארוחת ערב, וממשיכים.",
-    "ליד הרחוב נמצאת דמאצ'י פוטאבה (出町ふたば), חנות ממתקים יפניים ותיקה, ומשם נהר קאמו במרחק כמה דקות. הייתי לוקחת את הקנייה ויושבת על גדת קאמוגאווה. זו עצירה של שעה, טובה לבוקר שבו את ממילא בדרך לצפון העיר.",
-    "אל תצפי לדוכנים לתיירים או להצגה. זה מקום שבו אנשים עושים קניות, וזה הקטע.",
-    "הוא יושב ליד תחנה שממנה יוצאות רכבות לצפון ההרים, אז אפשר לקנות כאן צידה לפני טיול יום. ואם חם או יורד גשם, הגג מאפשר להתמהמה בנוחות. מחנות לחנות אפשר להרכיב ארוחה קטנה לדרך בפחות ממה שעולה ישיבה במסעדה באזור תיירותי."
-   ],
-   "tip": "תביאי מטבעות ושטרות קטנים, בחנות הממתקים אין כרטיסים.",
-   "category": "food",
-   "tags": [
-    "שוק שכונתי",
-    "ממתקים",
-    "בוקר",
-    "מזומן"
-   ],
-   "coords": [
-    35.03028,
-    135.76973
-   ],
-   "address": "京都府京都市上京区出町通今出川上ル青龍町236",
-   "sources": [
-    {
-     "title": "京都の朝: 出町ふたば",
-     "url": "https://ja.kyoto.travel/times/morning/article/single.php?id=589",
-     "lang": "ja"
-    },
-    {
-     "title": "出町ふたば スポット情報",
-     "url": "https://rurubu.jp/andmore/spot/80026099",
-     "lang": "ja"
-    },
-    {
-     "title": "出町商店街 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E7%94%BA%E5%95%86%E5%BA%97%E8%A1%97",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "אוכל ושכונה אמיתית, בלי מאמץ ובזול.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת קייהאן או אייזאן לתחנת דמאצ'יינאגי, ומשם שתי דקות הליכה לחנות הממתקים ולרחוב.",
-   "hours": "חנות פוטאבה: 8:30-17:30",
-   "closed": "פוטאבה: ימי שלישי, ויום רביעי הרביעי בחודש",
-   "duration": "שעה",
-   "hidden": true,
-   "story": "דגים מים יפן הגיעו לבירה בדרך הרים שנקראה 'דרך המקרל' (鯖街道), והיא נגמרה כאן. ליד גשר דמאצ'י עומדת אבן שמציינת את הסוף. הרחוב כפי שהוא היום נולד בשנות ה-20, כשנפתח כאן שוק ומסביבו התקבצו חנויות מזון, ואחרי המלחמה הגיעו לקנות בו אפילו מהכפרים בהרים. ילדי השכונה ציירו את אריחי הדגים שמשובצים במדרכה.",
-   "do": [
-    {
-     "t": "אבן דרך המקרל",
-     "x": "ליד גשר דמאצ'י על הקאמו, לפני שנכנסים לרחוב."
-    },
-    {
-     "t": "לחפש למעלה ולמטה",
-     "x": "מתקרת הארקייד תלוי מקרל ענק, ובמדרכה אריחים שילדים ציירו."
-    },
-    {
-     "t": "תור בפוטאבה",
-     "x": "עומדים, בוחרים ומשלמים במזומן."
-    },
-    {
-     "t": "פיקניק",
-     "x": "לוקחים את הקנייה לגדת הנהר."
-    }
-   ],
-   "eat": [
-    {
-     "he": "ממתקים של פוטאבה",
-     "local": "出町ふたば",
-     "x": "ממתקים יפניים טריים, 8:30-17:30, מזומן בלבד."
-    }
-   ],
-   "best": "בסביבות 10:00, כשגם המוצרים העונתיים כבר מוכנים. בשלישי וברביעי הרביעי בחודש פוטאבה סגורה.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "תושבים שעושים קניות, ובפוטאבה גם יפנים שבאו במיוחד ועומדים בתור.",
-   "rain": true
-  },
-  {
-   "id": "kyoto-tofukuji",
-   "name": {
-    "he": "טופוקוג'י",
-    "local": "東福寺",
-    "en": "Tofuku-ji"
-   },
-   "summary": "מקדש זן ענק עם גשר עץ מעל עמק של עצי אדר. בנובמבר המוני אדם, בשאר השנה מרחבים שקטים ליד תחנת רכבת.",
-   "body": [
-    "טופוקוג'י גדול בממדים שקשה לדמיין מבחוץ: שערים, אולמות וגשרי עץ, ועדיין 25 מקדשי משנה בסביבה. **הכניסה לשטח חופשית**, ומשלמים רק על שני אזורים: גשר צוטנקיו עם אולם המייסד, והגנים שמסביב לבית אב המנזר.",
-    "אם תשאלי אותי מתי, הייתי באה בחודש ירוק וריק ולא בשיא השלכת. בסתיו הגשר מפורסם כל כך שמבקשים לא לעצור עליו לצלם, וכל קטע כרוך בתור. בשאר השנה אפשר לשבת על מרפסת מול גן אבנים ולא לשמוע כלום חוץ מציפורים.",
-    "פושימי אינארי נמצאת תחנה אחת דרומה ברכבת. בוקר של שערים אדומים ואחר כך זן שקט זה שילוב שעובד, בלי לחזור למרכז העיר.",
-    "מה שאני הכי אוהבת בו זה התחושה של מקום עבודה: זה עדיין מנזר שמתאמנים בו, עם אולם מדיטציה ישן ושבילים ארוכים. אם נשאר לך כוח, תסתובבי גם בין מקדשי המשנה בדרך לתחנה. רובם סגורים, והשערים שלהם יפים בלי כרטיס."
-   ],
-   "tip": "בתקופת השלכת כל אחד משני האזורים עולה ¥1,000 ואין כרטיס משולב, אז אם לא בא לך לשלם פעמיים, תבחרי אחד.",
-   "category": "history",
-   "tags": [
-    "זן",
-    "גנים",
-    "שלכת",
-    "שקט"
-   ],
-   "coords": [
-    34.97705,
-    135.77409
-   ],
-   "address": "京都市東山区本町15丁目778",
-   "sources": [
-    {
-     "title": "東福寺 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E7%A6%8F%E5%AF%BA",
-     "lang": "ja"
-    },
-    {
-     "title": "東福寺紅葉ガイド",
-     "url": "https://touchthejapan.jp/2026/10/16/tofukuji-koyo-2026-migoro-haikanryo-tsutenkyo-konzatsu-kaihi-access-guide/",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "היסטוריה וגנים במרחב גדול, ואם לא באים בנובמבר גם בלי דוחק.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת JR נארה או קייהאן לתחנת טופוקוג'י, ומשם כעשר דקות ברגל.",
-   "story": "הרגנט קוג'ו מיצ'יאיה החליט ב-1236 לבנות מקדש משפחתי עם בודהה בגובה של כ-15 מטר, ולקח לו שם משני מקדשי נארה הגדולים, טודאיג'י וקופוקוג'י. הבנייה נמשכה יותר משלושים שנה. בשריפה של 1881 עלה באש הבודהה, ושרדה ממנו יד אחת באורך שני מטרים, שעדיין שמורה במקדש. בשנות ה-70 נמצאה בים ליד קוריאה ספינה טרופה עם תוויות משלוח שנשאו את שם המקדש.",
-   "do": [
-    {
-     "t": "שער סנמון",
-     "x": "מתחילים בשער העצום, אוצר לאומי ששרד את השריפה. עומדים מתחתיו ומסתכלים למעלה."
-    },
-    {
-     "t": "גשר צוטנקיו",
-     "x": "חוצים את העמק ומציצים על צמרות האדר. ממשיכים לאולם המייסד שבצד השני."
-    },
-    {
-     "t": "גן ההוג'ו",
-     "x": "מקיפים את בית אב המנזר. בכל צד יש גן אחר, כולל ריבועים של אבן וטחב."
-    },
-    {
-     "t": "טוסו",
-     "x": "מציצים בבית השימוש העתיק של הנזירים, מבנה שלם שנשאר מימי הביניים."
-    }
-   ],
-   "best": "מחוץ לעונת השלכת, בבוקר של יום חול. בנובמבר צפוף מאוד, ובסתיו שעות הפתיחה מוקדמות יותר.",
-   "fame": 4,
-   "touristy": 2,
-   "crowd": "בנובמבר יפנים מכל המדינה וקבוצות, ובשאר השנה מעט מתפללים, שכנים ומטיילים בודדים.",
-   "skip": "לעמוד בתור לתמונה על הגשר בשיא העונה.",
-   "shot": "מגשר העץ גאאונקיו, בחינם, כשגשר צוטנקיו נמתח מעל העמק."
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "kyoto-toji",
-   "name": {
-    "he": "טוג'י ויריד קובו ב-21 בחודש",
-    "local": "東寺 弘法市",
-    "en": "To-ji and Kobo Market"
-   },
-   "summary": "ב-21 בכל חודש חצר המקדש מתמלאת בכאלף דוכנים של עתיקות, בגדים ישנים, צמחים ואוכל, מתחת לפגודה בת חמש קומות.",
-   "body": [
-    "זה היום שבו הייתי מתכננת את השבוע סביבו. **ב-21 בכל חודש, גם בגשם**, טוג'י הופך לשוק ענק: קימונו יד שנייה, קערות, כלי עץ, עציצים, תפוזים, אפרסמון מיובש וחמוצים. יש דוכנים שמוכרים בגדים במחירים מצחיקים, ויש עתיקות במחיר של ממש.",
-    "==אם ה-21 נופל לך בקיוטו, זה הבוקר לקום אליו.== בבוקר ההיצע מלא יותר, ואחר הצהריים מתחילים לארוז.",
-    "בשאר ימי החודש זה מקדש רגוע ליד תחנת הרכבת הראשית, עם הפגודה שרואים מהשינקנסן. מי שלא הגיעה ב-21 תמצא ביום ראשון הראשון בחודש יריד עתיקות קטן יותר, שנקרא כאן 'שוק הגרוטאות', והשם הזה כבר מספיק כדי שאלך.",
-    "אל תתכנני ביריד כלום מלבד להסתובב. זה מסוג הבקרים שבהם נכנסים לחפש קערה ויוצאים עם חצי קילו פרי מיובש וחולצה כחולה. בצד, ליד הבריכה, אפשר לשבת ולאכול את השלל לפני שממשיכים, ומשם גם רואים כמה גדולה הפגודה ביחס לאנשים."
-   ],
-   "tip": "קחי מטבעות ושטרות של ¥1,000 ושקית מתקפלת. כלי חרס תבקשי לעטוף בנייר לפני שאת דוחפת לתיק.",
-   "category": "shop",
-   "tags": [
-    "יריד",
-    "ה-21 בחודש",
-    "עתיקות",
-    "פגודה"
-   ],
-   "coords": [
+   "en": "To-ji and Kobo Market",
+   "local": "東寺 弘法市",
+   "he": "טוג'י ויריד קובו ב-21 בחודש",
+   "ll": [
     34.98036,
     135.74769
    ],
+   "cat": "shop",
+   "art": "palace",
    "address": "京都市南区九条町1",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 5,
+   "rank": 10,
+   "short": "Flea market under a pagoda on the 21st",
+   "desc": "On the 21st of every month, rain or shine, To-ji becomes a market of about a thousand stalls: secondhand kimono, bowls, plants, dried fruit, pickles and real antiques. If the date falls in your visit, plan around it. Other days it is a calm temple.",
+   "do": [
+    {
+     "t": "Five-storey pagoda",
+     "x": "The symbol of the city's south; look up first."
+    },
+    {
+     "t": "Compare first",
+     "x": "Walk the rows before buying, as the same item appears at different prices."
+    },
+    {
+     "t": "Lecture Hall",
+     "x": "With a ticket, see Heian period statues arranged like a map of the Buddhist world."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Dried persimmon",
+     "local": "干し柿",
+     "x": "At the fruit stalls, beside oranges from Wakayama and Kyoto pickles."
+    }
+   ],
+   "story": "When the city was founded in the late 8th century, two state temples were planned beside the southern gate, and only this eastern one survives. In 823 Emperor Saga gave it to Kukai, founder of Shingon. His death date, the 21st, became a monthly memorial and then a market.",
+   "best": "On the 21st, 8:00 to 11:00. January and December are especially crowded.",
+   "tip": "Bring coins, ¥1,000 notes and a folding bag. Ask for pottery to be wrapped. A smaller antiques fair runs the first Sunday.",
+   "skip": "Buying at the first stall by the gate. There is more to compare further in.",
+   "getThere": "About 10 minutes' walk from Kintetsu Toji station, or 15 from Kyoto station.",
+   "hours": "Market on the 21st, about 8:00-16:00",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": null,
+   "warn": null,
    "sources": [
     {
      "title": "東寺 - Wikipedia",
@@ -1181,86 +974,67 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "שוק, היסטוריה ומציאות יד שנייה במקום אחד. זה בדיוק היום שלך, אם התאריך מסתדר.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "kyoto-nanzenji",
+   "en": "Nanzen-ji and Keage Incline",
+   "local": "南禅寺・蹴上インクライン",
+   "he": "ננזנג'י ומסילת קאגה",
+   "ll": [
+    35.01198,
+    135.79439
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "京都市左京区南禅寺福地町86",
    "months": [
     1,
     2,
     3,
     4,
     5,
-    6,
-    7,
-    8,
-    9,
     10,
     11,
     12
    ],
-   "access": "כעשר דקות ברגל מתחנת טוג'י בקו קינטצו, או כרבע שעה מתחנת קיוטו.",
-   "story": "כשהעיר הוקמה בסוף המאה ה-8 תוכננו שני מקדשי מדינה משני צידי השער הדרומי, מזרחי ומערבי. רק המזרחי שרד. ב-823 מסר אותו הקיסר סאגה לקוקאי, הנזיר שייסד את אסכולת שינגון ומוכר כקובו דאישי. יום מותו, ה-21, הפך ליום זיכרון חודשי, ומשם צמח היריד שנושא את שמו.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 600,
+   "fame": 4,
+   "fit": 4,
+   "rank": 11,
+   "short": "Huge gate, brick aqueduct and old railway",
+   "desc": "Three very different things minutes apart: a giant wooden gate you can climb, a red brick aqueduct crossing a Zen compound, and an abandoned incline railway you can walk between the sleepers. The grounds are free. If you pay once, choose the garden.",
    "do": [
     {
-     "t": "פגודת חמש הקומות",
-     "x": "קודם מרימים עיניים אליה. זה סמל של דרום העיר."
+     "t": "The incline",
+     "x": "About 640 metres, gently sloped. Boats were once hauled up it on wheeled cradles."
     },
     {
-     "t": "סיבוב ראשון",
-     "x": "עוברים על השורות בלי לקנות ומשווים. יש כאלף דוכנים, ואותו פריט חוזר במחירים שונים."
+     "t": "Under the aqueduct",
+     "x": "Walk beneath the arches, then climb to see water flowing on top."
     },
     {
-     "t": "אולם ההרצאות",
-     "x": "אם קנית כניסה, מחכה בפנים קהל של פסלים מתקופת הייאן שמסודרים כמו מפה של העולם הבודהיסטי."
-    },
-    {
-     "t": "דוכני האוכל",
-     "x": "מסיימים בחמוצים ובפרי מיובש שאפשר לקחת הביתה."
+     "t": "Hojo garden",
+     "x": "Sit facing rocks and gravel, then see rooms with painted doors."
     }
    ],
-   "best": "ב-21 בין 8:00 ל-11:00. היריד נמשך עד בערך 16:00, ובינואר ובדצמבר צפוף במיוחד.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "ביום היריד מקומיים מבוגרים, סוחרי עתיקות ותיירים. בשאר החודש שקט.",
-   "hours": "יריד: ב-21 בחודש, בערך 8:00-16:00",
-   "eat": [
-    {
-     "he": "אפרסמון מיובש",
-     "local": "干し柿",
-     "x": "בדוכני הפירות ביריד, לצד תפוזים מוואקאיאמה וחמוצים של קיוטו."
-    }
-   ],
-   "skip": "לקנות בדוכן הראשון ליד השער. ככל שנכנסים פנימה יש יותר מבחר להשוות.",
-   "shot": "הפגודה מעל גגות הדוכנים. מהצד של הבריכה היא נקייה מאוהלים."
-  },
-  {
-   "id": "kyoto-nanzenji",
-   "name": {
-    "he": "ננזנג'י ומסילת קאגה",
-    "local": "南禅寺・蹴上インクライン",
-    "en": "Nanzen-ji and Keage Incline"
-   },
-   "summary": "שער עץ עצום, אמת מים מלבנים אדומות בתוך מתחם זן, ומסילה ישנה שעליה פעם גררו סירות. אחר צהריים שלם בהליכה קלה.",
-   "body": [
-    "שלושה דברים שונים מאוד במרחק של כמה דקות. **שער סנמון** שאפשר לעלות לקומה שלו, **אמת המים סוירוקאקו** מלבנים אדומות שחוצה את המתחם כאילו נפלה מאירופה, ומסילת קאגה הנטושה שהולכים עליה בין האדנים.",
-    "הסדר שלי: לצאת בתחנת קאגה, ללכת על המסילה, לעבור דרך המנהרה הקטנה מלבנים שמקצרת למקדש, ואז השער והאמה. השטח הפתוח לא עולה כסף. משלמים על השער ועל גן אב המנזר, ¥600 כל אחד, ואם בוחרים רק אחד, אני בעד הגן.",
-    "בסתיו הדרך מהאוטובוסים נתקעת, אז בואי במטרו. בקצה הצפוני של המתחם מתחבר הדרום של דרך הפילוסופים, למי שנשאר כוח.",
-    "קל להיתקע כאן יותר ממה שתכננת. יש משהו מצחיק בקשתות אירופאיות בין אורנים יפניים, וזה מקום טוב לראות איך העיר ניסתה להתקדם בלי לפרק את מה שהיה. אם יורד גשם קל, הלבנים מקבלות צבע עמוק יותר."
-   ],
-   "tip": "אמת המים והשטח פתוחים גם אחרי שהאולמות נסגרים, אז אפשר להשאיר אותם לסוף.",
-   "category": "history",
-   "tags": [
-    "זן",
-    "אדריכלות",
-    "הליכה",
-    "צילום"
-   ],
-   "coords": [
-    35.01198,
-    135.79439
-   ],
-   "address": "京都市左京区南禅寺福地町86",
+   "eat": [],
+   "story": "Retired emperor Kameyama had a palace here. Tradition says ghosts troubled his nights until an old monk arrived with his pupils, sat, meditated and swept, and they vanished. It became a temple in 1291. The aqueduct was built through it in 1888 despite fears for the view.",
+   "best": "Early, not at weekends. Blossom crowds the incline, and autumn leaves crowd everything.",
+   "tip": "Take the subway in autumn, when buses jam. The grounds and aqueduct stay open after the halls close, so save them for last.",
+   "skip": "Climbing the gate if steep stairs are hard for you.",
+   "getThere": "Tozai subway line to Keage (蹴上), then 5 to 10 minutes on foot.",
+   "hours": "8:40-17:00, December to February to 16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Grounds free, gate ¥600, Hojo garden ¥600",
+   "time": "an afternoon",
+   "warn": null,
    "sources": [
     {
      "title": "南禅寺 - Wikipedia",
@@ -1278,420 +1052,70 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "מקדש, הנדסה ישנה והליכה נוחה, בלי חובה לשלם.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "מטרו קו טוזאי לתחנת קאגה (蹴上), וכחמש עד עשר דקות ברגל.",
-   "story": "הקיסר הפורש קאמיאמה גר כאן בארמון. לפי המסורת הטרידו אותו בלילות רוחות, עד שנזיר זקן הגיע עם תלמידיו, ישב, מדט וטאטא, והן נעלמו. ב-1291 הפך הארמון למקדש, והוא דורג מעל כל חמשת מקדשי הזן הגדולים. ב-1888 העבירו בתוכו את תעלת ביווה על אמת מים, למרות טענות שזה יהרוס את הנוף. היום זו אחת התמונות המוכרות של העיר.",
-   "do": [
-    {
-     "t": "המסילה",
-     "x": "כ-640 מטר בשיפוע מתון. סירות עלו כאן על עגלות שנמשכו בכבלים."
-    },
-    {
-     "t": "שער סנמון",
-     "x": "חולצים נעליים ועולים במדרגות תלולות לקומה העליונה, עם מבט על העיר."
-    },
-    {
-     "t": "אמת המים",
-     "x": "הולכים מתחת לקשתות, ואז עולים לראות את המים זורמים למעלה."
-    },
-    {
-     "t": "גן ההוג'ו",
-     "x": "יושבים על המרפסת מול אבנים וחצץ, ואחר כך עוברים לחדרים עם דלתות מצוירות."
-    }
-   ],
-   "best": "כדאי להקדים, ולא בסוף שבוע. בפריחה המסילה עמוסה, ובשלכת כל האזור.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "זוגות בקימונו על המסילה, צלמים מתחת לקשתות, ויפנים ותיירים במקדש.",
-   "price": "השטח חינם. שער ¥600, גן ההוג'ו ¥600",
-   "priceAmount": 600,
-   "hours": "8:40-17:00, מדצמבר עד פברואר עד 16:30",
-   "skip": "העלייה לשער אם מדרגות תלולות קשות לך. על הנוף אפשר לוותר, על הגן פחות.",
-   "shot": "מתחת לקשתות של אמת המים, מהצד, כשהן חוזרות זו בתוך זו."
-  },
-  {
-   "id": "kyoto-chionin",
-   "name": {
-    "he": "צ'יון-אין",
-    "local": "知恩院",
-    "en": "Chion-in"
-   },
-   "summary": "מקדש ראשי של אסכולת הארץ הטהורה, עם שער עץ ענק ואולמות שנכנסים אליהם בחינם. צמוד לפארק מרויאמה.",
-   "body": [
-    "אחרי שמשלמים בכל מקום, זו הפתעה נעימה: **השטח והאולמות הגדולים פתוחים בחינם**. חולצים נעליים, נכנסים לאולם המייסד, יושבים על הטאטאמי ושומעים נזירים מדקלמים. זה מקדש שמתפללים בו ממש, ולא רק מצלמים.",
-    "השער בכניסה הוא מהסוג שגורם להרגיש קטנה, והמדרגות שאחריו תלולות. יש דרך מתונה יותר בצד, ואין שום בושה לקחת אותה.",
-    "בתשלום נפרד יש שני גנים, ולפעמים פותחים את קומת השער. אני הייתי נשארת באולמות. אחר כך יוצאים דרומה אל פארק מרויאמה ומקדש יאסאקה, ומשם כבר גיון. בפריחה הפארק הוא מסיבה של יריעות כחולות ופנסים, ובשאר השנה ספסל טוב לאכול עליו משהו מהקונביני.",
-    "אני חושבת שזה המקדש שבו הכי קל להרגיש שאת לא בדרך. אף אחד לא מזרז, הרצפה חמה מהשמש בבקרים טובים, ומי שיושב לידך כנראה בא להתפלל על מישהו. תתנהגי בהתאם ותקבלי רבע שעה שלא קונים בשום מקום."
-   ],
-   "tip": "אם את רוצה לשבת בפנים בשקט, תשבי מאחור ובצד, ואל תצלמי בתוך האולמות בלי לבדוק את השלטים.",
-   "category": "history",
-   "tags": [
-    "חינם",
-    "אולמות",
-    "שער",
-    "מרויאמה"
-   ],
-   "coords": [
-    35.00521,
-    135.7834
-   ],
-   "address": "京都市東山区林下町400",
-   "sources": [
-    {
-     "title": "知恩院 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E6%81%A9%E9%99%A2",
-     "lang": "ja"
-    },
-    {
-     "title": "Chion-in - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Chion-in",
-     "lang": "en"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "היסטוריה ואווירה אמיתית בלי לשלם, ליד גיון.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "כ-13 דקות ברגל מתחנת היגאשיאמה, או באוטובוס לתחנת צ'יון-אין מאה (知恩院前).",
-   "story": "הונן לימד שמספיק לקרוא בשמו של בודהה אמידה כדי להיוולד בגן העדן המערבי, רעיון שפתח את הדת לאנשים בלי לימודים ובלי כסף. כאן חי את שנותיו האחרונות ומת. המבנים הגדולים של היום נבנו בתקופת אדו, בתמיכת משפחת טוקוגאווה. לפי הסיפורים של המקדש, מטרייה תקועה מתחת לגג מאז הבנייה, והיא אחת משבע התעלומות שלו.",
-   "do": [
-    {
-     "t": "שער סנמון",
-     "x": "עומדים מתחתיו ומעריכים את הגודל לפני המדרגות."
-    },
-    {
-     "t": "אולם המייסד",
-     "x": "חולצים נעליים, יושבים בצד ומקשיבים."
-    },
-    {
-     "t": "המטרייה",
-     "x": "מתחת למרזב בחזית האולם מחפשים את המטרייה הישנה."
-    },
-    {
-     "t": "הפעמון הגדול",
-     "x": "עולים לצריף הפעמון. בליל ראש השנה צוות נזירים שלם מצלצל בו."
-    }
-   ],
-   "best": "בוקר, כשיש תפילה באולם ומעט אנשים.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "מאמינים מבוגרים, משפחות יפניות ומעט תיירים זרים יחסית לקיומיזו.",
-   "price": "השטח חינם, גנים בתשלום",
-   "rain": true
-  },
-  {
-   "id": "kyoto-kenninji",
-   "name": {
-    "he": "קנינג'י",
-    "local": "建仁寺",
-    "en": "Kennin-ji"
-   },
-   "summary": "מקדש זן ותיק בתוך גיון: אלי הרוח והרעם, זוג דרקונים על תקרה וגנים שקטים, כמה דקות מהרחוב הכי עמוס.",
-   "body": [
-    "עומדים בסוף האנאמיקוג'י, בין קבוצות שמחפשות מאיקו, עוברים שער, ופתאום שקט. **זה מקדש הזן הוותיק של קיוטו**, והיום הוא בעיקר מקום לראות אמנות כשיושבים על הרצפה.",
-    "שני דברים מחכים: ==התקרה עם שני הדרקונים== באולם הדהרמה, שאפשר להסתכל עליה עד שהצוואר כואב, ואלי הרוח והרעם של הצייר טווארייה סוטאצו, ירוק ולבן על זהב. הדמויות האלה מוכרות כמעט לכל יפני, ויש בהן משהו מצחיק ופרוע שלא מצפים לו ממקדש.",
-    "בתוך המתחם אפשר לטייל בגרביים בין חדרים וגנים, וזה פתרון טוב לגשם. מי שלא מתחברת לציור תסתפק בשטח הפתוח, שלא עולה כלום, ותמשיך לארוחת ערב.",
-    "אם את בוחרת רק מקדש זן אחד בגיון, זה הוא. אין כאן נוף ענק או עונה שחייבים לתפוס: הדרקונים נמצאים על התקרה בינואר ובאוגוסט. הייתי שומרת אותו כקלף ליום שבו מזג האוויר מקלקל תוכנית אחרת, וזה קורה."
-   ],
-   "tip": "קנינג'י נוח לחבר לערב בגיון: קודם המקדש באור יום, ואחר כך יוצאים מהשער הצפוני ישר להאנאמיקוג'י.",
-   "category": "art",
-   "tags": [
-    "זן",
-    "אמנות",
-    "דרקונים",
-    "גיון"
-   ],
-   "coords": [
-    35.00099,
-    135.77366
-   ],
-   "address": "京都市東山区小松町584",
-   "sources": [
-    {
-     "title": "建仁寺 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%BB%BA%E4%BB%81%E5%AF%BA",
-     "lang": "ja"
-    },
-    {
-     "title": "Kennin-ji - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Kennin-ji",
-     "lang": "en"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "אמנות והיסטוריה מתחת לגג, צמוד למקום שתלכי אליו ממילא.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "כשבע דקות ברגל מתחנת גיון-שיג'ו, או כעשר מקוואראמאצ'י.",
-   "story": "אייסאי נסע פעמיים לסין וחזר עם אסכולת רינזאי של הזן, ולפי המסורת גם עם זרעי תה והרגל לשתות אותו. ב-1202 ייסד כאן מקדש בחסות השוגון מינאמוטו נו יורייה. המקומיים קוראים לו בחיבה קנן-סאן. חלקים גדולים מהאדמות שלו הוחרמו במאה ה-19, ועליהן עומד היום חלק מרובע הגיישות.",
-   "do": [
-    {
-     "t": "אלי הרוח והרעם",
-     "x": "מחפשים את המסך הזהוב עם שתי הדמויות, בתחילת המסלול."
-    },
-    {
-     "t": "הגנים",
-     "x": "יושבים על המרפסת בין הגנים. בגן אחד שלוש צורות בסיסיות: עיגול, משולש וריבוע."
-    },
-    {
-     "t": "תקרת הדרקונים",
-     "x": "נכנסים לאולם הדהרמה ומרימים ראש. הדרקונים צוירו ליובל ה-800."
-    },
-    {
-     "t": "השער הדרומי",
-     "x": "יוצאים או נכנסים דרכו כדי להרגיש את המעבר מהרחוב."
-    }
-   ],
-   "best": "בבוקר, לפני שגיון מתעוררת, או ביום גשום.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "יפנים ותיירים שמגיעים מגיון, ובבוקר כמעט ריק.",
-   "rain": true,
-   "skip": "מקדשי המשנה שמסביב, אלא אם אחד מהם פתוח לתערוכה שמעניינת אותך."
-  },
-  {
-   "id": "kyoto-pontocho",
-   "name": {
-    "he": "פונטוצ'ו וגדת קאמוגאווה",
-    "local": "先斗町・鴨川",
-    "en": "Pontocho and Kamogawa"
-   },
-   "summary": "סמטה צרה של פנסים ומסעדות במקביל לנהר, ועל הגדה למטה יושבים בחינם. הערב הזול והיפה של קיוטו.",
-   "body": [
-    "פונטוצ'ו היא **סמטת אבן של כ-500 מטר** בין הרחוב לנהר, ברוחב של כמעט שתי מטריות. משני הצדדים בתי תה, מסעדות וברים, עם פנסים שמצוירת עליהם ציפור קטנה. חלק מהמקומות יקרים מאוד ולא מקבלים אורחים מזדמנים, אז קוראים את התפריט בחוץ לפני שנכנסים.",
-    "התוכנית שאני אוהבת: לעבור את הסמטה מקצה לקצה, לקנות משהו לאכול בקונביני, ולרדת לגדת קאמוגאווה. שם יושבים זוגות, סטודנטים ונגני גיטרה, ואף אחד לא דורש להזמין משקה. זה אחד המקומות הטובים בעיר להרגיש שאת גרה בה.",
-    "בקיץ מסעדות בצד המזרחי פותחות מרפסות עץ מעל הנהר. חם, אבל זה המראה של קיץ בקיוטו.",
-    "אני לא מנסה להכניס אותך למסעדת קאיסקי. הכיף כאן הוא להציץ: וילון בד זז, מישהו בקימונו ממהר, ריח של שיפודים. שני מעברים בסמטה ואז ישיבה ארוכה ליד המים, זה ערב שלם שעולה כמו ארוחה מהמכולת."
-   ],
-   "tip": "במסעדות כאן לפעמים מוסיפים דמי שולחן או מנת פתיחה בתשלום. תשאלי לפני שיושבים.",
-   "category": "night",
-   "tags": [
-    "ערב",
-    "נהר",
-    "סמטה",
-    "חינם"
-   ],
-   "coords": [
-    35.00797,
-    135.77111
-   ],
-   "address": "京都市中京区先斗町",
-   "sources": [
-    {
-     "title": "先斗町 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%85%88%E6%96%97%E7%94%BA",
-     "lang": "ja"
-    },
-    {
-     "title": "Ponto-chō - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Ponto-ch%C5%8D",
-     "lang": "en"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "ערב עם אוכל, נהר ופנסים, שאפשר לעשות כמעט בלי כסף.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "מתחנות גיון-שיג'ו או קוואראמאצ'י, שתי דקות ברגל אל הפתח הדרומי.",
-   "story": "השם כנראה לא יפני במקור, ויש כמה הסברים לו. הרובע הוא אחד מחמשת רובעי הגיישות של קיוטו, וסימנו הוא ציפור החופית של נהר קאמו, שעוצב ב-1872 לקראת מופע הריקוד הראשון של הגייקו כאן. הציפורים כמעט נעלמו מהנהר, אבל ממשיכות להופיע על כל פנס. הכבלים החשמליים הוטמנו ב-2021, ומאז רואים את השמיים.",
-   "do": [
-    {
-     "t": "הכניסה מסאנג'ו",
-     "x": "מתחילים מדרום לרחוב סאנג'ו והולכים דרומה עד שיג'ו."
-    },
-    {
-     "t": "תיאטרון הריקוד",
-     "x": "בקצה הצפוני עומד אולם הקאבורנג'ו משנות ה-20, שנראה מרשים במיוחד מצד הנהר."
-    },
-    {
-     "t": "סמטאות הרוחב",
-     "x": "מציצים בסדקים הצרים שמחברים לרחוב קייאמאצ'י."
-    },
-    {
-     "t": "הגדה",
-     "x": "יורדים למדרגות ליד גשר שיג'ו ויושבים מול המים."
-    }
-   ],
-   "best": "בין הדמדומים ל-21:00. בסופי שבוע ובקיץ הגדה מלאה.",
-   "fame": 3,
-   "touristy": 4,
-   "crowd": "תיירים זרים בסמטה, ועל הגדה בעיקר צעירים מקומיים. זה מאזן את התחושה.",
-   "price": "ההליכה חינם",
-   "priceAmount": 0,
-   "skip": "להיכנס למקום שאין לו תפריט עם מחירים בחוץ.",
-   "shot": "באמצע הסמטה אחרי שנדלקים הפנסים, כשהאבן רטובה אם יש מזל.",
-   "safety": "הסמטה מוארת ומלאה בערב. ממי שמזמין מהמדרכה לבר ברחובות שממערב, פשוט ממשיכים ללכת."
-  },
-  {
-   "id": "kyoto-railway-museum",
-   "name": {
-    "he": "מוזיאון הרכבות",
-    "local": "京都鉄道博物館",
-    "en": "Kyoto Railway Museum"
-   },
-   "summary": "קטרי קיטור בסככה עגולה, רכבות מהירות שאפשר להתקרב אליהן ונסיעה קצרה ברכבת קיטור. יום גשם עם חיוך.",
-   "body": [
-    "לא חייבים להיות חובבת רכבות. זה אולם ענק, כ-31,000 מטר רבוע, עם **קטרים אמיתיים, קרונות ישנים ודגמים שזזים**, והרבה דברים שמותר לגעת בהם. יש גם קרונות מסעדה שמורים, שמראים איך אכלו פעם בדרכים.",
-    "החלק החביב עליי הוא מתחם קטרי הקיטור הישן: בניין בצורת מניפה סביב משטח מסתובב, שעדיין משמש כסדנה. משם יוצאת רכבת קיטור לנסיעה קצרה, בתשלום נפרד, עם עשן וריח פחם.",
-    "זה מקום של משפחות, וילדים רצים בכל פינה. אם זה מפריע, בואי ביום חול אחר הצהריים. אם לא, זו הפוגה טובה ביום שבו עוד מקדש אחד זה יותר מדי.",
-    "בפינת הדגמים יש הופעות של רכבות זעירות שנוסעות בין גבעות, וגם מבוגרים עומדים שם עם הפה פתוח. מי שרוצה לאכול יכולה לשבת מול חלון שפונה אל הפסים האמיתיים. זה מסוג המקומות שמגיעים אליהם בציניות ויוצאים עם תמונה של קטר."
-   ],
-   "tip": "את כרטיס הנסיעה ברכבת הקיטור קונים בנפרד בתוך המוזיאון, אז בררי על השעות כשנכנסים.",
-   "category": "games",
-   "tags": [
-    "רכבת",
-    "קיטור",
-    "גשם",
-    "משפחות"
-   ],
-   "coords": [
-    34.9872,
-    135.7425
-   ],
-   "address": "京都市下京区観喜寺町",
-   "sources": [
-    {
-     "title": "京都鉄道博物館 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E9%89%84%E9%81%93%E5%8D%9A%E7%89%A9%E9%A4%A8",
-     "lang": "ja"
-    },
-    {
-     "title": "京都鉄道博物館 - るるぶ",
-     "url": "https://rurubu.jp/andmore/spot/80097011",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "כיף ושונה, אבל אם רכבות לא מדברות אלייך עדיף שוק.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "שתי דקות מתחנת JR אומקוג'י-קיוטו-נישי, או כ-20 דקות ברגל מתחנת קיוטו.",
-   "story": "ב-2016 חיברו כאן שני מוסדות: מוזיאון התחבורה של אוסקה, שנסגר, ומוזיאון קטרי הקיטור של אומקוג'י שפעל במקום. אחרי האיחוד הוא נפתח כמוזיאון הרכבות הגדול ביפן באותו זמן. באוסף יש לא מעט קטרים שנושאים את המספר הראשון בסדרה שלהם, כלומר האב-טיפוס שממנו יצאו כל השאר.",
-   "do": [
-    {
-     "t": "הטיילת",
-     "x": "בכניסה עומדים זה ליד זה קטר, רכבת מהירה ישנה ורכבת לילה."
-    },
-    {
-     "t": "מתחת לקטר",
-     "x": "באולם הראשי יש מקום לרדת ולראות קטר מלמטה."
-    },
-    {
-     "t": "המרפסת",
-     "x": "מהגג רואים את השינקנסן האמיתי עובר, ואת הפגודה של טוג'י."
-    },
-    {
-     "t": "מתחם הקיטור",
-     "x": "מסיימים בסככה העגולה ובנסיעה ברכבת הקיטור."
-    }
-   ],
-   "best": "אחרי 13:00 ביום חול, כשקבוצות בתי הספר מתחילות להתפזר.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "בעיקר משפחות יפניות וחובבי רכבות. מעט תיירים זרים.",
-   "price": "¥1,900 בקופה ממרץ 2027, ובקנייה מראש פחות",
-   "priceAmount": 1900,
-   "hours": "10:00-17:00, כניסה אחרונה ב-16:30",
-   "closed": "ימי רביעי, חוץ מחגים וחופשות בתי הספר",
-   "rain": true,
-   "duration": "שעתיים שלוש"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "kyoto-imperial-palace",
-   "name": {
-    "he": "הארמון הקיסרי והפארק סביבו",
-    "local": "京都御所・京都御苑",
-    "en": "Kyoto Imperial Palace"
-   },
-   "summary": "הבית של קיסרי יפן במשך מאות שנים, בלב פארק רחב. נכנסים בחינם ובלי להזמין, והולכים בקצב שלך.",
-   "body": [
-    "מי שאוהבת ארמונות צריכה לדעת דבר אחד: כאן **לא נכנסים לחדרים**. מקיפים את הבניינים מבחוץ, מציצים דרך דלתות פתוחות אל אולם הטקסים, ורואים גגות קליפת עץ, חצרות חצץ וגן עם בריכה. זה ארמון מאופק, ההפך מהזהב של ניג'ו.",
-    "היתרון הוא שזה חינם ונינוח. נכנסים בשער המערבי סיישומון, עוברים בדיקת תיק, מקבלים תג ומטיילים בערך שעה. מסביב משתרע פארק קיוטו-גיואן, עם עצים ותיקים ושבילי חצץ רחבים שאנשים חוצים באופניים.",
-    "שימי לב לשעות: בחורף סוגרים מוקדם מאוד. אם את צריכה לבחור בינו לניג'ו, אני הייתי בוחרת בניג'ו, ושומרת את הארמון ליום שבו בא לך ללכת לאט.",
-    "תסתכלי על הגגות. הם עשויים שכבות של קליפת עץ, עבות ומעוגלות, ומי שמכירה את הגגות של ארמונות סיאול תשים לב מיד כמה הגישה אחרת: פחות צבע, יותר עץ חשוף וחצץ. ההשוואה הזאת לבדה שווה את הסיבוב."
-   ],
-   "tip": "החצץ עמוק ומאט את ההליכה. נעליים סגורות עדיפות כאן על סנדלים.",
-   "category": "history",
-   "tags": [
-    "ארמון",
-    "קיסרים",
-    "פארק",
-    "חינם"
-   ],
-   "coords": [
+   "en": "Kyoto Imperial Palace",
+   "local": "京都御所・京都御苑",
+   "he": "הארמון הקיסרי והפארק סביבו",
+   "ll": [
     35.0253,
     135.7622
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "京都市上京区京都御苑",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 4,
+   "fit": 4,
+   "rank": 12,
+   "short": "Restrained emperors' palace in a wide park",
+   "desc": "Home of emperors for centuries, free and unbooked. You don't go into rooms: you walk around, glimpse the ceremonial hall and see bark roofs, gravel courts and a pond garden. If you must choose between this and Nijo, take Nijo.",
+   "do": [
+    {
+     "t": "Seishomon gate",
+     "x": "Sign in at the west gate, pass the bag check and collect a badge."
+    },
+    {
+     "t": "Shishinden",
+     "x": "The ceremonial hall, in a white gravel court with a red gate."
+    },
+    {
+     "t": "Oike garden",
+     "x": "A pond with a pebble shore and bridge, the softest corner."
+    }
+   ],
+   "eat": [],
+   "story": "Emperors lived here from 1337 to 1869. The city's original palace was about 1.7 kilometres west, and this temporary residence became permanent. It burned repeatedly; today's buildings date to 1855. When Emperor Meiji moved to Tokyo, the nobles' land around became a park.",
+   "best": "A morning, especially in spring when trees in the north of the park bloom, or autumn.",
+   "tip": "Wear closed shoes, as the deep gravel slows you. It shuts very early in winter.",
+   "skip": "Expecting decorated interiors. That is what Nijo is for.",
+   "getThere": "Karasuma subway line to Imadegawa, then 5 to 10 minutes on foot.",
+   "hours": "April to August 9:00-17:00, March and September 9:00-16:30, October to February 9:00-16:00",
+   "closed": "Mondays, New Year and event days",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "Free",
+   "time": "1 to 1.5 hours",
+   "warn": null,
    "sources": [
     {
      "title": "京都御所 - Wikipedia",
@@ -1704,169 +1128,66 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "ארמון אמיתי בחינם ושטוח, אבל רק מבחוץ.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "מטרו קו קאראסומה לתחנת אימאדגאווה, ומשם כ-5 עד 10 דקות ברגל אל השער.",
-   "story": "מ-1337 ועד 1869, כ-530 שנה, ישבו כאן הקיסרים. הארמון המקורי של העיר היה בכלל כ-1.7 קילומטר מערבה, וזה היה בית זמני שהפך קבוע. הוא נשרף ונבנה שוב ושוב, והמבנים שרואים היום הם מ-1855. כשהקיסר מייג'י עבר לטוקיו, העיר התרוקנה מאצילים, והשטח שבו גרו הפך לפארק.",
-   "do": [
-    {
-     "t": "שער סיישומון",
-     "x": "נרשמים בשער המערבי ועוברים בדיקה. בפנים יש פינת מנוחה עם חוברות."
-    },
-    {
-     "t": "שישינדן",
-     "x": "אולם הטקסים, מוקף חצר חצץ לבן ושער אדום."
-    },
-    {
-     "t": "גן אויקה",
-     "x": "בריכה עם חוף חלוקים וגשר. הפינה הכי רכה בכל המתחם."
-    },
-    {
-     "t": "הפארק",
-     "x": "יוצאים ומשוטטים בין העצים. בדרום יש בריכות ובתי אצולה לשעבר."
-    }
-   ],
-   "best": "בוקר, במיוחד באביב כשהעצים בצפון הפארק פורחים, ובסתיו.",
-   "fame": 4,
-   "touristy": 2,
-   "crowd": "תיירים זרים ויפנים בסיור רגוע, ובפארק תושבים עם כלבים ואופניים.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "אפריל עד אוגוסט 9:00-17:00, מרץ וספטמבר 9:00-16:30, אוקטובר עד פברואר 9:00-16:00",
-   "closed": "ימי שני, ראש השנה וימי אירועים",
-   "duration": "שעה עד שעה וחצי",
-   "skip": "לצפות לאולמות מעוטרים מבפנים. בשביל זה יש את ניג'ו."
-  },
-  {
-   "id": "kyoto-fushimi-sake",
-   "name": {
-    "he": "רובע הסאקה של פושימי ופונדק טראדאיה",
-    "local": "伏見酒蔵・寺田屋",
-    "en": "Fushimi Sake District and Teradaya"
-   },
-   "summary": "מבשלות סאקה מעץ לאורך תעלה, מוזיאון עם טעימות ופונדק שקשור לסמוראי המפורסם ביותר. ורוב הקהל לא מגיע עד לכאן.",
-   "body": [
-    "אחרי פושימי אינארי כמעט כולם חוזרים לעיר. אני הייתי ממשיכה דרומה. כאן יש **רחובות של מחסני סאקה בחיפוי עץ**, תעלה עם ערבות ושכונה שחיה מהענף הזה מאות שנים.",
-    "העוגן הוא מוזיאון אוקורה של גקקייקאן, במבשלה מ-1909: כלי עבודה ישנים, הסבר על התהליך ופינת טעימות. אם את לא שותה, התעלה והבניינים מספיקים בהחלט.",
-    "כמה דקות משם עומד טראדאיה, פונדק סירות שבו הותקף סאקאמוטו ריומה, גיבור שיפנים מכירים מסדרות ומנגה. מראים בו חורי ירי וסימני חרב, אבל מומחים טוענים שהבניין נבנה מחדש אחרי התקופה.",
-    "כאן הייתי הולכת בלי מפה. הרחובות ישרים, התעלה מכוונת, ובין המחסנים יש חנויות של תושבים שלא מחכים לאף קבוצה. אם אחרי הטעימה האדימו לך הלחיים, זה בסדר, יש ספסלים ליד המים ורכבת כל כמה דקות."
-   ],
-   "tip": "תעשי את זה באותו יום עם פושימי אינארי: אותו קו קייהאן, כמה תחנות דרומה.",
-   "category": "village",
-   "tags": [
-    "סאקה",
-    "תעלה",
-    "סמוראים",
-    "שקט"
-   ],
-   "coords": [
-    34.92888,
-    135.76163
-   ],
-   "address": "京都市伏見区南浜町247",
-   "sources": [
-    {
-     "title": "寺田屋 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%AF%BA%E7%94%B0%E5%B1%8B",
-     "lang": "ja"
-    },
-    {
-     "title": "Gekkeikan Okura Sake Museum - MLIT",
-     "url": "https://www.mlit.go.jp/tagengo-db/R1-01257.html",
-     "lang": "en"
-    },
-    {
-     "title": "伏見ガイドマップ",
-     "url": "https://totteoki.kyoto.travel/wp-content/uploads/2024/11/fushimiguidemap_jp.pdf",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "שכונה ישנה, אוכל ושתייה והיסטוריה, בלי דוחק.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "רכבת קייהאן לתחנת צ'ושוג'ימה או פושימי-מומויאמה, וכחמש עד עשר דקות ברגל.",
-   "story": "משפחת אוקורה התחילה לבשל כאן ב-1637 בשם קאסאגיה, והפריחה הגדולה הגיעה בשנות ה-90 של המאה ה-19. פושימי הייתה נמל נהר שדרכו עברו סירות בין קיוטו לאוסקה, ולכן היו כאן פונדקים. ב-1866 תקפו אנשי הממשל את ריומה בטראדאיה, והוא ניצל. הוא נהרג בקיוטו בשנה שאחרי.",
-   "do": [
-    {
-     "t": "טראדאיה",
-     "x": "פונדק קטן עם חדרי טאטאמי. מקשיבים לסיפור ולוקחים אותו בערבון מוגבל."
-    },
-    {
-     "t": "התעלה",
-     "x": "הולכים לאורך המים מאחורי המחסנים."
-    },
-    {
-     "t": "מוזיאון אוקורה",
-     "x": "רואים את החביות והכלים ומסיימים בטעימה."
-    },
-    {
-     "t": "רחוב אוטסוג'י",
-     "x": "חוזרים לתחנה דרך מדרחוב מקורה של חנויות שכונתיות."
-    }
-   ],
-   "best": "לפני הצהריים, לא בסוף שבוע. באביב, כשהעצים ליד התעלה מלבלבים, הכי נעים.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "יפנים בטיול יום וחובבי היסטוריה. רגוע בהשוואה למרכז.",
-   "hidden": true,
-   "duration": "שעתיים שלוש",
-   "skip": "לצפות שטראדאיה הוא המבנה המקורי מהלילה ההוא.",
-   "shot": "מהגשר על התעלה, עם קירות העץ של המחסנים מאחור."
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "kyoto-heian-okazaki",
-   "name": {
-    "he": "מקדש הייאן ורובע המוזיאונים אוקאזאקי",
-    "local": "平安神宮・岡崎",
-    "en": "Heian Shrine and Okazaki"
-   },
-   "summary": "שער טורי ענק, אולמות אדומים וחצר לבנה, וסביבם מוזיאונים, ספרייה ויריד פשפשים. אזור שטוח לחצי יום.",
-   "body": [
-    "המקדש נראה עתיק ובעצם צעיר: הוא **שחזור מוקטן של ארמון העיר המקורי**, בצבעי אדום וירוק עזים. החצר פתוחה בחינם, והגנים שמאחור בתשלום. באביב ענפי הדובדבן הבוכים שם הם הסיבה העיקרית לבוא.",
-    "מה שאני אוהבת זה האזור כולו. הטורי הענק עומד באמצע הכביש, ומשני צידיו מוזיאונים לאמנות, אולם מופעים עם בית קפה, ספרייה ופארק. ביום חם או גשום עוברים ממבנה למבנה.",
-    "בחלק מהתאריכים מתקיים בכיכר שלפני המקדש **יריד הפשפשים הייאן**, 9:00-16:00, עם כלים ישנים ושטויות מתקופת שוואה. התאריכים משתנים, אז בודקים באתר שלו לפני שבונים על זה.",
-    "אגיד בכנות: מי שבאה מארמונות ומקדשים בני מאות שנים תרגיש שהצבעים כאן חדשים מדי. אני עדיין ממליצה, כי השטח מרווח והאנשים בו נינוחים, ויש הרבה דברים לעשות בלי לתכנן. שווה להציץ מה מוצג במוזיאונים לפני שבאים."
-   ],
-   "tip": "מננזנג'י זה כרבע שעה ברגל, אז אפשר לחבר בין השניים ביום אחד.",
-   "category": "art",
-   "tags": [
-    "מקדש",
-    "מוזיאונים",
-    "יריד",
-    "פריחה"
-   ],
-   "coords": [
+   "en": "Heian Shrine and Okazaki",
+   "local": "平安神宮・岡崎",
+   "he": "מקדש הייאן ורובע המוזיאונים אוקאזאקי",
+   "ll": [
     35.01667,
     135.78222
    ],
+   "cat": "art",
+   "art": "palace",
    "address": "京都市左京区岡崎西天王町97",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 13,
+   "short": "Huge torii, red halls and museums",
+   "desc": "The shrine looks ancient but is a young, scaled-down copy of the first imperial palace, in fierce red and green. The court is free. The flat area around has art museums, a library and a park. The colours may feel too new after older temples.",
+   "do": [
+    {
+     "t": "Great torii",
+     "x": "About 24 metres. Start here and walk north."
+    },
+    {
+     "t": "The court",
+     "x": "Through the gate to white gravel and red halls."
+    },
+    {
+     "t": "The gardens",
+     "x": "Paid. Circle the pond in blossom season, when weeping cherries are the main draw."
+    }
+   ],
+   "eat": [],
+   "story": "In 1895 the city turned 1,100. Kyoto had lost the emperor to Tokyo and feared decline, so it held a big national exhibition with a replica of the ancient palace halls. Afterwards it stayed as a shrine to Emperor Kanmu, founder of Kyoto.",
+   "best": "On a Heian flea market day (9:00-16:00); dates vary. Otherwise spring, midweek.",
+   "tip": "Check the market's website before counting on it, and see what the museums are showing. Nanzen-ji is a quarter of an hour's walk.",
+   "skip": null,
+   "getThere": "City bus to Okazaki Koen (岡崎公園), or about 16 minutes on foot from Higashiyama subway station.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Court free, gardens charged",
+   "time": "half a day",
+   "warn": null,
    "sources": [
     {
      "title": "平安神宮 - Wikipedia",
@@ -1884,90 +1205,22 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "אזור נוח לאמנות ויריד, אבל המקדש עצמו פחות מרגש ממקדשים עתיקים.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "access": "אוטובוס עירוני לתחנת אוקאזאקי קואן (岡崎公園), או כ-16 דקות ברגל ממטרו היגאשיאמה.",
-   "story": "ב-1895 מלאו 1,100 שנה להקמת העיר, וקיוטו, שאיבדה את הקיסר לטוקיו ופחדה להידרדר, ארגנה תערוכה לאומית גדולה. גולת הכותרת הייתה העתק של אולמות הארמון הקדום. המקום שתוכנן במקור לא הושג, ובנו אותו כאן, אז בשולי העיר. אחרי התערוכה נשאר כמקדש לקיסר קאנמו, מייסד קיוטו.",
-   "do": [
-    {
-     "t": "הטורי הגדול",
-     "x": "כ-24 מטר. מתחילים ממנו והולכים צפונה."
-    },
-    {
-     "t": "החצר",
-     "x": "עוברים את השער אל משטח החצץ הלבן והאולמות האדומים."
-    },
-    {
-     "t": "הגנים",
-     "x": "אם זו עונת פריחה, משלמים ומקיפים את הבריכה."
-    },
-    {
-     "t": "מוזיאון",
-     "x": "בוחרים תערוכה אחת לפי מה שמוצג."
-    }
-   ],
-   "best": "כשנופל היריד, בכל יום שהוא. בלעדיו, באביב ובאמצע השבוע.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "יפנים שבאים לתערוכות, משפחות, ובאביב גם המון מבקרים.",
-   "price": "החצר חינם, הגנים בתשלום",
-   "rain": true
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "kyoto-kawai-kanjiro",
-   "name": {
-    "he": "בית הקדר קוואי קנג'ירו",
-    "local": "河井寛次郎記念館",
-    "en": "Kawai Kanjiro's House"
-   },
-   "summary": "הבית והסדנה של קדר גדול, עם התנור המדורג, רהיטים שעיצב וחדרים שמותר לשבת בהם. שקט במרחק קצר מקיומיזו.",
-   "body": [
-    "זה המקום שאני שולחת אליו את מי שאומרת שנמאס לה ממקדשים. נכנסים דרך דלת של בית רגיל ומגלים **בית עץ חם שקדר תכנן לעצמו**: כיסאות כבדים, אח יפנית שקועה, כלים, פסלים מצחיקים של פרצופים וידיים.",
-    "אין ויטרינות בכל פינה ואין מסלול. יושבים, מסתכלים על החצר, ועוברים לאחור, שם נמצאים אבני הסדנה והתנור הגדול שמטפס במדרגות. מבינים איך נראו חייו של אדם שיצר כל יום.",
-    "השכונה סביב, גוג'וזאקה, הייתה מקום של קדרים, ועדיין יש בה חנויות כלים. מי שמחפשת ספל אמיתי במקום מגנט, זה האזור.",
-    "אם עובר שם חתול, עוד יותר טוב. בכל מקרה, שבי על אחד הכיסאות שקוואי עיצב. מותר להרגיש כמו אורחת שמחכה שבעל הבית יחזור עם תה. זה המקום בעיר שבו הייתי רוצה לגור, כולל התנור, גם בלי לדעת להשתמש בו."
+   "id": "kyoto-chionin",
+   "en": "Chion-in",
+   "local": "知恩院",
+   "he": "צ'יון-אין",
+   "ll": [
+    35.00521,
+    135.7834
    ],
-   "tip": "יש למקום הפסקות בקיץ ובחורף, אז תבדקי את לוח הסגירות לפני שאת באה במיוחד.",
-   "category": "art",
-   "tags": [
-    "קרמיקה",
-    "בית ישן",
-    "אמנות",
-    "שקט"
-   ],
-   "coords": [
-    34.99357,
-    135.77439
-   ],
-   "address": "京都市東山区",
-   "sources": [
-    {
-     "title": "河井寛次郎 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E4%BA%95%E5%AF%9B%E6%AC%A1%E9%83%8E",
-     "lang": "ja"
-    },
-    {
-     "title": "河井寛次郎記念館 - るるぶ",
-     "url": "https://rurubu.jp/andmore/spot/80026927",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "אמנות, בית ישן ושקט, בלי שום מאמץ.",
-   "effort": "easy",
+   "cat": "history",
+   "art": "palace",
+   "address": "京都市東山区林下町400",
    "months": [
     1,
     2,
@@ -1982,258 +1235,68 @@
     11,
     12
    ],
-   "access": "אוטובוס 206 או 86 מתחנת קיוטו לתחנת אומאמאצ'י (馬町), שתי דקות. או 8 דקות מתחנת קיומיזו-גוג'ו.",
-   "story": "קוואי קנג'ירו היה קדר מוביל בתנועת אמנות העם, שחיפשה יופי בכלים של יומיום. ב-1937 תכנן את הבית והסדנה, בעזרת משפחתו שהייתה משפחת נגרים, ובאותה שנה אחד מהאגרטלים שלו זכה בפרס הגדול בתערוכה העולמית בפריז. אחרי המלחמה עבר לגילוף בעץ ולצורות פרועות יותר, וכתב שירים.",
-   "do": [
-    {
-     "t": "חדר הכניסה",
-     "x": "חולצים נעליים ומתיישבים ליד האח."
-    },
-    {
-     "t": "הקומה העליונה",
-     "x": "חדר העבודה עם שולחן הכתיבה והמבט לחצר."
-    },
-    {
-     "t": "החצר",
-     "x": "מחפשים את אבן הגן ואת הפסלים."
-    },
-    {
-     "t": "התנור",
-     "x": "בקצה הבית, תנור מדורג עם תאים שאפשר להציץ לתוכם."
-    }
-   ],
-   "best": "בפתיחה באמצע השבוע, כשאפשר לשבת לבד.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "חובבי עיצוב וקדרות, יפנים וזרים, בכמויות קטנות.",
-   "price": "¥900",
-   "priceAmount": 900,
-   "hours": "10:00-17:00, כניסה אחרונה ב-16:30",
-   "closed": "ימי שני (בחג: למחרת), ופגרות בקיץ ובחורף",
    "rain": true,
-   "hidden": true,
-   "duration": "שעה"
-  },
-  {
-   "id": "kyoto-chionji-market",
-   "name": {
-    "he": "יריד היצירה בצ'יון-ג'י ב-15 בחודש",
-    "local": "百万遍さんの手づくり市",
-    "en": "Hyakumanben Handmade Market"
-   },
-   "summary": "ב-15 בכל חודש יוצרים מוכרים בחצר המקדש עבודות יד: תכשיטים, כלים, מאפים וריבות. שכונת סטודנטים סביב.",
-   "body": [
-    "בניגוד ליריד של טוג'י, כאן הכל חדש ועשוי ביד, ומי שמוכר לרוב גם הכין. **עוגות קטנות, ריבות, קרמיקה, תיקים, עגילים**. אפשר לשאול איך זה נעשה, ולקנות משהו שאין לו ברקוד.",
-    "==היריד מתקיים ב-15 בחודש, 8:00-16:00, ואין אותו באוגוסט.== מגיעים בבוקר ומתחילים מדוכני האוכל, שאוזלים ראשונים.",
-    "המקום נקרא בפי כולם האקומאנבן, כמו הצומת שלידו, וזה הרובע של אוניברסיטת קיוטו: חנויות ספרים משומשים ואוכל זול. אחרי היריד הייתי יורדת דרך שוק דמאצ'י לגדת קאמוגאווה, ואוכלת שם את מה שקנית. מי שמחכה לעתיקות תתאכזב, בשביל זה יש את ה-21 ואת ה-25.",
-    "יש משהו נעים בלקנות ממי שנשארה ערה לאפות. שאלי מה הטעם של העונה, גם ביפנית שבורה ובאצבע, ותקבלי הסבר נלהב. אם את רוצה מזכרת לחברה, זה המקום: קטן, קל לארוז, ולא נמצא בשדה התעופה."
-   ],
-   "tip": "הביאי מזומן קטן ושקית. חלק מהדוכנים מביאים כמות קטנה, אז אם אהבת, אל תדחי.",
-   "category": "shop",
-   "tags": [
-    "יריד",
-    "ה-15 בחודש",
-    "עבודת יד",
-    "סטודנטים"
-   ],
-   "coords": [
-    35.03031,
-    135.78081
-   ],
-   "address": "京都市左京区田中門前町103",
-   "sources": [
-    {
-     "title": "知恩寺 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E6%81%A9%E5%AF%BA",
-     "lang": "ja"
-    },
-    {
-     "title": "京都の手づくり市、朝市、蚤の市",
-     "url": "https://ja.kyoto.travel/times/morning/article/single.php?id=539",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 5,
-   "fitWhy": "יריד, אוכל ביתי וקניות ישר מהיוצרים. בדיוק לטעמך, אם התאריך מתאים.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "כעשר דקות ברגל מתחנת דמאצ'יינאגי (קייהאן או אייזאן).",
-   "story": "צ'יון-ג'י התחיל כמקדש קטן ליד מקדש קאמו ונדד בעיר. השם 'מיליון פעמים' בא מטקס שנמשך עד היום: מאמינים יושבים במעגל ומעבירים ביניהם מחרוזת תפילה ענקית תוך כדי קריאה בשם בודהה, לפי המסורת מאז שהתפללו כך נגד מגפה. יריד היצירה צעיר בהרבה, וב-2027 ימלאו לו 40 שנה.",
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 14,
+   "short": "Giant gate and free halls with chanting",
+   "desc": "A head temple of Pure Land Buddhism where the grounds and great halls are free. Take off your shoes, sit on the tatami and hear monks chant. People really pray here. The steps behind the gate are steep, with a gentler way at the side.",
    "do": [
     {
-     "t": "דוכני האוכל",
-     "x": "קודם מאפים וריבות, לפני שנגמרים."
+     "t": "Sanmon gate",
+     "x": "Stand beneath and take in the size before the stairs."
     },
     {
-     "t": "סיבוב יצירה",
-     "x": "עוברים שורה שורה. אותו אדם לא חייב לבוא בחודש הבא."
+     "t": "Founder's Hall",
+     "x": "Sit to the side and listen. Look under the front eaves for the old umbrella."
     },
     {
-     "t": "האולם הראשי",
-     "x": "אם מתקיים טקס המחרוזת, מסתכלים מהצד."
-    },
-    {
-     "t": "האקומאנבן",
-     "x": "יוצאים לרחוב ומחפשים ארוחת צהריים במחיר של סטודנט."
+     "t": "Great bell",
+     "x": "Climb to its shelter. On New Year's Eve a whole team of monks rings it."
     }
    ],
-   "best": "ב-15 בין 9:00 ל-11:00. בסופי שבוע צפוף בהרבה.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "משפחות, סטודנטים ותושבות מהשכונה. מעט תיירים זרים.",
-   "hours": "ב-15 בחודש 8:00-16:00, לא באוגוסט",
-   "hidden": true,
-   "eat": [
-    {
-     "he": "מאפים וריבות ביתיות",
-     "local": "手作り菓子",
-     "x": "בדוכני האוכל שבין דוכני היצירה."
-    }
-   ]
-  },
-  {
-   "id": "kyoto-station",
-   "name": {
-    "he": "תחנת קיוטו: מדרגות, גג ותצפית",
-    "local": "京都駅ビル",
-    "en": "Kyoto Station Building"
-   },
-   "summary": "מבנה זכוכית ופלדה עצום עם גרם מדרגות שעולה עד הגג. מקום חינמי לערב, לגשם ולשעה שלפני הרכבת.",
-   "body": [
-    "את תעברי בה בכל מקרה, אז כדאי לדעת לאן להרים את הראש. **המדרגות הענקיות** עולות קומה אחרי קומה מתוך אולם פתוח, ואפשר לעלות גם במדרגות נעות לאורכן. למעלה יש מרפסת, ובדרך רואים את העיר דרך קירות זכוכית.",
-    "יפנים וזרים מתווכחים על הבניין כבר שנים: חלק אומרים שהוא לא קשור לקיוטו, ואני דווקא מחבבת אותו. אחרי יום של עץ וטחב, גג פלדה עם רוח זה מרענן.",
-    "מתחת לתחנה יש קניון תת קרקעי, פורטה, ובבניין כלבו עם קומות אוכל. לקראת ערב בקומות המזון אפשר למצוא קופסאות בנטו לארוחת ערב. זה פתרון טוב ליום שבו אין כוח לחפש מסעדה.",
-    "לפעמים יש הופעות על המדרגות, ופעם בשנה, בפברואר, אנשים אפילו מתחרים בריצה למעלה. אם את לא בעניין, קחי קפה, שבי באמצע הגובה ותסתכלי על הרכבות ועל מי שרץ אליהן. זה הבידור הכי זול בקיוטו."
-   ],
-   "tip": "את התיק הגדול אפשר להשאיר בלוקרים של התחנה, אבל בעונות העומס הם מתמלאים, אז בדקי מוקדם.",
-   "category": "photo",
-   "tags": [
-    "אדריכלות",
-    "תצפית",
-    "ערב",
-    "גשם"
-   ],
-   "coords": [
-    34.98546,
-    135.75776
-   ],
-   "address": "京都市下京区東塩小路町",
+   "eat": [],
+   "story": "Honen taught that calling the name of Amida Buddha is enough for rebirth in the western paradise, opening religion to people without learning or money. He spent his last years here and died here. Today's great buildings went up in the Edo period with Tokugawa support.",
+   "best": "Morning, when there is a service and few people.",
+   "tip": "Sit at the back or side and check signs before photographing. Two gardens cost extra. Leave south to Maruyama Park and Gion.",
+   "skip": null,
+   "getThere": "About 13 minutes on foot from Higashiyama station, or bus to Chion-in-mae (知恩院前).",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Grounds free, gardens charged",
+   "time": null,
+   "warn": null,
    "sources": [
     {
-     "title": "京都駅 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E9%A7%85",
+     "title": "知恩院 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E6%81%A9%E9%99%A2",
      "lang": "ja"
     },
     {
-     "title": "Kyōto Station - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Ky%C5%8Dto_Station",
+     "title": "Chion-in - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chion-in",
      "lang": "en"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "לא אתר היסטורי, אבל שעה נעימה וחינמית.",
-   "effort": "easy",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "תחנת קיוטו עצמה: JR, שינקנסן, קינטצו ומטרו קו קאראסומה.",
-   "story": "הבניין הנוכחי הוא הרביעי של התחנה, ונפתח ב-1997 בתכנון האדריכל הארה הירושי. הגודל והסגנון עוררו ויכוח בעיר שמקפידה על גובה בניינים. התחנה עצמה יושבת דרומית למרכז הישן, ולכן מי שיוצאת ממנה בפעם הראשונה תוהה איפה קיוטו שבתמונות. הגרם הגדול מונה 171 מדרגות, גובה של בניין בן 11 קומות.",
-   "do": [
-    {
-     "t": "האולם המרכזי",
-     "x": "מתחילים ביציאת קאראסומה ומסתכלים על תקרת הפלדה."
-    },
-    {
-     "t": "המדרגות",
-     "x": "עולים בקצה המערבי, בנחת, עם עצירות."
-    },
-    {
-     "t": "המרפסת",
-     "x": "למעלה מחפשים את מגדל קיוטו ואת ההרים."
-    },
-    {
-     "t": "קומות האוכל",
-     "x": "יורדים לבסמנט של הכלבו לקנות ארוחת ערב."
-    }
-   ],
-   "best": "בערב, כשהמדרגות והמגדל מוארים.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "כולם: נוסעים, תושבים, תיירים וזוגות שיושבים על המדרגות.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "rain": true,
-   "duration": "שעה",
-   "shot": "מתחתית המדרגות כלפי מעלה, או מהמרפסת מול המגדל."
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "kyoto-wagashi",
-   "name": {
-    "he": "סדנת וואגשי בקנשונדו",
-    "local": "甘春堂 東店",
-    "en": "Kanshundo Wagashi Workshop"
-   },
-   "summary": "שעה של לישה וגילוף ממתקים יפניים לפי העונה, בחנות ממתקים ותיקה, עם מאצ'ה בסוף והקופסה הולכת איתך.",
-   "body": [
-    "אחרי שראית וואגשי בחלונות, כאן מבינים למה הם עולים כמו שהם עולים. **מכינים שלושה ממתקים רכים ואחד יבש**, בצורות שמתחלפות עם העונה: פרח, עלה, משהו שקשור לחודש. סינר ומגבת מחכים במקום, ולא צריך ניסיון.",
-    "בסוף יש מאצ'ה, והממתקים שלך נארזים בקופסה. זה אחד הדברים הבודדים שעושים בקיוטו בידיים ויוצאים עם תוצאה שאפשר לאכול.",
-    "זה לא זול כמו יריד, ולכן הייתי בוחרת בו ליום גשום. מגיעים עשר דקות לפני הזמן, ומזמינים מראש באתר. מינימום ההרשמה באתר ההזמנות הזה הוא שני אנשים, אז מי שבאה לבד תבדוק מול החנות או פלטפורמה אחרת.",
-    "גם אם היצירה שלך תצא קצת עקומה, והיא תצא, היא טעימה בדיוק באותה מידה. אני חושבת שזה שיעור טוב לפני שאת עומדת מול חלון ראווה של ממתקים: תדעי כמה עבודה יש בעלה אחד קטן."
+   "id": "kyoto-kenninji",
+   "en": "Kennin-ji",
+   "local": "建仁寺",
+   "he": "קנינג'י",
+   "ll": [
+    35.00099,
+    135.77366
    ],
-   "tip": "אל תשאירי את הקופסה בתיק חם ליום שלם. הממתקים הרכים נועדו להיאכל טריים.",
-   "category": "workshop",
-   "tags": [
-    "סדנה",
-    "ממתקים",
-    "מאצ'ה",
-    "גשם"
-   ],
-   "coords": [
-    34.99188,
-    135.77067
-   ],
-   "address": "京都市東山区",
-   "sources": [
-    {
-     "title": "甘春堂 和菓子作り体験 - VELTRA",
-     "url": "https://www.veltra.com/jp/japan/kyoto/a/115369",
-     "lang": "ja"
-    },
-    {
-     "title": "甘春堂 東店 - activityjapan",
-     "url": "https://activityjapan.com/publish/plan/15576",
-     "lang": "ja"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "סדנת אוכל קצרה ומקורה. המחיר הוא החיסרון.",
-   "effort": "easy",
+   "cat": "art",
+   "art": "palace",
+   "address": "京都市東山区小松町584",
    "months": [
     1,
     2,
@@ -2248,63 +1311,353 @@
     11,
     12
    ],
-   "access": "כשמונה דקות ברגל מתחנת קיומיזו-גוג'ו בקו קייהאן.",
-   "story": "וואגשי, הממתקים היפניים, התפתחו בקיוטו יד ביד עם חצר הקיסר וטקס התה. הממתק מוגש לפני התה המר, והצורה שלו אמורה לרמוז על העונה עוד לפני שטועמים. לכן אותה חנות תמכור בינואר משהו אחר לגמרי ממה שתמכור ביוני, ואנשים מקומיים ממש שמים לב לזה.",
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 15,
+   "short": "Dragon ceiling and calm inside Gion",
+   "desc": "Kyoto's oldest Zen temple sits at the end of Hanamikoji, and inside it is suddenly quiet. Come to see art while sitting on the floor, walking in socks between rooms and gardens. Good in rain. The open grounds cost nothing if painting isn't your thing.",
    "do": [
     {
-     "t": "הרשמה",
-     "x": "בוחרים אחת מארבע השעות ומזמינים מראש."
+     "t": "Wind and thunder gods",
+     "x": "Tawaraya Sotatsu's wild, funny figures on a gold screen, early on the route."
     },
     {
-     "t": "בסדנה",
-     "x": "עוקבים אחרי המדריך: צובעים בצק שעועית, עוטפים ומסמנים קווים בכלי עץ."
+     "t": "Twin dragons",
+     "x": "Look up in the Dharma hall. Painted for the 800th anniversary."
     },
     {
-     "t": "מאצ'ה",
-     "x": "שותים תה ליד מה שהכנת."
-    },
-    {
-     "t": "אריזה",
-     "x": "לוקחים את הקופסה ואוכלים באותו יום."
+     "t": "The gardens",
+     "x": "Sit on the veranda; one garden is built around circle, triangle and square."
     }
    ],
-   "best": "שעת 9:15, כשהיד עוד רעננה והיום פנוי אחר כך.",
-   "fame": 2,
-   "touristy": 3,
-   "crowd": "תיירים יפנים וזרים, זוגות ומשפחות.",
-   "price": "¥3,700 (לפי אתר ההזמנות, החל משני משתתפים)",
-   "priceAmount": 3700,
-   "hours": "9:15, 11:00, 13:15, 15:00",
-   "closed": "1 עד 3 בינואר",
+   "eat": [],
+   "story": "Eisai travelled twice to China and returned with Rinzai Zen and, by tradition, tea seeds and the habit of drinking tea. He founded the temple in 1202 under shogun Minamoto no Yoriie. Much of its land was seized in the 19th century and now holds part of the geisha quarter.",
+   "best": "Morning, before Gion wakes, or a rainy day.",
+   "tip": "Visit in daylight, then leave by the north gate straight onto Hanamikoji for a Gion evening.",
+   "skip": "The surrounding sub-temples, unless one has an exhibition that interests you.",
+   "getThere": "About 7 minutes on foot from Gion-Shijo station, or 10 from Kawaramachi.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": null,
+   "warn": null,
+   "sources": [
+    {
+     "title": "建仁寺 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BB%BA%E4%BB%81%E5%AF%BA",
+     "lang": "ja"
+    },
+    {
+     "title": "Kennin-ji - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kennin-ji",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "kyoto-railway-museum",
+   "en": "Kyoto Railway Museum",
+   "local": "京都鉄道博物館",
+   "he": "מוזיאון הרכבות",
+   "ll": [
+    34.9872,
+    135.7425
+   ],
+   "cat": "games",
+   "art": "train",
+   "address": "京都市下京区観喜寺町",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
    "rain": true,
-   "duration": "כשעה וחצי"
+   "quiet": true,
+   "free": false,
+   "amount": 1900,
+   "fame": 3,
+   "fit": 3,
+   "rank": 16,
+   "short": "Steam engines, bullet trains and a ride",
+   "desc": "You needn't love trains. A huge hall of real locomotives, old carriages including dining cars, moving models and plenty to touch, plus a short steam ride. Lots of families and running children. A good break when one more temple is too much.",
+   "do": [
+    {
+     "t": "Entrance promenade",
+     "x": "A locomotive, an old bullet train and a night train side by side."
+    },
+    {
+     "t": "Roof deck",
+     "x": "Watch real shinkansen pass and spot the To-ji pagoda."
+    },
+    {
+     "t": "Roundhouse",
+     "x": "A fan-shaped shed around a turntable, still a workshop, where the steam ride starts."
+    }
+   ],
+   "eat": [],
+   "story": "In 2016 two places were joined here: Osaka's transport museum, which closed, and the Umekoji steam locomotive museum on this site. The result opened as Japan's largest railway museum at the time. Several engines carry number one of their series, the prototypes for the rest.",
+   "best": "After 13:00 on a weekday, as school groups thin out.",
+   "tip": "The steam ride has its own ticket, sold inside, so check times as you arrive.",
+   "skip": null,
+   "getThere": "Two minutes from JR Umekoji-Kyotonishi station, or about 20 minutes on foot from Kyoto station.",
+   "hours": "10:00-17:00, last entry 16:30",
+   "closed": "Wednesdays, except holidays and school holidays",
+   "closedDays": [
+    {
+     "d": 3
+    }
+   ],
+   "price": "¥1,900 at the desk from March 2027, less in advance",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "京都鉄道博物館 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E9%89%84%E9%81%93%E5%8D%9A%E7%89%A9%E9%A4%A8",
+     "lang": "ja"
+    },
+    {
+     "title": "京都鉄道博物館 - るるぶ",
+     "url": "https://rurubu.jp/andmore/spot/80097011",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "kyoto-manga-museum",
+   "en": "Kyoto International Manga Museum",
+   "local": "京都国際マンガミュージアム",
+   "he": "מוזיאון המנגה",
+   "ll": [
+    35.01169,
+    135.75918
+   ],
+   "cat": "art",
+   "art": "cafe",
+   "address": "京都府京都市中京区",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 17,
+   "short": "Old school turned giant manga library",
+   "desc": "More library than museum. A wall of manga runs about 200 metres with 50,000 volumes: take one down and sit, indoors or on the lawn. There are translations too. Great for a wet morning or tired legs; skip it if manga leaves you cold.",
+   "do": [
+    {
+     "t": "Manga wall",
+     "x": "Find a series you loved as a child."
+    },
+    {
+     "t": "Translations shelf",
+     "x": "Manga in other languages, so no Japanese needed."
+    },
+    {
+     "t": "Changing exhibition",
+     "x": "Check what is on; this is where the context is explained."
+    }
+   ],
+   "eat": [],
+   "story": "Tatsuike Elementary School stood here. When it closed, the city gave the building and Seika University, which has a manga faculty, gave the expertise, opening the museum in 2006. The old buildings are listed, and the collection includes 19th century magazines.",
+   "best": "A weekday morning. Weekends fill the comfortable spots.",
+   "tip": "Check the calendar before going. Your ticket lasts the day, so you can leave to eat and return.",
+   "skip": "26 December to 6 January, 25-29 January, or 28 June to 2 July 2027, when it is closed.",
+   "getThere": "A short walk from Karasuma-Oike subway station.",
+   "hours": "10:00-17:00, last entry 16:30",
+   "closed": "Wednesdays (with calendar exceptions) and yearly breaks",
+   "closedDays": [
+    {
+     "d": 3
+    }
+   ],
+   "price": null,
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "京都国際マンガミュージアム - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%9B%BD%E9%9A%9B%E3%83%9E%E3%83%B3%E3%82%AC%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+     "lang": "ja"
+    },
+    {
+     "title": "開館カレンダー - 京都国際マンガミュージアム",
+     "url": "https://kyotomm.jp/calendar/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "kyoto-pontocho",
+   "en": "Pontocho and Kamogawa",
+   "local": "先斗町・鴨川",
+   "he": "פונטוצ'ו וגדת קאמוגאווה",
+   "ll": [
+    35.00797,
+    135.77111
+   ],
+   "cat": "night",
+   "art": "night",
+   "address": "京都市中京区先斗町",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 3,
+   "fit": 4,
+   "rank": 18,
+   "short": "Lantern alley and free riverbank evenings",
+   "desc": "A stone alley of about 500 metres, barely two umbrellas wide, with tea houses, restaurants and bars. Some are very expensive and take no walk-ins. Stroll it, buy convenience store food and sit on the Kamo riverbank with students and guitar players.",
+   "do": [
+    {
+     "t": "Start at Sanjo",
+     "x": "Walk south from Sanjo to Shijo."
+    },
+    {
+     "t": "Side slits",
+     "x": "Peek into the narrow passages through to Kiyamachi street."
+    },
+    {
+     "t": "The riverbank",
+     "x": "Go down by Shijo Bridge and sit facing the water."
+    }
+   ],
+   "eat": [],
+   "story": "The name is probably not Japanese in origin, with several explanations. It is one of Kyoto's five geisha quarters, and its plover emblem, a Kamo River bird, was designed in 1872 for the geiko's first dance show here. Cables were buried in 2021, opening up the sky.",
+   "best": "Dusk to 21:00. The bank is full at weekends and in summer, when wooden river decks open.",
+   "tip": "Some places add a table charge or paid starter, so ask before sitting.",
+   "skip": "Any place without a menu with prices outside.",
+   "getThere": "Two minutes on foot from Gion-Shijo or Kawaramachi station to the south end.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free to walk",
+   "time": "an evening",
+   "warn": "The alley is lit and busy. If someone invites you to a bar in the western streets, keep walking.",
+   "sources": [
+    {
+     "title": "先斗町 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%88%E6%96%97%E7%94%BA",
+     "lang": "ja"
+    },
+    {
+     "title": "Ponto-chō - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ponto-ch%C5%8D",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "kyoto-teramachi",
-   "name": {
-    "he": "טראמאצ'י ושינקיוגוקו",
-    "local": "寺町通・新京極通",
-    "en": "Teramachi and Shinkyogoku"
-   },
-   "summary": "שני רחובות קניות מקורים זה ליד זה, עם חנויות ותיקות, אופנה צעירה ומקדשים קטנים שנדחסו ביניהם.",
-   "body": [
-    "שני רחובות מקבילים מתחת לגג, וכל אחד עם אופי. **שינקיוגוקו** צעיר ורועש: מזכרות, אוכל חטוף, בגדים. **טראמאצ'י** מבוגר יותר, עם חנויות קטורת, מכחולים, ספרים ישנים וחנויות יד שנייה.",
-    "מה שמצחיק ויפה כאן זה המקדשים. באמצע הקניון פתאום פנס, מדף תפילות וריח קטורת, בין חנות נעליים לקריוקי. אנשים עוצרים, מצלצלים ומוחאים כפיים, וממשיכים לקנות.",
-    "זה המשך טבעי לשוק נישיקי, שנגמר ממש בכניסה. ביום גשום אפשר להעביר כאן שעתיים בלי לפתוח מטרייה, ובערב החנויות נסגרות בהדרגה והמסעדות ממשיכות. לקניות זולות באמת הייתי הולכת לסאנג'ו-קאי, ולכאן באה בשביל האווירה.",
-    "בין החנויות תמצאי גם דברים שלא חיפשת: מכתביות, משהו מטוגן לאכול בצד, חלון ראווה משונה. אני לא הייתי מקדישה לזה יום, אבל בתור מסדרון בין נישיקי לקאמו זה מצוין, ובסוף תמיד קונים משהו קטן מנייר."
-   ],
-   "tip": "לפני שקונים מזכרת בשינקיוגוקו, תעברי בטראמאצ'י. לפעמים אותו דבר בגרסה פחות צעקנית.",
-   "category": "shop",
-   "tags": [
-    "קניות",
-    "גשם",
-    "מקדשים"
-   ],
-   "coords": [
+   "en": "Teramachi and Shinkyogoku",
+   "local": "寺町通・新京極通",
+   "he": "טראמאצ'י ושינקיוגוקו",
+   "ll": [
     35.00672,
     135.76725
    ],
+   "cat": "shop",
+   "art": "village",
    "address": "京都市中京区新京極通",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 19,
+   "short": "Covered arcades with temples between shops",
+   "desc": "Two parallel roofed streets. Shinkyogoku is young and loud with souvenirs and snacks; Teramachi is older, with incense, brushes, used books and secondhand shops. Small temples appear between shoe shops and karaoke. It makes a good corridor from Nishiki to the river.",
+   "do": [
+    {
+     "t": "From Nishiki",
+     "x": "Begin at Nishiki Tenmangu shrine where the market ends."
+    },
+    {
+     "t": "Shinkyogoku north",
+     "x": "Walk up the younger street and peek into the little temples."
+    },
+    {
+     "t": "Teramachi south",
+     "x": "Return slowly, shop by shop, with a break at an old tea house or cafe."
+    }
+   ],
+   "eat": [],
+   "story": "In 1590 Toyotomi Hideyoshi gathered the city's temples along Teramachi, temple town, to collect taxes easily and form an eastern wall. Market days in the temple yards drew crowds. In 1872 a city official laid Shinkyogoku beside it, on temple land, to revive a city the emperor had left.",
+   "best": "A weekday afternoon.",
+   "tip": "Check Teramachi before buying a souvenir in Shinkyogoku; you may find a less gaudy version.",
+   "skip": null,
+   "getThere": "Two minutes from Hankyu Kyoto-Kawaramachi station.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "up to 2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "新京極通 - Wikipedia",
@@ -2317,10 +1670,119 @@
      "lang": "en"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "נוח לגשם ולמזכרות, פחות מקומי משוק שכונתי.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "kyoto-demachi-masugata",
+   "en": "Demachi Masugata Shopping Street",
+   "local": "出町桝形商店街",
+   "he": "שוק דמאצ'י מסוגאטה",
+   "ll": [
+    35.03028,
+    135.76973
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "京都府京都市上京区出町通今出川上ル青龍町236",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 20,
+   "short": "Neighbourhood arcade with a famous sweet shop",
+   "desc": "A local arcade of 164 metres and 44 shops, mostly food and clothes, with no tourist show. Buy what the neighbours buy, stop at the old Demachi Futaba sweet shop and take it all to the Kamo River. Handy before a day trip north.",
+   "do": [
+    {
+     "t": "Mackerel road stone",
+     "x": "By Demachi Bridge on the Kamo, before you enter."
+    },
+    {
+     "t": "Look up and down",
+     "x": "A giant mackerel hangs from the roof; children painted the fish tiles underfoot."
+    },
+    {
+     "t": "Riverside picnic",
+     "x": "Carry your shopping to the bank."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Futaba sweets",
+     "local": "出町ふたば",
+     "x": "Fresh Japanese sweets, 8:30-17:30, cash only."
+    }
+   ],
+   "story": "Fish from the Sea of Japan reached the capital by a mountain route called the Mackerel Road, which ended here. The street took its present shape in the twenties, when a market opened and food shops gathered round. After the war people came from mountain villages to shop.",
+   "best": "Around 10:00, when the seasonal goods are ready.",
+   "tip": "Bring coins and small notes, since the sweet shop takes no cards. Expect to queue.",
+   "skip": null,
+   "getThere": "Keihan or Eizan train to Demachiyanagi, then two minutes' walk.",
+   "hours": "Futaba shop 8:30-17:30",
+   "closed": "Futaba: Tuesdays and the fourth Wednesday of the month",
+   "closedDays": [
+    {
+     "d": 2,
+     "part": true
+    },
+    {
+     "d": 3,
+     "n": [
+      4
+     ],
+     "part": true
+    }
+   ],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "京都の朝: 出町ふたば",
+     "url": "https://ja.kyoto.travel/times/morning/article/single.php?id=589",
+     "lang": "ja"
+    },
+    {
+     "title": "出町ふたば スポット情報",
+     "url": "https://rurubu.jp/andmore/spot/80026099",
+     "lang": "ja"
+    },
+    {
+     "title": "出町商店街 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E7%94%BA%E5%95%86%E5%BA%97%E8%A1%97",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "kyoto-umeyu",
+   "en": "Umeyu Bathhouse",
+   "local": "サウナの梅湯",
+   "he": "מרחץ השכונה אומייו",
+   "ll": [
+    34.99345,
+    135.76614
+   ],
+   "cat": "night",
+   "art": "spring",
+   "address": "京都市下京区岩滝町175-1",
    "months": [
     1,
     2,
@@ -2335,59 +1797,44 @@
     11,
     12
    ],
-   "access": "שתי דקות מתחנת קיוטו-קוואראמאצ'י של האנקיו.",
-   "story": "ב-1590 ריכז טויוטומי הידיושי את מקדשי העיר לאורך טראמאצ'י, שפירושו 'עיר המקדשים', כדי לגבות מסים בקלות ולהעמיד חומה מצד מזרח. בחצרות נערכו ימי שוק ומשכו קהל. ב-1872 סלל פקיד בכיר בעירייה רחוב חדש לידו, על קרקעות של מקדשים, כדי להחזיר חיים לעיר אחרי שהקיסר עזב. זה שינקיוגוקו.",
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 21,
+   "short": "Old public bath open until late",
+   "desc": "A neighbourhood sento, not a spa: pay a little, wash sitting down, soak and come out pink. Umeyu, by the Takase canal, was saved from closure by a young team and feels like a local club with towels. A fine end to a walking day.",
    "do": [
     {
-     "t": "מהקצה של נישיקי",
-     "x": "מתחילים במקדש נישיקי טנמאנגו שבסוף השוק."
+     "t": "At the door",
+     "x": "Lock your shoes away and pay. Towels can be bought or rented."
     },
     {
-     "t": "שינקיוגוקו צפונה",
-     "x": "עולים ברחוב הצעיר ומציצים למקדשים הקטנים."
+     "t": "Wash first",
+     "x": "Sit on a stool and scrub before any bath."
     },
     {
-     "t": "טראמאצ'י דרומה",
-     "x": "חוזרים ברחוב השני, לאט, מחנות לחנות."
-    },
-    {
-     "t": "הפסקת תה",
-     "x": "יושבים באחד מבתי התה או הקפה הוותיקים."
+     "t": "Soak",
+     "x": "Start with the regular hot bath, then try the sauna."
     }
    ],
-   "best": "אחר הצהריים ביום חול.",
-   "fame": 3,
-   "touristy": 4,
-   "crowd": "תלמידים בטיול שנתי, תיירים ותושבים בסידורים.",
-   "rain": true
-  },
-  {
-   "id": "kyoto-umeyu",
-   "name": {
-    "he": "מרחץ השכונה אומייו",
-    "local": "サウナの梅湯",
-    "en": "Umeyu Bathhouse"
-   },
-   "summary": "בית מרחץ ציבורי ישן שצעירים הצילו מסגירה, פתוח משש בבוקר עד שתיים בלילה. ככה נגמר יום הליכה.",
-   "body": [
-    "בית מרחץ שכונתי, סנטו, הוא לא ספא. משלמים מעט, מתקלחים בישיבה, נכנסים לאמבטיה חמה ויוצאים אדומים ורגועים. **באומייו עושים את זה עד 2:00 בלילה**, ליד תעלת טאקאסה.",
-    "מה שמיוחד הוא מי שמנהל אותו: צוות צעיר שלקח מרחץ שעמד להיסגר והחזיר אליו קהל. זה מרגיש פחות מוזיאון ויותר מועדון שכונתי עם מגבות.",
-    "כללים קצרים: מתרחצים היטב לפני האמבטיה, המגבת הקטנה לא נכנסת למים, ואין בגד ים. יש הפרדה בין נשים לגברים. לגבי קעקועים, תבדקי בכניסה. את הסנטו הזה הייתי מצרפת לערב באזור קוואראמאצ'י, ואחריו קונה בקבוק חלב קר, כמו שעושים.",
-    "אל תתביישי אם לא ברור לך מה הסדר. מסתכלים על מי שלידך ועושים אותו דבר, ואם את טועה יסבירו בנחת. אחרי עשרים אלף צעדים זה ההבדל בין לקרוס במיטה לבין להגיע אליה כמו בן אדם."
+   "eat": [],
+   "story": "Not every home in old Japan had a bathtub, so the sento was where the neighbourhood met each evening. As baths reached apartments, bathhouses closed one after another. Umeyu was on the edge of that end when the Yutonami company took it on and made rescuing old bathhouses their work.",
+   "best": "Early afternoon on a weekday. Evenings and weekends are full.",
+   "tip": "Baths are split by sex, no swimsuits, keep the small towel out of the water. Ask about tattoos. Bring coins and a wet bag.",
+   "skip": null,
+   "getThere": "A few minutes on foot from Kiyomizu-Gojo station on the Keihan line.",
+   "hours": "6:00-2:00",
+   "closed": "Thursdays",
+   "closedDays": [
+    {
+     "d": 4
+    }
    ],
-   "tip": "קחי שקית לבגדים רטובים ומטבעות.",
-   "category": "night",
-   "tags": [
-    "מרחץ",
-    "ערב",
-    "שכונה",
-    "זול"
-   ],
-   "coords": [
-    34.99345,
-    135.76614
-   ],
-   "address": "京都市下京区岩滝町175-1",
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
    "sources": [
     {
      "title": "京都の朝風呂 ゆとなみ社",
@@ -2400,10 +1847,22 @@
      "lang": "ja"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "בילוי מקומי זול אחרי יום ארוך, אם נוח לך להתרחץ בעירום.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "kyoto-sanjokai",
+   "en": "Sanjo-kai Shopping Street",
+   "local": "京都三条会商店街",
+   "he": "רחוב הקניות סאנג'ו-קאי",
+   "ll": [
+    35.00856,
+    135.74313
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "京都府京都市中京区三条通",
    "months": [
     1,
     2,
@@ -2418,42 +1877,393 @@
     11,
     12
    ],
-   "access": "כמה דקות ברגל מתחנת קיומיזו-גוג'ו בקו קייהאן.",
-   "story": "ביפן של פעם לא לכל בית הייתה אמבטיה, והסנטו היה המקום שבו השכונה נפגשה כל ערב. כשאמבטיות הגיעו לדירות, המרחצאות התחילו להיסגר בזה אחר זה. אומייו עמד על סף אותו סוף, ואנשי חברת יוטונאמי לקחו אותו והפכו את ההצלה של מרחצאות ישנים לעיסוק שלהם.",
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 22,
+   "short": "Everyday covered shopping street near Nijo",
+   "desc": "A few minutes south of the castle: butchers, greengrocers, ready food shops and bicycles under about 800 metres of roof. Assemble a cheap lunch in pieces. There is nothing to plan, and it shows ordinary Kyoto better than Nishiki, for less.",
    "do": [
     {
-     "t": "בכניסה",
-     "x": "שמים נעליים בתא ומשלמים בדלפק. אפשר לקנות או לשכור מגבת אם שכחת."
+     "t": "Walk from the east",
+     "x": "Enter from Horikawa and head west towards Senbon street."
     },
     {
-     "t": "שטיפה",
-     "x": "יושבים על שרפרף ומתקלחים לפני כל אמבטיה."
+     "t": "Little shrine",
+     "x": "A small Yasaka shrine midway, visited by the Gion festival portable shrines on 24 July."
     },
     {
-     "t": "אמבטיות",
-     "x": "מתחילים בחמה הרגילה, ואחר כך מנסים את הסאונה אם בא לך."
-    },
-    {
-     "t": "אחרי",
-     "x": "שותים משהו קר בחדר ההלבשה או בחוץ."
+     "t": "Seal shop",
+     "x": "A carver makes name seals by hand; peek in on weekdays."
     }
    ],
-   "best": "בשעות אחר הצהריים המוקדמות של יום חול. בערב ובסופי שבוע מלא.",
+   "eat": [
+    {
+     "name": "Rolled omelette",
+     "local": "だし巻き",
+     "x": "At Sugiichi, an old ready-food shop, about ¥700. Closed Wednesdays."
+    },
+    {
+     "name": "Sesame crepe",
+     "local": "胡麻くれぇぷ",
+     "x": "At Gomaya Crepe-do with Kyoto vegetables, about ¥430. Closed Sundays."
+    }
+   ],
+   "story": "72 shops joined together here in 1914. Nearby Nijo station was then the end of the line from the north, and arriving passengers shopped here. Until mid-century it sold cloth, thread and kimono. Marathon runner Mizuki Noguchi trained here on rainy days before winning Olympic gold.",
+   "best": "A weekday afternoon, after 14:00 when vehicles are banned until 21:00. Some shops close Sundays.",
+   "tip": "Buy souvenirs on a weekday, as some old shops close weekends and holidays. Blue lights glow 16:30-23:00.",
+   "skip": null,
+   "getThere": "Six to eight minutes on foot from Nijojo-mae or JR Nijo station.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "京都三条会商店街",
+     "url": "https://www.homes.co.jp/satei/media/entry/list/0006",
+     "lang": "ja"
+    },
+    {
+     "title": "三条通 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9D%A1%E9%80%9A",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "kyoto-fushimi-sake",
+   "en": "Fushimi Sake District and Teradaya",
+   "local": "伏見酒蔵・寺田屋",
+   "he": "רובע הסאקה של פושימי ופונדק טראדאיה",
+   "ll": [
+    34.92888,
+    135.76163
+   ],
+   "cat": "village",
+   "art": "food",
+   "address": "京都市伏見区南浜町247",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
    "fame": 2,
-   "touristy": 2,
-   "crowd": "צעירים, שכנים וחובבי סאונה, ומדי פעם תיירות סקרניות.",
-   "hours": "6:00-2:00",
-   "closed": "ימי חמישי",
+   "fit": 4,
+   "rank": 23,
+   "short": "Sake warehouses, willow canal and old inn",
+   "desc": "Most people head back after Fushimi Inari, so carry on south. Wood-clad sake warehouses line a willow canal. Gekkeikan's Okura museum, in a 1909 brewery, has old tools and tasting; if you don't drink, the canal and buildings are enough.",
+   "do": [
+    {
+     "t": "Okura museum",
+     "x": "Barrels and tools, ending with a tasting."
+    },
+    {
+     "t": "Teradaya inn",
+     "x": "Where the hero Sakamoto Ryoma was attacked. Experts say the building was rebuilt later."
+    },
+    {
+     "t": "Canal walk",
+     "x": "Follow the water behind the warehouses, then Otesuji arcade back to the station."
+    }
+   ],
+   "eat": [],
+   "story": "The Okura family began brewing here in 1637 under the name Kasagiya, with a great boom in the late 19th century. Fushimi was a river port for boats between Kyoto and Osaka, hence the inns. In 1866 officials attacked Ryoma at Teradaya and he escaped, but was killed the next year.",
+   "best": "Late morning on a weekday. Spring, when the canal trees leaf, is loveliest.",
+   "tip": "Do it the same day as Fushimi Inari: same Keihan line, a few stops south.",
+   "skip": "Expecting Teradaya to be the original building from that night.",
+   "getThere": "Keihan to Chushojima or Fushimi-Momoyama station, then 5 to 10 minutes on foot.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "寺田屋 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AF%BA%E7%94%B0%E5%B1%8B",
+     "lang": "ja"
+    },
+    {
+     "title": "Gekkeikan Okura Sake Museum - MLIT",
+     "url": "https://www.mlit.go.jp/tagengo-db/R1-01257.html",
+     "lang": "en"
+    },
+    {
+     "title": "伏見ガイドマップ",
+     "url": "https://totteoki.kyoto.travel/wp-content/uploads/2024/11/fushimiguidemap_jp.pdf",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "kyoto-kawai-kanjiro",
+   "en": "Kawai Kanjiro's House",
+   "local": "河井寛次郎記念館",
+   "he": "בית הקדר קוואי קנג'ירו",
+   "ll": [
+    34.99357,
+    135.77439
+   ],
+   "cat": "art",
+   "art": "village",
+   "address": "京都市東山区",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
    "rain": true,
-   "hidden": true,
-   "duration": "שעה"
+   "quiet": true,
+   "free": false,
+   "amount": 900,
+   "fame": 2,
+   "fit": 5,
+   "rank": 24,
+   "short": "A potter's warm house and climbing kiln",
+   "desc": "For when you're tired of temples. Behind an ordinary door is a wooden house a potter designed for himself: heavy chairs, a sunken hearth, funny sculpted faces and hands. No set route; you may sit. The surrounding Gojozaka area still has pottery shops.",
+   "do": [
+    {
+     "t": "Entrance room",
+     "x": "Shoes off, sit by the hearth, try one of his chairs."
+    },
+    {
+     "t": "Upstairs study",
+     "x": "His writing desk and a view into the courtyard."
+    },
+    {
+     "t": "The kiln",
+     "x": "At the back, a stepped kiln with chambers you can peer into."
+    }
+   ],
+   "eat": [],
+   "story": "Kawai Kanjiro was a leading potter of the folk craft movement, which sought beauty in everyday vessels. He designed the house and workshop in 1937, helped by his family of carpenters, and that year a vase of his won the grand prize at the Paris world fair.",
+   "best": "At opening on a weekday, when you can sit alone.",
+   "tip": "It takes summer and winter breaks, so check the calendar before making a special trip.",
+   "skip": null,
+   "getThere": "Bus 206 or 86 from Kyoto station to Umamachi (馬町), two minutes. Or 8 minutes from Kiyomizu-Gojo station.",
+   "hours": "10:00-17:00, last entry 16:30",
+   "closed": "Mondays (next day if a holiday) and summer and winter breaks",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "¥900",
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "河井寛次郎 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E4%BA%95%E5%AF%9B%E6%AC%A1%E9%83%8E",
+     "lang": "ja"
+    },
+    {
+     "title": "河井寛次郎記念館 - るるぶ",
+     "url": "https://rurubu.jp/andmore/spot/80026927",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "kyoto-chionji-market",
+   "en": "Hyakumanben Handmade Market",
+   "local": "百万遍さんの手づくり市",
+   "he": "יריד היצירה בצ'יון-ג'י ב-15 בחודש",
+   "ll": [
+    35.03031,
+    135.78081
+   ],
+   "cat": "shop",
+   "art": "food",
+   "address": "京都市左京区田中門前町103",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 5,
+   "rank": 25,
+   "short": "Handmade market in a temple yard",
+   "desc": "On the 15th, makers sell what they made: little cakes, jams, ceramics, bags and earrings. Unlike the To-ji market, everything is new. Ask how it was made and buy an easy-to-pack gift. Antique hunters should wait for the 21st or 25th.",
+   "do": [
+    {
+     "t": "Food stalls first",
+     "x": "Bakes and jams sell out earliest."
+    },
+    {
+     "t": "Craft rows",
+     "x": "Go row by row; a maker may not return next month."
+    },
+    {
+     "t": "Student lunch",
+     "x": "Afterwards, find cheap food around the Hyakumanben crossing."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Homemade sweets",
+     "local": "手作り菓子",
+     "x": "Cakes and jams at the food stalls among the crafts."
+    }
+   ],
+   "story": "Chion-ji began as a small temple by Kamo shrine and moved around the city. Its nickname, a million times, comes from a rite still held: worshippers sit in a circle passing a giant prayer rosary while calling Buddha's name, by tradition since a plague. The market turns 40 in 2027.",
+   "best": "On the 15th, 9:00 to 11:00. Weekends are much busier.",
+   "tip": "Bring small cash and a bag. Some stalls bring little stock, so don't put off buying.",
+   "skip": null,
+   "getThere": "About 10 minutes on foot from Demachiyanagi station (Keihan or Eizan).",
+   "hours": "15th of the month 8:00-16:00, not in August",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": null,
+   "warn": null,
+   "sources": [
+    {
+     "title": "知恩寺 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E6%81%A9%E5%AF%BA",
+     "lang": "ja"
+    },
+    {
+     "title": "京都の手づくり市、朝市、蚤の市",
+     "url": "https://ja.kyoto.travel/times/morning/article/single.php?id=539",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "kyoto-wagashi",
+   "en": "Kanshundo Wagashi Workshop",
+   "local": "甘春堂 東店",
+   "he": "סדנת וואגשי בקנשונדו",
+   "ll": [
+    34.99188,
+    135.77067
+   ],
+   "cat": "workshop",
+   "art": "cafe",
+   "address": "京都市東山区",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 3700,
+   "fame": 2,
+   "fit": 4,
+   "rank": 26,
+   "short": "Shape your own seasonal Japanese sweets",
+   "desc": "A hands-on class at an old sweet shop: you make three soft sweets and one dry one in shapes that follow the season, no experience needed. Aprons are provided, matcha ends it and your sweets go home in a box. Good for rain.",
+   "do": [
+    {
+     "t": "Shape the sweets",
+     "x": "Follow the guide: colour bean paste, wrap it and mark lines with wooden tools."
+    },
+    {
+     "t": "Matcha",
+     "x": "Drink tea beside what you made."
+    },
+    {
+     "t": "Box them up",
+     "x": "Take them with you and eat the same day."
+    }
+   ],
+   "eat": [],
+   "story": "Wagashi developed in Kyoto hand in hand with the imperial court and the tea ceremony. The sweet is served before bitter tea, and its shape should hint at the season before you taste it, so a shop sells something quite different in January and June.",
+   "best": "The 9:15 session, with fresh hands and the day free afterwards.",
+   "tip": "The booking site requires two people, so if you're alone ask the shop or try another platform. Arrive 10 minutes early.",
+   "skip": null,
+   "getThere": "About 8 minutes on foot from Kiyomizu-Gojo station on the Keihan line.",
+   "hours": "Sessions 9:15, 11:00, 13:15, 15:00",
+   "closed": "1-3 January",
+   "closedDays": [],
+   "price": "¥3,700 (booking site rate, from two people)",
+   "time": "about 1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "甘春堂 和菓子作り体験 - VELTRA",
+     "url": "https://www.veltra.com/jp/japan/kyoto/a/115369",
+     "lang": "ja"
+    },
+    {
+     "title": "甘春堂 東店 - activityjapan",
+     "url": "https://activityjapan.com/publish/plan/15576",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   }
  ],
  "routes": [
   {
    "id": "kyoto-castle-day",
-   "title": "ארמון וארוחה שכונתית",
-   "summary": "יום שטוח במרכז, רובו תחת גג. טוב לגשם ולחום.",
+   "title": "Palace and a neighbourhood lunch",
+   "summary": "A flat, central day, mostly under cover. Good for rain or heat",
    "months": [
     1,
     2,
@@ -2470,55 +2280,20 @@
    ],
    "days": [
     {
-     "title": "ניג'ו, סאנג'ו-קאי ומנגה",
-     "main": "kyoto-nijo",
-     "also": [
+     "title": "Nijo, Sanjo-kai and manga",
+     "text": "Be at the castle from 8:45. Lunch in pieces on Sanjo-kai, then about 1.5 kilometres east to the Manga Museum. Avoid Wednesdays, when the museum shuts, and Tuesdays in months when Ninomaru Palace is closed.",
+     "stops": [
+      "kyoto-nijo",
       "kyoto-sanjokai",
       "kyoto-manga-museum"
-     ],
-     "text": "בטירה מ-8:45. לצהריים יורדים כמה דקות לסאנג'ו-קאי וקונים בחתיכות. אחר כך כקילומטר וחצי מזרחה למוזיאון המנגה. לא ביום רביעי, אז הוא סגור, ולא ביום שלישי בחודשים שבהם ארמון נינומארו סגור."
-    }
-   ]
-  },
-  {
-   "id": "kyoto-two-days",
-   "title": "יומיים של קלאסיקות",
-   "summary": "מזרח העיר ביום אחד, הדרום ביום השני, בכל בוקר לפני הקהל.",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "days": [
-    {
-     "title": "קיומיזו עד גיון",
-     "main": "kyoto-kiyomizu",
-     "also": [
-      "kyoto-gion",
-      "kyoto-chionin"
-     ],
-     "text": "בקיומיזו בפתיחה. יורדים ברחובות המדרגות צפונה, כקילומטר וחצי, לצ'יון-אין. אחר הצהריים מנוחה, ובערב גיון."
-    },
-    {
-     "title": "שערים וסאקה",
-     "main": "kyoto-fushimi-inari",
-     "also": [
-      "kyoto-tofukuji",
-      "kyoto-fushimi-sake"
-     ],
-     "text": "באינארי לפני 8:00. רכבת תחנה אחת צפונה לטופוקוג'י, ואחר כך דרומה בקייהאן לפושימי לטעימה ולתעלה. אם את גמורה, מדלגים על טופוקוג'י."
+     ]
     }
    ]
   },
   {
    "id": "kyoto-21st",
-   "title": "ה-21 בחודש",
-   "summary": "רק כשה-21 נופל בתוך הטיול: יריד קובו בבוקר ורכבות אחר הצהריים.",
+   "title": "The 21st of the month",
+   "summary": "Only if your visit includes the 21st: market, then trains",
    "months": [
     1,
     2,
@@ -2535,20 +2310,20 @@
    ],
    "days": [
     {
-     "title": "טוג'י ומוזיאון הרכבות",
-     "main": "kyoto-toji",
-     "also": [
+     "title": "To-ji and the railway museum",
+     "text": "Browse the Kobo market from 8:00 until noon. Walk about 1.5 kilometres to the Railway Museum, closed most Wednesdays, and in the evening climb the stairs at Kyoto station.",
+     "stops": [
+      "kyoto-toji",
       "kyoto-railway-museum",
       "kyoto-station"
-     ],
-     "text": "ביריד משעה 8:00 עד הצהריים. מטוג'י כקילומטר וחצי למוזיאון הרכבות (סגור ברוב ימי רביעי), ובערב עולים במדרגות תחנת קיוטו."
+     ]
     }
    ]
   },
   {
    "id": "kyoto-rainy",
-   "title": "יום גשם במזרח",
-   "summary": "אולמות, ציור וקניות מקורות, בלי להירטב הרבה.",
+   "title": "A rainy day in the east",
+   "summary": "Halls, paintings and covered shopping without much soaking",
    "months": [
     1,
     2,
@@ -2565,14 +2340,49 @@
    ],
    "days": [
     {
-     "title": "פסלים, דרקונים וקניות",
-     "main": "kyoto-sanjusangendo",
-     "also": [
+     "title": "Statues, dragons, shopping",
+     "text": "Start at Sanjusangendo at opening. Take a short bus ride to Kennin-ji, then in the afternoon cross the river to Nishiki and Teramachi, about a kilometre. Everything is under a roof except the walks between.",
+     "stops": [
+      "kyoto-sanjusangendo",
       "kyoto-kenninji",
       "kyoto-teramachi",
       "kyoto-nishiki"
-     ],
-     "text": "בסנג'וסנגן-דו בפתיחה. אוטובוס קצר לקנינג'י, ואחר הצהריים חוצים את הנהר אל נישיקי וטראמאצ'י, כקילומטר. הכל מתחת לגג, חוץ מהמעברים."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kyoto-two-days",
+   "title": "Two days of classics",
+   "summary": "East one day, south the next, early each morning",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Kiyomizu to Gion",
+     "text": "Be at Kiyomizu at opening. Walk down the stepped lanes and north, about 1.5 kilometres, to Chion-in. Rest in the afternoon and spend the evening in Gion.",
+     "stops": [
+      "kyoto-kiyomizu",
+      "kyoto-gion",
+      "kyoto-chionin"
+     ]
+    },
+    {
+     "title": "Gates and sake",
+     "text": "Reach Fushimi Inari before 8:00. Take the train one stop north to Tofuku-ji, then Keihan south to Fushimi for a tasting and the canal. If you're worn out, skip Tofuku-ji.",
+     "stops": [
+      "kyoto-fushimi-inari",
+      "kyoto-tofukuji",
+      "kyoto-fushimi-sake"
+     ]
     }
    ]
   }

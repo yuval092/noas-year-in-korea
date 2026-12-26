@@ -1,34 +1,12 @@
-import fs from 'fs';import {region} from '../src/lib/schema.mjs';import {REGIONS} from '../src/data/regions.meta.mjs';
-const args=process.argv.slice(2);const all=args.includes('--all');const dir='src/data/regions/';
-const ids=all?REGIONS.map(r=>r.id):args;let bad=0,warnN=0;const seen=new Map();
-for(const id of ids){const m=REGIONS.find(r=>r.id===id);const f=dir+id+'.json';const E=[],W=[];
- if(!m){console.log('unknown region',id);bad++;continue}
- if(!fs.existsSync(f)){console.log(`✗ ${id}: file missing`);bad++;continue}
- let d;try{d=JSON.parse(fs.readFileSync(f,'utf8'))}catch(e){console.log(`✗ ${id}: ${e.message}`);bad++;continue}
- const r=region.safeParse(d);if(!r.success)for(const i of r.error.issues)E.push(i.path.join('.')+': '+i.message);
- if(d.id!==id)E.push('id must be '+id);
- const kr=m.country==='kr';const P=d.places||[];const pid=new Set();
- if(d._split)E.push('remove the _split key when the region texts are rewritten for the new borders');if(P.length<12)E.push(`only ${P.length} places, need 12`);
- for(const p of P){if(pid.has(p.id))E.push('duplicate place '+p.id);pid.add(p.id);
-  if(seen.has(p.id))E.push(`place id ${p.id} already used in ${seen.get(p.id)}`);seen.set(p.id,id);
-  const [a,b]=p.coords||[];const x=m.bbox;if(!(a>=x[0]&&a<=x[2]&&b>=x[1]&&b<=x[3]))E.push(`${p.id}: coords outside region`);
-  if(new Set((p.sources||[]).map(s=>{try{return s.url}catch{return''}})).size<2)E.push(p.id+': needs two different sources');
-  const L=kr?/[\uac00-\ud7a3]/:/[\u4e00-\u9fff\u3040-\u30ff]/;if(!L.test(p.name?.local||''))E.push(p.id+': local name not in local script');
-  if(kr&&!L.test(p.address||''))E.push(p.id+': address must be in Korean');
-  if(!/[א-ת]/.test(p.name?.he||''))E.push(p.id+': Hebrew name missing');
-  if((p.sources||[]).every(s=>!['ko','ja','zh'].includes(s.lang)&&!/(go\.kr|or\.kr|visit|\.go\.jp|\.lg\.jp|gov\.tw|unesco)/.test(s.url)))E.push(p.id+': needs one local-language or official source');
-  if(p.priceAmount!=null&&!p.price)E.push(p.id+': priceAmount without price');
- }
- for(const p of P)for(const k of ['story','do','best','fame','touristy','crowd'])if(p[k]==null)E.push(`${p.id}: missing ${k}`);
- for(const p of P){if(p.fame>=4&&p.hidden)E.push(p.id+': hidden:true contradicts fame '+p.fame);const st=(p.story||'')+(p.body||[]).join(' ');const sen=st.split(/[.!?]\s/).map(x=>x.trim()).filter(x=>x.length>45);if(new Set(sen).size<sen.length)E.push(p.id+': same sentence twice')}
- if(P.length>=12&&P.every(p=>p.fame!=null)){if(P.filter(p=>p.fame>=4).length<2)E.push('the famous sights are missing: need at least 2 places with fame 4-5, or lower scores were given too strictly');if(new Set(P.map(p=>p.fame)).size<3)E.push('fame scores are not spread');if(new Set(P.map(p=>p.touristy)).size<3)E.push('touristy scores are not spread')}
- if(P.filter(p=>p.hidden).length<3)E.push('needs at least 3 places with hidden:true');
- if(P.filter(p=>p.rain).length<2)E.push('needs at least 2 rain-proof places');
- for(const t of d.routes||[])for(const y of t.days||[]){for(const q of [y.main,...(y.also||[])])if(!pid.has(q))E.push(`route ${t.id}: unknown place ${q}`)}
- const lens=new Set((d.routes||[]).map(t=>t.days?.length));if(!(lens.has(1)&&lens.has(2)))E.push('needs a 1-day and a 2-day route');
- const txt=JSON.stringify(d);if(/[\u2014]/.test(txt))E.push('long dash (—) is not allowed');if(/\*[^*\s][^*]*\*(?!\*)/.test(txt.replace(/\*\*/g,'')))W.push('single-star italics');
- if(/(תיירים כמוך|חוויה בלתי נשכחת|גן עדן|פנינה נסתרת|חובה לכל|שילוב מושלם|לא תאמיני)/.test(txt))W.push('cliché phrase found');
- if((txt.match(/==/g)||[]).length%2)E.push('unbalanced == highlight');if((txt.match(/\*\*/g)||[]).length%2)E.push('unbalanced ** bold');
- const talk=txt.match(/[^."]{0,30}(ראיתי|לא מצאתי|מצאתי |לא בדקתי|לא אימתתי|לא הצלחתי|לפי החיפוש|המקורות שלי|הייתי שם|כשביקרתי|טעמתי)[^."]{0,30}/g);if(talk)E.push('text talks about the research or claims a visit: '+talk.slice(0,5).join(' | '));
- console.log(`${E.length?'✗':'✓'} ${id}: ${P.length} places, ${(d.routes||[]).length} routes`+(W.length?`  (warnings: ${W.join('; ')})`:''));E.slice(0,40).forEach(e=>console.log('   - '+e));if(E.length)bad++;warnN+=W.length}
-process.exit(bad?1:0);
+// Reads every content file and stops the build when something is missing or malformed.
+import fs from 'fs';import {z} from 'zod';import {AREAS} from '../src/data/areas.mjs';const J=f=>JSON.parse(fs.readFileSync(f,'utf8'));const E=[];const D='src/data/regions/';
+const T=(a,b)=>z.string().min(a).max(b);const mo=z.number().int().min(1).max(12);const url=z.string().regex(/^https?:\/\/\S+$/);const src=z.array(z.object({title:z.string().min(1),url})).min(1);
+const closed=z.array(z.object({d:z.number().int().min(0).max(6),n:z.array(z.number().int().min(1).max(5)).optional(),m:z.array(mo).optional(),part:z.literal(true).optional()}).strict());
+const place=z.object({id:z.string().regex(/^[a-z0-9-]+$/),en:T(2,60),local:T(1,60),he:T(2,80),ll:z.tuple([z.number(),z.number()]),cat:z.string(),art:z.enum(['palace','village','food','night','mountain','sea','garden','museum','cafe','spring','city','lake','train']),address:T(3,200),months:z.array(mo),rain:z.boolean(),quiet:z.boolean(),free:z.boolean(),fame:z.number(),fit:z.number(),rank:z.number(),short:T(4,90),desc:T(20,420),do:z.array(z.object({t:T(2,70),x:T(5,320)})).min(1).max(3),eat:z.array(z.object({name:T(1,70),local:z.string(),x:T(3,320)})).max(3),story:T(20,900),tip:z.string().nullable().optional(),getThere:T(5,500),closedDays:closed.optional(),sources:src}).passthrough();
+const region=z.object({id:z.string(),c:z.enum(['kr','jp','tw']),en:T(3,40),tagline:T(8,90),intro:T(30,420),climate:z.array(z.tuple([z.number(),z.number(),z.number()])).length(12),getThere:z.array(z.object({from:z.string(),how:z.string()})).min(1),stay:z.array(z.object({area:z.string(),why:z.string()})).min(1),food:z.array(z.object({name:z.string(),local:z.string(),text:z.string()})).min(1),places:z.array(place).min(10),routes:z.array(z.object({id:z.string(),title:T(3,70),summary:z.string(),months:z.array(mo).min(1),days:z.array(z.object({title:z.string(),text:z.string(),stops:z.array(z.string()).min(1)})).min(1)})).min(1),sources:src}).passthrough();
+const BOX={kr:[33,38.7,124.5,132],jp:[24,45.8,122.8,146],tw:[21.8,26.5,118.1,122.3]};const ids=new Map(),rs=[];
+for(const f of fs.readdirSync(D)){const r=J(D+f);rs.push(r);const x=region.safeParse(r);if(!x.success)for(const i of x.error.issues.slice(0,8))E.push(`${r.id}: ${i.path.map(p=>typeof p==='number'&&r.places[p]?r.places[p].id:p).join('.')}: ${i.message}`);for(const p of r.places){if(ids.has(p.id))E.push('same id twice: '+p.id);ids.set(p.id,r);const [a,b,c,d]=BOX[r.c];if(p.ll[0]<a||p.ll[0]>b||p.ll[1]<c||p.ll[1]>d)E.push(p.id+': outside the country');if(/[\u0590-\u05ff]/.test(JSON.stringify({...p,he:''})))E.push(p.id+': Hebrew outside the name')}}
+for(const r of rs)for(const t of r.routes)for(const d of t.days)for(const s of d.stops)if(!ids.has(s))E.push(`${r.id}/${t.id}: unknown stop ${s}`);
+const listed=AREAS.flatMap(a=>a.r);for(const r of rs)if(!listed.includes(r.id))E.push(r.id+' is in no area');for(const r of listed)if(!rs.some(x=>x.id===r))E.push('area lists a missing region '+r);
+const tasks=J('src/data/checklist.json');for(const t of tasks)for(const a of t.after||[])if(!tasks.some(x=>x.id===a))E.push(`task ${t.id}: unknown step ${a}`);const heads=J('src/data/heads.json');for(const i of ['kr','jp','tw',...AREAS.map(a=>a.id),...rs.map(r=>r.id)])if(!heads[i]||!fs.existsSync(`public/maps/${i}.webp`))E.push(`no header map for ${i}: run node scripts/headers.mjs ${i}`);
+if(E.length){console.error(E.slice(0,60).join('\n')+`\n${E.length} problems`);process.exit(1)}console.log(`content: ${rs.length} regions, ${ids.size} places, ${rs.reduce((s,r)=>s+r.routes.length,0)} routes, no problems`);

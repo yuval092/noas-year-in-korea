@@ -1,393 +1,207 @@
 {
  "id": "taean-coast",
- "vibe": "בודהה שמחייך בסלע, מקדשים ביער, שווקים של דברים מלוחים ושקיעות שתלויות בגאות",
- "intro": [
-  "החוף המערבי כאן הוא לא חוף של מים טורקיז. הוא ים רדוד עם גאות גדולה, שטחי בוץ, איים שמתחברים ומתנתקים, ומאחוריו עיירות שוק וגבעות עם מקדשים ישנים. טאאן וסוסאן בצפון, יסאן והונגסונג באמצע, בוריונג וסוצ'ון בדרום.",
-  "לאוהבת היסטוריה יש כאן את חומת האמי, את הבודהה החצוב ואת מקדשי סודוק וגאשים. לאוהבת אוכל יש סרטנים, שרימפס על מלח, שוק הבשר של יסאן ושוק השרימפס המלוח של גוואנגצ'ון.",
-  "צריך להגיד ביושר: בלי רכב זה אזור איטי. האוטובוסים נדירים והמרחקים גדולים, אז בוחרים פינה אחת לכל יום, סוגרים מונית לקטע האחרון ולא מתאהבים בלוח זמנים צפוף. אם זה מתאים לך, תקבלי את אחד הצדדים השקטים של קוריאה."
+ "c": "kr",
+ "area": "middle-korea",
+ "en": "Taean and the west coast",
+ "local": "태안·서산·보령",
+ "he": "החוף המערבי: טאאן, סוסאן ובוריונג",
+ "pin": [
+  36.55,
+  126.45
  ],
- "forYou": {
-  "score": 3,
-  "why": "היסטוריה, שווקים ושקיעות בלי הליכות ארוכות. פחות יתאים אם את רוצה חיי לילה, קניות או קיי-פופ, או אם לחכות לאוטובוס מוציא אותך מדעתך."
- },
- "climate": {
-  "station": "דייג'ון (פנים הארץ)",
-  "url": "https://en.wikipedia.org/wiki/Daejeon",
-  "months": [
-   [
-    4.1,
-    65.3,
-    25.5
-   ],
-   [
-    7,
-    60.3,
-    37.2
-   ],
-   [
-    12.7,
-    57.9,
-    51.6
-   ],
-   [
-    19.4,
-    56.9,
-    81.6
-   ],
-   [
-    24.5,
-    62.4,
-    91.8
-   ],
-   [
-    27.9,
-    69.8,
-    167.3
-   ],
-   [
-    29.6,
-    79.1,
-    306.9
-   ],
-   [
-    30.3,
-    78.2,
-    299.8
-   ],
-   [
-    26.3,
-    75.3,
-    152.5
-   ],
-   [
-    20.8,
-    71.8,
-    59.3
-   ],
-   [
-    13.5,
-    69.3,
-    48
-   ],
-   [
-    6.2,
-    67.9,
-    29.7
-   ]
+ "tagline": "Slow west coast of tides, temples, salty markets and sunsets",
+ "intro": "This is a shallow sea with huge tides and mudflats, not turquoise water, backed by market towns and hills with old temples. Come for Baekje carving, crab, prawns and salted shrimp. Without a car it is slow: plan one corner per day.",
+ "weather": "April, May and October are most comfortable; July and August hot, humid and rainy. Figures come from inland Daejeon, so the coast may differ.",
+ "climate": [
+  [
+   4.1,
+   65.3,
+   25.5
   ],
-  "note": "אפריל, מאי ואוקטובר הכי נוחים. יולי ואוגוסט חמים, לחים וגשומים. הנתונים מדייג'ון שבפנים הארץ, אז על החוף עצמו זה עשוי להרגיש קצת אחרת."
+  [
+   7,
+   60.3,
+   37.2
+  ],
+  [
+   12.7,
+   57.9,
+   51.6
+  ],
+  [
+   19.4,
+   56.9,
+   81.6
+  ],
+  [
+   24.5,
+   62.4,
+   91.8
+  ],
+  [
+   27.9,
+   69.8,
+   167.3
+  ],
+  [
+   29.6,
+   79.1,
+   306.9
+  ],
+  [
+   30.3,
+   78.2,
+   299.8
+  ],
+  [
+   26.3,
+   75.3,
+   152.5
+  ],
+  [
+   20.8,
+   71.8,
+   59.3
+  ],
+  [
+   13.5,
+   69.3,
+   48
+  ],
+  [
+   6.2,
+   67.9,
+   29.7
+  ]
+ ],
+ "station": {
+  "name": "דייג'ון (פנים הארץ)",
+  "url": "https://en.wikipedia.org/wiki/Daejeon"
  },
- "gettingThere": [
+ "getThere": [
   {
-   "from": "סיאול",
-   "how": "לטאאן ולאנמיון: אוטובוס מטרמינל נאמבו לטאאן, בערך שעתיים וחצי עד שלוש שעות, מ-₩15,000."
+   "from": "Seoul",
+   "how": "To Taean and Anmyeon: bus from Nambu Terminal to Taean, about 2.5 to 3 hours, from ₩15,000."
   },
   {
-   "from": "סיאול",
-   "how": "לסוסאן ולהאמי: אוטובוס בין-עירוני מסיאול."
+   "from": "Seoul",
+   "how": "To Seosan and Haemi: intercity bus from Seoul."
   },
   {
-   "from": "סיאול",
-   "how": "ליסאן, הונגסונג, גוואנגצ'ון, דצ'ון וג'אנגהאנג: רכבת בקו ג'אנגהאנג (장항선). ה-KTX לא עוצר בדצ'ון."
+   "from": "Seoul",
+   "how": "To Yesan, Hongseong, Gwangcheon, Daecheon and Janghang: train on the Janghang line (장항선). KTX does not stop at Daecheon."
   }
  ],
- "gettingAround": "בתוך כל עיירה הולכים ברגל, ובין המקומות אוטובוסים מקומיים בתדירות נמוכה. מונית לקטע האחרון חוסכת שעות. בדקי את שעת הדרך חזרה לפני שיוצאים, במיוחד בטאאן ובגאנוולדו.",
+ "getAround": "Walk within each town; local buses between sights are infrequent. A taxi for the last stretch saves hours. Check your return time before setting out, especially in Taean and Ganwoldo.",
  "stay": [
   {
-   "area": "סוסאן, סביב הטרמינל",
-   "why": "בסיס מעשי לבודהה, לגאשים, להאמי ולגאנוולאם: עיר עם אוטובוסים, אוכל ומוניות. תבחרי מקום על רחוב ראשי ומואר."
+   "area": "Seosan, near the terminal",
+   "why": "Practical base for the Buddha, Gaesimsa, Haemi and Ganwolam, with buses, food and taxis. Choose a lit main street."
   },
   {
-   "area": "אנמיון, ליד חוף קוטג'י",
-   "why": "רק אם את רוצה את השקיעה בלי ללחוץ. שקט מאוד בערב מחוץ לעונה, אז הגיעי באור ובדקי ביקורות על הפנסיון."
+   "area": "Anmyeon, near Kkotji Beach",
+   "why": "Only for an unhurried sunset. Very quiet off season, so arrive in daylight and check pension reviews."
   },
   {
-   "area": "דצ'ון שבבוריונג",
-   "why": "רכבת ישירה, הרבה מקומות לינה ליד החוף. בזמן פסטיבל הבוץ מזמינים מוקדם ומשלמים יותר."
+   "area": "Daecheon, in Boryeong",
+   "why": "Direct train and plenty of places near the beach. During the mud festival book early and pay more."
   }
  ],
  "food": [
   {
-   "he": "גאנג'אנג גג'אנג",
+   "name": "Soy-marinated raw crab",
    "local": "간장게장",
-   "text": "סרטן חי שנכבש ברוטב סויה. מסעדות ליד חוף קוטג'י באנמיון. אוכלים עם אורז, וגם מערבבים אורז בתוך השריון."
+   "text": "Restaurants near Kkotji Beach. Eat with rice, and mix some into the shell."
   },
   {
-   "he": "גגוקג'י",
+   "name": "Gegukji",
    "local": "게국지",
-   "text": "תבשיל של טאאן: קימצ'י וכרוב עם ציר שנשאר מכבישת סרטנים. מלוח ועמוק, ומתאים ליום קר."
+   "text": "Taean stew of kimchi and cabbage in leftover crab-marinade stock. Salty, deep, good on cold days."
   },
   {
-   "he": "שרימפס על מלח",
+   "name": "Salt-grilled prawns",
    "local": "대하 소금구이",
-   "text": "בסתיו בנמל נאמדאנג. נמכר לפי קילו, אז באים בשניים לפחות."
+   "text": "Autumn at Namdang Port. Sold by the kilo, so go at least as two."
   },
   {
-   "he": "אוריגול-ג'וט",
+   "name": "Eoriguljeot",
    "local": "어리굴젓",
-   "text": "צדפות קטנות כבושות בצ'ילי, מעדן שקשור לגאנוולדו. מעט ממנו על אורז חם מספיק."
+   "text": "Small chilli-pickled oysters linked to Ganwoldo. A little on hot rice is plenty."
   },
   {
-   "he": "שרימפס מלוח ואצות של גוואנגצ'ון",
+   "name": "Salted shrimp and seaweed",
    "local": "토굴새우젓 · 광천김",
-   "text": "קונים בשוק. האצות הן המזכרת הקלה, השרימפס צריך קירור."
+   "text": "Buy at Gwangcheon market. Seaweed is the easy souvenir; the shrimp needs chilling."
   },
   {
-   "he": "תפוחים של יסאן",
+   "name": "Yesan apples",
    "local": "예산 사과",
-   "text": "קסטלה ופאי תפוחים בדוכני השוק של יסאן, קל לקחת לדרך."
+   "text": "Apple castella and pie from Yesan market stalls, easy to take along."
   },
   {
-   "he": "צדפות על האש",
+   "name": "Grilled shellfish",
    "local": "조개구이",
-   "text": "בחוף דצ'ון, צולים בשולחן. מתאים לשניים ומעלה."
+   "text": "Cooked at your table on Daecheon Beach. For two or more."
   }
  ],
- "meet": [],
  "places": [
   {
-   "id": "yesan-market",
-   "name": {
-    "he": "השוק של יסאן",
-    "local": "예산시장",
-    "en": "Yesan Market"
-   },
-   "summary": "שוק ותיק שקם לתחייה: קונים בשר, שוכרים משטח צלייה ואוכלים בשולחנות בחצר שבאמצע.",
-   "body": [
-    "זה שוק קטן בעיירה שקטה שנהפך לאטרקציה בזכות טלוויזיה ויוטיוב. באמצע רחבה עם שולחנות, מסביב דוכנים וחנויות, וכולם באו לאכול. זה טוב למי שרוצה לראות איך קוריאנים עושים טיול אוכל, ופחות למי שמחפשת שוק ישן עם דודות שמוכרות ירקות.",
-    "**השיטה: קונים בשר בקצבייה-מסעדה, שוכרים בזול משטח צלייה וצולים לבד בשולחן.** לאחת זה מסורבל. ==תגיעי רעבה ומוקדם==. מסביב אין הרבה מה לעשות והנסיעה מסיאול ארוכה בשביל ארוחה אחת, אז שווה ללכת עם חברה או בדרך לאזור. בסופי שבוע ההמתנה לשולחן יכולה לאכול חלק גדול מהביקור. הייתי אוכלת קוואבגי חם בזמן ההמתנה, רק כדי לשרוד את התור."
-   ],
-   "tip": "אם את באה לבד, לכי על דוכני הטיגון והמאפים. את הצלייה תשמרי ליום שבו יש איתך עוד מישהי.",
-   "category": "food",
-   "tags": [
-    "שוק",
-    "ברביקיו",
-    "תפוחים",
-    "אוכל רחוב"
-   ],
-   "coords": [
-    36.67709,
-    126.84957
-   ],
-   "address": "충청남도 예산군 예산읍 예산상설시장",
-   "sources": [
-    {
-     "title": "다시 북적이는 예산시장 (이코노미스트)",
-     "url": "https://economist.co.kr/article/view/ecn202609040047",
-     "lang": "ko"
-    },
-    {
-     "title": "백종원이 키운 예산시장 (머니투데이)",
-     "url": "https://www.mt.co.kr/article/2026052208194764407",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "אוכל במרכז, בלי הליכה. רחוק משאר היעדים.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "ברכבת בקו ג'אנגהאנג (장항선) לתחנת יסאן (예산역), ומשם מונית או אוטובוס מקומי לשוק שבמרכז העיירה.",
-   "duration": "שעתיים",
-   "story": "כמו הרבה שווקים בעיירות קוריאניות, גם זה של יסאן התרוקן עם השנים: צעירים עברו לערים, וחנויות נסגרו. ב-2023 נפתח כאן פרויקט של איש המסעדות והטלוויזיה באק ג'ונג-וון, יליד האזור, עם דוכנים חדשים ומחירים מתוקנים, והצילומים הביאו המונים. מאז השוק משמש בקוריאה דוגמה בוויכוח על איך מחיים עיירה, ומה קורה כשההצלחה תלויה באדם אחד.",
-   "do": [
-    {
-     "t": "סיבוב שלם",
-     "x": "עוברים את כל הרחבה ורואים מה נמכר לפני שקונים."
-    },
-    {
-     "t": "תופסים שולחן",
-     "x": "בשעות עמוסות בודקים קודם איך מקבלים מקום."
-    },
-    {
-     "t": "בשר או דוכנים",
-     "x": "בשניים צולים. לבד, אוספים כמה מנות קטנות."
-    },
-    {
-     "t": "קינוח תפוחים",
-     "x": "לוקחים קסטלה או פאי תפוחים לדרך, וזורקים מבט לחנות המשקאות המסורתיים."
-    }
-   ],
-   "eat": [
-    {
-     "he": "טיגון בשר",
-     "local": "고기튀김",
-     "x": "מדוכני הטיגון ברחבה."
-    },
-    {
-     "he": "קסטלה תפוחים",
-     "local": "사과카스테라",
-     "x": "יסאן ידועה בתפוחים. קל לקחת לדרך."
-    },
-    {
-     "he": "קוואבגי",
-     "local": "꽈배기",
-     "x": "בצק מטוגן ומגולגל, נשנוש זול."
-    }
-   ],
-   "best": "יום חול לקראת הצהריים. בסופי שבוע מגיעים אוטובוסים של מבקרים.",
-   "skip": "ארוחה גדולה בדוכן הראשון שאת רואה.",
-   "shot": "מקצה הרחבה, על השולחנות והעשן שעולה מהצלייה.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "משפחות וחבורות קוריאניות שבאות במיוחד לאכול. כמעט בלי זרים."
-  },
-  {
-   "id": "seosan-haemi-fortress",
-   "name": {
-    "he": "העיר המבוצרת האמי",
-    "local": "해미읍성",
-    "en": "Haemi Fortress Town"
-   },
-   "summary": "חומת אבן שלמה סביב מדשאות רחבות, בעיירה קטנה ליד סוסאן. שטוח, חינם, ועם היסטוריה קשה.",
-   "body": [
-    "חומת אבן שלמה סביב מדשאה רחבה, בלב עיירה קטנה. **כמעט הכול כאן שטוח**, וזה ההבדל מרוב המבצרים בקוריאה. הולכים על החומה או לצידה, משפחות מעיפות עפיפונים, ואפשר לנסות משחקים מסורתיים או חץ וקשת. בפנים יש בית ממשל משוחזר, בית כלא, כמה בתי קש וחורשת במבוק.",
-    "המקום הנעים הזה הוא גם אתר זיכרון קתולי כבד, וכדאי לדעת את זה לפני שמגיעים. ==תעצרי ליד עץ הסופורה העתיק== (회화나무) שבחצר. אם הנושא מעניין אותך, תמשיכי לאתר העלייה לרגל הבינלאומי (해미국제성지). הקושי הוא הדרך: מסיאול זה יום שלם בשביל שעתיים, ולכן הוא מתאים ליום סתיו יבש שבא לך בו שקט. ספסל מתחת לעץ, תה מהתרמוס ושעה בלי טלפון, זה מה שהייתי עושה כאן."
-   ],
-   "tip": "בדשא יש מעט מחסה מהשמש, אז בקיץ באים מוקדם בבוקר או לקראת ערב. השער פתוח אז עד 21:00.",
-   "category": "history",
-   "tags": [
-    "חומה",
-    "ג'וסון",
-    "חינם",
-    "קתולים"
-   ],
-   "coords": [
-    36.71317,
-    126.54909
-   ],
-   "address": "충청남도 서산시 해미면 남문2로 143",
-   "sources": [
-    {
-     "title": "Haemi Fortress (VisitKorea)",
-     "url": "https://english.visitkorea.or.kr/enu/ATR/SI_EN_3_2_1.jsp?cid=125990",
-     "lang": "en"
-    },
-    {
-     "title": "서산 해미읍성 (텔트립)",
-     "url": "https://www.telltrip.com/domestic-travel/seosan-haemieupseong-walled-town-martyrdom/",
-     "lang": "ko"
-    },
-    {
-     "title": "서산 해미읍성 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/서산_해미읍성",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "היסטוריה בהליכה שטוחה ובחינם, אבל הדרך ארוכה.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "אוטובוס בין-עירוני מסיאול לסוסאן (서산) או להאמי (해미). תחנת האוטובוסים של האמי נמצאת כחצי קילומטר מהחומה.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "מרץ עד אוקטובר 5:00-21:00, נובמבר עד פברואר 6:00-19:00",
-   "duration": "שעה וחצי עד שעתיים",
-   "hidden": true,
-   "story": "המבצר נבנה בתחילת המאה ה-15 נגד פשיטות של שודדי ים יפנים, וישב בו מפקד הצבא של המחוז. ב-1579 שירת כאן עשרה חודשים קצין צעיר בשם יי סון-שין, לימים האדמירל המפורסם בתולדות קוריאה. במאה ה-19, בגלי הרדיפה נגד הנוצרים, המפקדה של האמי תפסה קתולים מכל הסביבה, ולפי המסורת יותר מאלף הוצאו כאן להורג. על העץ שבחצר נשארו סימנים מחוטי הברזל שבהם תלו אותם. האפיפיור פרנציסקוס ביקר בהאמי ב-2014.",
-   "do": [
-    {
-     "t": "שער ג'ינאם",
-     "x": "נכנסים מהשער הדרומי, שער בן שתי קומות שהוא הפנים של המקום."
-    },
-    {
-     "t": "החומה",
-     "x": "עולים והולכים קטע. כל ההיקף בערך 1.8 קילומטרים, והגובה כ-5 מטרים."
-    },
-    {
-     "t": "בית הכלא והעץ",
-     "x": "הכלא שוחזר לפי תיאורים, ולידו העץ. כאן עוצרים."
-    },
-    {
-     "t": "המשרדים והמבוק",
-     "x": "ממשיכים לבית הממשל ולביתן צ'ונגהו שמעליו, דרך חורשת הבמבוק."
-    },
-    {
-     "t": "אתר העלייה לרגל",
-     "x": "כעשר דקות ברגל מהחומה, למי שרוצה את הסיפור המלא."
-    }
-   ],
-   "best": "בוקר או לפני שקיעה, מחוץ לקיץ. באוקטובר מתקיים פסטיבל היסטוריה, וצפוף בהרבה.",
-   "shot": "מהביתן שעל הגבעה אל המדשאה והחומה, או לאורך ראש החומה כשהשמש נמוכה.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "משפחות קוריאניות וקבוצות עולי רגל קתולים. בימי חול ריק למדי."
-  },
-  {
    "id": "boryeong-mud-festival",
-   "name": {
-    "he": "פסטיבל הבוץ של בוריונג וחוף דצ'ון",
-    "local": "보령머드축제 대천해수욕장",
-    "en": "Boryeong Mud Festival"
-   },
-   "summary": "מלחמות בוץ על חוף גדול בשיא הקיץ. הפסטיבל הקוריאני שזרים הכי מכירים, רועש, חם וכיף בחבורה.",
-   "body": [
-    "תגידי לעצמך את האמת לפני שאת קונה כרטיס: זה שיא הקיץ, לח, צפוף, ומלא אנשים מכוסים בוץ שקופצים במתנפחים. אם את שונאת חום, היום הזה יכול להיגמר רע. עם חבורה מחילופי השפות שרוצה יום שטותי ורועש, זה בדיוק המקום, ויש שם הרבה זרים להכיר. לבד זה פחות מוצלח, כי המשחקים בנויים לקבוצות ומישהו צריך לשמור על הדברים.",
-    "**ב-2026 הוא נמשך מ-24 ביולי עד 9 באוגוסט**, ומועד 2027 יופיע באתר הרשמי mudfestival.or.kr. מחוץ לפסטיבל זה חוף ארוך עם מסעדות צדפות, ובסתיו טיול שקיעה רגוע. קחי מגבת, בגדים להחלפה ושקית אטומה, כי חוזרים ברכבת. ואם חזרת עם בוץ מאחורי האוזן, את לא היחידה ברכבת."
-   ],
-   "story": "בבוריונג יש שטחי בוץ של הים הצהוב, והעירייה חיפשה דרך לשים את עצמה על המפה ולקדם מוצרי קוסמטיקה מהבוץ המקומי. ביולי 1998 היא ערכה את הפסטיבל הראשון על חוף דצ'ון. הרעיון תפס, ומשרד התרבות סימן אותו כאחד הפסטיבלים שקוריאה מקדמת בעולם. החוף עצמו מיוחד: החול שלו עשוי ברובו מקונכיות שנשחקו, ולכן הוא יורד מהגוף בקלות. ביום כזה תעריכי את זה.",
-   "do": [
-    {
-     "t": "כרטיס לאזור הכללי",
-     "x": "קונים מראש או במקום, ומשאירים תיק בשמירת חפצים."
-    },
-    {
-     "t": "אזור המשחקים",
-     "x": "מגלשות ובריכות בוץ. מתחילים כאן כשיש עוד כוח."
-    },
-    {
-     "t": "מריחה עצמית",
-     "x": "נחים בנקודות המריחה וצביעת הגוף."
-    },
-    {
-     "t": "לים",
-     "x": "נשטפים במים ויושבים על החוף."
-    },
-    {
-     "t": "ערב",
-     "x": "נשארים להופעות ולזיקוקים אם יש, ובודקים מתי הרכבת האחרונה."
-    }
-   ],
-   "eat": [
-    {
-     "he": "צדפות על האש",
-     "local": "조개구이",
-     "x": "מסעדות לאורך חוף דצ'ון. מנות לשניים ויותר, אז בואי עם חברה ותשאלי מחיר לפני שמזמינים."
-    }
-   ],
-   "best": "יום חול בשבוע הראשון או השני, אחר הצהריים. בסופי שבוע הכי עמוס והכרטיס יקר יותר.",
-   "skip": "טלפון ובגדים שאכפת לך מהם. הבוץ נכנס לכל מקום.",
-   "shot": "מקצה אזור המשחקים עם הים מאחור, עם טלפון בנרתיק אטום.",
-   "tip": "האוטובוס האחרון מהחוף לתחנת דצ'ון יוצא בערך ב-22:00. ביום פסטיבל תזמיני את הרכבת חזרה מראש.",
-   "category": "festival",
-   "tags": [
-    "בוץ",
-    "קיץ",
-    "חוף",
-    "חבורה"
-   ],
-   "coords": [
+   "en": "Boryeong Mud Festival",
+   "local": "보령머드축제 대천해수욕장",
+   "he": "פסטיבל הבוץ של בוריונג וחוף דצ'ון",
+   "ll": [
     36.30667,
     126.51796
    ],
+   "cat": "festival",
+   "art": "sea",
    "address": "충청남도 보령시 신흑동 대천해수욕장",
+   "months": [
+    7,
+    8
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 12000,
+   "fame": 5,
+   "fit": 2,
+   "rank": 1,
+   "short": "Loud mud fights on a big summer beach",
+   "desc": "The Korean festival foreigners know best: peak summer, humid, packed, with mud-covered people bouncing on inflatables. Great with a group from a language exchange, and you will meet plenty of foreigners. Less good alone, since games are built for groups. If you hate heat, skip it.",
+   "do": [
+    {
+     "t": "Start with games",
+     "x": "Get a general-zone ticket, leave your bag in storage and hit the slides and mud pools while fresh."
+    },
+    {
+     "t": "Paint, then swim",
+     "x": "Rest at the mud and body-paint points, then rinse off in the sea."
+    },
+    {
+     "t": "Stay for evening",
+     "x": "Catch shows and fireworks if there are any, but check the last train."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Grilled shellfish",
+     "local": "조개구이",
+     "x": "Restaurants along Daecheon Beach. Portions are for two, so ask the price first."
+    }
+   ],
+   "story": "Boryeong wanted to get on the map and promote cosmetics made from its Yellow Sea mud, so in July 1998 it held the first festival on Daecheon Beach. It caught on, and the culture ministry promotes it abroad. The sand is mostly worn-down shell, so it comes off you easily.",
+   "best": "An afternoon on a weekday in the first or second week. Weekends are the busiest and tickets cost more. In 2026: 24 July to 9 August.",
+   "tip": "The last bus from the beach to Daecheon station leaves around 22:00. Book your return train ahead. 2027 dates: mudfestival.or.kr.",
+   "skip": "Wearing clothes or carrying a phone you care about. Mud gets into everything.",
+   "getThere": "Saemaeul or Mugunghwa train to Daecheon station (대천역), not KTX. Then bus 100 or 101, about 20 to 25 minutes.",
+   "hours": "In 2026: 13:00-18:00, from 10:00 Fridays and weekends",
+   "closed": null,
+   "closedDays": [],
+   "price": "₩12,000-₩16,000 (2026)",
+   "time": "A full day",
+   "warn": "In crowds and after drinking, look after yourself: go with friends and agree a meeting point. Bring a towel, spare clothes and a sealed bag.",
    "sources": [
     {
      "title": "2026 보령머드축제 안내 (웰로)",
@@ -405,50 +219,288 @@
      "lang": "ko"
     }
    ],
-   "fame": 5,
-   "touristy": 5,
-   "crowd": "זרים מכל העולם וצעירים קוריאנים. זה אחד המקומות הכי בינלאומיים באזור, ובסופי שבוע דחוס.",
-   "fit": 2,
-   "fitWhy": "כיף ומפגשים, אבל חום, לחות והמון. רק אם יש חבורה.",
-   "effort": "medium",
-   "months": [
-    7,
-    8
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "yesan-sudeoksa",
+   "en": "Sudeoksa Temple",
+   "local": "수덕사",
+   "he": "מקדש סודוק",
+   "ll": [
+    36.66329,
+    126.62264
    ],
-   "access": "רכבת סאמאאול או מוגונגהווה לתחנת דצ'ון (대천역), ה-KTX לא עוצר שם. משם אוטובוס 100 או 101, כ-20 עד 25 דקות.",
-   "price": "₩12,000-₩16,000 (2026)",
-   "priceAmount": 12000,
-   "hours": "ב-2026: 13:00-18:00, בשישי ובסופי שבוע מ-10:00",
-   "duration": "יום שלם",
-   "hidden": false,
-   "safety": "בהמון ואחרי שתייה שמרי על עצמך כמו בכל פסטיבל: בואי עם חברים וקבעי נקודת מפגש.",
-   "checked": "2026-12-25"
+   "cat": "history",
+   "art": "palace",
+   "address": "충청남도 예산군 덕산면 수덕사안길 79",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 4,
+   "fit": 4,
+   "rank": 2,
+   "short": "A wooden hall from 1308 on a mountainside",
+   "desc": "You come for one hall: built in 1308, among Korea's oldest wooden buildings, with bare wood, a simple roof and proportions that quieten you. The temple around it is large and about 10 minutes uphill from the car park, through several gates. On the way is an old painter's inn.",
+   "do": [
+    {
+     "t": "Sudeok Inn",
+     "x": "A thatched house where painter Lee Ung-no worked, with a rock he carved with dancing letter-like shapes."
+    },
+    {
+     "t": "Main hall",
+     "x": "View the roof structure from the side. That is where the age shows."
+    },
+    {
+     "t": "Gwaneum rock",
+     "x": "A rock with a legend behind the halls, where people push coins into the cracks."
+    }
+   ],
+   "eat": [],
+   "story": "The temple dates back to Baekje, and roof tiles from then have been found. An ink inscription discovered during repairs dated the main hall to 1308. Around the turn of the 20th century it became a centre of Korean Zen under the monks Gyeongheo and Mangong. The writer-turned-nun Kim Iryeop died in one of its nunneries.",
+   "best": "Midweek before noon. Spring and autumn-leaf weekends draw many visitors.",
+   "tip": "In winter the steps freeze, so wear shoes with grip. Lee Ung-no also has a museum in Daejeon.",
+   "skip": null,
+   "getThere": "Train to Yesan station (예산역) or bus into town, then a taxi to the temple. About 10 minutes on foot from the car park.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "수덕사 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/수덕사",
+     "lang": "ko"
+    },
+    {
+     "title": "예산 수덕사 대웅전과 수덕여관 (텔트립)",
+     "url": "https://www.telltrip.com/domestic-travel/suduksa-winter-snowy-temple-travel/",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "seosan-rock-buddha",
+   "en": "Rock-carved Buddha Triad in Seosan",
+   "local": "서산 용현리 마애여래삼존상",
+   "he": "הבודהה המחייך בסלע של סוסאן",
+   "ll": [
+    36.77384,
+    126.60522
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "충청남도 서산시 운산면 마애삼존불길 65-13",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 3,
+   "short": "A soft Baekje smile carved into rock",
+   "desc": "Three figures cut straight into a cliff in the Yonghyeon valley on Mount Gaya, round-faced and calm, known as the smile of Baekje. A national treasure and a short visit, so combine it with Gaesimsa or Haemi. If you liked Gongju and Buyeo, this is Baekje without the glass case.",
+   "do": [
+    {
+     "t": "Climb up",
+     "x": "A path and steps from the entrance, a little steep in places. Take your time."
+    },
+    {
+     "t": "Three figures",
+     "x": "Start with the standing Buddha in the middle, then compare the two beside it."
+    },
+    {
+     "t": "Bowonsa ruins",
+     "x": "With energy left, carry on up the valley to the Bowonsa site (보원사지)."
+    }
+   ],
+   "eat": [],
+   "story": "Carved in the late Baekje period, when this area was a sea gateway to China and Buddhist ideas came through. One of the side figures sits deep in thought. Locals had probably always known it, but scholars only found it in 1959 while surveying the nearby Bowonsa ruins.",
+   "best": "Morning, when almost nobody is there. The light on the faces shifts through the day; autumn-leaf weekends are busier.",
+   "tip": "Look from both sides, not only the middle. The expression changes with angle and light. Take care on the climb in winter.",
+   "skip": "A trip from Seoul for this alone.",
+   "getThere": "Bus from Seoul to Seosan, then a taxi straight to the valley, or a local bus towards Unsan and a taxi. Walk up from the car park.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "30 minutes to 1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "서산 용현리 마애여래삼존상 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/서산_용현리_마애여래삼존상",
+     "lang": "ko"
+    },
+    {
+     "title": "개심사 벚꽃 코스 2026 (yoursavetime)",
+     "url": "https://yoursavetime.com/gaesimsa-spring-course-2026/",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taean-cheollipo-arboretum",
+   "en": "Chollipo Arboretum",
+   "local": "천리포수목원",
+   "he": "ארבורטום צ'ולליפו",
+   "ll": [
+    36.79886,
+    126.1495
+   ],
+   "cat": "photo",
+   "art": "garden",
+   "address": "충청남도 태안군 소원면 천리포1길 187",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 9000,
+   "fame": 4,
+   "fit": 3,
+   "rank": 4,
+   "short": "Seaside garden one American spent decades building",
+   "desc": "Small paths between ponds and trees from all over the world, with glimpses of the sea. Magnolia season makes it one of the loveliest gardens in the country, hydrangeas carry summer and camellias late winter. Mid-November is mostly bare branches. Not keen on plants? Skip the bus ride.",
+   "do": [
+    {
+     "t": "Magnolias",
+     "x": "In spring, start with them. The collection has hundreds of kinds."
+    },
+    {
+     "t": "Circle the pond",
+     "x": "Walk slowly round it. This is the best-known corner."
+    },
+    {
+     "t": "Sea side",
+     "x": "Go to the side facing the water and sit. You will see why he chose this spot."
+    }
+   ],
+   "eat": [],
+   "story": "Carl Ferris Miller, an American who came to Korea and stayed, began buying land at Chollipo beach early in the sixties. He took Korean citizenship in 1979 as Min Byung-gal (민병갈). In 2000 the International Dendrology Society recognised the garden as one of the world's most beautiful, the first in Asia.",
+   "best": "A weekday morning in April. Weekends in bloom are crowded.",
+   "tip": "Check the times of buses back before you go in.",
+   "skip": null,
+   "getThere": "Bus from Seoul to Taean, then a local bus to Chollipo or a taxi.",
+   "hours": "9:00-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₩9,000 adult",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "태안 1박 2일 여행 코스 2026 (travelmapjourney)",
+     "url": "https://travelmapjourney.com/taean-1night-2day-travel-course-2026/",
+     "lang": "ko"
+    },
+    {
+     "title": "천리포수목원 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/천리포수목원",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "taean-kkotji-beach",
-   "name": {
-    "he": "חוף קוטג'י והשקיעה שלו",
-    "local": "꽃지해수욕장",
-    "en": "Kkotji Beach"
-   },
-   "summary": "שני סלעים בים והשמש שיורדת ביניהם: השקיעה המוכרת של אנמיון, עם שטחי בוץ ומסעדות סרטנים ליד.",
-   "body": [
-    "זה לא חוף שבאים אליו לשחות, אלא לחכות בו. שני סלעי האי ניצבים במים, מכנים אותם 'הסבתא והסבא', וכשהשמש יורדת מאחוריהם כל מי שנמצא בסביבה מפסיק לדבר ומצלם. **בשעות האחרות זה חוף רחב ושקט**, ובשפל נפתחים שטחי בוץ שאפשר להסתובב בהם.",
-    "בלי רכב הקושי הוא הלוח: אוטובוסים בחצי האי טאאן לא תכופים, והשקיעה לא מחכה. לכן זה מקום ללילה אחד באנמיון, או לסוף יום עם מונית שסגרת מראש. מי שבאה לכאן ביום מעונן תקבל ים אפור וארוחת סרטנים, וזה לא כל כך רע. הייתי יושבת כאן עם כוס משהו חם ולא קמה עד שהשמיים מפסיקים להשתנות."
-   ],
-   "tip": "בסתיו ובחורף השמש שוקעת מוקדם בהרבה מאשר בקיץ, אז בדקי את שעת השקיעה של אותו יום לפני שאת קובעת אוטובוס.",
-   "category": "photo",
-   "tags": [
-    "שקיעה",
-    "ים",
-    "סרטנים",
-    "אנמיון"
-   ],
-   "coords": [
+   "en": "Kkotji Beach",
+   "local": "꽃지해수욕장",
+   "he": "חוף קוטג'י והשקיעה שלו",
+   "ll": [
     36.50166,
     126.33473
    ],
+   "cat": "photo",
+   "art": "sea",
    "address": "충청남도 태안군 안면읍 꽃지해변로",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 5,
+   "short": "Sunset between two rocks in the sea",
+   "desc": "Anmyeon Island's well-known sunset: two rock islets, called Grandmother and Grandfather, with the sun dropping between them. You come to wait, not swim. At other hours the beach is wide and quiet, with mudflats at low tide. Best with a night on the island or a pre-booked taxi.",
+   "do": [
+    {
+     "t": "Read the tide",
+     "x": "When the water pulls back, walk on the mud and watch people dig for shellfish. Wear old shoes."
+    },
+    {
+     "t": "Pick your spot",
+     "x": "Choose a place on the promenade facing the two rocks while the sun is still high."
+    },
+    {
+     "t": "Linger afterwards",
+     "x": "Colours carry on after the sun has gone, when most people are leaving."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Soy-marinated raw crab",
+     "local": "간장게장",
+     "x": "At crab restaurants by the beach, such as 꽃지원조꽃게집 on 꽃지1길, which also serves crab stew."
+    },
+    {
+     "name": "Gegukji",
+     "local": "게국지",
+     "x": "Local stew of kimchi and cabbage in crab stock, born from using up leftovers."
+    }
+   ],
+   "story": "By tradition the name Kkotji comes from the beach roses that bloomed along the sand. The two rocks have a local legend and are protected as a national scenic site. Anmyeon is now linked to the mainland by bridge and, since 2021, to Boryeong by an undersea tunnel.",
+   "best": "An hour before sunset on a weekday. Weekends and summer are crowded on the road and the beach.",
+   "tip": "The sun sets much earlier in autumn and winter, so check that day's sunset time before choosing a bus.",
+   "skip": "Arriving at noon, taking a photo and leaving. Without the sunset it is just another beach.",
+   "getThere": "Bus from Seoul's Nambu Terminal to Taean, then a local bus or taxi to Anmyeon. Buses are infrequent, so arrange your way back in advance.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
    "sources": [
     {
      "title": "태안 1박 2일 여행 코스 2026 (travelmapjourney)",
@@ -466,396 +518,22 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "שקיעה וסרטנים בלי ללכת, אבל ההגעה בלי רכב דורשת תכנון.",
-   "effort": "easy",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "אוטובוס מסיאול (טרמינל נאמבו) לטאאן, ומשם אוטובוס מקומי לאנמיון או מונית. התדירות נמוכה, לכן כדאי לסגור מראש את הדרך חזרה.",
-   "story": "השם 'קוטג'י' בא לפי המסורת מוורדי החוף (해당화) שפרחו כאן לאורך החול. שני הסלעים שבים נקראים סלע הסבתא וסלע הסבא (할미할아비바위), יש עליהם אגדה מקומית, והם מוגנים כאתר נוף לאומי. אנמיון עצמו הוא אי גדול שהיום מחובר ליבשה בגשר, ומ-2021 גם לבוריונג במנהרה מתחת לים. מה שהיה פינה רחוקה נעשה קצת פחות רחוק.",
-   "do": [
-    {
-     "t": "מסתכלים על השפל",
-     "x": "כשהמים נסוגים אפשר לרדת לבוץ ולראות אנשים מחפשים צדפות. נעליים שלא אכפת לך מהן."
-    },
-    {
-     "t": "תופסים מקום",
-     "x": "בוחרים נקודה על הטיילת מול שני הסלעים, כשהשמש עוד גבוהה."
-    },
-    {
-     "t": "נשארים אחרי",
-     "x": "הצבעים ממשיכים גם אחרי שהשמש נעלמה, ואז רוב האנשים כבר הולכים."
-    }
-   ],
-   "best": "שעה לפני השקיעה ביום חול. בסופי שבוע ובקיץ הדרך והחוף עמוסים.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "זוגות, משפחות וצלמים קוריאנים. מתמלא לקראת שקיעה ומתרוקן מיד אחריה.",
-   "skip": "להגיע בצהריים, לצלם ולנסוע. בלי השקיעה זה עוד חוף.",
-   "shot": "מהחוף כשהשמש בין שני הסלעים, עם השתקפות בחול הרטוב בשפל.",
-   "eat": [
-    {
-     "he": "גאנג'אנג גג'אנג, סרטן ברוטב סויה",
-     "local": "간장게장",
-     "x": "מסעדות סרטנים ליד החוף, למשל 꽃지원조꽃게집 ברחוב 꽃지1길. מגישות גם תבשיל סרטנים."
-    },
-    {
-     "he": "גגוקג'י",
-     "local": "게국지",
-     "x": "תבשיל מקומי: קימצ'י וכרוב שמתבשלים עם ציר סרטנים. נולד מחיסכון בשאריות."
-    }
-   ],
-   "duration": "שעתיים"
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "taean-anmyeon-forest",
-   "name": {
-    "he": "יער האורנים של אנמיון",
-    "local": "안면도자연휴양림",
-    "en": "Anmyeondo Natural Recreation Forest"
-   },
-   "summary": "יער אורנים ישרים וגבוהים שהממלכה שמרה לעצמה, עם שבילים נוחים. הפסקה שקטה וזולה בדרך לחוף.",
-   "body": [
-    "האורנים כאן לא דומים לאורנים העקומים מהציורים. הם גבוהים, ישרים ואדמדמים, ומבינים מיד למה מישהו רצה לבנות מהם ארמונות. **הכניסה עולה ₩1,000 בלבד**, וההליכה יכולה להיות קצרה ככל שתרצי.",
-    "זה לא מקום ליום שלם ולא יעד שבגללו נוסעים מסיאול. הוא משתלב ביום באנמיון: שעה בין העצים, ואז ממשיכים לחוף לקראת שקיעה. בקיץ הצל עוזר, אבל הלחות נשארת, ובסתיו הוא בשיאו. יש גם בקתות עץ ללינה, למי שרוצה להתעורר בתוך היער. אחרי כמה ימים של שווקים ואוטובוסים, זה סוג השקט שלא ידעת שחסר לך. אין כאן הרבה לקרוא או לפענח, וזה בסדר. פשוט הולכים, מריחים אורן ונושמים."
+   "id": "seosan-haemi-fortress",
+   "en": "Haemi Fortress Town",
+   "local": "해미읍성",
+   "he": "העיר המבוצרת האמי",
+   "ll": [
+    36.71317,
+    126.54909
    ],
-   "tip": "היער סגור ביום רביעי הראשון של כל חודש. קל לשכוח, ולכן תבדקי את התאריך.",
-   "category": "village",
-   "tags": [
-    "יער",
-    "אורנים",
-    "הליכה",
-    "ג'וסון"
-   ],
-   "coords": [
-    36.49479,
-    126.36462
-   ],
-   "address": "충청남도 태안군 안면읍 안면대로 3195-6",
-   "sources": [
-    {
-     "title": "태안 1박 2일 여행 코스 2026 (travelmapjourney)",
-     "url": "https://travelmapjourney.com/taean-1night-2day-travel-course-2026/",
-     "lang": "ko"
-    },
-    {
-     "title": "안면도 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/안면도",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "ליער קצר ושטוח בין אוכל לשקיעה. אם את מחפשת היסטוריה עם קירות, פחות.",
-   "effort": "easy",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "access": "אוטובוס מקומי מטאאן לכיוון דרום אנמיון, או מונית מאזור אנמיון-אופ. כדאי לשלב עם חוף קוטג'י באותה מונית.",
-   "story": "בג'וסון העץ של אנמיון היה משאב של המדינה: ממנו בנו ארמונות וספינות, ולפי המסורת גם ספינות צב למלחמה נגד היפנים בסוף המאה ה-16. לכן שמרו על היער בקפדנות. לעצים של כאן יש עד היום שם משלהם, 'אורן אנמיון' (안면송). היום החורשות האלה הן הנכס השקט של האי.",
-   "do": [
-    {
-     "t": "שביל מהכניסה",
-     "x": "מתחילים בשביל הראשי ועולים רק עד איפה שנעים. אין צורך להגיע לשום פסגה."
-    },
-    {
-     "t": "להסתכל למעלה",
-     "x": "עוצרים בחורשה הצפופה ומסתכלים על הצמרות. כל הגזעים עולים ישר."
-    },
-    {
-     "t": "ספסל",
-     "x": "מביאים משהו קטן לאכול מהעיירה ויושבים רבע שעה."
-    }
-   ],
-   "best": "מוקדם, לפני המטיילים שבדרך לחוף. בקיץ ובסופי שבוע של שלכת יש יותר מבקרים.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "משפחות ומטיילים קוריאנים, רבים מהם בדרך לחוף. רוב הזמן שקט.",
-   "skip": "לנסות להספיק את כל השבילים. זה יער לשעה, לא משימה.",
-   "price": "₩1,000",
-   "priceAmount": 1000,
-   "hours": "בקיץ 9:00-18:00",
-   "closed": "יום רביעי הראשון בכל חודש",
-   "duration": "שעה עד שעתיים",
-   "hidden": true
-  },
-  {
-   "id": "taean-sinduri-dune",
-   "name": {
-    "he": "דיונות החול של שינדורי",
-    "local": "신두리 해안사구",
-    "en": "Sinduri Coastal Dune"
-   },
-   "summary": "שדה דיונות על שפת הים, הגדול בקוריאה. שבילים נוחים, עשבים זהובים בסתיו ותחושה שיצאת מהמדינה.",
-   "body": [
-    "אחרי שבועות של הרים וערים, פתאום יש כאן חול, עשב ושמיים. זה לא מדבר, אל תצפי לזה, אבל לקוריאה זה נוף חריג. **יש שלושה מסלולים, מחצי שעה ועד שעתיים**, והקצר מספיק כדי להבין את המקום.",
-    "הולכים רק על השבילים המסומנים, כי החול והצמחים נפגעים בקלות, וחלק מהחיות כאן בסכנת הכחדה. אין כמעט צל, ולכן בקיץ זה עונש ובאוקטובר זה תענוג. בלי רכב זה המקום הכי מסורבל באזור, והוא שווה את זה רק אם את אוהבת נוף פתוח ויש לך יום שלם בטאאן. מי שבאה בשביל אוכל והיסטוריה יכולה לוותר בלב שקט. ביום עם רוח, קחי משהו לקשור איתו את השיער."
-   ],
-   "tip": "ימי שני סגור. אם את בטאאן ביום שני, לכי על משהו אחר ושמרי את הדיונות ליום אחר.",
-   "category": "photo",
-   "tags": [
-    "דיונות",
-    "טבע",
-    "חינם",
-    "טאאן"
-   ],
-   "coords": [
-    36.8415,
-    126.1955
-   ],
-   "address": "충청남도 태안군 원북면 신두리",
-   "sources": [
-    {
-     "title": "태안 1박 2일 여행 코스 2026 (travelmapjourney)",
-     "url": "https://travelmapjourney.com/taean-1night-2day-travel-course-2026/",
-     "lang": "ko"
-    },
-    {
-     "title": "태안 신두리 해안사구 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/태안_신두리_해안사구",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 2,
-   "fitWhy": "נוף פתוח והליכה קלה, בלי אוכל ובלי סיפור של ארמונות. ההגעה מייגעת.",
-   "effort": "easy",
-   "months": [
-    4,
-    5,
-    9,
-    10,
-    11
-   ],
-   "access": "אוטובוס מסיאול לטאאן, ומשם אוטובוס מקומי לכיוון שינדורי או מונית. האוטובוסים בטאאן לא תכופים, ומונית היא הדרך הפשוטה.",
-   "story": "הדיונות נוצרו מחול שהרוח הביאה מהחוף. כשהתחילו לבנות סביבן פנסיונים ומגרש גולף, ארגון שימור קוריאני פתח בקמפיין ציבורי, וב-2001 חלק מהשטח הוכרז כאוצר טבע לאומי. חלק אחר כבר נפגע, ואפשר להרגיש את הגבול בין השניים. מה שנשאר מוגן הוא מה ששווה את הדרך.",
-   "do": [
-    {
-     "t": "מרכז המבקרים",
-     "x": "מציצים קודם כדי להבין איך חול נוסע ולמה אסור לרדת מהשביל."
-    },
-    {
-     "t": "גבעת הסונביגי",
-     "x": "הקטע הפתוח עם הנוף לים. אם חם, הוא מספיק לבדו."
-    },
-    {
-     "t": "גן הוורדים והעשבים",
-     "x": "ממשיכים ל-해당화 동산 ולעמק עשבי הכסף 억새골 אם יש כוח."
-    }
-   ],
-   "best": "בוקר או אחר צהריים בסתיו, כשהעשב זהוב והאור נמוך.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "משפחות קוריאניות וצלמים. גם בסופי שבוע יש מרחב.",
-   "skip": "צהריים של אוגוסט. אין איפה להתחבא מהשמש.",
-   "shot": "מהגבעה לאורך השביל, עם קווי החול והים מאחור, בשמש נמוכה.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "9:00-18:00",
-   "closed": "ימי שני, ראש השנה הקוריאני וצ'וסוק",
-   "duration": "שעה עד שעתיים",
-   "hidden": true
-  },
-  {
-   "id": "taean-cheollipo-arboretum",
-   "name": {
-    "he": "ארבורטום צ'ולליפו",
-    "local": "천리포수목원",
-    "en": "Chollipo Arboretum"
-   },
-   "summary": "גן בוטני על שפת הים שאמריקאי אחד בנה במשך עשרות שנים. מגנוליות באביב, הידראנגיה בקיץ.",
-   "body": [
-    "זה גן שמרגיש כמו פרויקט חיים, כי הוא באמת כזה. שבילים קטנים בין בריכות, עצים מכל העולם, ומדי פעם הים מציץ ביניהם. **הכניסה ₩9,000**, וזה יקר יותר מרוב הדברים באזור, אבל באביב קל להצדיק.",
-    "התזמון קובע הכול. בתקופת המגנוליות זה אחד הגנים היפים במדינה, ובקיץ ההידראנגיה מחזיקה את העניין. בסוף החורף יש קמליות, ובאמצע נובמבר תמצאי בעיקר שקט וענפים. אם את לא מתלהבת מצמחים, הסיפור של האיש שמאחורי המקום עדיין שווה שעה, אבל לא יום של אוטובוסים. מי שאוהבת להסתובב לאט עם מצלמה תמצא כאן הרבה פינות שבהן אפשר פשוט לעמוד."
-   ],
-   "tip": "אם את מתכננת לבוא כמה פעמים, יש מנוי שנתי. לביקור אחד הוא לא רלוונטי.",
-   "category": "photo",
-   "tags": [
-    "גן בוטני",
-    "מגנוליות",
-    "ים",
-    "סיפור אישי"
-   ],
-   "coords": [
-    36.79886,
-    126.1495
-   ],
-   "address": "충청남도 태안군 소원면 천리포1길 187",
-   "sources": [
-    {
-     "title": "태안 1박 2일 여행 코스 2026 (travelmapjourney)",
-     "url": "https://travelmapjourney.com/taean-1night-2day-travel-course-2026/",
-     "lang": "ko"
-    },
-    {
-     "title": "천리포수목원 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/천리포수목원",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "גן שקט עם סיפור טוב, לקצב איטי. רחוק ויקר יחסית.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10
-   ],
-   "access": "אוטובוס מסיאול לטאאן, ומשם אוטובוס מקומי לצ'ולליפו או מונית. בדקי את שעות החזרה לפני שאת נכנסת.",
-   "story": "קרל פריס מילר, אמריקאי שהגיע לקוריאה, נשאר, ובתחילת שנות השישים התחיל לקנות אדמה בחוף צ'ולליפו. הוא קיבל אזרחות קוריאנית ב-1979 ונקרא מין ביונג-גאל (민병갈). ב-2000 האגודה הבינלאומית לדנדרולוגיה הכירה בגן כאחד היפים בעולם, הראשון באסיה. אדם אחד, אלפי מינים, וסבלנות.",
-   "do": [
-    {
-     "t": "המגנוליות",
-     "x": "אם זה אביב, מתחילים שם. באוסף מאות סוגים."
-    },
-    {
-     "t": "הבריכה",
-     "x": "עוקפים את הבריכה לאט, זו הפינה שמצלמים."
-    },
-    {
-     "t": "נקודת הים",
-     "x": "ממשיכים לצד הפונה לים ויושבים. משם רואים למה הוא בחר דווקא כאן."
-    }
-   ],
-   "best": "אפריל ביום חול בבוקר. בסופי שבוע של פריחה צפוף.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "משפחות, זוגות וחובבי גינון קוריאנים. כמעט בלי זרים.",
-   "price": "₩9,000 למבוגרת",
-   "priceAmount": 9000,
-   "hours": "9:00-18:00",
-   "duration": "שעתיים",
-   "shot": "מעבר לבריכה, כשהעצים הפורחים משתקפים במים."
-  },
-  {
-   "id": "seosan-gaesimsa",
-   "name": {
-    "he": "מקדש גאשים",
-    "local": "개심사",
-    "en": "Gaesimsa Temple"
-   },
-   "summary": "מקדש קטן בהרים ליד סוסאן, שקט רוב השנה ומפורסם באפריל בזכות דובדבנים שפורחים בירוקרק.",
-   "body": [
-    "שם המקדש פירושו בערך 'לפתוח את הלב', והגודל שלו באמת מזמין להוריד הילוך. זה לא מתחם עצום עם שערים אינסופיים, אלא כמה מבנים ישנים בתוך יער. **באפריל פורח כאן דובדבן בגוון ירקרק** (청벚꽃) לצד פריחה אדומה כפולה, ואז כל קוריאה של חובבי הצילום מגלה את הדרך.",
-    "בשאר השנה הוא כמעט שלך. אם בא לך מקדש בלי קהל ובלי חנות מזכרות בכל פינה, זה המקום. אם זה היום היחיד שלך באזור, הבודהה החצוב בסלע קודם לו, והשניים נמצאים באותה סביבה. הייתי באה בבוקר של יום חול, יושבת על המדרגה מול האולם הראשי ומקשיבה לשקט. ביום גשום השבילים חלקים, אז תלכי לאט."
-   ],
-   "tip": "בעונת הפריחה החניה והדרך נסתמות. זה זמן שבו כדאי להיות הראשונה בבוקר, גם אם את לא טיפוס של בוקר.",
-   "category": "history",
-   "tags": [
-    "מקדש",
-    "פריחה",
-    "באקג'ה",
-    "סוסאן"
-   ],
-   "coords": [
-    36.74685,
-    126.59035
-   ],
-   "address": "충청남도 서산시 운산면 개심사로 321-86",
-   "sources": [
-    {
-     "title": "개심사 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/개심사_(서산시)",
-     "lang": "ko"
-    },
-    {
-     "title": "개심사 벚꽃 코스 2026 (yoursavetime)",
-     "url": "https://yoursavetime.com/gaesimsa-spring-course-2026/",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "מקדש ישן ושקט ביער, בקצב איטי. ההגעה דורשת מונית.",
-   "effort": "medium",
-   "months": [
-    4,
-    5,
-    9,
-    10,
-    11
-   ],
-   "access": "אוטובוס מסיאול לסוסאן, ומשם מונית למקדש, או אוטובוס מקומי לאזור אונסאן ומונית קצרה.",
-   "story": "לפי המסורת נזיר בשם הייגאם ייסד כאן מקדש ב-654, בימי באקג'ה, ושמו היה גאווונסה. ב-1350, בסוף תקופת גוריו, נזיר אחר שיקם אותו ונתן לו את השם הנוכחי. הוא נבנה מחדש ב-1475, בג'וסון, ושופץ עוד כמה פעמים. האולם הראשי וכמה ציורים גדולים מוגדרים אוצרות לאומיים.",
-   "do": [
-    {
-     "t": "העלייה",
-     "x": "עולים בשביל היער לאט. זה החלק שמכין אותך."
-    },
-    {
-     "t": "האולם הראשי",
-     "x": "מסתכלים על 대웅전 ועל חיתוכי העץ מתחת לגג."
-    },
-    {
-     "t": "חצר ופריחה",
-     "x": "באפריל מחפשים את העצים עם הפרחים הירקרקים, הם נראים כמעט לבנים מרחוק."
-    }
-   ],
-   "best": "יום חול בבוקר. בשבוע הראשון והשני של אפריל זה הכי יפה והכי צפוף.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "רוב השנה מתפללים ומטיילים מקומיים. באפריל, הרבה צלמים ומשפחות.",
-   "hours": "9:00-18:00",
-   "duration": "שעה עד שעתיים",
-   "hidden": true
-  },
-  {
-   "id": "seosan-rock-buddha",
-   "name": {
-    "he": "הבודהה המחייך בסלע של סוסאן",
-    "local": "서산 용현리 마애여래삼존상",
-    "en": "Rock-carved Buddha Triad in Seosan"
-   },
-   "summary": "שלוש דמויות חצובות בצוק מתקופת באקג'ה, עם חיוך רך שנעשה הסמל של האזור. עלייה קצרה בתוך עמק.",
-   "body": [
-    "מכנים אותו 'החיוך של באקג'ה', וכשעומדים מולו זה מובן. הפנים עגולות ושקטות, כמו של מישהו שמקשיב לסיפור ארוך ולא ממהר לענות. **זה אוצר לאומי, והוא חצוב ישר בסלע** בעמק יונגהיון שבהר גאיה.",
-    "הביקור קצר: עולים, מסתכלים, יורדים. לכן לא נוסעים מסיאול רק בשבילו, אלא משלבים עם מקדש גאשים או עם חומת האמי ליום אחד של סוסאן. העלייה יכולה להיות תלולה במקצת, ובחורף תיזהרי. מי שמתעניינת בבאקג'ה ובאה מגונגג'ו ובויאו תקבל כאן חתיכה שחסרה לה שם: אותה תרבות, אבל בחוץ, על אבן, בלי ויטרינה. בשבילי, זה שווה את המדרגות."
-   ],
-   "tip": "תסתכלי על הדמות משני הצדדים ולא רק מהאמצע. הבעת הפנים משתנה עם הזווית והאור.",
-   "category": "history",
-   "tags": [
-    "באקג'ה",
-    "אוצר לאומי",
-    "בודהה",
-    "סוסאן"
-   ],
-   "coords": [
-    36.77384,
-    126.60522
-   ],
-   "address": "충청남도 서산시 운산면 마애삼존불길 65-13",
-   "sources": [
-    {
-     "title": "서산 용현리 마애여래삼존상 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/서산_용현리_마애여래삼존상",
-     "lang": "ko"
-    },
-    {
-     "title": "개심사 벚꽃 코스 2026 (yoursavetime)",
-     "url": "https://yoursavetime.com/gaesimsa-spring-course-2026/",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "ליבה של באקג'ה בביקור קצר. יש קצת עלייה.",
-   "effort": "medium",
+   "cat": "history",
+   "art": "palace",
+   "address": "충청남도 서산시 해미면 남문2로 143",
    "months": [
     3,
     4,
@@ -865,54 +543,121 @@
     10,
     11
    ],
-   "access": "אוטובוס מסיאול לסוסאן, ומשם מונית ישירות לעמק, או אוטובוס מקומי לכיוון אונסאן ומונית. מהחניה עולים ברגל.",
-   "story": "התבליט נחצב בסוף תקופת באקג'ה, כשהאזור היה שער ימי לסין ודרכו הגיעו רעיונות בודהיסטיים. במרכז בודהה עומד, ולצדו שתי דמויות, אחת מהן יושבת ומהרהרת. האנשים בסביבה כנראה הכירו אותו תמיד, אבל החוקרים 'גילו' אותו רק ב-1959, כשבאו לסקור את חורבות מקדש בוון הסמוך. מאז הוא מופיע בקוריאה בכל מקום שמדבר על באקג'ה.",
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 3,
+   "fit": 4,
+   "rank": 6,
+   "short": "Flat walls, wide lawns and a hard history",
+   "desc": "A complete stone wall around broad lawns in a small town, and unlike most Korean fortresses almost all flat. Families fly kites and you can try archery. It is also a heavy Catholic memorial site, worth knowing before you arrive. From Seoul it takes a full day for two hours here.",
    "do": [
     {
-     "t": "העלייה",
-     "x": "מהכניסה עולים בשביל ובמדרגות. לא ממהרים."
+     "t": "Walk the wall",
+     "x": "Enter by Jinnamnmun, the two-storey south gate, and walk a stretch of the 1.8 km circuit."
     },
     {
-     "t": "שלוש הדמויות",
-     "x": "מתחילים בבודהה שבמרכז, ואז משווים בין שתי הדמויות שלצדו."
+     "t": "Prison and tree",
+     "x": "A reconstructed prison and, beside it, the old pagoda tree (회화나무). Stop here."
     },
     {
-     "t": "בוון-סה",
-     "x": "אם יש כוח, ממשיכים לחורבות 보원사지 שבהמשך העמק."
+     "t": "Office and bamboo",
+     "x": "Continue to the government office and Cheongheojeong pavilion above it, through a bamboo grove."
     }
    ],
-   "best": "בשעות הבוקר, כשמעט אנשים. האור על הפנים משתנה לאורך היום, ובסופי שבוע של שלכת צפוף יותר.",
-   "fame": 4,
-   "touristy": 2,
-   "crowd": "מטיילים קוריאנים שאוהבים היסטוריה. ביקור שקט וקצר.",
-   "duration": "חצי שעה עד שעה",
-   "shot": "מהצד, כשהאור מלטף את הלחיים של הדמות המרכזית."
+   "eat": [],
+   "story": "Built in the early 15th century against Japanese pirates, it housed Yi Sun-sin, later Korea's most famous admiral, for ten months in 1579. During the 19th-century persecutions, by tradition, more than a thousand Catholics were executed here. Marks of the wires used to hang them remain on the tree. Pope Francis visited in 2014.",
+   "best": "A dry autumn day, morning or before sunset, outside summer. The October history festival is far more crowded.",
+   "tip": "The lawns have little shade, so in summer come early or towards evening.",
+   "skip": null,
+   "getThere": "Intercity bus from Seoul to Seosan (서산) or Haemi (해미). Haemi bus terminal is about half a kilometre from the wall. The pilgrimage site (해미국제성지) is ten minutes' walk.",
+   "hours": "March to October 5:00-21:00, November to February 6:00-19:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1.5 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "Haemi Fortress (VisitKorea)",
+     "url": "https://english.visitkorea.or.kr/enu/ATR/SI_EN_3_2_1.jsp?cid=125990",
+     "lang": "en"
+    },
+    {
+     "title": "서산 해미읍성 (텔트립)",
+     "url": "https://www.telltrip.com/domestic-travel/seosan-haemieupseong-walled-town-martyrdom/",
+     "lang": "ko"
+    },
+    {
+     "title": "서산 해미읍성 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/서산_해미읍성",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "seosan-ganwolam",
-   "name": {
-    "he": "גאנוולאם, מקדשון שהופך לאי",
-    "local": "간월암",
-    "en": "Ganwolam Hermitage"
-   },
-   "summary": "מקדשון על סלע בים: בשפל הולכים אליו ברגל, בגאות הוא אי. חינם, קטן, ויפה במיוחד לפני שקיעה.",
-   "body": [
-    "כל העניין כאן הוא לוח הגאות. **שביל של כ-300 מטר נפתח בשפל פעמיים ביום**, חוצים אותו בחמש דקות, ומגיעים לחצר זעירה מוקפת מים. כשהים חוזר, המקדשון נשאר לבד.",
-    "המקום קטן מאוד, ואת תגמרי את הסיבוב מהר. השאר הוא לשבת ולהסתכל, ולאכול משהו בכפר. האוטובוס מסוסאן לא תכוף, אז צריך ליישר שלושה דברים: שעת השפל, שעת האוטובוס ושעת השקיעה. זה נשמע כמו תרגיל בהנדסה, אבל כשזה מסתדר זה אחד הערבים היפים באזור. אם לא מסתדר, גם מהחוף רואים אותו יפה, עם המים סביבו. נעליים שקל לנגב הן רעיון טוב, כי השביל עוד רטוב."
-   ],
-   "tip": "לפני שיוצאים בודקים את טבלת הגאות של אותו יום. אם השפל נופל בשעה שאין בה אוטובוס חזרה, תבחרי יום אחר.",
-   "category": "history",
-   "tags": [
-    "ים",
-    "שפל",
-    "שקיעה",
-    "חינם"
-   ],
-   "coords": [
+   "en": "Ganwolam Hermitage",
+   "local": "간월암",
+   "he": "גאנוולאם, מקדשון שהופך לאי",
+   "ll": [
     36.60372,
     126.41121
    ],
+   "cat": "history",
+   "art": "palace",
    "address": "충청남도 서산시 부석면 간월도1길 119-29",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 3,
+   "fit": 3,
+   "rank": 7,
+   "short": "Tiny sea hermitage you walk to at low tide",
+   "desc": "A tiny temple on a rock that is an island at high tide. At low tide a path of about 300 metres opens twice a day and takes five minutes to cross. You will see it all quickly, so the rest is sitting and looking. It is lovely before sunset.",
+   "do": [
+    {
+     "t": "Cross at low tide",
+     "x": "Walk the exposed path, still wet, and watch where the water is."
+    },
+    {
+     "t": "Circle the yard",
+     "x": "Go round the buildings and look out to sea on every side."
+    },
+    {
+     "t": "Leave in time",
+     "x": "Head back well before the tide closes the way."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Chilli-pickled baby oysters",
+     "local": "어리굴젓",
+     "x": "The delicacy tied to the place's legend. Look for it in Ganwoldo village."
+    }
+   ],
+   "story": "By tradition the monk Muhak, adviser to the founder of the Joseon dynasty, built the place and even sent the king chilli-pickled oysters from here. It was abandoned late in Joseon, and in the early 20th century the monk Mangong, a reviver of Korean Zen, rebuilt it.",
+   "best": "A weekday when low tide falls before sunset. Parking fills on weekends and at sunset.",
+   "tip": "Check that day's tide table and match it to the return bus. If they clash, pick another day, or just view it from shore.",
+   "skip": null,
+   "getThere": "Bus 360 from Seosan intercity terminal, every one to two hours, to the Ganwoldo stop, then about 10 minutes on foot.",
+   "hours": "At low tide, until sunset",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 hour",
+   "warn": "The tide rises fast. If the path is starting to flood, do not cross.",
    "sources": [
     {
      "title": "간월암 (위키백과)",
@@ -925,94 +670,95 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "ים ושקיעה עם סיפור, בהליכה זעירה. תלוי בגאות ובאוטובוס.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taean-sinduri-dune",
+   "en": "Sinduri Coastal Dune",
+   "local": "신두리 해안사구",
+   "he": "דיונות החול של שינדורי",
+   "ll": [
+    36.8415,
+    126.1955
+   ],
+   "cat": "photo",
+   "art": "sea",
+   "address": "충청남도 태안군 원북면 신두리",
    "months": [
     4,
     5,
-    6,
     9,
     10,
     11
    ],
-   "access": "מהטרמינל הבין-עירוני של סוסאן באוטובוס 360, אחת לשעה-שעתיים, עד תחנת גאנוולדו, ומשם כ-10 דקות ברגל.",
-   "story": "לפי המסורת הנזיר מוהאק, היועץ של מייסד שושלת ג'וסון, הקים כאן את המקום, ואף שלח למלך צדפות כבושות בצ'ילי מהאזור. המקדשון ננטש בסוף תקופת ג'וסון, ובתחילת המאה ה-20 הנזיר מאנגונג, ממחדשי הזן הקוריאני, בנה אותו מחדש. מה שרואים היום צעיר בהרבה מהאגדה.",
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 3,
+   "fit": 2,
+   "rank": 8,
+   "short": "Korea's largest dune field beside the sea",
+   "desc": "Sand, grass and sky after weeks of mountains and cities. It is not a desert, but it is an unusual landscape for Korea, with three trails from half an hour to two hours. Without a car it is the most awkward place here, worth it only if you love open scenery.",
    "do": [
     {
-     "t": "חוצים בשפל",
-     "x": "הולכים על השביל שנחשף, ושמים לב לאן המים."
+     "t": "Visitor centre first",
+     "x": "Learn how sand travels and why you must stay on the path."
     },
     {
-     "t": "החצר",
-     "x": "מקיפים את המבנים ומציצים לים מכל צד."
+     "t": "Sunbi Hill",
+     "x": "The open stretch with the sea view. On a hot day it is enough on its own."
     },
     {
-     "t": "חוזרים בזמן",
-     "x": "יוצאים הרבה לפני שהגאות סוגרת את הדרך."
+     "t": "Roses and grass",
+     "x": "With energy left, continue to the beach rose garden (해당화 동산) and silver grass valley (억새골)."
     }
    ],
-   "best": "יום חול שבו השפל נופל לפני השקיעה. בסופי שבוע ובשקיעה החניה מתמלאת.",
-   "fame": 3,
-   "touristy": 3,
-   "crowd": "משפחות, זוגות וצלמים קוריאנים. מתרכזים סביב שעות השפל והשקיעה.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "hours": "בשעות השפל, עד השקיעה",
-   "duration": "שעה",
-   "shot": "מהחוף בגאות, כשהמקדשון נראה צף, או בשקיעה.",
-   "eat": [
+   "eat": [],
+   "story": "Wind carried sand up from the beach to build these dunes. When pensions and a golf course started going up around them, a Korean conservation group campaigned publicly, and in 2001 part of the area became a national natural treasure. Some was already damaged, and you can feel the line between them.",
+   "best": "Morning or afternoon in autumn, when the grass is golden and the light low. October is a pleasure.",
+   "tip": "Stick to marked paths: sand, plants and some endangered animals are easily harmed. There is hardly any shade.",
+   "skip": "August midday. There is nowhere to hide from the sun.",
+   "getThere": "Bus from Seoul to Taean, then a local bus towards Sinduri or a taxi. Buses are infrequent, so a taxi is simplest.",
+   "hours": "9:00-18:00",
+   "closed": "Mondays, Korean New Year and Chuseok",
+   "closedDays": [
     {
-     "he": "אוריגול-ג'וט, צדפות כבושות בצ'ילי",
-     "local": "어리굴젓",
-     "x": "המעדן שקשור לאגדה של המקום. מחפשים בכפר גאנוולדו."
+     "d": 1
     }
    ],
-   "hidden": true,
-   "safety": "הגאות עולה מהר. אם השביל מתחיל להתכסות, לא חוצים."
-  },
-  {
-   "id": "yesan-sudeoksa",
-   "name": {
-    "he": "מקדש סודוק",
-    "local": "수덕사",
-    "en": "Sudeoksa Temple"
-   },
-   "summary": "אולם עץ מ-1308 במקדש גדול במורדות ההר, ולידו פונדק ישן שצייר מפורסם גר בו. כניסה חינם.",
-   "body": [
-    "באים בשביל אולם אחד. **האולם הראשי נבנה ב-1308**, והוא אחד ממבני העץ העתיקים ביותר בקוריאה. אין עליו צבעים זוהרים, רק עץ, גג פשוט ופרופורציות שגורמות לך להפסיק לדבר. מהחניה עולים אליו בערך 10 דקות, דרך כמה שערים.",
-    "בדרך נמצא פונדק סודוק, בית עם גג קש שבו עבד הצייר אונגנו לי, ובחזית שלו סלע שהוא חרט בו צורות שנראות כמו אותיות שיצאו לרקוד. אני אוהבת את החלק הזה יותר ממה שציפיתי ממקדש. אפשר לשלב עם השוק של יסאן ליום אחד של אוכל ושקט, עם מוניות בין השניים. בחורף המדרגות קפואות, ואז נעליים עם אחיזה הן לא המלצה אלא חובה מעשית."
-   ],
-   "tip": "את העבודות של אותו צייר אפשר לראות גם במוזיאון שלו בדייג'ון. שווה לחבר בין השניים.",
-   "category": "history",
-   "tags": [
-    "מקדש",
-    "גוריו",
-    "אוצר לאומי",
-    "אמנות"
-   ],
-   "coords": [
-    36.66329,
-    126.62264
-   ],
-   "address": "충청남도 예산군 덕산면 수덕사안길 79",
+   "price": "Free",
+   "time": "1 to 2 hours",
+   "warn": null,
    "sources": [
     {
-     "title": "수덕사 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/수덕사",
+     "title": "태안 1박 2일 여행 코스 2026 (travelmapjourney)",
+     "url": "https://travelmapjourney.com/taean-1night-2day-travel-course-2026/",
      "lang": "ko"
     },
     {
-     "title": "예산 수덕사 대웅전과 수덕여관 (텔트립)",
-     "url": "https://www.telltrip.com/domestic-travel/suduksa-winter-snowy-temple-travel/",
+     "title": "태안 신두리 해안사구 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/태안_신두리_해안사구",
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "ארכיטקטורה ישנה באמת, אמנות ופשטות. יש מדרגות.",
-   "effort": "medium",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "yesan-market",
+   "en": "Yesan Market",
+   "local": "예산시장",
+   "he": "השוק של יסאן",
+   "ll": [
+    36.67709,
+    126.84957
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "충청남도 예산군 예산읍 예산상설시장",
    "months": [
     3,
     4,
@@ -1022,60 +768,282 @@
     10,
     11
    ],
-   "access": "ברכבת לתחנת יסאן (예산역) או באוטובוס לעיירה, ומשם מונית למקדש. מהחניה ברגל כ-10 דקות.",
-   "story": "המקדש קיים מימי באקג'ה, ובשטחו נמצאו רעפים מהתקופה. האולם הראשי תוארך ל-1308 בזכות כתובת דיו שהתגלתה בזמן תיקון. בסוף המאה ה-19 ותחילת ה-20 הוא נעשה מרכז של זן קוריאני, עם הנזירים גיונגהו ומאנגונג. גם הנזירה קים איל-יופ מתה כאן, באחד ממנזרי הנשים שבהר.",
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 9,
+   "short": "Grill your own meat in a revived market",
+   "desc": "A small market in a quiet town that TV and YouTube turned into an attraction: stalls around a square full of tables. Good if you want to see how Koreans do a food trip, less so if you want an old market with aunties selling vegetables.",
    "do": [
     {
-     "t": "שערי הכניסה",
-     "x": "עוברים את השערים אחד אחד, עם ארבעת המלכים השומרים."
+     "t": "Walk the square",
+     "x": "See what is on sale all the way round before you buy."
     },
     {
-     "t": "פונדק סודוק",
-     "x": "עוצרים ליד הבית והסלע החרוט לפני שעולים."
+     "t": "Claim a table",
+     "x": "At busy times, find out first how tables are given out."
     },
     {
-     "t": "האולם הראשי",
-     "x": "מסתכלים מהצד על מבנה הגג. שם רואים את הגיל."
-    },
-    {
-     "t": "סלע גוואנום",
-     "x": "מאחורי האולמות, סלע עם אגדה. אנשים תוקעים מטבעות בסדקים."
+     "t": "Meat or stalls",
+     "x": "Two can grill. Alone, collect a few small dishes instead."
     }
    ],
-   "best": "אמצע שבוע, לפני הצהריים. בסופי שבוע של אביב ושלכת מגיעים הרבה מטיילים.",
-   "fame": 4,
-   "touristy": 3,
-   "crowd": "מתפללים, מטיילים קוריאנים ואוהבי אדריכלות. בסופי שבוע עמוס בכניסה.",
-   "price": "חינם",
-   "priceAmount": 0,
-   "duration": "שעתיים",
-   "shot": "על האולם הראשי באלכסון, כשרואים את צד הגג."
+   "eat": [
+    {
+     "name": "Fried meat",
+     "local": "고기튀김",
+     "x": "From the frying stalls on the square."
+    },
+    {
+     "name": "Apple castella",
+     "local": "사과카스테라",
+     "x": "Yesan is known for apples, and this travels well."
+    },
+    {
+     "name": "Kkwabaegi",
+     "local": "꽈배기",
+     "x": "Cheap twisted fried dough. A good one to eat while you queue."
+    }
+   ],
+   "story": "Like many small-town markets, it emptied as young people left for the cities. In 2023 Baek Jong-won, a restaurateur and TV personality born in the area, launched new stalls here at adjusted prices, and crowds followed. Koreans now cite it in arguments about how to revive a town that leans on one person.",
+   "best": "A weekday around late morning. Weekends bring busloads and waits for a table that can eat much of your visit.",
+   "tip": "Alone, stick to the fried stalls and bakery. Save the table grilling, where you buy meat and rent a grill, for a day with company.",
+   "skip": "A big meal at the first stall you see. It is also a long way from Seoul for one meal, so pair it with the area.",
+   "getThere": "Janghang line train (장항선) to Yesan station (예산역), then a taxi or local bus to the market in the town centre.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "다시 북적이는 예산시장 (이코노미스트)",
+     "url": "https://economist.co.kr/article/view/ecn202609040047",
+     "lang": "ko"
+    },
+    {
+     "title": "백종원이 키운 예산시장 (머니투데이)",
+     "url": "https://www.mt.co.kr/article/2026052208194764407",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "taean-anmyeon-forest",
+   "en": "Anmyeondo Natural Recreation Forest",
+   "local": "안면도자연휴양림",
+   "he": "יער האורנים של אנמיון",
+   "ll": [
+    36.49479,
+    126.36462
+   ],
+   "cat": "village",
+   "art": "mountain",
+   "address": "충청남도 태안군 안면읍 안면대로 3195-6",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 1000,
+   "fame": 3,
+   "fit": 3,
+   "rank": 10,
+   "short": "Tall straight pines and easy quiet trails",
+   "desc": "A forest of tall, straight, reddish pines, nothing like the crooked ones in paintings. Walks can be as short as you like and there are wooden cabins to sleep in. It is an hour of quiet on an Anmyeon day, not a reason to travel from Seoul.",
+   "do": [
+    {
+     "t": "Take the main trail",
+     "x": "Climb only as far as feels good. There is no summit you need to reach."
+    },
+    {
+     "t": "Look up",
+     "x": "Stop in the dense grove and watch every trunk rise straight to the crowns."
+    },
+    {
+     "t": "Sit a while",
+     "x": "Bring a snack from town and take fifteen minutes on a bench."
+    }
+   ],
+   "eat": [],
+   "story": "Under the Joseon dynasty this timber belonged to the state. It built palaces and ships, and by tradition turtle ships to fight Japan in the late 16th century, so the forest was strictly guarded. The trees still have their own name, Anmyeon pine (안면송).",
+   "best": "Early, before beach-bound travellers arrive. Autumn is its best season; summer and autumn-leaf weekends are busier.",
+   "tip": "Closed on the first Wednesday of every month. Easy to forget, so check the date.",
+   "skip": "Trying to cover every trail. It is a one-hour forest, not a mission.",
+   "getThere": "Local bus from Taean towards southern Anmyeon, or a taxi from Anmyeon town. Share the taxi trip with Kkotji Beach.",
+   "hours": "In summer 9:00-18:00",
+   "closed": "First Wednesday of each month",
+   "closedDays": [
+    {
+     "d": 3,
+     "n": [
+      1
+     ]
+    }
+   ],
+   "price": "₩1,000",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "태안 1박 2일 여행 코스 2026 (travelmapjourney)",
+     "url": "https://travelmapjourney.com/taean-1night-2day-travel-course-2026/",
+     "lang": "ko"
+    },
+    {
+     "title": "안면도 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/안면도",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "seosan-gaesimsa",
+   "en": "Gaesimsa Temple",
+   "local": "개심사",
+   "he": "מקדש גאשים",
+   "ll": [
+    36.74685,
+    126.59035
+   ],
+   "cat": "history",
+   "art": "palace",
+   "address": "충청남도 서산시 운산면 개심사로 321-86",
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 11,
+   "short": "Quiet hill temple with greenish cherry blossom",
+   "desc": "A few old buildings in a forest, with a name meaning roughly to open the heart. In April an unusual greenish cherry blooms beside deep red double blossom and photographers descend. The rest of the year it is nearly yours. With only one day, see the rock Buddha first.",
+   "do": [
+    {
+     "t": "Walk up slowly",
+     "x": "The forest path is the part that sets your mood."
+    },
+    {
+     "t": "Main hall",
+     "x": "Look at Daeungjeon (대웅전) and the wood carving under its roof."
+    },
+    {
+     "t": "Courtyard blossom",
+     "x": "In April, find the greenish flowers. From a distance they look almost white."
+    }
+   ],
+   "eat": [],
+   "story": "By tradition a monk called Hyegam founded a temple here in 654, in Baekje times, named Gaewonsa. In 1350 another monk restored it and gave it its present name. It was rebuilt in 1475. The main hall and several large paintings are designated national treasures.",
+   "best": "A weekday morning. The first two weeks of April are the prettiest and the most crowded.",
+   "tip": "In blossom season the road and parking jam, so be first there in the morning. Paths are slippery in rain.",
+   "skip": null,
+   "getThere": "Bus from Seoul to Seosan, then a taxi to the temple, or a local bus to the Unsan area and a short taxi.",
+   "hours": "9:00-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "개심사 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/개심사_(서산시)",
+     "lang": "ko"
+    },
+    {
+     "title": "개심사 벚꽃 코스 2026 (yoursavetime)",
+     "url": "https://yoursavetime.com/gaesimsa-spring-course-2026/",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "seocheon-ecology",
-   "name": {
-    "he": "המכון הלאומי לאקולוגיה ויער האורנים בג'אנגהאנג",
-    "local": "국립생태원 장항송림",
-    "en": "National Institute of Ecology and Janghang Pine Forest"
-   },
-   "summary": "חממה ענקית עם חמישה אקלימים ובעלי חיים, ולא רחוק ממנה יער אורנים על הים עם גשר תצפית.",
-   "body": [
-    "ה'אקוריום' הוא חממה גדולה שעוברים בה מיער גשם למדבר, לאזור ים תיכוני, לממוזג ולקוטב. **זה מקום מצוין ליום של גשם או קור**, ויש בו מספיק צמחים וחיות כדי לשכוח שאת בקוריאה בנובמבר. בחוץ יש בריכות, אזורי ביצה ויער בסגנון קוריאני.",
-    "אחר כך, אם מזג האוויר מסכים, ממשיכים במונית ליער האורנים של ג'אנגהאנג שעל הים. יש שם שביל של כקילומטר וחצי וגשר תצפית באורך 236 מטר, בגובה 15 מטר, מעל שטחי הבוץ. זה יום שקט, לא דרמטי, ומתאים במיוחד למי שהתגעגעה לחיות ולאוויר. מי שאוהבת רק עתיקות תמצא את זה נחמד ולא יותר. הייתי מתחילה בחוץ אם יש שמש ושומרת את החממה לסוף, כשהרגליים כבר רוצות חום."
-   ],
-   "tip": "ימי שני סגור, והקופה נסגרת שעה לפני הסוף. בחורף זה כבר ב-16:00.",
-   "category": "animals",
-   "tags": [
-    "חממות",
-    "בעלי חיים",
-    "גשם",
-    "סוצ'ון"
-   ],
-   "coords": [
+   "en": "National Institute of Ecology and Janghang Pine Forest",
+   "local": "국립생태원 장항송림",
+   "he": "המכון הלאומי לאקולוגיה ויער האורנים בג'אנגהאנג",
+   "ll": [
     36.0268,
     126.71988
    ],
+   "cat": "animals",
+   "art": "mountain",
    "address": "충청남도 서천군 마서면 금강로 1210",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 5000,
+   "fame": 3,
+   "fit": 3,
+   "rank": 12,
+   "short": "Five climates under glass, then seaside pines",
+   "desc": "A huge greenhouse called the Ecorium takes you from rainforest to desert, Mediterranean, temperate and polar zones, with animals too. Excellent on a rainy or cold day, with ponds and marsh outside. A short taxi away, a pine forest faces the sea. History lovers may find it merely nice.",
+   "do": [
+    {
+     "t": "Ecorium",
+     "x": "Walk the climate zones in order. Go outside first if the sun is out."
+    },
+    {
+     "t": "Janghang pines",
+     "x": "Taxi to the pine forest (장항송림) and walk about 1.5 km along the shore."
+    },
+    {
+     "t": "Skywalk",
+     "x": "A 236-metre walkway (스카이워크), 15 metres up over the mudflats."
+    }
+   ],
+   "eat": [],
+   "story": "Students from Janghang's agricultural school planted the pines in 1954 to hold back wind and sand from the sea. There are now about 12,000 trees. The institute opened to the public in 2013 under the Ministry of Environment. A forest planted to protect houses became somewhere people travel to.",
+   "best": "A weekday morning. Weekends and school holidays bring many families.",
+   "tip": "The ticket office closes an hour before closing time, so in winter that is already 16:00.",
+   "skip": null,
+   "getThere": "Train to Janghang station (장항역), then a short taxi to the institute. Take another taxi on to the pine forest.",
+   "hours": "March to October 9:30-18:00, November to February 9:30-17:00",
+   "closed": "Mondays; if Monday is a holiday, the next working day",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "₩5,000 adult",
+   "time": "Half a day",
+   "warn": null,
    "sources": [
     {
      "title": "국립생태원 (위키백과)",
@@ -1093,78 +1061,76 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "יום רגוע לגשם, עם חיות וצמחים. פחות אוכל והיסטוריה.",
-   "effort": "easy",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "hongseong-gwangcheon",
+   "en": "Gwangcheon Market",
+   "local": "광천전통시장",
+   "he": "שוק השרימפס המלוח של גוואנגצ'ון",
+   "ll": [
+    36.50108,
+    126.6239
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "충청남도 홍성군 광천읍 광천로285번길 8-16",
    "months": [
-    1,
-    2,
     3,
     4,
     5,
-    6,
     9,
     10,
     11,
     12
    ],
-   "access": "ברכבת לתחנת ג'אנגהאנג (장항역) ומשם מונית קצרה למכון. ליער בג'אנגהאנג ממשיכים במונית.",
-   "story": "את יער האורנים שתלו ב-1954 תלמידי בית הספר החקלאי של ג'אנגהאנג, כדי לעצור את הרוח והחול מהים. היום יש בו בערך 12,000 עצים. המכון לאקולוגיה נפתח לציבור ב-2013 והוא שייך למשרד להגנת הסביבה. היער שנשתל כדי להגן על בתים נהפך למקום שנוסעים אליו.",
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 13,
+   "short": "Salted shrimp and roasted seaweed market",
+   "desc": "A former busy port that lives on two Korean kitchen basics: salted shrimp aged in tunnels and roasted seaweed. You walk between barrels and learn what goes into kimchi. It is a working market for locals, not a street-food one. If the smell of fermented fish puts you off, skip it.",
    "do": [
     {
-     "t": "אקוריום",
-     "x": "מתחילים בחממה ועוברים בין אזורי האקלים לפי הסדר."
+     "t": "Jeotgal row",
+     "x": "Walk slowly past the salted seafood and compare. Sellers will offer tastes."
     },
     {
-     "t": "שטח חוץ",
-     "x": "אם יבש, סיבוב בבריכות וביער הקוריאני."
+     "t": "Buy seaweed",
+     "x": "A fresh pack of roasted laver is light and leak-free."
     },
     {
-     "t": "יער האורנים",
-     "x": "במונית ל-장항송림, הולכים לאורך החוף."
-    },
-    {
-     "t": "גשר התצפית",
-     "x": "עולים ל-스카이워크 ומסתכלים על שטחי הבוץ."
+     "t": "Simple lunch",
+     "x": "A small restaurant by the market, with salted seafood on the side."
     }
    ],
-   "best": "יום חול בבוקר. בסופי שבוע ובחופשות מגיעות משפחות רבות.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "בעיקר משפחות קוריאניות עם ילדים. ביום חול מרווח.",
-   "price": "₩5,000 למבוגרת",
-   "priceAmount": 5000,
-   "hours": "מרץ עד אוקטובר 9:30-18:00, נובמבר עד פברואר 9:30-17:00",
-   "closed": "ימי שני, ואם שני הוא חג אז ביום החול הבא",
-   "duration": "חצי יום",
-   "rain": true
-  },
-  {
-   "id": "hongseong-gwangcheon",
-   "name": {
-    "he": "שוק השרימפס המלוח של גוואנגצ'ון",
-    "local": "광천전통시장",
-    "en": "Gwangcheon Market"
-   },
-   "summary": "עיירת שוק שחיה משרימפס מלוח שמבשיל במנהרות ומאצות קלויות. בימים שמסתיימים ב-4 וב-9 היא מתעוררת.",
-   "body": [
-    "זו עיירה שפעם הייתה נמל סואן, והיום היא מתפרנסת משני דברים שכל מטבח קוריאני צריך: **שרימפס מלוח שהבשיל במנהרה** (토굴새우젓) ואצות קלויות (김). הולכים בין החביות, מריחים, ומבינים מה נכנס לקימצ'י.",
-    "**בואי ביום שוק, תאריכים שמסתיימים ב-4 וב-9**, אז יש גם דוכנים בחוץ. בשאר הימים החנויות פתוחות אבל הקצב איטי. זה לא שוק של אוכל רחוב ותמונות, אלא שוק עבודה של אנשים מהסביבה. אם שוק כזה עושה לך טוב, תיהני כאן מאוד. ואם ריח של דגים מותססים מבריח אותך, תדלגי בלי רגשות אשם. מזכרת מכאן: חבילת אצות. קלה, לא נוזלת, ואף אחד לא יתלונן. אין כאן שילוט לתיירים, אז מצביעים, מחייכים ושואלים כמה."
+   "eat": [
+    {
+     "name": "Salted shrimp",
+     "local": "새우젓",
+     "x": "Taste in the shops. It goes into kimchi, steamed eggs and soup."
+    },
+    {
+     "name": "Roasted seaweed",
+     "local": "광천김",
+     "x": "Sold in packs and easy to carry."
+    }
    ],
-   "tip": "צנצנת שרימפס מלוח צריכה קירור, ובקיץ היא לא תשרוד נסיעה ארוכה. אם אין לך מקרר בחדר, קחי רק אצות.",
-   "category": "food",
-   "tags": [
-    "שוק 5 ימים",
-    "שרימפס מלוח",
-    "אצות",
-    "הונגסונג"
-   ],
-   "coords": [
-    36.50108,
-    126.6239
-   ],
-   "address": "충청남도 홍성군 광천읍 광천로285번길 8-16",
+   "story": "In Joseon times and the early 20th century the nearby Ongam port took in fish and salt from the whole bay. A local saying held that even dogs walked about with banknotes in their mouths. Then the harbour silted up, a 1997 seawall closed the way, and boats stopped coming.",
+   "best": "The morning of a market day, dates ending in 4 or 9, when stalls are out. By afternoon they pack up.",
+   "tip": "Salted shrimp needs refrigeration and will not survive a long summer trip. With no fridge, buy only seaweed. No tourist signs, so point and ask prices.",
+   "skip": null,
+   "getThere": "Janghang line train (장항선) to Gwangcheon station (광천역), then walk or take a short taxi to the market.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
    "sources": [
     {
      "title": "광천읍 (위키백과)",
@@ -1177,79 +1143,68 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "שוק אמיתי ופחות מוכר, עם אוכל שלא רואים בסיאול בצורה הזאת. בלי אטרקציות.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    9,
-    10,
-    11,
-    12
-   ],
-   "access": "ברכבת בקו ג'אנגהאנג (장항선) לתחנת גוואנגצ'ון (광천역), ומשם הליכה או מונית קצרה לשוק.",
-   "story": "בתקופת ג'וסון ובתחילת המאה ה-20 נמל אונגאם שליד העיירה קלט דגים ומלח מכל המפרץ, וסירות השרימפס הגיעו ממש עד כאן. הפתגם המקומי אמר שאפילו כלבים מסתובבים עם שטרות בפה. אחר כך הנמל התמלא בסחף, ב-1997 נסגר סכר בדרך לים, והסירות הפסיקו לבוא. השרימפס והאצות נשארו. היום זו עיירה קטנה בהרבה ממה שהייתה.",
-   "do": [
-    {
-     "t": "שורת הג'וטגאל",
-     "x": "עוברים לאט ומשווים. מוכרים יציעו טעימה."
-    },
-    {
-     "t": "אצות",
-     "x": "קונים חבילה טרייה של אצות קלויות."
-    },
-    {
-     "t": "צהריים",
-     "x": "יושבים במסעדה קטנה ליד השוק ואוכלים ארוחה פשוטה עם ג'וטגאל בצד."
-    }
-   ],
-   "best": "בוקר של יום שוק. אחר הצהריים הדוכנים מתקפלים.",
-   "fame": 3,
-   "touristy": 2,
-   "crowd": "מבשלות ובעלי מסעדות, אנשים מהסביבה, וקונים קוריאנים שבאים לפני עונת הקימצ'י.",
-   "duration": "שעה וחצי",
-   "hidden": true,
-   "eat": [
-    {
-     "he": "סאאו-ג'וט, שרימפס מלוח",
-     "local": "새우젓",
-     "x": "טועמים בחנויות. משתמשים בו בקימצ'י, בביצים מאודות ובמרק."
-    },
-    {
-     "he": "אצות קלויות",
-     "local": "광천김",
-     "x": "מוכרות בחבילות, קלות לקחת לדרך."
-    }
-   ]
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "hongseong-namdang",
-   "name": {
-    "he": "נמל נאמדאנג בעונת השרימפס",
-    "local": "남당항",
-    "en": "Namdang Port"
-   },
-   "summary": "נמל דייגים קטן שבסתיו נהפך לשולחן אחד ארוך של שרימפס על מלח. שקיעה מעל המפרץ כלולה.",
-   "body": [
-    "מספטמבר עד תחילת נובמבר הנמל עסוק בדבר אחד: שרימפס גדול (대하). צולים אותו חי על מצע מלח, קולפים עם האצבעות ושורפים קצת את הקצוות שלהן, כמו כולם. **ב-2026 הפסטיבל נמשך מ-4 בספטמבר עד 8 בנובמבר**, עם מחיר אחיד בכל החנויות.",
-    "קילו לאכילה במקום עלה ₩60,000, ולכן זה בילוי לשניים או שלושה, לא לארוחה של אחת. קחי מישהו מחילופי השפות. אחרי האוכל הולכים לאורך החוף למצפה השקיעה. מחוץ לעונה הנמל שקט מאוד, והנסיעה פחות משתלמת. עם אלרגיה לפירות ים, זה פשוט לא היום שלך. גם בלי שרימפס, הטיילת נעימה לפני השקיעה."
-   ],
-   "tip": "יש גם ספינות לאי ג'וקדו שמולך. הן תלויות בגאות ובמזג האוויר, אז שואלים בנמל לפני שמתכננים.",
-   "category": "festival",
-   "tags": [
-    "שרימפס",
-    "פסטיבל",
-    "שקיעה",
-    "הונגסונג"
-   ],
-   "coords": [
+   "en": "Namdang Port",
+   "local": "남당항",
+   "he": "נמל נאמדאנג בעונת השרימפס",
+   "ll": [
     36.53935,
     126.46935
    ],
+   "cat": "festival",
+   "art": "food",
    "address": "충청남도 홍성군 서부면 남당리",
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 60000,
+   "fame": 2,
+   "fit": 2,
+   "rank": 14,
+   "short": "Autumn salt-grilled prawns at a fishing port",
+   "desc": "From September to early November this small port is all about large prawns, grilled alive on a bed of salt and peeled with your fingers. A kilo eaten in is for two or three people, so bring someone. Off season it is very quiet. With a shellfish allergy, skip it.",
+   "do": [
+    {
+     "t": "Eat in or take",
+     "x": "Ask which the price is for. It differs."
+    },
+    {
+     "t": "Grill on salt",
+     "x": "Wait until fully orange. You can grill the heads separately."
+    },
+    {
+     "t": "Sunset lookout",
+     "x": "After eating, walk the shore to the lookout (남당노을전망대)."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Salt-grilled prawns",
+     "local": "대하 소금구이",
+     "x": "The usual way here. Also steamed or fried."
+    }
+   ],
+   "story": "Namdang sits on Cheonsu Bay, a shallow, sheltered sea that fills with prawns in autumn. The port built a festival around this, which reached its 31st edition in 2026, with catching prawns by hand and karaoke contests for visitors. That is three decades of people singing beside fish stalls.",
+   "best": "A weekday afternoon, staying for sunset. Festival weekends are crowded. In 2026: 4 September to 8 November.",
+   "tip": "Boats to Jukdo island opposite depend on tide and weather, so ask at the port before planning on one.",
+   "skip": null,
+   "getThere": "Train to Hongseong station (홍성역), then a local bus or taxi to the port.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "2026 festival: ₩60,000 per kilo in restaurants, ₩45,000 per kilo packed",
+   "time": "3 hours",
+   "warn": null,
    "sources": [
     {
      "title": "홍성 남당항 대하축제 2026 (위키트리)",
@@ -1262,242 +1217,22 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 2,
-   "fitWhy": "אוכל עונתי שמח, אבל יקר לאחת ותלוי במונית.",
-   "effort": "easy",
-   "months": [
-    9,
-    10,
-    11
-   ],
-   "access": "ברכבת לתחנת הונגסונג (홍성역), ומשם אוטובוס מקומי או מונית לנמל.",
-   "story": "נאמדאנג יושב על מפרץ צ'ונסו, ים רדוד ומוגן שבסתיו מלא בשרימפס. הנמל הקטן בנה סביב זה פסטיבל, שהגיע ב-2026 למחזור ה-31, עם תפיסת שרימפס בידיים ותחרות קריוקי לאורחים. כלומר שלושה עשורים של אנשים מבוגרים ששרים ליד דוכני דגים. זה חלק מהחן.",
-   "do": [
-    {
-     "t": "מחיר ואריזה",
-     "x": "שואלים אם אוכלים במקום או לוקחים, המחיר שונה."
-    },
-    {
-     "t": "על המלח",
-     "x": "מחכים שהשרימפס יהיה כתום לגמרי. את הראשים אפשר לצלות בנפרד."
-    },
-    {
-     "t": "מצפה השקיעה",
-     "x": "אחרי האוכל הולכים ל-남당노을전망대."
-    }
-   ],
-   "best": "יום חול אחר הצהריים, ואז נשארים לשקיעה. בסופי שבוע של הפסטיבל צפוף.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "משפחות וחבורות קוריאניות מהאזור ומדייג'ון. כמעט בלי זרים.",
-   "price": "בפסטיבל 2026: ₩60,000 לקילו במסעדה, ₩45,000 לקילו ארוז",
-   "priceAmount": 60000,
-   "duration": "שלוש שעות",
-   "hidden": true,
-   "eat": [
-    {
-     "he": "שרימפס על מלח",
-     "local": "대하 소금구이",
-     "x": "הדרך הרגילה כאן. אפשר גם מאודה או מטוגן."
-    }
-   ]
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
-   "id": "boryeong-gaehwa-park",
-   "name": {
-    "he": "פארק האמנות גאהווה",
-    "local": "개화예술공원",
-    "en": "Gaehwa Art Park"
-   },
-   "summary": "פארק גדול בעמק עם מוזיאון קטן, פסלי אבן שחורה, שירים חרוטים, חממה ובית קפה ורוד.",
-   "body": [
-    "זה מקום קצת מוזר, ודווקא בגלל זה נחמד. על שטח רחב מפוזרים פסלים מאבן שחורה (오석), עמודי אבן עם שירים של משוררים קוריאנים בכתב ידם, מוזיאון בשם מוסאן, חממת עשבים עם בריכת דגי קוי ובית קפה ורוד עם פרחים מיובשים תלויים מהתקרה. **הכניסה ₩6,000 ופתוח כל השנה**.",
-    "אל תצפי לאוסף ברמה של מוזיאון גדול. זה מקום לשוטט שעתיים, לצלם, להאכיל דגים ולשתות משהו. הוא משתלב ביום בבוריונג אם את כבר בדצ'ון ומחפשת משהו יבש ורגוע, או אם נמאס לך מחופים. בגשם החממה, המוזיאון ובית הקפה מצילים את הביקור. אני הייתי מוותרת על חלק מהפסלים ויושבת עם משהו חם ליד החלון. ביום יפה אפשר פשוט לשבת ליד הבריכה."
+   "id": "seosan-dongbu-market",
+   "en": "Seosan Dongbu Market",
+   "local": "서산동부전통시장",
+   "he": "שוק דונגבו בסוסאן",
+   "ll": [
+    36.7826,
+    126.45582
    ],
-   "tip": "סדנאות כמו סבון עשבים והרכבת הקטנה עולות בנפרד. תחליטי בקופה אם את בכלל רוצה.",
-   "category": "art",
-   "tags": [
-    "פסלים",
-    "חממה",
-    "בתי קפה",
-    "בוריונג"
-   ],
-   "coords": [
-    36.30999,
-    126.65687
-   ],
-   "address": "충청남도 보령시 성주면 성주산로 673-47",
-   "sources": [
-    {
-     "title": "보령 개화예술공원 (텔트립)",
-     "url": "https://www.telltrip.com/domestic-travel/boryeong-gaehwa-art-park-herb-garden-zoo/",
-     "lang": "ko"
-    },
-    {
-     "title": "보령시 성주면 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/성주면",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 2,
-   "fitWhy": "שיטוט, אמנות ובית קפה. לא היסטוריה ולא אוכל.",
-   "effort": "easy",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10
-   ],
-   "access": "ברכבת לתחנת דצ'ון (대천역), ומשם מונית לסונגג'ו-מיון, או אוטובוס מקומי.",
-   "story": "העמק של סונגג'ו היה בשנות ה-80 אחד ממרכזי כריית הפחם של קוריאה. כשהמכרות נסגרו בתחילת שנות ה-90 האזור דעך, ומאז הוא מנסה להתפרנס מטיולים: מוזיאון פחם, יער נופש, והפארק הזה עם האבן השחורה שלו. האבן השחורה היא מה שנשאר בולט בו.",
-   "do": [
-    {
-     "t": "מוזיאון מוסאן",
-     "x": "מתחילים בבניין עם הגג הכתום."
-    },
-    {
-     "t": "פסלים ושירים",
-     "x": "הולכים בגן הפסלים ובין אבני השירה."
-    },
-    {
-     "t": "חממה",
-     "x": "בריכת הקוי והצמחים הטרופיים."
-    },
-    {
-     "t": "קפה",
-     "x": "מסיימים ב-리리스, בית הקפה."
-    }
-   ],
-   "best": "אחרי הצהריים באמצע השבוע. בסופי שבוע ובקיץ יש משפחות.",
-   "fame": 2,
-   "touristy": 3,
-   "crowd": "משפחות עם ילדים וזוגות שבאים מחוף דצ'ון.",
-   "price": "₩6,000 למבוגרת",
-   "priceAmount": 6000,
-   "hours": "9:00-18:00",
-   "duration": "שעתיים",
-   "rain": true,
-   "hidden": true
-  },
-  {
-   "id": "seocheon-mosi-village",
-   "name": {
-    "he": "כפר בד הרמי של האנסאן",
-    "local": "한산모시관",
-    "en": "Hansan Ramie Center"
-   },
-   "summary": "המקום שבו עדיין אורגים בד קיץ דק מסיבי צמח, כמו לפני מאות שנים. רואים את התהליך ואפשר לנסות בעצמך.",
-   "body": [
-    "מוֹשִׁי (모시) הוא בד קיץ דק ואוורירי מסיבים של צמח הרמי, והאריגה שלו בהאנסאן רשומה אצל אונסק\"ו כמורשת תרבותית. באולם התצוגה רואים איך עשב ירוק נהפך לחוט, ובבית המלאכה אפשר לצפות בנשים שמפצלות, מחברות ומורחות את החוטים. אחרי שרואים כמה ידיים עוברות על חולצה אחת, המחיר שלה מפסיק להפתיע. זה ביקור לסקרניות, מהסוג שבו עומדים ליד מישהי שעובדת ושוכחים את השעון.",
-    "מול המוזיאון יש כפר מלאכה עם סדנאות קצרות: **₩5,000-15,000**, למשל נול זעיר או צביעה טבעית. **הכניסה חינם**, פתוח 10:00-18:00, ובנובמבר עד פברואר עד 17:00. מדידה של בגד מוֹשִׁי היא בחינם. חלק מהסדנאות מזמינים מראש, כל בית מלאכה בנפרד. זה הולך טוב עם גלריית יין האורז של הכפר, קילומטר משם."
-   ],
-   "tip": "טקס תה מעלי צמח הרמי מתקיים בחינם רק בסופי שבוע ובחגים.",
-   "category": "workshop",
-   "tags": [
-    "אריגה",
-    "סדנה",
-    "באקג'ה"
-   ],
-   "coords": [
-    36.0797,
-    126.79937
-   ],
-   "address": "충남 서천군 한산면 충절로 1089",
-   "sources": [
-    {
-     "title": "서천 한산모시관, 대한민국 구석구석",
-     "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=dd27df53-a690-46a8-9ddf-5c8527dd653e",
-     "lang": "ko"
-    },
-    {
-     "title": "1500년을 지켜온 백제의 멋과 맛",
-     "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=d41d5db1-3a2b-406b-8353-7ef052457951",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "מלאכת יד אמיתית וסדנה זולה בכפר. זה אזור בלי הרבה זרים.",
-   "effort": "easy",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10
-   ],
-   "access": "ברכבת מיונגסאן לסוצ'ון (כשעתיים), ומהטרמינל של סוצ'ון אוטובוס כפרי או מונית להאנסאן.",
-   "story": "לפי המסורת זקן הופיע בחלום וגילה את הצמח בהר גונג'י, שם עומד היום המוזיאון, ולפי הסיפור זה קרה בימי באקג'ה, לפני כ-1,500 שנה. הבד היה יקר ומבוקש, ונשות האזור פיצלו את הסיבים בשיניים, פעולה שחוזרת עד שהשן נשחקת. על כך שמרו כאן כמו על סוד משפחתי.",
-   "do": [
-    {
-     "t": "אולם התצוגה",
-     "x": "לעקוב מהצמח ועד הגלימה, עם הדוגמאות האמיתיות."
-    },
-    {
-     "t": "בית המלאכה",
-     "x": "לצפות באריגה ובמריחת עיסת הפולים על חוטי השתי."
-    },
-    {
-     "t": "למדוד",
-     "x": "ללבוש בגד מוֹשִׁי ולהצטלם בחצר."
-    },
-    {
-     "t": "סדנה",
-     "x": "לחצות לכפר המלאכה ולבחור נול זעיר או צביעה."
-    }
-   ],
-   "best": "בוקר ביום חול בסתיו או באביב. לטקס התה צריך סוף שבוע.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "קבוצות קוריאניות, משפחות וחובבי טקסטיל. שקט ברוב ימות השנה.",
-   "rain": true,
-   "hidden": true,
-   "price": "חינם",
-   "hours": "10:00-18:00, בנובמבר עד פברואר 10:00-17:00"
-  },
-  {
-   "id": "seocheon-sogokju-gallery",
-   "name": {
-    "he": "גלריית הסוגוקג'ו של האנסאן",
-    "local": "한산소곡주갤러리",
-    "en": "Hansan Sogokju Gallery"
-   },
-   "summary": "יין אורז מתוק ממבשלות הכפר, במקום אחד, עם טעימה חינם. קוראים לו 'יין שלא קמים ממנו'.",
-   "body": [
-    "בהאנסאן פועלות יותר משבעים מבשלות ביתיות של סוגוקג'ו (소곡주), ובגלריה מוכרים את כולן. **הכניסה והטעימה חינם**: בכל שבוע חמש מבשלות אחרות מגישות. הטעם מתוק, ריחני ועגלגל, וקל לשכוח שזה אלכוהול של כ-16 אחוז. הבקבוקים מסודרים לפי מבשלות, ולכל אחת סיפור משפחתי משלה.",
-    "כל הבקבוקים נראים אותו דבר, חום ובאותה צורה, כי המחוז קבע עיצוב אחיד. את ההבדל מוצאים בתווית ובקופסה: שם המבשלה, ואם היין פוסטר. יין לא מפוסטר מחזיק הרבה פחות זמן וצריך קירור. מי שרוצה יותר יכולה להזמין מראש סדנת הכנה של כשעה במבשלה סמוכה, שבה לשים אורז מאודה עם שמרים לתוך בסיס מוכן. בימי שני הגלריה סגורה. אם תבחרי לפי הטעם שלך ולא לפי הקופסה, לא תטעי."
-   ],
-   "tip": "לקחת הביתה לסיאול? בקשי בקבוק מפוסטר (살균), הוא סולח על הדרך.",
-   "category": "food",
-   "tags": [
-    "אלכוהול",
-    "טעימות",
-    "באקג'ה"
-   ],
-   "coords": [
-    36.08626,
-    126.80207
-   ],
-   "address": "충남 서천군 한산면 충절로1173번길 21-1",
-   "sources": [
-    {
-     "title": "70여 양조장의 술을 한곳에, 서천 한산소곡주갤러리",
-     "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=c6df1dd2-268d-4a27-9c51-07f562360bff",
-     "lang": "ko"
-    },
-    {
-     "title": "1500년을 지켜온 백제의 멋과 맛",
-     "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=d41d5db1-3a2b-406b-8353-7ef052457951",
-     "lang": "ko"
-    }
-   ],
-   "checked": "2026-12-25",
-   "fit": 4,
-   "fitWhy": "טעימה חינם של משקה מקומי עם סיפור. שתי במידה, את צריכה לחזור.",
-   "effort": "easy",
+   "cat": "food",
+   "art": "food",
+   "address": "충남 서산시 시장3길 7-2",
    "months": [
     3,
     4,
@@ -1505,58 +1240,54 @@
     6,
     9,
     10,
-    11
+    11,
+    12
    ],
-   "access": "מסוצ'ון אוטובוס כפרי או מונית להאנסאן. הגלריה כקילומטר ממוזיאון הבד.",
-   "story": "מספרים שאת היין שתו כבר בחצר המלוכה של באקג'ה. לפי סיפור אחד, מלומד בדרך לבחינות בסיאול טעם אותו בפונדק, נתקע, ולא הגיע לבחינה. לפי אחר, כלה טריה טעמה בקיסם שוב ושוב עד שלא הצליחה לקום וזחלה. מכאן הכינוי 'יין היושבים'. היום הוא מהגאוות של המחוז.",
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 15,
+   "short": "Working seafood market near the bus terminal",
+   "desc": "Almost 300 stalls of fish, vegetables and fabric in the city centre, with no staging for tourists. Ports are close, so you find blue crabs, small octopus and the local mudflat octopus Koreans travel for. A good meal stop before or after the rock Buddha or Haemi.",
    "do": [
     {
-     "t": "טעימה",
-     "x": "לטעום את חמש המבשלות של השבוע לפני שקונים."
+     "t": "Fish stalls",
+     "x": "Wander among the tanks and see what is fresh this season."
     },
     {
-     "t": "לקרוא תוויות",
-     "x": "לחפש את שם המבשלה ואת סימון הפסטור."
+     "t": "Taste jeotgal",
+     "x": "Ask to try the chilli-pickled baby oysters, ideally with hot rice."
     },
     {
-     "t": "סדנה",
-     "x": "להזמין מראש במבשלה סמוכה ולהכין כד משלך."
+     "t": "Sit and eat",
+     "x": "A small restaurant for crab-and-cabbage stew or an octopus stew."
     }
    ],
-   "best": "צהריים באמצע השבוע. באוקטובר יש כאן פסטיבל סוגוקג'ו.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "קוריאנים מבוגרים שקונים לבית, ובפסטיבל קהל גדול.",
-   "rain": true,
-   "hidden": true,
-   "price": "חינם",
-   "hours": "10:30-18:00",
-   "closed": "ימי שני"
-  },
-  {
-   "id": "seosan-dongbu-market",
-   "name": {
-    "he": "שוק דונגבו בסוסאן",
-    "local": "서산동부전통시장",
-    "en": "Seosan Dongbu Market"
-   },
-   "summary": "שוק העיר של סוסאן, ארבע דקות מהטרמינל: תמנוני בוץ, סרטנים, צדפות מלוחות ומאכלים שלא מוצאים בסיאול.",
-   "body": [
-    "כמעט 300 דוכנים של דגים, ירקות ובדים, במרכז העיר. סוסאן קרובה לנמלים, ולכן כאן מוצאים סרטנים כחולים, תמנונים קטנים ותמנון הבוץ המקומי (뻘낙지), שקוריאנים נוסעים במיוחד בשבילו. בין דוכני הדגים מוכרים אוריגול-ג'וט (어리굴젓), צדפות קטנות בפלפל, שזה הדבר הראשון שהייתי טועמת עם אורז חם. זה שוק של אנשים שבאים לקנות, בלי תפאורה לתיירים.",
-    "זה מקום טוב לארוחה לפני או אחרי הדרך לבודהה החצוב ולהאמי. יש מסעדות של גוקג'י (게국지), תבשיל כרוב כבוש עם נוזלי סרטנים, מאכל של בתים שנולד מחיסכון. מי שאוהבת דברים פשוטים תמצא גם מרק אטריות בשעועית אדומה. **פתוח בערך 9:00-19:00**, כל יום. אפשר גם לקנות קופסה קטנה של ג'וט לדרך, אם יש מקרר בלינה."
+   "eat": [
+    {
+     "name": "Gegukji",
+     "local": "게국지",
+     "x": "Pickled cabbage stew tasting of crab, in the market restaurants."
+    },
+    {
+     "name": "Eoriguljeot",
+     "local": "어리굴젓",
+     "x": "Small salty, spicy oysters from the seafood stalls."
+    }
    ],
-   "tip": "תבשילים כמו גוקג'י מוגשים לרוב לשניים ויותר. שאלי אם יש מנה ליחידה לפני שמתיישבים.",
-   "category": "food",
-   "tags": [
-    "שוק",
-    "פירות ים",
-    "אוכל מקומי"
-   ],
-   "coords": [
-    36.7826,
-    126.45582
-   ],
-   "address": "충남 서산시 시장3길 7-2",
+   "story": "Seosan sits on a peninsula jutting into the Yellow Sea, between bays with a wide tidal range. The mud gives oysters, crabs and octopus, and the market was where fishing and farming villages met. Many stalls pass down in families, and a younger generation has taken some on.",
+   "best": "Towards midday. It is busier in octopus and crab seasons.",
+   "tip": "Stews like gegukji are usually served for two or more. Ask for a single portion before you sit.",
+   "skip": null,
+   "getThere": "Express bus from Seoul to Seosan, then about four minutes' walk from the terminal.",
+   "hours": "9:00-19:00",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": null,
+   "warn": null,
    "sources": [
     {
      "title": "[전통시장] 서산동부시장",
@@ -1569,10 +1300,161 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "boryeong-gaehwa-park",
+   "en": "Gaehwa Art Park",
+   "local": "개화예술공원",
+   "he": "פארק האמנות גאהווה",
+   "ll": [
+    36.30999,
+    126.65687
+   ],
+   "cat": "art",
+   "art": "garden",
+   "address": "충청남도 보령시 성주면 성주산로 673-47",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 6000,
+   "fame": 2,
+   "fit": 2,
+   "rank": 16,
+   "short": "Odd sculpture park with greenhouse and pink cafe",
+   "desc": "A slightly strange and pleasant place: black stone sculptures, pillars carved with Korean poems in the poets' handwriting, a small museum, a herb greenhouse with koi and a pink cafe. Not a major collection. Good for two unhurried hours when you are tired of beaches or it rains.",
+   "do": [
+    {
+     "t": "Musan Museum",
+     "x": "Start at the building with the orange roof."
+    },
+    {
+     "t": "Sculptures and poems",
+     "x": "Wander the sculpture garden and among the poem stones."
+    },
+    {
+     "t": "Koi and coffee",
+     "x": "See the pond and tropical plants in the greenhouse, then finish at the cafe (리리스)."
+    }
+   ],
+   "eat": [],
+   "story": "In the eighties the Seongju valley was one of Korea's coal mining centres. When the mines closed in the early nineties the area declined, and it has tried since to live on visitors, with a coal museum, a recreation forest and this park showing off its black stone.",
+   "best": "Weekday afternoons. Weekends and summer bring families.",
+   "tip": "Extras such as herb soap workshops and the little train cost more. Decide at the ticket desk whether you want them.",
+   "skip": null,
+   "getThere": "Train to Daecheon station (대천역), then a taxi or local bus to Seongju-myeon.",
+   "hours": "9:00-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₩6,000 adult",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "보령 개화예술공원 (텔트립)",
+     "url": "https://www.telltrip.com/domestic-travel/boryeong-gaehwa-art-park-herb-garden-zoo/",
+     "lang": "ko"
+    },
+    {
+     "title": "보령시 성주면 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/성주면",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "seocheon-mosi-village",
+   "en": "Hansan Ramie Center",
+   "local": "한산모시관",
+   "he": "כפר בד הרמי של האנסאן",
+   "ll": [
+    36.0797,
+    126.79937
+   ],
+   "cat": "workshop",
+   "art": "museum",
+   "address": "충남 서천군 한산면 충절로 1089",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
    "fit": 4,
-   "fitWhy": "שוק מקומי עם אוכל של אזור, קל להגיע ברגל מהטרמינל.",
-   "effort": "easy",
+   "rank": 17,
+   "short": "Watch fine ramie summer cloth being woven",
+   "desc": "Hansan ramie weaving is on UNESCO's cultural heritage list. You see how a green plant becomes thread and watch women split, join and size it, then understand why a shirt costs so much. Across the road, a craft village runs short workshops for ₩5,000-15,000.",
+   "do": [
+    {
+     "t": "Follow the thread",
+     "x": "The exhibition hall goes from plant to robe, with real examples."
+    },
+    {
+     "t": "Watch the weavers",
+     "x": "See weaving and bean paste being brushed onto the warp threads."
+    },
+    {
+     "t": "Try it on",
+     "x": "Wearing a ramie garment is free. Then pick a mini loom or natural dyeing workshop."
+    }
+   ],
+   "eat": [],
+   "story": "By tradition an old man appeared in a dream and revealed the plant on Mount Geonji, where the centre now stands, in Baekje times about 1,500 years ago. The cloth was expensive and sought after. Local women split the fibres with their teeth, again and again until the tooth wore down.",
+   "best": "A weekday morning in autumn or spring. The free ramie leaf tea ceremony is only on weekends and holidays.",
+   "tip": "Some workshops need booking ahead, each craft house separately.",
+   "skip": null,
+   "getThere": "Train from Yongsan to Seocheon (about 2 hours), then a country bus or taxi from Seocheon terminal to Hansan.",
+   "hours": "10:00-18:00, November to February 10:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": null,
+   "warn": null,
+   "sources": [
+    {
+     "title": "서천 한산모시관, 대한민국 구석구석",
+     "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=dd27df53-a690-46a8-9ddf-5c8527dd653e",
+     "lang": "ko"
+    },
+    {
+     "title": "1500년을 지켜온 백제의 멋과 맛",
+     "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=d41d5db1-3a2b-406b-8353-7ef052457951",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
+  },
+  {
+   "id": "seocheon-sogokju-gallery",
+   "en": "Hansan Sogokju Gallery",
+   "local": "한산소곡주갤러리",
+   "he": "גלריית הסוגוקג'ו של האנסאן",
+   "ll": [
+    36.08626,
+    126.80207
+   ],
+   "cat": "food",
+   "art": "food",
+   "address": "충남 서천군 한산면 충절로1173번길 21-1",
    "months": [
     3,
     4,
@@ -1580,69 +1462,116 @@
     6,
     9,
     10,
-    11,
-    12
+    11
    ],
-   "access": "אוטובוס מהיר מסיאול לסוסאן, ומהטרמינל כארבע דקות הליכה.",
-   "story": "סוסאן יושבת בחצי האי שמבליט אל הים הצהוב, בין מפרצים עם שפל גדול. הבוץ נותן צדפות, סרטנים ותמנונים, והשוק היה המקום שבו כפרי הדייגים והחקלאים נפגשו. רבים מהדוכנים עוברים בתוך המשפחה, ויש גם דור צעיר שלקח את הדוכן מההורים. כך זה נשאר שוק חי ולא מוזיאון.",
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 18,
+   "short": "Free tastings of a sweet village rice wine",
+   "desc": "Hansan has more than seventy home breweries making sogokju, and this gallery sells them all, with free entry and tasting of five different ones each week. It is sweet, fragrant and round, so easy to forget it is about 16 percent. Choose by taste, not by box.",
    "do": [
     {
-     "t": "דוכני הדגים",
-     "x": "להסתובב בין המיכלים ולראות מה טרי בעונה."
+     "t": "Taste first",
+     "x": "Try the week's five before buying."
     },
     {
-     "t": "ג'וטגאל",
-     "x": "לבקש טעימה של אוריגול-ג'וט."
+     "t": "Read the label",
+     "x": "Bottles look alike by county rule. Check the brewery name and whether it is pasteurised."
     },
     {
-     "t": "ארוחה",
-     "x": "לשבת במסעדה קטנה לגוקג'י או לתבשיל תמנון."
+     "t": "Make your own",
+     "x": "Book ahead at a nearby brewery for about an hour of kneading rice into a starter base."
     }
    ],
-   "best": "לקראת הצהריים. בעונות התמנון והסרטן הוא עמוס יותר.",
-   "fame": 2,
-   "touristy": 1,
-   "crowd": "תושבי סוסאן ותיירים קוריאנים בעונת הים. זרים כמעט לא.",
-   "rain": true,
-   "hidden": true,
-   "eat": [
+   "eat": [],
+   "story": "People say it was drunk at the Baekje court. In one story a scholar heading to the Seoul exams tasted it at an inn, got stuck and never sat them. In another a new bride sampled it with a stick until she could not stand. Hence its nickname, the sit-down wine.",
+   "best": "Midweek around noon. October has a sogokju festival.",
+   "tip": "Taking it to Seoul? Ask for a pasteurised bottle (살균). Unpasteurised lasts much less and needs chilling.",
+   "skip": null,
+   "getThere": "Country bus or taxi from Seocheon to Hansan. The gallery is about a kilometre from the ramie centre.",
+   "hours": "10:30-18:00",
+   "closed": "Mondays",
+   "closedDays": [
     {
-     "he": "גוקג'י",
-     "local": "게국지",
-     "x": "תבשיל כרוב כבוש בטעם סרטנים, במסעדות שבשוק."
-    },
-    {
-     "he": "אוריגול-ג'וט",
-     "local": "어리굴젓",
-     "x": "צדפות קטנות מלוחות ופיקנטיות, מדוכני הים."
+     "d": 1
     }
    ],
-   "hours": "9:00-19:00"
+   "price": "Free",
+   "time": null,
+   "warn": null,
+   "sources": [
+    {
+     "title": "70여 양조장의 술을 한곳에, 서천 한산소곡주갤러리",
+     "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=c6df1dd2-268d-4a27-9c51-07f562360bff",
+     "lang": "ko"
+    },
+    {
+     "title": "1500년을 지켜온 백제의 멋과 맛",
+     "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=d41d5db1-3a2b-406b-8353-7ef052457951",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   }
   },
   {
    "id": "dangjin-sapgyoho",
-   "name": {
-    "he": "סאפגיוהו: גלגל ענק מול הים",
-    "local": "삽교호관광지",
-    "en": "Sapgyoho Resort"
-   },
-   "summary": "לונה פארק קטן ורטרו בין שדות אורז לים, עם גלגל ענק מואר, ספינות מלחמה ישנות ושוק דגים.",
-   "body": [
-    "זה לא אוורלנד, וזה החן. לונה פארק קטן עם קרוסלה, מכוניות מתנגשות, ספינת פיראטים וגלגל ענק, שמסביבו שדות אורז, אגם וים. **אין כניסה לפארק**, משלמים לכל מתקן בנפרד. לגלגל הענק פורסם מחיר של ₩6,500 ב-2025. בלילה הגלגל המואר מעל השדות הוא התמונה שבגללה צעירים קוריאנים נוסעים לכאן.",
-    "ליד הפארק יש פארק ספינות (함상공원): נחתת ומשחתת שיצאו משירות, שאפשר להסתובב בתוכן. אפשר גם ללכת על טיילת העץ שלאורך המים. יש מסלול של 5.8 קילומטרים עד נמל קטן, אבל אין שום חובה ללכת את כולו, ו-500 מטר מספיקים. הייתי מגיעה אחר הצהריים, נשארת לשקיעה ועולה לגלגל כשהאורות נדלקים. מזג אוויר סוער יכול לעצור את המתקנים. מי שרעבה תמצא בשוק הדגים ארוחה עם נוף."
-   ],
-   "tip": "ברכישת כרטיס אוטובוס מסיאול חפשי את היעד 운정, שם האוטובוס עוצר בתחנת סאפגיוצ'ון.",
-   "category": "games",
-   "tags": [
-    "לונה פארק",
-    "ים",
-    "שקיעה"
-   ],
-   "coords": [
+   "en": "Sapgyoho Resort",
+   "local": "삽교호관광지",
+   "he": "סאפגיוהו: גלגל ענק מול הים",
+   "ll": [
     36.88961,
     126.82621
    ],
+   "cat": "games",
+   "art": "city",
    "address": "충남 당진시 신평면 삽교천3길 15",
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 3,
+   "rank": 19,
+   "short": "Retro funfair between rice fields and sea",
+   "desc": "A small old-style funfair with a carousel, bumper cars, pirate ship and lit Ferris wheel among rice fields, a lake and the sea. Entry is free, rides are paid (the wheel was listed at ₩6,500 in 2025). Next door you can tour retired warships. Young Koreans come for the wheel glowing over the fields.",
+   "do": [
+    {
+     "t": "Boardwalk",
+     "x": "Start with a short stroll. The 5.8 km trail is optional and 500 metres is enough."
+    },
+    {
+     "t": "Warship park",
+     "x": "Go inside a landing ship and a destroyer and see how sailors slept."
+    },
+    {
+     "t": "Wheel at sunset",
+     "x": "Ride as the lights come on, then eat at the fish market by the water."
+    }
+   ],
+   "eat": [],
+   "story": "A 3 km seawall closed here in 1979, holding back the sea and creating a freshwater lake for farming. It cut the journey by tens of kilometres and people came to look. A fish market, the display ships and the funfair followed, and the current wheel went up in 2015.",
+   "best": "A weekday afternoon, staying into the evening. Weekends have queues.",
+   "tip": "When buying the bus ticket from Seoul, look for the destination 운정; the bus stops at Sapgyocheon terminal. Stormy weather can stop rides.",
+   "skip": null,
+   "getThere": "Intercity bus from Seoul's Nambu Terminal to Sapgyocheon (삽교천) terminal, then walk or take a short taxi.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": null,
+   "warn": null,
    "sources": [
     {
      "title": "당진 삽교호 관광지",
@@ -1655,51 +1584,16 @@
      "lang": "ko"
     }
    ],
-   "checked": "2026-12-25",
-   "fit": 3,
-   "fitWhy": "כיף ונוף לשקיעה, בלי היסטוריה או אוכל מיוחד.",
-   "effort": "easy",
-   "months": [
-    3,
-    4,
-    5,
-    9,
-    10,
-    11
-   ],
-   "access": "מטרמינל נאמבו בסיאול אוטובוס בין-עירוני לטרמינל 삽교천, ומשם הליכה או מונית קצרה.",
-   "story": "ב-1979 נסגר כאן סכר באורך 3 קילומטרים שחסם את הים ויצר אגם מים מתוקים לחקלאות. הוא קיצר את הדרך בעשרות קילומטרים, ואנשים התחילו לבוא לראות. אחר כך צמחו מסביב שוק דגים, ספינות התצוגה והלונה פארק, והגלגל הנוכחי הוקם ב-2015. היום זה בילוי אהוב על משפחות.",
-   "do": [
-    {
-     "t": "טיילת הים",
-     "x": "להתחיל בהליכה קצרה על הדק."
-    },
-    {
-     "t": "ספינות",
-     "x": "להיכנס לפארק הספינות ולראות איך ישנו המלחים."
-    },
-    {
-     "t": "גלגל ענק",
-     "x": "לעלות לקראת השקיעה, לפני שהולכים הביתה."
-    },
-    {
-     "t": "שוק הדגים",
-     "x": "לסגור עם ארוחה ליד המים."
-    }
-   ],
-   "best": "אחר צהריים של יום חול. בסופי שבוע יש תורים.",
-   "fame": 2,
-   "touristy": 2,
-   "crowd": "משפחות וזוגות קוריאנים. זרים מעטים מאוד.",
-   "rain": false,
-   "hidden": true
+   "checked": {
+    "d": "2026-12-25"
+   }
   }
  ],
  "routes": [
   {
    "id": "taean-seosan-day",
-   "title": "יום בסוסאן: בודהה ומקדש",
-   "summary": "שני אתרים ישנים באותה סביבה, עם מונית ביניהם. יום שקט של אבן ועץ.",
+   "title": "Seosan day: rock Buddha and temple",
+   "summary": "Two old sites in the same area with a taxi between them. A quiet day of stone and wood.",
    "months": [
     4,
     5,
@@ -1709,48 +1603,19 @@
    ],
    "days": [
     {
-     "title": "באקג'ה בתוך העמק",
-     "main": "seosan-rock-buddha",
-     "also": [
+     "title": "Baekje in the valley",
+     "text": "Take a morning bus to Seosan. Taxi to the rock Buddha, make the short climb, then taxi on to Gaesimsa Temple. Eat in Seosan before heading back. If you are tired, the Buddha alone is enough.",
+     "stops": [
+      "seosan-rock-buddha",
       "seosan-gaesimsa"
-     ],
-     "text": "אוטובוס בבוקר לסוסאן. מונית לבודהה החצוב, עלייה קצרה, ואז מונית למקדש גאשים. אוכלים בסוסאן לפני הדרך חזרה. מי שעייפה מסתפקת בבודהה."
-    }
-   ]
-  },
-  {
-   "id": "taean-two-days",
-   "title": "יומיים: חומה, מקדשון בים ושקיעה",
-   "summary": "יום של היסטוריה בהאמי וים בגאנוולאם, ויום באנמיון. כדאי לבדוק קודם את שעות השפל.",
-   "months": [
-    4,
-    5,
-    9,
-    10
-   ],
-   "days": [
-    {
-     "title": "האמי וגאנוולאם",
-     "main": "seosan-haemi-fortress",
-     "also": [
-      "seosan-ganwolam"
-     ],
-     "text": "בבוקר חומת האמי, צהריים בעיירה, ואחר כך חוזרים לסוסאן לאוטובוס 360 לגאנוולדו. רק אם השפל מסתדר. ישנים בסוסאן."
-    },
-    {
-     "title": "אנמיון",
-     "main": "taean-kkotji-beach",
-     "also": [
-      "taean-anmyeon-forest"
-     ],
-     "text": "עוברים לאנמיון. שעה ביער האורנים, ארוחת סרטנים, ואז מחכים לשקיעה בקוטג'י. את הדרך חזרה סוגרים מראש."
+     ]
     }
    ]
   },
   {
    "id": "taean-rainy-south",
-   "title": "יום גשום בדרום: חממות",
-   "summary": "רכבת לג'אנגהאנג ויום בתוך החממה הגדולה. עובד גם בחורף. לא ביום שני.",
+   "title": "Rainy day south: giant greenhouses",
+   "summary": "A train to Janghang and a day under glass. Works in winter too. Not Mondays.",
    "months": [
     1,
     2,
@@ -1761,10 +1626,40 @@
    ],
    "days": [
     {
-     "title": "חמישה אקלימים",
-     "main": "seocheon-ecology",
-     "text": "רכבת לתחנת ג'אנגהאנג, מונית למכון, ושלוש-ארבע שעות בין אזורי האקלים. אם מתבהר, קופצים ליער האורנים ולגשר התצפית לפני הרכבת.",
-     "also": []
+     "title": "Five climates",
+     "text": "Take the train to Janghang station and a taxi to the institute. Spend three to four hours in the climate zones. If it clears, visit the pine forest and skywalk before your train.",
+     "stops": [
+      "seocheon-ecology"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taean-two-days",
+   "title": "Two days: fortress, sea hermitage, sunset",
+   "summary": "History at Haemi and sea at Ganwolam, then a day on Anmyeon. Check low tide times first.",
+   "months": [
+    4,
+    5,
+    9,
+    10
+   ],
+   "days": [
+    {
+     "title": "Haemi and Ganwolam",
+     "text": "Spend the morning at Haemi Fortress and have lunch in town. Return to Seosan for bus 360 to Ganwoldo, only if the tide works out. Sleep in Seosan.",
+     "stops": [
+      "seosan-haemi-fortress",
+      "seosan-ganwolam"
+     ]
+    },
+    {
+     "title": "Anmyeon Island",
+     "text": "Move on to Anmyeon. Take an hour in the pine forest, have a crab meal, then wait for sunset at Kkotji Beach. Arrange your way back before you settle in.",
+     "stops": [
+      "taean-kkotji-beach",
+      "taean-anmyeon-forest"
+     ]
     }
    ]
   }

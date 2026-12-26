@@ -1,7 +1,6 @@
 ---
-title: "בטיחות"
-lead: "את רוב הדברים פותרים מראש: בודקים טוב את החדר ואת החוזה, שומרים את 112 ויודעים איך חוזרים הביתה."
-icon: "safety"
+title: "Safety"
+lead: "Most things are solved in advance: check the room and contract carefully, save 112 and know how you will get home."
 checked: "2026-12-25"
 sources:
   - {title: "Immigration Act article 36, change of address (Korean)", url: "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031822293", official: true}
@@ -18,69 +17,67 @@ sources:
   - {title: "Visit Korea: emergency numbers", url: "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140042", official: true}
 ---
 
-## כמה בטוח ללכת בלילה
+## Walking at night
 
-ב[סקר החברתי הממשלתי של 2026](https://biz.heraldcorp.com/article/10940992), **71.6% מהנשאלים הרגישו בטוחים ללכת לבד בלילה**. אצל נשים התמונה פחות רגועה: 42.1% מהן לא מרגישות בטוחות, לעומת 14.5% מהגברים. בקיצור, אפשר לחיות כאן לבד, ועדיין כדאי לבחור רחוב מואר עם אנשים.
+In the [2026 government Social Survey](https://biz.heraldcorp.com/article/10940992), **71.6% of respondents felt safe walking alone at night**. Women were less at ease: 42.1% do not feel safe, against 14.5% of men. You can live alone here, and it is still worth choosing a lit street with people.
 
-## המספרים לשמור עכשיו
+## Numbers to save now
 
-| מספר | למה |
+| Number | For |
 |---|---|
-| 112 | משטרה |
-| 119 | אש ואמבולנס |
-| 1366 | קו חירום לנשים, 24 שעות |
-| 1330 | קו עזרה לתיירים |
-| 1345 | הגירה |
+| 112 | Police |
+| 119 | Fire and ambulance |
+| 1366 | Women's emergency hotline, 24 hours |
+| 1330 | Tourist helpline |
+| 1345 | Immigration |
 
-112, 119, 1330 ו-1345 מופיעים [באתר התיירות הרשמי](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140042). אם מסוכן לך לדבר, אפשר [לשלוח הודעת טקסט ל-112](https://www.koreaherald.com/article/10961527) או להשתמש באפליקציית הדיווח של 112 (112 신고). אפשר לבקש מתורגמן.
+112, 119, 1330 and 1345 are listed on the [official tourism site](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140042). If it is unsafe to talk, you can [text 112](https://www.koreaherald.com/article/10961527) or use the 112 reporting app (112 신고). You can ask for an interpreter.
 
-לסיאול יש אפליקציית בטיחות לנשים בשם אנשימי (안심이), [עם דף הסבר באנגלית](https://ssa.seoul.go.kr/Ansimi_API/en/info.view). היא עוקבת אחרי הדרך הביתה, מעדכנת איש קשר שבחרת ומאפשרת קריאת חירום בניעור הטלפון. ההרשמה היא באימות טלפוני או דרך Kakao, אז כדאי לסדר אותה בבית, אחרי שיש לך מספר.
+Seoul has a women's safety app called Ansimi (안심이), with an [English information page](https://ssa.seoul.go.kr/Ansimi_API/en/info.view). It follows your way home, updates a contact you choose and lets you call for help by shaking the phone. You sign up by phone verification or through Kakao, so set it up at home once you have a number.
 
-## לפני ששוכרים חדר
+## Before renting a room
 
-כשבאים לראות חדר:
+- View in daytime, and check that the door and windows really lock.
+- In a goshiwon, ask if there is a women-only floor and who can enter it.
+- Check what the walk from the station is like at night.
+- Do not send money for a room you have not seen.
 
-- תבואי ביום, ותבדקי שהדלת והחלונות ננעלים באמת.
-- בגושיוון תשאלי אם יש קומה לנשים בלבד, ומי יכול להיכנס אליה.
-- תבדקי איך נראית הדרך מהתחנה בלילה.
-- אל תעבירי כסף על חדר שלא ראית.
+Seoul has a free [viewing companion service](https://mediahub.seoul.go.kr/archives/2013661) (집보기 동행) for people living alone. Book a few working days ahead through 1in.seoul.go.kr or the district office. When you book, ask whether foreigners are eligible.
 
-בסיאול יש שירות חינמי של [מלווה לצפייה בדירות](https://mediahub.seoul.go.kr/archives/2013661) (집보기 동행) למי שגרים לבד. מזמינים כמה ימי עבודה מראש, דרך 1in.seoul.go.kr או משרד הרובע. כשמזמינים, תשאלי אם זרים זכאים.
+## Deposits: the biggest money risk
 
-## פיקדון: הסיכון הכספי הגדול
+Korean rentals sometimes need a large deposit, and there are [scams around it](https://www.koreatimes.co.kr/economy/20261112/renting-in-korea-what-foreign-residents-should-know-before-signing): renting out a property without the right to, or taking several deposits on one home.
 
-בקוריאה משאירים לפעמים פיקדון גבוה, ויש [הונאות סביבו](https://www.koreatimes.co.kr/economy/20261112/renting-in-korea-what-foreign-residents-should-know-before-signing): השכרה של נכס בלי זכות להשכיר אותו, או כמה פיקדונות על אותו בית.
+- ==Get an up-to-date property register extract (등기부등본) on the day you sign==, and do not rely only on the agent.
+- A seizure or auction order on the register: get up and leave.
+- After moving in, report your address and get a date stamp on the contract (확정일자). With an ARC, [report a change of address within 15 days](https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031822293) of moving. Do not leave it to the last day.
 
-- ==תוציאי נסח רישום (등기부등본) עדכני ביום החתימה==, ואל תסמכי רק על המתווך.
-- עיקול או צו מכירה בנסח: קמים והולכים.
-- אחרי הכניסה מדווחים על הכתובת ומקבלים חותמת תאריך על החוזה (확정일자). למי שיש תעודת תושב, [שינוי כתובת מדווחים בתוך 15 יום](https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031822293) מיום המעבר. אל תחכי לסוף המועד.
+## Hidden cameras
 
-## מצלמות נסתרות
+Hidden filming is called molka (몰카) in Korea.
 
-צילום נסתר נקרא בקוריאה מולקה (몰카).
+Take a quick look in toilets and rented rooms for holes and objects pointed at you. If you install your own camera in your room, change the default password. Found something? Do not take it apart. Photograph it, leave and call 112.
 
-מה שאני הייתי עושה: מבט קצר בשירותים ובחדר שכור על חורים וחפצים שמכוונים אלייך. אם התקנת בחדר מצלמה משלך, החליפי את סיסמת ברירת המחדל. מצאת משהו? אל תפרקי אותו. צלמי, צאי והתקשרי ל-112.
+## Recruiters on the street and campus
 
-## מגייסים ברחוב ובקמפוס
+Religious groups that act like cults also approach foreign students. It [can start](https://www.koreajoongangdaily.com/korea/cult-activity-on-university-campuses-kindness-or-recruitment/12599046) with a request for directions, a leaflet or an invitation to an event. A warning sign is over-friendliness that does not stop after you say no. Say you are in a hurry, walk on and do not give your number.
 
-קבוצות דתיות שמתנהגות ככתות פונות גם לסטודנטים זרים. [זה יכול להתחיל](https://www.koreajoongangdaily.com/korea/cult-activity-on-university-campuses-kindness-or-recruitment/12599046) בשאלה על הדרך, בעלון או בהזמנה לאירוע. סימן אזהרה הוא חביבות מוגזמת שלא מרפה גם אחרי שסירבת. תגידי שאת ממהרת ותלכי, ואל תתני טלפון.
+## Nights, drinks and taxis
 
-## לילות, משקאות ומוניות
+Before going out, decide how you will get back, and save your address in Korean. Keep your cup with you, and do not accept an open drink from a stranger. For taxis, prefer booking through an app such as Kakao T, and send a friend the ride details. Train times, night buses and taxi surcharges are in the [going-out guide](/going-out/).
 
-לפני שיוצאים, תחליטי איך את חוזרת, ותשמרי את הכתובת שלך בקוריאנית. הכוס נשארת אצלך, ומשקה פתוח מזר לא לוקחים. במונית תעדיפי להזמין דרך אפליקציה, כמו Kakao T, ותשלחי לחברה את פרטי הנסיעה. שעות הרכבות, אוטובוסי הלילה ותוספות המונית נמצאים בעמוד הבילויים.
+## Drugs
 
-## סמים
+**All drugs are illegal in Korea, including cannabis, CBD oil and other cannabis products.** The [US Embassy in Seoul](https://www.7af.pacaf.af.mil/Portals/34/US%20EMBASSY%20ROK%20-%20INFORMATION%20ON%20CONTROLLED%20SUBSTANCES.pdf) warns not to bring them even on a connecting flight, even with a prescription. Foreigners who are caught risk prison and deportation. Bring nothing in your bag, and do not agree to carry a package for anyone.
 
-**כל סם אסור בקוריאה, גם קנאביס, וגם שמן CBD ומוצרי קנאביס אחרים.** [שגרירות ארצות הברית בסיאול](https://www.7af.pacaf.af.mil/Portals/34/US%20EMBASSY%20ROK%20-%20INFORMATION%20ON%20CONTROLLED%20SUBSTANCES.pdf) מזהירה לא להביא אותם אפילו בטיסת המשך, גם עם מרשם. זרים שנתפסים מסתכנים במאסר ובגירוש. אל תביאי כלום בתיק, ואל תסכימי להעביר חבילה בשביל מישהו.
+## Scams
 
-## הונאות
+- **Bars:** see the price before you order, and do not follow a stranger who pulls you into a bar.
+- **Taxis:** ask for a receipt. Seoul has [added English to receipts](https://asianews.network/seoul-adds-english-to-taxi-receipts-to-curb-overcharging-of-foreigners), with the fare, surcharges and how to complain. Taxis also have a sticker explaining how to complain by QR code.
+- **Job offers:** never pay to get a job, never leave your passport with an employer, and get the terms in writing.
 
-- **ברים:** תראי מחיר לפני שמזמינים, ואל תלכי לבר בגלל זר שמושך אותך אליו.
-- **מוניות:** תבקשי קבלה. בסיאול [הוסיפו לקבלות אנגלית](https://asianews.network/seoul-adds-english-to-taxi-receipts-to-curb-overcharging-of-foreigners), עם פירוט התעריף והתוספות ומידע איך להתלונן. בתוך המוניות יש גם מדבקה עם הסבר לתלונה בקוד QR.
-- **הצעות עבודה:** לא משלמים כדי לקבל עבודה, לא משאירים דרכון אצל המעסיק, ומקבלים את התנאים בכתב.
+## Harassment and stalking
 
-## הטרדה ומעקב
+[Stalking is a crime](https://www.koreaherald.com/article/10961527): waiting near your home, following you, sending unwanted messages. Police can apply for a 100-metre restraining order and a ban on contact. Keep screenshots, a dated log and missed calls, and do not delete messages. Tell police about every earlier incident and threat, because the order is not automatic.
 
-[מעקב אובססיבי הוא עבירה](https://www.koreaherald.com/article/10961527): לחכות לך ליד הבית, לעקוב, לשלוח הודעות שלא רצית. המשטרה יכולה להגיש בקשה לצו הרחקה של 100 מטר ולאיסור יצירת קשר. שמרי צילומי מסך, יומן עם תאריכים ושיחות שלא ענית להן, ואל תמחקי הודעות. ספרי למשטרה על כל מקרה קודם ועל כל איום, כי הצו לא ניתן אוטומטית.
-
-> **טיפ:** לנפגעי עבירה יש [מרכז סיוע בסיאול](https://www.koreaherald.com/article/10681048) בטלפון 1577-1701, עם ייעוץ בסיסי באנגלית. לאלימות נגד נשים מהגרות יש את קו [דאנורי 1577-1366](https://seogu.go.kr/eng/sub03_03.do). לשאלה אם יש שם מענה באנגלית, אפשר להתקשר ל-1330.
+> **Tip:** Crime victims can call a [support centre in Seoul](https://www.koreaherald.com/article/10681048) on 1577-1701, with basic advice in English. For violence against migrant women there is the [Danuri line 1577-1366](https://seogu.go.kr/eng/sub03_03.do). To ask whether it answers in English, call 1330.

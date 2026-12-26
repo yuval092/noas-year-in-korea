@@ -1,96 +1,107 @@
 ---
-title: "ויזת עבודה וחופשה (H‑1) לקוריאה"
-lead: "אפשר להוציא אותה מגיל 18 עד 30, מגישים מישראל, ומתחילים בתעודת היושר, רצוי שלושה חודשים לפני הטיסה."
-icon: "visa"
-checked: "2026-12-25"
+title: "Working holiday visa (H-1) for Korea"
+lead: "You can get it from age 18 to 30. Apply from Israel, and order the police certificate first because everything else waits for it."
+checked: "2026-12-26"
 sources:
+  - {title: "Embassy of Korea in Israel - Working Holiday Programme", url: "https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=14&page=1", official: true}
+  - {title: "Embassy of Korea in Israel - Temporary notice, 22 December 2026", url: "https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=17&page=1", official: true}
   - {title: "Korea Working Holiday Info Center - Israel", url: "https://whic.mofa.go.kr/contents.do?contentsNo=38", official: true}
   - {title: "Korea Working Holiday guide (PDF)", url: "https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf", official: true}
-  - {title: "gov.il - תעודת מידע פלילי", url: "https://www.gov.il/he/service/request-for-criminal-information-certificate", official: true}
-  - {title: "Visumania - ויזת חופשת עבודה לדרום קוריאה", url: "https://visumania.com/%D7%95%D7%99%D7%96%D7%AA-%D7%97%D7%95%D7%A4%D7%A9%D7%AA-%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%9C%D7%93%D7%A8%D7%95%D7%9D-%D7%A7%D7%95%D7%A8%D7%99%D7%90%D7%94/", official: false}
+  - {title: "gov.il - Criminal information certificate", url: "https://www.gov.il/he/service/request-for-criminal-information-certificate", official: true}
   - {title: "VisaWay - Working Holiday Korea", url: "https://visaway.co.il/working-holiday-visa-korea/", official: false}
 ---
 
-"רשמי" בעמוד הזה הוא אתר ממשלתי, קוריאני או ישראלי. חלק מהפרטים, בעיקר על אגרה, תורים ולוחות זמנים, ומה שמסומן "פרטי" בטבלה, מגיעים מחברות פרטיות שמלוות בקשות לוויזה (לא מקור רשמי). ודאי אותם מול השגרירות.
+"Official" here means a Korean or Israeli government site. Anything marked "private" comes from visa agencies, so confirm it with the embassy.
 
-## מי יכולה לקבל
+> **Careful:** **The visa website is down.** Since [22 December 2026](<https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=17&page=1>) the embassy asks you to download its form instead, fill in every field on a computer, print it and sign it. A filled-in sample is on the same page. Look there again just before you apply.
 
-אלה התנאים של [מרכז המידע הרשמי](https://whic.mofa.go.kr/contents.do?contentsNo=38):
+## Who can get it
 
-- גיל **18 עד 30** ביום ההגשה.
-- נמצאת בישראל גם כשמגישה וגם כשהוויזה ניתנת.
-- לא קיבלת בעבר ויזה כזו לקוריאה. ==זו ויזה של פעם אחת בחיים.==
-- בלי תלויים שמצטרפים, ובלי עבר פלילי משמעותי.
-- מטרת השהות העיקרית היא חופשה.
+These are the conditions of the [embassy in Israel](<https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=14&page=1>) and the [official info center](https://whic.mofa.go.kr/contents.do?contentsNo=38):
 
-יש מכסה של 200 בשנה לישראלים, והבקשות נבדקות לפי סדר ההגעה. לכן, ברגע שתעודת היושר בדרך, אל תמשכי עם שאר המסמכים.
+- Age **18 to 30** on the day you apply.
+- You are in Israel both when you apply and when the visa is issued.
+- You have never had this visa for Korea. ==It is a once in a lifetime visa.==
+- No dependants joining you, and no significant criminal record.
+- Your main purpose is a holiday.
 
-## הצעדים, מהאיטי למהיר
+There is a quota of 200 Israelis a year, and applications are checked in the order they arrive.
 
-1. **תעודת יושר.** קודם שאלי את השגרירות על אפוסטיל (ההסבר מתחת לרשימה). אחר כך הגישי בקשה [באתר או בתחנת משטרה](https://www.gov.il/he/service/request-for-criminal-information-certificate) ובקשי שתישלח לשגרירות קוריאה. את לא מקבלת עותק.
-2. אחרי כשבועיים כתבי ל-israel@mofa.go.kr ובדקי שהגיעה.
-3. אישור לימודים או תעודת השכלה באנגלית. תרגום נוטריוני אם צריך.
-4. ביטוח, אישור רפואי, מסמכי בנק, כרטיס חזור (או כסף לקנות אחד) ו[תוכנית טיול באנגלית](/visa/plan/).
-5. טופס מקוון באתר visa.go.kr, מודפס עם הברקוד.
-6. תור בשגרירות במייל, רק כשהכול אצלך ביד.
-7. מגישים, משלמים ומשאירים דרכון. הטיפול נמשך עד 7 ימי עבודה.
+> **Careful:** The embassy page gives three different passport rules: at least 18 months from the day the visa is issued, at least one year, and at least 6 months when you apply. If yours has less than 18 months left, email israel@mofa.go.kr before anything else.
 
-> **שימי לב:** לא ברור אם תעודת היושר צריכה אפוסטיל כשהיא נשלחת לשגרירות זרה בישראל. שאלי את השגרירות הקוריאנית לפני שאת מגישה את הבקשה [למשטרה](https://www.gov.il/he/service/request-for-criminal-information-certificate).
+## The steps, slowest first
 
-## המסמכים
+1. **Police certificate.** [Apply online](https://www.gov.il/he/service/request-for-criminal-information-certificate) and ask for it to be sent to the Korean embassy.
+2. After about two weeks, email israel@mofa.go.kr to check it arrived. Then go to the embassy, collect it, and **get an apostille on it**. This is [required for Israelis](<https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=14&page=1>).
+3. While you wait: proof of studies, insurance, medical certificate, bank statement, return ticket and your [travel plan](/visa/plan/).
+4. The application form, from the [embassy's notice](<https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=17&page=1>), printed and signed by hand.
+5. With everything in hand, email your preferred time to israel@mofa.go.kr to book the interview. While the visa website is down, give your full name and the purpose of your visit. They do not accept applications by email.
+6. Bring it all and leave your passport. The answer takes about 7 working days.
 
-| מסמך | מה צריך | מקור |
+The visa desk is open **Tuesday to Thursday, 9:00 to 12:00**, last entry 11:30, at 6 Hasadnaot Street, Herzliya Pituach.
+
+## The documents
+
+Everything must be in English, or translated, and [less than three months old](<https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=17&page=1>).
+
+| Document | What is needed | Source |
 |---|---|---|
-| טופס בקשה | חתום | רשמי |
-| דרכון ותמונה | תמונה 3.5x4.5 ס"מ | רשמי |
-| תעודת יושר | מהשלושה חודשים האחרונים | רשמי, התוקף פרטי |
-| אישור רפואי | כשירה לשהות ולעבוד, באנגלית | רשמי |
-| השכלה | אישור לימודים או תעודה | רשמי |
-| כסף | לפחות ₩3,000,000 | רשמי |
-| מכתב ניהול חשבון | באנגלית | פרטי |
-| ביטוח | כל השהות, כיסוי ₩40,000,000 לפחות | רשמי |
-| כרטיס חזור | או כסף לקנות אחד | רשמי |
-| תוכנית טיול | באנגלית | רשמי |
-| תעודת זהות וספח | הוכחת תושבות | פרטי |
+| Application form | Every field filled in on a computer, signed by hand | Official |
+| Passport | See the note above | Official |
+| Photo | 3.5x4.5 cm, from the last 6 months | Official |
+| Return ticket | A round-trip ticket | Official |
+| Money | At least 3,000 US dollars, on a certified bank statement showing the last 3 months | Official |
+| Insurance | Whole stay, at least ₩40,000,000, including COVID-19 | Official |
+| Travel plan | "In details" | Official |
+| Police certificate | From every country you lived in for a year or more in the last five years, with an apostille | Official |
+| Medical certificate | Good health, no dangerous infectious or chronic disease | Official |
+| Education | Proof you are a student, or your highest diploma | Official |
+| Israeli ID card and appendix | Proof of residence | Private |
 
-בארץ נהוג להציג [3,000 דולר בדף חשבון באנגלית](https://visaway.co.il/working-holiday-visa-korea/).
+The fee is [paid in shekels since October 2026](https://overseas.mofa.go.kr/il-en/brd/m_23223/list.do), and the embassy's page also mentions a waiver for stays over 91 days. Ask about it when you book.
 
-אגרת הוויזה היא [בערך 40 דולר בשקלים, במזומן](https://visumania.com/%D7%95%D7%99%D7%96%D7%AA-%D7%97%D7%95%D7%A4%D7%A9%D7%AA-%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%9C%D7%93%D7%A8%D7%95%D7%9D-%D7%A7%D7%95%D7%A8%D7%99%D7%90%D7%94/).
+## The travel plan
 
-## לוח זמנים
+The embassy asks only for "Travel Plans in details". It gives no form, length or layout. The [Korean embassy in Canada](https://overseas.mofa.go.kr/ca-en/brd/m_5238/view.do?seq=659005) explains more: write your schedule and activities, sign and date it at the bottom, and show that sightseeing is the main purpose and work only helps pay for it.
 
-- הטיסה שלך ב-21 בפברואר 2027, וההמלצה היא להתחיל [שלושה חודשים לפני הטיסה](https://visaway.co.il/working-holiday-visa-korea/). אם עוד לא התחלת, תתחילי היום.
-- אל תגישי מוקדם מדי: צריך [להיכנס לקוריאה תוך 90 יום מהנפקת הוויזה](https://visumania.com/%D7%95%D7%99%D7%96%D7%AA-%D7%97%D7%95%D7%A4%D7%A9%D7%AA-%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%9C%D7%93%D7%A8%D7%95%D7%9D-%D7%A7%D7%95%D7%A8%D7%99%D7%90%D7%94/). עדיף להגיש לא יותר מחודשיים לפני הטיסה.
+[Build yours here](/visa/plan/). It suggests a trip or two for each month, in the regions that are at their best then, and prints a clean page.
 
-## עבודה ולימודים, בפשטות
+## Timing
 
-הכללים כאן [רשמיים](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf):
+- You land on 21 February 2027. The working holiday page says to apply [no more than two months before](<https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=14&page=1>) you enter, so you can apply now.
+- You must first enter Korea within three months of the visa being issued.
+- Aim for an interview by **21 January**. That leaves time for the answer and for one correction.
+- The police certificate alone takes two weeks or more, so order it this week.
 
-- עד **25 שעות בשבוע**.
-- אצל אותו מעסיק עד 3 חודשים.
-- לימודים עד 6 חודשים, למשל קורס שפה במכון פרטי, לא תואר.
-- אסור ללמד שפות. גם עבודות בידור ומקצועות כמו רפואה ומשפטים מוגבלים.
-- העבודה אמורה להיות תוספת לחופשה.
-- מהשכר יורדים מס, ביטוח בריאות ופנסיה.
+## Work and study rules
 
-> **טיפ:** לפני כל עבודה שקשורה לשפה, התקשרי ל-1345, מוקד ההגירה.
+These rules are [official](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf):
 
-## כשהוויזה ביד
+- Up to **25 hours a week**.
+- Up to 3 months with the same employer. The embassy in Israel adds [a maximum of 300 hours](<https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=14&page=1>).
+- Study up to 6 months, such as a language course at a private institute, not a degree.
+- No language teaching. Entertainment jobs and professions such as medicine and law are also restricted.
+- Work should be an addition to your holiday.
+- Tax, health insurance and pension are taken from your pay.
 
-- בדקי את השם, מספר הדרכון והתאריכים לפני שאת יוצאת מהשגרירות.
-- שמרי את הדף המודפס והציגי אותו בכניסה לקוריאה.
-- השהות היא שנה. מותר לצאת ולחזור באותה שנה בלי ויזה חדשה, אבל לפני הטיסה הראשונה מקוריאה וודאי את זה ב-1345.
-- אחרי הנחיתה יש [90 יום להירשם בהגירה](https://www.incheon.go.kr/en/EN050102).
+> **Tip:** Before any job connected to language, call 1345, the immigration contact centre.
 
-## טעויות נפוצות
+## Once you have the visa
 
-- להגיש אחרי יום ההולדת ה-31. הגיל נקבע ביום ההגשה.
-- לקבוע תור לפני שתעודת היושר הגיעה.
-- לקנות ביטוח שלא מכסה את כל השהות.
-- לסמוך על הארכה. [אי אפשר להאריך](https://visaway.co.il/working-holiday-visa-korea/) את הוויזה הזאת, אז תכנני שנה אחת.
+- Check your name, passport number and dates before you leave the embassy.
+- Keep the printed page and show it when you enter Korea.
+- The stay is one year. You may leave and return within that year without a new visa, but confirm this with 1345 before your first flight out of Korea.
+- After landing you have [90 days to register with immigration](https://www.incheon.go.kr/en/EN050102).
 
-## את מי שואלים
+## Common mistakes
 
-- שגרירות קוריאה בישראל: israel@mofa.go.kr. קבלת הקהל בדרך כלל בימים שני עד חמישי בבוקר, אבל השעות משתנות.
-- משטרת ישראל, מידע פלילי: 02-5429798, meidap@police.gov.il.
-- מוקד ההגירה הקוריאני: 1345, ומחוץ לקוריאה ‎+82-2-6908-1345.
+- Applying after your 31st birthday. Age is set on the day you apply.
+- Booking an appointment before the police certificate has arrived.
+- Buying insurance that does not cover the whole stay.
+- Counting on an extension. This visa [cannot be extended](https://visaway.co.il/working-holiday-visa-korea/), so plan for one year.
+
+## Who to ask
+
+- Korean embassy in Israel: israel@mofa.go.kr. Visitors are usually received Monday to Thursday mornings, but hours change.
+- Israel Police, criminal records: 02-5429798, meidap@police.gov.il.
+- Korean immigration contact centre: 1345, from outside Korea +82-2-6908-1345.

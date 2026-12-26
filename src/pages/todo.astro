@@ -1,4 +1,4 @@
 ---
-import Head from '../components/Head.astro';import Base from '../layouts/Base.astro';import Todo from '../islands/Todo.svelte';import tasks from '../data/checklist.json';
+import Base from '../layouts/Base.astro';import Todo from '../islands/Todo.svelte';import tasks from '../data/checklist.json';
 ---
-<Base title="משימות" tab="todo" desc="מה עושים לפני הטיסה ובחודש הראשון בקוריאה, לפי הסדר." acc="green"><Head t="משימות" lead="משימה אחת בכל פעם. מה שמעכב דברים אחרים מופיע קודם." id="h-todo" k="boat" c="kr"/><div class="wrap sec"><Todo client:load tasks={tasks}/></div></Base>
+<Base title="Your steps" tab="today" back={{href:'/',label:'Today'}} desc="Every step from the visa to the last day."><h1>Your steps</h1><p class="lead">Only the next one matters. The rest waits here.</p><Todo client:load tasks={tasks}/></Base>

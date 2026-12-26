@@ -1,9 +1,0 @@
----
-import Base from '../../layouts/Base.astro';import PlaceCard from '../../components/PlaceCard.astro';import {LISTS,listOf} from '../../lib/lists.mjs';import {COUNTRIES} from '../../lib/data.mjs';import Screen from '../../components/Screen.astro';
-export const getStaticPaths=()=>LISTS.map(l=>({params:{id:l.id},props:{l,o:listOf(l)}})).filter(x=>Object.values(x.props.o).flat().length>5);
-const {l,o}=Astro.props;const C=Object.keys(o);const k=LISTS.findIndex(x=>x.id===l.id);const next=LISTS[(k+1)%LISTS.length];
----
-<Base title={l.h} tab="lists" acc={l.a} desc={l.s}><header class="fd"><Screen id={l.id} k={l.k} c={l.c} more={[...new Set(Object.values(o).flat().map(p=>p.k))].filter(k=>k!==l.k)}/><div class="wrap" style="padding-block:18px 24px"><ol class="crumb"><li><a href="/lists/">רשימות</a></li></ol><h1>{l.h}</h1><p class="lead" style="margin:10px 0 0;max-width:50ch">{l.t}</p></div></header>
-{C.length>1&&<nav class="jump" aria-label="בעמוד הזה"><div class="wrap">{C.map(c=><a href={`#${c}`}>{COUNTRIES[c].he}</a>)}</div></nav>}
-<div class="wrap">{C.map(c=><section class="sec" id={c}><h2>{COUNTRIES[c].he}</h2><div class="grid g3">{o[c].map(p=><PlaceCard p={p} where/>)}</div></section>)}<p style="margin:10px 0 30px"><a class="btn alt" href={next.url}>הרשימה הבאה: {next.h}</a></p></div></Base>
-<style>.gh{height:clamp(170px,40vw,340px);overflow:hidden}.gh :global(svg){width:100%;height:100%}</style>

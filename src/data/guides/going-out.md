@@ -1,7 +1,6 @@
 ---
-title: "לצאת בלילה"
-lead: "תבחרי שכונה אחת לערב, קחי תעודה מזהה, ותחליטי עוד לפני היציאה איך את חוזרת."
-icon: "night"
+title: "Going out at night"
+lead: "Pick one neighbourhood for the evening, take ID, and decide how you are getting home before you leave."
 checked: "2026-12-25"
 sources:
   - {title: "Seoul: Sinheung market, Haebangchon (Korean)", url: "https://mediahub.seoul.go.kr/archives/2019761", official: true}
@@ -17,89 +16,89 @@ sources:
   - {title: "The Soul of Seoul: getting home after midnight", url: "https://thesoulofseoul.net/how-to-get-home-after-midnight-in-seoul/", official: false}
 ---
 
-## סיאול, לפי מצב רוח
+## Seoul, by mood
 
-- **[הונגדה (홍대)](/kr/seoul-west/seoul-hongdae-busking/):** צעיר ורועש. הופעות רחוב ליד יציאה 9, ואחריהן קריוקי. זה המקום להתחיל בו אם בא לך אנרגיה. ביום חול נעים יותר להתקרב ולראות.
-- **יונאם (연남동):** ליד הונגדה. הקטע של פארק המסילה הישנה, שמכונה [יונטרל פארק](https://mediahub.seoul.go.kr/archives/2006092), טוב לטיול ערב נינוח לפני או אחרי ארוחה.
-- **איטאוון (이태원):** הרבה זרים וקל להסתדר באנגלית. הולכים לשם לברים ולמועדונים.
-- **[האבאנגצ'ון (해방촌)](/kr/seoul-west/seoul-haebangchon/):** שכונה על גבעה. בשוק שינהאנג (신흥시장) יש בר יין ומסבאת בירה ליד עסקים ותיקים. תגיעי לפני השקיעה, עלי במיניבוס ורדי ברגל.
-- **[סונגסו (성수)](/kr/seoul-east/seoul-seongsu/):** מחסנים שהפכו לבתי קפה. הייתי באה אחר הצהריים ונשארת לתחילת הערב, ואם בא לך להמשיך לשתות, עוברים אזור.
-- **[איקסון-דונג (익선동)](/kr/seoul-historic/seoul-ikseon-dong/):** סמטאות האנוק צרות, עם אורות יפים בערב ותורים ארוכים. לשולחן שקט יותר לכי קודם אל [סונרה-גיל](/kr/seoul-historic/seoul-seosulla-gil/) הסמוכה.
-- **[אולג'ירו (을지로)](/kr/seoul-west/seoul-euljiro-alleys/):** בירה ונוגארי (노가리, דג מיובש קלוי) בסמטה, וברים קטנים בקומה שנייה ושלישית. לבד, בר יין נוח יותר משולחן בחוץ.
-- **ג'ונגנו 3 (종로3가):** ה[יאג'אנג (야장), שולחנות שיוצאים לרחוב](https://www.koreaherald.com/article/10897787), נפתחים בסביבות 17:00, והרבה מקומות נשארים עד 01:00 או 02:00. ==בסתיו זה הכי כיף==.
+- **[Hongdae (홍대)](/kr/seoul-west/seoul-hongdae-busking/):** young and loud. Street performances by exit 9, then karaoke. Start here if you want energy. On weekdays it is easier to get close and watch.
+- **Yeonnam (연남동):** next to Hongdae. The old railway park, nicknamed [Yeontral Park](https://mediahub.seoul.go.kr/archives/2006092), is good for an easy evening walk before or after a meal.
+- **Itaewon (이태원):** lots of foreigners and easy in English. People go for bars and clubs.
+- **[Haebangchon (해방촌)](/kr/seoul-west/seoul-haebangchon/):** a hillside neighbourhood. Sinheung market (신흥시장) has a wine bar and a brewpub among old businesses. Arrive before sunset, ride the minibus up and walk down.
+- **[Seongsu (성수)](/kr/seoul-east/seoul-seongsu/):** warehouses turned cafés. Come in the afternoon, stay into early evening, then move elsewhere to keep drinking.
+- **[Ikseon-dong (익선동)](/kr/seoul-historic/seoul-ikseon-dong/):** narrow hanok alleys, pretty lights and long queues. For a quieter table, try nearby [Seosulla-gil](/kr/seoul-historic/seoul-seosulla-gil/) first.
+- **[Euljiro (을지로)](/kr/seoul-west/seoul-euljiro-alleys/):** beer and nogari (노가리, grilled dried fish) in the alley, and small bars on upper floors. Alone, a wine bar is easier than an outdoor table.
+- **Jongno 3-ga (종로3가):** the [yajang (야장), tables spilling into the street](https://www.koreaherald.com/article/10897787), open around 17:00, and many stay until 01:00 or 02:00. Best in autumn.
 
-## איך לבחור
+## How to choose
 
-בא לך לדבר? לכי על שולחן ברחוב ביום נעים, או על בר קטן באולג'ירו. בא לך לרקוד? הונגדה או איטאוון. בא לך לצאת בלי להתאמץ? טיול קצר ביונאם או בסונרה-גיל, כוס אחת וחזרה הביתה.
+Want to talk? A street table on a mild day, or a small Euljiro bar. Want to dance? Hongdae or Itaewon. Want it effortless? A short walk in Yeonnam or Seosulla-gil, one drink and home.
 
-לא כדאי לדחוף שתי שכונות רחוקות לערב אחד. אזור אחד, שאת יודעת מאיזו תחנה חוזרים ממנו, עדיף בהרבה. בחורף תתלבשי חם או תבחרי מקום עם ישיבה בפנים.
+Do not cram two distant neighbourhoods into one night. One area, with a station you know for getting back, is far better. In winter dress warmly or sit indoors.
 
-## בוסאן בערב
+## Busan after dark
 
-- **[שוק הלילה בופיונג](/kr/busan/busan-bupyeong-night-market/):** דוכנים מ-19:00, ואוכלים בעמידה. למי שיוצאת לבד זה הערב הכי קל בעיר.
-- **סומיון (서면):** מרכז הבילויים והקניות, וגם תחנת החלפה מרכזית. אם את רוצה ברים, תתחילי כאן.
-- **ג'ונפו (전포):** ליד סומיון. מתאים לקפה לפני שעוברים לברים.
-- **גוואנגאלי (광안리):** ערב מול הים. בחלק מהשבתות יש [מופע רחפנים](https://www.busan.go.kr/eng/bsnews01/1754297). תבדקי את התאריך והשעה לפני שאת נוסעת במיוחד, כי מזג אוויר יכול לבטל אותו.
+- **[Bupyeong night market](/kr/busan/busan-bupyeong-night-market/):** stalls from 19:00, eaten standing. The easiest evening in the city on your own.
+- **Seomyeon (서면):** the centre for nightlife and shopping, and a major transfer station. Start here for bars.
+- **Jeonpo (전포):** next to Seomyeon. Good for coffee before the bars.
+- **Gwangalli (광안리):** an evening by the sea. Some Saturdays have a [drone show](https://www.busan.go.kr/eng/bsnews01/1754297). Check date and time before a special trip, since weather can cancel it.
 
-## מילים של שולחן
+## Table words
 
-- **אנג'ו (안주):** אוכל שמזמינים ליד האלכוהול. אם את לא רעבה במיוחד, תבחרי משהו קטן.
-- **1차 (איל-צ'ה):** הסיבוב הראשון, בדרך כלל ארוחה עם שתייה.
-- **2차 (אי-צ'ה):** עוברים למקום אחר, לבירה או לעוד נשנוש.
-- **3차 (סאם-צ'ה):** מקום שלישי, למשל קריוקי.
+- **Anju (안주):** food ordered with alcohol. Not very hungry? Pick something small.
+- **1차 (il-cha):** round one, usually a meal with drinks.
+- **2차 (i-cha):** a move elsewhere for beer or more snacks.
+- **3차 (sam-cha):** a third place, karaoke for example.
 
-מותר להגיד שלום אחרי הסיבוב הראשון. אם שואלים אם את ממשיכה ל-2차 ואין לך כוח, תודי ותלכי.
+Saying goodbye after round one is fine. If asked about 2차 and you are tired, say thanks and go.
 
-## ערב זול שהייתי בונה
+## An easy cheap evening
 
-מתחילים בארוחה, כי לשתות על בטן ריקה זה רעיון רע. אחר כך כוס או שתיים בירה, ואם נשאר כוח, כמה שירים. שתי כוסות מהחבית וארבעה שירים בודדים יוצאים בערך ₩12,000, בלי אוכל ותחבורה. באזורים תיירותיים יוצא יותר. קבעי סכום לפני שאת יוצאת.
+Start with a meal, because drinking on an empty stomach is a bad idea. Then a beer or two, and a few songs if you have energy. Two draft beers and four single songs come to about ₩12,000, without food or transport. Tourist areas cost more.
 
-## ללכת לבד
+## Going alone
 
-קבעי לעצמך מראש שעת יציאה, ותחזיקי את הטלפון טעון. אם את רוצה להגיע עם אנשים, [ערב חילופי שפות](/meeting-people/) הוא התחלה נוחה: כבר יש שולחן ושיחה, ואפשר להמשיך משם רק אם בא לך. אין שום חובה להישאר. אם האווירה לא נעימה לך, קמים והולכים, גם באמצע כוס.
+Set a leaving time in advance and keep your phone charged. To arrive with people, [language exchange night](/meeting-people/) is an easy start: there is a table and a conversation, and you can carry on only if you like. You never have to stay. If the mood feels off, get up and go, even mid-drink.
 
-## כמה זה עולה
+## Prices
 
-| מה | בערך |
+| What | About |
 |---|---|
-| בקבוק סוג'ו או בירה במסעדה | [₩5,000 עד ₩6,000](https://biz.newdaily.co.kr/site/data/html/2026/10/22/2026102200128.html) |
-| כוס בירה מהחבית (500 מ"ל) בפאב | [₩5,000](https://www.heraldk.com/article/2026121805320290043) |
-| שיר בקוין נוראבאנג | [מ-₩500](https://www.ivisitkorea.com/coin-noraebang-guide/) |
+| Bottle of soju or beer in a restaurant | [₩5,000-6,000](https://biz.newdaily.co.kr/site/data/html/2026/10/22/2026102200128.html) |
+| Draft beer (500 ml) in a pub | [₩5,000](https://www.heraldk.com/article/2026121805320290043) |
+| One song at a coin noraebang | [from ₩500](https://www.ivisitkorea.com/coin-noraebang-guide/) |
 
-את המאקגולי (막걸리, יין אורז) תבדקי בתפריט. המחיר משתנה ממקום למקום, אז תסתכלי לפני שאת מזמינה.
+Makgeolli (막걸리, rice wine) prices vary, so look at the menu before ordering.
 
-קוין נוראבאנג (코인노래방) הוא תא קריוקי שמשלמים בו לפי שיר, ו**ללכת אליו לבד זה רגיל**. באזורים תיירותיים כמו הונגדה הוא יקר יותר.
+A coin noraebang (코인노래방) is a karaoke booth paid by the song, and **going alone is normal**. Tourist areas such as Hongdae charge more.
 
-## תעודה וכניסה
+## ID and entry
 
-==קחי את הדרכון==, ואחרי שתקבלי תעודת תושב (ARC) קחי גם אותה. צילום בטלפון עלול לא להספיק. במועדונים דמי הכניסה משתנים ממקום למקום ומערב לערב, אז תבדקי בעמוד של המועדון לפני שאת הולכת.
+Take your passport, and once you have your residence card (ARC), take that too. A phone photo may not be enough. Club cover charges differ by venue and night, so check the club's page first.
 
-יש מקומות שלא מכניסים זרים. אם עוצרים אותך בדלת, זה לא שווה ויכוח. תעברי למקום הבא.
+Some places do not admit foreigners. If you are stopped at the door, do not argue. Move on.
 
-## כללי שתייה
+## Drinking rules
 
-כשמוזגים או מקבלים כוס, בעיקר מול מבוגרים ממך, [משתמשים בשתי ידיים](https://www.explore.com/1835414/crucial-alcohol-drinking-etiquette-rule-tourists-follow-south-korea-two-hands).
+When pouring or receiving, especially with elders, [use both hands](https://www.explore.com/1835414/crucial-alcohol-drinking-etiquette-rule-tourists-follow-south-korea-two-hands).
 
-- הכוס נשארת איתך. השארת אותה? תזמיני חדשה.
-- לא מקבלים משקה פתוח מזר.
-- מבקשים תפריט עם מחירים לפני ההזמנה.
-- שולחים לחברה את המיקום ואת שעת החזרה.
-- משהו מרגיש מוזר בגוף? פני לצוות והתקשרי ל-112.
+- Your glass stays with you. Left it? Order a new one.
+- Do not accept an open drink from a stranger.
+- Ask for a priced menu before ordering.
+- Send a friend your location and return time.
+- Body feels strange? Tell the staff and call 112.
 
-בפעם הראשונה במקום הייתי מגיעה מוקדם, כשעוד רגוע ואפשר לדבר עם הצוות.
+At a new place, arrive early, while it is calm and you can talk to the staff.
 
-## לחזור הביתה
+## Getting home
 
-[הרכבת התחתית בסיאול פועלת בערך מ-05:30 עד חצות](https://thesoulofseoul.net/how-to-get-home-after-midnight-in-seoul/), אבל הרכבת האחרונה משתנה לפי תחנה, קו, כיוון ויום. תבדקי ב-Naver Map או ב-KakaoMap, ותשימי תזכורת חצי שעה לפני.
+[The Seoul subway runs from about 05:30 to midnight](https://thesoulofseoul.net/how-to-get-home-after-midnight-in-seoul/), but the last train varies by station, line, direction and day. Check Google Maps and set a reminder half an hour before.
 
-אוטובוסי הלילה מסומנים באות N ונקראים אוטובוסי ינשוף (올빼미버스). הנסיעה [עולה ₩2,500 בכרטיס תחבורה](https://mediahub.seoul.go.kr/archives/2020357).
+Night buses start with N and are called Owl buses (올빼미버스, olppaemi beoseu). A ride [costs ₩2,500 with a transport card](https://mediahub.seoul.go.kr/archives/2020357).
 
-| מונית בסיאול | תוספת לילה |
+| Seoul taxi | Night surcharge |
 |---|---|
-| 22:00 עד 23:00 | 20% |
-| 23:00 עד 02:00 | 40% |
-| 02:00 עד 04:00 | 20% |
+| 22:00-23:00 | 20% |
+| 23:00-02:00 | 40% |
+| 02:00-04:00 | 20% |
 
-תעריף הפתיחה ביום הוא ₩4,800 ל-1.6 הקילומטרים הראשונים. כדאי להתקין מראש את Kakao T או את k.ride, שלא דורשת מספר קוריאני.
+The daytime flag fare is ₩4,800 for the first 1.6 km. Install Kakao T, or k.ride, which needs no Korean number.
 
-> **טיפ:** שמרי בטלפון את כתובת החדר בקוריאנית. מה שהכי מנפח ערב הוא המקום הבא והמונית בסוף, אז תחליטי עליהם כשאת עוד מפוכחת.
+> **Tip:** save your room's address in Korean on your phone. The next venue and the taxi at the end cost the most, so decide on them while you are sober.
