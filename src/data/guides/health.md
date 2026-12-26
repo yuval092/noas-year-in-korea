@@ -1,6 +1,6 @@
 ---
 title: "Health: doctors, medicines and your mind"
-lead: "In an emergency, call 119. If you have a medical question and do not know where to go, call 1339. Arrange your medicines before you fly, not at the airport."
+lead: "In an emergency, call 119. You can also ask 119 which clinic or pharmacy is open now. Arrange your medicines before you fly, not at the airport."
 checked: "2026-12-25"
 sources:
   - {title: "Korea Times: sick after hours (1339, 119, pharmacies)", url: "https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260314/sick-in-korea-after-hours-heres-what-visitors-need-to-know", official: false}
@@ -20,12 +20,12 @@ sources:
 
 | Number | For | When |
 | --- | --- | --- |
-| 119 | Ambulance | Always |
-| 1339 | Medical advice, with an interpreter | 24 hours |
+| 119 | Ambulance, medical advice, open clinics and pharmacies | Always |
+| 1339 | Questions about infectious diseases and vaccines | 24 hours |
 | 1330 | Tourist helpline, in English | 7:00-24:00 |
 | 1345 | Immigration | 9:00-18:00, English until 22:00 |
 
-[1339 is the call centre for disease control](https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260314/sick-in-korea-after-hours-heres-what-visitors-need-to-know). They can add an interpreter to the call, and help you find a pharmacy or clinic late at night. If you have chest pain, trouble breathing, heavy bleeding or a serious injury, or someone loses consciousness, call 119 or go straight to an emergency room.
+[1339 is the call centre for disease control](https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260314/sick-in-korea-after-hours-heres-what-visitors-need-to-know). Some articles say that it also helps to find a clinic, but the [official page](https://www.kdca.go.kr/eng/4276/subview.do) speaks about diseases, so for a clinic or pharmacy that is open late [call 119](https://www.koreaherald.com/article/10406941). They can connect you to a translator. If you have chest pain, trouble breathing, heavy bleeding or a serious injury, or someone loses consciousness, call 119 or go straight to an emergency room.
 
 ## Doctor and pharmacy
 

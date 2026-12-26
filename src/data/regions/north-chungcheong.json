@@ -1131,8 +1131,12 @@
    "skip": null,
    "getThere": "It is in the east of Cheongju, toward the hills. Take a city bus or taxi from the centre.",
    "hours": null,
-   "closed": null,
-   "closedDays": [],
+   "closed": "Mondays, 1 January, Seollal (Lunar New Year) and Chuseok (harvest holiday)",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
    "price": null,
    "time": null,
    "warn": null,

@@ -1687,8 +1687,15 @@
    "skip": null,
    "getThere": "Take a city bus to the 전혁림미술관 stop, or a short taxi from Gangguan.",
    "hours": null,
-   "closed": null,
-   "closedDays": [],
+   "closed": "Mondays and Tuesdays, 1 January, Seollal (Lunar New Year) and Chuseok (harvest holiday)",
+   "closedDays": [
+    {
+     "d": 1
+    },
+    {
+     "d": 2
+    }
+   ],
    "price": null,
    "time": "about an hour",
    "warn": null,

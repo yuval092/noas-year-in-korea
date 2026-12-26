@@ -131,7 +131,7 @@
    "id": "yingge-wulai",
    "en": "Wulai Old Street and Waterfall",
    "local": "烏來老街・瀑布",
-   "he": "אולאי: מפל, רכבת זעירה ואוכל של הטאיאל",
+   "he": "וולאי: מפל, רכבת זעירה ואוכל של הטאיאל",
    "ll": [
     24.84751,
     121.55236
@@ -1021,7 +1021,7 @@
    "id": "yingge-wulai-atayal-museum",
    "en": "Wulai Atayal Museum",
    "local": "烏來泰雅民族博物館",
-   "he": "מוזיאון הטאיאל באולאי",
+   "he": "מוזיאון הטאיאל בוולאי",
    "ll": [
     24.86418,
     121.55146
@@ -1647,8 +1647,15 @@
    "skip": null,
    "getThere": "Take a short taxi from Yingge station, about 1.5 km, or a bus to 客家文化園區 at the gate.",
    "hours": null,
-   "closed": null,
-   "closedDays": [],
+   "closed": "The first Monday of each month",
+   "closedDays": [
+    {
+     "d": 1,
+     "n": [
+      1
+     ]
+    }
+   ],
    "price": null,
    "time": "1 hour",
    "warn": null,

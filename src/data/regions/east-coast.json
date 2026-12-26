@@ -1439,7 +1439,7 @@
    ],
    "rain": false,
    "quiet": false,
-   "free": false,
+   "free": true,
    "fame": 3,
    "fit": 4,
    "rank": 15,
@@ -1512,7 +1512,7 @@
    ],
    "rain": false,
    "quiet": true,
-   "free": false,
+   "free": true,
    "fame": 2,
    "fit": 3,
    "rank": 16,
@@ -1853,7 +1853,7 @@
    ],
    "rain": true,
    "quiet": true,
-   "free": false,
+   "free": true,
    "fame": 2,
    "fit": 4,
    "rank": 20,
@@ -1880,8 +1880,12 @@
    "skip": null,
    "getThere": "It is the same way as to the observatory: bus to Daejin, register and then taxi. You can only do the last part in a vehicle.",
    "hours": null,
-   "closed": null,
-   "closedDays": [],
+   "closed": "Mondays (the next day if Monday is a holiday) and 1 January",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
    "price": "Free",
    "time": "At least 1 hour",
    "warn": null,

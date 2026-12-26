@@ -404,8 +404,13 @@
    "skip": "Do not come in the morning. Most of the things people come for are still closed.",
    "getThere": "Take the MRT blue or green line to Ximen. It is one stop from Longshan Temple.",
    "hours": null,
-   "closed": null,
-   "closedDays": [],
+   "closed": "Only the Red House closes, on Mondays",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
    "price": null,
    "time": "2 to 3 hours",
    "warn": null,
@@ -1013,8 +1018,8 @@
    "local": "臺北市立動物園",
    "he": "גן החיות של טאיפיי",
    "ll": [
-    24.9986,
-    121.58
+    24.99856,
+    121.58099
    ],
    "art": "garden",
    "address": "台北市文山區新光路二段30號",
@@ -1244,8 +1249,8 @@
    "local": "臨江街觀光夜市",
    "he": "שוק הלילה טונגחואה (לינג׳יאנג)",
    "ll": [
-    25.03,
-    121.5557
+    25.03014,
+    121.55427
    ],
    "art": "night",
    "address": "臺北市大安區臨江街",
@@ -1468,8 +1473,13 @@
    "skip": "Do not visit the park without reading about 1947. If you do not know the story, it looks like any other garden.",
    "getThere": "Take the MRT red line to NTU Hospital, next to the park, or walk from Taipei Main Station.",
    "hours": null,
-   "closed": null,
-   "closedDays": [],
+   "closed": "Only the museum closes, on Mondays",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
    "price": null,
    "time": "1.5 hours",
    "warn": null,
@@ -1511,7 +1521,7 @@
    "he": "ביקור בבניין הנשיאות",
    "ll": [
     25.04,
-    121.512
+    121.51195
    ],
    "art": "palace",
    "address": "臺北市中正區重慶南路一段122號",
@@ -2271,8 +2281,8 @@
    "local": "公館・自來水博物館",
    "he": "גונגוואן ומוזיאון מי השתייה",
    "ll": [
-    25.0126,
-    121.53
+    25.01253,
+    121.53002
    ],
    "art": "museum",
    "address": "台北市中正區思源街1號",
@@ -2314,8 +2324,13 @@
    "skip": null,
    "getThere": "Take the MRT green line to Gongguan, then walk.",
    "hours": null,
-   "closed": null,
-   "closedDays": [],
+   "closed": "Only the water museum park closes, on Mondays",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
    "price": null,
    "time": "1 hour",
    "warn": null,

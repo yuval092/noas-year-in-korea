@@ -470,8 +470,13 @@
    "skip": null,
    "getThere": "Take the Busan-Gimhae light rail to 수로왕릉 or 박물관 station, then walk a few minutes.",
    "hours": null,
-   "closed": null,
-   "closedDays": [],
+   "closed": "Only the museum closes, on Mondays, 1 January, Seollal (Lunar New Year) and Chuseok (harvest holiday)",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
    "price": null,
    "time": "2 to 3 hours",
    "warn": null,

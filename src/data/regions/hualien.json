@@ -662,9 +662,13 @@
    "skip": null,
    "getThere": "Take a short taxi from Hualien station to Ji'an. A Taiwan Trip valley tourist line also serves the area.",
    "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
+   "closed": "Mondays",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "NT$30",
    "time": "45 minutes",
    "warn": null,
    "sources": [

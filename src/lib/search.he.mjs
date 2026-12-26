@@ -1,10 +1,10 @@
 // Search in Hebrew: one letter prefixes, plurals and spelling are forgiven. English and Korean names still work.
-import MiniSearch from 'minisearch';
+import MiniSearch from 'minisearch';import {alias,none,first,quick} from './words.mjs';
 const F={'ך':'כ','ם':'מ','ן':'נ','ף':'פ','ץ':'צ'};
 const norm=t=>t.normalize('NFKD').replace(/[\u0300-\u036f\u0591-\u05C7]/g,'').normalize('NFC').replace(/[ךםןףץ]/g,c=>F[c]).replace(/["'׳״’`]/g,'').toLowerCase();
 const col=w=>w.replace(/וו/g,'ו').replace(/יי/g,'י');
 const SY=Object.fromEntries(Object.entries({'בתי':'בית','מסעדות':'מסעדה','ערים':'עיר','נשים':'אישה','מעיינות':'מעיין','סאול':'סיאול'}).map(([a,b])=>[col(norm(a)),col(norm(b))]));
-export const variants=w=>{const o=new Set();let x=w;for(let i=0;i<4;i++){const c=col(x);o.add(c);if(SY[c])o.add(SY[c]);if(x.length>3&&/[הת]$/.test(x))o.add(col(x.replace(/ו?ת$|ה$/,'')));if(!(x.length>3&&/^[ובהלכמש]/.test(x)))break;x=x.slice(1)}return[...o].filter(z=>z.length>1||/[\p{N}\uac00-\ud7a3\u4e00-\u9fff]/u.test(z))};
+export const variants=w=>{const o=new Set();let x=w;for(let i=0;i<4;i++){const c=col(x);o.add(c);if(SY[c])o.add(SY[c]);if(x.length>3&&/[הת]$/.test(x))o.add(col(x.replace(/ו?ת$|ה$/,'')));if(!(x.length>3&&/^[ובהלמש]/.test(x)))break;x=x.slice(1)}return[...o].filter(z=>z.length>1||/[\p{N}\uac00-\ud7a3\u4e00-\u9fff]/u.test(z))};
 export const tok=t=>norm(t).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
 // Korean to Latin letters, so "bibimbap" or "tteokbokki" finds the dish by its Korean name
 const I=['g','kk','n','d','tt','r','m','b','pp','s','ss','','j','jj','ch','k','t','p','h'],V=['a','ae','ya','yae','eo','e','yeo','ye','o','wa','wae','oe','yo','u','wo','we','wi','yu','eu','ui','i'],E=['','k','k','k','n','n','n','t','l','k','m','l','l','l','p','l','m','p','p','t','t','ng','t','t','k','t','p','t'];
@@ -19,12 +19,16 @@ const fold=t=>col(norm(t)).replace(/ג/g,'ק').replace(/ט/g,'ת').replace(/ק+/
 const cjk=/[\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff]/;
 const W={Region:3.2,Country:3.4,Area:2.6,Guide:1.5,Living:1.7,Task:1.2,Place:1.25,Food:1,Route:.8,'Long trip':1.1,Festival:1};
 const BIG=['Country','Area','Region'];
-export function makeIndex(docs){const m=new MiniSearch({idField:'i',fields:['t','n','s','g'],storeFields:['t','n','s','k','u','a','l','c','x','r','f'],tokenize:tok,processTerm:variants});
- m.addAll(docs.map((d,i)=>{const n=[d.n,d.l&&!d.n?.includes(d.l)?d.l:''].filter(Boolean).join(' ');return{...d,i,n:/[\uac00-\ud7a3]/.test(n)?`${tails(n)} ${roman(tails(n))}`:n}}));
- m.docs=docs.map((d,i)=>({...d,i,f:tok(d.t).map(fold)}));return m}
+export const names=(docs,q)=>quick(docs,q,W);
+// words repeat a lot, so each is worked out once
+const STOP=new Set('אני שלי את יש לי איפה איך כמה מה של עם על זה'.split(' ').map(w=>norm(w)));
+export function makeIndex(docs,later){const seen=new Map,once=w=>seen.get(w)||(seen.set(w,variants(w)),seen.get(w));const m=new MiniSearch({idField:'i',fields:['t','n','s','g'],storeFields:['t','n','s','k','u','a','l','c','x','r','f'],tokenize:tok,processTerm:once});
+ const all=docs.map((d,i)=>{const n=[d.n,d.l&&!d.n?.includes(d.l)?d.l:''].filter(Boolean).join(' ');return{...d,i,n:/[\uac00-\ud7a3]/.test(n)?`${tails(n)} ${roman(tails(n))}`:n}});
+ m.docs=docs.map((d,i)=>({...d,i,f:tok(d.t).map(fold)}));if(later)return m.addAllAsync(all,{chunkSize:40}).then(()=>m);m.addAll(all);return m}
 // is this exactly the name of the thing: the Hebrew one, the local one, or what is left of the other names (the English one)
 const named=(d,g)=>{if(!d)return false;if(geresh(d.t)===g||(d.l&&geresh(d.l)===g))return true;let n=d.n||'';if(d.l)n=n.split(d.l).join(' ');const x=geresh(n);return x===g||x.startsWith(g+' ')&&!/[a-z]/.test(x.slice(g.length))||x.endsWith(' '+g)&&!/[a-z]/.test(x.slice(0,-g.length))};
-export function find(m,q){const w=tok(q);if(!w.length)return[];const go=mode=>m.search({combineWith:mode,queries:w.map(x=>({combineWith:'OR',prefix:x.length>1||cjk.test(x),fuzzy:x.length>5&&!cjk.test(x)?.15:false,boost:{t:4,n:3,g:1.5},tokenize:y=>[y],processTerm:y=>y,queries:[...variants(x),...(EN[x]?variants(norm(EN[x])):[])]}))});
+export function find(m,q){if(none(q))return[];q=alias(q);return first(m.docs,q,search(m,q))}
+function search(m,q){let w=tok(q);const k=w.filter(x=>!STOP.has(x));if(k.length)w=k;if(!w.length)return[];const go=mode=>m.search({combineWith:mode,queries:w.map(x=>({combineWith:'OR',prefix:t=>t===col(x)&&(x.length>1||cjk.test(x)),fuzzy:x.length>5&&!cjk.test(x)&&!/[א-ת]/.test(x)?.15:false,boost:{t:4,n:3,g:1.5},tokenize:y=>[y],processTerm:y=>y,queries:[...variants(x),...(EN[x]?variants(norm(EN[x])):[])]}))});
  const g=geresh(q);
  // countries, areas and regions with exactly this name come first, then places with it, then the rest
  const tier=x=>{const d=m.docs[x.id];return named(d,g)?BIG.includes(d.k)?2:d.k==='Place'?1:0:0};

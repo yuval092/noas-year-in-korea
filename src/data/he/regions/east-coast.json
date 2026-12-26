@@ -1439,7 +1439,7 @@
    ],
    "rain": false,
    "quiet": false,
-   "free": false,
+   "free": true,
    "fame": 3,
    "fit": 4,
    "rank": 15,
@@ -1512,7 +1512,7 @@
    ],
    "rain": false,
    "quiet": true,
-   "free": false,
+   "free": true,
    "fame": 2,
    "fit": 3,
    "rank": 16,
@@ -1853,7 +1853,7 @@
    ],
    "rain": true,
    "quiet": true,
-   "free": false,
+   "free": true,
    "fame": 2,
    "fit": 4,
    "rank": 20,
@@ -1880,8 +1880,12 @@
    "skip": null,
    "getThere": "כמו לתצפית: אוטובוס לדאג׳ין, רישום ואז מונית. את הקטע האחרון עוברים רק ברכב.",
    "hours": null,
-   "closed": null,
-   "closedDays": [],
+   "closed": "ימי שני (אם שני הוא חג, אז למחרת) ו-1 בינואר",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
    "price": "חינם",
    "time": "לפחות שעה",
    "warn": null,

@@ -1070,8 +1070,16 @@
    "skip": null,
    "getThere": "Bus 紅13 (red 13) from Guandu station goes past the museum. From Tamsui, bus 878 goes to Bali.",
    "hours": null,
-   "closed": null,
-   "closedDays": [],
+   "closed": "Only the museum closes, on the first Monday of the month",
+   "closedDays": [
+    {
+     "d": 1,
+     "n": [
+      1
+     ],
+     "part": true
+    }
+   ],
    "price": null,
    "time": "Half a day",
    "warn": null,

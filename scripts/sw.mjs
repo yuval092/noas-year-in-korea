@@ -4,7 +4,9 @@
 //   nk-assets           scripts, styles and fonts, named by content, so old saved pages keep working
 //   nk-map-<region>     street maps she asked to keep
 import fs from 'fs';import crypto from 'crypto';const D='dist';
-const MAIN=['/','/explore/','/map/','/saved/','/trip/','/todo/','/emergency/','/search/','/settings/','/living/','/kr/','/calendar/','/offline/'];const pages=[...MAIN,...MAIN.map(p=>'/he'+p)];const data=['/he/data/places.json','/he/data/search.json','/he/data/calendar.json','/manifest.he.webmanifest','/data/places.json','/data/search.json','/data/calendar.json','/map/style.json','/boot.js','/icon.svg','/icon-180.png','/manifest.webmanifest','/maps/kr.webp'];
+const MAIN=['/','/explore/','/map/','/saved/','/trip/','/todo/','/emergency/','/search/','/settings/','/living/','/kr/','/calendar/','/offline/'];// the guides are for bad moments, so they are there without a network too
+MAIN.push(...fs.readdirSync('src/data/guides').filter(f=>f.endsWith('.md')).map(f=>'/'+f.slice(0,-3)+'/'));
+const pages=[...MAIN,...MAIN.map(p=>'/he'+p)];const data=['/he/data/places.json','/he/data/search.json','/he/data/calendar.json','/manifest.he.webmanifest','/data/places.json','/data/search.json','/data/calendar.json','/map/style.json','/map/tint.json','/boot.js','/icon.svg','/icon-180.png','/manifest.webmanifest','/maps/kr.webp'];
 const refs=(t,js)=>[...t.matchAll(/\/_astro\/[\w.@-]+\.(?:js|mjs|css|woff2)/g)].map(m=>m[0]).concat(js?[...t.matchAll(/["'`(]\.\/([\w.@-]+\.(?:js|css|woff2))/g)].map(m=>'/_astro/'+m[1]):[]);
 const need=new Set(['/ml/maplibre-gl-worker.mjs']),q=[...pages.map(p=>D+p+'index.html')];while(q.length){const f=q.pop();const t=fs.readFileSync(f,'utf8');for(const r of refs(t,f.includes('/_astro/')))if(!need.has(r)&&fs.existsSync(D+r)){if(r.endsWith('.woff2')&&!/(latin|hebrew)-wght/.test(r))continue;need.add(r);if(!r.endsWith('.woff2'))q.push(D+r)}}
 const shell=[...pages,...data],assets=[...need];const h=crypto.createHash('sha1');for(const p of [...shell,...assets].sort())h.update(p).update(fs.readFileSync(D+(p.endsWith('/')?p+'index.html':p)));const v=h.digest('hex').slice(0,10);

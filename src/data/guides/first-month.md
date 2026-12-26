@@ -30,7 +30,7 @@ The order matters, because each step opens the next one. Links to websites that 
 | Sunday 21 February | You land. It is a full moon, Boreum day |
 | Monday 22 February | Offices and banks are open |
 | Monday 1 March | National holiday, offices are closed |
-| Saturday 22 May | Day 90. ==You must register with immigration by this day==, so try to get an appointment in March |
+| Friday 21 May | ==Register with immigration by this day at the latest.== Day 90 is Saturday 22 May, when offices are closed, so try to get an appointment in March |
 | End of August | Six months. From here you must have national health insurance |
 
 ## Landing day: from the airport to the city
@@ -127,7 +127,7 @@ When you have the ARC, you can change your prepaid SIM to a [monthly plan or a c
 
 ## Before your first shift
 
-If you plan to work, the [official rules](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf) are up to 25 hours a week and a written contract. The minimum wage in 2027 is [₩10,700 an hour](https://www.epickor.com/blog/561). Tax, health insurance and pension are taken from your pay, so keep your payslips.
+If you plan to work, the [official rules](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf) are up to 25 hours a week and a written contract. The embassy also sets a maximum of 300 hours, see [Work](/work/). The minimum wage in 2027 is [₩10,700 an hour](https://www.epickor.com/blog/561). Tax, health insurance and pension are taken from your pay, so keep your payslips.
 
 ## Money in the first month
 

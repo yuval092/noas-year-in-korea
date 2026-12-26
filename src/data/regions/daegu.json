@@ -1048,8 +1048,12 @@
    "skip": "Do not read every sign. Choose two halls.",
    "getThere": "Take subway line 2 to Manchon station (만촌역), exit 3, then a city bus such as 349, 449 or 524.",
    "hours": null,
-   "closed": null,
-   "closedDays": [],
+   "closed": "Mondays (the next day if Monday is a holiday), 1 January, Seollal (Lunar New Year) and Chuseok (harvest holiday)",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
    "price": null,
    "time": "About 2 hours",
    "warn": null,
@@ -1198,9 +1202,13 @@
    "tip": "Begin in the great hall. If the work there does not move you, you will know in a minute how long to give the rest.",
    "skip": null,
    "getThere": "Take the subway to Suseong Alpha City station (수성알파시티), then a short taxi.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
+   "hours": "10:00-19:00 from April to October, until 18:00 from November to March",
+   "closed": "Mondays",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
    "price": null,
    "time": "2 hours",
    "warn": null,
@@ -1809,7 +1817,7 @@
    ],
    "rain": false,
    "quiet": true,
-   "free": false,
+   "free": true,
    "fame": 3,
    "fit": 5,
    "rank": 21,

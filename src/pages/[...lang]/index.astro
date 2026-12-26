@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';import Today from '../../islands/Today.svelte';import {ctx} from '../../i18n/page.mjs';import {both} from '../../i18n/index.mjs';
 export const getStaticPaths=both;const {T,lang,places,tasks:all,moments}=ctx(Astro);
-const ideas=places.filter(p=>p.c==='kr'&&p.fit>=5&&p.fame>=2).map(p=>({id:p.id,n:p.name,s:p.short,a:p.art,m:p.mc,u:p.url,rn:p.region}));const tasks=all.map(({id,phase,title,why,day,after})=>({id,phase,title,why,day,after}));
+const ideas=places.filter(p=>p.c==='kr'&&p.fit>=5&&p.fame>=2).map(p=>({id:p.id,n:p.name,s:p.short,a:p.art,m:p.mc,u:p.url,rn:p.region}));const tasks=all.map(({id,phase,title,why,day,after,limit})=>({id,phase,title,why,day,after,limit}));
 ---
 <Base title={T('Today')} tab="today"><Today client:load lang={lang} tasks={tasks} cal={moments} ideas={ideas}/></Base>

@@ -2,6 +2,7 @@
 const EN=['January','February','March','April','May','June','July','August','September','October','November','December'],HE=['ינואר','פברואר','מרץ','אפריל','מאי','יוני','יולי','אוגוסט','ספטמבר','אוקטובר','נובמבר','דצמבר'];
 const DE=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],DH=['יום ראשון','יום שני','יום שלישי','יום רביעי','יום חמישי','יום שישי','שבת'],SH=['א׳','ב׳','ג׳','ד׳','ה׳','ו׳','ש׳'];
 export const MONTHS=EN;export const months=lang=>lang==='he'?HE:EN;export const days=lang=>lang==='he'?DH:DE;export const daysShort=lang=>lang==='he'?SH:DE.map(d=>d.slice(0,3));export const letter=(lang,i)=>lang==='he'?String(i+1):EN[i][0];
+export const short=(lang,i)=>lang==='he'?HE[i]:EN[i].slice(0,3);
 const D=t=>new Date(t);
 // 5 April / 5 באפריל     5 Apr / 5 באפריל     Tue 6 Apr / ג׳ 6.4
 export const day=(lang,t)=>lang==='he'?`${D(t).getUTCDate()} ב${HE[D(t).getUTCMonth()]}`:`${D(t).getUTCDate()} ${EN[D(t).getUTCMonth()]}`;

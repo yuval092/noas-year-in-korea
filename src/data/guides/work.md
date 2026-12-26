@@ -16,6 +16,7 @@ Some information here has no link to a government website, for example about pay
 
 - **[Up to 25 working hours a week](https://whic.mofa.go.kr/contents.do?contentsNo=38)**.
 - [Up to 3 months for the same employer](https://whic.mofa.go.kr/contents.do?contentsNo=38).
+- The embassy in Israel also sets [a maximum of 300 hours](https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=14&page=1). The page does not say if this is for each employer or for the whole year, so count it for the whole year until you ask. At 25 hours a week, 300 hours is 12 weeks.
 - [No language teaching](https://whic.mofa.go.kr/contents.do?contentsNo=38), not even English conversation.
 - You can study for up to six months.
 

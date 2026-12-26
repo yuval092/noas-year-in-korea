@@ -733,7 +733,7 @@
    ],
    "rain": false,
    "quiet": false,
-   "free": false,
+   "free": true,
    "fame": 4,
    "fit": 3,
    "rank": 7,
@@ -1530,7 +1530,7 @@
    "he": "שוק טונגאין ומטבעות הפליז",
    "ll": [
     37.58076,
-    126.97
+    126.97068
    ],
    "art": "food",
    "address": "서울특별시 종로구 통인시장",
@@ -2311,7 +2311,7 @@
    ],
    "rain": false,
    "quiet": true,
-   "free": false,
+   "free": true,
    "fame": 2,
    "fit": 4,
    "rank": 25,
@@ -2426,8 +2426,12 @@
    "skip": null,
    "getThere": "קו 3 לתחנת קיונגבוקגונג (경복궁역), ואז הליכה דרך סצ׳ון, אחרי שוק טונגאין.",
    "hours": null,
-   "closed": null,
-   "closedDays": [],
+   "closed": "ימי שני",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
    "price": null,
    "time": "שעה",
    "warn": null,

@@ -1,8 +1,8 @@
-import MiniSearch from 'minisearch';
+import MiniSearch from 'minisearch';import {alias,none,first,quick} from './words.mjs';
 const strip=t=>t.normalize('NFKD').replace(/[\u0300-\u036f\u0591-\u05C7]/g,'').normalize('NFC').replace(/['’`"״׳]/g,'').toLowerCase();
 export const tok=t=>strip(t).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
 const stem=w=>w.length>4&&/^[a-z]+$/.test(w)?w.replace(/ies$/,'y').replace(/(s|x|ch|sh)es$/,'$1').replace(/([^s])s$/,'$1'):w;
-const STOP=new Set('the a an of to in on at for and or is are my i me how do does what where can get with it be you your'.split(' '));
+const STOP=new Set('the a an of to in on at for and or is are am im when my i me how do does what where can get with it be you your'.split(' '));
 // everyday words → the words the site uses
 const SYN={subway:['metro','line','transit','t-money','tmoney'],metro:['subway','t-money'],underground:['subway'],bus:['buses'],room:['goshiwon'],apartment:['goshiwon','room','deposit'],flat:['goshiwon','room'],rent:['goshiwon','room','deposit'],housing:['goshiwon','room'],goshiwon:['room'],doctor:['clinic','hospital'],pharmacy:['clinic','medicine'],sick:['doctor','clinic'],medicine:['pharmacy'],pill:['medicine'],laundry:['washing'],sim:['phone','esim'],phone:['sim'],atm:['cash','bank'],money:['cash','bank'],veggie:['vegetarian'],veg:['vegetarian'],vegan:['vegetarian'],kosher:['chabad'],shabbat:['chabad'],seder:['passover'],pesach:['passover'],bath:['hot','spring','onsen'],spa:['hot','spring','onsen','jjimjilbang'],sauna:['jjimjilbang'],onsen:['hot','spring'],blossom:['cherry'],sakura:['cherry','blossom'],leaves:['autumn'],foliage:['autumn'],snow:['winter'],beach:['coast'],hike:['trail','mountain'],hiking:['trail','mountain'],police:['112'],ambulance:['119'],emergency:['112','119'],embassy:['israel'],arc:['registration'],residence:['registration'],job:['work'],wage:['work'],friends:['meeting','people'],club:['going','bar'],bar:['going','out'],post:['ems','parcel','send'],haircut:['hair'],airport:['incheon','arex','limousine'],taxi:['taxis'],ramen:['ramyeon','noodles'],bbq:['grill','samgyeopsal','galbi'],barbecue:['samgyeopsal','galbi'],chicken:['jjimdak','chimaek'],karaoke:['noraebang'],passport:['visa']};
 const I=['g','kk','n','d','tt','r','m','b','pp','s','ss','','j','jj','ch','k','t','p','h'],V=['a','ae','ya','yae','eo','e','yeo','ye','o','wa','wae','oe','yo','u','wo','we','wi','yu','eu','ui','i'],E=['','k','k','k','n','n','n','t','l','k','m','l','l','l','p','l','m','p','p','t','t','ng','t','t','k','t','p','t'];
@@ -13,8 +13,11 @@ const tails=t=>t.replace(/[\uac00-\ud7a3]{4,}/g,w=>[w,...Array.from({length:w.le
 const cjk=/[\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff]/;
 // doc: {t title, n other names, s line, g text, k kind, u url, a drawing}
 const W={Region:3.2,Country:3.4,Area:2.6,Guide:1.5,Living:1.7,Task:1.2,Place:1.25,Food:1,Route:.8,'Long trip':1.1,Festival:1};
-export function makeIndex(docs){const m=new MiniSearch({idField:'i',fields:['t','n','s','g'],storeFields:['t','s','k','u','a','l','c','x','r','f'],tokenize:tok,processTerm:w=>STOP.has(w)?null:stem(w)});m.addAll(docs.map((d,i)=>({...d,i,n:/[\uac00-\ud7a3]/.test(d.n||'')?`${d.n} ${roman(tails(d.n))}`:d.n})));return m}
-export function find(m,q){const all=tok(q).filter(w=>!STOP.has(w));if(!all.length)return[];const boost={t:6,n:4,s:2,g:1};
+// later: build in small pieces, so the phone stays responsive (returns a promise)
+export const names=(docs,q)=>quick(docs,q,W);
+export function makeIndex(docs,later){const m=new MiniSearch({idField:'i',fields:['t','n','s','g'],storeFields:['t','s','k','u','a','l','c','x','r','f'],tokenize:tok,processTerm:w=>STOP.has(w)?null:stem(w)});m.docs=docs.map((d,i)=>({...d,i}));const all=m.docs.map(d=>({...d,n:/[\uac00-\ud7a3]/.test(d.n||'')?`${d.n} ${roman(tails(d.n))}`:d.n}));if(later)return m.addAllAsync(all,{chunkSize:40}).then(()=>m);m.addAll(all);return m}
+export function find(m,q){if(none(q))return[];q=alias(q);return first(m.docs,q,search(m,q))}
+function search(m,q){const all=tok(q).filter(w=>!STOP.has(w));if(!all.length)return[];const boost={t:6,n:4,s:2,g:1};
  const one=w=>({combineWith:'OR',boost,queries:[{queries:[w],prefix:w.length>1||cjk.test(w),fuzzy:w.length>5&&!cjk.test(w)?.2:false,processTerm:stem,tokenize:x=>[x]},...(SYN[w]||SYN[stem(w)]?[{queries:(SYN[w]||SYN[stem(w)]).map(stem),boost:{t:2.4,n:1.4,s:.9,g:.35},prefix:false}]:[])]});
  const go=c=>m.search({combineWith:c,queries:all.map(one)},{weights:{fuzzy:.25,prefix:.55}});let r=go('AND');if(!r.length)r=go('OR').slice(0,12);
  const g=strip(q.trim());return r.map(x=>{const t=strip(x.t),l=strip(x.l||'');const ex=t===g||l===g?4:t.startsWith(g+' ')||t.startsWith(g)?1.8:(' '+t).includes(' '+g)?1.35:1;return{...x,score:x.score*(W[x.k]||1)*ex}}).sort((a,b)=>b.score-a.score)}

@@ -1308,7 +1308,7 @@
    ],
    "story": "Lee Hyo-seok was born here in 1907, and at eight he was already studying far from home. His story When the Buckwheat Blooms, from 1936, made the village a place that all of Korea knows. But he was a city man who loved Western films. He died in 1942.",
    "best": "Go on a weekday in the first week of September. Late August is still hot, and on festival weekends the roads and fields are full.",
-   "tip": "Try to come on a weekday of the festival that ends in 2 or 7. In 2026 the festival was from 4 to 13 September, so check the new dates.",
+   "tip": "During the festival, try to come on a weekday with a date that ends in 2 or 7, because it is a market day. In 2026 the festival was from 4 to 13 September, so check the new dates.",
    "skip": null,
    "getThere": "Take a train or bus to the Pyeongchang area, and then a local bus or taxi. It is a long way, so plan it on the map before.",
    "hours": null,
@@ -1746,8 +1746,12 @@
    "skip": null,
    "getThere": "Take a taxi from central Taebaek to the entrance area of Taebaeksan park. Check the map for a bus at your time.",
    "hours": "9:00-18:00, last entry 17:00",
-   "closed": null,
-   "closedDays": [],
+   "closed": "Mondays",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
    "price": null,
    "time": "1.5 hours",
    "warn": null,
@@ -1984,7 +1988,7 @@
    ],
    "rain": false,
    "quiet": true,
-   "free": false,
+   "free": true,
    "fame": 3,
    "fit": 3,
    "rank": 22,

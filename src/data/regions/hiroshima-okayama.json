@@ -953,8 +953,12 @@
    "skip": "Skip the whole museum if military history and technology do not interest you at all.",
    "getThere": "Take the JR Kure Line from Hiroshima to Kure Station. Then walk a short way towards the port.",
    "hours": null,
-   "closed": null,
-   "closedDays": [],
+   "closed": "Tuesdays (the next day if Tuesday is a holiday). Open daily in the New Year, Golden Week and summer holidays",
+   "closedDays": [
+    {
+     "d": 2
+    }
+   ],
    "price": null,
    "time": "2 hours",
    "warn": null,

@@ -16,6 +16,7 @@ sources:
 
 - **[עד 25 שעות עבודה בשבוע](https://whic.mofa.go.kr/contents.do?contentsNo=38)**.
 - [עד 3 חודשים אצל אותו מעסיק](https://whic.mofa.go.kr/contents.do?contentsNo=38).
+- השגרירות בישראל קובעת גם [לכל היותר 300 שעות](https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=14&page=1). בעמוד לא כתוב אם זה לכל מעסיק או לכל השנה, אז עד שתשאלי תחשבי את זה לכל השנה. ב-25 שעות בשבוע, 300 שעות הן 12 שבועות.
 - [אסור ללמד שפות](https://whic.mofa.go.kr/contents.do?contentsNo=38), גם לא שיחה באנגלית.
 - מותר ללמוד עד שישה חודשים.
 

@@ -439,7 +439,7 @@
    ],
    "rain": false,
    "quiet": false,
-   "free": false,
+   "free": true,
    "fame": 4,
    "fit": 3,
    "rank": 4,
@@ -1110,7 +1110,7 @@
    ],
    "rain": false,
    "quiet": false,
-   "free": false,
+   "free": true,
    "fame": 3,
    "fit": 5,
    "rank": 12,
@@ -1528,8 +1528,12 @@
    "skip": null,
    "getThere": "מונורייל ל-Omoromachi ומשם ברגל.",
    "hours": null,
-   "closed": null,
-   "closedDays": [],
+   "closed": "ימי שני (אם שני הוא חג, ביום החול שאחריו) ו-29 בדצמבר עד 3 בינואר",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
    "price": null,
    "time": "שעתיים",
    "warn": null,
@@ -1574,7 +1578,7 @@
    ],
    "rain": false,
    "quiet": true,
-   "free": false,
+   "free": true,
    "fame": 3,
    "fit": 5,
    "rank": 18,

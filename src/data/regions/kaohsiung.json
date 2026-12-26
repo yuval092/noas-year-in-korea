@@ -1206,7 +1206,7 @@
      "x": "Trains run between cities and landscapes. Look for places that you have visited."
     },
     {
-     "t": "Small train",
+     "t": "Small train, if the queue is short",
      "x": "A tiny train that you ride on, outside. It is NT$199 alone, or NT$298 with the display."
     }
    ],
@@ -1214,7 +1214,7 @@
    "story": "All of this was once sea. By 1912 the Japanese had filled it with mud from the harbour. They laid two railway lines to the fishing piers, called hamasen, which means the shore line. In 2015 the railway company wanted to sell the station land, and neighbours came and flew kites on it in protest.",
    "best": "Go on a weekday morning for the models, or in the afternoon for the grass. At weekends people queue for the small train.",
    "tip": "Pay with a credit card, EasyCard (悠遊卡) or iPASS (一卡通). They do not take LINE Pay.",
-   "skip": "Skip the small train. The display is more interesting.",
+   "skip": "Skip the small train if the queue is long. The display is more interesting.",
    "getThere": "Take the Orange metro line or the light rail to Hamasen (哈瑪星), and then cross the rail park.",
    "hours": "10:00-18:00",
    "closed": "Wednesday",
@@ -1365,7 +1365,7 @@
    ],
    "rain": false,
    "quiet": true,
-   "free": false,
+   "free": true,
    "fame": 3,
    "fit": 3,
    "rank": 15,
@@ -1744,8 +1744,12 @@
    "skip": "Do not cross the city for it on your first sunny day, before you have seen Cijin and the harbour.",
    "getThere": "Take the local train to Museum of Fine Arts station (美術館). Or take a bus to the Gushan district and walk a few hundred metres.",
    "hours": null,
-   "closed": null,
-   "closedDays": [],
+   "closed": "Mondays and Lunar New Year's Eve",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
    "price": null,
    "time": "2 hours",
    "warn": null,
@@ -1872,7 +1876,7 @@
    ],
    "rain": false,
    "quiet": true,
-   "free": false,
+   "free": true,
    "fame": 3,
    "fit": 3,
    "rank": 21,
