@@ -1,0 +1,9 @@
+---
+import Base from '../../../../layouts/Base.astro';import Rich from '../../../../components/Rich.astro';import Icon from '../../../../components/Icon.astro';import Row from '../../../../components/Row.astro';import PaneMap from '../../../../islands/PaneMap.svelte';import {data} from '../../../../lib/data.mjs';import {ctx} from '../../../../i18n/page.mjs';import {each} from '../../../../i18n/index.mjs';import {range} from '../../../../lib/months.mjs';import {km,say} from '../../../../lib/geo.mjs';
+export const getStaticPaths=()=>each(l=>data(l).routes.map(t=>({params:{r:t.rg,id:t.id},props:{t}})));const {t}=Astro.props;const {T,to,lang,place,region}=ctx(Astro);const r=region(t.rg);
+---
+<Base title={t.title} tab="explore" split back={{href:`${r.url}routes/`,label:T('Routes')}} desc={t.summary}><h1>{t.title}</h1><p class="nm"><span>{t.region}</span><span>{T(t.days.length===1?'One day':'{n} days',{n:t.days.length})}</span></p><p class="lead"><Rich t={t.summary} c={t.c}/></p><p class="s" style="margin-top:8px">{t.months.length===12?T('Good all year.'):T('Best from {x}.',{x:range(t.months,lang)})}</p>
+<p style="margin-top:16px"><a class="btn" href={to(`/trip/?from=${encodeURIComponent(t.key)}`)}><Icon n="plus"/>{T('Use this route')}</a></p>
+{t.days.map((d,i)=>{const S=d.stops.map(place);return <section class="sec"><h2>{t.days.length>1?T('Day {n}: {x}',{n:i+1,x:d.title}):d.title}</h2><p style="margin-bottom:14px"><Rich t={d.text} c={t.c}/></p><ol class="list pics">{S.map((p,j)=><li><Row href={p.url} art={p.art} t={p.name} s={p.short} c={t.c} data-pid={p.id}/></li>)}</ol></section>})}
+<div class="list" style="margin-top:22px"><Row href={`${r.url}go/`} icon="train-simple" t={T('Getting to {x}',{x:r.name})}/><Row href={`${r.url}stay/`} icon="bed" t={T('Where to stay')}/></div>
+<PaneMap slot="pane" lang={lang} client:media="(min-width:1024px)" c={t.c} r={[t.rg]} stops={[...new Set(t.days.flatMap(d=>d.stops))]} href={`/map/?r=${t.rg}`}/></Base>

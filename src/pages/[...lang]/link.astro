@@ -1,0 +1,5 @@
+---
+import Base from '../../layouts/Base.astro';import Art from '../../components/Art.astro';import Gift from '../../islands/Gift.svelte';import {ctx} from '../../i18n/page.mjs';import {both} from '../../i18n/index.mjs';
+export const getStaticPaths=both;const {T,lang}=ctx(Astro);
+---
+<Base title={T('A letter for Noa')} over><div class="hero"><span class="d"><Art n="letter"/></span></div><h1 style="margin-top:20px">{T('A letter for Noa')}</h1><p class="lead">{T('Write a few words and get a link. When she opens it, a letter waits for her on the Today screen.')}</p><Gift client:load lang={lang}/></Base>

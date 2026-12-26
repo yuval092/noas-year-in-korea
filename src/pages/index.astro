@@ -1,5 +1,0 @@
----
-import Base from '../layouts/Base.astro';import Today from '../islands/Today.svelte';import tasks from '../data/checklist.json';import cal from '../data/today.json';import {places} from '../lib/data.mjs';
-const ideas=places.filter(p=>p.c==='kr'&&p.fit>=5&&p.fame>=2).map(p=>({id:p.id,n:p.en,s:p.short,a:p.art,m:p.mc,u:p.url,rn:p.region}));const T=tasks.map(({id,phase,title,why,day,after})=>({id,phase,title,why,day,after}));
----
-<Base title="Today" tab="today"><Today client:load tasks={T} cal={cal} ideas={ideas}/></Base>

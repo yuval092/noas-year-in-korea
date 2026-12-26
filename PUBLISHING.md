@@ -64,6 +64,10 @@ These are the things a computer cannot check for you.
 5. Tap the round location button on the map and allow location.
 6. Save a place, turn on flight mode, and open it from **Saved**.
 7. On a region open **Getting there and around** and tap **Keep this region offline**. Then try the map in flight mode.
+8. On **Calendar**, tap **Korea** under "In your phone's calendar" and see the dates arrive in the iPhone's own calendar.
+9. In **Settings**, try a different colour theme and look at the map.
+10. In **Settings**, choose **עברית**. Everything turns to Hebrew and to the right side. Swipe back and open the map once in Hebrew too.
+11. In **Settings**, tap **Download everything in one file**. In Safari it goes to Downloads. In the installed app the share sheet opens, and you choose **Save to Files**.
 
 Until Google finishes its launch in Korea, expected in early 2027, Google Maps shows trains and buses there but no walking route.
 
@@ -71,11 +75,21 @@ Until Google finishes its launch in Korea, expected in early 2027, Google Maps s
 
 Open `/link/`, write a few words, sign, and copy the link. Send it to her in a private message. When she opens it, an envelope is waiting. Links from the old version still open.
 
+The language is kept on each device, so your phone can stay in English while hers is in Hebrew. The visa plan is always written in English, because it goes to the embassy.
+
 ## Changing things later
+
+The site has two languages. English texts are in `src/data`, and the same files in Hebrew are in `src/data/he`. When you change a text, change it in both. Facts such as prices in numbers, dates and coordinates must be the same in both. The build stops if a Hebrew text is missing.
 
 | What | Where |
 | --- | --- |
-| Colours, corners, spacing | `src/styles/tokens.css` |
+| Words on buttons and headings in Hebrew | `src/i18n/he/*.json`. The English text is the key |
+| The list of categories, their names and emoji | `src/data/cats.mjs`. The ones with their own button on the map are in `src/lib/cats.mjs` |
+| Popularity number and categories of a place | `rank` and `cats` in `src/data/regions/<region>.json` and the same file in `he`. The first category is the main one |
+| Colour of a month | worked out from `climate` in the region file. `adj` in `months` moves it one step up or down, and `text` says why |
+| Long trips | `src/data/long.*.json`. The order in the file is the ranking. After adding one, run `node scripts/headers.mjs <its id>` for its map |
+| The download file | made by `src/pages/export/noas-korea-guide.json.js` at every build |
+| Themes, colours, corners, spacing | `src/styles/tokens.css` |
 | Landing date | one line at the top of `src/lib/phase.mjs`, or Settings on the site |
 | Places, routes, food, where to stay | `src/data/regions/<region>.json` |
 | Countries, festivals, holidays | `src/data/country.*.json` |
@@ -86,11 +100,12 @@ Open `/link/`, write a few words, sign, and copy the link. Send it to her in a p
 | Special days on Today | `src/data/today.json` |
 | Emergency numbers and phrases | `src/data/emergency.json` |
 | Areas and which region is in which | `src/data/areas.mjs` |
+| Width of the side bar and of the map beside a page | `--side` and `--pane` in `src/styles/main.css` |
 | The 18 drawings | `src/lib/art.mjs` |
 | Look of the map | `public/map/style.json` |
 | Exchange rates | `src/data/rates.json` |
 
-A new theme means a second set of the colours in `tokens.css`, plus the few colours in `public/map/style.json`, `src/lib/art.mjs` and `src/lib/map.mjs`.
+To add a theme, copy one block in `src/styles/tokens.css`, change its colours, and add its name to `src/lib/themes.mjs`. The page, the drawings and the map all follow it. The four month colours stay the same in every theme.
 
 The map pictures at the top of country and region pages are made once and kept in `public/maps`. After moving many places or changing the map's look, delete the pictures you want redrawn and run `node scripts/headers.mjs` on a computer with Chrome (`CHROME_PATH` set to it).
 

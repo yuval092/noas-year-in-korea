@@ -1,20 +1,20 @@
 ---
-import '@fontsource-variable/nunito/index.css';import '@fontsource-variable/inter/index.css';import '../styles/main.css';import Icon from '../components/Icon.astro';
+import '@fontsource-variable/nunito/index.css';import '@fontsource-variable/inter/index.css';import '@fontsource-variable/rubik/index.css';import '../styles/main.css';import Icon from '../components/Icon.astro';import {ctx} from '../i18n/page.mjs';const {T,to,lang,he}=ctx(Astro);
 const {title,desc='A calm guide to a year in Korea: what to do next, where to go, and when.',tab='',back,over=false,split=false,bare=false,wide=false}=Astro.props;
-const T=[['today','/','Today','sun-horizon'],['explore','/explore/','Explore','compass'],['map','/map/','Map','map-trifold'],['saved','/saved/','Saved','heart']];const full=title==='Today'?"Noa's Year in Korea":`${title} | Noa's Year in Korea`;
+const TB=[['today','/','Today','sun-horizon'],['explore','/explore/','Explore','compass'],['map','/map/','Map','map-trifold'],['saved','/saved/','Saved','heart']];const site=T("Noa's Year in Korea"),full=tab==='today'&&title===T('Today')?site:`${title} | ${site}`;
 ---
 <!DOCTYPE html>
-<html lang="en" class:list={[split&&'split']}>
+<html lang={lang} dir={he?'rtl':'ltr'} class:list={[split&&'split']}>
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{full}</title><meta name="description" content={desc}>
 <script is:inline src="/boot.js"></script>
 <meta property="og:title" content={full}><meta property="og:description" content={desc}><meta property="og:image" content="/icon-512.png"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#141416"><meta name="robots" content="noindex">
-<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Noa's Year"><meta name="apple-mobile-web-app-status-bar-style" content="default"></head>
-<body data-tab={tab}><a class="skip" href="#main">Skip to content</a>
-<nav class="side" aria-label="Main"><b>Noa's Year<br>in Korea</b>{T.map(([k,h,l,i])=><a href={h} data-tabs={k} aria-current={tab===k?'page':undefined}><Icon n={tab===k?i+'-fill':i}/><span>{l}</span></a>)}<span class="sp"></span><a href="/search/" aria-current={tab==='search'?'page':undefined}><Icon n="magnifying-glass"/><span>Search</span></a><a href="/emergency/" aria-current={tab==='emergency'?'page':undefined}><Icon n="first-aid"/><span>Emergency</span></a><a href="/settings/" aria-current={tab==='settings'?'page':undefined}><Icon n="gear-six"/><span>Settings</span></a></nav>
+<link rel="manifest" href={he?'/manifest.he.webmanifest':'/manifest.webmanifest'}><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content={T("Noa's Year")}><meta name="apple-mobile-web-app-status-bar-style" content="default"></head>
+<body data-tab={tab}><a class="skip" href="#main">{T('Skip to content')}</a>
+<nav class="side" aria-label={T('Main')}><div class="st"><b set:html={T("Noa's Year<br>in Korea")}/><button class="rb" type="button" data-fold="side"><Icon n="sidebar-simple" c="flip"/><span class="vh f1">{T('Collapse the side bar')}</span><span class="vh f2">{T('Expand the side bar')}</span></button></div>{TB.map(([k,h,l,i])=><a href={to(h)} data-tabs={k} aria-current={tab===k?'page':undefined}><Icon n={tab===k?i+'-fill':i}/><span>{T(l)}</span></a>)}<span class="sp"></span><a href={to('/search/')} aria-current={tab==='search'?'page':undefined}><Icon n="magnifying-glass"/><span>{T('Search')}</span></a><a href={to('/emergency/')} aria-current={tab==='emergency'?'page':undefined}><Icon n="first-aid"/><span>{T('Emergency')}</span></a><a href={to('/settings/')} aria-current={tab==='settings'?'page':undefined}><Icon n="gear-six"/><span>{T('Settings')}</span></a></nav>
 <main id="main" tabindex="-1" style="outline:0">{bare?<slot/>:<div class="page"><div class="in" style={wide?'max-width:980px':undefined}>
-{(back||over)&&<header class:list={['bar',over&&'over']} data-bar style="margin-inline:calc(var(--edge)*-1)">{back?<a class="back" href={back.href} data-back><Icon n="caret-left-bold"/><span>{back.label}</span></a>:<span></span>}<span class="t" aria-hidden="true">{title}</span><span class="acts"><slot name="acts"/></span></header>}
+{(back||over)&&<header class:list={['bar',over&&'over']} data-bar style="margin-inline:calc(var(--edge)*-1)">{back?<a class="back" href={to(back.href)} data-back><Icon n="caret-left-bold" c="flip"/><span>{back.label}</span></a>:<span></span>}<span class="t" aria-hidden="true">{title}</span><span class="acts"><slot name="acts"/>{split&&<button class="chip mt" type="button" data-fold="map"><Icon n="map-trifold"/><span class="f1">{T('Hide map')}</span><span class="f2">{T('Show map')}</span></button>}</span></header>}
 <slot/></div></div>}</main>
-{split&&Astro.slots.has('pane')&&<aside class="pane" aria-label="Map"><slot name="pane"/></aside>}
-<nav class="tabs" aria-label="Main">{T.map(([k,h,l,i])=><a href={h} data-tabs={k} aria-current={tab===k?'page':undefined}><Icon n={tab===k?i+'-fill':i}/>{l}</a>)}</nav>
+{split&&Astro.slots.has('pane')&&<aside class="pane" aria-label={T('Map')}><slot name="pane"/></aside>}
+<nav class="tabs" aria-label={T('Main')}>{TB.map(([k,h,l,i])=><a href={to(h)} data-tabs={k} aria-current={tab===k?'page':undefined}><Icon n={tab===k?i+'-fill':i}/>{T(l)}</a>)}</nav>
 <p class="toast" role="status" aria-live="polite" id="toast"></p>
 <script>import '../lib/app.js';</script></body></html>

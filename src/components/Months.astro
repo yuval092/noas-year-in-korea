@@ -1,7 +1,9 @@
 ---
-// The month strip. Tap a month to see why it scores the way it does, and what is on.
-import {MONTHS,LEVEL,bloom,why} from '../lib/months.mjs';const {levels,climate,on={},note}=Astro.props;const id='m'+Math.abs([...levels.join('')+(climate||[]).join()].reduce((a,x)=>(a*31+x.charCodeAt(0))|0,7)).toString(36);
-const text=i=>{const l=levels[i];const w=climate?.[i]?`${why(climate[i])}.`:'';const f=on[i+1]?.length?` On: ${on[i+1].join(', ')}.`:'';return`<b>${MONTHS[i]}: ${LEVEL[l].toLowerCase()}.</b> ${w[0]?.toUpperCase()||''}${w.slice(1)}${f}`};
+// The month strip: a tile per month, coloured from great to avoid, with the usual daytime heat. Tap one for the reason, and what is on.
+import {LEVEL,word} from '../lib/months.mjs';import {months,letter} from '../i18n/dates.mjs';import {ctx} from '../i18n/page.mjs';
+const {T,lang}=ctx(Astro);const {levels,climate,text=[],on={},extra,note}=Astro.props;const M=months(lang);const id='m'+Math.abs([...levels.join('')+climate.join()].reduce((a,x)=>(a*31+x.charCodeAt(0))|0,7)).toString(36);
+const why=i=>`<b class="wt ${levels[i]}">${M[i]}: ${word(levels[i],lang).toLowerCase()}.</b> ${T('About {t}° by day.',{t:Math.round(climate[i][0])})} ${text[i]||''}${extra?.[i]?` ${extra[i]}`:''}${on[i+1]?.length?` <span class="on">${T('On: {x}.',{x:on[i+1].slice(0,4).join(', ')})}</span>`:''}`;
 ---
-<div class="mo" data-mo><ol>{levels.map((l,i)=><li><button type="button" data-m={i+1} aria-expanded="false" aria-controls={id} data-why={text(i)} aria-label={`${MONTHS[i]}: ${LEVEL[l]}`}><Fragment set:html={bloom(l)}/><span aria-hidden="true">{MONTHS[i][0]}</span></button></li>)}</ol><p class="why" id={id} aria-live="polite" hidden></p></div>
+<div class="mo" data-mo><ol>{levels.map((l,i)=><li><button type="button" class={l} data-m={i+1} aria-expanded="false" aria-controls={id} data-why={why(i)}><b aria-hidden="true">{Math.round(climate[i][0])}°</b><span aria-hidden="true">{letter(lang,i)}</span><i class="vh">{T('{m}: {w}, about {t} degrees',{m:M[i],w:word(l,lang).toLowerCase(),t:Math.round(climate[i][0])})}</i></button></li>)}</ol><p class="why" id={id} aria-live="polite" hidden></p></div>
+<p class="key">{Object.keys(LEVEL).map(k=><span><i class={`wd ${k}`}></i>{word(k,lang)}</span>)}</p>
 {note&&<p class="s" style="margin-top:9px">{note}</p>}

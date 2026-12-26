@@ -9,9 +9,9 @@
   24.68,
   121.76
  ],
- "tagline": "Night markets, museums, a fishing port and a turtle-shaped island",
- "intro": "A green plain between mountains and sea, a little over an hour from Taipei, where city people come to eat and soak. Think in three zones along the railway: Toucheng and Jiaoxi, Yilan and Luodong, then Su'ao. One a day, no car needed.",
- "weather": "Very rainy, especially September to November, so keep an indoor plan. March and April are best. Summer is hot and humid, winter cool and wet.",
+ "tagline": "Night markets, museums, a fishing port and an island shaped like a turtle",
+ "intro": "Yilan is a green flat area between the mountains and the sea, a little over an hour from Taipei. People from the city come here to eat and to sit in hot water. Think of three zones along the railway: Toucheng and Jiaoxi, then Yilan and Luodong, then Su'ao. Do one zone a day, and you do not need a car.",
+ "weather": "Very wet, most of all in autumn. Winter is grey and drizzly, summer is hot and humid. Spring is the driest.",
  "climate": [
   [
    19.7,
@@ -75,66 +75,656 @@
   ]
  ],
  "station": {
-  "name": "העיר יילאן",
+  "name": "Yilan City, 1991-2020",
   "url": "https://en.wikipedia.org/wiki/Yilan_City"
  },
  "getThere": [
   {
    "from": "Seoul",
-   "how": "Fly Incheon or Gimpo to Taipei, then carry on to Yilan by train or bus."
+   "how": "Fly from Incheon or Gimpo to Taipei. Then take a train or a bus to Yilan."
   },
   {
    "from": "Taipei",
-   "how": "TRA train to Yilan, Luodong, Jiaoxi or Toucheng. The fastest train to Luodong takes about 76 minutes."
+   "how": "Take a TRA (Taiwan Railway) train to Yilan, Luodong, Jiaoxi or Toucheng. The fastest train to Luodong takes about 76 minutes."
   },
   {
    "from": "Taipei by bus",
-   "how": "Buses on Highway 5, through the Xueshan Tunnel, run to Jiaoxi, Luodong and Nanfang'ao port."
+   "how": "Buses go on Highway 5, through the Xueshan Tunnel. They reach Jiaoxi, Luodong and Nanfang'ao port."
   }
  ],
- "getAround": "Trains link Toucheng, Jiaoxi, Yilan, Luodong and Su'ao. Buses cover the rest, including green tourist lines such as 綠21 to the arts centre and 綠12 to the distillery. They are infrequent, so check times.",
+ "getAround": "Trains connect Toucheng, Jiaoxi, Yilan, Luodong and Su'ao. Buses go to the other places. There are green tourist lines too, such as 綠21 to the arts centre and 綠12 to the distillery (a whisky factory). They do not come often, so check the times.",
  "stay": [
   {
    "area": "Near Luodong station",
-   "why": "The base to choose: night market on foot, a big bus station and busy evening streets."
+   "why": "This is the best base. You can walk to the night market, there is a big bus station and the evening streets are busy."
   },
   {
    "area": "Near Yilan City station",
-   "why": "Quieter, by the old town and Dongmen market. Handy for trips north."
+   "why": "It is quieter, near the old town and Dongmen market. It is useful for trips to the north."
   },
   {
    "area": "Jiaoxi",
-   "why": "Many hotels with hot spring tubs. Prices and crowds rise at weekends."
+   "why": "Many hotels here have hot spring baths. Prices and crowds go up at weekends."
   }
  ],
  "food": [
   {
    "name": "Sanxing spring onion",
    "local": "三星蔥",
-   "text": "The county's pride, in pancakes, pies or wrapped in meat at Luodong market."
+   "text": "The county is very proud of it. At Luodong market you get it in pancakes, in pies or wrapped in meat."
   },
   {
-   "name": "Bu rou",
+   "name": "Bu rou (fried pork)",
    "local": "卜肉",
-   "text": "Yilan's strips of pork in fried batter. Eat them hot from the stall."
+   "text": "Strips of pork fried in batter, a Yilan dish. Eat them hot from the stall."
   },
   {
    "name": "Angelica goat soup",
    "local": "當歸羊肉湯",
-   "text": "Strong and herbal, good on a cool evening."
+   "text": "It has a strong taste of herbs. It is good on a cool evening."
   },
   {
    "name": "Dragon phoenix leg",
    "local": "龍鳳腿",
-   "text": "A fried roll on a stick. Despite the name, it is meat and vegetables."
+   "text": "A fried roll on a stick. The name sounds strange, but it is only meat and vegetables."
   },
   {
    "name": "Su'ao marble soda",
    "local": "彈珠汽水",
-   "text": "Soda in a marble-stoppered bottle, a tradition born from the fizzy spring."
+   "text": "Soda in a bottle that is closed with a glass ball. This tradition started because of the fizzy spring."
   }
  ],
  "places": [
+  {
+   "id": "yilan-jiaoxi",
+   "en": "Jiaoxi Hot Springs",
+   "local": "礁溪溫泉",
+   "he": "מעיינות ג׳יאושי ומקדש שייטיאן",
+   "ll": [
+    24.82791,
+    121.77042
+   ],
+   "art": "spring",
+   "address": "宜蘭縣礁溪鄉德陽村",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 5,
+   "fit": 3,
+   "rank": 1,
+   "short": "Free hot foot bath near the station",
+   "desc": "Everyone in Taiwan connects this name with Yilan. You do not need a spa. The foot bath in Tangweigou Park is free and it is enough to understand the idea. It is about 10 minutes from the station. It is close enough to Taipei to visit together with Toucheng, so you do not really need to sleep here.",
+   "do": [
+    {
+     "t": "Tangweigou Park",
+     "x": "Soak your feet and bring a small towel. Bath houses and fish foot care around it cost money."
+    },
+    {
+     "t": "Xietian Temple",
+     "x": "It is at 51 Zhongshan Road Section 1. It is for Guan Yu, the god of loyalty and of traders."
+    },
+    {
+     "t": "Display room",
+     "x": "It is upstairs in the back building, with carved pictures, photos and two stones from 1887."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Tofu pudding (soft sweet tofu)",
+     "local": "白水豆花",
+     "x": "A cool dessert after the water."
+    },
+    {
+     "name": "Spring onion pancake",
+     "local": "蔥油餅",
+     "x": "頂好蔥油餅 is a well known stall."
+    }
+   ],
+   "story": "Most hot springs in Taiwan are in the mountains, but here they come up on flat land. The Japanese built a public bath house in 1915. In the sixties and seventies the town filled with hotels, travelling musicians and night fun for men. People called it Little Beitou.",
+   "best": "A cool weekday afternoon. On winter weekends you wait in line for a seat.",
+   "tip": "The temple has a spring festival from the 13th to the 16th of the first month of the Chinese calendar. People build giant lucky turtles from rice and noodles.",
+   "skip": null,
+   "getThere": "Take a TRA train to Jiaoxi (礁溪). Buses from Taipei reach 礁溪轉運站 through the Xueshan Tunnel.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "The foot bath in the park is free",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "礁溪溫泉 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A4%81%E6%BA%AA%E6%BA%AB%E6%B3%89",
+     "lang": "zh"
+    },
+    {
+     "title": "礁溪協天廟 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A4%81%E6%BA%AA%E5%8D%94%E5%A4%A9%E5%BB%9F",
+     "lang": "zh"
+    },
+    {
+     "title": "湯圍溝溫泉公園 - 兔兒毛毛",
+     "url": "https://twobunnytravel.tw/tangweigou/",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "spring"
+   ],
+   "why": "Hot springs are best on cool, wet days."
+  },
+  {
+   "id": "yilan-kavalan",
+   "en": "Kavalan Distillery",
+   "local": "金車噶瑪蘭威士忌酒廠",
+   "he": "מזקקת הוויסקי קאוואלאן",
+   "ll": [
+    24.71421,
+    121.68959
+   ],
+   "art": "food",
+   "address": "宜蘭縣員山鄉員山路二段326號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 200,
+   "fame": 4,
+   "fit": 3,
+   "rank": 2,
+   "short": "Taste famous Taiwan whisky where it is made",
+   "desc": "This is a distillery (a whisky factory) among the Yuanshan mountains, and it is famous around the world. It has tours, tastings, a cafe and a place to mix your own bottle. Skip it if you do not care about whisky. If you do, it is also a good place for a rainy day. A small basic glass downstairs is about NT$100, and you should eat first.",
+   "do": [
+    {
+     "t": "Tasting on the ground floor",
+     "x": "You get small glasses of the basic bottles. A set of three of the decorated ones is NT$800."
+    },
+    {
+     "t": "Cafe in the castle building",
+     "x": "Have coffee on the second floor from Mr. Brown, a brand of the same company."
+    },
+    {
+     "t": "Mix a bottle",
+     "x": "You choose how much of each of four drinks to use and take the bottle home, for NT$1,800."
+    }
+   ],
+   "eat": [],
+   "story": "The King Car group, which also owns Mr. Brown coffee, built the distillery in 2005. In 2010 there was a blind tasting in Leith, Scotland. The bottle from Yilan beat three Scotch whiskies and one English whisky. Kavalan is the old name of the area, after the native people of the flat land.",
+   "best": "A weekday morning. Tour buses come at weekends.",
+   "tip": "Keep your entry ticket. At weekends and holidays, green bus 12 stops at the distillery every hour. Take a photo of the bus times.",
+   "skip": null,
+   "getThere": "Take bus 752 from Yilan bus station to 員山農會成功分部 and then walk 5 minutes. Or take bus 1786 to 下深溝 and walk 10 minutes.",
+   "hours": "9:00-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "NT$200, and you get it back when you buy things inside",
+   "time": "90 minutes to 2 hours",
+   "warn": "If you drink, go back by bus or taxi and not by bike.",
+   "sources": [
+    {
+     "title": "金車噶瑪蘭酒廠 - Curly",
+     "url": "https://curly.com.tw/kavalan-whisky/",
+     "lang": "zh"
+    },
+    {
+     "title": "金車噶瑪蘭威士忌酒廠 - 員山鄉公所",
+     "url": "https://www.yuanshan.gov.tw/cp.aspx?n=9135",
+     "lang": "zh"
+    },
+    {
+     "title": "噶瑪蘭酒廠 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%99%B6%E7%91%AA%E8%98%AD%E9%85%92%E5%BB%A0",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "food"
+   ]
+  },
+  {
+   "id": "yilan-luodong-night",
+   "en": "Luodong Night Market",
+   "local": "羅東夜市",
+   "he": "שוק הלילה של לואודונג",
+   "ll": [
+    24.67661,
+    121.76962
+   ],
+   "art": "night",
+   "address": "宜蘭縣羅東鎮民生路、民權路一帶",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 5,
+   "rank": 3,
+   "short": "Dinner in Yilan, stall by stall",
+   "desc": "If you have only one evening in Yilan, spend it here. There are small stalls around Zhongshan Park, and each one makes one thing. Eat your dinner in steps: crispy fried pork, meat sticks with spring onion, goat soup with herbs, and then filled tapioca balls (包心粉圓). If you do not like a medicine taste, have noodles and not the soup.",
+   "do": [
+    {
+     "t": "Start with bu rou (fried pork)",
+     "x": "Xiao Chun's stall is at the corner of Minquan and Gongyuan roads and opens from 16:00. Eat it while it is still crispy."
+    },
+    {
+     "t": "Spring onion snacks",
+     "x": "There are meat sticks, pies and buns. Yi Mu Pu at 100 Minquan Road makes pancakes from 16:00."
+    },
+    {
+     "t": "Goat soup",
+     "x": "Try A Zao on Minquan Road, which is closed on Wednesdays. You can also go to 110 Minquan Road, which is closed on Tuesdays."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Spring onion pie",
+     "local": "蔥油派",
+     "x": "Yi Feng, 130 Minsheng Road, 13:00-21:00."
+    },
+    {
+     "name": "Rice balls with red beans",
+     "local": "紅豆湯圓",
+     "x": "A bowl is NT$45 at 180 Zhongshan Road Section 3."
+    }
+   ],
+   "story": "Luodong grew because of wood. The forest railway from Taipingshan reached it in 1924. The town became a place to collect and sell tree trunks, and business filled the streets. The wood factories are closed now, and today Luodong is famous first for this market and the food around the park.",
+   "best": "A weekday around 17:00, when most stalls are open and the lines are short. Weekends are crowded.",
+   "tip": "Take small notes. Some stalls close in the middle of the week, mostly on Tuesday or Wednesday, so do not plan your evening around just one.",
+   "skip": null,
+   "getThere": "It is a 10 to 15 minute walk from Luodong train station. Buses such as 1792 stop at 羅東夜市.",
+   "hours": "About 15:00-24:00, different for each stall",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "90 minutes to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "羅東夜市必吃推薦 - 波比看世界",
+     "url": "https://bobbytravel.tw/luodong-night-market/",
+     "lang": "zh"
+    },
+    {
+     "title": "羅東夜市美食推薦 - Klook",
+     "url": "https://www.klook.com/zh-TW/blog/luodong-night-market/",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.tripool.app/zh-HK/articles/taiwan-yilan-luodong-night-market",
+    "title": "羅東夜市2026全攻略"
+   },
+   "cats": [
+    "food",
+    "night"
+   ]
+  },
+  {
+   "id": "yilan-arts-center",
+   "en": "National Center for Traditional Arts",
+   "local": "國立傳統藝術中心",
+   "he": "המרכז הלאומי לאמנויות מסורתיות",
+   "ll": [
+    24.68546,
+    121.82374
+   ],
+   "art": "museum",
+   "address": "宜蘭縣五結鄉",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 150,
+   "fame": 4,
+   "fit": 4,
+   "rank": 4,
+   "short": "Folk opera, craft workshops and a boat ride",
+   "desc": "This is a planned park by the Dongshan River with souvenir shops. It is not a real village. The ticket is worth it for the daily opera, which is included, and for the craft makers you can sit and learn from. You do not need the language. The entry is cheap, but workshops and snacks make the bill bigger, so choose one.",
+   "do": [
+    {
+     "t": "The Monkey King show",
+     "x": "Shows are at 10:30 and 14:00 and take about 45 minutes, until 13 April 2027. When it rains, the show is inside, by the water."
+    },
+    {
+     "t": "Luban Street",
+     "x": "There is pottery, costume rental and workshops. Pangtang (puffed sugar candy) is made at 23 Wenchang Street, so go before 17:00."
+    },
+    {
+     "t": "Temple and boat",
+     "x": "The drums at Wenchang Temple start at 17:30. The last boat ticket is at 16:15."
+    }
+   ],
+   "eat": [],
+   "story": "The government of Taiwan looked for a home for folk arts. In 1990 Yilan County offered 24 hectares and won over the other places. The centre opened in 2003. Between the new buildings there are two real old ones, which were taken apart in another place and built again here.",
+   "best": "A weekday from 9:00. At weekends the shows get full and you may have to choose.",
+   "tip": "A normal ticket is NT$150, and a little less online. A ticket with a boat ride and a snack is about NT$355. Save the exhibition halls for hot or rainy hours.",
+   "skip": null,
+   "getThere": "Take green tourist bus 21 (綠21) from Luodong bus station. It takes about 25 minutes and costs NT$29. A taxi is about NT$200.",
+   "hours": "9:00-18:00",
+   "closed": "The evening before the Lunar New Year",
+   "closedDays": [],
+   "price": "NT$150",
+   "time": "3 to 4 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "宜蘭傳藝中心門票攻略 - 紐約工程師 Jack",
+     "url": "https://dishtsai.com/national-center-for-traditional-arts/",
+     "lang": "zh"
+    },
+    {
+     "title": "國立傳統藝術中心 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%AB%8B%E5%82%B3%E7%B5%B1%E8%97%9D%E8%A1%93%E4%B8%AD%E5%BF%83",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "museum",
+    "workshop"
+   ]
+  },
+  {
+   "id": "yilan-lanyang-museum",
+   "en": "Lanyang Museum",
+   "local": "蘭陽博物館",
+   "he": "מוזיאון לניאנג",
+   "ll": [
+    24.8688,
+    121.83268
+   ],
+   "art": "museum",
+   "address": "宜蘭縣頭城鎮青雲路三段750號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 100,
+   "fame": 4,
+   "fit": 5,
+   "rank": 5,
+   "short": "A sloped building about mountain, land and sea",
+   "desc": "This is a great place to start in Yilan, and perfect when it rains. You walk down from the mountain floor to the flat land and the sea. There are models, tools, boats and rebuilt scenes, so you do not need Chinese. The building itself is half of the visit, because it sinks into the ground like the rocks on the coast.",
+   "do": [
+    {
+     "t": "Walk around outside",
+     "x": "Walk around the marsh of the old harbour and look for the building in the water."
+    },
+    {
+     "t": "Mountains, then flat land",
+     "x": "Start at the top with the forests. Then see farming, water and village life."
+    },
+    {
+     "t": "The sea floor",
+     "x": "Fishing, boats and what happened to the harbour."
+    }
+   ],
+   "eat": [],
+   "story": "In 1989 a local man gave the head of the county an idea: a museum at Wushi, the harbour where the first settlers came in. It took more than twenty years to open it, in 2010. One building company even failed in the middle. The architect Kris Yao took his idea from the rocks on the coast.",
+   "best": "When it opens at 9:00. At weekends many families come.",
+   "tip": "They stop selling tickets at 16:30. NT$100 for the main display is enough. For NT$200 you also get the short exhibitions and a room for children.",
+   "skip": null,
+   "getThere": "It is about 20 minutes on foot from Toucheng station toward Wushi harbour. You can also take bus 131, 1766 or 1877 to 蘭陽博物館.",
+   "hours": "9:00-17:00, tickets until 16:30",
+   "closed": "Wednesdays, but it is open on holidays",
+   "closedDays": [
+    {
+     "d": 3
+    }
+   ],
+   "price": "NT$100 for the main display, NT$200 for everything",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "蘭陽博物館",
+     "url": "https://www.lym.gov.tw/",
+     "lang": "zh"
+    },
+    {
+     "title": "蘭陽博物館門票與交通 - Gate25",
+     "url": "https://gate25.tw/guide-spot-lanyang-museum.html",
+     "lang": "zh"
+    },
+    {
+     "title": "蘭陽博物館 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%98%AD%E9%99%BD%E5%8D%9A%E7%89%A9%E9%A4%A8",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://www.lym.gov.tw/",
+    "title": "蘭陽博物館"
+   },
+   "cats": [
+    "museum"
+   ]
+  },
+  {
+   "id": "yilan-jimmy-park",
+   "en": "Jimmy Park",
+   "local": "幾米公園",
+   "he": "פארק ג׳ימי ויער דיו-דיו-דאנג",
+   "ll": [
+    24.75259,
+    121.75701
+   ],
+   "art": "garden",
+   "address": "宜蘭市宜興路一段240號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 6,
+   "short": "Scenes from picture books next to Yilan station",
+   "desc": "You walk out of Yilan station and find life size figures, suitcases and a cart from the books of the artist Jimmy Liao. Next to them is a group of tall metal trees. Do not travel to Yilan just for this. Stop for half an hour on the way to the old town, or longer if you grew up with his books.",
+   "do": [
+    {
+     "t": "Suitcases and cart",
+     "x": "These are the most photographed corners, right by the train track. It is normal to ask the person next to you to take your photo."
+    },
+    {
+     "t": "Metal forest",
+     "x": "The tall trees across from the station, at 236 Yixing Road."
+    },
+    {
+     "t": "Front of the station",
+     "x": "Look at the decorated front of the station before you go on."
+    }
+   ],
+   "eat": [],
+   "story": "Jimmy Liao was born in 1958 and worked in advertising for twelve years. In 1995 he got leukaemia (a blood cancer). While he was getting better at home, he started to draw again. These books made him one of the best known illustrators in Asia, and they are full of lonely people who miss each other.",
+   "best": "Early in the morning or after dark. At lunch time on weekends there are lines.",
+   "tip": "Yilan Hangkou (宜蘭行口) at 280 Yixing Road is good for coffee before a train. It is closed on Tuesdays.",
+   "skip": null,
+   "getThere": "It is right by the exit of Yilan (宜蘭) train station.",
+   "hours": "Open 24 hours",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "30 to 45 minutes",
+   "warn": null,
+   "sources": [
+    {
+     "title": "宜蘭火車站景點美食 - WalkerLand",
+     "url": "https://www.walkerland.com.tw/article/view/398193",
+     "lang": "zh"
+    },
+    {
+     "title": "幾米 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B9%BE%E7%B1%B3",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "garden"
+   ]
+  },
+  {
+   "id": "yilan-taipingshan",
+   "en": "Taipingshan Forest Area",
+   "local": "太平山國家森林遊樂區",
+   "he": "טאיפינגשאן, יער הערפל",
+   "ll": [
+    24.495,
+    121.536
+   ],
+   "art": "mountain",
+   "address": "宜蘭縣大同鄉太平山",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 150,
+   "fame": 4,
+   "fit": 3,
+   "rank": 7,
+   "short": "Old tree cutters' camp among cypress and clouds",
+   "desc": "This is a beautiful mountain that is hard to reach without a car. There is one Kuo-Kuang bus, number 1750, and after a long road with many turns you get about four hours at the top. That is enough for the wooden walks among old cypress trees, the camp of the tree cutters and their little train. Skip it if you get sick in cars.",
+   "do": [
+    {
+     "t": "Cypress trail",
+     "x": "檜木原始林步道 is a wooden walk among very old trees."
+    },
+    {
+     "t": "Wood train",
+     "x": "The 蹦蹦車 costs NT$80. Now it goes only 1 km and back, about 20 minutes."
+    },
+    {
+     "t": "Jianqing trail",
+     "x": "見晴 has old train rails. Only the first part is open."
+    }
+   ],
+   "eat": [],
+   "story": "In the Japanese time huge cypress trees were cut here and sent down on narrow railways to the wood industry of Luodong. Even then visitors came to see the sea of clouds. Tree cutting stopped in 1982, and in 1989 the area opened to visitors with its name of today.",
+   "best": "A weekday, on the morning bus. Cloud and fog usually arrive in the afternoon.",
+   "tip": "Storms and falling earth close the mountain for weeks, as in autumn 2026. Check the park website before you buy a bus ticket.",
+   "skip": "Adding the Jiuzhize hot springs (鳩之澤) on the same day, if the bus does not stop there long enough.",
+   "getThere": "Take bus 1750, on weekdays with a booking. It leaves Yilan at 7:40 and Luodong at 8:00, and comes back at 14:30. You can buy tickets 15 days before, also at 7-Eleven.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Entry is NT$150 on weekdays and NT$200 on holidays. The bus from Yilan is NT$243 each way",
+   "time": "A full day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "太平山國家森林遊樂區入口網",
+     "url": "https://tps.forest.gov.tw/",
+     "lang": "zh"
+    },
+    {
+     "title": "森林遊樂區大眾運輸服務 - 林業及自然保育署",
+     "url": "https://recreation.forest.gov.tw/transportation/bus.html",
+     "lang": "zh"
+    },
+    {
+     "title": "太平山開園後上山交通 - 宜蘭包棟民宿網",
+     "url": "https://www.goyilan.com/news/taipingshan-access-after-reopening-2026",
+     "lang": "zh"
+    },
+    {
+     "title": "太平山國家森林遊樂區 - 維基百科",
+     "url": "https://zh.wikipedia.org/wiki/太平山國家森林遊樂區",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "mountain",
+    "garden"
+   ]
+  },
   {
    "id": "yilan-guishan-island",
    "en": "Guishan Island",
@@ -144,7 +734,6 @@
     24.84313,
     121.95161
    ],
-   "cat": "photo",
    "art": "sea",
    "address": "宜蘭縣頭城鎮龜山里",
    "months": [
@@ -159,31 +748,31 @@
    "free": false,
    "fame": 5,
    "fit": 3,
-   "rank": 1,
-   "short": "Turtle-shaped volcanic island off the coast",
-   "desc": "You see it from almost every beach. Landing is open 1 March to 30 November, not for ordinary visitors on Wednesdays, and rough seas cancel at short notice. Foreigners need no online registration: apply the same day at the Wushi harbour desk with your passport.",
+   "rank": 8,
+   "short": "A volcano island shaped like a turtle",
+   "desc": "You can see it from almost every beach. You can land on it from 1 March to 30 November, but normal visitors cannot land on Wednesdays. When the sea is rough, trips are cancelled at the last minute. Foreigners do not need to sign up online. Apply on the same day at the desk in Wushi harbour with your passport.",
    "do": [
     {
-     "t": "Circle by boat",
-     "x": "Most trips show the turtle head cliff and the sulphur-yellow water."
+     "t": "Go around it by boat",
+     "x": "Most trips show you the cliff of the turtle's head and the yellow water, coloured by sulphur."
     },
     {
      "t": "Village and lake",
-     "x": "On land, see village remains and Turtle Tail Lake."
+     "x": "On the island, see what is left of the village and Turtle Tail Lake."
     },
     {
      "t": "Army tunnels",
-     "x": "Passages cut in rock during the military years."
+     "x": "Passages that the army cut into the rock."
     }
    ],
    "eat": [],
-   "story": "A fishing village of up to about 700 people lived here until 1977. The government moved them to the shore opposite, and the island became a military post with guns and tunnels. It reopened to visitors in 2000 with a daily quota. It is still an active volcano.",
-   "best": "Spring, when the sea is calmer. Entry slots are 8:30, 10:30, 12:30 and 14:30, and morning is usually nicer.",
-   "tip": "Book a boat seat separately with a harbour company. With a Taiwan residence card, register online 11 to 20 days ahead.",
-   "skip": "The climb to point 401: it is a mountain, with limited places.",
-   "getThere": "Train to Toucheng, then taxi or bus to Wushi harbour (烏石港), about 15 minutes. Bus 1877 or green 19 also go.",
+   "story": "A fishing village with up to about 700 people lived here until 1977. The government moved them to the shore across the water, and the island became an army post with guns and tunnels. It opened to visitors again in 2000, with a limit for each day. It is still an active volcano.",
+   "best": "In spring, when the sea is calmer. You can enter at 8:30, 10:30, 12:30 or 14:30, and the morning is usually nicer.",
+   "tip": "Book a seat on a boat separately, with a harbour company. If you have a Taiwan residence card, sign up online 11 to 20 days before.",
+   "skip": "The climb to point 401. It is a real mountain, and there are only a few places.",
+   "getThere": "Take the train to Toucheng, then a taxi or bus to Wushi harbour (烏石港), about 15 minutes. Bus 1877 and green bus 19 also go there.",
    "hours": null,
-   "closed": "Wednesdays for ordinary visitors, and December to February",
+   "closed": "Wednesdays for normal visitors, and December to February",
    "closedDays": [
     {
      "d": 3
@@ -245,9 +834,9 @@
      ]
     }
    ],
-   "price": "NT$100 island entry, boat extra",
-   "time": "half a day",
-   "warn": "Bring a hat, water and a windproof layer for the deck.",
+   "price": "NT$100 to enter the island, and the boat costs extra",
+   "time": "Half a day",
+   "warn": "Bring a hat, water and a layer against the wind for the boat deck.",
    "sources": [
     {
      "title": "龜山島登島攻略 - 風傳媒",
@@ -267,342 +856,12 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "yilan-jiaoxi",
-   "en": "Jiaoxi Hot Springs",
-   "local": "礁溪溫泉",
-   "he": "מעיינות ג'יאושי ומקדש שייטיאן",
-   "ll": [
-    24.82791,
-    121.77042
+   },
+   "cats": [
+    "sea",
+    "mountain"
    ],
-   "cat": "history",
-   "art": "spring",
-   "address": "宜蘭縣礁溪鄉德陽村",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": true,
-   "fame": 5,
-   "fit": 3,
-   "rank": 2,
-   "short": "Free hot foot soak near the station",
-   "desc": "The name every Taiwanese links with Yilan. You don't need a spa: the foot soak in Tangweigou Park is free and enough to get the idea, about 10 minutes from the station. Close enough to Taipei to pair with Toucheng, so there is little need to sleep here.",
-   "do": [
-    {
-     "t": "Tangweigou Park",
-     "x": "Soak your feet. Bring a small towel. Paid fish pedicures and bathhouses surround it."
-    },
-    {
-     "t": "Xietian Temple",
-     "x": "51 Zhongshan Road Section 1, dedicated to Guan Yu, god of loyalty and merchants."
-    },
-    {
-     "t": "Display room",
-     "x": "Upstairs in the rear building: reliefs, pictures and two stones from 1887."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Tofu pudding",
-     "local": "白水豆花",
-     "x": "A cool dessert after the water."
-    },
-    {
-     "name": "Spring onion pancake",
-     "local": "蔥油餅",
-     "x": "頂好蔥油餅 is a well-known stall."
-    }
-   ],
-   "story": "Most of Taiwan's hot springs rise in the mountains, but here they surface on the plain. The Japanese built a public bathhouse in 1915. In the sixties and seventies hotels, wandering musicians and men's nightlife filled the town, nicknamed Little Beitou.",
-   "best": "A cool weekday afternoon. On winter weekends you queue for a seat.",
-   "tip": "During the temple's spring festival, 13th to 16th of the first lunar month, giant lucky turtles are built from rice and noodles.",
-   "skip": null,
-   "getThere": "TRA train to Jiaoxi (礁溪). Buses from Taipei reach 礁溪轉運站 through the Xueshan Tunnel.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": "Foot soak in the park is free",
-   "time": "2 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "礁溪溫泉 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E7%A4%81%E6%BA%AA%E6%BA%AB%E6%B3%89",
-     "lang": "zh"
-    },
-    {
-     "title": "礁溪協天廟 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E7%A4%81%E6%BA%AA%E5%8D%94%E5%A4%A9%E5%BB%9F",
-     "lang": "zh"
-    },
-    {
-     "title": "湯圍溝溫泉公園 - 兔兒毛毛",
-     "url": "https://twobunnytravel.tw/tangweigou/",
-     "lang": "zh"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "yilan-arts-center",
-   "en": "National Center for Traditional Arts",
-   "local": "國立傳統藝術中心",
-   "he": "המרכז הלאומי לאמנויות מסורתיות",
-   "ll": [
-    24.68546,
-    121.82374
-   ],
-   "cat": "art",
-   "art": "museum",
-   "address": "宜蘭縣五結鄉",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "rain": true,
-   "quiet": false,
-   "free": false,
-   "amount": 150,
-   "fame": 4,
-   "fit": 4,
-   "rank": 3,
-   "short": "Folk opera, craft workshops and a boat ride",
-   "desc": "An organised park by the Dongshan River, with souvenir shops, not a real village. What earns the ticket is the daily opera, included, and the craftspeople you can sit and learn from. You don't need the language. Entry is cheap. Workshops and snacks inflate the bill, so pick one.",
-   "do": [
-    {
-     "t": "Monkey King show",
-     "x": "10:30 and 14:00, about 45 minutes, until 13 April 2027. Indoors by the water in rain."
-    },
-    {
-     "t": "Luban Street",
-     "x": "Pottery, costume rental, workshops and pangtang candy at 23 Wenchang Street before 17:00."
-    },
-    {
-     "t": "Temple and boat",
-     "x": "Wenchang Temple drums at 17:30. Last boat ticket 16:15."
-    }
-   ],
-   "eat": [],
-   "story": "When Taiwan's government was looking for a home for folk arts, Yilan County offered 24 hectares in 1990 and beat its rivals. The centre opened in 2003. Among the new buildings stand two real old ones, taken down elsewhere and rebuilt here.",
-   "best": "A weekday from 9:00. At weekends shows fill up and you may have to choose.",
-   "tip": "Standard ticket NT$150, slightly less online. A combined ticket with boat and snack is about NT$355. Keep the exhibition halls for heat or rain.",
-   "skip": null,
-   "getThere": "Green tourist bus 21 (綠21) from Luodong bus station, about 25 minutes, NT$29. Taxi about NT$200.",
-   "hours": "9:00-18:00",
-   "closed": "Lunar New Year's Eve",
-   "closedDays": [],
-   "price": "NT$150",
-   "time": "3 to 4 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "宜蘭傳藝中心門票攻略 - 紐約工程師 Jack",
-     "url": "https://dishtsai.com/national-center-for-traditional-arts/",
-     "lang": "zh"
-    },
-    {
-     "title": "國立傳統藝術中心 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%AB%8B%E5%82%B3%E7%B5%B1%E8%97%9D%E8%A1%93%E4%B8%AD%E5%BF%83",
-     "lang": "zh"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "yilan-lanyang-museum",
-   "en": "Lanyang Museum",
-   "local": "蘭陽博物館",
-   "he": "מוזיאון לניאנג",
-   "ll": [
-    24.8688,
-    121.83268
-   ],
-   "cat": "art",
-   "art": "museum",
-   "address": "宜蘭縣頭城鎮青雲路三段750號",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": true,
-   "quiet": false,
-   "free": false,
-   "amount": 100,
-   "fame": 4,
-   "fit": 5,
-   "rank": 4,
-   "short": "Slanted building telling mountain, plain and sea",
-   "desc": "A great place to start in Yilan, and ideal in rain. Work down from the mountain floor to the plain and the sea, with models, tools, boats and reconstructions, so you don't need Chinese. The building, sinking into the ground like coastal ridges, is half the visit.",
-   "do": [
-    {
-     "t": "Walk round outside",
-     "x": "Circle the old harbour marsh and look for the building's reflection."
-    },
-    {
-     "t": "Mountains then plain",
-     "x": "Start at the top with forests, then farming, water and village life."
-    },
-    {
-     "t": "Sea floor",
-     "x": "Fishing, boats and what happened to the harbour."
-    }
-   ],
-   "eat": [],
-   "story": "In 1989 a resident suggested to the county head a museum at Wushi, the harbour settlers came in through. It took over twenty years, including a contractor who collapsed midway, before opening in 2010. Architect Kris Yao drew on the coastal rocks.",
-   "best": "At the 9:00 opening. Weekends bring many families.",
-   "tip": "Ticket sales stop at 16:30. NT$100 for the permanent display is enough. NT$200 adds temporary shows and a children's room.",
-   "skip": null,
-   "getThere": "About 20 minutes' walk from Toucheng station towards Wushi harbour, or bus 131, 1766 or 1877 to 蘭陽博物館.",
-   "hours": "9:00-17:00, tickets until 16:30",
-   "closed": "Wednesdays, except holidays",
-   "closedDays": [
-    {
-     "d": 3
-    }
-   ],
-   "price": "NT$100 permanent display, NT$200 everything",
-   "time": "2 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "蘭陽博物館",
-     "url": "https://www.lym.gov.tw/",
-     "lang": "zh"
-    },
-    {
-     "title": "蘭陽博物館門票與交通 - Gate25",
-     "url": "https://gate25.tw/guide-spot-lanyang-museum.html",
-     "lang": "zh"
-    },
-    {
-     "title": "蘭陽博物館 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E8%98%AD%E9%99%BD%E5%8D%9A%E7%89%A9%E9%A4%A8",
-     "lang": "zh"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-26",
-    "by": "official",
-    "url": "https://www.lym.gov.tw/",
-    "title": "蘭陽博物館"
-   }
-  },
-  {
-   "id": "yilan-luodong-night",
-   "en": "Luodong Night Market",
-   "local": "羅東夜市",
-   "he": "שוק הלילה של לואודונג",
-   "ll": [
-    24.67661,
-    121.76962
-   ],
-   "cat": "food",
-   "art": "night",
-   "address": "宜蘭縣羅東鎮民生路、民權路一帶",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "fame": 4,
-   "fit": 5,
-   "rank": 5,
-   "short": "Yilan's dinner, stall by stall",
-   "desc": "If you have one evening in Yilan, spend it here. Small stalls around Zhongshan Park, each doing one thing. Build dinner in stages: crisp fried pork, spring onion meat skewers, herbal goat soup, then stuffed tapioca pearls (包心粉圓). Swap the soup for noodles if medicinal flavours aren't for you.",
-   "do": [
-    {
-     "t": "Start with bu rou",
-     "x": "Xiao Chun's stall, corner of Minquan and Gongyuan roads, from 16:00. Eat while crisp."
-    },
-    {
-     "t": "Spring onion bites",
-     "x": "Skewers, pies and buns. Yi Mu Pu, 100 Minquan Road, does pancakes from 16:00."
-    },
-    {
-     "t": "Goat soup",
-     "x": "A Zao on Minquan Road, closed Wednesdays, or 110 Minquan Road, closed Tuesdays."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Spring onion pie",
-     "local": "蔥油派",
-     "x": "Yi Feng, 130 Minsheng Road, 13:00-21:00."
-    },
-    {
-     "name": "Red bean rice balls",
-     "local": "紅豆湯圓",
-     "x": "NT$45 a bowl, 180 Zhongshan Road Section 3."
-    }
-   ],
-   "story": "Luodong grew on timber. When the forest railway from Taipingshan reached it in 1924, the town became a collection and trading point for logs, and business filled the streets. The sawmills are closed now, and Luodong is known first for this market and the food around the park.",
-   "best": "A weekday around 17:00, when most stalls are open and queues short. Weekends are crowded.",
-   "tip": "Carry small notes. Some stalls close midweek, mostly Tuesday or Wednesday, so don't build the night around one.",
-   "skip": null,
-   "getThere": "10 to 15 minutes' walk from Luodong train station. Buses such as 1792 stop at 羅東夜市.",
-   "hours": "About 15:00-24:00, varies by stall",
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "90 minutes to 2 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "羅東夜市必吃推薦 - 波比看世界",
-     "url": "https://bobbytravel.tw/luodong-night-market/",
-     "lang": "zh"
-    },
-    {
-     "title": "羅東夜市美食推薦 - Klook",
-     "url": "https://www.klook.com/zh-TW/blog/luodong-night-market/",
-     "lang": "zh"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-26",
-    "by": "second",
-    "url": "https://www.tripool.app/zh-HK/articles/taiwan-yilan-luodong-night-market",
-    "title": "羅東夜市2026全攻略"
-   }
+   "why": "Landing is allowed only March to November, not on Wednesdays."
   },
   {
    "id": "yilan-suao-cold-spring",
@@ -613,7 +872,6 @@
     24.59768,
     121.85058
    ],
-   "cat": "history",
    "art": "spring",
    "address": "宜蘭縣蘇澳鎮冷泉路6之4號",
    "months": [
@@ -630,33 +888,33 @@
    "amount": 120,
    "fame": 4,
    "fit": 3,
-   "rank": 6,
-   "short": "Naturally fizzy 22 degree spring water",
-   "desc": "Like stepping into a glass of soda: cool, naturally carbonated water 3 minutes from Su'ao station. The park and foot soak are free. The bathing pool needs a swimsuit and cap. If changing mid-trip is a bother, dip your feet, drink a soda and move on.",
+   "rank": 9,
+   "short": "Spring water that is naturally fizzy, 22 degrees",
+   "desc": "It feels like stepping into a glass of soda. The water is cool and has natural bubbles, 3 minutes from Su'ao station. The park and the foot bath are free. For the swimming pool you need a swimsuit and a cap. If changing clothes in the middle of a trip is too much, just put your feet in, drink a soda and move on.",
    "do": [
     {
      "t": "The park pools",
-     "x": "Step in slowly, as the cold is a surprise."
+     "x": "Go in slowly, because the cold is a surprise."
     },
     {
      "t": "Marble soda",
-     "x": "彈珠汽水, opened by pushing the marble in."
+     "x": "彈珠汽水 is opened by pushing the glass ball in."
     },
     {
      "t": "Bean jelly",
-     "x": "Taste 羊羹, Su'ao's sweet bean jelly."
+     "x": "Try 羊羹, the sweet bean jelly of Su'ao."
     }
    ],
    "eat": [],
-   "story": "People long thought the water poisonous, since fish could not live in it and insects that fell in died. In Japanese times a soldier named Takenaka found it good to drink, even sweetish. A factory by the spring bottled it as marble soda, and bean jelly followed.",
-   "best": "A summer weekday morning. July and August weekends are packed. Save bathing for May to October.",
-   "tip": "Thursday may be a closing day, so choose another or call 03-9960645. Bring a towel and a bag for wet things.",
+   "story": "For a long time people thought the water was poison, because fish could not live in it and insects that fell in died. In the Japanese time a soldier called Takenaka found that it was good to drink, and even a little sweet. A factory next to the spring put it in bottles as marble soda, and then bean jelly came too.",
+   "best": "A weekday morning in summer. Weekends in July and August are very full. Swim only from May to October.",
+   "tip": "It may be closed on Thursday, so choose another day or call 03-9960645. Bring a towel and a bag for wet things.",
    "skip": null,
-   "getThere": "TRA train to Su'ao (蘇澳), then about 3 minutes' walk. Bus 1766 stops at 蘇澳轉運站.",
-   "hours": "From 9:00 to evening, varies by pool",
+   "getThere": "Take a TRA train to Su'ao (蘇澳) and walk about 3 minutes. Bus 1766 stops at 蘇澳轉運站.",
+   "hours": "From 9:00 to the evening, different for each pool",
    "closed": null,
    "closedDays": [],
-   "price": "Foot soak free, bathing pool NT$120. 阿里史 bathhouse NT$80, private rooms NT$300 for 40 minutes",
+   "price": "The foot bath is free and the swimming pool is NT$120. The 阿里史 bath house is NT$80, and a private room is NT$300 for 40 minutes",
    "time": "90 minutes",
    "warn": null,
    "sources": [
@@ -678,244 +936,11 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "yilan-taipingshan",
-   "en": "Taipingshan Forest Area",
-   "local": "太平山國家森林遊樂區",
-   "he": "טאיפינגשאן, יער הערפל",
-   "ll": [
-    24.495,
-    121.536
+   },
+   "cats": [
+    "spring"
    ],
-   "cat": "photo",
-   "art": "mountain",
-   "address": "宜蘭縣大同鄉太平山",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": false,
-   "amount": 150,
-   "fame": 4,
-   "fit": 3,
-   "rank": 7,
-   "short": "Old logging camp among cypress and clouds",
-   "desc": "A beautiful mountain that is hard to reach without a car: one Kuo-Kuang bus, 1750, leaving about four hours up top after a long winding ride. That is enough for ancient cypress boardwalks, the loggers' camp and their little train. Skip it if you get travel sick.",
-   "do": [
-    {
-     "t": "Cypress trail",
-     "x": "檜木原始林步道, boardwalks among ancient trees."
-    },
-    {
-     "t": "Logging train",
-     "x": "蹦蹦車, NT$80. Currently only 1 km out and back, about 20 minutes."
-    },
-    {
-     "t": "Jianqing trail",
-     "x": "見晴 with old rails. Only the first part is open."
-    }
-   ],
-   "eat": [],
-   "story": "In Japanese times huge cypresses were felled here and sent down by narrow railways to Luodong's timber industry. Even then visitors came to see the sea of clouds. Logging stopped in 1982, and in 1989 the area opened to visitors under its present name.",
-   "best": "A weekday on the morning bus. Cloud and fog usually arrive in the afternoon.",
-   "tip": "Storms and landslides close the mountain for weeks, as in autumn 2026. Check the park site before buying a bus ticket.",
-   "skip": "Adding Jiuzhize springs (鳩之澤) the same day unless the bus stops there long enough.",
-   "getThere": "Bus 1750, weekdays by booking: 7:40 from Yilan, 8:00 from Luodong, back at 14:30. Tickets 15 days ahead, also at 7-Eleven.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": "Entry NT$150 weekdays, NT$200 holidays. Bus from Yilan NT$243 each way",
-   "time": "a full day",
-   "warn": null,
-   "sources": [
-    {
-     "title": "太平山國家森林遊樂區入口網",
-     "url": "https://tps.forest.gov.tw/",
-     "lang": "zh"
-    },
-    {
-     "title": "森林遊樂區大眾運輸服務 - 林業及自然保育署",
-     "url": "https://recreation.forest.gov.tw/transportation/bus.html",
-     "lang": "zh"
-    },
-    {
-     "title": "太平山開園後上山交通 - 宜蘭包棟民宿網",
-     "url": "https://www.goyilan.com/news/taipingshan-access-after-reopening-2026",
-     "lang": "zh"
-    },
-    {
-     "title": "太平山國家森林遊樂區 - 維基百科",
-     "url": "https://zh.wikipedia.org/wiki/太平山國家森林遊樂區",
-     "lang": "zh"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "yilan-kavalan",
-   "en": "Kavalan Distillery",
-   "local": "金車噶瑪蘭威士忌酒廠",
-   "he": "מזקקת הוויסקי קאוואלאן",
-   "ll": [
-    24.71421,
-    121.68959
-   ],
-   "cat": "food",
-   "art": "food",
-   "address": "宜蘭縣員山鄉員山路二段326號",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": true,
-   "quiet": false,
-   "free": false,
-   "amount": 200,
-   "fame": 4,
-   "fit": 3,
-   "rank": 8,
-   "short": "Taiwan's famous whisky, tasted at source",
-   "desc": "A distillery among the Yuanshan mountains that won world fame, with tours, tastings, a cafe and bottle blending. Skip it if whisky doesn't interest you. If it does, it is also a decent rainy day. A basic dram downstairs is about NT$100. Eat first.",
-   "do": [
-    {
-     "t": "Ground floor tasting",
-     "x": "Small glasses of the basic bottles. A trio of the decorated ones is NT$800."
-    },
-    {
-     "t": "Castle building cafe",
-     "x": "Coffee on the second floor from Mr. Brown, the same company's brand."
-    },
-    {
-     "t": "Blend a bottle",
-     "x": "Choose ratios of four spirits and take it home, NT$1,800."
-    }
-   ],
-   "eat": [],
-   "story": "The King Car group, also behind Mr. Brown coffee, built the distillery in 2005. In 2010, at a blind tasting in Leith, Scotland, the Yilan bottle beat three Scotches and one English whisky. Kavalan is the area's old name, after the indigenous people of the plain.",
-   "best": "A weekday morning. Tour buses arrive at weekends.",
-   "tip": "Keep your entry ticket. Weekends and holidays, green bus 12 stops at the distillery hourly. Photograph the timetable.",
-   "skip": null,
-   "getThere": "Bus 752 from Yilan bus station to 員山農會成功分部, then 5 minutes' walk. Or 1786 to 下深溝 plus 10 minutes.",
-   "hours": "9:00-18:00",
-   "closed": null,
-   "closedDays": [],
-   "price": "NT$200, credited against purchases inside",
-   "time": "90 minutes to 2 hours",
-   "warn": "If you drink, go back by bus or taxi, not by bike.",
-   "sources": [
-    {
-     "title": "金車噶瑪蘭酒廠 - Curly",
-     "url": "https://curly.com.tw/kavalan-whisky/",
-     "lang": "zh"
-    },
-    {
-     "title": "金車噶瑪蘭威士忌酒廠 - 員山鄉公所",
-     "url": "https://www.yuanshan.gov.tw/cp.aspx?n=9135",
-     "lang": "zh"
-    },
-    {
-     "title": "噶瑪蘭酒廠 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E5%99%B6%E7%91%AA%E8%98%AD%E9%85%92%E5%BB%A0",
-     "lang": "zh"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "yilan-jimmy-park",
-   "en": "Jimmy Park",
-   "local": "幾米公園",
-   "he": "פארק ג'ימי ויער דיו-דיו-דאנג",
-   "ll": [
-    24.75259,
-    121.75701
-   ],
-   "cat": "photo",
-   "art": "garden",
-   "address": "宜蘭市宜興路一段240號",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "fame": 4,
-   "fit": 3,
-   "rank": 9,
-   "short": "Picture book scenes beside Yilan station",
-   "desc": "Step out of Yilan station into life-size figures, suitcases and a cart from illustrator Jimmy Liao's books, beside a grove of tall metal trees. Don't travel to Yilan for it. Do stop half an hour on the way to the old town, more if you grew up with his books.",
-   "do": [
-    {
-     "t": "Suitcases and cart",
-     "x": "The most photographed corners, right by the track. Asking the next person for a photo is normal."
-    },
-    {
-     "t": "Metal forest",
-     "x": "The tall trees opposite the station, 236 Yixing Road."
-    },
-    {
-     "t": "Station front",
-     "x": "Look at the decorated station facade before moving on."
-    }
-   ],
-   "eat": [],
-   "story": "Jimmy Liao, born in 1958, spent twelve years in advertising. In 1995 he got leukaemia, and while recovering at home he returned to drawing. Out came the books that made him one of Asia's best-known illustrators, full of lonely people who miss each other.",
-   "best": "Early morning or after dark. At weekend lunchtime there are queues.",
-   "tip": "Yilan Hangkou (宜蘭行口), 280 Yixing Road, is handy for coffee before a train. It closes Tuesdays.",
-   "skip": null,
-   "getThere": "Right by the exit of Yilan (宜蘭) train station.",
-   "hours": "Open 24 hours",
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "30 to 45 minutes",
-   "warn": null,
-   "sources": [
-    {
-     "title": "宜蘭火車站景點美食 - WalkerLand",
-     "url": "https://www.walkerland.com.tw/article/view/398193",
-     "lang": "zh"
-    },
-    {
-     "title": "幾米 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E5%B9%BE%E7%B1%B3",
-     "lang": "zh"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   "why": "Cold water is pleasant only on hot days."
   },
   {
    "id": "yilan-nanfangao",
@@ -926,7 +951,6 @@
     24.5817,
     121.86493
    ],
-   "cat": "food",
    "art": "food",
    "address": "宜蘭縣蘇澳鎮南方澳",
    "months": [
@@ -946,31 +970,31 @@
    "fit": 4,
    "rank": 10,
    "short": "Painted boats, sea temples and fish soup",
-   "desc": "One of Taiwan's three biggest fishing ports, a working place that smells of fish and rope. Start at Nantian Temple, walk the quay to the new arch bridge, then eat. Big seafood restaurants are built for groups, so combine small dishes and ask prices before ordering whole fish.",
+   "desc": "This is one of the three biggest fishing ports in Taiwan. It is a working place that smells of fish and rope. Start at Nantian Temple, walk along the water to the new arch bridge and then eat. The big seafood restaurants are for groups. So order a few small dishes, and ask the price before you order a whole fish.",
    "do": [
     {
      "t": "Nantian Temple",
-     "x": "The port's Mazu temple, centre of religious life here."
+     "x": "The Mazu temple of the port and the centre of religious life here."
     },
     {
-     "t": "The quay",
-     "x": "Watch boats unload and fish on the stalls. Ask before close-up photos of people."
+     "t": "The quay (where boats stop)",
+     "x": "Watch the boats unload and the fish on the stalls. Ask before you take close photos of people."
     },
     {
      "t": "The bridge",
-     "x": "Walk to where you see the new arch and the whole bay."
+     "x": "Walk to the place where you see the new arch and the whole bay."
     }
    ],
    "eat": [
     {
      "name": "Fish soup",
      "local": "鮮魚湯",
-     "x": "阿芬鮮魚湯, with the day's fish."
+     "x": "阿芬鮮魚湯 makes it with the fish of the day."
     },
     {
      "name": "Fish balls",
      "local": "飛虎魚丸",
-     "x": "Springy, from local fish, in soup."
+     "x": "They are made from local fish, feel springy and come in soup."
     },
     {
      "name": "Shrimp cakes",
@@ -978,11 +1002,11 @@
      "x": "A stall called 南方澳無名蝦餅."
     }
    ],
-   "story": "The Japanese finished the port in 1923 and brought fishermen from Japan with their own gear and methods. Almost 30,000 people lived here at its peak, fewer than 7,000 today. In 2019 the arch bridge collapsed onto boats and six people died. A new one opened in late 2022.",
-   "best": "Morning, while the port is working. Weekends bring lunch coaches.",
-   "tip": "Bus 1766 towards Wushi runs only on weekdays, so at weekends rely on 1791. It pairs well with the cold spring.",
+   "story": "The Japanese finished the port in 1923 and brought fishermen from Japan, with their own tools and ways of fishing. At the busiest time almost 30,000 people lived here, and today there are fewer than 7,000. In 2019 the arch bridge fell onto boats and six people died. A new bridge opened late in 2022.",
+   "best": "In the morning, while the port is working. At weekends tour buses come for lunch.",
+   "tip": "Bus 1766 toward Wushi runs only on weekdays, so at weekends use bus 1791. The port goes well together with the cold spring.",
    "skip": null,
-   "getThere": "Bus 1791 from Luodong, about hourly, or green 28 from Su'ao New station. From Taipei, bus 1879 from Yuanshan.",
+   "getThere": "Take bus 1791 from Luodong, about once an hour, or green bus 28 from Su'ao New station. From Taipei, take bus 1879 from Yuanshan.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -1003,7 +1027,11 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "sea",
+    "food"
+   ]
   },
   {
    "id": "yilan-luodong-forestry",
@@ -1014,7 +1042,6 @@
     24.68395,
     121.77276
    ],
-   "cat": "history",
    "art": "garden",
    "address": "宜蘭縣羅東鎮中正北路118號",
    "months": [
@@ -1033,32 +1060,32 @@
    "fame": 3,
    "fit": 4,
    "rank": 11,
-   "short": "Old log pond, steam engines and Japanese houses",
-   "desc": "The place that explains why there is a town here. About 20 hectares around a pond where logs once soaked and water birds now swim, with a flat 20-minute loop. Not worth a trip from Taipei, but an excellent afternoon before the night market.",
+   "short": "Old log pond, steam trains and Japanese houses",
+   "desc": "This place explains why there is a town here. It is about 20 hectares around a pond. Tree trunks once lay in the water, and now water birds swim there. A flat walk around the pond takes 20 minutes. It is not worth a trip from Taipei, but it is a very good afternoon before the night market.",
    "do": [
     {
      "t": "Zhulin station",
-     "x": "The wooden forest railway station makes a handy starting point."
+     "x": "This wooden station of the forest railway is a good place to start."
     },
     {
-     "t": "Pond loop",
-     "x": "A flat path round the log pond. The reflections make the best photos."
+     "t": "Walk around the pond",
+     "x": "A flat path goes around the log pond. The best photos are of the things you see in the water."
     },
     {
-     "t": "Engines and houses",
-     "x": "Steam locomotives on display, then restored workers' homes with snacks and drinks."
+     "t": "Trains and houses",
+     "x": "First see the old steam trains. Then visit the repaired workers' homes, where you can buy snacks and drinks."
     }
    ],
    "eat": [],
-   "story": "In 1916 the Japanese began storing timber from Taipingshan here, in a natural pond. The forest railway was finished in 1924 and this became the area's biggest timber station. Felling stopped in 1982, and in 2004 work began to turn the yard into a park.",
-   "best": "Afternoon, then walk to the night market. It closes at 16:30, so arrive by 15:30.",
-   "tip": "Meat thick soup at 林場肉羹 nearby is a good bite before the market.",
+   "story": "In 1916 the Japanese started to keep wood from Taipingshan here, in a natural pond. The forest railway was finished in 1924, and this became the biggest wood station in the area. People stopped cutting trees in 1982. In 2004 work started to turn the yard into a park.",
+   "best": "Go in the afternoon and then walk to the night market. It closes at 16:30, so arrive by 15:30.",
+   "tip": "Thick meat soup at 林場肉羹 nearby is a good small meal before the market.",
    "skip": null,
-   "getThere": "About 10 minutes' walk from Luodong bus station, by the train station, or ride a YouBike.",
+   "getThere": "It is about 10 minutes on foot from Luodong bus station, which is next to the train station. You can also ride a YouBike (a city rental bike).",
    "hours": "8:30-16:30, all year",
    "closed": null,
    "closedDays": [],
-   "price": "Free",
+   "price": "It is free",
    "time": "1 to 1.5 hours",
    "warn": null,
    "sources": [
@@ -1075,18 +1102,201 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "history",
+    "garden"
+   ]
+  },
+  {
+   "id": "yilan-pinglin",
+   "en": "Pinglin Tea Museum and Old Street",
+   "local": "坪林茶業博物館與坪林老街",
+   "he": "פינגלין: מוזיאון התה והרחוב הישן",
+   "ll": [
+    24.9345,
+    121.7124
+   ],
+   "art": "cafe",
+   "address": "新北市坪林區水德里水聳淒坑19-1號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 80,
+   "fame": 2,
+   "fit": 4,
+   "rank": 12,
+   "short": "A tea town between Taipei and Yilan",
+   "desc": "This valley town exists because of Pouchong, a light oolong tea with a flower taste. Start at the Tea Museum, a house built around a yard in the style of south Fujian in China, with a garden. Then cross the bridge to a street of about 200 metres. It is a quiet half day from Taipei, and if tea bores you, this will too.",
+   "do": [
+    {
+     "t": "Tea Museum",
+     "x": "Two floors show how a leaf becomes tea. There is also a hall where you can try things, and then the garden."
+    },
+    {
+     "t": "Bridge and temple",
+     "x": "Cross the arched bridge to the 保坪宮 temple and the stone walls."
+    },
+    {
+     "t": "Tea shop",
+     "x": "Ask to taste before you buy. Friendly questions usually get you another cup."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Noodles with tea oil",
+     "local": "茶油麵線",
+     "x": "In the restaurants on the old street."
+    },
+    {
+     "name": "Tea eggs (eggs cooked in tea)",
+     "local": "茶葉蛋",
+     "x": "From stalls and shops."
+    },
+    {
+     "name": "Tea ice cream",
+     "local": "茶冰淇淋",
+     "x": "Good after the museum."
+    }
+   ],
+   "story": "Before the fast road with tunnels, the mountain road from Taipei to Yilan passed here, and truck drivers and travellers stopped in Pinglin. The temple is from 1862, and some houses are built from river stones. The new road goes around the town, so it stayed slow.",
+   "best": "A weekday from 10:00. It is quiet and the buses are emptier.",
+   "tip": "Green bus 12 does not come often, so take a photo of the times back as soon as you arrive.",
+   "skip": "The first Monday of the month, because the museum is closed.",
+   "getThere": "Take the metro to Xindian, then green bus 12 or 923 to Pinglin. From the 坪林國中 stop it is a few minutes on foot.",
+   "hours": "9:00-17:00, at weekends until 17:30",
+   "closed": "The first Monday of the month",
+   "closedDays": [
+    {
+     "d": 1,
+     "n": [
+      1
+     ],
+     "part": true
+    }
+   ],
+   "price": "NT$80",
+   "time": "Half a day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "新北市坪林茶業博物館",
+     "url": "https://www.tea.ntpc.gov.tw/",
+     "lang": "zh"
+    },
+    {
+     "title": "坪林老街一日遊 - 坪林茶路",
+     "url": "https://pinglin-tea-trails.com/local-attractions/pinglin-old-street-day-trip/",
+     "lang": "zh"
+    },
+    {
+     "title": "坪林茶業博物館 - 紫色微笑",
+     "url": "https://bjsmile.tw/tea-museum/",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "museum",
+    "village"
+   ]
+  },
+  {
+   "id": "yilan-sanxing-scallion",
+   "en": "Sanxing Scallion Culture Museum",
+   "local": "三星青蔥文化館",
+   "he": "מוזיאון הבצל הירוק בסאנשינג",
+   "ll": [
+    24.66807,
+    121.65168
+   ],
+   "art": "cafe",
+   "address": "宜蘭縣三星鄉中山路二段41號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": true,
+   "fame": 3,
+   "fit": 3,
+   "rank": 13,
+   "short": "A free museum for fans of spring onion",
+   "desc": "Maybe a spring onion pancake in Luodong made you ask why people are so excited. You can find out here, in a repaired storehouse of the farmers' group. It shows four crops of the village: spring onion, garlic, a big local pear and willow branches that people buy for the New Year. It is small, simple and useful.",
+   "do": [
+    {
+     "t": "The display",
+     "x": "Learn about the four crops and try the game where you pull onions."
+    },
+    {
+     "t": "The farmers' shop",
+     "x": "It sells onion products that are hard to find in town. On one table there is a code that you can scan to get a recipe."
+    },
+    {
+     "t": "Back yard",
+     "x": "A giant rocking horse made for children, good for one photo."
+    }
+   ],
+   "eat": [],
+   "story": "Sanxing is a farming village on the Yilan plain, and its spring onion became a brand. Menus all over the county write its name, like the name of a wine. The farmers' group turned an empty storehouse into a place that explains what grows here and why.",
+   "best": "A weekday morning. At weekends families fill the small space.",
+   "tip": "The onion fields are around the village, not inside it. Come before lunch, eat in the village and check the bus times back first.",
+   "skip": null,
+   "getThere": "Take a bus from the Luodong area to the 三星青蔥文化館 stop, or a taxi from Luodong station.",
+   "hours": "9:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "It is free",
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "三星青蔥文化館 (卡夫卡愛旅行)",
+     "url": "https://kafu.tw/spring-onion-museum/",
+     "lang": "zh"
+    },
+    {
+     "title": "三星地區農會 青蔥文化館 (食農教育平臺)",
+     "url": "https://fae.moa.gov.tw/theme_data.php?theme=field&id=87",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "museum",
+    "food"
+   ]
   },
   {
    "id": "yilan-toucheng-old-street",
    "en": "Toucheng Old Street",
    "local": "頭城老街",
-   "he": "הרחוב הישן של טואוצ'נג",
+   "he": "הרחוב הישן של טואוצ׳נג",
    "ll": [
     24.85881,
     121.82495
    ],
-   "cat": "village",
    "art": "food",
    "address": "宜蘭縣頭城鎮和平街",
    "months": [
@@ -1104,28 +1314,28 @@
    "free": false,
    "fame": 3,
    "fit": 4,
-   "rank": 12,
-   "short": "Narrow lane of temples and merchant houses",
-   "desc": "Once the gateway to Yilan, Heping Street is a quiet residential lane six metres wide and about 600 metres long, between two tiny earth god shrines. Don't expect a decorated old street or constant street food. An hour is enough, then carry on to the Lanyang Museum.",
+   "rank": 14,
+   "short": "A narrow street with temples and traders' houses",
+   "desc": "This was once the gate into Yilan. Today Heping Street is a quiet street where people live. It is six metres wide and about 600 metres long, between two tiny earth god shrines. Do not expect a decorated old street or food all the way. An hour is enough, and then you can go on to the Lanyang Museum.",
    "do": [
     {
      "t": "Qingyuan Temple",
-     "x": "Yilan's oldest Mazu temple, founded in 1796, with Qing era plaques."
+     "x": "Yilan's oldest temple for Mazu (sea goddess), built in 1796, with signs from the Qing time."
     },
     {
      "t": "Thirteen doorways",
-     "x": "The row of trading houses that once relied on the harbour."
+     "x": "A row of trading houses that once lived from the harbour."
     },
     {
-     "t": "Lu family house",
-     "x": "An old home with a half-round pond in front."
+     "t": "The Lu family house",
+     "x": "An old home with a pond in the shape of a half circle in front."
     }
    ],
    "eat": [
     {
      "name": "Soup dumplings",
      "local": "小籠湯包",
-     "x": "吉祥鮮肉小籠湯包, 36 Jixiang Road, with hot and sour soup."
+     "x": "吉祥鮮肉小籠湯包 at 36 Jixiang Road serves them with hot and sour soup."
     },
     {
      "name": "Goat soup",
@@ -1133,16 +1343,16 @@
      "x": "阿源羊肉湯, 78 Jixiang Road."
     },
     {
-     "name": "Taro ice",
+     "name": "Taro ice cream",
      "local": "芋冰",
      "x": "阿宗芋冰城, 267 Qingyun Road Section 3."
     }
    ],
-   "story": "Chinese settlement on the plain started here. In 1796 settlers led by Wu Sha founded the first of a chain of outposts. Rice and camphor left by boat until a flood in 1924 choked the harbour, and trade moved to rail and road.",
-   "best": "Morning. Summer afternoons have almost no shade.",
-   "tip": "On Mazu's birthday, in the third lunar month, people crawl under her sedan chair for a blessing.",
+   "story": "This is where Chinese people started to settle on the flat land. In 1796 a group led by Wu Sha built the first of a line of small settlements. Rice and camphor (a tree oil) left by boat. In 1924 a flood blocked the harbour, and trade moved to the train and the road.",
+   "best": "In the morning. On summer afternoons there is almost no shade.",
+   "tip": "On Mazu's birthday, in the third month of the Chinese calendar, people crawl under her carried chair to get a blessing.",
    "skip": null,
-   "getThere": "TRA train to Toucheng (頭城). The street is a short walk from the station.",
+   "getThere": "Take a TRA train to Toucheng (頭城). The street is a short walk from the station.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -1168,7 +1378,10 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "village"
+   ]
   },
   {
    "id": "yilan-dongmen-night",
@@ -1179,7 +1392,6 @@
     24.75837,
     121.75669
    ],
-   "cat": "food",
    "art": "night",
    "address": "宜蘭市聖後街",
    "months": [
@@ -1197,29 +1409,29 @@
    "free": false,
    "fame": 3,
    "fit": 4,
-   "rank": 13,
-   "short": "Small, calm night market near the station",
-   "desc": "If you sleep in Yilan City, you needn't go to Luodong every night. This residents' market on Shenghou Road is smaller with shorter queues: people buy a bag and go home. Choosing between the two, Luodong is better.",
+   "rank": 15,
+   "short": "A small, calm night market near the station",
+   "desc": "If you sleep in Yilan City, you do not need to go to Luodong every night. This market on Shenghou Road is for local people. It is smaller and the lines are shorter, and people buy a bag of food and go home. If you can choose only one, Luodong is better.",
    "do": [
     {
      "t": "Onion pancake",
-     "x": "At 彭記蔥油餅, fried on the spot."
+     "x": "At 彭記蔥油餅 they fry it in front of you."
     },
     {
      "t": "Dragon phoenix leg",
-     "x": "龍鳳腿, a fried roll on a stick. Despite the name it is meat and vegetables."
+     "x": "龍鳳腿 is a fried roll on a stick. The name sounds strange, but it is meat and vegetables."
     },
     {
      "t": "Snack and drink",
-     "x": "嘟好燒 sold by the piece, then a cold drink at 美茶坊."
+     "x": "嘟好燒 is sold by the piece, and then have a cold drink at 美茶坊."
     }
    ],
    "eat": [],
-   "story": "In 1810 Yilan City was ringed by an earth wall with osmanthus trees, thorny bamboo and four gates. In 1913 the Japanese pulled down wall and gates and made streets of them. Names like East Gate are what remain, and the market carries it.",
+   "story": "In 1810 Yilan City had a wall of earth around it, with osmanthus trees (with sweet smelling flowers), thorny bamboo and four gates. In 1913 the Japanese took down the wall and the gates and made streets in their place. Names like East Gate are what is left, and the market has this name.",
    "best": "18:00 to 20:00, when all the stalls are working.",
-   "tip": "There are hardly any seats. Buy a few small things and find a bench, or eat in your room in heavy rain.",
+   "tip": "There are almost no seats. Buy a few small things and find a bench, or eat in your room if it rains hard.",
    "skip": null,
-   "getThere": "3 to 5 minutes' walk from Yilan train station.",
+   "getThere": "It is 3 to 5 minutes on foot from Yilan train station.",
    "hours": "17:00-24:00",
    "closed": null,
    "closedDays": [],
@@ -1245,20 +1457,23 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "food",
+    "night"
+   ]
   },
   {
-   "id": "yilan-sanxing-scallion",
-   "en": "Sanxing Scallion Culture Museum",
-   "local": "三星青蔥文化館",
-   "he": "מוזיאון הבצל הירוק בסאנשינג",
+   "id": "yilan-suao-baimi",
+   "en": "Baimi Clog Village",
+   "local": "白米木屐村",
+   "he": "כפר הכפכפים באימי",
    "ll": [
-    24.66807,
-    121.65168
+    24.58715,
+    121.84811
    ],
-   "cat": "village",
-   "art": "cafe",
-   "address": "宜蘭縣三星鄉中山路二段41號",
+   "art": "village",
+   "address": "宜蘭縣蘇澳鎮永春路178號",
    "months": [
     1,
     2,
@@ -1270,54 +1485,57 @@
     12
    ],
    "rain": true,
-   "quiet": false,
-   "free": true,
-   "fame": 3,
-   "fit": 3,
-   "rank": 14,
-   "short": "Free museum for spring onion fans",
-   "desc": "If a spring onion pancake in Luodong made you wonder about the fuss, find out here, in a renovated farmers' association warehouse. It covers four village crops: spring onion, garlic, a local large pear and willow branches bought for New Year. Small, modest and practical.",
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 16,
+   "short": "Make or paint your own wooden clog",
+   "desc": "In a small valley south of central Su'ao, a community house takes wooden clogs (shoes) seriously. You choose how much to make yourself, or you paint a finished one or a tiny one. It is not fancy, and the neighbours run it. If you only look, it takes half an hour and is hardly worth the taxi.",
    "do": [
     {
      "t": "The display",
-     "x": "Go through the four crops and try the onion pulling game."
+     "x": "Tools and models show how many steps one clog needs."
     },
     {
-     "t": "Farmers' shop",
-     "x": "Onion products that are hard to find in town. A table has a recipe code to scan."
+     "t": "Choose a workshop",
+     "x": "You can make from a quarter of a clog to a whole one. Ask how long each one takes."
     },
     {
-     "t": "Back yard",
-     "x": "A giant rocking horse, built for children, good for one photo."
+     "t": "Paint",
+     "x": "On a small surface, a simple design looks better than a big view."
     }
    ],
    "eat": [],
-   "story": "Sanxing is a farming village on the Yilan plain, and its spring onion became a brand: menus across the county name it as they would a wine. The farmers' association turned an empty warehouse into a place explaining what grows here and why.",
-   "best": "A weekday morning. Weekend families fill the small space.",
-   "tip": "Onion fields are around the village, not inside. Come before lunch, eat in the village, and check the return timetable beforehand.",
+   "story": "Clog factories opened here in 1956 and used wood from the mountains nearby. At its best time Baimi was the biggest maker on the island. The craft got weaker after the northern railway opened. In 1997 painted clogs at a national fair of neighbourhoods attracted crowds, and the people of the village opened a clog house.",
+   "best": "A weekday, after you arrange it before. It goes well with the Su'ao cold spring.",
+   "tip": "Call 03-9960700 or check baimiclogs.com that there is a workshop that day, and how much it costs. Wear clothes that can get paint on them.",
    "skip": null,
-   "getThere": "Bus from the Luodong area to the 三星青蔥文化館 stop, or a taxi from Luodong station.",
-   "hours": "9:00-17:00",
+   "getThere": "Take the train to Su'ao (蘇澳) and then a short taxi ride to 178 Yongchun Road. Arrange the ride back too.",
+   "hours": null,
    "closed": null,
    "closedDays": [],
-   "price": "Free",
-   "time": "1 hour",
+   "price": null,
+   "time": "1 to 3 hours, it depends on the workshop",
    "warn": null,
    "sources": [
     {
-     "title": "三星青蔥文化館 (卡夫卡愛旅行)",
-     "url": "https://kafu.tw/spring-onion-museum/",
+     "title": "宜蘭手作體驗 (微笑台灣)",
+     "url": "https://smiletaiwan.cw.com.tw/article/8488",
      "lang": "zh"
     },
     {
-     "title": "三星地區農會 青蔥文化館 (食農教育平臺)",
-     "url": "https://fae.moa.gov.tw/theme_data.php?theme=field&id=87",
+     "title": "白米木屐村 歷史",
+     "url": "https://sites.google.com/view/baimivillage/home-%E4%B8%BB%E9%A0%81/history-%E6%AD%B7%E5%8F%B2",
      "lang": "zh"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "workshop"
+   ]
   },
   {
    "id": "yilan-memorial-hall",
@@ -1328,7 +1546,6 @@
     24.7553,
     121.74952
    ],
-   "cat": "history",
    "art": "museum",
    "address": "宜蘭市舊城南路縣府二巷19號",
    "months": [
@@ -1348,29 +1565,29 @@
    "free": false,
    "fame": 2,
    "fit": 5,
-   "rank": 15,
-   "short": "Governors' wooden house with a Japanese garden",
-   "desc": "Home to Yilan's governors for ninety years, half Japanese and half Western, with a garden you can circle in minutes and a huge camphor tree at the entrance. For people who like history and dislike crowds. It is the scale of a house, not a museum.",
+   "rank": 17,
+   "short": "The governors' wooden house with a Japanese garden",
+   "desc": "The governors of Yilan lived here for ninety years. The house is half Japanese and half Western. You can walk around the garden in a few minutes, and there is a huge camphor tree at the entrance. It is for people who like history and do not like crowds. It is as small as a house, so do not expect a big museum.",
    "do": [
     {
-     "t": "Camphor roots",
-     "x": "See the twisted roots through the glass floor at the entrance."
+     "t": "Camphor tree roots",
+     "x": "At the entrance, look through the glass floor at the twisted roots."
     },
     {
      "t": "Garden and rooms",
-     "x": "Stone stream and bamboo outside, border maps and governors' portraits inside."
+     "x": "Outside there is a stone stream and bamboo. Inside there are maps of the borders and pictures of the governors."
     },
     {
      "t": "Literature house",
-     "x": "宜蘭文學館 next door, the small, quiet former home of an agricultural school head."
+     "x": "宜蘭文學館 is next door. It is the small, quiet old home of the head of a farming school."
     }
    ],
    "eat": [],
-   "story": "Saigo Kikujiro, the first Japanese governor, planned the house. He was the son of the rebel samurai Saigo Takamori, fought beside him as a teenager and lost part of a leg. He built flood embankments here and left in 1902, before the house was finished in 1906.",
-   "best": "A weekday morning. Couples take pre-wedding photos, mostly at weekends.",
-   "tip": "In rain, sit inside and look out at the garden through the doors while it drums on the tiles.",
+   "story": "Saigo Kikujiro, the first Japanese governor, planned the house. His father was Saigo Takamori, a samurai who fought against the government. As a teenager Kikujiro fought next to him and lost part of a leg. In Yilan he built walls against floods, and he left in 1902, before the house was finished in 1906.",
+   "best": "A weekday morning. Couples take wedding photos here before the wedding, mostly at weekends.",
+   "tip": "When it rains, sit inside and look at the garden through the doors while the rain hits the roof.",
    "skip": null,
-   "getThere": "About 1 km west on foot from Yilan station, towards Jiucheng South Road.",
+   "getThere": "Walk about 1 km west from Yilan station, toward Jiucheng South Road.",
    "hours": "9:00-17:00",
    "closed": "Mondays",
    "closedDays": [
@@ -1400,94 +1617,21 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "yilan-zhaoying-temple",
-   "en": "Zhaoying Temple",
-   "local": "昭應宮",
-   "he": "מקדש ג'או-יינג",
-   "ll": [
-    24.75762,
-    121.75276
-   ],
-   "cat": "history",
-   "art": "palace",
-   "address": "宜蘭市中山路三段106號",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": true,
-   "quiet": true,
-   "free": false,
-   "fame": 2,
-   "fit": 4,
-   "rank": 16,
-   "short": "Deep Mazu temple honouring three officials",
-   "desc": "Easy to miss behind a tall market building opposite, this 1808 temple runs over 60 metres deep through three halls. Upstairs at the back stand wooden statues of three Qing officials who built up early Yilan, where temples usually settle for a name tablet.",
-   "do": [
-    {
-     "t": "Dragon columns",
-     "x": "Stone carvings kept from the 1834 building."
-    },
-    {
-     "t": "Three officials",
-     "x": "The statues on the second floor of the rear hall."
-    },
-    {
-     "t": "Emperor's plaque",
-     "x": "Find 與天同功, given by the Guangxu emperor."
-    }
-   ],
-   "eat": [],
-   "story": "Residents built the temple in 1808. In 1834 they moved it across the street and turned its back to the sea, against Mazu temple custom. A feng shui master promised exam success, and in 1868 Yilan produced its first top degree graduate.",
-   "best": "A weekday morning. There are rites for Mazu's birthday in the third lunar month.",
-   "tip": "It is an active temple: photograph quietly, don't stand in front of worshippers and don't step on the threshold.",
-   "skip": null,
-   "getThere": "On Zhongshan Road, about 1 km on foot from Yilan station.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "20 to 30 minutes",
-   "warn": null,
-   "sources": [
-    {
-     "title": "昭應宮 - Wikipedia",
-     "url": "https://zh.wikipedia.org/wiki/%E6%98%AD%E6%87%89%E5%AE%AE",
-     "lang": "zh"
-    },
-    {
-     "title": "宜蘭火車站景點美食 - WalkerLand",
-     "url": "https://www.walkerland.com.tw/article/view/398193",
-     "lang": "zh"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "history",
+    "museum"
+   ]
   },
   {
    "id": "yilan-wine-museum",
    "en": "Chia Chi Lan Wine Museum",
    "local": "甲子蘭酒文物館",
-   "he": "מוזיאון היין ג'יאזילאן",
+   "he": "מוזיאון היין ג׳יאזילאן",
    "ll": [
     24.7571,
     121.74921
    ],
-   "cat": "food",
    "art": "food",
    "address": "宜蘭市舊城西路3號",
    "months": [
@@ -1509,29 +1653,29 @@
    "free": false,
    "fame": 2,
    "fit": 4,
-   "rank": 17,
-   "short": "Working Japanese-era red rice wine plant",
-   "desc": "A drinks factory surviving in the city centre, with twelve Japanese-era buildings to wander. It makes Hong Lu (紅露), a reddish rice wine. Don't expect a lavish museum, as the shop takes up a lot of it. A short add-on to the governor's house or a rain shelter.",
+   "rank": 18,
+   "short": "Old Japanese factory that still makes red rice wine",
+   "desc": "This is a drinks factory in the city centre that is still here. You can walk between twelve buildings from the Japanese time. It makes Hong Lu (紅露), a rice wine with a red colour. Do not expect a fancy museum, because the shop takes a lot of the space. It is a short extra after the governor's house, or a place to hide from rain.",
    "do": [
     {
-     "t": "Old warehouse",
-     "x": "History and bottle display on the second floor."
+     "t": "Old storehouse",
+     "x": "On the second floor there is the history and a display of bottles."
     },
     {
      "t": "Red yeast hall",
-     "x": "See the pipes and structure of the 1927 mixing room."
+     "x": "See the pipes and the structure of the mixing room from 1927."
     },
     {
-     "t": "Box warehouse",
-     "x": "A wooden wall with diagonal braces holding the roof."
+     "t": "Box storehouse",
+     "x": "A wooden wall with slanted beams holds up the roof."
     }
    ],
    "eat": [],
-   "story": "In 1909, 34 Yilan residents led by Lin Qingyun formed a company to make rice wine with red yeast. In 1922 the Japanese made alcohol a monopoly and seized the plant. After the war it passed to Taiwan's monopoly, and the museum opened in 1998.",
-   "best": "The middle of the day, when it is hot or raining.",
-   "tip": "Buy a small bottle of Hong Lu for cooking or as a gift. It is fine to turn down a tasting.",
+   "story": "In 1909, 34 people from Yilan, led by Lin Qingyun, started a company that made rice wine with red yeast. In 1922 the Japanese said that only the state could make alcohol, and they took the factory. After the war it passed to the state company of Taiwan, and the museum opened in 1998.",
+   "best": "In the middle of the day, when it is hot or raining.",
+   "tip": "Buy a small bottle of Hong Lu for cooking or as a present. It is fine to say no to a tasting.",
    "skip": null,
-   "getThere": "About 1 km on foot from Yilan station, next to the governor's house.",
+   "getThere": "It is about 1 km on foot from Yilan station, next to the governor's house.",
    "hours": "8:30-17:00",
    "closed": null,
    "closedDays": [],
@@ -1552,18 +1696,21 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "food",
+    "museum"
+   ]
   },
   {
    "id": "yilan-zhuangwei-dune",
    "en": "Zhuangwei Dune Visitor Center",
    "local": "壯圍沙丘旅遊服務園區",
-   "he": "מרכז הדיונות בג'ואנגווי",
+   "he": "מרכז הדיונות בג׳ואנגווי",
    "ll": [
     24.73804,
     121.81944
    ],
-   "cat": "art",
    "art": "sea",
    "address": "宜蘭縣壯圍鄉壯濱路二段196巷18號",
    "months": [
@@ -1580,33 +1727,33 @@
    "free": true,
    "fame": 2,
    "fit": 3,
-   "rank": 18,
+   "rank": 19,
    "short": "Bare concrete, sand and a slow film",
-   "desc": "A coastal visitor centre that doesn't act like one. Local architect Huang Sheng-yuan built bare concrete rooms with sand in the corners and light through wall openings. Tsai Ming-liang's film of a red-robed figure walking very slowly plays on the walls. No food or shops.",
+   "desc": "This is a visitor centre on the coast that does not act like one. The local architect Huang Sheng-yuan built rooms of bare concrete with sand in the corners and light coming through holes in the walls. A film by Tsai Ming-liang plays on the walls, and it shows a person in red clothes who walks very slowly. There is no food and there are no shops.",
    "do": [
     {
-     "t": "Enter slowly",
-     "x": "The light changes room to room, so walk through once without photographing."
+     "t": "Go in slowly",
+     "x": "The light changes from room to room, so walk through once without taking photos."
     },
     {
      "t": "The film",
-     "x": "Sit on the floor and give it ten minutes before judging."
+     "x": "Sit on the floor and give it ten minutes before you decide what you think."
     },
     {
-     "t": "Out to the dune",
-     "x": "Take the paths and look for Guishan Island on the horizon."
+     "t": "Out to the sand dune",
+     "x": "Take the paths and look for Guishan Island on the line between sea and sky."
     }
    ],
    "eat": [],
-   "story": "Zhuangwei is a farming strip of rice, watermelon and peanut fields that Chinese settlers reached in the early 19th century. The sun rises behind Guishan Island here. The architect, long based in Yilan, chose to hide the centre in the landscape rather than dominate the shore.",
-   "best": "Around 10:00, when the light is sharp and rooms almost empty.",
-   "tip": "Check the next bus in both directions before leaving. A combined tourist bus and bike rental ticket covers the coast path.",
+   "story": "Zhuangwei is a strip of farm land with rice, watermelon and peanut fields. Chinese settlers reached it in the early 19th century. Here the sun comes up behind Guishan Island. The architect has lived in Yilan for a long time. He chose to hide the centre in the land and not to stand above the shore.",
+   "best": "Around 10:00, when the light is strong and the rooms are almost empty.",
+   "tip": "Check the next bus in both directions before you walk off from the stop. One ticket for a tourist bus and a rented bike covers the path along the coast.",
    "skip": null,
-   "getThere": "Green tourist bus 18 (綠18) between Yilan transfer station and Toucheng train station stops here.",
+   "getThere": "Green tourist bus 18 (綠18), between Yilan transfer station and Toucheng train station, stops here.",
    "hours": "9:00-17:00",
    "closed": null,
    "closedDays": [],
-   "price": "Free",
+   "price": "It is free",
    "time": "1 to 2 hours",
    "warn": null,
    "sources": [
@@ -1628,26 +1775,33 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "museum",
+    "sea"
+   ]
   },
   {
-   "id": "yilan-suao-baimi",
-   "en": "Baimi Clog Village",
-   "local": "白米木屐村",
-   "he": "כפר הכפכפים באימי",
+   "id": "yilan-zhaoying-temple",
+   "en": "Zhaoying Temple",
+   "local": "昭應宮",
+   "he": "מקדש ג׳או-יינג",
    "ll": [
-    24.58715,
-    121.84811
+    24.75762,
+    121.75276
    ],
-   "cat": "workshop",
-   "art": "village",
-   "address": "宜蘭縣蘇澳鎮永春路178號",
+   "art": "palace",
+   "address": "宜蘭市中山路三段106號",
    "months": [
     1,
     2,
     3,
     4,
     5,
+    6,
+    7,
+    8,
+    9,
     10,
     11,
     12
@@ -1657,159 +1811,60 @@
    "free": false,
    "fame": 2,
    "fit": 4,
-   "rank": 19,
-   "short": "Make or paint your own wooden clog",
-   "desc": "A small valley south of central Su'ao where a community house takes wooden clogs seriously. Choose how much to make yourself, or paint a finished or tiny one. It is not polished, and neighbours run it. Just looking takes half an hour and hardly justifies the taxi.",
+   "rank": 20,
+   "short": "A deep Mazu temple that honours three officials",
+   "desc": "It is easy to miss, because it is behind a tall market building across the street. The temple is from 1808 and goes back more than 60 metres through three halls. Upstairs at the back there are wooden statues of three officials of the Qing (the last Chinese emperors) who built early Yilan. Temples usually only put up a board with a name.",
    "do": [
     {
-     "t": "The display",
-     "x": "Tools and models show how many stages one clog takes."
+     "t": "Dragon columns",
+     "x": "Stone carvings that were kept from the building of 1834."
     },
     {
-     "t": "Pick a workshop",
-     "x": "From a quarter clog to a whole one. Ask how long each takes."
+     "t": "Three officials",
+     "x": "The statues are on the second floor of the back hall."
     },
     {
-     "t": "Paint",
-     "x": "A simple design looks better than a landscape on a small surface."
+     "t": "The emperor's sign",
+     "x": "Find the sign 與天同功, a gift from the Guangxu emperor."
     }
    ],
    "eat": [],
-   "story": "Clog factories opened here in 1956, using timber from nearby mountains, and at its peak Baimi counted as the island's biggest maker. The craft faded after the northern railway opened. In 1997 painted clogs at a national neighbourhood fair drew crowds, and residents founded a clog house.",
-   "best": "A weekday, arranged ahead. It pairs well with the Su'ao cold spring.",
-   "tip": "Call 03-9960700 or check baimiclogs.com that a workshop runs that day and its price. Wear clothes that can get painted.",
+   "story": "People of the town built the temple in 1808. In 1834 they moved it across the street and turned its back to the sea, which is against the custom for Mazu temples. A feng shui expert (who decides how buildings should face) promised success in exams. In 1868 Yilan had its first person with the highest exam degree.",
+   "best": "A weekday morning. There are ceremonies for Mazu's birthday in the third month of the Chinese calendar.",
+   "tip": "People pray here. Take photos quietly, do not stand in front of people who pray and do not step on the raised board in the doorway.",
    "skip": null,
-   "getThere": "Train to Su'ao (蘇澳), then a short taxi to 178 Yongchun Road. Arrange the ride back too.",
+   "getThere": "It is on Zhongshan Road, about 1 km on foot from Yilan station.",
    "hours": null,
    "closed": null,
    "closedDays": [],
    "price": null,
-   "time": "1 to 3 hours, depending on workshop",
+   "time": "20 to 30 minutes",
    "warn": null,
    "sources": [
     {
-     "title": "宜蘭手作體驗 (微笑台灣)",
-     "url": "https://smiletaiwan.cw.com.tw/article/8488",
+     "title": "昭應宮 - Wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%98%AD%E6%87%89%E5%AE%AE",
      "lang": "zh"
     },
     {
-     "title": "白米木屐村 歷史",
-     "url": "https://sites.google.com/view/baimivillage/home-%E4%B8%BB%E9%A0%81/history-%E6%AD%B7%E5%8F%B2",
+     "title": "宜蘭火車站景點美食 - WalkerLand",
+     "url": "https://www.walkerland.com.tw/article/view/398193",
      "lang": "zh"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "yilan-pinglin",
-   "en": "Pinglin Tea Museum and Old Street",
-   "local": "坪林茶業博物館與坪林老街",
-   "he": "פינגלין: מוזיאון התה והרחוב הישן",
-   "ll": [
-    24.9345,
-    121.7124
-   ],
-   "cat": "village",
-   "art": "cafe",
-   "address": "新北市坪林區水德里水聳淒坑19-1號",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "rain": true,
-   "quiet": true,
-   "free": false,
-   "amount": 80,
-   "fame": 2,
-   "fit": 4,
-   "rank": 20,
-   "short": "Tea town between Taipei and Yilan",
-   "desc": "Pouchong, a light floral oolong, is why this valley town exists. Start at the Tea Museum, a southern Fujian courtyard house with a garden, then cross the bridge to a street of about 200 metres. A quiet half day from Taipei. If tea bores you, so will this.",
-   "do": [
-    {
-     "t": "Tea Museum",
-     "x": "Two floors on how leaf becomes tea, a hands-on hall, then the garden."
-    },
-    {
-     "t": "Bridge and temple",
-     "x": "Cross the arched bridge to 保坪宮 temple and the stone walls."
-    },
-    {
-     "t": "Tea shop",
-     "x": "Ask to taste before buying. Friendly questions usually earn another cup."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Tea oil noodles",
-     "local": "茶油麵線",
-     "x": "In old street restaurants."
-    },
-    {
-     "name": "Tea eggs",
-     "local": "茶葉蛋",
-     "x": "From stalls and shops."
-    },
-    {
-     "name": "Tea ice cream",
-     "local": "茶冰淇淋",
-     "x": "Good after the museum."
-    }
-   ],
-   "story": "Before the tunnel expressway, the mountain road from Taipei to Yilan ran through here, and Pinglin was a stop for lorries and travellers. The temple dates from 1862, and some houses are built of river stones. The new road bypasses the town, which kept it slow.",
-   "best": "A weekday from 10:00: quiet, with emptier buses.",
-   "tip": "Green bus 12 is infrequent, so photograph the return timetable as soon as you arrive.",
-   "skip": "The first Monday of the month, when the museum is closed.",
-   "getThere": "Metro to Xindian, then green bus 12 or 923 to Pinglin. From 坪林國中 stop, a few minutes' walk.",
-   "hours": "9:00-17:00, weekends until 17:30",
-   "closed": "First Monday of the month",
-   "closedDays": [
-    {
-     "d": 1,
-     "n": [
-      1
-     ],
-     "part": true
-    }
-   ],
-   "price": "NT$80",
-   "time": "half a day",
-   "warn": null,
-   "sources": [
-    {
-     "title": "新北市坪林茶業博物館",
-     "url": "https://www.tea.ntpc.gov.tw/",
-     "lang": "zh"
-    },
-    {
-     "title": "坪林老街一日遊 - 坪林茶路",
-     "url": "https://pinglin-tea-trails.com/local-attractions/pinglin-old-street-day-trip/",
-     "lang": "zh"
-    },
-    {
-     "title": "坪林茶業博物館 - 紫色微笑",
-     "url": "https://bjsmile.tw/tea-museum/",
-     "lang": "zh"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "temple"
+   ]
   }
  ],
  "routes": [
   {
    "id": "yilan-luodong-day",
-   "title": "Luodong: timber and market",
-   "summary": "One town, afternoon and evening, no travel between.",
+   "title": "Luodong: wood and market",
+   "summary": "One town in the afternoon and evening, with no travel between places.",
    "months": [
     1,
     2,
@@ -1822,8 +1877,8 @@
    ],
    "days": [
     {
-     "title": "From pond to market",
-     "text": "Enter the forestry park around 14:30, circle the pond and sit in the Japanese houses until closing. Then walk about 1 km south to the night market and eat in stages.",
+     "title": "From the pond to the market",
+     "text": "Go into the forestry park around 14:30. Walk around the pond and sit in the Japanese houses until it closes. Then walk about 1 km south to the night market and eat a little at a time.",
      "stops": [
       "yilan-luodong-night",
       "yilan-luodong-forestry"
@@ -1833,8 +1888,8 @@
   },
   {
    "id": "yilan-rain",
-   "title": "Rainy day in Yilan City",
-   "summary": "Governor's house, rice wine and a temple, all close and mostly covered.",
+   "title": "A rainy day in Yilan City",
+   "summary": "The governor's house, rice wine and a temple. They are all close and mostly under a roof.",
    "months": [
     1,
     2,
@@ -1852,7 +1907,7 @@
    "days": [
     {
      "title": "The old town",
-     "text": "Governor's house at 9:00, the wine museum next door, then about half a kilometre east to Zhaoying Temple and lunch. Rest, then Dongmen market in the evening. Not on Monday.",
+     "text": "Visit the governor's house at 9:00 and then the wine museum next to it. Walk about half a kilometre east to Zhaoying Temple and have lunch. Rest, then go to Dongmen market in the evening. Do not do this on a Monday.",
      "stops": [
       "yilan-memorial-hall",
       "yilan-wine-museum",
@@ -1864,8 +1919,8 @@
   },
   {
    "id": "yilan-two-days",
-   "title": "Northern Yilan in two days",
-   "summary": "Sea and history in Toucheng, then theatre and a market.",
+   "title": "North Yilan in two days",
+   "summary": "The sea and history in Toucheng, then a show and a market.",
    "months": [
     1,
     2,
@@ -1879,7 +1934,7 @@
    "days": [
     {
      "title": "Toucheng",
-     "text": "Old street and soup dumplings in the morning, then the museum about 1.5 km north. In the afternoon, a short train to Jiaoxi for a foot soak and temple. Not on Wednesday.",
+     "text": "In the morning, see the old street and eat soup dumplings (dumplings with hot soup inside). Then go to the museum, about 1.5 km north. In the afternoon, take a short train ride to Jiaoxi for a foot bath and the temple. Do not do this on a Wednesday.",
      "stops": [
       "yilan-lanyang-museum",
       "yilan-toucheng-old-street",
@@ -1888,7 +1943,7 @@
     },
     {
      "title": "Theatre and market",
-     "text": "The 10:30 show at the arts centre and one workshop. Late in the afternoon take bus 綠21 back to Luodong for the night market.",
+     "text": "See the 10:30 show at the arts centre and join one workshop. Late in the afternoon, take bus 綠21 back to Luodong for the night market.",
      "stops": [
       "yilan-arts-center",
       "yilan-luodong-night"
@@ -1898,8 +1953,8 @@
   },
   {
    "id": "yilan-three-days",
-   "title": "Three days, north to south",
-   "summary": "Turtle island, the governor's house and Su'ao's port, one big thing daily.",
+   "title": "Three days, from north to south",
+   "summary": "Turtle Island, the governor's house and the port of Su'ao, with one big thing each day.",
    "months": [
     5,
     10
@@ -1907,7 +1962,7 @@
    "days": [
     {
      "title": "Guishan Island",
-     "text": "Apply at the harbour desk, take a morning boat, then walk under 1 km to the Lanyang Museum. March to November only, not Wednesday, when the museum shuts too.",
+     "text": "Apply at the desk in the harbour and take a morning boat. Then walk less than 1 km to the Lanyang Museum. This works only from March to November, and not on Wednesday, when the museum is closed too.",
      "stops": [
       "yilan-guishan-island",
       "yilan-lanyang-museum"
@@ -1915,7 +1970,7 @@
     },
     {
      "title": "Yilan City",
-     "text": "Jimmy Park by the station in the morning, then about 1 km to the governor's house. Rest in the afternoon and visit the market at night. Not on Monday.",
+     "text": "In the morning, see Jimmy Park by the station. Then walk about 1 km to the governor's house. Rest in the afternoon and visit the market at night. Do not do this on a Monday.",
      "stops": [
       "yilan-memorial-hall",
       "yilan-jimmy-park",
@@ -1924,7 +1979,7 @@
     },
     {
      "title": "South to Su'ao",
-     "text": "Train to Su'ao, an hour at the cold spring, then a short bus to the port for lunch and the temple. Better not Thursday, when the spring may be closed.",
+     "text": "Take the train to Su'ao and spend an hour at the cold spring. Then take a short bus ride to the port for lunch and the temple. It is better not to go on Thursday, when the spring may be closed.",
      "stops": [
       "yilan-nanfangao",
       "yilan-suao-cold-spring"
@@ -1953,6 +2008,74 @@
    "title": "宜蘭火車站景點美食 - WalkerLand",
    "url": "https://www.walkerland.com.tw/article/view/398193",
    "lang": "zh"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Klook: Taipei day tours",
+   "url": "https://www.klook.com/experiences/list/taipei-day-trips/c19-cate10/"
+  },
+  {
+   "title": "Taiwanderers: day trips from Taipei",
+   "url": "https://taiwanderers.com/day-trips-from-taipei/"
+  },
+  {
+   "title": "TVBS: Yilan top ten by visitors 2023",
+   "url": "https://supertaste.tvbs.com.tw/travel/348122"
+  },
+  {
+   "title": "TVBS: Yilan sights by visitors, Jan-Sep 2025",
+   "url": "https://supertaste.tvbs.com.tw/hot/357369"
+  }
+ ],
+ "months": [
+  {
+   "adj": -1,
+   "text": "Grey drizzle on many days, cool and damp. Hot springs in Jiaoxi help."
+  },
+  {
+   "adj": 0,
+   "text": "Cool, damp and often rainy. Plan some indoor places."
+  },
+  {
+   "adj": 0,
+   "text": "Milder and a bit drier. Boats to Guishan Island start again."
+  },
+  {
+   "adj": 0,
+   "text": "Warm and humid, with less rain. Comfortable for the coast and the fields."
+  },
+  {
+   "adj": 0,
+   "text": "Hot, very humid and rainy. Cold spring season starts in Su'ao."
+  },
+  {
+   "adj": 0,
+   "text": "Very hot and sticky. The cold spring feels wonderful."
+  },
+  {
+   "adj": 0,
+   "text": "The hottest month, with possible typhoons. Look for water and shade."
+  },
+  {
+   "adj": 0,
+   "text": "Very hot and wet, with typhoons. Boats and mountain roads may stop."
+  },
+  {
+   "adj": 0,
+   "text": "Very heavy rain, heat and typhoons. Floods can block roads."
+  },
+  {
+   "adj": 0,
+   "text": "The wettest month. Long heavy rain can last for days."
+  },
+  {
+   "adj": 0,
+   "text": "Cool and very rainy, with damp air. Keep plans indoors."
+  },
+  {
+   "adj": -1,
+   "text": "Cool, grey and wet for long stretches. A hot bath is the best plan."
   }
  ]
 }

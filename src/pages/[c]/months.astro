@@ -1,8 +1,0 @@
----
-import Base from '../../layouts/Base.astro';import Key from '../../components/Key.astro';import {areas,region,COUNTRIES} from '../../lib/data.mjs';import {bloom,LEVEL,MONTHS} from '../../lib/months.mjs';
-export const getStaticPaths=()=>Object.keys(COUNTRIES).map(c=>({params:{c}}));const {c}=Astro.params;const n=COUNTRIES[c].en;
----
-<Base title="Month by month" tab="explore" wide back={{href:`/${c}/`,label:n}} desc={`When to visit each region of ${n}.`}><h1>Month by month</h1><p class="lead">When each region of {n} is at its best, from daytime heat, humidity, rain and cold.</p><Key/>
-{areas.filter(a=>a.c===c).map(a=><section class="sec"><h2>{a.en}</h2><div class="tbl" tabindex="0" role="region" aria-label={`${a.en}, by month`}><table><thead><tr><th scope="col">Region</th>{MONTHS.map(m=><th scope="col" class="m"><abbr title={m}>{m[0]}</abbr></th>)}</tr></thead><tbody>{a.r.map(region).filter(Boolean).map(r=><tr><th scope="row"><a href={r.url}>{r.en}</a></th>{r.levels.map(l=><td class="m"><span class="vh">{LEVEL[l]}</span><Fragment set:html={bloom(l)}/></td>)}</tr>)}</tbody></table></div></section>)}
-<p class="s" style="margin-top:18px">Wind and air quality are not included. In spring, check the air before a long day out.</p></Base>
-<style>.tbl .m{min-width:0;padding:8px 2px;text-align:center;width:6%}.tbl :global(svg){width:20px;height:20px;margin:auto;overflow:visible}.tbl abbr{text-decoration:none}.tbl th[scope=row]{color:var(--text);min-width:132px;position:sticky;left:0;background:var(--graphite)}.tbl table{min-width:560px}</style>

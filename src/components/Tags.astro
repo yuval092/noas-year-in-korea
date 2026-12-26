@@ -1,0 +1,7 @@
+---
+// What the place is: the main label first, and how popular it is in its region.
+import {emoji,catName} from '../lib/cats.mjs';import {ctx} from '../i18n/page.mjs';const {T,to,lang}=ctx(Astro);const {p,of}=Astro.props;
+---
+<ul class="tags" aria-label={T('Kind of place')}>{p.cats.map((c,i)=><li><a class:list={['tag',{main:i===0}]} href={to(`/search/?cat=${c}`)}><span aria-hidden="true">{emoji(c)}</span>{catName(c,lang)}</a></li>)}</ul>
+<p class="s pop"><a href={to(`/${p.c}/${p.rg}/places/`)}>{T('Number {n} of {t} in {r}, by popularity',{n:p.rank,t:of,r:p.region})}</a></p>
+<style>.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}.tag{display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:0 13px;border-radius:17px;background:var(--graphite);color:var(--text-2);font:600 .9063rem/1 var(--round);position:relative}.tag::after{content:"";position:absolute;inset:-5px 0}.main{background:var(--accent-wash);color:var(--text)}.pop{margin-top:10px}.pop a{color:inherit;text-decoration:underline;text-decoration-color:var(--slate-2);text-underline-offset:4px}</style>

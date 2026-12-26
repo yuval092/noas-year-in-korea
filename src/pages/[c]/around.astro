@@ -1,7 +1,0 @@
----
-import Base from '../../layouts/Base.astro';import Rich from '../../components/Rich.astro';import Art from '../../components/Art.astro';import Sources from '../../components/Sources.astro';import {country,COUNTRIES} from '../../lib/data.mjs';
-export const getStaticPaths=()=>Object.keys(COUNTRIES).map(c=>({params:{c}}));const {c}=Astro.params;const d=country(c),n=COUNTRIES[c];
----
-<Base title="Getting around" tab="explore" over back={{href:`/${c}/`,label:n.en}} desc={`Trains, buses, taxis and useful things to know in ${n.en}.`}><div class="hero"><span class="d"><Art n="train"/></span></div><h1 style="margin-top:20px">Getting around {n.en}</h1>
-{[['Transport',d.around],['Good to know',d.practical]].map(([t,L])=><section class="sec"><h2>{t}</h2><dl>{L.map(x=><div><dt>{x.title}</dt><dd><Rich t={x.text} c={c}/>{x.url&&<> <a href={x.url} target="_blank" rel="noopener">Source</a></>}</dd></div>)}</dl></section>)}<Sources items={d.sources}/></Base>
-<style>dl>div{padding:13px 0;border-top:1px solid var(--line)}dt{font:700 1.0625rem/1.3 var(--round);margin-bottom:3px}dd{color:var(--text-2)}dd a{color:var(--rose)}</style>

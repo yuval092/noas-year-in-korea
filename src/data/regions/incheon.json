@@ -4,14 +4,14 @@
  "area": "seoul",
  "en": "Incheon and Ganghwa",
  "local": "인천·강화",
- "he": "אינצ'ון וגנגהווה",
+ "he": "אינצ׳ון וגנגהווה",
  "pin": [
   37.47,
   126.6
  ],
- "tagline": "An old port city and a slow island of temples",
- "intro": "Incheon, Seoul's port city, offers Chinatown, an old harbour quarter, fish markets and free museums, easy by subway. Ganghwa, the big island to the north, is slower, with dolmens, temples, markets and infrequent buses. With one day, choose the old port.",
- "weather": "April, May, late September and October are best. July and August are very wet. The coast is cold in January, so save museums for then.",
+ "tagline": "An old port city and a slow island with temples",
+ "intro": "Incheon is Seoul's port city, and it is easy to reach by subway. It has Chinatown, an old harbour area, fish markets and free museums. Ganghwa, the big island to the north, is slower. It has dolmens (very old stone graves), temples and markets, and the buses do not come often. If you have one day, choose the old port.",
+ "weather": "May and October are best. July and August are very wet. June and September are humid at times.",
  "climate": [
   [
    2.2,
@@ -75,149 +75,72 @@
   ]
  ],
  "station": {
-  "name": "אינצ'ון",
+  "name": "Incheon, 1991-2020",
   "url": "https://en.wikipedia.org/wiki/Incheon"
  },
  "getThere": [
   {
    "from": "Seoul",
-   "how": "Line 1 to Incheon station for the old port and Wolmido. Suin-Bundang Line for Soraepogu. For Songdo, change at Bupyeong to Incheon Line 1."
+   "how": "Take Line 1 to Incheon station for the old port and Wolmido. For Soraepogu, take the Suin-Bundang Line. For Songdo, change at Bupyeong to Incheon Line 1."
   },
   {
    "from": "Seoul",
-   "how": "Bus to Ganghwa Terminal, then local buses to the temples, dolmens and islands."
+   "how": "Take a bus to Ganghwa Terminal. Then take local buses to the temples, dolmens and islands."
   }
  ],
- "getAround": "In the city, subway and walking. Ganghwa town is walkable, but elsewhere needs infrequent buses or a taxi. Pick one direction a day and check the return time first.",
+ "getAround": "In the city, use the subway and walk. You can walk around Ganghwa town. For other places you need buses that do not come often, or a taxi. Choose one direction each day and check the time back first.",
  "stay": [
   {
-   "area": "Sleep back in Seoul",
-   "why": "Usually cheapest and simplest. Return by subway, checking the last train if you stay late."
+   "area": "Go back to Seoul to sleep",
+   "why": "It is usually the cheapest and easiest. Go back by subway, and check the last train if you stay late."
   },
   {
    "area": "Around Bupyeong station",
-   "why": "If staying in Incheon: a handy junction with street life. Choose a well-lit main road."
+   "why": "If you stay in Incheon, this is a handy place where lines meet, with life on the streets. Choose a main road with good light."
   }
  ],
  "food": [
   {
-   "name": "Jjajangmyeon",
+   "name": "Jjajangmyeon (black bean noodles)",
    "local": "짜장면",
-   "text": "Black bean sauce noodles, eaten in Chinatown, where the Korean version was born."
+   "text": "Noodles in black bean sauce. Eat them in Chinatown, where the Korean version was born."
   },
   {
-   "name": "Dakgangjeong",
+   "name": "Dakgangjeong (sticky fried chicken)",
    "local": "닭강정",
-   "text": "Sticky fried chicken pieces from Sinpo Market, boxed to go."
+   "text": "Sticky pieces of fried chicken from Sinpo Market, in a box to take with you."
   },
   {
-   "name": "Jjolmyeon",
+   "name": "Jjolmyeon (cold noodles)",
    "local": "쫄면",
-   "text": "Chewy, spicy cold noodles linked with Incheon. Ask for sauce on the side."
+   "text": "Chewy, spicy cold noodles that are connected with Incheon. Ask for the sauce on the side."
   },
   {
    "name": "Blue crab",
    "local": "꽃게",
-   "text": "Seasonal, mainly spring. At Soraepogu, ask the price per kilo before choosing."
+   "text": "It has a season, mostly spring. At Soraepogu, ask the price per kilo before you choose."
   },
   {
    "name": "Bandaengi fish",
    "local": "밴댕이",
-   "text": "A small fish Ganghwa is known for, eaten upstairs at Pungmul Market."
+   "text": "A small fish that Ganghwa is known for. You eat it upstairs at Pungmul Market."
   },
   {
    "name": "Turnip kimchi",
    "local": "순무김치",
-   "text": "Ganghwa's version, sold at the market in small amounts."
+   "text": "This is Ganghwa's kind of kimchi, and the market sells it in small amounts."
   }
  ],
  "places": [
   {
-   "id": "ganghwa-dolmen",
-   "en": "Ganghwa Dolmens and History Museum",
-   "local": "강화 고인돌",
-   "he": "הדולמנים ומוזיאון ההיסטוריה של קאנגוואה",
-   "ll": [
-    37.77305,
-    126.4375
-   ],
-   "cat": "history",
-   "art": "museum",
-   "address": "인천광역시 강화군 하점면 강화대로 994-19",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": false,
-   "amount": 3000,
-   "fame": 4,
-   "fit": 3,
-   "rank": 1,
-   "short": "Giant Bronze Age stone table in open fields",
-   "desc": "The Bugeun-ri dolmen is a stone table 2.6 metres high with a capstone over six metres long, standing in a field without tall barriers. A museum next door gives the context. If a big stone does nothing for you, choose Jeondeungsa instead.",
-   "do": [
-    {
-     "t": "Circle the dolmen",
-     "x": "Look from the short end to see how slim the joint is."
-    },
-    {
-     "t": "History museum",
-     "x": "Learn who built it and when, then the island's later history."
-    },
-    {
-     "t": "Field walk",
-     "x": "A short flat loop before the bus back."
-    }
-   ],
-   "eat": [],
-   "story": "Dolmens are Bronze Age graves. In the table type, common in the north, two upright stones carry a flat one. This one has not been excavated, but nearby graves held potsherds and a stone dagger. In 2000 the Ganghwa, Gochang and Hwasun dolmens joined the World Heritage list.",
-   "best": "A spring or autumn morning, when side light falls and the rice is green or gold. Summer has almost no shade.",
-   "tip": "The stop is 강화역사박물관(고인돌). Show the driver the name before boarding.",
-   "skip": null,
-   "getThere": "Bus to Ganghwa Terminal, then a local bus to 강화역사박물관 or a taxi.",
-   "hours": "Museum 9:00-18:00, last entry 17:30",
-   "closed": "Museum: Mondays, 1 January, Seollal and Chuseok",
-   "closedDays": [
-    {
-     "d": 1,
-     "part": true
-    }
-   ],
-   "price": "Museum ₩3,000",
-   "time": "90 minutes",
-   "warn": null,
-   "sources": [
-    {
-     "title": "강화역사박물관: 관람안내",
-     "url": "https://www.ganghwa.go.kr/museum/history/inform/guide.jsp",
-     "lang": "ko"
-    },
-    {
-     "title": "위키백과: 강화 부근리 지석묘",
-     "url": "https://ko.wikipedia.org/wiki/강화_부근리_지석묘",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
    "id": "incheon-chinatown",
    "en": "Incheon Chinatown",
    "local": "인천 차이나타운",
-   "he": "צ'יינה טאון של אינצ'ון",
+   "he": "צ׳יינה טאון של אינצ׳ון",
    "ll": [
     37.4758,
     126.61794
    ],
-   "cat": "food",
    "art": "village",
    "address": "인천광역시 제물포구 차이나타운로",
    "months": [
@@ -234,21 +157,21 @@
    "free": false,
    "fame": 4,
    "fit": 4,
-   "rank": 2,
-   "short": "Red gate and black bean noodles by the station",
-   "desc": "Behind a big red gate, a present from a Chinese sister city, are noodle restaurants, pastry stalls and shops. Come for jjajangmyeon, noodles in black bean sauce, one bowl a full meal. It is touristy: a Korean neighbourhood with Chinese roots, not a little China.",
+   "rank": 1,
+   "short": "A red gate and black bean noodles",
+   "desc": "A big red gate stands at the entrance, a present from a sister city in China. Behind it are noodle restaurants, pastry stalls and shops. Come for jjajangmyeon (noodles in black bean sauce), because one bowl is a full meal. It is made for visitors. It is a Korean neighbourhood with Chinese roots, not a small China.",
    "do": [
     {
-     "t": "One bowl early",
-     "x": "Sit down before 12 and ask for 짜장면 하나, one portion. Mix well before the first bite."
+     "t": "One bowl, early",
+     "x": "Sit down before 12 and ask for 짜장면 하나, which means one portion. Mix it well before the first bite."
     },
     {
-     "t": "Concession steps",
+     "t": "The old steps",
      "x": "Climb the stone stairs (각국조계지계단) towards Jayu Park."
     },
     {
      "t": "Border marker",
-     "x": "By the steps, the mark that split the foreign zone from the Korean quarter."
+     "x": "Next to the steps is the mark that divided the foreign area from the Korean area."
     }
    ],
    "eat": [
@@ -260,19 +183,19 @@
     {
      "name": "Hollow bread",
      "local": "공갈빵",
-     "x": "A big crisp ball, empty inside. Break and eat."
+     "x": "A big crisp ball that is empty inside. Break it and eat."
     },
     {
      "name": "Moon cake",
      "local": "월병",
-     "x": "From the pastry shops, easy to take along."
+     "x": "From the pastry shops, and easy to take with you."
     }
    ],
-   "story": "Incheon's port opened to trade in 1883, and the Chinese got their own zone in 1884, mostly people from Shandong. Dock workers bolted noodles with fermented soybean paste, and jjajangmyeon grew from that. Gonghwachun, opened in 1905, is credited with making it famous. The sweetness came only in the '50s.",
-   "best": "An early weekday lunch. Weekends and the September and October festivals fill the main street.",
-   "tip": "Leave room for Sinpo Market, further along the same walking route.",
+   "story": "Incheon's port opened for trade in 1883, and in 1884 the Chinese got their own area. Most of them came from Shandong. Port workers ate noodles quickly with a paste made from soybeans, and jjajangmyeon grew from that. People say the Gonghwachun restaurant, which opened in 1905, made it famous. The sweet taste only came in the 1950s.",
+   "best": "An early lunch on a weekday. On weekends and at the festivals in September and October the main street is full.",
+   "tip": "Keep some room for Sinpo Market, which is further along the same walk.",
    "skip": null,
-   "getThere": "Line 1 to Incheon station, the end of the line. The entrance is opposite.",
+   "getThere": "Take Line 1 to Incheon station, the last stop. The entrance is across the road.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -301,82 +224,11 @@
     "by": "official",
     "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=105476",
     "title": "인천 차이나타운 - VISITKOREA"
-   }
-  },
-  {
-   "id": "incheon-wolmido",
-   "en": "Wolmido and Wolmi Sea Train",
-   "local": "월미도·월미바다열차",
-   "he": "וולמידו ורכבת הים",
-   "ll": [
-    37.47488,
-    126.59966
-   ],
-   "cat": "games",
-   "art": "train",
-   "address": "인천광역시 월미도",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "amount": 11000,
-   "fame": 4,
-   "fit": 3,
-   "rank": 3,
-   "short": "Kitsch seafront with old rides and a mini train",
-   "desc": "A seaside outing without a beach: promenade, bright rides, gulls and cafes, with water even at low tide. The raised Sea Train loops the area; one ticket lets you hop off and back on once. Or skip it and take a bus. Bleak in winter wind.",
-   "do": [
-    {
-     "t": "Sea Train",
-     "x": "Board near Incheon station and sit on the harbour side."
-    },
-    {
-     "t": "Culture Street",
-     "x": "Walk the promenade (문화의거리) along the water."
-    },
-    {
-     "t": "Sunset",
-     "x": "End facing the sea, keeping an eye on the last train."
-    }
-   ],
-   "eat": [],
-   "story": "This little island sheltered Jemulpo port, so any army reaching Seoul by sea passed it. During the September 1950 Incheon landing it was bombed with napalm: a village of about 120 houses burned and around 100 residents died. The army held it for years; the promenade opened only in 1989.",
-   "best": "Tuesday to Friday afternoon. The last train leaves around 17:10, or 18:10 when closing is 19:00.",
-   "tip": "On weekdays, a receipt from a Wolmi tourist zone business earns an extra train ride.",
-   "skip": "Counting on the train back after sunset in summer. Take the bus.",
-   "getThere": "Line 1 to Incheon station. The Sea Train's Wolmi Bada station (월미바다역) is beside it, or take a city bus.",
-   "hours": "Sea Train 10:00-18:00; April to October until 19:00 Friday to Sunday and holidays",
-   "closed": "Sea Train only: Mondays",
-   "closedDays": [
-    {
-     "d": 1,
-     "part": true
-    }
-   ],
-   "price": "Sea Train ₩11,000 weekdays, ₩14,000 weekends",
-   "time": "2 to 3 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "월미바다열차 운영시간/요금, 인천교통공사",
-     "url": "https://www.ictr.or.kr/main/wst/time.jsp",
-     "lang": "ko"
-    },
-    {
-     "title": "위키백과: 월미도",
-     "url": "https://ko.wikipedia.org/wiki/%EC%9B%94%EB%AF%B8%EB%8F%84",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "city",
+    "food"
+   ]
   },
   {
    "id": "incheon-songdo-park",
@@ -387,7 +239,6 @@
     37.39228,
     126.63636
    ],
-   "cat": "photo",
    "art": "city",
    "address": "인천광역시 연수구 송도동 센트럴파크",
    "months": [
@@ -403,38 +254,38 @@
    "free": true,
    "fame": 4,
    "fit": 3,
-   "rank": 4,
-   "short": "Seawater canal park among Songdo's skyscrapers",
-   "desc": "Songdo is a city built from scratch on reclaimed sea, and this is its nicest face: flat paths, a canal, odd-shaped boats and fenced deer. It feels like breathing after crowded markets, though there is no history or special food.",
+   "rank": 2,
+   "short": "A sea water canal park between tall towers",
+   "desc": "Songdo is a city built from nothing on land taken from the sea, and this is its nicest side. There are flat paths, a canal, boats with odd shapes and deer behind a fence. After crowded markets it feels like you can breathe, but there is no history or special food here.",
    "do": [
     {
      "t": "Canal walk",
-     "x": "Stroll towards the deer enclosure. Don't feed them."
+     "x": "Walk slowly towards the deer area. Do not feed them."
     },
     {
      "t": "Water taxi",
-     "x": "At ₩7,000 it gives nearly the view of a ₩40,000 half-hour moon boat."
+     "x": "For ₩7,000 you get almost the same view as from a moon boat that costs ₩40,000 for half an hour."
     },
     {
      "t": "G-Tower",
-     "x": "A free view from floor 33, only with a booking."
+     "x": "There is a free view from floor 33, only if you book."
     }
    ],
    "eat": [],
-   "story": "Until a few decades ago this was tidal mud. The idea of building a hinterland for the airport came up in 1986, and now it is a city inside a free economic zone, joined to the mainland by bridges. The park's canal holds seawater.",
-   "best": "Tuesday to Friday, afternoon into evening, staying until the towers light up.",
-   "tip": "Book the observatory the day before on the IFEZ site. Last entry is 20:30.",
+   "story": "Until a few decades ago this was mud that the sea covered at high tide. In 1986 people first had the idea to build an area that would support the airport. Now it is a city inside a free economic zone (an area with special rules for business), joined to the land by bridges. The park's canal has sea water.",
+   "best": "Tuesday to Friday, from the afternoon into the evening, until the towers light up.",
+   "tip": "Book the observatory one day before on the IFEZ website. The last entry is 20:30.",
    "skip": null,
-   "getThere": "Incheon Line 1 to Central Park (센트럴파크역). From Seoul, change at Bupyeong.",
-   "hours": "Observatory weekdays 10:00-21:00, weekends 13:00-21:00",
-   "closed": "Observatory only: Mondays and Seollal",
+   "getThere": "Take Incheon Line 1 to Central Park (센트럴파크역). From Seoul, change at Bupyeong.",
+   "hours": "The observatory is open 10:00-21:00 on weekdays and 13:00-21:00 on weekends",
+   "closed": "Only the observatory closes, on Mondays and Seollal (Lunar New Year)",
    "closedDays": [
     {
      "d": 1,
      "part": true
     }
    ],
-   "price": "Park and observatory free, water taxi ₩7,000",
+   "price": "The park and observatory are free, and the water taxi is ₩7,000",
    "time": "2 hours",
    "warn": null,
    "sources": [
@@ -456,7 +307,498 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "city",
+    "garden"
+   ]
+  },
+  {
+   "id": "incheon-wolmido",
+   "en": "Wolmido and Wolmi Sea Train",
+   "local": "월미도·월미바다열차",
+   "he": "וולמידו ורכבת הים",
+   "ll": [
+    37.47488,
+    126.59966
+   ],
+   "art": "train",
+   "address": "인천광역시 월미도",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 11000,
+   "fame": 4,
+   "fit": 3,
+   "rank": 3,
+   "short": "A seafront with old rides and a small train",
+   "desc": "This is a trip to the sea without a beach. There is a walk by the water, bright rides, gulls and cafes, and there is water even at low tide. The Sea Train is a small train high above the ground that goes around the area. With one ticket you can get off and on again once. You can also skip it and take a bus. In winter wind the place feels cold and empty.",
+   "do": [
+    {
+     "t": "Sea Train",
+     "x": "Get on near Incheon station and sit on the side of the harbour."
+    },
+    {
+     "t": "Culture Street",
+     "x": "Walk along the water on the sea walk (문화의거리)."
+    },
+    {
+     "t": "Sunset",
+     "x": "Finish facing the sea, and keep an eye on the time of the last train."
+    }
+   ],
+   "eat": [],
+   "story": "This small island protected Jemulpo port, so every army that came to Seoul by sea passed it. In September 1950, during the Incheon landing of the Korean War, it was bombed with napalm (a burning weapon). A village of about 120 houses burned and around 100 people who lived there died. The army kept the island for years, and the sea walk opened only in 1989.",
+   "best": "Tuesday to Friday in the afternoon. The last train leaves around 17:10, or 18:10 when closing time is 19:00.",
+   "tip": "On weekdays, a receipt from a business in the Wolmi tourist area gives you an extra train ride.",
+   "skip": "Do not count on the train back after sunset in summer. Take the bus.",
+   "getThere": "Take Line 1 to Incheon station. The Sea Train's Wolmi Bada station (월미바다역) is next to it, or take a city bus.",
+   "hours": "The Sea Train runs 10:00-18:00. From April to October it runs until 19:00 from Friday to Sunday and on holidays",
+   "closed": "Only the Sea Train is closed on Mondays",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
+   "price": "The Sea Train is ₩11,000 on weekdays and ₩14,000 on weekends",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "월미바다열차 운영시간/요금, 인천교통공사",
+     "url": "https://www.ictr.or.kr/main/wst/time.jsp",
+     "lang": "ko"
+    },
+    {
+     "title": "위키백과: 월미도",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9B%94%EB%AF%B8%EB%8F%84",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "sea",
+    "fun"
+   ]
+  },
+  {
+   "id": "incheon-sinpo-market",
+   "en": "Sinpo International Market",
+   "local": "신포국제시장",
+   "he": "שוק שינפו",
+   "ll": [
+    37.47115,
+    126.62806
+   ],
+   "art": "food",
+   "address": "인천광역시 제물포구 신포동",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 4,
+   "short": "A small covered market for sticky chicken and noodles",
+   "desc": "This is a good way to end a day at the port. It is a small covered market where you can take most food away with you. It is known for dakgangjeong (sticky, sweet and spicy fried chicken), hollow bread and jjolmyeon (chewy cold noodles). It is much smaller than Gwangjang Market in Seoul, so it is easy to choose.",
+   "do": [
+    {
+     "t": "First walk",
+     "x": "Walk the whole market before you buy, and see where the line is."
+    },
+    {
+     "t": "A box of chicken",
+     "x": "Buy the smallest size of dakgangjeong. It is good cold too."
+    },
+    {
+     "t": "Side dish stalls",
+     "x": "Look at the side with banchan (side dishes) and vegetables, where local people shop."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Dakgangjeong",
+     "local": "닭강정",
+     "x": "From the stalls in the middle, in a box to take away."
+    },
+    {
+     "name": "Jjolmyeon",
+     "local": "쫄면",
+     "x": "Cold noodles in a spicy sauce. This is one of the places where the dish was born."
+    },
+    {
+     "name": "Coloured dumplings",
+     "local": "오색만두",
+     "x": "Another dish connected to the market."
+    }
+   ],
+   "story": "When the Chinese got their area in 1884, farmers from Shandong came too, and they grew and sold vegetables here. They brought onions, carrots and tomatoes, which Koreans almost did not grow then. It became a fixed market only in 1970. It got weaker when the city hall moved away, and visitors to Chinatown brought the crowds back.",
+   "best": "A weekday afternoon. On weekends the well-known chicken shops have lines.",
+   "tip": "Jjolmyeon is really spicy. Ask for the sauce on the side and add it slowly.",
+   "skip": null,
+   "getThere": "Walk from Chinatown or the old quarter, or from Dongincheon station on Line 1.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "VisitKorea: Incheon Walking Tour, Old City Streets",
+     "url": "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=600841",
+     "lang": "en"
+    },
+    {
+     "title": "경인일보: 신포국제시장, K-관광 마켓 재선정",
+     "url": "https://www.kyeongin.com/article/1761456",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "food"
+   ]
+  },
+  {
+   "id": "ganghwa-jeondeungsa",
+   "en": "Jeondeungsa Temple",
+   "local": "전등사",
+   "he": "מקדש ג׳אונדונגסה",
+   "ll": [
+    37.63197,
+    126.48465
+   ],
+   "art": "palace",
+   "address": "인천광역시 강화군 길상면 전등사로 37-41",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 3,
+   "fit": 4,
+   "rank": 5,
+   "short": "An old island temple with a strange carved figure",
+   "desc": "This temple is among trees, inside a circle of very old wall. It is about ten minutes on foot from the car park at the south gate, with no hard climbing. On the main hall, a carved naked woman holds up the edge of the roof. Entry is free, and the autumn leaves are lovely.",
+   "do": [
+    {
+     "t": "South gate",
+     "x": "Go in through Jonghaeru, the gate in the wall where soldiers fought in 1866."
+    },
+    {
+     "t": "Carved figures",
+     "x": "At Daeungbojeon (the main hall), walk around all four corners. People say a carpenter punished a lover who ran away. Some say it is a monkey."
+    },
+    {
+     "t": "The record house site",
+     "x": "See where the building for the royal records stood, and look down at the temple."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Jeotguk galbi",
+     "local": "젓국갈비",
+     "x": "Pork ribs flavoured with salted, fermented seafood, near the south car park."
+    }
+   ],
+   "story": "People say that a monk called Ado started a temple here in 381. The Goryeo kings ruled from Ganghwa during the Mongol attacks, and they built a palace next to it. A present from a queen in 1282 gave the temple its name. From 1660 it kept the Joseon records safe, and soldiers saved them from French forces in 1866.",
+   "best": "Late October for the colours, and better not on a weekend.",
+   "tip": "Leave Seoul in the morning, especially in winter. Look for the figure yourself before you read the sign.",
+   "skip": null,
+   "getThere": "Take a bus to Ganghwa Terminal, then a local bus to Jeondeungsa. It takes about 90 minutes to 2 hours from Seoul, and local buses do not come often.",
+   "hours": "8:00-18:30 in summer and 8:30-18:00 in winter",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "강화도 당일치기 코스 가이드",
+     "url": "https://travelmapjourney.com/ganghwado-day-trip-course/",
+     "lang": "ko"
+    },
+    {
+     "title": "Trvlogue: 강화도 당일 여행",
+     "url": "https://www.trvlogue.com/ko/ganghwa-island-day-trip",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "temple"
+   ],
+   "why": "Autumn colour is best in late October."
+  },
+  {
+   "id": "incheon-gaehang",
+   "en": "Gaehangjang Open Port Area",
+   "local": "개항장 거리",
+   "he": "רובע הנמל הישן",
+   "ll": [
+    37.47297,
+    126.62115
+   ],
+   "art": "food",
+   "address": "인천광역시 제물포구 개항장 일대",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    1,
+    2,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 6,
+   "short": "Old port buildings that are now small museums",
+   "desc": "Banks and offices from the end of the 19th century are now small museums and galleries, so go into the ones that interest you. A walk of about 1.5 kilometres connects the fairytale village with wall paintings, Chinatown, this area and Sinpo Market. Here the buildings are the thing to see, not big collections.",
+   "do": [
+    {
+     "t": "Architecture museum",
+     "x": "Start here, because the maps and models explain the whole street."
+    },
+    {
+     "t": "Old banks",
+     "x": "Go into the open buildings to see safes, high ceilings and the first windows."
+    },
+    {
+     "t": "Heritage night",
+     "x": "In June and September there are tours, media shows and free entry to the main museums."
+    }
+   ],
+   "eat": [],
+   "story": "Until 1883 Jemulpo (the old name) was a small place on the shore. Then Korea signed an agreement that gave foreign countries their own areas. Soon there was a Japanese consulate, a Chinese office, a telegraph line to China and trading companies. This is where Korea met the outside world, not completely by choice.",
+   "best": "A weekday when the museums are open, or an afternoon of a heritage night that goes on after dark.",
+   "tip": "Check the heritage night dates before you choose your day. In light rain it is fine if you start indoors.",
+   "skip": null,
+   "getThere": "Take Line 1 to Incheon station, then walk a few minutes through Chinatown.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "인천광역시 굿모닝인천: 개항장 일대",
+     "url": "https://www.incheon.go.kr/goodmorning/GOOD010301/view?nttNo=2042510",
+     "lang": "ko"
+    },
+    {
+     "title": "VisitKorea: Incheon Walking Tour, Old City Streets",
+     "url": "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=600841",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "history",
+    "museum"
+   ]
+  },
+  {
+   "id": "ganghwa-dolmen",
+   "en": "Ganghwa Dolmens and History Museum",
+   "local": "강화 고인돌",
+   "he": "הדולמנים ומוזיאון ההיסטוריה של קאנגוואה",
+   "ll": [
+    37.77305,
+    126.4375
+   ],
+   "art": "museum",
+   "address": "인천광역시 강화군 하점면 강화대로 994-19",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 3000,
+   "fame": 4,
+   "fit": 3,
+   "rank": 7,
+   "short": "A giant Bronze Age stone table in fields",
+   "desc": "The Bugeun-ri dolmen is a stone table 2.6 metres high, with a top stone over six metres long. It stands in a field without tall fences. A museum next to it explains more. If a big stone does not interest you, choose Jeondeungsa temple instead.",
+   "do": [
+    {
+     "t": "Walk around the dolmen",
+     "x": "Look from the short end to see how thin the point where the stones touch is."
+    },
+    {
+     "t": "History museum",
+     "x": "Learn who built it and when, and then about the island's later history."
+    },
+    {
+     "t": "Field walk",
+     "x": "A short flat circle before the bus back."
+    }
+   ],
+   "eat": [],
+   "story": "Dolmens are graves from the Bronze Age. In the table type, which is common in the north, two standing stones carry a flat one. Nobody has dug under this one, but graves nearby held pieces of pots and a stone knife. In 2000 the dolmens of Ganghwa, Gochang and Hwasun became World Heritage.",
+   "best": "A morning in spring or autumn, when the light comes from the side and the rice is green or gold. In summer there is almost no shade.",
+   "tip": "The bus stop is 강화역사박물관(고인돌). Show the driver the name before you get on.",
+   "skip": null,
+   "getThere": "Take a bus to Ganghwa Terminal, then a local bus to 강화역사박물관 or a taxi.",
+   "hours": "The museum is open 9:00-18:00, and the last entry is 17:30",
+   "closed": "The museum closes on Mondays, 1 January, Seollal and Chuseok",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
+   "price": "The museum is ₩3,000",
+   "time": "90 minutes",
+   "warn": null,
+   "sources": [
+    {
+     "title": "강화역사박물관: 관람안내",
+     "url": "https://www.ganghwa.go.kr/museum/history/inform/guide.jsp",
+     "lang": "ko"
+    },
+    {
+     "title": "위키백과: 강화 부근리 지석묘",
+     "url": "https://ko.wikipedia.org/wiki/강화_부근리_지석묘",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "history",
+    "museum"
+   ],
+   "why": "Green rice in summer's start, gold in autumn."
+  },
+  {
+   "id": "ganghwa-bomunsa",
+   "en": "Bomunsa Temple, Seongmo Island",
+   "local": "석모도 보문사",
+   "he": "מקדש בומונסה באי סוקמודו",
+   "ll": [
+    37.68881,
+    126.32133
+   ],
+   "art": "palace",
+   "address": "인천광역시 강화군 삼산면 석모도 보문사",
+   "months": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 2000,
+   "fame": 4,
+   "fit": 2,
+   "rank": 8,
+   "short": "A figure carved in a cliff above the sea",
+   "desc": "Koreans come here to ask for things in prayer. The temple halls are below. Above them a huge bodhisattva (a Buddhist figure who helps people) is carved into a cliff that hangs over. The climb is steep, with 418 steps, so seeing only the lower yard is fine too. Choose a clear day.",
+   "do": [
+    {
+     "t": "Temple yard",
+     "x": "Start with the halls and the shrine in a cave, then decide if you want to climb."
+    },
+    {
+     "t": "The steps",
+     "x": "Climb at your own speed, and turn to see the sea each time you stop."
+    },
+    {
+     "t": "Check the bus",
+     "x": "Go down the same way and check the bus time before you eat."
+    }
+   ],
+   "eat": [],
+   "story": "The temple says it was started in 635, under Queen Seondeok of Silla. Fishermen had pulled stones shaped like Buddha from the sea and put them in a cave. The carving in the cliff is much younger, because two monks made it in 1928. Women who hope for children still climb up to pray.",
+   "best": "A clear weekday. The light on the rock is lovely near sunset, if there is still a bus back.",
+   "tip": "Take bus 31A from Ganghwa Terminal. Ask the driver where to get off and when the last bus goes back.",
+   "skip": "Do not do the climb on icy or very hot days.",
+   "getThere": "Take a bus from Seoul to Ganghwa Terminal, then bus 31A to Seongmo Island (석모도).",
+   "hours": "9:00-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₩2,000",
+   "time": "2 hours, or a full day with travel",
+   "warn": null,
+   "sources": [
+    {
+     "title": "FAM타임스: 강화 석모도 보문사",
+     "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=705995",
+     "lang": "ko"
+    },
+    {
+     "title": "위키백과: 보문사 (강화군)",
+     "url": "https://ko.wikipedia.org/wiki/보문사_(강화군)",
+     "lang": "ko"
+    },
+    {
+     "title": "위키백과: 강화 보문사 마애관음보살좌상",
+     "url": "https://ko.wikipedia.org/wiki/강화_보문사_마애관음보살좌상",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "temple",
+    "sea"
+   ]
   },
   {
    "id": "incheon-soraepogu",
@@ -467,7 +809,6 @@
     37.39906,
     126.73925
    ],
-   "cat": "food",
    "art": "food",
    "address": "인천광역시 남동구 논현동 소래포구",
    "months": [
@@ -484,42 +825,42 @@
    "free": false,
    "fame": 4,
    "fit": 4,
-   "rank": 5,
-   "short": "Fishing port and fish market among apartment towers",
-   "desc": "Boats, mud and salted fish with tower blocks behind. Pick seafood at a stall and have a nearby restaurant cook it, then cross the old rail bridge, now for walkers only. A full seafood spread is pricey for one, so taste in small portions.",
+   "rank": 9,
+   "short": "A fishing port and fish market between tall buildings",
+   "desc": "You see boats, mud and salted fish, with tall apartment buildings behind. Choose seafood at a stall and a restaurant nearby will cook it. Then cross the old train bridge, which is now for walkers only. A big seafood meal is expensive for one person, so try small amounts.",
    "do": [
     {
      "t": "Price first",
-     "x": "Compare the rows, and ask the price by weight before anything goes in a bag."
+     "x": "Compare the rows, and ask the price by weight before anything goes into a bag."
     },
     {
      "t": "Salted shrimp",
-     "x": "Peek into the barrels of saeujeot (새우젓), which goes into kimchi."
+     "x": "Look into the barrels of saeujeot (새우젓, tiny salted shrimp), which goes into kimchi."
     },
     {
      "t": "Bridge and museum",
-     "x": "Cross 소래철교 to the little Sorae history museum, ₩500."
+     "x": "Cross 소래철교 to the small Sorae history museum, ₩500."
     }
    ],
    "eat": [
     {
      "name": "Blue crab",
      "local": "꽃게",
-     "x": "Seasonal, mainly spring. Ask the price per kilo."
+     "x": "It has a season, mostly spring. Ask the price per kilo."
     },
     {
      "name": "Grilled prawns",
      "local": "대하",
-     "x": "Autumn's choice, easy to share."
+     "x": "The autumn choice, and easy to share."
     }
    ],
-   "story": "In the '30s the Japanese built a huge salt farm here, served by a narrow railway. After the Korean War refugees, many from Hwanghae, settled and became fishermen, and from the '70s the salted shrimp grew famous. Salt is no longer made, and the narrow line closed in 1995.",
-   "best": "A weekday lunch, or afternoon until sunset on the bridge. Autumn weekends are very busy.",
-   "tip": "The market has a name for overcharging. The Sorae museum opens 10:00-18:00, last entry 17:00, closed Mondays.",
-   "skip": "Sitting down with whoever tugs your sleeve.",
-   "getThere": "Suin-Bundang Line to Soraepogu (소래포구), then a short walk.",
+   "story": "In the 1930s the Japanese built a huge salt farm here, with a narrow railway. After the Korean War refugees settled here, many from Hwanghae, and became fishermen. From the 1970s the salted shrimp became famous. Salt is not made here now, and the narrow train line closed in 1995.",
+   "best": "Lunch on a weekday, or the afternoon until sunset on the bridge. Autumn weekends are very busy.",
+   "tip": "The market is known for asking too much money. The Sorae museum is open 10:00-18:00, the last entry is 17:00, and it is closed on Mondays.",
+   "skip": "Do not sit down with a seller who pulls your sleeve.",
+   "getThere": "Take the Suin-Bundang Line to Soraepogu (소래포구), then walk a short way.",
    "hours": null,
-   "closed": "Sorae history museum only: Mondays",
+   "closed": "Only the Sorae history museum closes, on Mondays",
    "closedDays": [
     {
      "d": 1,
@@ -556,159 +897,89 @@
     "by": "official",
     "url": "https://www.namdongcf.or.kr/user/contents.php?sq=73",
     "title": "남동문화재단: 소래역사관 기본정보"
-   }
+   },
+   "cats": [
+    "food",
+    "sea"
+   ]
   },
   {
-   "id": "ganghwa-bomunsa",
-   "en": "Bomunsa Temple, Seongmo Island",
-   "local": "석모도 보문사",
-   "he": "מקדש בומונסה באי סוקמודו",
+   "id": "incheon-bupyeong",
+   "en": "Bupyeong Underground Shopping Mall",
+   "local": "부평지하상가",
+   "he": "המבוך התת-קרקעי של בופיאונג",
    "ll": [
-    37.68881,
-    126.32133
+    37.4899,
+    126.72298
    ],
-   "cat": "history",
-   "art": "palace",
-   "address": "인천광역시 강화군 삼산면 석모도 보문사",
+   "art": "food",
+   "address": "인천광역시 부평구 대로 지하 69, 부평역",
    "months": [
-    4,
-    5,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": false,
-   "amount": 2000,
-   "fame": 4,
-   "fit": 2,
-   "rank": 6,
-   "short": "Cliff-carved Buddhist figure high above the sea",
-   "desc": "Koreans come here to ask for things. Temple halls sit below, and above them a huge bodhisattva is carved into an overhanging cliff. It is a steep climb of 418 steps, so the lower courtyard alone is a fine option. Choose a clear day.",
-   "do": [
-    {
-     "t": "Temple courtyard",
-     "x": "Start with the halls and the cave shrine, then decide about climbing."
-    },
-    {
-     "t": "The steps",
-     "x": "Climb at your pace and turn to see the sea at each stop."
-    },
-    {
-     "t": "Check the bus",
-     "x": "Go down the same way and confirm the bus time before eating."
-    }
-   ],
-   "eat": [],
-   "story": "Temple tradition says it was founded in 635, under Queen Seondeok of Silla, after fishermen pulled Buddha-shaped stones from the sea and set them in a cave. The cliff carving is far younger: two monks made it in 1928. Women hoping for children still climb up to pray.",
-   "best": "A clear weekday. The light on the rock is lovely towards sunset, if a bus back still runs.",
-   "tip": "Take bus 31A from Ganghwa Terminal and ask the driver where to get off and when the last bus returns.",
-   "skip": "The climb on icy or very hot days.",
-   "getThere": "Bus from Seoul to Ganghwa Terminal, then bus 31A to Seongmo Island (석모도).",
-   "hours": "9:00-18:00",
-   "closed": null,
-   "closedDays": [],
-   "price": "₩2,000",
-   "time": "2 hours, a full day with travel",
-   "warn": null,
-   "sources": [
-    {
-     "title": "FAM타임스: 강화 석모도 보문사",
-     "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=705995",
-     "lang": "ko"
-    },
-    {
-     "title": "위키백과: 보문사 (강화군)",
-     "url": "https://ko.wikipedia.org/wiki/보문사_(강화군)",
-     "lang": "ko"
-    },
-    {
-     "title": "위키백과: 강화 보문사 마애관음보살좌상",
-     "url": "https://ko.wikipedia.org/wiki/강화_보문사_마애관음보살좌상",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "ganghwa-jeondeungsa",
-   "en": "Jeondeungsa Temple",
-   "local": "전등사",
-   "he": "מקדש ג'אונדונגסה",
-   "ll": [
-    37.63197,
-    126.48465
-   ],
-   "cat": "history",
-   "art": "palace",
-   "address": "인천광역시 강화군 길상면 전등사로 37-41",
-   "months": [
+    1,
+    2,
     3,
     4,
     5,
     6,
+    7,
+    8,
     9,
     10,
-    11
+    11,
+    12
    ],
-   "rain": false,
+   "rain": true,
    "quiet": true,
-   "free": true,
+   "free": false,
    "fame": 3,
-   "fit": 4,
-   "rank": 7,
-   "short": "Old island temple with a mysterious carved figure",
-   "desc": "A temple among trees inside a ring of ancient wall, about ten minutes on foot from the south gate car park, with no serious climbing. Under the main hall's eaves a naked woman holds up the roof. Entry is free, and autumn foliage is lovely.",
+   "fit": 3,
+   "rank": 10,
+   "short": "About 1,400 shops under a train station",
+   "desc": "There are endless corridors of clothes, socks, phone cases, earrings and skin care products. Young local people shop here more than tourists. It is useful when the season changes and you need something cheap, or in the rainy season or on very cold days. There is no story here and no fresh air.",
    "do": [
     {
-     "t": "South gate",
-     "x": "Enter through Jonghaeru, the wall gate where troops fought in 1866."
+     "t": "Remember your exit",
+     "x": "Take a photo of the first exit sign before you walk on."
     },
     {
-     "t": "Carved figures",
-     "x": "At Daeungbojeon, circle all four corners. Legend says a carpenter punished a runaway lover; some say it is a monkey."
+     "t": "Compare first",
+     "x": "Walk a few corridors, because the same thing has different prices."
     },
     {
-     "t": "Archive site",
-     "x": "See where the records store stood and look down on the temple."
+     "t": "Go up after",
+     "x": "Go up at the station for fresh air and something hot."
     }
    ],
-   "eat": [
-    {
-     "name": "Jeotguk galbi",
-     "local": "젓국갈비",
-     "x": "Pork ribs seasoned with fermented seafood, near the south car park."
-    }
-   ],
-   "story": "Tradition says a monk named Ado founded a temple here in 381. Goryeo kings, ruling from Ganghwa during the Mongol invasions, built a palace beside it, and a queen's gift in 1282 gave it its name. It guarded Joseon records from 1660, and soldiers saved them from French forces in 1866.",
-   "best": "Late October for the colour, ideally not a weekend.",
-   "tip": "Leave Seoul in the morning, especially in winter. Look for the figure yourself before reading the sign.",
-   "skip": null,
-   "getThere": "Bus to Ganghwa Terminal, then a county bus to Jeondeungsa. About 90 minutes to 2 hours from Seoul; local buses are infrequent.",
-   "hours": "8:00-18:30 in summer, 8:30-18:00 in winter",
+   "eat": [],
+   "story": "Bupyeong is a busy place where lines between Seoul and Incheon meet, and the mall spreads under the station. In 2014 it became a world record for the most underground shops in one area. Now it is also called Modoo Mall and has over 1,400 shops, so even local people lose their exit.",
+   "best": "A weekday afternoon. Each shop has its own hours, about 10:00-22:00.",
+   "tip": "Carry a little cash, because very small stalls sometimes like it better. Check the price tag before you get excited.",
+   "skip": "Do not buy in the first shop.",
+   "getThere": "Take Line 1 to Bupyeong (부평역). The mall is under the station.",
+   "hours": "10:00-22:00, different for each shop",
    "closed": null,
    "closedDays": [],
-   "price": "Free",
-   "time": "1 hour",
+   "price": null,
+   "time": "1 to 2 hours",
    "warn": null,
    "sources": [
     {
-     "title": "강화도 당일치기 코스 가이드",
-     "url": "https://travelmapjourney.com/ganghwado-day-trip-course/",
+     "title": "ktriptips: 부평지하상가",
+     "url": "https://www.ktriptips.com/kor/shopping/2021033",
      "lang": "ko"
     },
     {
-     "title": "Trvlogue: 강화도 당일 여행",
-     "url": "https://www.trvlogue.com/ko/ganghwa-island-day-trip",
+     "title": "위키백과: 부평모두몰",
+     "url": "https://ko.wikipedia.org/wiki/부평모두몰",
      "lang": "ko"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "shopping"
+   ]
   },
   {
    "id": "ganghwa-goryeogung",
@@ -719,7 +990,6 @@
     37.7514,
     126.48513
    ],
-   "cat": "history",
    "art": "palace",
    "address": "인천광역시 강화군 강화읍 관청리",
    "months": [
@@ -735,29 +1005,29 @@
    "free": false,
    "fame": 3,
    "fit": 4,
-   "rank": 8,
-   "short": "Lost palace site and a hanok church",
-   "desc": "Don't expect a palace: mostly Joseon government buildings, a bell and a rebuilt royal library on a steepish slope. Below is the real treat, an Anglican church that looks like a temple outside and a basilica inside. Short on energy? Skip the climb.",
+   "rank": 11,
+   "short": "A lost palace site and a hanok-style church",
+   "desc": "Do not expect a palace. You see mostly Joseon government buildings, a bell and a rebuilt royal library on a slope that is a bit steep. The real treat is below. It is an Anglican church that looks like a temple outside and like an old church hall (basilica) inside. If you have little energy, skip the climb.",
    "do": [
     {
      "t": "Palace site",
-     "x": "Wander among the governor's building, the bell and the rebuilt library."
+     "x": "Walk between the governor's building, the bell and the rebuilt library."
     },
     {
      "t": "Ganghwa church",
-     "x": "Enter through both gates and circle the building before peeking inside."
+     "x": "Go in through both gates and walk around the building before you look inside."
     },
     {
-     "t": "King's old house",
-     "x": "Look into Yongheunggung, home of a farm boy who became King Cheoljong."
+     "t": "The king's old house",
+     "x": "Look into Yongheunggung, the home of a farm boy who became King Cheoljong."
     }
    ],
    "eat": [],
-   "story": "In 1232 the Goryeo court fled the Mongols to Ganghwa and stayed 39 years. When the kings went back in 1270, the Mongols demanded the palace and walls be destroyed. Joseon later built a royal library here, which French troops burned in 1866, taking books. The church dates from 1900.",
+   "story": "In 1232 the Goryeo court escaped from the Mongols to Ganghwa and stayed for 39 years. When the kings went back in 1270, the Mongols demanded that the palace and walls be destroyed. Later the Joseon kings built a royal library here. French soldiers burned it in 1866 and took books. The church is from 1900.",
    "best": "A weekday morning. A night festival in town changes the area completely.",
-   "tip": "The church is active: look from outside during services and speak quietly, even in the yard.",
+   "tip": "The church is still in use. During prayers look from outside, and speak quietly even in the yard.",
    "skip": null,
-   "getThere": "Bus to Ganghwa Terminal, then a local bus or short taxi to 고려궁지입구 and a few hundred metres uphill.",
+   "getThere": "Take a bus to Ganghwa Terminal. Then take a local bus or a short taxi to 고려궁지입구 and walk a few hundred metres uphill.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -783,260 +1053,21 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "incheon-sinpo-market",
-   "en": "Sinpo International Market",
-   "local": "신포국제시장",
-   "he": "שוק שינפו",
-   "ll": [
-    37.47115,
-    126.62806
-   ],
-   "cat": "food",
-   "art": "food",
-   "address": "인천광역시 제물포구 신포동",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "fame": 3,
-   "fit": 4,
-   "rank": 9,
-   "short": "Small covered market for sticky chicken and noodles",
-   "desc": "A good end to a port day: a small covered market where most things can be taken away. It is known for dakgangjeong, sticky sweet-spicy fried chicken, hollow bread and jjolmyeon, chewy cold noodles. Much smaller than Seoul's Gwangjang, so choosing is easy.",
-   "do": [
-    {
-     "t": "First lap",
-     "x": "Walk the whole market before buying and see where the queue is."
-    },
-    {
-     "t": "Box of chicken",
-     "x": "Buy the smallest dakgangjeong size. It is good cold too."
-    },
-    {
-     "t": "Side dish stalls",
-     "x": "Look at the banchan and vegetable side that serves the neighbourhood."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Dakgangjeong",
-     "local": "닭강정",
-     "x": "From the central stalls, boxed to go."
-    },
-    {
-     "name": "Jjolmyeon",
-     "local": "쫄면",
-     "x": "Cold noodles in spicy sauce. This is one birthplace of the dish."
-    },
-    {
-     "name": "Coloured dumplings",
-     "local": "오색만두",
-     "x": "Another dish linked to the market."
-    }
-   ],
-   "story": "When the Chinese got their concession in 1884, farmers from Shandong came too, growing and selling vegetables here. They brought onions, carrots and tomatoes, then barely grown in Korea. It became a permanent market only in 1970, declined when city hall moved away, and Chinatown tourism brought crowds back.",
-   "best": "A weekday afternoon. At weekends the well-known chicken shops have queues.",
-   "tip": "Jjolmyeon is properly spicy. Ask for the sauce on the side and add it slowly.",
-   "skip": null,
-   "getThere": "Walk from Chinatown or the old quarter, or from Dongincheon station on Line 1.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "1 hour",
-   "warn": null,
-   "sources": [
-    {
-     "title": "VisitKorea: Incheon Walking Tour, Old City Streets",
-     "url": "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=600841",
-     "lang": "en"
-    },
-    {
-     "title": "경인일보: 신포국제시장, K-관광 마켓 재선정",
-     "url": "https://www.kyeongin.com/article/1761456",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "incheon-bupyeong",
-   "en": "Bupyeong Underground Shopping Mall",
-   "local": "부평지하상가",
-   "he": "המבוך התת-קרקעי של בופיאונג",
-   "ll": [
-    37.4899,
-    126.72298
-   ],
-   "cat": "shop",
-   "art": "food",
-   "address": "인천광역시 부평구 대로 지하 69, 부평역",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": true,
-   "quiet": true,
-   "free": false,
-   "fame": 3,
-   "fit": 3,
-   "rank": 10,
-   "short": "About 1,400 shops under a train station",
-   "desc": "Endless corridors of clothes, socks, phone cases, earrings and skincare, shopped by young locals more than tourists. Handy when the season changes and you need something cheap, or in monsoon or deep cold. There is no story and no air.",
-   "do": [
-    {
-     "t": "Note your exit",
-     "x": "Photograph the first exit sign before you move on."
-    },
-    {
-     "t": "Compare first",
-     "x": "Walk a few corridors; the same item appears at different prices."
-    },
-    {
-     "t": "Surface after",
-     "x": "Go up by the station for air and something hot."
-    }
-   ],
-   "eat": [],
-   "story": "Bupyeong is a busy junction between Seoul and Incheon, and the mall spreads beneath its station. In 2014 it was registered as a world record for the most underground shops in one area. Now also called Modoo Mall, it has over 1,400, so even locals lose their exit.",
-   "best": "A weekday afternoon. Shops keep their own hours, roughly 10:00-22:00.",
-   "tip": "Carry a little cash, which tiny stalls sometimes prefer. Check the price tag before getting excited.",
-   "skip": "Buying in the first shop.",
-   "getThere": "Line 1 to Bupyeong (부평역). The mall is under the station.",
-   "hours": "10:00-22:00, varies by shop",
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "1 to 2 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "ktriptips: 부평지하상가",
-     "url": "https://www.ktriptips.com/kor/shopping/2021033",
-     "lang": "ko"
-    },
-    {
-     "title": "위키백과: 부평모두몰",
-     "url": "https://ko.wikipedia.org/wiki/부평모두몰",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "incheon-gaehang",
-   "en": "Gaehangjang Open Port Area",
-   "local": "개항장 거리",
-   "he": "רובע הנמל הישן",
-   "ll": [
-    37.47297,
-    126.62115
-   ],
-   "cat": "history",
-   "art": "food",
-   "address": "인천광역시 제물포구 개항장 일대",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    1,
-    2,
-    12
-   ],
-   "rain": true,
-   "quiet": false,
-   "free": false,
-   "fame": 3,
-   "fit": 4,
-   "rank": 11,
-   "short": "Old port buildings turned into small museums",
-   "desc": "Late 19th century banks and offices are now small museums and galleries, so go into what interests you. A route of about 1.5 kilometres links the fairytale mural village, Chinatown, this quarter and Sinpo Market. Expect buildings as the exhibit, not big collections.",
-   "do": [
-    {
-     "t": "Architecture museum",
-     "x": "Start here: the maps and models explain the whole street."
-    },
-    {
-     "t": "Former banks",
-     "x": "Step into the open buildings for safes, high ceilings and original windows."
-    },
-    {
-     "t": "Heritage night",
-     "x": "In June and September: tours, media shows and free entry to the main museums."
-    }
-   ],
-   "eat": [],
-   "story": "Until 1883 Jemulpo was a small place on the shore. Then an agreement on foreign concessions was signed, and soon there was a Japanese consulate, a Chinese office, a telegraph line to China and trading houses. This is where Korea met the outside world, not entirely by choice.",
-   "best": "A weekday in museum hours, or a heritage night afternoon that runs into dark.",
-   "tip": "Check the heritage night dates before fixing your day. Works fine in light rain if you start indoors.",
-   "skip": null,
-   "getThere": "Line 1 to Incheon station, then a few minutes on foot through Chinatown.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "2 to 3 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "인천광역시 굿모닝인천: 개항장 일대",
-     "url": "https://www.incheon.go.kr/goodmorning/GOOD010301/view?nttNo=2042510",
-     "lang": "ko"
-    },
-    {
-     "title": "VisitKorea: Incheon Walking Tour, Old City Streets",
-     "url": "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=600841",
-     "lang": "en"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "palace",
+    "history"
+   ]
   },
   {
    "id": "ganghwa-joyang",
    "en": "Joyang Bangjik Cafe",
    "local": "조양방직",
-   "he": "ג'ויאנג בנגג'יק: קפה במפעל טקסטיל",
+   "he": "ג׳ויאנג בנגג׳יק: קפה במפעל טקסטיל",
    "ll": [
     37.74671,
     126.48116
    ],
-   "cat": "cafe",
    "art": "cafe",
    "address": "인천광역시 강화군 강화읍 향나무길5번길 12",
    "months": [
@@ -1046,6 +1077,8 @@
     4,
     5,
     6,
+    7,
+    8,
     9,
     10,
     11,
@@ -1058,43 +1091,43 @@
    "fame": 3,
    "fit": 3,
    "rank": 12,
-   "short": "Huge antique-filled cafe in an old mill",
-   "desc": "A 1933 textile factory left empty, then turned into one of Korea's biggest and oddest factory cafes, piled with antiques from China and Europe. It is not cheap, but you get an hour of wandering, like a flea market where nothing is for sale.",
+   "short": "A huge cafe full of antiques in an old factory",
+   "desc": "A cloth factory from 1933 stood empty, and then became one of the biggest and strangest factory cafes in Korea. It is piled with old things from China and Europe. It is not cheap, but you get an hour of walking around. It is like a flea market where nothing is for sale.",
    "do": [
     {
      "t": "Order first",
-     "x": "Get your drink at the counter, then explore."
+     "x": "Get your drink at the counter, then look around."
     },
     {
      "t": "Hall by hall",
-     "x": "Look for factory remains among the furniture including a British door and a Czech train mirror."
+     "x": "Between the furniture, look for things left from the factory. There is also a British door and a mirror from a Czech train."
     },
     {
-     "t": "Far corner",
-     "x": "Sit by a window, away from the entrance."
+     "t": "The far corner",
+     "x": "Sit by a window, far from the entrance."
     }
    ],
    "eat": [
     {
      "name": "Americano",
      "local": "아메리카노",
-     "x": "₩7,000, the same as a latte."
+     "x": "It is ₩7,000, the same as a latte."
     },
     {
      "name": "Mugwort latte",
      "local": "쑥라떼",
-     "x": "A bitter green flavour tied to Ganghwa. Try it once."
+     "x": "A bitter green taste that is connected to Ganghwa. Try it once."
     }
    ],
-   "story": "It opened in 1933 as Ganghwa's first rayon factory, built with Korean money when the island was a weaving centre. When the local textile trade faded the building stood empty, until someone chose to fill it rather than knock it down. The high beams belonged to the production halls.",
-   "best": "Close to the 11:00 opening. Weekends are crowded and loud.",
-   "tip": "Check your return bus time before leaving the terminal, then wait for it in the cafe rather than at the stop.",
+   "story": "It opened in 1933 as Ganghwa's first rayon (a man-made cloth) factory. It was built with Korean money when the island was a centre of weaving. When the local cloth trade got weak, the building stood empty. Then someone decided to fill it and not to knock it down. The high beams were part of the work halls.",
+   "best": "Close to the opening at 11:00. Weekends are crowded and loud.",
+   "tip": "Check the time of your bus back before you leave the terminal. Then wait for it in the cafe, not at the stop.",
    "skip": null,
-   "getThere": "Bus from Seoul to Ganghwa Terminal, then a short taxi.",
-   "hours": "Weekdays 11:00-20:00, weekends 11:00-21:00",
+   "getThere": "Take a bus from Seoul to Ganghwa Terminal, then a short taxi.",
+   "hours": "11:00-20:00 on weekdays and 11:00-21:00 on weekends",
    "closed": null,
    "closedDays": [],
-   "price": "Americano ₩7,000",
+   "price": "An Americano is ₩7,000",
    "time": "1 hour",
    "warn": null,
    "sources": [
@@ -1111,7 +1144,100 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "cafe"
+   ]
+  },
+  {
+   "id": "ganghwa-daeryong-market",
+   "en": "Gyodong Daeryong Market",
+   "local": "교동 대룡시장",
+   "he": "שוק דאריונג באי קיודונג",
+   "ll": [
+    37.78229,
+    126.28068
+   ],
+   "art": "food",
+   "address": "인천광역시 강화군 교동면 대룡리 462-1",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 13,
+   "short": "A small refugee market near the North Korean border",
+   "desc": "There are narrow alleys, old signs and food from Hwanghae (in North Korea) on an island where refugees from the North opened shops. It shows the split of Korea better than a viewpoint does. A lot of it is now decorated for visitors, so do not expect everything to be original. The visit takes a whole day.",
+   "do": [
+    {
+     "t": "Main alley",
+     "x": "Walk from one end to the other before you choose what to eat."
+    },
+    {
+     "t": "Visitor centre",
+     "x": "At 교동제비집, rent a bike for a short ride through the fields."
+    },
+    {
+     "t": "Times back",
+     "x": "Take a photo of the bus times as soon as you get off."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Bindaetteok (mung bean pancake)",
+     "local": "빈대떡",
+     "x": "A pancake made from mung beans, about ₩5,000."
+    },
+    {
+     "name": "Mugwort cake",
+     "local": "쑥개떡",
+     "x": "A green rice cake with a bitter herb, about ₩3,000."
+    },
+    {
+     "name": "Jjamppong (spicy noodle soup)",
+     "local": "짬뽕",
+     "x": "A spicy noodle soup at 대풍식당, about ₩8,000."
+    }
+   ],
+   "story": "Gyodong island looks across to Hwanghae province in North Korea. During the Korean War about 30,000 refugees came by boat, thinking they would go home soon. They opened a market like the one they left. Then the border closed. Only about 100 of them still live nearby. Long before that, kings sent royal family members here as a punishment.",
+   "best": "Morning to midday in spring or autumn. Shops are open about 9:00-18:00, and many start to close by five.",
+   "tip": "There is an army checkpoint on the way that may ask for ID. Take your passport, and your residence card when you have it.",
+   "skip": null,
+   "getThere": "Take a bus to Ganghwa Terminal, then bus 18 to Daeryong Market. It takes at least 2 hours each way, and buses on the island do not come often.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "A full day with travel",
+   "warn": "This is a border area with ID checks. Take photos only where no sign says you cannot, and do not count on the last bus.",
+   "sources": [
+    {
+     "title": "강화도 당일치기 코스 가이드",
+     "url": "https://travelmapjourney.com/ganghwado-day-trip-course/",
+     "lang": "ko"
+    },
+    {
+     "title": "브런치: 교동도 대룡시장",
+     "url": "https://brunch.co.kr/@cometyou/636",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "village",
+    "food"
+   ]
   },
   {
    "id": "incheon-emigration",
@@ -1122,7 +1248,6 @@
     37.4702,
     126.60025
    ],
-   "cat": "art",
    "art": "museum",
    "address": "인천광역시 제물포구 월미로 329",
    "months": [
@@ -1144,31 +1269,31 @@
    "free": true,
    "fame": 2,
    "fit": 4,
-   "rank": 13,
-   "short": "Free, quiet museum about Koreans who sailed away",
-   "desc": "At the far end of Wolmido, past the rides, a small city museum tells of Koreans who left from Incheon for Hawaii's plantations and Mexico's sisal fields. Usually almost empty. As a foreigner here yourself, you may find their story close.",
+   "rank": 14,
+   "short": "A free, quiet museum about Koreans who sailed",
+   "desc": "This small city museum is at the far end of Wolmido, past the rides. It tells about Koreans who left from Incheon. They worked on farms in Hawaii and in fields of sisal (a plant for rope) in Mexico. It is usually almost empty. You are a foreigner here too, so their story may feel close to you.",
    "do": [
     {
      "t": "Leaving Incheon",
-     "x": "Begin with the port and who boarded, and linger over the passengers' photos."
+     "x": "Start with the port and the people who got on the ships, and stay a while with the photos of the passengers."
     },
     {
      "t": "Hawaii and Mexico",
-     "x": "Follow plantation life in order."
+     "x": "Follow life on the farms in order."
     },
     {
-     "t": "Changing exhibition",
-     "x": "Past ones covered Koreans in Japan, Sakhalin and Germany, and overseas adoption."
+     "t": "Changing show",
+     "x": "Earlier shows were about Koreans in Japan, Sakhalin and Germany, and about adoption to other countries."
     }
    ],
    "eat": [],
-   "story": "In the early 20th century Koreans sailed from this port to work Hawaii's sugar cane and pineapple plantations, hard labour under the sun. Still they founded associations, schooled their children and sent money to the independence movement while Korea fell under Japanese rule. Others went as far as Mexico.",
-   "best": "Before Wolmido, while you still have the head for reading. Last entry is half an hour before closing.",
-   "tip": "Guided tours in Korean run at 10:30, 13:30 and 15:00. The Sea Train also rests on Mondays.",
+   "story": "In the early 20th century Koreans sailed from this port to work on sugar cane and pineapple farms in Hawaii. It was hard work in the sun. Still, they started groups, sent their children to school and sent money to the fight for freedom, while Japan took control of Korea. Others went as far as Mexico.",
+   "best": "Go before Wolmido, while your head is still fresh for reading. The last entry is half an hour before closing.",
+   "tip": "Tours with a guide in Korean are at 10:30, 13:30 and 15:00. The Sea Train also does not run on Mondays.",
    "skip": null,
-   "getThere": "Line 1 to Incheon station, then a bus or short taxi to the end of Wolmido.",
+   "getThere": "Take Line 1 to Incheon station, then a bus or short taxi to the end of Wolmido.",
    "hours": "9:00-18:00",
-   "closed": "Mondays (except holiday Mondays) and 1 January",
+   "closed": "Mondays (but open on holiday Mondays) and 1 January",
    "closedDays": [
     {
      "d": 1
@@ -1191,81 +1316,10 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "incheon-baedari",
-   "en": "Baedari Used Bookstore Alley",
-   "local": "배다리 헌책방 골목",
-   "he": "סמטת הספרים המשומשים בבאדארי",
-   "ll": [
-    37.4726,
-    126.63714
-   ],
-   "cat": "village",
-   "art": "cafe",
-   "address": "인천광역시 제물포구 배다리 헌책방골목",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    1,
-    2,
-    12
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": false,
-   "fame": 2,
-   "fit": 4,
-   "rank": 14,
-   "short": "Quiet lane of used bookshops",
-   "desc": "A few second-hand bookshops and old signs, seen in the drama Goblin (도깨비), with almost nothing staged for visitors. Add it on the way between Dongincheon station and Sinpo Market. It is not worth a trip on its own unless you love books.",
-   "do": [
-    {
-     "t": "Abel Bookshop",
-     "x": "Started in 1973 inside a church. Stacks to the ceiling; ask about old Incheon photo albums or English books."
-    },
-    {
-     "t": "Jipheonjeon",
-     "x": "See the shelves of the shop considered the city's first."
-    },
-    {
-     "t": "Old signs",
-     "x": "Walk the lane once just for the shopfronts."
-    }
-   ],
-   "eat": [],
-   "story": "After the Korean War, people stood in this ruined street selling used books from carts, how pupils and teachers in a poor city got textbooks. The carts became shops, dozens at the peak. Most have closed; long-time sellers keep the rest, including Jipheonjeon with books from the '50s.",
-   "best": "Weekday midday or afternoon. It is always quiet, so just check the shops are open.",
-   "tip": "A used Korean children's book makes good reading practice and a light souvenir.",
-   "skip": null,
-   "getThere": "Line 1 to Dongincheon or Dowon, then a short walk.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "1 hour",
-   "warn": null,
-   "sources": [
-    {
-     "title": "인천광역시 굿모닝인천: 개항장 일대",
-     "url": "https://www.incheon.go.kr/goodmorning/GOOD010301/view?nttNo=2042510",
-     "lang": "ko"
-    },
-    {
-     "title": "인천광역시 굿모닝인천: 배다리 헌책방 거리",
-     "url": "https://www.incheon.go.kr/goodmorning/GOOD010301/view?nttNo=2041668",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "museum"
+   ]
   },
   {
    "id": "ganghwa-pungmul-market",
@@ -1276,7 +1330,6 @@
     37.74143,
     126.49283
    ],
-   "cat": "food",
    "art": "food",
    "address": "인천광역시 강화군 강화읍",
    "months": [
@@ -1297,32 +1350,32 @@
    "fame": 2,
    "fit": 4,
    "rank": 15,
-   "short": "Covered market that swells on set dates",
-   "desc": "The market building opens all year, and on dates ending in 2 or 7 five-day stalls surround it. Eat upstairs, much of it from the sea; alone, order one fish dish and two snacks. Little English, so have dish names ready in Korean.",
+   "short": "A covered market that grows on set dates",
+   "desc": "The market building is open all year. On dates that end in 2 or 7, five-day market stalls stand all around it. You eat upstairs, and a lot of the food comes from the sea. If you are alone, order one fish dish and two snacks. There is little English, so have the names of dishes ready in Korean.",
    "do": [
     {
      "t": "Outdoor stalls",
-     "x": "On market days, start with a lap round the building."
+     "x": "On market days, start with a walk around the building."
     },
     {
      "t": "Turnip kimchi",
-     "x": "Taste before buying; it is spicy-sweet. Take the smallest amount, last."
+     "x": "Taste it before you buy, because it is spicy and sweet. Buy the smallest amount, and buy it last."
     },
     {
-     "t": "Upstairs lunch",
-     "x": "Pick a stall where locals are sitting."
+     "t": "Lunch upstairs",
+     "x": "Choose a stall where local people are sitting."
     }
    ],
    "eat": [
     {
      "name": "Raw bandaengi",
      "local": "밴댕이회",
-     "x": "The local little fish, on the second floor."
+     "x": "The small local fish, on the second floor."
     },
     {
      "name": "Mugwort rice cake",
      "local": "쑥떡",
-     "x": "Green rice cake from the snack stalls."
+     "x": "A green rice cake from the snack stalls. Mugwort is a bitter herb."
     },
     {
      "name": "Turnip kimchi",
@@ -1330,11 +1383,11 @@
      "x": "Take a small amount home."
     }
    ],
-   "story": "Ganghwa is a large island at the river mouth, near the capital and protected by water. Goryeo moved its government here from 1232 to 1270 during the Mongol invasions, and Joseon kings planned to flee here. Today it is known for produce and catch: turnips, small fish and herbs.",
-   "best": "Lunch on a date ending in 2 or 7. Other days are far calmer.",
-   "tip": "Tie the kimchi bag tightly and stand it upright; the smell on the train is not subtle.",
+   "story": "Ganghwa is a large island where the river meets the sea. It is near the capital and protected by water. The Goryeo government moved here from 1232 to 1270, when the Mongols attacked, and the Joseon kings planned to escape here. Today it is known for its farm food and fish: turnips, small fish and herbs.",
+   "best": "Lunch on a date that ends in 2 or 7. Other days are much calmer.",
+   "tip": "Close the kimchi bag tightly and keep it standing up, because the smell on the train is very strong.",
    "skip": null,
-   "getThere": "Bus from Seoul to Ganghwa. The market is in Ganghwa town; use your map to find it from the terminal.",
+   "getThere": "Take a bus from Seoul to Ganghwa. The market is in Ganghwa town, so use your map to find it from the terminal.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -1355,110 +1408,23 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "food"
+   ]
   },
   {
-   "id": "ganghwa-daeryong-market",
-   "en": "Gyodong Daeryong Market",
-   "local": "교동 대룡시장",
-   "he": "שוק דאריונג באי קיודונג",
+   "id": "incheon-baedari",
+   "en": "Baedari Used Bookstore Alley",
+   "local": "배다리 헌책방 골목",
+   "he": "סמטת הספרים המשומשים בבאדארי",
    "ll": [
-    37.78229,
-    126.28068
+    37.4726,
+    126.63714
    ],
-   "cat": "village",
-   "art": "food",
-   "address": "인천광역시 강화군 교동면 대룡리 462-1",
+   "art": "cafe",
+   "address": "인천광역시 제물포구 배다리 헌책방골목",
    "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "fame": 2,
-   "fit": 4,
-   "rank": 16,
-   "short": "Northern refugees' little market near the border",
-   "desc": "Narrow alleys, old signs and Hwanghae cooking on an island where refugees from the North set up shop. It shows division better than a lookout does. Much is now styled for visitors, so don't expect it all to be original. It takes a whole day.",
-   "do": [
-    {
-     "t": "Main alley",
-     "x": "Walk end to end before choosing what to eat."
-    },
-    {
-     "t": "Visitor centre",
-     "x": "At 교동제비집, rent a bike for a short loop through the fields."
-    },
-    {
-     "t": "Return timetable",
-     "x": "Photograph the bus times as soon as you get off."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Bindaetteok",
-     "local": "빈대떡",
-     "x": "Mung bean pancake, about ₩5,000."
-    },
-    {
-     "name": "Mugwort cake",
-     "local": "쑥개떡",
-     "x": "Green rice cake, about ₩3,000."
-    },
-    {
-     "name": "Jjamppong",
-     "local": "짬뽕",
-     "x": "Spicy noodle soup at 대풍식당, about ₩8,000."
-    }
-   ],
-   "story": "Gyodong faces North Korea's Hwanghae province. During the Korean War about 30,000 refugees arrived by boat, expecting to go home soon, and opened a market modelled on the one they left. The border closed. Only about 100 still live nearby. Earlier it was a place of royal exile.",
-   "best": "Morning to midday in spring or autumn. Shops run about 9:00-18:00, many winding down by five.",
-   "tip": "A military checkpoint on the way may ask for ID. Take your passport, and your residence card once you have it.",
-   "skip": null,
-   "getThere": "Bus to Ganghwa Terminal, then bus 18 to Daeryong Market. At least 2 hours each way, with infrequent island buses.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "A full day with travel",
-   "warn": "A border area with ID checks. Photograph only where no sign forbids it, and don't rely on the last bus.",
-   "sources": [
-    {
-     "title": "강화도 당일치기 코스 가이드",
-     "url": "https://travelmapjourney.com/ganghwado-day-trip-course/",
-     "lang": "ko"
-    },
-    {
-     "title": "브런치: 교동도 대룡시장",
-     "url": "https://brunch.co.kr/@cometyou/636",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "ganghwa-sochang",
-   "en": "Ganghwa Sochang Experience Center",
-   "local": "강화 소창체험관",
-   "he": "מרכז הבדים של קאנגוואה",
-   "ll": [
-    37.74386,
-    126.48686
-   ],
-   "cat": "workshop",
-   "art": "village",
-   "address": "인천광역시 강화군 강화읍 남문안길20번길 8",
-   "months": [
-    1,
-    2,
     3,
     4,
     5,
@@ -1466,61 +1432,63 @@
     9,
     10,
     11,
+    1,
+    2,
     12
    ],
-   "rain": true,
+   "rain": false,
    "quiet": true,
-   "free": true,
+   "free": false,
    "fame": 2,
-   "fit": 3,
-   "rank": 17,
-   "short": "Free little centre on the island's cotton weaving",
-   "desc": "Sochang is the thin, soft cotton once used for nappies, towels and kitchen cloths. This small centre in an old mill compound and hanok has guides, and usually a free handkerchief activity. It is about ordinary workers rather than kings.",
+   "fit": 4,
+   "rank": 16,
+   "short": "A quiet street of used bookshops",
+   "desc": "There are a few used bookshops and old signs here, which you can see in the drama Goblin (도깨비). Almost nothing is set up for visitors. Add it on your way between Dongincheon station and Sinpo Market. It is not worth a special trip unless you love books.",
    "do": [
     {
-     "t": "Guided look",
-     "x": "Ask a guide to explain. The looms are easy to follow with little Korean."
+     "t": "Abel Bookshop",
+     "x": "It started in 1973 inside a church. Books are piled up to the ceiling. Ask about old photo books of Incheon or books in English."
     },
     {
-     "t": "Handkerchief",
-     "x": "Ask at the door if the activity is running that day."
+     "t": "Jipheonjeon",
+     "x": "See the shelves of the shop that people call the first in the city."
     },
     {
-     "t": "Old hanok",
-     "x": "Sit a few minutes in the courtyard house."
+     "t": "Old signs",
+     "x": "Walk the street once just to look at the shop fronts."
     }
    ],
    "eat": [],
-   "story": "Ganghwa was a weaving island, with cloth mills in town beside the fields. One, opened in 1933, is now the big Joyang Bangjik cafe. When the local textile industry declined the mills shut, and this centre keeps the memory of the cloth, the looms and the workers.",
-   "best": "A weekday, avoiding the 12:00-13:00 lunch break.",
-   "tip": "Hanbok costs ₩3,000. Looms and tea have been paused for maintenance before. A sochang cloth is a light, quick-drying souvenir.",
+   "story": "After the Korean War, people stood in this ruined street and sold used books from carts. This is how students and teachers in a poor city got school books. The carts became shops, dozens of them at the busiest time. Most have closed. Sellers who have been here for many years keep the rest open, including Jipheonjeon, with books from the 1950s.",
+   "best": "The middle of a weekday or the afternoon. It is always quiet, so just check that the shops are open.",
+   "tip": "A used Korean children's book is good reading practice and a light souvenir.",
    "skip": null,
-   "getThere": "Bus to Ganghwa Terminal, then a short taxi to near the south gate of the town wall.",
-   "hours": "10:00-18:00",
-   "closed": "Mondays, 1 January, Seollal and Chuseok",
-   "closedDays": [
-    {
-     "d": 1
-    }
-   ],
-   "price": "Free entry",
+   "getThere": "Take Line 1 to Dongincheon or Dowon, then walk a short way.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
    "time": "1 hour",
    "warn": null,
    "sources": [
     {
-     "title": "강화군청 문화관광: 소창체험관",
-     "url": "https://www.ganghwa.go.kr/open_content/tour/trip/experience.jsp",
+     "title": "인천광역시 굿모닝인천: 개항장 일대",
+     "url": "https://www.incheon.go.kr/goodmorning/GOOD010301/view?nttNo=2042510",
      "lang": "ko"
     },
     {
-     "title": "대한민국 구석구석: 강화 1박2일 코스",
-     "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=62e63261-ae2e-40b4-99ff-f4d5b76d3e83",
+     "title": "인천광역시 굿모닝인천: 배다리 헌책방 거리",
+     "url": "https://www.incheon.go.kr/goodmorning/GOOD010301/view?nttNo=2041668",
      "lang": "ko"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "village",
+    "shopping"
+   ]
   },
   {
    "id": "incheon-script-museum",
@@ -1531,7 +1499,6 @@
     37.3947,
     126.638
    ],
-   "cat": "art",
    "art": "cafe",
    "address": "인천광역시 연수구 센트럴로 217",
    "months": [
@@ -1553,29 +1520,29 @@
    "free": true,
    "fame": 2,
    "fit": 4,
-   "rank": 18,
-   "short": "Free museum on how humans learned to write",
-   "desc": "Opened in 2023 in Songdo's park, it lines up dozens of scripts from cuneiform and hieroglyphs to Hangul, with explanations in nine languages. Your Hebrew letters have roots here to trace. Excellent for language lovers; too quiet if you want grand art.",
+   "rank": 17,
+   "short": "A free museum about how people learned writing",
+   "desc": "This museum opened in 2023 in Songdo's park. It shows dozens of kinds of writing, with texts in nine languages. You go from cuneiform (wedge-shaped writing) and Egyptian picture writing to Hangul (the Korean alphabet). Your Hebrew letters have roots here that you can follow. It is great if you love languages, but too quiet if you want big art.",
    "do": [
     {
      "t": "Flood tablet",
-     "x": "Find the clay tablet with the Atrahasis epic and compare it with the story you know."
+     "x": "Find the clay tablet with the Atrahasis story of the flood, and compare it with the story you know."
     },
     {
-     "t": "Gutenberg leaf",
-     "x": "See a page of Joshua from the Gutenberg Bible and a printed Buddhist sutra."
+     "t": "Gutenberg page",
+     "x": "See a page from the book of Joshua in the Gutenberg Bible, and a printed Buddhist text."
     },
     {
      "t": "Hangul corner",
-     "x": "Read aloud, and look for the tactile Hangul lesson text for blind readers."
+     "x": "Read aloud, and look for the Hangul lesson text that blind people can read by touch."
     }
    ],
    "eat": [],
-   "story": "Korea is proud of Hangul, a script deliberately invented in the 15th century so that ordinary people could read. From that pride came the wish to tell the story of all writing. Next to Seoul's big museums this one is small, which is part of its appeal.",
-   "best": "A rainy or scorching weekday. Last entry is 17:30.",
-   "tip": "Temporary exhibitions may charge; the permanent one is free.",
+   "story": "Korea is proud of Hangul, an alphabet made on purpose in the 15th century so that normal people could read. From this pride came the wish to tell the story of all writing. Next to the big museums in Seoul this one is small, and that is part of why it is nice.",
+   "best": "A rainy or very hot weekday. The last entry is 17:30.",
+   "tip": "Shows that are only for a short time may cost money. The main exhibition is free.",
    "skip": null,
-   "getThere": "Incheon Line 1 to Central Park. The museum is inside the park, a few hundred metres away.",
+   "getThere": "Take Incheon Line 1 to Central Park. The museum is inside the park, a few hundred metres away.",
    "hours": "10:00-18:00",
    "closed": "Mondays, 1 January, Seollal and Chuseok",
    "closedDays": [
@@ -1600,7 +1567,93 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "museum"
+   ]
+  },
+  {
+   "id": "ganghwa-sochang",
+   "en": "Ganghwa Sochang Experience Center",
+   "local": "강화 소창체험관",
+   "he": "מרכז הבדים של קאנגוואה",
+   "ll": [
+    37.74386,
+    126.48686
+   ],
+   "art": "village",
+   "address": "인천광역시 강화군 강화읍 남문안길20번길 8",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": true,
+   "fame": 2,
+   "fit": 3,
+   "rank": 18,
+   "short": "A free small centre about cotton weaving",
+   "desc": "Sochang is a thin, soft cotton cloth that people once used for baby nappies, towels and kitchen cloths. This small centre is in an old factory yard and a hanok (a traditional wooden house). It has guides, and usually a free handkerchief activity. It is about normal workers, not kings.",
+   "do": [
+    {
+     "t": "Tour with a guide",
+     "x": "Ask a guide to explain. The looms (weaving machines) are easy to understand with little Korean."
+    },
+    {
+     "t": "Handkerchief",
+     "x": "Ask at the door if the activity is on that day."
+    },
+    {
+     "t": "Old hanok",
+     "x": "Sit for a few minutes in the house with a yard."
+    }
+   ],
+   "eat": [],
+   "story": "Ganghwa was a weaving island, with cloth factories in town next to the fields. One of them, opened in 1933, is now the big Joyang Bangjik cafe. When the local cloth industry got weak, the factories closed. This centre keeps the memory of the cloth, the looms and the workers.",
+   "best": "A weekday, but not during the lunch break at 12:00-13:00.",
+   "tip": "A hanbok (traditional Korean clothes) costs ₩3,000. The looms and tea have stopped for repairs before. A sochang cloth is a light souvenir that dries fast.",
+   "skip": null,
+   "getThere": "Take a bus to Ganghwa Terminal, then a short taxi to near the south gate of the town wall.",
+   "hours": "10:00-18:00",
+   "closed": "Mondays, 1 January, Seollal (Lunar New Year) and Chuseok (the autumn harvest holiday)",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "Entry is free",
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "강화군청 문화관광: 소창체험관",
+     "url": "https://www.ganghwa.go.kr/open_content/tour/trip/experience.jsp",
+     "lang": "ko"
+    },
+    {
+     "title": "대한민국 구석구석: 강화 1박2일 코스",
+     "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=62e63261-ae2e-40b4-99ff-f4d5b76d3e83",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "workshop",
+    "museum"
+   ]
   }
  ],
  "routes": [
@@ -1619,8 +1672,8 @@
    ],
    "days": [
     {
-     "title": "The port opened in 1883",
-     "text": "Arrive on Line 1 before 12 and eat jjajangmyeon. Climb the concession steps and drop into the old quarter's museums. Graze at Sinpo in the afternoon, about a kilometre from Chinatown, and leave from Dongincheon.",
+     "title": "The port that opened in 1883",
+     "text": "Arrive on Line 1 before 12 and eat jjajangmyeon. Climb the steps between the old foreign areas and go into the museums in the old quarter. In the afternoon, try small things at Sinpo Market, about a kilometre from Chinatown. Leave from Dongincheon station.",
      "stops": [
       "incheon-chinatown",
       "incheon-gaehang",
@@ -1632,7 +1685,7 @@
   {
    "id": "ganghwa-day",
    "title": "A day in Ganghwa town",
-   "summary": "A lost palace, a hanok church, a market and a factory cafe.",
+   "summary": "A lost palace, a church in a hanok (a traditional wooden house) style, a market and a factory cafe.",
    "months": [
     4,
     5,
@@ -1643,7 +1696,7 @@
    "days": [
     {
      "title": "The town",
-     "text": "Not on a Monday, ideally on a date ending in 2 or 7. See the palace site and church, lunch at Pungmul Market, then the sochang centre and coffee at Joyang Bangjik. Cheap taxis cover any stretch.",
+     "text": "Do not go on a Monday, and try for a date that ends in 2 or 7. See the palace site and the church, and have lunch at Pungmul Market. Then go to the sochang (soft cotton cloth) centre and have coffee at Joyang Bangjik. Cheap taxis can take you between any two places.",
      "stops": [
       "ganghwa-goryeogung",
       "ganghwa-pungmul-market",
@@ -1655,8 +1708,8 @@
   },
   {
    "id": "incheon-rain",
-   "title": "Rain, freeze or mugginess",
-   "summary": "Two indoor stops, with hardly any time outside.",
+   "title": "Rain, freezing cold or sticky heat",
+   "summary": "Two indoor stops, with almost no time outside.",
    "months": [
     1,
     2,
@@ -1667,7 +1720,7 @@
    "days": [
     {
      "title": "Under a roof",
-     "text": "Not on a Monday. Spend the morning at the writing systems museum in Songdo, then ride Incheon Line 1 to Bupyeong for the underground mall. Line 1 takes you straight back to Seoul.",
+     "text": "Do not go on a Monday. Spend the morning at the museum of writing systems in Songdo. Then take Incheon Line 1 to Bupyeong for the underground mall. Line 1 takes you straight back to Seoul.",
      "stops": [
       "incheon-script-museum",
       "incheon-bupyeong"
@@ -1678,7 +1731,7 @@
   {
    "id": "incheon-two-days",
    "title": "Two days in the city",
-   "summary": "Fish and a park, then sea, emigration and books. Not on a Monday.",
+   "summary": "Fish and a park, then the sea, people who left Korea and books. Not on a Monday.",
    "months": [
     4,
     5,
@@ -1689,7 +1742,7 @@
    "days": [
     {
      "title": "Salt, fish and towers",
-     "text": "Lunch at Soraepogu fish market and walk the rail bridge. Head to Songdo, about 9 kilometres in a straight line, and stay until the lights come on. Book the observatory a day ahead.",
+     "text": "Have lunch at Soraepogu fish market and walk over the old train bridge. Go to Songdo, about 9 kilometres in a straight line, and stay until the lights come on. Book the observatory one day before.",
      "stops": [
       "incheon-soraepogu",
       "incheon-songdo-park"
@@ -1697,7 +1750,7 @@
     },
     {
      "title": "Those who left by sea",
-     "text": "Morning in the book lane, then the train to Incheon station and on to Wolmido. Visit the emigration museum first, then the promenade until sunset.",
+     "text": "Spend the morning on the book street, then take the train to Incheon station and go on to Wolmido. Visit the emigration museum first, then walk by the sea until sunset.",
      "stops": [
       "incheon-emigration",
       "incheon-wolmido",
@@ -1737,6 +1790,74 @@
    "title": "강화군청 문화관광",
    "url": "https://www.ganghwa.go.kr/open_content/tour/trip/experience.jsp",
    "lang": "ko"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Tripadvisor: Things to do in Incheon",
+   "url": "https://www.tripadvisor.com/Attractions-g297889-Activities-Incheon.html"
+  },
+  {
+   "title": "Lonely Planet: Gyeonggi-do and Incheon attractions",
+   "url": "https://www.lonelyplanet.com/south-korea/gyeonggi-do-incheon/attractions"
+  },
+  {
+   "title": "Tripadvisor: Incheon free things to do",
+   "url": "https://www.tripadvisor.com/Attractions-g297889-Activities-zft11292-Incheon.html"
+  },
+  {
+   "title": "Wikivoyage: Incheon",
+   "url": "https://en.wikivoyage.org/wiki/Incheon"
+  }
+ ],
+ "months": [
+  {
+   "adj": 0,
+   "text": "Very cold, dry and windy by the sea. Museums are the easy choice."
+  },
+  {
+   "adj": 0,
+   "text": "Still cold and mostly dry. Nights are icy, but the days slowly get longer."
+  },
+  {
+   "adj": -1,
+   "text": "Cool, windy days by the sea, with dusty, hazy air. Early flowers come late."
+  },
+  {
+   "adj": 0,
+   "text": "Cherry blossom early in the month and mild days. Crowds are big and dust can return."
+  },
+  {
+   "adj": 0,
+   "text": "Warm and pleasant, with a soft sea breeze. Lovely for Ganghwa and the islands."
+  },
+  {
+   "adj": -1,
+   "text": "Warm and damp with sea haze. The rainy season starts near the end."
+  },
+  {
+   "adj": 0,
+   "text": "The rainy season. Heavy rain and very damp sea air on many days."
+  },
+  {
+   "adj": 0,
+   "text": "Hot, humid and often rainy. The sea breeze helps only a little."
+  },
+  {
+   "adj": -1,
+   "text": "Early in the month is still humid and sticky. Later the air turns clear and fresh."
+  },
+  {
+   "adj": 0,
+   "text": "Dry, clear and mild. Ripe rice fields and autumn colour on Ganghwa."
+  },
+  {
+   "adj": 0,
+   "text": "Cool, crisp days. Autumn leaves are bright early on, then it gets cold."
+  },
+  {
+   "adj": 0,
+   "text": "Cold and dry with short days. The sea wind makes it feel colder."
   }
  ]
 }

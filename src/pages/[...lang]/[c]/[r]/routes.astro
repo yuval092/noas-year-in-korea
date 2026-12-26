@@ -1,0 +1,5 @@
+---
+import Base from '../../../../layouts/Base.astro';import Row from '../../../../components/Row.astro';import {data} from '../../../../lib/data.mjs';import {ctx} from '../../../../i18n/page.mjs';import {each} from '../../../../i18n/index.mjs';
+export const getStaticPaths=()=>each(l=>data(l).regions.map(r=>({params:{c:r.c,r:r.id},props:{r}})));const {r}=Astro.props;const {T,place}=ctx(Astro);const G=[...new Set(r.routes.map(t=>t.days.length))].sort();const N=['',T('One day'),T('Two days'),T('Three days'),T('Four days'),T('Five days')];
+---
+<Base title={T('Routes in {x}',{x:r.name})} tab="explore" back={{href:r.url,label:r.name}}><h1>{T('Ready-made routes')}</h1><p class="nm"><span>{r.name}</span></p><p class="lead">{T('One main thing a day, short walks, no car. Copy a route into your trip and change it as you like.')}</p>{G.map(n=><section class="sec"><h2>{N[n]}</h2><ul class="list pics">{r.routes.filter(t=>t.days.length===n).map(t=><li><Row href={`/routes/${r.id}/${t.id}/`} art={place(t.days[0].stops[0]).art} t={t.title} s={t.summary} c={r.c}/></li>)}</ul></section>)}</Base>

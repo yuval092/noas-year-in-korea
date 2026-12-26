@@ -12,8 +12,8 @@ export const roman=t=>t.replace(/[\uac00-\ud7a3]+/g,w=>{const c=[...w].map(x=>{c
 const tails=t=>t.replace(/[\uac00-\ud7a3]{4,}/g,w=>[w,...Array.from({length:w.length-2},(_,i)=>w.slice(i+1)).filter(x=>x.length>=2)].join(' '));
 const cjk=/[\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff]/;
 // doc: {t title, n other names, s line, g text, k kind, u url, a drawing}
-const W={Region:3.2,Country:3.4,Area:2.6,Guide:1.5,Living:1.7,Task:1.2,Place:1.25,Food:1,Route:.8,Festival:1};
-export function makeIndex(docs){const m=new MiniSearch({idField:'i',fields:['t','n','s','g'],storeFields:['t','s','k','u','a','l','c'],tokenize:tok,processTerm:w=>STOP.has(w)?null:stem(w)});m.addAll(docs.map((d,i)=>({...d,i,n:/[\uac00-\ud7a3]/.test(d.n||'')?`${d.n} ${roman(tails(d.n))}`:d.n})));return m}
+const W={Region:3.2,Country:3.4,Area:2.6,Guide:1.5,Living:1.7,Task:1.2,Place:1.25,Food:1,Route:.8,'Long trip':1.1,Festival:1};
+export function makeIndex(docs){const m=new MiniSearch({idField:'i',fields:['t','n','s','g'],storeFields:['t','s','k','u','a','l','c','x','r','f'],tokenize:tok,processTerm:w=>STOP.has(w)?null:stem(w)});m.addAll(docs.map((d,i)=>({...d,i,n:/[\uac00-\ud7a3]/.test(d.n||'')?`${d.n} ${roman(tails(d.n))}`:d.n})));return m}
 export function find(m,q){const all=tok(q).filter(w=>!STOP.has(w));if(!all.length)return[];const boost={t:6,n:4,s:2,g:1};
  const one=w=>({combineWith:'OR',boost,queries:[{queries:[w],prefix:w.length>1||cjk.test(w),fuzzy:w.length>5&&!cjk.test(w)?.2:false,processTerm:stem,tokenize:x=>[x]},...(SYN[w]||SYN[stem(w)]?[{queries:(SYN[w]||SYN[stem(w)]).map(stem),boost:{t:2.4,n:1.4,s:.9,g:.35},prefix:false}]:[])]});
  const go=c=>m.search({combineWith:c,queries:all.map(one)},{weights:{fuzzy:.25,prefix:.55}});let r=go('AND');if(!r.length)r=go('OR').slice(0,12);

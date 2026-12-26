@@ -4,14 +4,14 @@
  "area": "middle-taiwan",
  "en": "Lukang, Changhua and Yunlin",
  "local": "鹿港・彰化・北港",
- "he": "לוגאנג, צ'אנגהואה ויונלין",
+ "he": "לוגאנג, צ׳אנגהואה ויונלין",
  "pin": [
   23.88,
   120.42
  ],
  "tagline": "Brick lanes, busy Mazu temples, hand puppets and soy sauce towns",
- "intro": "Old things are still in use here: Lukang's temples, lanes and craftsmen, Changhua's good cheap eating under a giant Buddha, and farming Yunlin, rarely visited from abroad. Give Lukang and Changhua a day each, Yunlin two if you can.",
- "weather": "October to January is best, dry and mild. May to August is hot, very humid and rainy.",
+ "intro": "Old things are still in use here. You find the temples, lanes and craftsmen of Lukang and the good cheap food of Changhua under a giant Buddha. There is also the farm land of Yunlin, which few people from abroad visit. Give Lukang and Changhua one day each, and Yunlin two if you can.",
+ "weather": "October to March is dry and pleasant, though the air is damp. Late spring and summer are hot and rainy.",
  "climate": [
   [
    21.6,
@@ -75,84 +75,174 @@
   ]
  ],
  "station": {
-  "name": "צ'אנגחואה (דאצון)",
+  "name": "Changhua (Dacun), 1991-2020",
   "url": "https://en.wikipedia.org/wiki/Changhua"
  },
  "getThere": [
   {
    "from": "Seoul",
-   "how": "Fly to Taipei (Taoyuan), then high-speed train south. Get off at Taichung for Lukang, Yunlin station for Yunlin."
+   "how": "Fly to Taipei (Taoyuan), then take the high speed train south. Get off at Taichung for Lukang, and at Yunlin station for Yunlin."
   },
   {
    "from": "Taipei",
-   "how": "Regular trains reach Changhua and Douliu. High-speed trains stop at Taichung, Yunlin and Changhua, but that last one is in Tianzhong, outside town."
+   "how": "Normal trains go to Changhua and Douliu. High speed trains stop at Taichung, Yunlin and Changhua, but the Changhua station is in Tianzhong, outside the town."
   }
  ],
- "getAround": "Trains serve Changhua, Yuanlin and Douliu; buses reach Lukang and, in Yunlin, run from the HSR station or Douliu. They are not always frequent, so do one town a day.",
+ "getAround": "Trains go to Changhua, Yuanlin and Douliu. Buses go to Lukang, and in Yunlin they leave from the HSR (high speed rail) station or from Douliu. They do not always come often, so see one town a day.",
  "stay": [
   {
    "area": "Near Changhua station",
-   "why": "A cheap base, handy for trains, Lukang and food stalls. Pick a lit main street."
+   "why": "It is a cheap base, handy for trains, Lukang and food stalls. Choose a main street with good lights."
   },
   {
    "area": "Lukang",
-   "why": "Gives you the lanes evening and morning, after day visitors leave. Check the last bus."
+   "why": "You get the lanes in the evening and morning, after the day visitors leave. Check the time of the last bus."
   },
   {
    "area": "Douliu",
-   "why": "Handy for two days in Yunlin, with trains and buses to Beigang and Xiluo."
+   "why": "It is handy for two days in Yunlin, with trains, and buses to Beigang and Xiluo."
   }
  ],
  "food": [
   {
    "name": "Ba-wan",
    "local": "肉圓",
-   "text": "A sticky translucent ball with meat and sauce. Find it near Changhua station."
+   "text": "It is a sticky ball you can see through, with meat and sauce. Find it near Changhua station."
   },
   {
    "name": "Braised pork belly rice",
    "local": "爌肉飯",
-   "text": "Soy-braised pork on rice in Changhua, morning or evening depending on the stall."
+   "text": "This is pork cooked slowly in soy sauce, on rice. In Changhua it is sold in the morning or evening, depending on the stall."
   },
   {
    "name": "Thin noodle soup",
    "local": "麵線糊",
-   "text": "Thick and hot, a Lukang breakfast."
+   "text": "Thick and hot, it is a breakfast in Lukang."
   },
   {
    "name": "Meat buns",
    "local": "肉包",
-   "text": "Steamed buns with meat filling. In Lukang, take one or two for the road."
+   "text": "These are steamed buns with meat inside. In Lukang, take one or two for the road."
   },
   {
    "name": "Fried rice cake",
    "local": "煎盤粿",
-   "text": "Beigang's breakfast, only until noon."
+   "text": "This is the breakfast of Beigang, sold only until noon."
   },
   {
    "name": "Rice cake in a bowl",
    "local": "碗粿",
-   "text": "Soft and steamed, on Taiping Road in Douliu."
+   "text": "It is soft and steamed, on Taiping Road in Douliu."
   },
   {
    "name": "Black soy sauce",
    "local": "黑豆醬油",
-   "text": "Buy it in Xiluo after tasting."
+   "text": "Buy it in Xiluo after you taste it."
   }
  ],
  "places": [
   {
-   "id": "beigang-chaotian",
-   "en": "Beigang Chaotian Temple",
-   "local": "北港朝天宮",
-   "he": "מקדש צ'אוטיאן בביגאנג",
+   "id": "lukang-old-street-food",
+   "en": "Lukang Old Street Food",
+   "local": "鹿港老街小吃",
+   "he": "סיבוב אוכל בלוגאנג",
    "ll": [
-    23.56808,
-    120.30468
+    24.05455,
+    120.43469
    ],
-   "cat": "history",
+   "art": "food",
+   "address": "彰化縣鹿港鎮民族路",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 30,
+   "fame": 4,
+   "fit": 5,
+   "rank": 1,
+   "short": "Old port snacks in small cheap bowls",
+   "desc": "Eat a little, many times: thin noodle soup, dumplings you can see through, jelly ice and meat buns, mostly NT$25-40 for one person. Many old stalls are on Minzu Road and around the market, not on the old street where people take photos. Bring small notes and start early, because some close at noon.",
+   "do": [
+    {
+     "t": "Noodle soup",
+     "x": "At 王罔麵線糊, 268 民族路, a bowl is NT$30, 6:00-18:00."
+    },
+    {
+     "t": "Crystal dumplings",
+     "x": "At 漢彬水晶餃, 189 民族路, NT$40, until 13:00, closed Wednesdays."
+    },
+    {
+     "t": "Jelly ice",
+     "x": "At 發記粉粿冰 across the road, number 186, NT$30, until 17:00."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Mochi",
+     "local": "阿婆麻糬",
+     "x": "Mochi are chewy rice cakes. At 9 大明路, ten mixed pieces are NT$70, in the morning until 12:00."
+    },
+    {
+     "name": "Thick squid soup",
+     "local": "肉焿泉",
+     "x": "At 41 公園一路, NT$40, weekdays until 14:30."
+    },
+    {
+     "name": "Tapioca pearls",
+     "local": "市場粉圓伯",
+     "x": "Near 37 大明路, NT$30, Tuesday to Sunday until 13:00."
+    }
+   ],
+   "story": "Traders, porters and sailors of the port ate between jobs, and from this came small cheap dishes near the market and temples. In 1934 the Japanese made the covered main street wider, which was called the street where you see no sky. In 1986 the narrow streets next to it became the first protected area of this kind in Taiwan.",
+   "best": "Come Thursday or Friday, 9:00-12:00, when all the stalls in this list are open and it is not crowded.",
+   "tip": "Is there a long line on the tourist street? Look two streets away, where local people eat almost the same dishes on low chairs.",
+   "skip": "Do not come in the afternoon and expect everything. The mochi, tapioca and dumplings are finished.",
+   "getThere": "Take a bus to Lukang, then walk to 民族路 and the First Market (第一市場).",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Most dishes are NT$25-70",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "TVBS食尚玩家：鹿港老街市場必吃",
+     "url": "https://supertaste.tvbs.com.tw/pack/344570",
+     "lang": "zh"
+    },
+    {
+     "title": "維基百科：鹿港老街",
+     "url": "https://zh.wikipedia.org/wiki/%E9%B9%BF%E6%B8%AF%E8%80%81%E8%A1%97",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "food",
+    "village"
+   ]
+  },
+  {
+   "id": "lukang-longshan",
+   "en": "Lukang Longshan Temple",
+   "local": "鹿港龍山寺",
+   "he": "מקדש לונגשאן בלוגאנג",
+   "ll": [
+    24.05045,
+    120.43545
+   ],
    "art": "palace",
-   "address": "雲林縣北港鎮中山路178號",
+   "address": "彰化縣鹿港鎮金門街81號",
    "months": [
     10,
     11,
@@ -163,145 +253,68 @@
     4
    ],
    "rain": true,
-   "quiet": false,
+   "quiet": true,
    "free": false,
-   "fame": 5,
+   "fame": 4,
    "fit": 5,
-   "rank": 1,
-   "short": "Great Mazu temple at full volume",
-   "desc": "If Lukang is quiet art, Beigang is loud faith: pilgrims from all over Taiwan, thick incense, firecrackers and roofs crowded with decoration. Go hall by hall with the flow, give way to processions, then eat along Zhongshan Road, which runs straight from the gate.",
+   "rank": 2,
+   "short": "A calm wooden temple with a carved dome",
+   "desc": "This is a large temple of Guanyin (goddess of mercy). It has wide yards and little smoke or crowding, so you can look at wood and stone slowly. The reason to come is the dome above the theatre stage. It has eight sides and is made of small wooden brackets. People see it as the oldest and biggest of its kind left in Taiwan.",
    "do": [
     {
-     "t": "Roof and gate",
-     "x": "Look up at the coloured ceramic figures before entering."
+     "t": "Stage dome",
+     "x": "Stand right under its centre in the hall with five doors. Its shape made the actors' voices louder."
     },
     {
-     "t": "Mazu hall",
-     "x": "See her two guardians, and the Tiger God below."
+     "t": "Columns and paintings",
+     "x": "Look for stone carving, carved windows and the paintings of Guo Hsin-lin."
     },
     {
-     "t": "Rear courts",
-     "x": "Find the Guanyin hall with late 18th century dragon columns, and the hall to Mazu's parents."
+     "t": "Back hall",
+     "x": "Most visitors turn back before it, so it is the quietest part."
     }
    ],
    "eat": [
     {
-     "name": "Fried rice cake",
-     "local": "煎盤粿",
-     "x": "陳家, 84 光明路, 6:00-12:30, closed Tuesdays."
-    },
-    {
-     "name": "Duck rice",
-     "local": "鴨肉飯",
-     "x": "老受, 104 中山路, 10:30-19:00."
-    },
-    {
-     "name": "Sweet rice ball soup",
-     "local": "圓仔湯",
-     "x": "29 中山路, 11:00-22:00."
+     "name": "Meat buns",
+     "local": "阿振肉包",
+     "x": "At 71 中山路, NT$25 a bun. Open from 9:00 until evening."
     }
    ],
-   "story": "A monk named Shu Bi landed here in 1694 with a Mazu statue from Meizhou, and the story says the goddess herself ordered a temple here. It got its name in 1812. After early 20th century quakes, the rebuilding was so ornate a newspaper compared it to Japan's Nikko.",
-   "best": "Early morning, for breakfast and space. Great processions fill the town on the 19th and 20th of the third lunar month.",
-   "tip": "Firecrackers come with little warning, so carry earplugs. Give it one day and add no other town.",
-   "skip": "Arriving in the afternoon if you want the fried rice cake.",
-   "getThere": "Bus 7235 from Chiayi HSR, 台西 301 from Yunlin HSR, or 7123 and 7124 from Douliu station.",
+   "story": "People say that families who moved from Quanzhou in China brought a statue of Guanyin and put it in a hut by the river. The temple moved here in 1786 and got its shape by 1831. When Japan ruled, it became a branch of Japanese Buddhism. A fire and the 1999 earthquake damaged it, and repairs went on until 2008.",
+   "best": "Come in the morning, when light comes into the yards and the groups are not there yet.",
+   "tip": "It is full on the 19th of the second lunar (moon calendar) month and at the Lantern Festival. Repair work in 2026 may still leave parts covered.",
+   "skip": "Do not only take a photo of the gate from the street. Everything worth seeing is inside.",
+   "getThere": "Take a bus to Lukang. The stops 地藏王廟 and 市場前 are a few hundred metres away.",
    "hours": null,
    "closed": null,
    "closedDays": [],
    "price": null,
-   "time": "Half a day",
+   "time": "1 hour",
    "warn": null,
    "sources": [
     {
-     "title": "維基百科：北港朝天宮",
-     "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B8%AF%E6%9C%9D%E5%A4%A9%E5%AE%AE",
+     "title": "維基百科：鹿港龍山寺",
+     "url": "https://zh.wikipedia.org/wiki/%E9%B9%BF%E6%B8%AF%E9%BE%8D%E5%B1%B1%E5%AF%BA",
      "lang": "zh"
     },
     {
-     "title": "北港一日遊：景點與美食",
-     "url": "https://journey.tw/go-beigang/",
+     "title": "交通部觀光署：鹿港龍山寺",
+     "url": "https://taiwan.net.tw/m1.aspx?id=2156&sNo=0001016",
+     "lang": "zh"
+    },
+    {
+     "title": "TVBS食尚玩家：鹿港老街美食",
+     "url": "https://supertaste.tvbs.com.tw/pack/344570",
      "lang": "zh"
     }
    ],
    "checked": {
-    "d": "2026-12-26",
-    "by": "second",
-    "url": "https://journey.tw/go-beigang/",
-    "title": "北港一日遊：景點與美食"
-   }
-  },
-  {
-   "id": "gukeng-janfusun",
-   "en": "Janfusun Fancyworld",
-   "local": "劍湖山世界",
-   "he": "עולם ג'יאן-הו-שאן",
-   "ll": [
-    23.6186,
-    120.57724
-   ],
-   "cat": "games",
-   "art": "city",
-   "address": "雲林縣古坑鄉永光村大湖口67號",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "amount": 999,
-   "fame": 4,
-   "fit": 3,
-   "rank": 2,
-   "short": "Hill theme park with shorter queues",
-   "desc": "Looping coaster, drop tower, swinging ship, big wheel, gentle indoor rides and summer water area. It is pricey beside market wandering, and if you have done Lotte World or Everland you miss nothing, though waits are shorter. Fun with company; possibly long alone.",
-   "do": [
-    {
-     "t": "Big rides first",
-     "x": "Do the coaster and tower before queues build."
-    },
-    {
-     "t": "Indoors",
-     "x": "Move inside when it is hot or raining."
-    },
-    {
-     "t": "Big wheel last",
-     "x": "Look over the Yunlin plain towards evening."
-    }
-   ],
-   "eat": [],
-   "story": "A businessman from a Chiayi family bought an empty hill by a small lake. A scenic garden opened in 1988, took its present name in 1990 and gathered rides. In the nineties a popular television variety show was filmed in its hall, drawing a generation of Taiwanese.",
-   "best": "A weekday outside school holidays.",
-   "tip": "Allow about 20 uphill minutes from ticket office to rides, or pay for the internal shuttle. Klook sells discounts.",
-   "skip": "Arriving after 14:00 on a full ticket.",
-   "getThere": "Bus Y01 from Douliu station, or a taxi from Yunlin HSR station.",
-   "hours": "9:00-18:00",
-   "closed": null,
-   "closedDays": [],
-   "price": "Full NT$999, afternoon NT$599",
-   "time": "A full day",
-   "warn": null,
-   "sources": [
-    {
-     "title": "兔兒毛毛姊妹花：劍湖山世界2026",
-     "url": "https://bunnyann.tw/janfusun2026/",
-     "lang": "zh"
-    },
-    {
-     "title": "劍湖山世界",
-     "url": "https://zh.wikipedia.org/wiki/劍湖山世界",
-     "lang": "zh"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+    "d": "2026-12-26"
+   },
+   "cats": [
+    "temple"
+   ]
   },
   {
    "id": "lukang-tianhou",
@@ -312,7 +325,6 @@
     24.05935,
     120.43139
    ],
-   "cat": "history",
    "art": "palace",
    "address": "彰化縣鹿港鎮中山路430號",
    "months": [
@@ -332,34 +344,34 @@
    "fame": 4,
    "fit": 5,
    "rank": 3,
-   "short": "Carved Mazu temple with a matchmaking god",
-   "desc": "An old, busy temple to the sea goddess, where most visitors to Lukang begin. Look up at the carved beams, paintings, stone and wood before you approach the altar. There is also a corner for Yue Lao, the matchmaking god, if your love life needs him.",
+   "short": "A carved Mazu temple with a god of matches",
+   "desc": "This is an old, busy temple of the sea goddess, where most visitors to Lukang start. Look up at the carved beams, paintings, stone and wood before you go to the altar. There is also a corner for Yue Lao, the god who brings couples together, if your love life needs him.",
    "do": [
     {
      "t": "Gate carvings",
-     "x": "Stop at the front; the figures above the doors multiply as you get closer."
+     "x": "Stop at the front. The closer you get, the more figures you see above the doors."
     },
     {
      "t": "Mazu hall",
-     "x": "Stand to the side, keep quiet and do not photograph worshippers up close."
+     "x": "Stand to the side, be quiet and do not take close photos of people who are praying."
     },
     {
      "t": "Matchmaker corner",
-     "x": "Find Yue Lao's statue, visited mostly by young people."
+     "x": "Find the statue of Yue Lao, which mostly young people visit."
     }
    ],
    "eat": [
     {
      "name": "Tea and desserts",
      "local": "弎茶",
-     "x": "Lane 74, 中山路, in an old house. Japanese-style sweets; book ahead."
+     "x": "In an old house in Lane 74, 中山路. They serve sweets in Japanese style, and you book ahead."
     }
    ],
-   "story": "Residents built a small Mazu shrine in 1591. A statue from the mother temple on Meizhou arrived in 1683 with Admiral Shi Lang's army, and a relative asked to keep it here. He donated land in 1725, and in 1814 eight merchant guilds paid for renovation.",
-   "best": "A weekday morning, before groups fill the square.",
-   "tip": "Pilgrimage season, about February to April, is for processions and noise. Choose another time to study the carvings calmly.",
+   "story": "People who lived here built a small Mazu shrine in 1591. In 1683 a statue from the mother temple on Meizhou island came with the army of Admiral Shi Lang. One of his relatives asked to keep it here. He gave land in 1725, and in 1814 eight trade groups paid for repairs.",
+   "best": "Go on a weekday morning, before groups fill the square.",
+   "tip": "The pilgrimage (holy walk) season, about February to April, is the time for parades and noise. Choose another time if you want to study the carvings quietly.",
    "skip": null,
-   "getThere": "Train to Changhua, bus to Lukang, then walk about half a kilometre to Zhongshan Road.",
+   "getThere": "Take a train to Changhua and a bus to Lukang, then walk about half a kilometre to Zhongshan Road.",
    "hours": "6:00-22:00",
    "closed": null,
    "closedDays": [],
@@ -393,89 +405,10 @@
     "by": "official",
     "url": "https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=48",
     "title": "鹿港天后宮－臺灣宗教文化地圖"
-   }
-  },
-  {
-   "id": "lukang-longshan",
-   "en": "Lukang Longshan Temple",
-   "local": "鹿港龍山寺",
-   "he": "מקדש לונגשאן בלוגאנג",
-   "ll": [
-    24.05045,
-    120.43545
-   ],
-   "cat": "history",
-   "art": "palace",
-   "address": "彰化縣鹿港鎮金門街81號",
-   "months": [
-    10,
-    11,
-    12,
-    1,
-    2,
-    3,
-    4
-   ],
-   "rain": true,
-   "quiet": true,
-   "free": false,
-   "fame": 4,
-   "fit": 5,
-   "rank": 4,
-   "short": "Calm wooden temple with a carved dome",
-   "desc": "A large Guanyin temple with wide courtyards and little smoke or crowding, so you can study wood and stone at your own pace. The reason to come is the eight-sided bracket dome above the theatre stage, considered the earliest and largest of its kind left in Taiwan.",
-   "do": [
-    {
-     "t": "Stage dome",
-     "x": "Stand right under its centre in the five-door hall. Its shape amplified actors' voices."
-    },
-    {
-     "t": "Columns and paintings",
-     "x": "Look for stone carving, carved windows and Guo Hsin-lin's paintings."
-    },
-    {
-     "t": "Rear hall",
-     "x": "Most visitors turn back before it, so it is the quietest."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Meat buns",
-     "local": "阿振肉包",
-     "x": "71 中山路, NT$25 a bun. 9:00 until evening."
-    }
-   ],
-   "story": "Migrants from Quanzhou in China are said to have brought a Guanyin statue and housed it in a riverside hut. The temple moved here in 1786, took its form by 1831 and became a Japanese Buddhist branch under occupation. Fire and the 1999 quake damaged it; repairs ran to 2008.",
-   "best": "Morning, when light enters the courtyards and groups have not arrived.",
-   "tip": "The 19th of the second lunar month and the Lantern Festival fill it. Conservation work in 2026 may still leave parts covered.",
-   "skip": "Settling for a photo of the gate from the street. Everything worthwhile is inside.",
-   "getThere": "Bus to Lukang; stops 地藏王廟 and 市場前 are a few hundred metres away.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "1 hour",
-   "warn": null,
-   "sources": [
-    {
-     "title": "維基百科：鹿港龍山寺",
-     "url": "https://zh.wikipedia.org/wiki/%E9%B9%BF%E6%B8%AF%E9%BE%8D%E5%B1%B1%E5%AF%BA",
-     "lang": "zh"
-    },
-    {
-     "title": "交通部觀光署：鹿港龍山寺",
-     "url": "https://taiwan.net.tw/m1.aspx?id=2156&sNo=0001016",
-     "lang": "zh"
-    },
-    {
-     "title": "TVBS食尚玩家：鹿港老街美食",
-     "url": "https://supertaste.tvbs.com.tw/pack/344570",
-     "lang": "zh"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-26"
-   }
+   },
+   "cats": [
+    "temple"
+   ]
   },
   {
    "id": "changhua-bagua-buddha",
@@ -486,7 +419,6 @@
     24.07858,
     120.54887
    ],
-   "cat": "history",
    "art": "palace",
    "address": "彰化縣彰化市卦山路",
    "months": [
@@ -503,30 +435,30 @@
    "free": true,
    "fame": 4,
    "fit": 3,
-   "rank": 5,
-   "short": "23 metre seated Buddha over the city",
-   "desc": "Changhua's symbol, chocolate-coloured, free outside and in. Six floors inside show the Buddha's life, up narrow spiral stairs with no lift and little air, so two floors may be enough. A raised Skywalk of about a kilometre starts nearby through its own entrance.",
+   "rank": 4,
+   "short": "A sitting Buddha of 23 metres over the city",
+   "desc": "This is the symbol of Changhua. It is the colour of chocolate, and it is free outside and inside. Six floors inside show the life of Buddha, up narrow round stairs with no lift and little air, so two floors may be enough. A raised Skywalk of about a kilometre starts nearby and has its own entrance.",
    "do": [
     {
      "t": "Statue avenue",
-     "x": "Find the dragon, girl and nun among 32 forms of Guanyin."
+     "x": "Find the dragon, the girl and the nun among the 32 forms of Guanyin (goddess of mercy)."
     },
     {
      "t": "Inside and behind",
-     "x": "Climb a floor or two, then see the palace-style temple at the back."
+     "x": "Climb a floor or two, then see the temple in palace style at the back."
     },
     {
      "t": "Skywalk",
-     "x": "Walk a section of grated floor among the treetops, unless heights bother you."
+     "x": "Walk a part of the floor of metal bars among the tree tops, unless high places bother you."
     }
    ],
    "eat": [],
-   "story": "A Qing fort on this hill defended the city, and people fought the Japanese here in 1895. The Japanese put up a memorial to a prince, removed after the war. The Buddha, inspired by Nara and Kamakura, was begun in 1956 with donations and finished in 1961.",
-   "best": "Before 16:00, in time to go inside and then stay out as it cools.",
-   "tip": "Take a taxi up and walk down, passing near the Confucius temple and food stalls.",
-   "skip": "All six floors on a hot day. The air hardly moves.",
-   "getThere": "Infrequent short bus from Changhua station towards 八卦山, or 2 km uphill on foot; a taxi saves the climb.",
-   "hours": "Grounds always open; statue and temple about 8:00-17:30",
+   "story": "A Qing fort on this hill defended the city, and people fought the Japanese here in 1895. The Japanese built a memorial for a prince, which was removed after the war. The idea for the Buddha came from the big Buddhas in Nara and Kamakura in Japan. The work started in 1956 with money people gave, and it ended in 1961.",
+   "best": "Come before 16:00, so you have time to go inside and then stay outside while it gets cool.",
+   "tip": "Take a taxi up and walk down, past the Confucius temple and food stalls.",
+   "skip": "Do not climb all six floors on a hot day. The air almost does not move.",
+   "getThere": "A short bus goes from Changhua station towards 八卦山, but not often. It is 2 km uphill on foot, and a taxi saves the climb.",
+   "hours": "The grounds are always open. The statue and temple are open about 8:00-17:30",
    "closed": null,
    "closedDays": [],
    "price": "Free",
@@ -546,20 +478,22 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "temple"
+   ]
   },
   {
-   "id": "lukang-old-street-food",
-   "en": "Lukang Old Street Food",
-   "local": "鹿港老街小吃",
-   "he": "סיבוב אוכל בלוגאנג",
+   "id": "beigang-chaotian",
+   "en": "Beigang Chaotian Temple",
+   "local": "北港朝天宮",
+   "he": "מקדש צ׳אוטיאן בביגאנג",
    "ll": [
-    24.05455,
-    120.43469
+    23.56808,
+    120.30468
    ],
-   "cat": "food",
-   "art": "food",
-   "address": "彰化縣鹿港鎮民族路",
+   "art": "palace",
+   "address": "雲林縣北港鎮中山路178號",
    "months": [
     10,
     11,
@@ -569,72 +503,507 @@
     3,
     4
    ],
-   "rain": false,
+   "rain": true,
    "quiet": false,
    "free": false,
-   "amount": 30,
-   "fame": 4,
+   "fame": 5,
    "fit": 5,
-   "rank": 6,
-   "short": "Old port snacks in cheap small bowls",
-   "desc": "Eat a little, often: thin noodle soup, translucent dumplings, jelly ice and meat buns, mostly NT$25-40 for one person. Many old stalls are on Minzu Road and around the market, not the photographed old street. Bring small notes, and start early as some close at noon.",
+   "rank": 5,
+   "short": "A great Mazu temple, loud and full",
+   "desc": "If Lukang is quiet art, Beigang is loud faith. There are pilgrims from all over Taiwan, thick incense (scented smoke), firecrackers and roofs full of decoration. Go hall by hall with the flow, let parades pass and then eat on Zhongshan Road, which goes straight from the gate.",
    "do": [
     {
-     "t": "Noodle soup",
-     "x": "王罔麵線糊, 268 民族路, NT$30 a bowl, 6:00-18:00."
+     "t": "Roof and gate",
+     "x": "Look up at the colourful ceramic figures before you go in."
     },
     {
-     "t": "Crystal dumplings",
-     "x": "漢彬水晶餃, 189 民族路, NT$40, until 13:00, closed Wednesdays."
+     "t": "Mazu hall",
+     "x": "See her two guards, and the Tiger God below."
     },
     {
-     "t": "Jelly ice",
-     "x": "發記粉粿冰 opposite, at 186, NT$30, until 17:00."
+     "t": "Back yards",
+     "x": "Find the Guanyin (goddess of mercy) hall with dragon columns from the late 18th century, and the hall for the parents of Mazu."
     }
    ],
    "eat": [
     {
-     "name": "Mochi",
-     "local": "阿婆麻糬",
-     "x": "9 大明路, ten mixed for NT$70, mornings until 12:00."
+     "name": "Fried rice cake",
+     "local": "煎盤粿",
+     "x": "At 陳家, 84 光明路, 6:00-12:30, closed Tuesdays."
     },
     {
-     "name": "Thick squid soup",
-     "local": "肉焿泉",
-     "x": "41 公園一路, NT$40, weekdays until 14:30."
+     "name": "Duck rice",
+     "local": "鴨肉飯",
+     "x": "At 老受, 104 中山路, 10:30-19:00."
     },
     {
-     "name": "Tapioca pearls",
-     "local": "市場粉圓伯",
-     "x": "Near 37 大明路, NT$30, Tuesday to Sunday until 13:00."
+     "name": "Sweet rice ball soup",
+     "local": "圓仔湯",
+     "x": "At 29 中山路, 11:00-22:00."
     }
    ],
-   "story": "Merchants, porters and sailors of the port ate between jobs, giving rise to small cheap dishes by the market and temples. In 1934 the Japanese widened the covered main street, called the street where you see no sky. The narrow parallel streets became Taiwan's first conservation area in 1986.",
-   "best": "Thursday or Friday, 9:00-12:00, when all the listed stalls are open and it is not crowded.",
-   "tip": "Facing a long queue on the tourist street? Look two streets away, where locals eat much the same dishes on low chairs.",
-   "skip": "Arriving in the afternoon expecting everything. Mochi, tapioca and dumplings are done.",
-   "getThere": "Bus to Lukang, then walk to 民族路 and the First Market (第一市場).",
+   "story": "A monk called Shu Bi came ashore here in 1694 with a Mazu statue from Meizhou. The story says the goddess herself told people to build a temple here. It got its name in 1812. After earthquakes in the early 20th century it was built again with so much decoration that a newspaper compared it to Nikko in Japan.",
+   "best": "Come early in the morning, for breakfast and space. Great parades fill the town on the 19th and 20th of the third lunar (moon calendar) month.",
+   "tip": "Firecrackers start with little warning, so bring ear plugs. Give this place one day and do not add another town.",
+   "skip": "Do not come in the afternoon if you want the fried rice cake.",
+   "getThere": "Take bus 7235 from Chiayi HSR (high speed rail), 台西 301 from Yunlin HSR, or 7123 and 7124 from Douliu station.",
    "hours": null,
    "closed": null,
    "closedDays": [],
-   "price": "Most dishes NT$25-70",
-   "time": "2 hours",
+   "price": null,
+   "time": "Half a day",
    "warn": null,
    "sources": [
     {
-     "title": "TVBS食尚玩家：鹿港老街市場必吃",
-     "url": "https://supertaste.tvbs.com.tw/pack/344570",
+     "title": "維基百科：北港朝天宮",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B8%AF%E6%9C%9D%E5%A4%A9%E5%AE%AE",
      "lang": "zh"
     },
     {
-     "title": "維基百科：鹿港老街",
-     "url": "https://zh.wikipedia.org/wiki/%E9%B9%BF%E6%B8%AF%E8%80%81%E8%A1%97",
+     "title": "北港一日遊：景點與美食",
+     "url": "https://journey.tw/go-beigang/",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://journey.tw/go-beigang/",
+    "title": "北港一日遊：景點與美食"
+   },
+   "cats": [
+    "temple"
+   ],
+   "why": "Huge processions come in the third lunar month, usually April."
+  },
+  {
+   "id": "changhua-roundhouse",
+   "en": "Changhua Roundhouse",
+   "local": "彰化扇形車庫",
+   "he": "בית הקטרים העגול של צ׳אנגחואה",
+   "ll": [
+    24.08611,
+    120.54013
+   ],
+   "art": "train",
+   "address": "彰化縣彰化市彰美路一段1號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12,
+    5,
+    9
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 3,
+   "fit": 4,
+   "rank": 6,
+   "short": "A fan shaped engine shed with a working turntable",
+   "desc": "This is a real railway work place, not a neat museum. Engines sit in spaces that open like a fan around a turntable (a round floor that turns them). It feels like the time of steam, next to work on diesel and electric trains. If you like iron, rust and balanced shapes, you will enjoy it even if you know nothing about trains. It is free, but the hours are short.",
+   "do": [
+    {
+     "t": "Turntable",
+     "x": "Wait in the middle to see an engine being turned."
+    },
+    {
+     "t": "Engine spaces",
+     "x": "Walk along the curve and look inside."
+    },
+    {
+     "t": "Water tower",
+     "x": "Find the bullet holes from the war in the round concrete tower."
+    }
+   ],
+   "eat": [],
+   "story": "The Japanese opened it in 1922, when the coast line made Changhua a meeting point of lines. By 1933 it grew from six tracks to twelve. It was bombed in the Second World War. In 1994 train fans and local people stopped a plan to knock it down. It is the only roundhouse in Taiwan that still works.",
+   "best": "Come on a weekend at 10:00, before families, or close to 15:00 on a weekday.",
+   "tip": "Stay on the marked path and listen to the workers. 戶羽機關車園區, a small free park on the same road, is open Wednesday to Sunday.",
+   "skip": null,
+   "getThere": "Take a train to Changhua, then walk north to 彰美路, less than 1 km.",
+   "hours": "Tuesday to Friday 13:00-16:00, Saturday and Sunday 10:00-16:00",
+   "closed": "Mondays",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "Free",
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "TVBS食尚玩家：臺鐵彰化扇形車庫與周邊美食",
+     "url": "https://supertaste.tvbs.com.tw/hot/354707",
+     "lang": "zh"
+    },
+    {
+     "title": "彰化車站周邊景點與一日遊建議",
+     "url": "https://bunnyann.tw/changhua-station/",
+     "lang": "zh"
+    },
+    {
+     "title": "維基百科：彰化扇形車庫",
+     "url": "https://zh.wikipedia.org/wiki/%E5%BD%B0%E5%8C%96%E6%89%87%E5%BD%A2%E8%BB%8A%E5%BA%AB",
      "lang": "zh"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "history",
+    "fun"
+   ]
+  },
+  {
+   "id": "lukang-jiuqu-alley",
+   "en": "Lukang Jiuqu Lane",
+   "local": "九曲巷",
+   "he": "סמטאות ג׳יוצ׳ו בלוגאנג",
+   "ll": [
+    24.05423,
+    120.43454
+   ],
+   "art": "village",
+   "address": "彰化縣鹿港鎮金盛巷",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12,
+    5,
+    9
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 5,
+   "rank": 7,
+   "short": "Curving lanes in the old heart of Lukang",
+   "desc": "There is no single sight here, only walking. The lanes bend near the old market, and next to them Yaolin and Putou Streets keep low red brick houses and old shop fronts. There is no ticket and no entrance. People live here, so speak quietly and do not look into homes.",
+   "do": [
+    {
+     "t": "Cut well",
+     "x": "Near 12 Yaolin Street, see a well that the wall of a house cuts in two."
+    },
+    {
+     "t": "Shiyi Tower",
+     "x": "It is the Chen family house with a gun tower and a wall built of jars, seen from outside."
+    },
+    {
+     "t": "Breast Touching Lane",
+     "x": "摸乳巷 is so narrow that two people can hardly pass. Go when nobody is coming."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Japanese style sweets",
+     "local": "米弎豆",
+     "x": "On 民權路 by the old street. Weekdays until 17:30, weekends until 19:00."
+    },
+    {
+     "name": "Vegetarian meal",
+     "local": "掬翠拾煙",
+     "x": "At 10 金盛巷, 11:30-15:00 and 17:30-21:00."
+    }
+   ],
+   "story": "Under the Qing (the last Chinese empire), Lukang was a rich trade port. The lanes were built crooked to break the strong northeast wind of autumn and to confuse robbers. People also said evil spirits can only go straight. At the cut well, a family left half outside for neighbours who had no well.",
+   "best": "Come early on a weekday. On weekends the old street fills up, but the side lanes stay calmer.",
+   "tip": "Keep the lanes for after the temples and walk without a route. Look at the red papers on doors and the worn door steps.",
+   "skip": "Do not come before 10:30 to eat, because some shops open late.",
+   "getThere": "Take a train to Changhua and a bus to Lukang, then walk from the bus station into the lanes.",
+   "hours": "The lanes are always open",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "輕旅行：鹿港老街7個知名景點",
+     "url": "https://travel.yam.com/article/134304",
+     "lang": "zh"
+    },
+    {
+     "title": "鏡週刊：漫步鹿港小鎮一日遊",
+     "url": "https://www.mirrormedia.mg/story/20200103mkt001/",
+     "lang": "zh"
+    },
+    {
+     "title": "維基百科：九曲巷",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B9%9D%E6%9B%B2%E5%B7%B7",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "village"
+   ]
+  },
+  {
+   "id": "lukang-folk-museum",
+   "en": "Lukang Folk Arts Museum",
+   "local": "鹿港民俗文物館",
+   "he": "מוזיאון הפולקלור של לוגאנג",
+   "ll": [
+    24.05417,
+    120.43617
+   ],
+   "art": "museum",
+   "address": "彰化縣鹿港鎮館前街88號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 8,
+   "short": "A trader's mansion full of family treasures",
+   "desc": "See how the rich people of Lukang lived. It is a house that looks European. It has domes, two towers with eight sides and a French style roof, and behind it there is an old Chinese wing. Inside there is furniture, a carved red wedding bed, clothes, hair pins and makeup. There is little English, so look closely.",
+   "do": [
+    {
+     "t": "Front from the garden",
+     "x": "Look at the towers and roof before you go in."
+    },
+    {
+     "t": "Clothes halls",
+     "x": "Find the clothes with needlework, the jewellery and the wedding bed."
+    },
+    {
+     "t": "Old wing",
+     "x": "Cross to 古風樓, the old style building behind."
+    }
+   ],
+   "eat": [],
+   "story": "It was built over five years from 1914 for Koo Hsien-jung. He was one of the richest and most powerful people in Taiwan under Japan, from one of its five great families. His family gave the house and the collections in 1973, and it became the first private museum in Taiwan. A typhoon in 1986 tore off the roof.",
+   "best": "Come on a weekday afternoon, when the old street is crowded and here it is quiet.",
+   "tip": "It is good on a rainy day together with Longshan Temple.",
+   "skip": "Do not come on Mondays, when it is closed.",
+   "getThere": "It is a few minutes on foot from the old street. Get to Lukang by bus from Changhua.",
+   "hours": "9:00-17:00",
+   "closed": "Mondays",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "輕旅行：鹿港民俗文物館",
+     "url": "https://travel.yam.com/place/4050",
+     "lang": "zh"
+    },
+    {
+     "title": "鹿港民俗文物館",
+     "url": "https://zh.wikipedia.org/wiki/鹿港民俗文物館",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "museum",
+    "history"
+   ]
+  },
+  {
+   "id": "changhua-bawan-route",
+   "en": "Changhua Bawan",
+   "local": "彰化肉圓",
+   "he": "סיבוב קציצות ואורז בצ׳אנגחואה",
+   "ll": [
+    24.08226,
+    120.54115
+   ],
+   "art": "food",
+   "address": "彰化縣彰化市中正路1段494號",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 9,
+   "short": "Meat balls, pork rice and buns by the station",
+   "desc": "This is a railway town where you eat cheaply and simply. The famous dish is bawan, a sticky dumpling you can see through, made of sweet potato flour with meat and sauce. Add rice with pork belly that was cooked slowly. Some stalls work in the morning, some at lunch and some in the evening. They take cash, and you share tables.",
+   "do": [
+    {
+     "t": "Bawan",
+     "x": "At 北門口肉圓 on 中正路, every day, or at 阿三肉圓 on 三民路, Tuesday to Sunday, 10:30-19:00."
+    },
+    {
+     "t": "Kaihua Temple",
+     "x": "Take a break between dishes. It is open until 21:00."
+    },
+    {
+     "t": "Pork rice",
+     "x": "阿泉 is open until 13:30 and closes on days that are not fixed. Or go to the fish market stall from 17:00, closed Sundays."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Fried bun with pork belly",
+     "local": "扣肉饅頭",
+     "x": "At 阿貞炸饅頭, in the afternoons, NT$40."
+    },
+    {
+     "name": "Papaya milk",
+     "local": "木瓜牛乳",
+     "x": "At 彰化木瓜牛乳大王, good on a hot day."
+    }
+   ],
+   "story": "Kaihua Temple is from 1724, when Changhua became a county town of the Qing. Later the railway came, and under Japan the station joined two lines. People who passed through wanted to eat fast around the station and the temple, and they still do. They take a small plate, sit at a simple table and move on.",
+   "best": "Come at lunch time, Tuesday to Friday, then go on to the roundhouse, which opens at 13:00.",
+   "tip": "Show 肉圓 on your phone. Go to the fish market stall early in the evening, because it closes when the food is gone.",
+   "skip": "Do not order a double portion at the first stall. Bawan is heavy.",
+   "getThere": "Walk from Changhua station. Most stalls are less than 1 km away.",
+   "hours": "北門口肉圓 (中正路) is open 11:00-19:00",
+   "closed": null,
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
+   "price": null,
+   "time": "1 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "TVBS食尚玩家：臺鐵彰化扇形車庫與周邊美食",
+     "url": "https://supertaste.tvbs.com.tw/hot/354707",
+     "lang": "zh"
+    },
+    {
+     "title": "彰化車站周邊景點與一日遊建議",
+     "url": "https://bunnyann.tw/changhua-station/",
+     "lang": "zh"
+    },
+    {
+     "title": "Changhua City - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Changhua",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "food"
+   ]
+  },
+  {
+   "id": "tianwei-garden",
+   "en": "Tianwei Highway Garden",
+   "local": "田尾公路花園",
+   "he": "דרך הפרחים של טיאנוויי",
+   "ll": [
+    23.89611,
+    120.53126
+   ],
+   "art": "garden",
+   "address": "彰化縣田尾鄉民生路",
+   "months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 2,
+   "rank": 10,
+   "short": "Kilometres of working flower farms",
+   "desc": "This is not a garden with a gate but the biggest flower growing area in Taiwan, with plant farms along a few streets. It spreads over kilometres, so see one part near the visitor centre. Come if you love plants or want colour. If not, spend the day in Lukang. It is dusty in summer.",
+   "do": [
+    {
+     "t": "Visitor centre",
+     "x": "Start here to find where there are many plant farms together."
+    },
+    {
+     "t": "Minsheng Road",
+     "x": "Walk into plant farms with open gates, and ask before you go into closed glass houses."
+    },
+    {
+     "t": "By bike",
+     "x": "If you can rent one, you will see more."
+    }
+   ],
+   "eat": [],
+   "story": "People here tell about Wu Hsiu-chi, a religious man who visited temples in China more than a hundred years ago. They say he brought back seeds and plant cuttings. He and his brother grew flowers, and neighbours did the same. In 1972 the head of the county council suggested a park by the road in American style, and it was announced in 1973.",
+   "best": "Come on a morning from December to February, the most beautiful and busiest season. Weekends bring traffic jams.",
+   "tip": "Agree with your taxi on a pick up time and a clear place, such as the visitor centre.",
+   "skip": "Do not try to walk the whole area. The distances are long and there is little shade.",
+   "getThere": "Take a train to Yuanlin, or the high speed train to Changhua HSR (in Tianzhong), then a taxi.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "維基百科：田尾公路花園",
+     "url": "https://zh.wikipedia.org/wiki/%E7%94%B0%E5%B0%BE%E5%85%AC%E8%B7%AF%E8%8A%B1%E5%9C%92",
+     "lang": "zh"
+    },
+    {
+     "title": "維基百科：田尾鄉",
+     "url": "https://zh.wikipedia.org/wiki/%E7%94%B0%E5%B0%BE%E9%84%89",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "garden"
+   ],
+   "why": "Flowers are at their loveliest from December to February."
   },
   {
    "id": "yunlin-xiluo",
@@ -645,7 +1014,6 @@
     23.80194,
     120.46253
    ],
-   "cat": "village",
    "art": "lake",
    "address": "雲林縣西螺鎮延平路",
    "months": [
@@ -662,35 +1030,35 @@
    "free": false,
    "fame": 4,
    "fit": 4,
-   "rank": 7,
-   "short": "Red steel bridge and soy sauce street",
-   "desc": "A farm town with two sights within walking distance: the long red bridge over the Zhuoshui River and Yanping Old Street's Japanese-era facades. Buy thick black soy sauce here. A few hundred metres of bridge is enough; scooters, bikes and small cars use it too.",
+   "rank": 11,
+   "short": "A red steel bridge and a soy sauce street",
+   "desc": "This farm town has two sights close enough to walk between: the long red bridge over the Zhuoshui River and the house fronts from the Japanese period on Yanping Old Street. Buy thick black soy sauce here. A few hundred metres of the bridge are enough, and scooters, bikes and small cars use it too.",
    "do": [
     {
      "t": "Yanping Road",
-     "x": "Look up at the old shop names and ornament; 92 is a heritage tea shop from the thirties."
+     "x": "Look up at the old shop names and decorations. Number 92 is a protected tea shop from the 1930s."
     },
     {
      "t": "Soy sauce",
-     "x": "Taste at 丸莊, number 25, which also runs a paid workshop."
+     "x": "Taste it at 丸莊, number 25, which also runs a paid workshop."
     },
     {
      "t": "The bridge",
-     "x": "Finish there when the low sun warms the red steel."
+     "x": "End there, when the low sun warms the red steel."
     }
    ],
    "eat": [
     {
      "name": "East Market",
      "local": "西螺東市場",
-     "x": "47 延平路, 10:00-17:00, closed Monday and Tuesday."
+     "x": "At 47 延平路, 10:00-17:00, closed Monday and Tuesday."
     }
    ],
-   "story": "People once crossed on bamboo rafts or by train, stuck in floods. The Japanese began a bridge in 1938, but in 1941, with thirty piers up, the steel went to war. American aid paid for the girders a decade later; opening in 1953, it was called the world's second largest.",
-   "best": "Wednesday to Sunday afternoon.",
-   "tip": "福興宮 temple at 180 Yanping Road, open 5:00-22:00, is a shady resting spot.",
-   "skip": "Walking the whole bridge, nearly 2 km, and back. The view barely changes.",
-   "getThere": "日統 bus 7001 from Douliu, 台西 7118 from Yunlin HSR station, or 員林客運 6882 from Taichung.",
+   "story": "People once crossed the river on bamboo rafts or by train, and floods stopped them. The Japanese started a bridge in 1938, but in 1941, when thirty pillars were up, the steel went to the war. Ten years later American aid paid for the steel beams. When it opened in 1953, people called it the second biggest in the world.",
+   "best": "Come Wednesday to Sunday, in the afternoon.",
+   "tip": "福興宮 temple at 180 Yanping Road is open 5:00-22:00 and is a shady place to rest.",
+   "skip": "Do not walk the whole bridge, almost 2 km, and back. The view almost does not change.",
+   "getThere": "Take the 日統 bus 7001 from Douliu, the 台西 7118 from Yunlin HSR (high speed rail) station or the 員林客運 6882 from Taichung.",
    "hours": null,
    "closed": null,
    "closedDays": [
@@ -725,277 +1093,95 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "city",
+    "village"
+   ]
   },
   {
-   "id": "changhua-bawan-route",
-   "en": "Changhua Bawan",
-   "local": "彰化肉圓",
-   "he": "סיבוב קציצות ואורז בצ'אנגחואה",
+   "id": "gukeng-janfusun",
+   "en": "Janfusun Fancyworld",
+   "local": "劍湖山世界",
+   "he": "עולם ג׳יאן-הו-שאן",
    "ll": [
-    24.08226,
-    120.54115
+    23.6186,
+    120.57724
    ],
-   "cat": "food",
-   "art": "food",
-   "address": "彰化縣彰化市中正路1段494號",
+   "art": "city",
+   "address": "雲林縣古坑鄉永光村大湖口67號",
    "months": [
     1,
     2,
     3,
     4,
-    5,
-    6,
-    7,
-    8,
-    9,
     10,
     11,
     12
    ],
    "rain": false,
-   "quiet": true,
+   "quiet": false,
    "free": false,
-   "fame": 3,
-   "fit": 4,
-   "rank": 8,
-   "short": "Bawan, pork rice and buns by the station",
-   "desc": "A railway town where you eat cheaply and without ceremony. The known dish is bawan, a sticky translucent sweet potato flour dumpling with meat and sauce. Add slow-cooked pork belly rice. Stalls split between morning, lunch and evening, take cash and share tables.",
+   "amount": 999,
+   "fame": 4,
+   "fit": 3,
+   "rank": 12,
+   "short": "A theme park on a hill with shorter queues",
+   "desc": "It has a roller coaster with loops, a drop tower, a swinging ship and a big wheel. There are also calm rides indoors and a water area in summer. It is expensive compared with walking around markets. If you already did Lotte World or Everland (big parks in Korea), you miss nothing, but the waiting is shorter. It is fun with friends and can feel long alone.",
    "do": [
     {
-     "t": "Bawan",
-     "x": "北門口肉圓 on 中正路, daily, or 阿三肉圓 on 三民路, Tuesday to Sunday, 10:30-19:00."
+     "t": "Big rides first",
+     "x": "Do the coaster and the tower before the queues grow."
     },
     {
-     "t": "Kaihua Temple",
-     "x": "Pause between dishes; open until 21:00."
+     "t": "Indoors",
+     "x": "Go inside when it is hot or raining."
     },
     {
-     "t": "Pork rice",
-     "x": "阿泉 until 13:30, irregular closures, or the fish market stall from 17:00, closed Sundays."
+     "t": "Big wheel last",
+     "x": "Look over the flat land of Yunlin towards evening."
     }
    ],
-   "eat": [
-    {
-     "name": "Fried bun with pork belly",
-     "local": "扣肉饅頭",
-     "x": "阿貞炸饅頭, afternoons, NT$40."
-    },
-    {
-     "name": "Papaya milk",
-     "local": "木瓜牛乳",
-     "x": "彰化木瓜牛乳大王, good on a hot day."
-    }
-   ],
-   "story": "Kaihua Temple dates from 1724, when Changhua became a Qing county town. Later the railway came, and under Japan the station joined two lines. People passing through wanted to eat fast around station and temple, and they still do: small plate, simple table, move on.",
-   "best": "Lunchtime, Tuesday to Friday, then on to the roundhouse, which opens at 13:00.",
-   "tip": "Show 肉圓 on your phone. Go to the fish market stall early in the evening, as it shuts when sold out.",
-   "skip": "A double portion at the first stall. Bawan is heavy.",
-   "getThere": "On foot from Changhua station; most stalls are within 1 km.",
-   "hours": "北門口肉圓 (中正路) 11:00-19:00",
+   "eat": [],
+   "story": "A businessman from a Chiayi family bought an empty hill next to a small lake. A park with views opened in 1988, got the name it has today in 1990 and added more rides. In the 1990s a famous TV fun show was filmed in its hall, and it brought a whole generation of Taiwanese.",
+   "best": "Go on a weekday when there is no school holiday.",
+   "tip": "It is about 20 minutes uphill from the ticket office to the rides, or you can pay for the park bus. Klook sells tickets for less.",
+   "skip": "Do not come after 14:00 with a full day ticket.",
+   "getThere": "Take bus Y01 from Douliu station, or a taxi from Yunlin HSR station.",
+   "hours": "9:00-18:00",
    "closed": null,
-   "closedDays": [
-    {
-     "d": 1,
-     "part": true
-    }
-   ],
-   "price": null,
-   "time": "1 to 2 hours",
+   "closedDays": [],
+   "price": "A full ticket is NT$999, an afternoon ticket NT$599",
+   "time": "A full day",
    "warn": null,
    "sources": [
     {
-     "title": "TVBS食尚玩家：臺鐵彰化扇形車庫與周邊美食",
-     "url": "https://supertaste.tvbs.com.tw/hot/354707",
+     "title": "兔兒毛毛姊妹花：劍湖山世界2026",
+     "url": "https://bunnyann.tw/janfusun2026/",
      "lang": "zh"
     },
     {
-     "title": "彰化車站周邊景點與一日遊建議",
-     "url": "https://bunnyann.tw/changhua-station/",
-     "lang": "zh"
-    },
-    {
-     "title": "Changhua City - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Changhua",
-     "lang": "en"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "changhua-roundhouse",
-   "en": "Changhua Roundhouse",
-   "local": "彰化扇形車庫",
-   "he": "בית הקטרים העגול של צ'אנגחואה",
-   "ll": [
-    24.08611,
-    120.54013
-   ],
-   "cat": "history",
-   "art": "train",
-   "address": "彰化縣彰化市彰美路一段1號",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12,
-    5,
-    9
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": true,
-   "fame": 3,
-   "fit": 4,
-   "rank": 9,
-   "short": "Fan-shaped engine shed with working turntable",
-   "desc": "A live railway workplace, not a tidy museum: locomotives sit in bays fanned around a turntable, with steam-age atmosphere beside diesel and electric maintenance. If you like iron, rust and symmetry you will enjoy it without knowing trains. Entry is free but hours are narrow.",
-   "do": [
-    {
-     "t": "Turntable",
-     "x": "Wait at the centre to see an engine turned."
-    },
-    {
-     "t": "Engine bays",
-     "x": "Walk along the arc and look in."
-    },
-    {
-     "t": "Water tower",
-     "x": "Find the wartime bullet holes in the round concrete tower."
-    }
-   ],
-   "eat": [],
-   "story": "The Japanese opened it in 1922 when the coast line made Changhua a junction, and grew it from six tracks to twelve by 1933. It was bombed in the Second World War. Rail fans and residents stopped a planned demolition in 1994, and it is Taiwan's only working roundhouse.",
-   "best": "Weekends at 10:00, before families, or near 15:00 on a weekday.",
-   "tip": "Stay on the marked route and listen to staff. 戶羽機關車園區, a small free park on the same road, opens Wednesday to Sunday.",
-   "skip": null,
-   "getThere": "Train to Changhua, then walk north to 彰美路, under 1 km.",
-   "hours": "Tuesday to Friday 13:00-16:00, Saturday and Sunday 10:00-16:00",
-   "closed": "Mondays",
-   "closedDays": [
-    {
-     "d": 1
-    }
-   ],
-   "price": "Free",
-   "time": "1 hour",
-   "warn": null,
-   "sources": [
-    {
-     "title": "TVBS食尚玩家：臺鐵彰化扇形車庫與周邊美食",
-     "url": "https://supertaste.tvbs.com.tw/hot/354707",
-     "lang": "zh"
-    },
-    {
-     "title": "彰化車站周邊景點與一日遊建議",
-     "url": "https://bunnyann.tw/changhua-station/",
-     "lang": "zh"
-    },
-    {
-     "title": "維基百科：彰化扇形車庫",
-     "url": "https://zh.wikipedia.org/wiki/%E5%BD%B0%E5%8C%96%E6%89%87%E5%BD%A2%E8%BB%8A%E5%BA%AB",
+     "title": "劍湖山世界",
+     "url": "https://zh.wikipedia.org/wiki/劍湖山世界",
      "lang": "zh"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "lukang-folk-museum",
-   "en": "Lukang Folk Arts Museum",
-   "local": "鹿港民俗文物館",
-   "he": "מוזיאון הפולקלור של לוגאנג",
-   "ll": [
-    24.05417,
-    120.43617
-   ],
-   "cat": "history",
-   "art": "museum",
-   "address": "彰化縣鹿港鎮館前街88號",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": true,
-   "quiet": true,
-   "free": false,
-   "fame": 3,
-   "fit": 4,
-   "rank": 10,
-   "short": "Merchant mansion full of family treasures",
-   "desc": "See how Lukang's wealthy lived: a European-looking house with domes, two octagonal towers and a mansard roof, with a traditional Chinese wing behind. Inside are furniture, a carved red wedding bed, clothes, hairpins and make-up. There is little English, so look closely.",
-   "do": [
-    {
-     "t": "Front from garden",
-     "x": "Take in the towers and roof before entering."
-    },
-    {
-     "t": "Dress halls",
-     "x": "Find the embroidered clothes, jewellery and wedding bed."
-    },
-    {
-     "t": "Old wing",
-     "x": "Cross to 古風樓, the traditional building behind."
-    }
-   ],
-   "eat": [],
-   "story": "Built over five years from 1914 for Koo Hsien-jung, one of the richest and most influential people in Japanese-ruled Taiwan, from one of its five great families. His descendants donated house and collections in 1973, making Taiwan's first private museum. A 1986 typhoon tore off the roof.",
-   "best": "A weekday afternoon, when the old street is crowded and this is quiet.",
-   "tip": "Good on a rainy day together with Longshan Temple.",
-   "skip": "Mondays, when it is closed.",
-   "getThere": "A few minutes' walk from the old street; reach Lukang by bus from Changhua.",
-   "hours": "9:00-17:00",
-   "closed": "Mondays",
-   "closedDays": [
-    {
-     "d": 1
-    }
-   ],
-   "price": null,
-   "time": "1 hour",
-   "warn": null,
-   "sources": [
-    {
-     "title": "輕旅行：鹿港民俗文物館",
-     "url": "https://travel.yam.com/place/4050",
-     "lang": "zh"
-    },
-    {
-     "title": "鹿港民俗文物館",
-     "url": "https://zh.wikipedia.org/wiki/鹿港民俗文物館",
-     "lang": "zh"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "fun"
+   ]
   },
   {
    "id": "changhua-confucius",
    "en": "Changhua Confucian Temple",
    "local": "彰化孔子廟",
-   "he": "מקדש קונפוציוס של צ'אנגחואה",
+   "he": "מקדש קונפוציוס של צ׳אנגחואה",
    "ll": [
     24.07886,
     120.54339
    ],
-   "cat": "history",
    "art": "palace",
    "address": "彰化縣彰化市永福里",
    "months": [
@@ -1013,29 +1199,29 @@
    "free": false,
    "fame": 3,
    "fit": 3,
-   "rank": 11,
-   "short": "Plain, quiet temple and school from 1726",
-   "desc": "No heavy incense or painted gods: this honours a teacher, with a memorial tablet rather than a statue. Look at the two carved white stone columns, and the roofs and spacing. It does not justify a trip alone, but it is a restful pause between station and Buddha.",
+   "rank": 13,
+   "short": "A simple quiet temple and school from 1726",
+   "desc": "There is no heavy incense and no painted gods here. This place honours a teacher, with a name board for his memory and not a statue. Look at the two carved columns of white stone, and at the roofs and the space. It is not worth a trip alone, but it is a restful stop between the station and the Buddha.",
    "do": [
     {
      "t": "Outer gate",
-     "x": "Its tall posts are said by some to stand for the six arts."
+     "x": "Some people say its tall posts stand for the six arts that students learned."
     },
     {
      "t": "Main hall",
-     "x": "Find the two carved columns and calligraphy boards, one from Emperor Qianlong."
+     "x": "Find the two carved columns and the boards with beautiful writing, one of them from Emperor Qianlong."
     },
     {
-     "t": "Side wings",
-     "x": "Each stands alone, as was usual for county schools."
+     "t": "Side buildings",
+     "x": "Each one stands alone, as was normal for county schools."
     }
    ],
    "eat": [],
-   "story": "A county magistrate founded it in 1726 so local children could study and sit exams. Later it served as a Japanese school and kindergarten, and parts collapsed. In 1965 the county head wanted it moved for commercial building; protests changed the government's mind, and restoration finished in 1978.",
-   "best": "A weekday, when it is almost empty. A ceremony marks Confucius's birthday in late September.",
-   "tip": "With two hours in town: bawan by the station, a short walk here, then a taxi up the hill.",
-   "skip": "Expecting a colourful Mazu-style temple. The point here is simplicity and order.",
-   "getThere": "Walk from Changhua station into the old centre, under 1 km.",
+   "story": "The head of the county started it in 1726, so that local children could study and take exams. Later it was a Japanese school and kindergarten, and parts fell down. In 1965 the county head wanted to move it to build for business. People protested, the government changed its mind and the repairs ended in 1978.",
+   "best": "Come on a weekday, when it is almost empty. There is a ceremony for the birthday of Confucius at the end of September.",
+   "tip": "If you have two hours in town, eat bawan (meat ball) by the station. Walk a short way here and then take a taxi up the hill.",
+   "skip": "Do not expect a colourful temple like the Mazu ones. The point here is that it is simple and in order.",
+   "getThere": "Walk from Changhua station into the old centre, less than 1 km.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -1056,7 +1242,11 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "history"
+   ],
+   "why": "A ceremony for Confucius takes place in late September."
   },
   {
    "id": "yunlin-huwei-puppets",
@@ -1067,7 +1257,6 @@
     23.70954,
     120.43356
    ],
-   "cat": "art",
    "art": "museum",
    "address": "雲林縣虎尾鎮林森路一段498號",
    "months": [
@@ -1084,37 +1273,37 @@
    "free": false,
    "fame": 3,
    "fit": 4,
-   "rank": 12,
-   "short": "Hand puppets inside a former police station",
-   "desc": "Hand puppet theatre, with its heroes, fights and fans, is real popular culture in Taiwan, and Yunlin is one of its homes. Carved faces, embroidered costumes and gilded stages need no Chinese. The red brick and wood building round a courtyard is half the appeal.",
+   "rank": 14,
+   "short": "Hand puppets inside an old police station",
+   "desc": "Hand puppet theatre, with its heroes, fights and fans, is real popular culture in Taiwan, and Yunlin is one of its homes. You do not need Chinese to enjoy the carved faces, the clothes with needlework and the gold covered stages. The red brick and wood building around a yard is half of the fun.",
    "do": [
     {
      "t": "Puppet faces",
-     "x": "Tell hero from villain by colour and carving, and stay for any performance."
+     "x": "Tell the hero from the bad guy by the colour and carving, and stay if there is a show."
     },
     {
-     "t": "Courtyard",
-     "x": "See the brick arches and the old detention wing."
+     "t": "Yard",
+     "x": "See the brick arches and the old wing where people were locked up."
     },
     {
      "t": "Old station and bridge",
-     "x": "Walk south to 虎尾驛 and the old rail bridge, now a walkway."
+     "x": "Walk south to 虎尾驛 and the old train bridge, which is now a walking path."
     }
    ],
    "eat": [
     {
      "name": "Friday night market",
      "local": "拜五夜市",
-     "x": "Opposite 717 光復路, Fridays 16:00 to midnight."
+     "x": "Across from 717 光復路, Fridays 16:00 to midnight."
     }
    ],
-   "story": "Built as Japanese district offices, it housed police from 1950 to 1989. A grandson of the famous puppet family of Huang Hai-tai told of being held here three days as a teenager after a brawl. Residents later stopped a commercial redevelopment, and it became a home for puppets.",
-   "best": "Friday afternoon: museum, bridge walk, then the night market.",
-   "tip": "The Huwei sugar factory still works, so photograph from outside. Festival dates for the county's puppet event vary.",
-   "skip": "Coming on a Monday, when museum and old station are both shut.",
-   "getThere": "台西客運 bus from Yunlin HSR station to Huwei bus station, then walk.",
-   "hours": "10:00-18:00; 虎尾驛 9:00-18:00",
-   "closed": "Mondays and Tuesdays; 虎尾驛 Mondays only",
+   "story": "It was built as the district office of the Japanese, and police used it from 1950 to 1989. A grandson of the famous puppet family of Huang Hai-tai said the police held him here for three days. He was a teenager then, and it was after a street fight. Later local people stopped a plan to rebuild it for business, and it became a home for puppets.",
+   "best": "Come on a Friday afternoon: the museum, a walk on the bridge, then the night market.",
+   "tip": "The Huwei sugar factory still works, so take photos from outside. The dates of the county's puppet festival change.",
+   "skip": "Do not come on a Monday, when the museum and the old station are both closed.",
+   "getThere": "Take a 台西客運 bus from Yunlin HSR station to Huwei bus station, then walk.",
+   "hours": "10:00-18:00. 虎尾驛 is open 9:00-18:00",
+   "closed": "Mondays and Tuesdays. 虎尾驛 only on Mondays",
    "closedDays": [
     {
      "d": 1
@@ -1145,20 +1334,96 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "museum"
+   ]
   },
   {
-   "id": "lukang-jiuqu-alley",
-   "en": "Lukang Jiuqu Lane",
-   "local": "九曲巷",
-   "he": "סמטאות ג'יוצ'ו בלוגאנג",
+   "id": "lukang-craft-masters",
+   "en": "Lukang Craft Masters",
+   "local": "鹿港工藝老鋪",
+   "he": "אומני הבדיל והקטורת של לוגאנג",
    "ll": [
-    24.05423,
-    120.43454
+    24.04906,
+    120.43486
    ],
-   "cat": "village",
-   "art": "village",
-   "address": "彰化縣鹿港鎮金盛巷",
+   "art": "museum",
+   "address": "彰化縣鹿港鎮龍山街81號",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 15,
+   "short": "A family pewter workshop and an old incense house",
+   "desc": "Lukang is famous for its craftsmen, but most visitors walk past their shops. Go into two of them, the pewter (soft grey metal) workshop of the Chen family (萬能錫舖) and Shi Jin-yu incense (施金玉). Incense is scented sticks that people burn. These are family businesses, so ask before you take photos. A small pack of incense is easy to carry home.",
+   "do": [
+    {
+     "t": "Dragon candle holders",
+     "x": "Look for them in the Chen window, and see old style pieces inside."
+    },
+    {
+     "t": "Rolling incense",
+     "x": "Watch how it is done at Shi, 372 彰鹿路, Section 7."
+    },
+    {
+     "t": "Smell first",
+     "x": "Compare sandalwood and herb incense, as sticks, spirals or powder."
+    }
+   ],
+   "eat": [],
+   "story": "Chen Wan-neng learned to work with pewter from his father. When fewer people wanted pieces for temples and weddings, he added dragons shaped by hand to candle holders made in moulds. Later he made figures from old stories, and in 2012 he won a national craft prize. The Shi family says they started to roll incense in 1756.",
+   "best": "Come at noon in the middle of the week, when someone has time to explain.",
+   "tip": "You can walk into the shop, but you must arrange the studio before: 04-7777847. Closed days are different, so call before a special trip.",
+   "skip": "Do not touch the pieces in the window or take a photo of a craftsman at work without asking.",
+   "getThere": "Take a bus to Lukang. The Chen studio is on 龍山街 across from Longshan Temple. The shops on 彰鹿路 are further, so take a short taxi.",
+   "hours": "萬能錫舖 is open 8:00-17:00, with no fixed closed day. 施金玉 is open 9:00-21:00",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "自由時報玩咖：錫藝大師陳萬能",
+     "url": "https://playing.ltn.com.tw/article/737/2",
+     "lang": "zh"
+    },
+    {
+     "title": "施金玉沐香齋：鹿港百年香鋪",
+     "url": "https://pingu.blog/scy1756/",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "workshop",
+    "shopping"
+   ]
+  },
+  {
+   "id": "gukeng-huashan-coffee",
+   "en": "Huashan Coffee Street",
+   "local": "華山咖啡大街",
+   "he": "רחוב הקפה של הואה-שאן",
+   "ll": [
+    23.59553,
+    120.59889
+   ],
+   "art": "cafe",
+   "address": "雲林縣古坑鄉華山村",
    "months": [
     1,
     2,
@@ -1166,122 +1431,42 @@
     4,
     10,
     11,
-    12,
-    5,
-    9
+    12
    ],
    "rain": false,
    "quiet": false,
    "free": false,
-   "fame": 3,
-   "fit": 5,
-   "rank": 13,
-   "short": "Winding lanes in Lukang's old heart",
-   "desc": "No single sight here, just walking. Lanes bend near the old market, and Yaolin and Putou Streets next to them keep low red brick houses and old shopfronts. There is no ticket or entrance. People live here, so speak softly and do not peer in.",
+   "fame": 2,
+   "fit": 3,
+   "rank": 16,
+   "short": "Cafes on a hill with coffee grown in Taiwan",
+   "desc": "In a country of tea, Gukeng holds on to coffee. Cafes along the road have terraces over the valley and the flat land, some with plastic tables and some with nice design. There is no main sight, no ticket and no queue, only one long cup and the light that changes. If you want action, skip it.",
    "do": [
     {
-     "t": "Halved well",
-     "x": "Near 12 Yaolin Street, see a well split by a house wall."
+     "t": "Ride up",
+     "x": "Bus Y01 from Douliu ends on the street."
     },
     {
-     "t": "Shiyi Tower",
-     "x": "The Chen family house with a gun tower and a wall built of jars, seen from outside."
+     "t": "Choose a terrace",
+     "x": "Walk a little and look before you sit, and choose by the view."
     },
     {
-     "t": "Breast-Touching Lane",
-     "x": "摸乳巷 is so narrow two people struggle to pass. Go when nobody is coming."
+     "t": "Ask about the beans",
+     "x": "Check that they are local (古坑咖啡) before you pay for them as local."
     }
    ],
    "eat": [
     {
-     "name": "Japanese-style sweets",
-     "local": "米弎豆",
-     "x": "On 民權路 by the old street. Weekdays to 17:30, weekends 19:00."
-    },
-    {
-     "name": "Vegetarian meal",
-     "local": "掬翠拾煙",
-     "x": "10 金盛巷, 11:30-15:00 and 17:30-21:00."
+     "name": "Gukeng coffee",
+     "local": "古坑咖啡",
+     "x": "It is quite mild. Try the first sip without sugar."
     }
    ],
-   "story": "Under the Qing, Lukang was a rich trading port, and the lanes were built crooked to break the strong autumn north-east wind and confuse robbers; evil spirits were said to travel only straight. At the halved well, a family left half outside for neighbours without one.",
-   "best": "Early on a weekday. At weekends the old street fills, while side lanes stay calmer.",
-   "tip": "Save the lanes for after the temples and wander without a route. Red door papers and worn thresholds are worth noticing.",
-   "skip": "Coming before 10:30 to eat. Some shops open late.",
-   "getThere": "Train to Changhua, bus to Lukang, then walk from the bus station into the lanes.",
-   "hours": "Lanes always open",
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "2 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "輕旅行：鹿港老街7個知名景點",
-     "url": "https://travel.yam.com/article/134304",
-     "lang": "zh"
-    },
-    {
-     "title": "鏡週刊：漫步鹿港小鎮一日遊",
-     "url": "https://www.mirrormedia.mg/story/20200103mkt001/",
-     "lang": "zh"
-    },
-    {
-     "title": "維基百科：九曲巷",
-     "url": "https://zh.wikipedia.org/wiki/%E4%B9%9D%E6%9B%B2%E5%B7%B7",
-     "lang": "zh"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "tianwei-garden",
-   "en": "Tianwei Highway Garden",
-   "local": "田尾公路花園",
-   "he": "דרך הפרחים של טיאנוויי",
-   "ll": [
-    23.89611,
-    120.53126
-   ],
-   "cat": "photo",
-   "art": "garden",
-   "address": "彰化縣田尾鄉民生路",
-   "months": [
-    12,
-    1,
-    2,
-    3
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": false,
-   "fame": 3,
-   "fit": 2,
-   "rank": 14,
-   "short": "Miles of working flower nurseries",
-   "desc": "Not a garden with a gate but Taiwan's largest flower-growing area, with nurseries along several streets. It spreads over kilometres, so do one stretch near the visitor centre. Come if you love plants or want colour; otherwise spend the day in Lukang. Summer is dusty.",
-   "do": [
-    {
-     "t": "Visitor centre",
-     "x": "Start here to find where nurseries cluster."
-    },
-    {
-     "t": "Minsheng Road",
-     "x": "Step into nurseries with open gates; ask before entering closed greenhouses."
-    },
-    {
-     "t": "By bike",
-     "x": "If you can rent one, you will see more."
-    }
-   ],
-   "eat": [],
-   "story": "Local lore says Wu Hsiu-chi, a devout man visiting temples in China over a century ago, brought back seeds and cuttings. He and his brother grew flowers and neighbours followed. In 1972 the county assembly speaker proposed an American-style roadside park, declared in 1973.",
-   "best": "A morning from December to February, the loveliest and busiest season. Weekends bring traffic.",
-   "tip": "Agree a pickup time and a clear spot, such as the visitor centre, with your taxi.",
-   "skip": "Trying to walk the whole area. Distances are long and shade is scarce.",
-   "getThere": "Train to Yuanlin or high-speed train to Changhua HSR (in Tianzhong), then a taxi.",
+   "story": "Under Japan, about three hundred hectares of arabica (a kind of coffee) were planted on a Gukeng hill. The beans were good enough to send to the emperor. Later there was much less coffee farming. Early in this century the county brought interest back with a festival every year, and cafes on the hill followed.",
+   "best": "Come on a clear winter afternoon, when you can see far.",
+   "tip": "Take a photo of the timetable when you get off the bus, and leave before dark, when buses are very few.",
+   "skip": "Do not come on foggy days if you want the view.",
+   "getThere": "Take bus Y01 from Douliu station to 華山咖啡大街. Check the time of the bus back first.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -1290,19 +1475,102 @@
    "warn": null,
    "sources": [
     {
-     "title": "維基百科：田尾公路花園",
-     "url": "https://zh.wikipedia.org/wiki/%E7%94%B0%E5%B0%BE%E5%85%AC%E8%B7%AF%E8%8A%B1%E5%9C%92",
+     "title": "古坑鄉",
+     "url": "https://zh.wikipedia.org/wiki/古坑鄉",
      "lang": "zh"
     },
     {
-     "title": "維基百科：田尾鄉",
-     "url": "https://zh.wikipedia.org/wiki/%E7%94%B0%E5%B0%BE%E9%84%89",
+     "title": "雲林縣",
+     "url": "https://zh.wikipedia.org/wiki/雲林縣",
      "lang": "zh"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "cafe"
+   ]
+  },
+  {
+   "id": "fangyuan-oxcart",
+   "en": "Fangyuan Sea Oxen",
+   "local": "芳苑海牛採蚵",
+   "he": "עגלות השוורים של פאנגיואן",
+   "ll": [
+    23.92931,
+    120.3169
+   ],
+   "art": "sea",
+   "address": "彰化縣芳苑鄉芳苑村",
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 17,
+   "short": "Ox carts to the oyster beds at low tide",
+   "desc": "This is the most surprising trip in the area. An ox (a strong work cow) pulls your cart across huge mud flats to the oyster beds. You dig in boots and usually taste grilled oysters. This is real work, not a show. If it bothers you that an animal pulls people, skip it and do not feel bad.",
+   "do": [
+    {
+     "t": "Book by the tide",
+     "x": "Contact a company some days before to get the exact time."
+    },
+    {
+     "t": "Cart ride",
+     "x": "It is a slow, bumpy trip. Keep your phone safe from water drops."
+    },
+    {
+     "t": "Dig and taste",
+     "x": "Collect oysters with a guide, in clothes you do not mind ruining."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Oysters",
+     "local": "蚵仔",
+     "x": "They are small and sweet, the pride of this coast."
+    }
+   ],
+   "story": "Fangyuan was the second port of Lukang and a big town, until sand blocked the water channels. Then only sea, mud and oysters were left, and oxen were the only way to carry loads over the soft ground. Once more than three hundred worked here, and about ten are left. It became county heritage in 2020.",
+   "best": "Choose a low tide (when the sea goes out) in daytime, best in autumn or spring. In the middle of summer there is no shade.",
+   "tip": "You must book. 阿進帶你採蚵趣 is at 0922-617-386, in Chinese. Bring long socks, spare clothes and a coat in winter.",
+   "skip": "Do not come without booking. You will only see mud and go home.",
+   "getThere": "The 員林客運 bus does not come often, so ask the company for the time and stop. Or take a taxi from Changhua.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "Half a day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "TVBS食尚玩家：芳苑海牛採蚵",
+     "url": "https://supertaste.tvbs.com.tw/travel/344104",
+     "lang": "zh"
+    },
+    {
+     "title": "芳苑鄉",
+     "url": "https://zh.wikipedia.org/wiki/芳苑鄉",
+     "lang": "zh"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "sea",
+    "fun"
+   ],
+   "why": "Spring and autumn are easier on the open mud, without shade."
   },
   {
    "id": "beidou-bawan",
@@ -1313,7 +1581,6 @@
     23.87269,
     120.52524
    ],
-   "cat": "food",
    "art": "palace",
    "address": "彰化縣北斗鎮斗苑路一段120號",
    "months": [
@@ -1335,45 +1602,45 @@
    "free": false,
    "fame": 3,
    "fit": 4,
-   "rank": 15,
+   "rank": 18,
    "short": "A whole street of bawan stalls",
-   "desc": "People here argue about bawan as Israelis do about hummus. Several shops sit almost side by side on Zhonghua Road: have one at each and compare. Honestly, they are similar and you will judge by the sauce. The town is not pretty; come to eat.",
+   "desc": "Bawan is a sticky dumpling with meat that you can see through, and people here argue about it like Israelis argue about hummus. A few shops sit almost side by side on Zhonghua Road, so eat one at each and compare. To be honest, they are similar and you will judge by the sauce. The town is not pretty, so come to eat.",
    "do": [
     {
      "t": "Dian'an Temple",
      "x": "See the old board over the door, from 1807."
     },
     {
-     "t": "Bawan crawl",
+     "t": "Bawan round",
      "x": "Try two or three of 肉圓生, 肉圓瑞, 肉圓儀 and 肉圓火."
     },
     {
      "t": "Pastry for later",
-     "x": "洪瑞珍, 198 中華路, known for small sweet-salty sandwiches."
+     "x": "洪瑞珍, 198 中華路, is known for small sweet and salty sandwiches."
     }
    ],
    "eat": [
     {
      "name": "Bawan",
      "local": "肉圓",
-     "x": "肉圓生, 192 中華路, closed Tuesdays."
+     "x": "At 肉圓生, 192 中華路, closed Tuesdays."
     },
     {
      "name": "Cabbage rice",
      "local": "高麗菜飯",
-     "x": "阿琴姐, 6:30-14:00, closed Mondays."
+     "x": "At 阿琴姐, 6:30-14:00, closed Mondays."
     },
     {
      "name": "Beidou sandwich",
      "local": "三明治",
-     "x": "洪瑞珍, 9:30-21:00."
+     "x": "At 洪瑞珍, 9:30-21:00."
     }
    ],
-   "story": "In 1806, after floods and fighting between migrant groups, townspeople moved to higher ground and built Beidou, founding the temple that year; its name means roughly settling in peace. The old hall was moved to a park in 1988 despite protests and returned in 2019.",
-   "best": "A weekday from 11:00; Wednesday to Friday is safest, as some stalls close Monday or Tuesday.",
-   "tip": "Tianwei's flower area is nearby, so one taxi can link the two.",
-   "skip": "Filling up at the first stall.",
-   "getThere": "Taxi from Changhua HSR station in Tianzhong. It is further from Changhua city.",
+   "story": "In 1806, after floods and fights between groups of settlers, the town people moved to higher ground and built Beidou. They started the temple that year, and its name means more or less to live in peace. The old hall was moved to a park in 1988 even though people protested, and it came back in 2019.",
+   "best": "Come on a weekday from 11:00. Wednesday to Friday is safest, because some stalls close on Monday or Tuesday.",
+   "tip": "The Tianwei flower area is nearby, so one taxi can connect the two.",
+   "skip": "Do not get full at the first stall.",
+   "getThere": "Take a taxi from Changhua HSR station in Tianzhong. It is further from Changhua city.",
    "hours": null,
    "closed": null,
    "closedDays": [
@@ -1403,7 +1670,11 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "food",
+    "temple"
+   ]
   },
   {
    "id": "xihu-sugar-railway",
@@ -1414,7 +1685,6 @@
     23.95145,
     120.48029
    ],
-   "cat": "history",
    "art": "museum",
    "address": "彰化縣溪湖鎮彰水路二段762號",
    "months": [
@@ -1432,21 +1702,21 @@
    "amount": 100,
    "fame": 2,
    "fit": 3,
-   "rank": 16,
-   "short": "Slow cane train at an old sugar works",
-   "desc": "Sit in an open converted cane wagon and roll slowly past grapes and cauliflower, with a guide speaking Chinese. Public trains run only weekends and holidays, on the hour; weekdays need a group of 20 or more. The grounds are free. The Changhua roundhouse is easier.",
+   "rank": 19,
+   "short": "A slow sugar train at an old sugar factory",
+   "desc": "You sit in an old sugar cane car, now open for people, and roll slowly past grapes and cauliflower. There is a guide who speaks Chinese. Public trains run only on weekends and holidays, on the hour. On weekdays you need a group of 20 or more. The grounds are free. The roundhouse in Changhua is easier to visit.",
    "do": [
     {
      "t": "Choose your engine",
-     "x": "Steam runs only once each morning and afternoon, so ask before buying."
+     "x": "The steam train goes only once in the morning and once in the afternoon, so ask before you buy."
     },
     {
      "t": "Ride",
-     "x": "About 7 km there and back, with a ten-minute stop at 濁水 station."
+     "x": "It is about 7 km there and back, with a stop of ten minutes at 濁水 station."
     },
     {
      "t": "Factory and ice",
-     "x": "See the cane presses and boilers, then buy an ice lolly."
+     "x": "See the machines that press the cane and the big boilers, then buy an ice lolly."
     }
    ],
    "eat": [
@@ -1456,13 +1726,13 @@
      "x": "From the ice shop inside the park."
     }
    ],
-   "story": "Koo Hsien-jung, a Lukang businessman, founded a sugar company in 1919 and merged it into a big Japanese one within a year. Production stopped in 2002. Belgian steam engine 346, built in 1948 and retired in 1977, was restored by factory workers and ran again in 2007.",
-   "best": "Weekends, on a steam ride. On hot days bring a hat and water.",
-   "tip": "Check your return bus on arrival. Train timetable questions: 04-8855868.",
-   "skip": "A weekday without a group. There will be no train to board.",
-   "getThere": "員林客運 bus from Changhua towards 西螺 or 竹塘, about hourly; or train to Yuanlin (員林), bus to 溪湖, walk 10 minutes.",
+   "story": "Koo Hsien-jung, a businessman from Lukang, started a sugar company in 1919 and joined it to a big Japanese one within a year. Sugar making stopped in 2002. Steam engine 346 was built in Belgium in 1948 and stopped working in 1977. Factory workers repaired it, and it ran again in 2007.",
+   "best": "Come on a weekend, for a steam ride. On hot days bring a hat and water.",
+   "tip": "Check your bus back when you arrive. For questions about the train times, call 04-8855868.",
+   "skip": "Do not come on a weekday without a group. There will be no train to get on.",
+   "getThere": "Take the 員林客運 bus from Changhua towards 西螺 or 竹塘, about once an hour. Or take a train to Yuanlin (員林), a bus to 溪湖 and walk 10 minutes.",
    "hours": "8:00-17:00",
-   "closed": "Mondays; public trains run only weekends and holidays",
+   "closed": "Mondays. Public trains run only on weekends and holidays",
    "closedDays": [
     {
      "d": 1
@@ -1480,7 +1750,7 @@
      "d": 5
     }
    ],
-   "price": "Round trip: diesel NT$100, steam NT$150",
+   "price": "A return ride is NT$100 by diesel and NT$150 by steam",
    "time": "2 hours",
    "warn": null,
    "sources": [
@@ -1502,78 +1772,90 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "fun",
+    "history"
+   ]
   },
   {
-   "id": "lukang-craft-masters",
-   "en": "Lukang Craft Masters",
-   "local": "鹿港工藝老鋪",
-   "he": "אומני הבדיל והקטורת של לוגאנג",
+   "id": "huwei-towel",
+   "en": "Hsing Long Towel Factory",
+   "local": "興隆毛巾觀光工廠",
+   "he": "מפעל המגבות שינגלונג",
    "ll": [
-    24.04906,
-    120.43486
+    23.72551,
+    120.44233
    ],
-   "cat": "workshop",
    "art": "museum",
-   "address": "彰化縣鹿港鎮龍山街81號",
+   "address": "雲林縣虎尾鎮埒內里84-1號",
    "months": [
-    10,
-    11,
-    12,
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
    ],
    "rain": true,
    "quiet": true,
    "free": false,
+   "amount": 150,
    "fame": 2,
-   "fit": 4,
-   "rank": 17,
-   "short": "Family pewter workshop and old incense house",
-   "desc": "Lukang is known for craftsmen, yet most visitors walk past their shops. Two to enter are the Chen family's pewter workshop (萬能錫舖) and Shi Jin-yu incense (施金玉). These are family businesses, so ask before photographing. A small packet of incense travels well.",
+   "fit": 3,
+   "rank": 20,
+   "short": "Fold your own animal from a towel",
+   "desc": "This is a free towel factory where you watch the weaving through windows. Then you go upstairs and fold a towel into a character for NT$150-180, and the police and sailor bears cost the most. It is cute and a bit childish. Towel cakes (towels folded like a cake) are light presents that do not break.",
    "do": [
     {
-     "t": "Dragon candlesticks",
-     "x": "Look for them in Chen's window and see traditional pieces inside."
+     "t": "Loom windows",
+     "x": "Watch the twisting, weaving and jacquard (pattern weaving)."
     },
     {
-     "t": "Incense rolling",
-     "x": "See a demonstration at Shi, 372 彰鹿路, Section 7."
+     "t": "Towel cakes",
+     "x": "See the tower of them in the shop to get ideas."
     },
     {
-     "t": "Smell first",
-     "x": "Compare sandalwood and herbal incense: sticks, spirals or powder."
+     "t": "Folding",
+     "x": "It takes about an hour upstairs, and the animal is yours."
     }
    ],
    "eat": [],
-   "story": "Chen Wan-neng learned pewter from his father. As demand for temple and wedding pieces fell, he added sculpted dragons to moulded candlesticks, then figures from legend, winning a national craft award in 2012. By family account, the Shi house began rolling incense in 1756.",
-   "best": "Midday midweek, when someone has time to explain.",
-   "tip": "The shop is open to walk in, but the studio is by arrangement: 04-7777847. Call before a special trip, as closing days vary.",
-   "skip": "Touching window pieces or photographing a craftsman at work without asking.",
-   "getThere": "Bus to Lukang. Chen's studio is on 龍山街 opposite Longshan Temple; 彰鹿路 shops are further, so take a short taxi.",
-   "hours": "萬能錫舖 8:00-17:00, no fixed closing day; 施金玉 9:00-21:00",
+   "story": "Besides sugar, Huwei had a small cloth industry. When cheaper goods from abroad hit such factories, some opened their doors to visitors and started to sell a story together with the cloth. Here the towel cake became the symbol, and a big statue of one greets you.",
+   "best": "Come on Saturday or Sunday, the only days when the part for goods with small faults is open. Some of it is sold by weight.",
+   "tip": "It is good for a rainy day or two free hours before your train. You can add the puppet museum, also in Huwei.",
+   "skip": "Do not plan a long visit. Without folding it takes half an hour.",
+   "getThere": "Take a short taxi from Yunlin HSR (high speed rail) station, which is in Huwei.",
+   "hours": "8:00-18:00",
    "closed": null,
    "closedDays": [],
-   "price": null,
-   "time": "1 hour",
+   "price": "Entry is free. Folding costs NT$150-180",
+   "time": "1.5 hours",
    "warn": null,
    "sources": [
     {
-     "title": "自由時報玩咖：錫藝大師陳萬能",
-     "url": "https://playing.ltn.com.tw/article/737/2",
+     "title": "輕旅行：興隆毛巾觀光工廠",
+     "url": "https://travel.yam.com/article/128445",
      "lang": "zh"
     },
     {
-     "title": "施金玉沐香齋：鹿港百年香鋪",
-     "url": "https://pingu.blog/scy1756/",
+     "title": "微笑台灣：虎尾埒內毛巾蛋糕的故鄉",
+     "url": "https://smiletaiwan.cw.com.tw/article/1021",
      "lang": "zh"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "workshop"
+   ]
   },
   {
    "id": "douliu-taiping",
@@ -1584,7 +1866,6 @@
     23.70848,
     120.54185
    ],
-   "cat": "village",
    "art": "food",
    "address": "雲林縣斗六市太平路",
    "months": [
@@ -1601,28 +1882,28 @@
    "free": false,
    "fame": 2,
    "fit": 4,
-   "rank": 18,
-   "short": "Ornate shopfronts in a tourist-free county town",
-   "desc": "Nobody goes to Douliu for a big sight, which is the reason to stop. Taiping Road's decorated facades rise over ordinary shops beside the West Market, and a small lane of old houses now holds makers and a cafe. Come hungry; little English is spoken.",
+   "rank": 21,
+   "short": "Decorated shop fronts in a town without tourists",
+   "desc": "Nobody goes to Douliu to see a big sight, and that is the reason to stop here. The decorated house fronts of Taiping Road rise above normal shops next to the West Market. A small lane of old houses now has craft makers and a cafe. Come hungry. People speak little English.",
    "do": [
     {
-     "t": "Facades",
-     "x": "Walk one side out and the other back, eyes on the upper floor."
+     "t": "House fronts",
+     "x": "Walk on one side and come back on the other, and look at the upper floor."
     },
     {
      "t": "West Market",
-     "x": "Find the 吳記 and 鄧 bawan stalls and 金塗小吃."
+     "x": "Find the bawan (meat ball) stalls of 吳記 and 鄧, and 金塗小吃."
     },
     {
      "t": "Yunzhong Street",
-     "x": "Finish with coffee at 凹凸, No. 7, Lane 75, Section 1, 雲林路."
+     "x": "End with coffee at 凹凸, No. 7, Lane 75, Section 1, 雲林路."
     }
    ],
    "eat": [
     {
-     "name": "Savoury rice pudding",
+     "name": "Salty rice pudding",
      "local": "碗粿",
-     "x": "老街碗粿, 122 太平路, 10:30-14:30 and 16:30-19:30, closed Sundays."
+     "x": "At 老街碗粿, 122 太平路, 10:30-14:30 and 16:30-19:30, closed Sundays."
     },
     {
      "name": "Night market",
@@ -1630,11 +1911,11 @@
      "x": "On 明德路, Tuesdays and Saturdays, 16:00 to midnight."
     }
    ],
-   "story": "In 1920 Douliu became an administrative centre under Japan, and main street merchants built houses to show business was good. The baroque-style fronts date from three periods, so taste shifts as you walk: rich columns and curves here, plainer straight lines there.",
-   "best": "Tuesday or Saturday from late afternoon, ending at the night market.",
-   "tip": "Easy on the way to Beigang: buses 7123 and 7124 leave from the station. It also works as an overnight base.",
-   "skip": "Mondays for the Yunzhong Street cafe, or Sundays for the rice cake shop.",
-   "getThere": "Train to Douliu (斗六), then walk to 太平路.",
+   "story": "In 1920 Douliu became a centre of government under Japan. The traders of the main street built houses to show that business was good. The fronts in baroque style are from three periods, so the taste changes as you walk. Here there are rich columns and curves, and there simpler straight lines.",
+   "best": "Come on Tuesday or Saturday from late afternoon, and end at the night market.",
+   "tip": "It is easy to stop on the way to Beigang, because buses 7123 and 7124 leave from the station. It is also good as a base for a night.",
+   "skip": "Do not come on Monday for the Yunzhong Street cafe, or on Sunday for the rice cake shop.",
+   "getThere": "Take a train to Douliu (斗六), then walk to 太平路.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -1660,237 +1941,10 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "fangyuan-oxcart",
-   "en": "Fangyuan Sea Oxen",
-   "local": "芳苑海牛採蚵",
-   "he": "עגלות השוורים של פאנגיואן",
-   "ll": [
-    23.92931,
-    120.3169
-   ],
-   "cat": "village",
-   "art": "sea",
-   "address": "彰化縣芳苑鄉芳苑村",
-   "months": [
-    3,
-    4,
-    5,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": false,
-   "fame": 2,
-   "fit": 4,
-   "rank": 19,
-   "short": "Oyster beds by ox cart at low tide",
-   "desc": "The area's most unexpected outing: an ox pulls your cart across huge mudflats to the oyster beds, you dig in boots and usually taste grilled oysters. This is real work, not a show. If an animal pulling people troubles you, skip it without guilt.",
-   "do": [
-    {
-     "t": "Book by tide",
-     "x": "Contact an operator days ahead for the exact time."
-    },
-    {
-     "t": "Cart ride",
-     "x": "A slow, bumpy trip; guard your phone from splashes."
-    },
-    {
-     "t": "Dig and taste",
-     "x": "Gather oysters with a guide in clothes you do not mind ruining."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Oysters",
-     "local": "蚵仔",
-     "x": "Small and sweet, the pride of this coast."
-    }
-   ],
-   "story": "Fangyuan was Lukang's secondary port and a large town until sand choked the channels. That left sea, mud and oysters, and oxen were the only way to haul loads off the soft ground. Over three hundred once worked here; about ten remain. It became county heritage in 2020.",
-   "best": "A daytime low tide, ideally in autumn or spring. Midsummer has no shade.",
-   "tip": "Booking is essential: 阿進帶你採蚵趣, 0922-617-386, in Chinese. Bring long socks, spare clothes, and a coat in winter.",
-   "skip": "Turning up unbooked. You will see mud and go home.",
-   "getThere": "Infrequent 員林客運 bus; ask the operator for time and stop, or taxi from Changhua.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "Half a day",
-   "warn": null,
-   "sources": [
-    {
-     "title": "TVBS食尚玩家：芳苑海牛採蚵",
-     "url": "https://supertaste.tvbs.com.tw/travel/344104",
-     "lang": "zh"
-    },
-    {
-     "title": "芳苑鄉",
-     "url": "https://zh.wikipedia.org/wiki/芳苑鄉",
-     "lang": "zh"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "huwei-towel",
-   "en": "Hsing Long Towel Factory",
-   "local": "興隆毛巾觀光工廠",
-   "he": "מפעל המגבות שינגלונג",
-   "ll": [
-    23.72551,
-    120.44233
-   ],
-   "cat": "workshop",
-   "art": "museum",
-   "address": "雲林縣虎尾鎮埒內里84-1號",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": true,
-   "quiet": true,
-   "free": false,
-   "amount": 150,
-   "fame": 2,
-   "fit": 3,
-   "rank": 20,
-   "short": "Fold your own towel animal",
-   "desc": "A free towel factory where you watch weaving through windows, then go upstairs to fold a towel into a character for NT$150-180; police and sailor bears cost most. It is sweet and a bit childish. Towel cakes are light, unbreakable presents.",
-   "do": [
-    {
-     "t": "Loom windows",
-     "x": "Watch the twisting, weaving and jacquard."
-    },
-    {
-     "t": "Towel cakes",
-     "x": "See the tower of them in the shop for ideas."
-    },
-    {
-     "t": "Folding",
-     "x": "About an hour upstairs, and the animal is yours."
-    }
-   ],
-   "eat": [],
-   "story": "Besides sugar, Huwei developed a small textile industry. When cheaper foreign production squeezed such factories, some opened their doors to visitors and began selling a story along with the cloth. Here the towel cake became the symbol, and a big sculpture of one greets you.",
-   "best": "Saturday or Sunday, the only days the seconds section, sold partly by weight, is open.",
-   "tip": "Good for a rainy day or two spare hours before your train. Pair it with the puppet museum, also in Huwei.",
-   "skip": "Planning a long visit. Without folding it takes half an hour.",
-   "getThere": "Short taxi from Yunlin HSR station, which is in Huwei.",
-   "hours": "8:00-18:00",
-   "closed": null,
-   "closedDays": [],
-   "price": "Free entry; folding NT$150-180",
-   "time": "1.5 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "輕旅行：興隆毛巾觀光工廠",
-     "url": "https://travel.yam.com/article/128445",
-     "lang": "zh"
-    },
-    {
-     "title": "微笑台灣：虎尾埒內毛巾蛋糕的故鄉",
-     "url": "https://smiletaiwan.cw.com.tw/article/1021",
-     "lang": "zh"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "gukeng-huashan-coffee",
-   "en": "Huashan Coffee Street",
-   "local": "華山咖啡大街",
-   "he": "רחוב הקפה של הואה-שאן",
-   "ll": [
-    23.59553,
-    120.59889
-   ],
-   "cat": "cafe",
-   "art": "cafe",
-   "address": "雲林縣古坑鄉華山村",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "fame": 2,
-   "fit": 3,
-   "rank": 21,
-   "short": "Hillside cafes pouring Taiwan-grown coffee",
-   "desc": "In a tea country, Gukeng insists on coffee. Cafes along the road have terraces over the valley and plain, some with plastic tables, some designed. There is no central sight, ticket or queue: one long cup and the changing light. If you want action, skip it.",
-   "do": [
-    {
-     "t": "Ride up",
-     "x": "Bus Y01 from Douliu ends on the street."
-    },
-    {
-     "t": "Pick a terrace",
-     "x": "Walk a little and look before sitting; choose by view."
-    },
-    {
-     "t": "Ask about beans",
-     "x": "Check they are local (古坑咖啡) before paying for them as such."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Gukeng coffee",
-     "local": "古坑咖啡",
-     "x": "Fairly mild; try the first sip without sugar."
-    }
-   ],
-   "story": "Under Japan some three hundred hectares of arabica were planted on a Gukeng hill, and the beans were good enough to send to the emperor. The plantations then declined. Early this century the county revived interest with a yearly festival, and hillside cafes followed.",
-   "best": "A clear winter afternoon, when you see far.",
-   "tip": "Photograph the timetable as you get off, and leave before dark, when buses are very thin.",
-   "skip": "Foggy days, if you come for the view.",
-   "getThere": "Bus Y01 from Douliu station to 華山咖啡大街. Check the return time first.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "2 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "古坑鄉",
-     "url": "https://zh.wikipedia.org/wiki/古坑鄉",
-     "lang": "zh"
-    },
-    {
-     "title": "雲林縣",
-     "url": "https://zh.wikipedia.org/wiki/雲林縣",
-     "lang": "zh"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "village"
+   ]
   }
  ],
  "routes": [
@@ -1910,7 +1964,7 @@
    "days": [
     {
      "title": "Lukang",
-     "text": "See Longshan while it is quiet, head north to eat on Minzu Road before stalls close, visit the Mazu temple, then the lanes and well. It is flat, with over a kilometre between the temples.",
+     "text": "See Longshan while it is quiet. Go north to eat on Minzu Road before the stalls close, visit the Mazu temple, then see the lanes and the well. The way is flat, with more than a kilometre between the temples.",
      "stops": [
       "lukang-longshan",
       "lukang-old-street-food",
@@ -1922,8 +1976,8 @@
   },
   {
    "id": "cy-rainy",
-   "title": "Rainy day in Lukang",
-   "summary": "Covered temples and craft shops, short distances.",
+   "title": "A rainy day in Lukang",
+   "summary": "Covered temples and craft shops, with short distances.",
    "months": [
     1,
     2,
@@ -1941,7 +1995,7 @@
    "days": [
     {
      "title": "Under a roof",
-     "text": "Start with the incense and pewter makers, then Longshan for the stage dome. If the rain eases, add the Mazu temple. In heavy rain, take short taxis between them.",
+     "text": "Start with the incense and pewter makers, then go to Longshan for the dome over the stage. If the rain gets lighter, add the Mazu temple. In heavy rain, take short taxis between the places.",
      "stops": [
       "lukang-craft-masters",
       "lukang-longshan",
@@ -1966,7 +2020,7 @@
    "days": [
     {
      "title": "Lukang",
-     "text": "Start with food and Longshan, visit the pewter studio opposite by arrangement, and leave the afternoon for the lanes without a timetable.",
+     "text": "Start with food and Longshan. Visit the pewter (soft grey metal) studio across from it, which you need to arrange ahead. Keep the afternoon for the lanes, with no timetable.",
      "stops": [
       "lukang-jiuqu-alley",
       "lukang-longshan",
@@ -1976,7 +2030,7 @@
     },
     {
      "title": "Changhua, Tuesday to Friday",
-     "text": "Bawan and the Confucius temple late morning, roundhouse from 13:00, then taxi to the Buddha before 16:00. Drop Confucius if tired.",
+     "text": "Eat bawan (meat ball) and see the Confucius temple late in the morning. Go to the roundhouse from 13:00, then take a taxi to the Buddha before 16:00. If you are tired, skip the Confucius temple.",
      "stops": [
       "changhua-roundhouse",
       "changhua-bawan-route",
@@ -1989,7 +2043,7 @@
   {
    "id": "cy-yunlin",
    "title": "Two days in Yunlin",
-   "summary": "A great temple one day, puppets and a bridge the next.",
+   "summary": "A great temple one day, and puppets and a bridge the next.",
    "months": [
     10,
     11,
@@ -2002,14 +2056,14 @@
    "days": [
     {
      "title": "Beigang",
-     "text": "Set out early for breakfast, visit the temple and wander Zhongshan Road, then bus back to Douliu or Yunlin station.",
+     "text": "Leave early for breakfast, visit the temple and walk around Zhongshan Road. Then take the bus back to Douliu or Yunlin station.",
      "stops": [
       "beigang-chaotian"
      ]
     },
     {
      "title": "Huwei and Xiluo, Wednesday-Sunday",
-     "text": "Puppet museum at its 10:00 opening and the old bridge walkway. In the afternoon take bus 7118 to Xiluo for Yanping Street and the red bridge towards evening.",
+     "text": "Be at the puppet museum when it opens at 10:00, and see the walkway on the old bridge. In the afternoon take bus 7118 to Xiluo for Yanping Street and the red bridge towards evening.",
      "stops": [
       "yunlin-huwei-puppets",
       "yunlin-xiluo"
@@ -2038,6 +2092,74 @@
    "title": "西螺一日遊攻略",
    "url": "https://journey.tw/go-xiluo/",
    "lang": "zh"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Wikivoyage: Changhua County",
+   "url": "https://en.wikivoyage.org/wiki/Changhua_County"
+  },
+  {
+   "title": "NOWnews: Taiwan top ten sights by visitors 2024",
+   "url": "https://www.nownews.com/news/6649706"
+  },
+  {
+   "title": "Yam Travel: Yunlin sights by visitors 2024",
+   "url": "https://travel.yam.com/article/136905"
+  },
+  {
+   "title": "Yam Travel: Changhua sights by visitors, January 2024",
+   "url": "https://travel.yam.com/article/135498"
+  }
+ ],
+ "months": [
+  {
+   "adj": 1,
+   "text": "Dry and mild, with flower gardens in Tianwei. The air feels a bit damp."
+  },
+  {
+   "adj": 1,
+   "text": "Mild, with flowers in Tianwei. Lunar New Year fills the temples."
+  },
+  {
+   "adj": 0,
+   "text": "Warm and damp. Temple processions fill some streets."
+  },
+  {
+   "adj": 0,
+   "text": "Hot and very humid. Big processions can make the towns packed."
+  },
+  {
+   "adj": 0,
+   "text": "The rainy season starts. Hot, sticky and often wet."
+  },
+  {
+   "adj": 0,
+   "text": "Very hot and rainy. The Lukang dragon boat festival is busy."
+  },
+  {
+   "adj": 0,
+   "text": "Very hot and humid, with showers and sometimes typhoons."
+  },
+  {
+   "adj": 0,
+   "text": "Heavy rain, strong heat and a risk of typhoons."
+  },
+  {
+   "adj": 0,
+   "text": "Less rain, but still very hot and sticky."
+  },
+  {
+   "adj": 1,
+   "text": "The dry season starts and skies are clear. Midday is still hot."
+  },
+  {
+   "adj": 1,
+   "text": "Dry and bright, a good travel season. The damp air can feel warm at noon."
+  },
+  {
+   "adj": 1,
+   "text": "Dry and mild, good for old streets. Lit flower fields shine at night."
   }
  ]
 }

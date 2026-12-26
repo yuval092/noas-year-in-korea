@@ -1,6 +1,6 @@
 ---
 title: "Meeting people in a new city"
-lead: "Start with language exchange nights, pick one or two regular ones and go back every week. Friendships start from the third visit on."
+lead: "Start with language exchange nights. Pick one or two regular ones and go back every week. Friendships start from the third visit."
 checked: "2026-12-25"
 sources:
   - {title: "GSM Gangnam language exchange, Meetup", url: "https://www.meetup.com/gsm-is-back-gangnam-language-exchange-party/events/313598532", official: true}
@@ -15,81 +15,81 @@ sources:
 
 ## Language exchange first
 
-Here it is completely normal to arrive alone. People sit, talk English and Korean, and nobody asks why you came without friends.
+At these nights it is completely normal to come alone. People sit and talk in English and Korean, and nobody asks why you came without friends.
 
-| Where | When | Cost | Suits |
+| Where | When | Cost | Good for |
 |---|---|---|---|
-| [GSM](https://www.meetup.com/gsm-is-back-gangnam-language-exchange-party/events/313598532), Gangnam | e.g. Sunday 15:00-18:00 | ₩10,000 with a drink | Those who like a crowd |
-| [KONNECT](https://www.meetup.com/ko-kr/konnect-the-real-language-exchange/events/phrtvtyjccbnc), Seongbuk | e.g. Friday 19:20-21:00 | Free for foreigners | Those who prefer structure |
+| [GSM](https://www.meetup.com/gsm-is-back-gangnam-language-exchange-party/events/313598532), Gangnam | for example Sunday 15:00-18:00 | ₩10,000 with a drink | People who like a crowd |
+| [KONNECT](https://www.meetup.com/ko-kr/konnect-the-real-language-exchange/events/phrtvtyjccbnc), Seongbuk | for example Friday 19:20-21:00 | Free for foreigners | People who like a clear plan |
 
-**GSM** meets at GSM Tables, a basement café and bar by exit 3 of Sinnonhyeon station (신논현). Usually 30 to 70 people come, so changing tables is easy if talk stalls.
+**GSM** meets at GSM Tables, a café and bar in a basement, by exit 3 of Sinnonhyeon station (신논현). Usually 30 to 70 people come, so it is easy to change tables if the talk stops.
 
-**KONNECT** meets at Cafe Momo (카페 모모), 3rd floor, about two minutes from Sungshin Women's University station (line 4). No need to order a drink. Come by 19:00.
+**KONNECT** meets at Cafe Momo (카페 모모) on the 3rd floor, about two minutes from Sungshin Women's University station (line 4). You do not have to order a drink. Come by 19:00.
 
-Before you go, check the page shows an upcoming date. Times and places change.
+Before you go, check that the page shows a date that is still coming. Times and places change.
 
-> **Tip:** go to the same night three or four times before deciding it is not for you. The first time everyone is a stranger; by the third, someone saves you a chair.
+> **Tip:** go to the same night three or four times before you decide that it is not for you. The first time everyone is a stranger, and by the third time someone saves you a chair.
 
-> **Careful:** some people come to these nights to date, and some to sell something or recruit for a religious group. If someone rushes to invite you somewhere private, say no.
+> **Careful:** some people come to these nights to date, and some come to sell something or to get you to join a religious group. If someone pushes you to go somewhere private, say no.
 
 ## Your first evening
 
-- Arrive early. A table of two is easier to join than a full room already split into groups.
-- Bring cash or a card for entry, and a charged phone with your way home saved.
-- Prepare three lines in Korean: hello, your name and that you are learning. The effort breaks the ice, whatever your accent.
-- If a table is not flowing, you can politely move.
-- Check the last train before you leave. If the night moves to a bar, decide your home time first.
-- Next day, message someone you liked with a specific day, time and place. "Coffee sometime" almost never happens.
+- Come early. It is easier to join a table with two people than a full room that is already split into groups.
+- Bring cash or a card for the entry fee. Charge your phone and save your way home on it.
+- Prepare three lines in Korean: hello, your name, and that you are learning. When people see you try, they open up, even if your accent is not good.
+- If the talk at your table is not working, it is fine to move politely.
+- Check the time of the last train before you go out. If the night moves to a bar, decide first what time you will go home.
+- The next day, send a message to someone you liked. Suggest a day, a time and a place, because "coffee sometime" almost never happens.
 
 ## If it turns into a date
 
-Video call briefly first. Meet in a public place near a subway station, and get there and back on your own. Tell a friend where and when. Never talk money or investments: that is [how romance scams work](https://www.thestar.com.my/aseanplus/aseanplus-news/2025/10/27/pig-butchering-romance-scams-take-hold-in-south-korea). Do not give your address. Emergency: [112 police, 119 ambulance](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140042).
+First have a short video call. Meet in a public place near a subway station, and get there and back on your own. Tell a friend where you will be and when. Never talk about money or investments, because this is [how romance scams work](https://www.thestar.com.my/aseanplus/aseanplus-news/2025/10/27/pig-butchering-romance-scams-take-hold-in-south-korea). Do not give your address. In an emergency, call [112 for police or 119 for an ambulance](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140042).
 
-## Korean class, and people along the way
+## Korean class, and people you meet on the way
 
-A regular course gives you the same faces every week, which is worth more than the grammar.
+In a regular course you see the same faces every week, and that is worth more than the grammar.
 
-- **Seoul Global Center** (서울글로벌센터): [38 Jongno, floors 4 and 5](https://mediahub.seoul.go.kr/archives/2016686), by exit 6 of Jonggak station. Open Monday to Saturday, 09:00-18:00, closed on holidays. Services are free, including an integration programme teaching Korean from scratch. At the 5th floor desk, ask what is open to your visa and when to sign up.
-- **Busan:** the [city's free Korean classes](https://www.busan.go.kr/eng/bsnews01/1721456) were closed to working holiday (H-1) visas in spring 2026, so do not count on them.
+- **Seoul Global Center** (서울글로벌센터): [38 Jongno, floors 4 and 5](https://mediahub.seoul.go.kr/archives/2016686), by exit 6 of Jonggak station. It is open Monday to Saturday, 09:00-18:00, and closed on holidays. The services are free, and they include an integration programme that teaches Korean from zero. At the desk on the 5th floor, ask what is open to your visa and when to sign up.
+- **Busan:** the [city's free Korean classes](https://www.busan.go.kr/eng/bsnews01/1721456) did not accept working holiday (H-1) visas in spring 2026, so do not count on them.
 
 ## Hobby classes and apps
 
-- A one-off class (cooking, pottery, dance) is good when small talk feels like too much, because your hands are busy. Choose a weekly one if you can, to see people again.
-- On Meetup, search by city name for easy hikes, photography and board games too.
-- Somoim (소모임) is a Korean app for neighbourhood hobby groups. Better once you have some Korean.
-- The Danggeun app (당근) [requires identity verification on a Korean phone](https://seoulstart.com/guides/karrot-danggeun-guide) (not an official source). The number must be registered to your residence card number, not your passport. If you opened a line with your passport, ask the carrier to update it once you have the card.
-- Many Korean apps ask for this, so in month one rely on Meetup and language nights.
+- A class that you take once (cooking, pottery, dance) is good when small talk feels too hard, because your hands are busy. If you can, choose a weekly class, so you see the same people again.
+- On Meetup, search by the name of the city. You can also find easy hikes, photography and board games.
+- Somoim (소모임) is a Korean app for hobby groups in your neighbourhood. It is better when you already know some Korean.
+- The Danggeun app (당근) [asks you to prove who you are with a Korean phone](https://seoulstart.com/guides/karrot-danggeun-guide) (not an official source). The number must be registered to your residence card number, not your passport. If you opened a phone line with your passport, ask the phone company to update it when you get the card.
+- Many Korean apps ask for this, so in the first month use Meetup and language nights.
 
 ## Housing
 
-In the first weeks, choose a hostel with a shared kitchen or lounge, and check reviews to see whether people actually sit there. A goshiwon (tiny room) is cheap but a hard place to meet anyone. If you live in one, you need the nights out.
+In the first weeks, choose a hostel with a shared kitchen or living room, and read reviews to see if people really sit there. A goshiwon (a very small room) is cheap, but it is hard to meet anyone there. If you live in one, you need to go out in the evenings.
 
 ## Israelis
 
-The easy way to meet Israelis in Seoul is Shabbat dinner at Chabad in Yongsan, near Itaewon. Address and directions are on the [Israeli life page](/israeli-life/).
+The easy way to meet Israelis in Seoul is Shabbat dinner at Chabad in Yongsan, near Itaewon. The address and directions are on the [Israeli life page](/israeli-life/).
 
 ## A simple weekly routine
 
-- **Fixed night:** language exchange, always the same place.
+- **Fixed night:** language exchange, always at the same place.
 - **Study day:** Korean class or hobby class.
-- **Weekend:** your own invitation, such as "I am going to the market Saturday, who is coming?"
-- **Empty day:** no plans, no guilt.
+- **Weekend:** your own invitation, for example "I am going to the market on Saturday, who is coming?"
+- **Empty day:** no plans and no guilt.
 
-The invitation makes the difference. Most people at these nights wait for someone else to suggest something. When you like someone, ask for their KakaoTalk that same evening.
+Your invitation is what makes the difference. Most people at these nights wait for someone else to suggest something. When you like someone, ask for their KakaoTalk the same evening.
 
 ## Month three
 
-Around then the first excitement fades and homesickness starts. It is [familiar to people on working holidays](https://pvtistes.net/stories/bilan-6-mois-pvt-coree-du-sud). A visit from home can help. Without the language it is harder to connect with Koreans; work or classes open a door.
+Around the third month, the first excitement gets weaker and you start to miss home. This is [common for people on working holidays](https://pvtistes.net/stories/bilan-6-mois-pvt-coree-du-sud). A visit from home can help. Without the language it is harder to connect with Koreans, but work or classes can help you start.
 
 What helps:
 
-- Keep the fixed night, even when you do not feel like it.
-- Invest in two or three people who are staying a long time, not only travellers.
-- A regular call home at an agreed time, instead of scrolling at night.
-- A day out of the city with someone from the group.
+- Keep your fixed night, even when you do not feel like going.
+- Put your time into two or three people who are staying for a long time, not only into travellers.
+- Call home regularly at a time you agree on, instead of scrolling at night.
+- Spend a day outside the city with someone from the group.
 
-If it gets really heavy, do not wait. The [1330 tourist line](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140042) can help with language and information. In an emergency call 119 or 112.
+If it gets really hard, do not wait. The [1330 tourist line](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140042) can help with language and information. In an emergency, call 119 or 112.
 
 ## An opening line
 
-You do not have to be funny. "It's my first time here, how does this work?" starts a conversation at almost any table. Then ask about their favourite food in the neighbourhood, and ask to come along next time.
+You do not have to be funny. "It's my first time here, how does this work?" starts a conversation at almost any table. Then ask what their favourite food in the neighbourhood is, and ask if you can come with them next time.

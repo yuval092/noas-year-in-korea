@@ -1,4 +1,4 @@
 ---
-import {rich} from '../lib/text.mjs';const {t,c='kr'}=Astro.props;
+import {rich} from '../lib/text.mjs';import {ctx} from '../i18n/page.mjs';const {lang}=ctx(Astro);const {t,c='kr'}=Astro.props;
 ---
-<Fragment set:html={rich(t,c)}/>
+<Fragment set:html={rich(t,c,lang)}/>

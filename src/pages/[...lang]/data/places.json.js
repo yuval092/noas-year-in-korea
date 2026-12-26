@@ -1,0 +1,2 @@
+import {data} from '../../../lib/data.mjs';import {both} from '../../../i18n/index.mjs';export const getStaticPaths=both;
+export const GET=({params:{lang='en'}})=>{const {T,places}=data(lang);return new Response(JSON.stringify(places.map(p=>({id:p.id,c:p.c,r:p.rg,rn:p.region,n:p.name,e:p.en,l:p.local,s:p.short,a:p.art,ll:p.ll,m:p.mc,f:p.fame,k:p.rank,g:p.cats,q:p.quiet?1:0,w:p.rain?1:0,x:p.free?1:0,p:p.price&&p.price.length<22?p.price:p.free?T('Free'):'',t:p.time||'',cd:p.closedDays,u:p.url}))),{headers:{'content-type':'application/json'}})};

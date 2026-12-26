@@ -1,0 +1,5 @@
+---
+import Base from '../../layouts/Base.astro';import Search from '../../islands/Search.svelte';import {ctx} from '../../i18n/page.mjs';import {both} from '../../i18n/index.mjs';
+export const getStaticPaths=both;const {T,lang}=ctx(Astro);
+---
+<Base title={T('Search')} tab="search" back={{href:'/explore/',label:T('Explore')}}><h1>{T('Search')}</h1><Search client:load lang={lang}/></Base>

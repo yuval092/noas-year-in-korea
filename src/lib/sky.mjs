@@ -1,7 +1,8 @@
 // Live weather and air, from Open-Meteo. Cached for an hour; fails silently.
+import {tr} from '../i18n/index.mjs';
 const W=[[0,'clear'],[2,'partly cloudy'],[3,'cloudy'],[48,'foggy'],[57,'drizzle'],[67,'rain'],[77,'snow'],[82,'showers'],[86,'snow showers'],[99,'thunderstorms']];
-export const word=c=>W.find(x=>c<=x[0])||W.at(-1);
-export const air=p=>p==null||p<=35?'':p<=75?'The air is poor today, a mask helps.':'The air is bad today, stay indoors if you can.';
+export const word=(c,lang='en')=>{const [n,w]=W.find(x=>c<=x[0])||W.at(-1);return[n,tr(lang)(w)]};
+export const air=(p,lang='en')=>{const T=tr(lang);return p==null||p<=35?'':p<=75?T('The air is not clean today, a mask helps.'):T('The air is bad today, stay inside if you can.')};
 export async function sky([a,b],key){const K='sky:'+key;try{const o=JSON.parse(sessionStorage.getItem(K));if(o&&Date.now()-o.t<36e5)return o.v}catch{}
  const J=u=>fetch(u,{signal:AbortSignal.timeout?.(9000)}).then(r=>{if(!r.ok)throw 0;return r.json()});const q=`latitude=${a.toFixed(2)}&longitude=${b.toFixed(2)}`;
  const [w,q2]=await Promise.all([J(`https://api.open-meteo.com/v1/forecast?${q}&current=temperature_2m,apparent_temperature,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=5`),J(`https://air-quality-api.open-meteo.com/v1/air-quality?${q}&current=pm2_5`).catch(()=>null)]);

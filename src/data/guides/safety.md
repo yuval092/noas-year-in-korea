@@ -1,6 +1,6 @@
 ---
 title: "Safety"
-lead: "Most things are solved in advance: check the room and contract carefully, save 112 and know how you will get home."
+lead: "You can solve most things early. Check your room and contract well, save 112 and know how you will get home."
 checked: "2026-12-25"
 sources:
   - {title: "Immigration Act article 36, change of address (Korean)", url: "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031822293", official: true}
@@ -19,7 +19,7 @@ sources:
 
 ## Walking at night
 
-In the [2026 government Social Survey](https://biz.heraldcorp.com/article/10940992), **71.6% of respondents felt safe walking alone at night**. Women were less at ease: 42.1% do not feel safe, against 14.5% of men. You can live alone here, and it is still worth choosing a lit street with people.
+In the [government's Social Survey from 2026](https://biz.heraldcorp.com/article/10940992), **71.6% of the people who answered felt safe walking alone at night**. Women felt less safe than men: 42.1% of women do not feel safe, compared with 14.5% of men. You can live alone here, and it is still smart to choose a street with lights and people.
 
 ## Numbers to save now
 
@@ -31,53 +31,53 @@ In the [2026 government Social Survey](https://biz.heraldcorp.com/article/109409
 | 1330 | Tourist helpline |
 | 1345 | Immigration |
 
-112, 119, 1330 and 1345 are listed on the [official tourism site](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140042). If it is unsafe to talk, you can [text 112](https://www.koreaherald.com/article/10961527) or use the 112 reporting app (112 신고). You can ask for an interpreter.
+You can find 112, 119, 1330 and 1345 on the [official tourism website](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140042). If it is not safe to talk, you can [send a text message to 112](https://www.koreaherald.com/article/10961527) or use the 112 reporting app (112 신고). You can ask for an interpreter.
 
-Seoul has a women's safety app called Ansimi (안심이), with an [English information page](https://ssa.seoul.go.kr/Ansimi_API/en/info.view). It follows your way home, updates a contact you choose and lets you call for help by shaking the phone. You sign up by phone verification or through Kakao, so set it up at home once you have a number.
+Seoul has a safety app for women called Ansimi (안심이), and there is an [information page in English](https://ssa.seoul.go.kr/Ansimi_API/en/info.view). The app follows your way home, sends updates to a person you choose, and lets you call for help when you shake the phone. You sign up with a phone check or through Kakao, so set it up at home after you have a Korean number.
 
-## Before renting a room
+## Before you rent a room
 
-- View in daytime, and check that the door and windows really lock.
-- In a goshiwon, ask if there is a women-only floor and who can enter it.
-- Check what the walk from the station is like at night.
-- Do not send money for a room you have not seen.
+- See the room in daylight, and check that the door and windows really lock.
+- In a goshiwon (a very small room in a shared building), ask if there is a floor for women only and who can enter it.
+- Check how the walk from the station feels at night.
+- Do not send money for a room that you have not seen.
 
-Seoul has a free [viewing companion service](https://mediahub.seoul.go.kr/archives/2013661) (집보기 동행) for people living alone. Book a few working days ahead through 1in.seoul.go.kr or the district office. When you book, ask whether foreigners are eligible.
+Seoul has a free [service where someone goes with you to see a room](https://mediahub.seoul.go.kr/archives/2013661) (집보기 동행). It is for people who live alone. Book a few working days early at 1in.seoul.go.kr or at the district office. When you book, ask if foreigners can use it.
 
 ## Deposits: the biggest money risk
 
-Korean rentals sometimes need a large deposit, and there are [scams around it](https://www.koreatimes.co.kr/economy/20261112/renting-in-korea-what-foreign-residents-should-know-before-signing): renting out a property without the right to, or taking several deposits on one home.
+In Korea, renting sometimes needs a large deposit, and there are [scams around it](https://www.koreatimes.co.kr/economy/20261112/renting-in-korea-what-foreign-residents-should-know-before-signing). For example, someone rents out a home with no right to do it, or takes several deposits for the same home.
 
-- ==Get an up-to-date property register extract (등기부등본) on the day you sign==, and do not rely only on the agent.
-- A seizure or auction order on the register: get up and leave.
-- After moving in, report your address and get a date stamp on the contract (확정일자). With an ARC, [report a change of address within 15 days](https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031822293) of moving. Do not leave it to the last day.
+- ==On the day you sign, get a new copy of the property register (등기부등본)==, and do not trust only the agent.
+- If the register shows a seizure or an auction order, get up and leave.
+- After you move in, report your address and get a date stamp on the contract (확정일자). If you have an ARC (residence card), you must [report your new address within 15 days](https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031822293) after you move. Do not wait for the last day.
 
 ## Hidden cameras
 
-Hidden filming is called molka (몰카) in Korea.
+In Korea, hidden filming is called molka (몰카).
 
-Take a quick look in toilets and rented rooms for holes and objects pointed at you. If you install your own camera in your room, change the default password. Found something? Do not take it apart. Photograph it, leave and call 112.
+In toilets and rented rooms, look quickly for holes and for objects that point at you. If you put your own camera in your room, change its password from the one it came with. If you find something, do not take it apart. Take a photo of it, leave and call 112.
 
-## Recruiters on the street and campus
+## People who try to recruit you in the street or on campus
 
-Religious groups that act like cults also approach foreign students. It [can start](https://www.koreajoongangdaily.com/korea/cult-activity-on-university-campuses-kindness-or-recruitment/12599046) with a request for directions, a leaflet or an invitation to an event. A warning sign is over-friendliness that does not stop after you say no. Say you are in a hurry, walk on and do not give your number.
+Some religious groups act like cults, and they also come to foreign students. It [can start](https://www.koreajoongangdaily.com/korea/cult-activity-on-university-campuses-kindness-or-recruitment/12599046) with a question about directions, a leaflet or an invitation to an event. A warning sign is someone who stays too friendly after you say no. Say that you are in a hurry, keep walking and do not give your number.
 
 ## Nights, drinks and taxis
 
-Before going out, decide how you will get back, and save your address in Korean. Keep your cup with you, and do not accept an open drink from a stranger. For taxis, prefer booking through an app such as Kakao T, and send a friend the ride details. Train times, night buses and taxi surcharges are in the [going-out guide](/going-out/).
+Before you go out, decide how you will get back, and save your address in Korean. Keep your cup with you, and do not take an open drink from a stranger. For a taxi, it is better to order with an app like Kakao T, and send a friend the details of the ride. You can find train times, night buses and extra taxi fees in the [going out guide](/going-out/).
 
 ## Drugs
 
-**All drugs are illegal in Korea, including cannabis, CBD oil and other cannabis products.** The [US Embassy in Seoul](https://www.7af.pacaf.af.mil/Portals/34/US%20EMBASSY%20ROK%20-%20INFORMATION%20ON%20CONTROLLED%20SUBSTANCES.pdf) warns not to bring them even on a connecting flight, even with a prescription. Foreigners who are caught risk prison and deportation. Bring nothing in your bag, and do not agree to carry a package for anyone.
+**All drugs are illegal in Korea, and this includes cannabis, CBD oil and other cannabis products.** The [US Embassy in Seoul](https://www.7af.pacaf.af.mil/Portals/34/US%20EMBASSY%20ROK%20-%20INFORMATION%20ON%20CONTROLLED%20SUBSTANCES.pdf) warns people not to bring them, even on a connecting flight and even with a prescription. Foreigners who are caught can go to prison and be sent out of the country. Do not bring anything in your bag, and do not agree to carry a package for anyone.
 
 ## Scams
 
 - **Bars:** see the price before you order, and do not follow a stranger who pulls you into a bar.
-- **Taxis:** ask for a receipt. Seoul has [added English to receipts](https://asianews.network/seoul-adds-english-to-taxi-receipts-to-curb-overcharging-of-foreigners), with the fare, surcharges and how to complain. Taxis also have a sticker explaining how to complain by QR code.
+- **Taxis:** ask for a receipt. Seoul has [added English to taxi receipts](https://asianews.network/seoul-adds-english-to-taxi-receipts-to-curb-overcharging-of-foreigners), and they show the fare, the extra fees and how to complain. Taxis also have a sticker with a QR code that explains how to complain.
 - **Job offers:** never pay to get a job, never leave your passport with an employer, and get the terms in writing.
 
 ## Harassment and stalking
 
-[Stalking is a crime](https://www.koreaherald.com/article/10961527): waiting near your home, following you, sending unwanted messages. Police can apply for a 100-metre restraining order and a ban on contact. Keep screenshots, a dated log and missed calls, and do not delete messages. Tell police about every earlier incident and threat, because the order is not automatic.
+[Stalking is a crime](https://www.koreaherald.com/article/10961527). This means waiting near your home, following you or sending you messages that you do not want. The police can ask for an order that keeps the person 100 metres away and stops them from contacting you. Keep screenshots, a list with dates and your missed calls, and do not delete messages. Tell the police about every earlier event and threat, because you do not get the order automatically.
 
-> **Tip:** Crime victims can call a [support centre in Seoul](https://www.koreaherald.com/article/10681048) on 1577-1701, with basic advice in English. For violence against migrant women there is the [Danuri line 1577-1366](https://seogu.go.kr/eng/sub03_03.do). To ask whether it answers in English, call 1330.
+> **Tip:** If you are a victim of a crime, you can call a [support centre in Seoul](https://www.koreaherald.com/article/10681048) on 1577-1701, and they give basic advice in English. For violence against migrant women there is the [Danuri line 1577-1366](https://seogu.go.kr/eng/sub03_03.do). To ask if they answer in English, call 1330.

@@ -1,9 +1,0 @@
----
-import Base from '../../layouts/Base.astro';import Row from '../../components/Row.astro';import MapHead from '../../components/MapHead.astro';import Months from '../../components/Months.astro';import Icon from '../../components/Icon.astro';import PaneMap from '../../islands/PaneMap.svelte';import {areas,region,COUNTRIES} from '../../lib/data.mjs';import {bloom,LEVEL,MONTHS} from '../../lib/months.mjs';
-export const getStaticPaths=()=>areas.map(a=>({params:{area:a.id},props:{a}}));const {a}=Astro.props;const R=a.r.map(region).filter(Boolean);const c=a.c;
----
-<Base title={a.en} tab="explore" split over back={{href:`/${c}/`,label:COUNTRIES[c].en}} desc={`${a.en}, ${COUNTRIES[c].en}: ${R.map(r=>r.en).join(', ')}.`}><MapHead id={a.id} labels={R.map(r=>({t:r.en.replace(/ and .*/,''),ll:r.pin,url:r.url}))}/>
-<h1>{a.en}</h1><p class="nm"><span>{COUNTRIES[c].en}</span><span>{R.length} regions</span></p>
-<ul class="list pics" style="margin-top:20px">{R.map(r=><li><Row href={r.url} art={r.places[0].art} t={r.en} s={r.tagline} h="h2"/></li>)}</ul>
-<PaneMap slot="pane" client:media="(min-width:1024px)" c={c} r={a.r} href={`/map/?c=${c}`}/></Base>
-<style>.list :global(h2){font-size:1.0625rem;line-height:1.3;font-weight:700}</style>

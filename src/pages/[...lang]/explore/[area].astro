@@ -1,0 +1,9 @@
+---
+import Base from '../../../layouts/Base.astro';import Row from '../../../components/Row.astro';import MapHead from '../../../components/MapHead.astro';import Months from '../../../components/Months.astro';import Icon from '../../../components/Icon.astro';import PaneMap from '../../../islands/PaneMap.svelte';import {data} from '../../../lib/data.mjs';import {ctx} from '../../../i18n/page.mjs';import {each} from '../../../i18n/index.mjs';
+export const getStaticPaths=()=>each(l=>data(l).areas.map(a=>({params:{area:a.id},props:{a}})));const {a}=Astro.props;const {T,lang,he,region,countries}=ctx(Astro);const R=a.r.map(region).filter(Boolean);const c=a.c;
+---
+<Base title={a.name} tab="explore" split over back={{href:`/${c}/`,label:countries[c].name}} desc={`${a.name}, ${countries[c].name}: ${R.map(r=>r.name).join(', ')}.`}><MapHead id={a.id} labels={R.map(r=>({t:he?r.name:r.name.replace(/ and .*/,''),ll:r.pin,url:r.url}))}/>
+<h1>{a.name}</h1><p class="nm"><span>{countries[c].name}</span><span>{T(R.length===1?'One region':'{n} regions',{n:R.length})}</span></p>
+<ul class="list pics" style="margin-top:20px">{R.map(r=><li><Row href={r.url} art={r.places[0].art} t={r.name} s={r.tagline} h="h2"/></li>)}</ul>
+<PaneMap slot="pane" lang={lang} client:media="(min-width:1024px)" c={c} r={a.r} href={`/map/?c=${c}`}/></Base>
+<style>.list :global(h2){font-size:1.0625rem;line-height:1.3;font-weight:700}</style>

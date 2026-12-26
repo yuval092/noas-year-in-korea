@@ -1,6 +1,0 @@
----
-import Base from '../../layouts/Base.astro';import Itinerary from '../../islands/Itinerary.svelte';import {regions} from '../../lib/data.mjs';import {events} from '../../lib/cal.mjs';import {code} from '../../lib/months.mjs';
-const R=regions.filter(r=>r.c==='kr').map(r=>{const T=[...r.places].sort((a,b)=>b.fame*2+b.fit-(a.fame*2+a.fit)||a.rank-b.rank).slice(0,4);return{id:r.id,en:r.en,area:r.area,m:code(r.levels),pop:T.reduce((s,p)=>s+p.fame,0)/3,top:T.map(p=>p.en),f:events.filter(e=>e.k==='festival'&&e.s&&e.r===r.id).map(({n,s,e,ok})=>({n,s,e,ok}))}});
----
-<Base title="Visa travel plan" tab="explore" back={{href:'/visa/',label:'Visa'}} desc="Builds the travel plan for the working holiday visa, month by month, ready to print."><div class="noprint"><h1>Visa travel plan</h1><p class="lead">The application asks for a travel plan in English. Fill this in and print it. Your months are saved on all your devices; your name and savings stay on this one.</p></div><Itinerary client:load R={R}/></Base>
-<style is:global>@media print{@page{margin:18mm}.page{padding:0!important}.page>.in{max-width:none}}</style>

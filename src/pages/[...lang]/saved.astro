@@ -1,0 +1,5 @@
+---
+import Base from '../../layouts/Base.astro';import Saved from '../../islands/Saved.svelte';import {ctx} from '../../i18n/page.mjs';import {both} from '../../i18n/index.mjs';
+export const getStaticPaths=both;const {T,lang}=ctx(Astro);
+---
+<Base title={T('Saved')} tab="saved" desc={T('Your places and trips.')}><header style="padding-top:calc(env(safe-area-inset-top) + 26px)"><h1>{T('Saved')}</h1></header><Saved client:load lang={lang}/></Base>

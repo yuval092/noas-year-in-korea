@@ -1,7 +1,0 @@
----
-import Base from '../../layouts/Base.astro';import Calendar from '../../islands/Calendar.svelte';import Row from '../../components/Row.astro';
----
-<Base title="Calendar" tab="explore" back={{href:'/explore/',label:'Explore'}} desc="Festivals, holidays and seasons in Korea, Japan and Taiwan, with the Jewish holidays, day by day."><h1>Calendar</h1><Calendar client:load/>
-<section class="sec"><h2>In your phone's calendar</h2><p class="s" style="margin-bottom:10px">Subscribe once, and new dates arrive by themselves after the site is updated.</p><div class="list" id="subs"><Row href="/calendar/kr.ics" icon="calendar-dots" t="Korea"/><Row href="/calendar/il.ics" icon="calendar-dots" t="Jewish and Israeli days"/><Row href="/calendar/jp.ics" icon="calendar-dots" t="Japan"/><Row href="/calendar/tw.ics" icon="calendar-dots" t="Taiwan"/></div></section>
-<section class="sec"><h2>As a list</h2><div class="list"><Row href="/kr/festivals/" icon="list-dashes" t="All of Korea, month by month"/><Row href="/jp/festivals/" icon="list-dashes" t="Japan"/><Row href="/tw/festivals/" icon="list-dashes" t="Taiwan"/></div></section></Base>
-<script>if(/iPhone|iPad|Macintosh/.test(navigator.userAgent))document.querySelectorAll<HTMLAnchorElement>('#subs a').forEach(a=>{a.href='webcal://'+location.host+a.getAttribute('href')});</script>

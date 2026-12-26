@@ -4,14 +4,14 @@
  "area": "middle-korea",
  "en": "North Chungcheong",
  "local": "단양·충주·청주",
- "he": "צפון צ'ונגצ'ונג",
+ "he": "צפון צ׳ונגצ׳ונג",
  "pin": [
   36.8,
   127.95
  ],
- "tagline": "Inland river cliffs, mountain temples, garlic markets and old roads, slowly",
- "intro": "Korea's only province without a coast has mountains, the Namhan River and dam lakes. Danyang holds the scenery and fills two good days; Cheongju and Jecheon are quieter. Without a car, pick one cluster at a time.",
- "weather": "April, May and October are best. July and August are hot and very rainy. Winter is cold and dry, much colder in the mountains and around Jecheon.",
+ "tagline": "River cliffs, mountain temples, garlic markets and old roads, slowly",
+ "intro": "This is the only province in Korea with no sea coast. It has mountains, the Namhan River and lakes made by dams. Danyang has the best views and fills two good days, while Cheongju and Jecheon are quieter. Without a car, choose one area at a time.",
+ "weather": "April, May and October are best. July and August are hot and very rainy. Winter is cold and dry, colder around Jecheon.",
  "climate": [
   [
    3.4,
@@ -75,72 +75,295 @@
   ]
  ],
  "station": {
-  "name": "צ'אונגג'ו",
+  "name": "Cheongju, 1991-2020",
   "url": "https://en.wikipedia.org/wiki/Cheongju"
  },
  "getThere": [
   {
    "from": "Seoul",
-   "how": "To Danyang: KTX-Eum from Cheongnyangni to Danyang station, which is across the river from the centre."
+   "how": "To Danyang, take the KTX-Eum (fast train) from Cheongnyangni to Danyang station. The station is across the river from the town centre."
   },
   {
    "from": "Seoul",
-   "how": "Intercity bus to Cheongju (청주), Chungju (충주), Jecheon, Goesan and Jincheon. Chungju and Jecheon also have trains."
+   "how": "Buses between cities go to Cheongju (청주), Chungju (충주), Jecheon, Goesan and Jincheon. Chungju and Jecheon also have trains."
   },
   {
    "from": "Seoul",
-   "how": "Songnisan (Beopjusa): a few direct buses from Dong Seoul, about 3 hours 40, or via Cheongju. Mungyeong: KTX-Eum from Pangyo, or bus."
+   "how": "For Songnisan (Beopjusa temple), a few direct buses leave from Dong Seoul, about 3 hours 40, or you can go through Cheongju. For Mungyeong, take the KTX-Eum from Pangyo, or a bus."
   }
  ],
- "getAround": "In Danyang distances are short and taxis save much time. Buses to Guinsa, the lakes and Sanmagi are sparse, so photograph timetables. Do not combine two cities in a day.",
+ "getAround": "In Danyang the distances are short, and taxis save a lot of time. There are not many buses to Guinsa, the lakes and Sanmagi, so take a photo of the timetables. Do not try to see two cities in one day.",
  "stay": [
   {
-   "area": "Central Danyang, by market and river",
-   "why": "The handy base for scenery and Guinsa, walkable in the evening. Take a room on a lit main street, as town sleeps early."
+   "area": "Central Danyang, by the market and the river",
+   "why": "It is an easy base for the views and for Guinsa, and you can walk around in the evening. Take a room on a main street with good lights, because the town goes to sleep early."
   },
   {
-   "area": "Central Cheongju, around Seongan-gil",
-   "why": "A real city with cafes, shops and late food near the market. Good for a night before or after Beopjusa."
+   "area": "Central Cheongju, around Seongan-gil street",
+   "why": "This is a real city, with cafes, shops and late food near the market. It is good for one night before or after Beopjusa."
   }
  ],
  "food": [
   {
    "name": "Garlic tteokgalbi",
    "local": "마늘떡갈비",
-   "text": "Grilled rib patty loaded with garlic, at Danyang's Gugyeong Market."
+   "text": "This is a grilled patty of rib meat with a lot of garlic. Get it at Gugyeong Market in Danyang."
   },
   {
    "name": "Garlic bread",
    "local": "마늘빵",
-   "text": "Danyang's signature bake, at the market and nearby bakeries. Good for the train."
+   "text": "It is the famous bread of Danyang, sold at the market and at bakeries nearby. It is good to take on the train."
   },
   {
    "name": "Garlic sausage soup",
    "local": "마늘순대국밥",
-   "text": "A hot bowl with rice, a cheap meal for a cold day in Danyang."
+   "text": "It is a hot bowl of soup with sausage and rice. It is a cheap meal for a cold day in Danyang."
   },
   {
    "name": "River snail soup",
    "local": "올갱이국",
-   "text": "Greenish soup with soybean paste, linked to Goesan and the province's streams."
+   "text": "This is a greenish soup with soybean paste. People connect it with Goesan and the streams of the province."
   },
   {
    "name": "Mountain vegetable bibimbap",
    "local": "산채비빔밥",
-   "text": "Rice with seasoned wild greens, at restaurants below Beopjusa."
+   "text": "It is rice with wild greens that have seasoning. Restaurants below Beopjusa serve it."
   }
  ],
  "places": [
   {
+   "id": "danyang-dodamsambong",
+   "en": "Dodamsambong Peaks",
+   "local": "도담삼봉",
+   "he": "סלעי דודאם סמבונג",
+   "ll": [
+    37.00028,
+    128.34389
+   ],
+   "art": "mountain",
+   "address": "충청북도 단양군 매포읍 하괴리",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 4,
+   "fit": 4,
+   "rank": 1,
+   "short": "Three rock peaks in the middle of the river",
+   "desc": "Three rocks stand in the Namhan River, with the tallest in the middle. They are the first of the eight famous views of Danyang. You see them from the river bank, minutes from the car park. Looking takes a quarter of an hour, and the climb to the Stone Gate is what makes it a real visit.",
+   "do": [
+    {
+     "t": "See it from the bank",
+     "x": "Walk to the water. The tall rock in the middle is called the General Rock."
+    },
+    {
+     "t": "Stone Gate",
+     "x": "A quarter of an hour of steps takes you to Seokmun, a natural arch that frames the river."
+    },
+    {
+     "t": "Sit by the water",
+     "x": "There is no hurry, and that is the whole point."
+    }
+   ],
+   "eat": [],
+   "story": "Jeong Do-jeon helped to build the Joseon state, and he took his pen name, Sambong, from this place. A legend says the rocks floated here from Jeongseon, and Jeongseon asked for a tax on them. The boy Do-jeon told them to come and take the rocks, because the rocks only blocked the water.",
+   "best": "Go on a weekday morning, when the sun lights the rocks from the front. On weekends and in autumn the car park is full.",
+   "tip": "If you only look from the bank, ask your taxi to wait. If you climb, plan half an hour more and book a new taxi.",
+   "skip": "Skip the boat (about 20 minutes, around ₩10,000). The best view is from the bank.",
+   "getThere": "Take the KTX-Eum from Cheongnyangni to Danyang, then a taxi. It is a short ride from town.",
+   "hours": "9:00-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "It is free",
+   "time": "30 minutes to 1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "도담삼봉 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/도담삼봉",
+     "lang": "ko"
+    },
+    {
+     "title": "단양 1박2일 여행 코스",
+     "url": "https://travelmapjourney.com/danyang-travel-course-1night-2days-complete-guide/",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "water"
+   ]
+  },
+  {
+   "id": "danyang-mancheonha",
+   "en": "Mancheonha Skywalk",
+   "local": "만천하스카이워크",
+   "he": "מצפה מאנצ׳ונהא",
+   "ll": [
+    36.98045,
+    128.33973
+   ],
+   "art": "lake",
+   "address": "충청북도 단양군 적성면 애곡리",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 4000,
+   "fame": 4,
+   "fit": 4,
+   "rank": 2,
+   "short": "A spiral viewpoint and a lit cliff walkway",
+   "desc": "A spiral ramp takes you up without a hard climb. From the top you see the bend of the river, the town and the mountains, and the ends of the platforms have glass floors. Below is Danyang Jando, a free flat walkway that hangs over the water for just over 1 km. It is well worth the walk, and its lights stay on until 23:00.",
+   "do": [
+    {
+     "t": "The spiral tower",
+     "x": "Buy your ticket at the bottom and ride up. The monorail costs ₩3,000 each way."
+    },
+    {
+     "t": "Arms with glass floors",
+     "x": "Walk up inside the tower to the places where the platforms stick out."
+    },
+    {
+     "t": "The cliff walkway",
+     "x": "Go in from car park 2. There and back takes about an hour."
+    }
+   ],
+   "eat": [],
+   "story": "When Chungju Dam was built, the river rose and the old railway had to move. In 1985 Danyang station moved to where it is now. That is why it is across the water from the town centre. From the tower you can understand the whole map at once.",
+   "best": "On a weekday afternoon, go to the tower first, and then walk the walkway when the lights come on. On weekends, come in the morning.",
+   "tip": "The rides are closed on Tuesdays, and wind or rain can stop them with no warning. You do not need a ticket if you only walk the walkway.",
+   "skip": "Skip the zipline for ₩30,000, unless it is your dream. The alpine coaster alone costs ₩18,000.",
+   "getThere": "It is across Sangjin Bridge from Danyang station. That is too far to walk on a hot day, so take a taxi, and then the shuttle or monorail up.",
+   "hours": "9:00-18:00, or until 17:00 from November to March",
+   "closed": "Only the rides close, on Tuesdays",
+   "closedDays": [
+    {
+     "d": 2,
+     "part": true
+    }
+   ],
+   "price": "₩4,000 for the tower. The rides cost extra.",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "단양 1박2일 여행 코스",
+     "url": "https://travelmapjourney.com/danyang-travel-course-1night-2days-complete-guide/",
+     "lang": "ko"
+    },
+    {
+     "title": "단양역 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/단양역",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "city",
+    "mountain"
+   ]
+  },
+  {
+   "id": "danyang-guinsa",
+   "en": "Guinsa Temple",
+   "local": "구인사",
+   "he": "מקדש גואינסה",
+   "ll": [
+    37.031,
+    128.47991
+   ],
+   "art": "palace",
+   "address": "충청북도 단양군 영춘면 구인사길 73",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    3
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 4,
+   "fit": 4,
+   "rank": 3,
+   "short": "A temple town built up a narrow valley",
+   "desc": "This temple does not have low halls around a yard. Colourful towers climb one over another up the valley, joined by stairs and bridges. It is not like other Korean temples. It is very active, and it is the main centre of a whole Buddhist order. It is free, open all the time and a full outing. Wear modest clothes and do not take photos of people who pray.",
+   "do": [
+    {
+     "t": "Gate of the Four Guardians",
+     "x": "Go in through Cheonwangmun, a stone gate with two floors."
+    },
+    {
+     "t": "The main hall with five floors",
+     "x": "It was built in 1980, with a large golden Buddha at the top."
+    },
+    {
+     "t": "The founder's hall",
+     "x": "Daejosajeon hall honours Sangwol. From the upper steps you look down on the roofs."
+    }
+   ],
+   "eat": [],
+   "story": "The monk Sangwol, who brought the Cheontae order back to life, started it in 1945. Next to temples that are a thousand years old, it is a baby. The first building burned in the Korean War, and the first stage of building it again ended in 1966. Now it has over fifty buildings, and it grows much of its own food.",
+   "best": "Go on a weekday morning. Buddhist holidays and big prayer days bring crowds.",
+   "tip": "A free temple shuttle runs from the car park, and after that it is all uphill. Ask at the entrance if the lift or the stairs of the hall are open.",
+   "skip": null,
+   "getThere": "Take a rural bus or taxi from Danyang to Yeongchun. It is a long ride, so check the time back before you get on.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "It is free",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "구인사 대사찰 기사",
+     "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22229",
+     "lang": "ko"
+    },
+    {
+     "title": "구인사 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/구인사",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "temple"
+   ]
+  },
+  {
    "id": "mungyeong-saejae",
    "en": "Mungyeong Saejae",
    "local": "문경새재",
-   "he": "מעבר מונגיונג סאג'ה",
+   "he": "מעבר מונגיונג סאג׳ה",
    "ll": [
     36.76694,
     128.07417
    ],
-   "cat": "history",
    "art": "palace",
    "address": "경상북도 문경시 문경읍 새재로 932",
    "months": [
@@ -157,33 +380,33 @@
    "amount": 2000,
    "fame": 4,
    "fit": 4,
-   "rank": 1,
-   "short": "Old road to the capital, three gates",
-   "desc": "A wide dirt road through forest, once the way from the south to the capital, with stone gates and a drama set town. It is just over the border in North Gyeongsang. You need not cross: walk past gate one to the sets and back.",
+   "rank": 4,
+   "short": "An old road to the capital with three gates",
+   "desc": "This is a wide dirt road through a forest, which was once the way from the south to the capital. It has stone gates and a town built for filming dramas. It is just over the border in North Gyeongsang province. You do not need to cross the whole pass: walk past the first gate to the film town and back.",
    "do": [
     {
-     "t": "First gate",
-     "x": "Pass under Juheulgwan and look back at the wall against the mountain."
+     "t": "The first gate",
+     "x": "Walk under Juheulgwan gate and look back at the wall against the mountain."
     },
     {
-     "t": "Set town",
-     "x": "Palace, streets and noble houses from many historical series."
+     "t": "The film town",
+     "x": "It has a palace, streets and noble houses from many history series."
     },
     {
      "t": "Along the stream",
-     "x": "See the old officials' lodge ruins and an old forest fire warning stone."
+     "x": "See what is left of the old guest house for officials, and an old stone with a warning about forest fires."
     }
    ],
    "eat": [],
-   "story": "For centuries travellers from Busan to Seoul crossed here. Exam candidates preferred it, as other passes had unlucky names suggesting falling or slipping. The gates were fortified after the 1592 invasion. The name Saejae is explained as a pass even birds struggle to cross.",
-   "best": "A weekday morning in autumn. It gets dark fast between the mountains and some stretches are unlit.",
-   "tip": "Check your driver goes to the park, not Mungyeong town or Jeomchon. The ₩2,000 cart runs 10:00-17:00.",
-   "skip": "Walking to the third gate and back, 13 km. That is another kind of trip.",
-   "getThere": "KTX-Eum from Pangyo to Mungyeong (문경역), or intercity bus to Mungyeong town or Jeomchon, then taxi or local bus.",
-   "hours": "Set town in winter: 9:00-17:00",
+   "story": "For hundreds of years, travellers from Busan to Seoul crossed here. Men going to the government exams liked this pass, because other passes had unlucky names that sounded like falling or slipping. The gates were made stronger after the invasion of 1592. People explain the name Saejae as a pass that is hard even for birds to cross.",
+   "best": "Go on a weekday morning in autumn. It gets dark fast between the mountains, and some parts have no lights.",
+   "tip": "Check that your driver goes to the park, and not to Mungyeong town or Jeomchon. The cart costs ₩2,000 and runs 10:00-17:00.",
+   "skip": "Skip the walk to the third gate and back, which is 13 km. That is a different kind of trip.",
+   "getThere": "Take the KTX-Eum from Pangyo to Mungyeong (문경역), or a bus to Mungyeong town or Jeomchon. Then take a taxi or a local bus.",
+   "hours": "The film town in winter: 9:00-17:00",
    "closed": null,
    "closedDays": [],
-   "price": "Park free; set town ₩2,000",
+   "price": "The park is free, and the film town costs ₩2,000",
    "time": "3 to 4 hours",
    "warn": null,
    "sources": [
@@ -205,18 +428,96 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "history",
+    "mountain"
+   ],
+   "why": "Autumn leaves make the mountain road especially pretty."
+  },
+  {
+   "id": "danyang-ondal",
+   "en": "Ondal Tourist Park",
+   "local": "온달관광지",
+   "he": "אתר אונדל",
+   "ll": [
+    37.06278,
+    128.4913
+   ],
+   "art": "garden",
+   "address": "충청북도 단양군 영춘면",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 5,
+   "short": "Sets for history dramas, a cave and a legend",
+   "desc": "Here are palaces, gates and walls built for filming stories from the time of the Goguryeo kingdom. The Legend and The Kingdom of the Winds were filmed here, and there is also a limestone cave and small museums. It is nice but not more than that. See it together with Guinsa, or skip it if you never watch history dramas. The fortress above is a real climb.",
+   "do": [
+    {
+     "t": "Palace yards",
+     "x": "Look for camera angles that you remember from series."
+    },
+    {
+     "t": "The old market street",
+     "x": "It is a rebuilt street with stalls and houses, good for photos."
+    },
+    {
+     "t": "Ondal Cave",
+     "x": "Go in if you skipped Gosu Cave. A legend says the general trained here."
+    }
+   ],
+   "eat": [],
+   "story": "The story says that Ondal was a poor man who begged to feed his mother, and people called him Ondal the Fool. Princess Pyeonggang said she would marry only him, and he became a great general of Goguryeo. An arrow killed him in 590, and local people say it happened here.",
+   "best": "The middle of the week, when the sets are almost empty. Culture events in October make it lively.",
+   "tip": "Before you come, watch one episode of a series that was filmed here. It changes the walk.",
+   "skip": null,
+   "getThere": "It is in Yeongchun, near Guinsa. Take a rural bus from Danyang, or a short taxi from Guinsa.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "온달관광지 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/온달관광지",
+     "lang": "ko"
+    },
+    {
+     "title": "구인사 방문 코스 기사",
+     "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22229",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "workshop",
+    "water"
+   ],
+   "why": "Cultural events make October lively."
   },
   {
    "id": "boeun-beopjusa",
    "en": "Beopjusa Temple",
    "local": "법주사",
-   "he": "מקדש בופג'וסה",
+   "he": "מקדש בופג׳וסה",
    "ll": [
     36.5425,
     127.83389
    ],
-   "cat": "history",
    "art": "palace",
    "address": "충청북도 보은군 속리산면 법주사로 405",
    "months": [
@@ -232,44 +533,44 @@
    "free": true,
    "fame": 4,
    "fit": 5,
-   "rank": 2,
-   "short": "Five-storey wooden pagoda and golden giant",
-   "desc": "The province's great temple, one of the mountain temples listed by UNESCO in 2018, and free. A wooded, fairly flat walk from Songnisan terminal opens onto a wide court with Korea's only five-storey wooden pagoda of its kind, a huge golden Buddha and mountains around.",
+   "rank": 6,
+   "short": "A tall wooden pagoda and a golden giant",
+   "desc": "This is the great temple of the province, one of the mountain temples that UNESCO listed in 2018, and it is free. From Songnisan terminal you walk through woods on fairly flat ground to a wide yard. There you find the only wooden pagoda of this kind in Korea with five floors, a huge golden Buddha and mountains all around.",
    "do": [
     {
      "t": "Palsangjeon pagoda",
-     "x": "Circle all four sides for the eight scenes of the Buddha's life."
+     "x": "Walk around all four sides to see eight scenes from the life of the Buddha."
     },
     {
-     "t": "Twin lion lantern",
-     "x": "A national treasure, then the stone lotus basin and main hall."
+     "t": "Lantern with two lions",
+     "x": "It is a national treasure. After it, see the stone lotus bowl and the main hall."
     },
     {
      "t": "Sejo-gil path",
-     "x": "For more walking, follow the stream. No need to summit."
+     "x": "If you want to walk more, follow the stream. You do not need to climb to the top of the mountain."
     }
    ],
    "eat": [
     {
      "name": "Mountain vegetable bibimbap",
      "local": "산채비빔밥",
-     "x": "At restaurants by the entrance to the temple area."
+     "x": "Restaurants by the entrance to the temple area serve it."
     }
    ],
-   "story": "Tradition says the monk Uisin returned from India in 553 with scriptures on a white mule that stopped here. The Japanese invasion burned almost everything; the pagoda was rebuilt in 1624. A 600-year-old pine on the way supposedly lifted a branch for King Sejo.",
-   "best": "Midweek. Around late October the mountain is full and buses get stuck.",
-   "tip": "Photograph return times at the terminal. Direct Seoul buses are few; you can go back via Cheongju.",
+   "story": "People say the monk Uisin came back from India in 553 with holy texts on a white mule, and the mule stopped here. The Japanese invasion burned almost everything, and the pagoda was built again in 1624. On the way there is a pine that is 600 years old. A story says it lifted a branch for King Sejo.",
+   "best": "Go in the middle of the week. Around the end of October the mountain is full and buses get stuck.",
+   "tip": "Take a photo of the return times at the terminal. There are few direct buses to Seoul, and you can also go back through Cheongju.",
    "skip": null,
-   "getThere": "Direct bus from Dong Seoul to Songnisan (속리산), about 3 hours 40, or via Cheongju with many more. Walk from the terminal.",
+   "getThere": "Take a direct bus from Dong Seoul to Songnisan (속리산), about 3 hours 40, or go through Cheongju, which has many more buses. Walk from the terminal.",
    "hours": null,
-   "closed": "Museum only: Mondays, 1 January, Korean New Year and Chuseok",
+   "closed": "Only the museum closes: Mondays, 1 January, Korean New Year and Chuseok (the autumn harvest holiday)",
    "closedDays": [
     {
      "d": 1,
      "part": true
     }
    ],
-   "price": "Free",
+   "price": "It is free",
    "time": "3 hours",
    "warn": null,
    "sources": [
@@ -299,148 +600,11 @@
     "by": "second",
     "url": "https://thetravelnews.co.kr/2026/12/songnisan-beopjusa-temple-winter-unesco-heritage/",
     "title": "속리산 법주사 겨울 여행"
-   }
-  },
-  {
-   "id": "danyang-guinsa",
-   "en": "Guinsa Temple",
-   "local": "구인사",
-   "he": "מקדש גואינסה",
-   "ll": [
-    37.031,
-    128.47991
+   },
+   "cats": [
+    "temple"
    ],
-   "cat": "history",
-   "art": "palace",
-   "address": "충청북도 단양군 영춘면 구인사길 73",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    3
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": true,
-   "fame": 4,
-   "fit": 4,
-   "rank": 3,
-   "short": "Temple town stacked up a narrow valley",
-   "desc": "Instead of low halls around a courtyard, colourful towers climb over each other up the valley, linked by stairs and bridges. It is unlike other Korean temples and fully active, headquarters of a whole Buddhist order. Free, open all the time, and a day's outing. Dress modestly and do not photograph worshippers.",
-   "do": [
-    {
-     "t": "Four Guardians gate",
-     "x": "Enter through Cheonwangmun, a two-storey stone gate."
-    },
-    {
-     "t": "Five-storey main hall",
-     "x": "Built 1980, with a large gilt Buddha at the top."
-    },
-    {
-     "t": "Founder's hall",
-     "x": "Daejosajeon honours Sangwol; look down on the roofs from the upper steps."
-    }
-   ],
-   "eat": [],
-   "story": "Founded in 1945 by the monk Sangwol, who revived the Cheontae order, it is a baby beside thousand-year temples. The first building burned in the Korean War, and rebuilding's first stage finished in 1966. It now has over fifty buildings and grows much of its food.",
-   "best": "A weekday morning. Buddhist holidays and big prayer dates bring crowds.",
-   "tip": "A free temple shuttle runs from the car park, then it is all uphill. Ask at the entrance if the hall's lift or stairs are open.",
-   "skip": null,
-   "getThere": "Rural bus or taxi from Danyang to Yeongchun. It is a long ride, so check the return time before boarding.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": "Free",
-   "time": "2 to 3 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "구인사 대사찰 기사",
-     "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22229",
-     "lang": "ko"
-    },
-    {
-     "title": "구인사 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/구인사",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "danyang-dodamsambong",
-   "en": "Dodamsambong Peaks",
-   "local": "도담삼봉",
-   "he": "סלעי דודאם סמבונג",
-   "ll": [
-    37.00028,
-    128.34389
-   ],
-   "cat": "photo",
-   "art": "mountain",
-   "address": "충청북도 단양군 매포읍 하괴리",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": true,
-   "fame": 4,
-   "fit": 4,
-   "rank": 4,
-   "short": "Three limestone peaks in mid river",
-   "desc": "Three rocks stand in the Namhan River, the tallest in the middle, the first of Danyang's eight famous views. You see it from the bank minutes from the car park. Looking takes a quarter hour; climbing to the Stone Gate is what makes it a visit.",
-   "do": [
-    {
-     "t": "View from the bank",
-     "x": "Walk to the water. The tall middle one is the General Rock."
-    },
-    {
-     "t": "Stone Gate",
-     "x": "A quarter hour of steps to Seokmun, a natural arch framing the river."
-    },
-    {
-     "t": "Sit by the water",
-     "x": "There is no hurry, which is the whole point."
-    }
-   ],
-   "eat": [],
-   "story": "Jeong Do-jeon, an architect of the Joseon state, took his pen name Sambong from here. Legend says the rocks floated down from Jeongseon, which demanded tax. The boy Do-jeon told them to come and take the rocks, as they only blocked the water.",
-   "best": "A weekday morning, when the sun lights the rocks from the front. Weekends and autumn fill the car park.",
-   "tip": "Ask your taxi to wait if you only see the bank. If you climb, allow another half hour and book a new one.",
-   "skip": "The boat (about 20 minutes, around ₩10,000). The best angle is from the bank.",
-   "getThere": "KTX-Eum from Cheongnyangni to Danyang, then a taxi. A short ride from town.",
-   "hours": "9:00-18:00",
-   "closed": null,
-   "closedDays": [],
-   "price": "Free",
-   "time": "30 minutes to 1 hour",
-   "warn": null,
-   "sources": [
-    {
-     "title": "도담삼봉 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/도담삼봉",
-     "lang": "ko"
-    },
-    {
-     "title": "단양 1박2일 여행 코스",
-     "url": "https://travelmapjourney.com/danyang-travel-course-1night-2days-complete-guide/",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   "why": "Leaves peak around late October, with heavy traffic."
   },
   {
    "id": "danyang-gosu-cave",
@@ -451,7 +615,6 @@
     36.98833,
     128.38139
    ],
-   "cat": "photo",
    "art": "mountain",
    "address": "충청북도 단양군 단양읍 고수리",
    "months": [
@@ -474,34 +637,34 @@
    "amount": 11000,
    "fame": 4,
    "fit": 3,
-   "rank": 5,
-   "short": "Steel walkways among giant limestone formations",
-   "desc": "One of Korea's well-known caves, 14 to 15 degrees all year and open in winter. About 1.2 km is open, 40 to 60 minutes, with steep steel stairs, narrow passages and low ceilings. A lot of reward, but skip it with bad knees or claustrophobia. It drips inside, so wear shoes with grip.",
+   "rank": 7,
+   "short": "Metal paths between giant limestone shapes",
+   "desc": "This is one of the well-known caves in Korea. It is 14 to 15 degrees all year and open in winter. About 1.2 km is open, which takes 40 to 60 minutes, with steep metal stairs, narrow ways and low ceilings. It gives you a lot, but skip it if your knees are bad or if closed spaces scare you. Water drips inside, so wear shoes that do not slip.",
    "do": [
     {
-     "t": "Exhibition hall",
-     "x": "Get an idea of what you will see before going in."
+     "t": "The exhibition hall",
+     "x": "Before you go in, get an idea of what you will see."
     },
     {
-     "t": "Big hall",
-     "x": "Look up at stalactites as long as ten metres."
+     "t": "The big hall",
+     "x": "Look up at stalactites (stone that hangs from the roof) as long as ten metres."
     },
     {
-     "t": "Lion rock and pool",
-     "x": "Find the cave's guardian lion and Cheondang pool reflecting the ceiling."
+     "t": "Lion rock and the pool",
+     "x": "Find the lion that guards the cave, and Cheondang pool, where you see the ceiling in the water."
     }
    ],
    "eat": [],
-   "story": "The cave formed in very old limestone, and water still flows through, building the formations. Surveys in the early seventies found stone tools near the entrance, a sign ancient people lived there. It became a natural monument in 1976. Gosu means a field of tall reeds.",
-   "best": "Between 9:00 and 11:00 on a weekday. On very hot days everyone flees here and the narrow parts jam.",
-   "tip": "Danyang's digital tourist resident card cuts the price to ₩10,000. Show the coupon at the desk.",
+   "story": "The cave formed in very old limestone, and water still flows through it and builds the shapes. Early in the 1970s, people who studied it found stone tools near the way in, a sign that ancient people lived there. It became a natural monument in 1976. Gosu means a field of tall reeds.",
+   "best": "Between 9:00 and 11:00 on a weekday. On very hot days everyone runs here, and the narrow parts get stuck.",
+   "tip": "Danyang's digital tourist resident card lowers the price to ₩10,000. Show the coupon at the desk.",
    "skip": null,
-   "getThere": "Cross Gosu Bridge from central Danyang, near the bus terminal. From the station, taxi or rural bus.",
-   "hours": "Winter: 9:00-17:00",
+   "getThere": "Cross Gosu Bridge from central Danyang, near the bus terminal. From the station, take a taxi or a rural bus.",
+   "hours": "In winter: 9:00-17:00",
    "closed": null,
    "closedDays": [],
    "price": "₩11,000",
-   "time": "about 1.5 hours",
+   "time": "About 1.5 hours",
    "warn": null,
    "sources": [
     {
@@ -517,18 +680,250 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "water"
+   ]
+  },
+  {
+   "id": "jecheon-cheongpung-cablecar",
+   "en": "Cheongpung Lake Cable Car",
+   "local": "청풍호반케이블카",
+   "he": "רכבל אגם צ׳ונגפונג",
+   "ll": [
+    37.00155,
+    128.16582
+   ],
+   "art": "mountain",
+   "address": "충청북도 제천시 청풍면 물태리",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 18000,
+   "fame": 4,
+   "fit": 3,
+   "rank": 8,
+   "short": "A ride to a summit with lake all around",
+   "desc": "This is Jecheon's big view with no climbing. The cable car goes 2.3 km from Mulbae village to a summit at 531 m. From there you see the lake in almost every direction, with mountain lines behind it. It is not cheap, so choose a clear day. Getting there is not easy, so make it the main thing of the day.",
+   "do": [
+    {
+     "t": "Ride up",
+     "x": "Buy your ticket at Mulbae and sit facing the lake."
+    },
+    {
+     "t": "Viewing decks",
+     "x": "Walk around the summit and compare the sides."
+    },
+    {
+     "t": "The herb path",
+     "x": "It is a short circle, about 35 minutes there and back. Walk slowly."
+    }
+   ],
+   "eat": [],
+   "story": "Cheongpung Lake is a man-made lake. In the 1980s the Chungju Dam blocked the river, and water filled the valleys. Cheongpung was once an important river town, and by tradition the area is also linked to Ureuk. He was the musician who developed the gayageum (a Korean string instrument).",
+   "best": "Go on a clear weekday. On autumn weekends there are lines, and on winter mornings fog from the lake can hide everything.",
+   "tip": "In December 2026, tickets are sold 9:30-16:30, the top closes at 17:00 and the monorail does not run. Plan your way back first.",
+   "skip": null,
+   "getThere": "Take a city bus from Jecheon station toward Cheongpung and get off at 청풍면사무소, or take a taxi. It is a long ride.",
+   "hours": "December: tickets are sold 9:30-16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "₩18,000 per adult, in a standard cabin",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "청풍호반케이블카 기사",
+     "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=23315",
+     "lang": "ko"
+    },
+    {
+     "title": "청풍호반 케이블카 2026 요금",
+     "url": "https://www.make2t.kr/2026/09/cheongpung-cablecar-monorail-reservation.html",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "mountain",
+    "water"
+   ]
+  },
+  {
+   "id": "danyang-gugyeong-market",
+   "en": "Danyang Gugyeong Market",
+   "local": "단양구경시장",
+   "he": "שוק גוגיונג בדאניאנג",
+   "ll": [
+    36.9828,
+    128.36989
+   ],
+   "art": "food",
+   "address": "충청북도 단양군 단양읍 도전5길 31",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 9,
+   "short": "A small market where everything has garlic",
+   "desc": "Danyang is proud of its garlic, and this market puts it in everything: black garlic bread and ice cream, dumplings, fried chicken and grilled rib patties. Start with salty food and keep the ice cream for the end. It is small, so one or two hours is enough, with a walk by the river.",
+   "do": [
+    {
+     "t": "Walk around before you buy",
+     "x": "See which lines are moving and what is made in front of you."
+    },
+    {
+     "t": "Order the chicken early",
+     "x": "First ask for a box of black garlic chicken, and pick it up when it is ready."
+    },
+    {
+     "t": "Walk by the river",
+     "x": "Take your ice cream to the water and sit facing the bridge."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Black garlic chicken",
+     "local": "흑마늘닭강정",
+     "x": "It is fried chicken in a sweet sauce, about ₩6,000 to ₩8,000."
+    },
+    {
+     "name": "Garlic sausage soup",
+     "local": "마늘순대국밥",
+     "x": "It is a hot meal that you eat sitting down, in the market and around it."
+    }
+   ],
+   "story": "Danyang is a county of mountains, river and limestone, with no big flat fields, and garlic became its famous crop. The market built a whole menu around it. You will see the same idea in other places in Korea with apples, ginseng and wild berries.",
+   "best": "Go late in the morning or at lunch on a weekday market day. On weekends the line for chicken can take an hour.",
+   "tip": "The big market days are on dates that end in 1 or 6, and the outside stalls close around 16:00-17:00. Black garlic bread starts around ₩5,000 for eight.",
+   "skip": "Do not buy the big gift packs of garlic. They are heavy, and you have to carry them home on the train.",
+   "getThere": "Take the train to Danyang station (단양역), then a taxi or local bus to the town centre.",
+   "hours": "About 8:00-20:00, but each business is different",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "단양구경시장 가이드",
+     "url": "https://www.trvlogue.com/ko/danyang-gugyeong-market-guide",
+     "lang": "ko"
+    },
+    {
+     "title": "단양구경시장 5일장 안내",
+     "url": "https://information.ggudol.com/2026/06/5_01028013527.html",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "food"
+   ]
+  },
+  {
+   "id": "jecheon-uirimji",
+   "en": "Uirimji Reservoir",
+   "local": "의림지",
+   "he": "מאגר אואירים",
+   "ll": [
+    37.17444,
+    128.21056
+   ],
+   "art": "lake",
+   "address": "충청북도 제천시 모산동",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "fame": 3,
+   "fit": 3,
+   "rank": 10,
+   "short": "An ancient lake with old pine trees around",
+   "desc": "Local people come here to walk around the water. The way is about 1.8 km and flat, between bent pines and willows, with small pavilions. Nothing is dramatic, and it is a relief after a busy day. It is one of three famous ancient water works in Korea, and the only one of them that still does its job.",
+   "do": [
+    {
+     "t": "Up on the dam",
+     "x": "Start in the Jerim pine grove. The raised bank that you walk on is the dam."
+    },
+    {
+     "t": "Two pavilions",
+     "x": "Sit at Yeonghojeong, and then look again from Gyeonghoru."
+    },
+    {
+     "t": "The full circle",
+     "x": "It takes about half an hour at an easy speed."
+    }
+   ],
+   "eat": [],
+   "story": "Nobody knows who dug it. One legend names Ureuk, the gayageum player, and another names an official, Park Ui-rim. Experts think it is from before the Three Kingdoms period. Kings Sejong and Sejo had the bank repaired. In 1972 a flood broke it, and a large water spring appeared below.",
+   "best": "Go an hour before sunset in spring or autumn. Jecheon is very cold in January.",
+   "tip": "Walk the whole circle, because the pavilions and old trees are all along it. Bring food to eat on a bench.",
+   "skip": null,
+   "getThere": "Take a city bus or a short taxi north from Jecheon station.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "It is free",
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "의림지 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/의림지",
+     "lang": "ko"
+    },
+    {
+     "title": "Jecheon (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Jecheon",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "water",
+    "garden"
+   ]
   },
   {
    "id": "cheongju-cheongnamdae",
    "en": "Cheongnamdae",
    "local": "청남대",
-   "he": "צ'ונגנאמדה, בית הנופש של הנשיאים",
+   "he": "צ׳ונגנאמדה, בית הנופש של הנשיאים",
    "ll": [
     36.4624,
     127.48758
    ],
-   "cat": "history",
    "art": "palace",
    "address": "충청북도 청주시 상당구 문의면 청남대길 646",
    "months": [
@@ -546,37 +941,37 @@
    "amount": 6000,
    "fame": 4,
    "fit": 3,
-   "rank": 6,
-   "short": "Former presidential retreat by a lake",
-   "desc": "Korea's presidents came here to rest, and from 1983 to 2003 even neighbours could not approach. Now you tour the residence and walk paths of 1 to 3 km by Daecheong Lake, one flat and accessible. Great for political history; otherwise a costly stroll to reach.",
+   "rank": 11,
+   "short": "The old holiday home of presidents, by a lake",
+   "desc": "The presidents of Korea came here to rest, and from 1983 to 2003 even neighbours could not come near. Now you can tour the house and walk paths of 1 to 3 km by Daecheong Lake. One of the paths is flat and accessible. It is great if you like political history. If not, it costs a lot of money and effort for a walk.",
    "do": [
     {
-     "t": "Residence",
-     "x": "See how much plainer the living and working rooms are than you imagine."
+     "t": "The house",
+     "x": "See that the living and work rooms are much more simple than you imagine."
     },
     {
-     "t": "Presidents museum",
+     "t": "The presidents museum",
      "x": "It explains who slept here and when."
     },
     {
      "t": "Ogakjeong path",
-     "x": "1.5 km without steps, ending on benches in the metasequoia grove."
+     "x": "It is 1.5 km with no steps, and it ends at benches among tall metasequoia trees."
     }
    ],
    "eat": [],
-   "story": "Built in half a year in 1983 under President Chun Doo-hwan, it was where big moves were shaped on holiday, including the reform requiring real names on bank accounts. In 2003 President Roh Moo-hyun opened it to everyone and handed it to the province.",
-   "best": "A weekday in late October or early November. The chrysanthemum festival is packed but has shuttles.",
-   "tip": "No regular city bus. Call Cheongju tourist information, 043-223-1259, to ask if the tour stops here that day.",
-   "skip": "The viewpoint with 645 steps, if you came to sit and not sweat.",
-   "getThere": "Taxi from Cheongju via Munui (문의), or the city tour bus when it includes the site. Festival shuttles run.",
-   "hours": "9:00-18:00 February to November, 9:00-17:00 December and January; last entry 16:30 and 15:30",
+   "story": "It was built in half a year in 1983, under President Chun Doo-hwan. Big decisions took shape here during holidays, among them the change that made people use real names on bank accounts. In 2003 President Roh Moo-hyun opened it to everyone and gave it to the province.",
+   "best": "Go on a weekday at the end of October or the start of November. The chrysanthemum flower festival is very crowded, but it has shuttle buses.",
+   "tip": "There is no regular city bus. Call Cheongju tourist information, 043-223-1259, and ask if the tour bus stops here that day.",
+   "skip": "Skip the viewpoint with 645 steps if you came to sit and not to sweat.",
+   "getThere": "Take a taxi from Cheongju through Munui (문의), or the city tour bus on days when it stops here. Shuttles run during the festival.",
+   "hours": "9:00-18:00 from February to November, 9:00-17:00 in December and January. The last entry is 16:30 and 15:30.",
    "closed": "Mondays, 1 January, Seollal and Chuseok",
    "closedDays": [
     {
      "d": 1
     }
    ],
-   "price": "Adults ₩6,000",
+   "price": "Adults pay ₩6,000",
    "time": null,
    "warn": null,
    "sources": [
@@ -593,18 +988,22 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "history",
+    "garden"
+   ],
+   "why": "Chrysanthemum festival and leaves in late autumn."
   },
   {
    "id": "cheongju-jikji-museum",
    "en": "Cheongju Early Printing Museum",
    "local": "청주고인쇄박물관",
-   "he": "מוזיאון הדפוס ג'יקג'י",
+   "he": "מוזיאון הדפוס ג׳יקג׳י",
    "ll": [
     36.64404,
     127.47144
    ],
-   "cat": "art",
    "art": "cafe",
    "address": "충청북도 청주시 흥덕구 직지대로 713",
    "months": [
@@ -626,37 +1025,37 @@
    "free": false,
    "fame": 4,
    "fit": 4,
-   "rank": 7,
-   "short": "Home of the oldest metal-type book",
-   "desc": "In 1377, decades before Gutenberg, a book was printed with movable metal type at Heungdeok Temple here. The museum beside the temple site shows casting, typesetting, ink and paper. The original is in France, so you see reconstructions, tools and the story.",
+   "rank": 12,
+   "short": "Home of the oldest book with metal type",
+   "desc": "In 1377, tens of years before Gutenberg, a book was printed here at Heungdeok Temple with metal type (small letters that you can move). The museum next to the old temple site shows how the letters were made and set, and the ink and paper. The original book is in France, so here you see copies, tools and the story.",
    "do": [
     {
-     "t": "Jikji hall",
-     "x": "The book and its journey to France."
+     "t": "The Jikji hall",
+     "x": "It tells about the book and its journey to France."
     },
     {
-     "t": "Casting demonstration",
-     "x": "Friday to Sunday 10:00, 13:30 and 15:00. Book ahead on 043-260-2503 or on site."
+     "t": "Watch the letters being made",
+     "x": "There are shows from Friday to Sunday at 10:00, 13:30 and 15:00. Book ahead on 043-260-2503 or at the museum."
     },
     {
-     "t": "Temple site",
+     "t": "The temple site",
      "x": "Walk to Heungdeoksa and the rebuilt Buddha hall."
     }
    ],
    "eat": [],
-   "story": "Jikji is a Zen teaching anthology compiled by the monk Baegun and printed by his disciples three years after his death. A French diplomat later bought the volume. In 1972 historian Park Byeong-seon showed it is the oldest surviving metal-type print.",
-   "best": "Friday at 10:00: there is a demonstration and fewer families than at weekends.",
-   "tip": "The modern printing hall and temple memorial hall are close by, so do not leave after the first building.",
+   "story": "Jikji is a book of Zen teachings. The monk Baegun put it together, and his students printed it three years after he died. Later a French diplomat bought the book. In 1972 the historian Park Byeong-seon showed that it is the oldest metal type print that still exists.",
+   "best": "Go on a Friday at 10:00, when there is a show and fewer families than on weekends.",
+   "tip": "The hall of modern printing and the temple memorial hall are close by, so do not leave after the first building.",
    "skip": null,
-   "getThere": "Bus from Seoul to Cheongju, then taxi or city bus to Uncheon-dong.",
+   "getThere": "Take a bus from Seoul to Cheongju, then a taxi or city bus to Uncheon-dong.",
    "hours": "9:00-18:00",
-   "closed": "Mondays, 1 January and Seollal",
+   "closed": "Mondays, 1 January and Seollal (Korean New Year)",
    "closedDays": [
     {
      "d": 1
     }
    ],
-   "price": "Metal-type learning centre free",
+   "price": "The centre for learning about metal type is free",
    "time": "1.5 hours",
    "warn": null,
    "sources": [
@@ -673,388 +1072,22 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "museum"
+   ]
   },
   {
-   "id": "danyang-mancheonha",
-   "en": "Mancheonha Skywalk",
-   "local": "만천하스카이워크",
-   "he": "מצפה מאנצ'ונהא",
+   "id": "cheongju-national-museum",
+   "en": "Cheongju National Museum",
+   "local": "국립청주박물관",
+   "he": "המוזיאון הלאומי של צ׳אונגג׳ו",
    "ll": [
-    36.98045,
-    128.33973
+    36.64916,
+    127.51219
    ],
-   "cat": "games",
-   "art": "lake",
-   "address": "충청북도 단양군 적성면 애곡리",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "amount": 4000,
-   "fame": 4,
-   "fit": 4,
-   "rank": 8,
-   "short": "Spiral river lookout and lit cliff boardwalk",
-   "desc": "A spiral ramp, not a climb, leads to views of the river bend, town and mountains, with glass-floored tips. Below, Danyang Jando, a free flat boardwalk hanging over the water for just over 1 km, is well worth walking and lit until 23:00.",
-   "do": [
-    {
-     "t": "Tower spiral",
-     "x": "Buy at the bottom and ride up. The monorail is ₩3,000 each way."
-    },
-    {
-     "t": "Glass-floored arms",
-     "x": "Walk up inside the tower to where they jut out."
-    },
-    {
-     "t": "Cliff boardwalk",
-     "x": "Enter from car park 2. The full return takes about an hour."
-    }
-   ],
-   "eat": [],
-   "story": "When Chungju Dam was built the river rose and the old railway was moved, and in 1985 Danyang station went to its current spot. That is why it is across the water from the centre. From the tower you read the whole geography at once.",
-   "best": "A weekday afternoon: tower first, then the boardwalk as the lights come on. At weekends, come in the morning.",
-   "tip": "Rides close Tuesdays, and wind or rain can stop them without notice. The boardwalk alone needs no ticket.",
-   "skip": "The ₩30,000 zipline unless it is your dream. The alpine coaster alone is ₩18,000.",
-   "getThere": "From Danyang station, across Sangjin Bridge. Too far on a hot day, so taxi, then shuttle or monorail up.",
-   "hours": "9:00-18:00, to 17:00 November to March",
-   "closed": "Rides only: Tuesdays",
-   "closedDays": [
-    {
-     "d": 2,
-     "part": true
-    }
-   ],
-   "price": "₩4,000 for the tower; rides extra",
-   "time": "2 to 3 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "단양 1박2일 여행 코스",
-     "url": "https://travelmapjourney.com/danyang-travel-course-1night-2days-complete-guide/",
-     "lang": "ko"
-    },
-    {
-     "title": "단양역 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/단양역",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "jecheon-cheongpung-cablecar",
-   "en": "Cheongpung Lake Cable Car",
-   "local": "청풍호반케이블카",
-   "he": "רכבל אגם צ'ונגפונג",
-   "ll": [
-    37.00155,
-    128.16582
-   ],
-   "cat": "photo",
-   "art": "mountain",
-   "address": "충청북도 제천시 청풍면 물태리",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "amount": 18000,
-   "fame": 4,
-   "fit": 3,
-   "rank": 9,
-   "short": "Summit ride with water on most sides",
-   "desc": "Jecheon's big view with no climbing: 2.3 km from Mulbae village to a 531 m summit, with lake in nearly every direction and ridges behind. It is not cheap, so pick a clear day. Getting there is awkward, so make it the day's main event.",
-   "do": [
-    {
-     "t": "Ride up",
-     "x": "Buy at Mulbae and sit facing the lake."
-    },
-    {
-     "t": "Viewing decks",
-     "x": "Circle the summit and compare sides."
-    },
-    {
-     "t": "Herb path",
-     "x": "A short loop, about 35 minutes there and back. Take it slowly."
-    }
-   ],
-   "eat": [],
-   "story": "Cheongpung Lake is a reservoir: the Chungju Dam blocked the river in the eighties and water filled the valleys. Cheongpung was once an important river settlement, and tradition also ties the area to Ureuk, the musician who developed the gayageum.",
-   "best": "A clear weekday. Autumn weekends queue, and winter morning fog off the lake can hide everything.",
-   "tip": "In December 2026 tickets sell 9:30-16:30, the top closes 17:00 and the monorail does not run. Plan your way back first.",
-   "skip": null,
-   "getThere": "City bus from Jecheon station towards Cheongpung, stop 청풍면사무소, or taxi. It is a long ride.",
-   "hours": "December: ticket sales 9:30-16:30",
-   "closed": null,
-   "closedDays": [],
-   "price": "₩18,000 per adult, standard cabin",
-   "time": "2 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "청풍호반케이블카 기사",
-     "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=23315",
-     "lang": "ko"
-    },
-    {
-     "title": "청풍호반 케이블카 2026 요금",
-     "url": "https://www.make2t.kr/2026/09/cheongpung-cablecar-monorail-reservation.html",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "jecheon-uirimji",
-   "en": "Uirimji Reservoir",
-   "local": "의림지",
-   "he": "מאגר אואירים",
-   "ll": [
-    37.17444,
-    128.21056
-   ],
-   "cat": "village",
-   "art": "lake",
-   "address": "충청북도 제천시 모산동",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": true,
-   "fame": 3,
-   "fit": 3,
-   "rank": 10,
-   "short": "Ancient reservoir ringed by old pines",
-   "desc": "Locals come to circle the water: about 1.8 km, flat, among crooked pines and willows with little pavilions. Nothing dramatic, a relief after a busy day. It is one of Korea's three famous ancient waterworks and the only one of them still doing its job.",
-   "do": [
-    {
-     "t": "Up on the dam",
-     "x": "Start in the Jerim pine grove; the embankment you walk is the dam."
-    },
-    {
-     "t": "Two pavilions",
-     "x": "Sit at Yeonghojeong, then look again from Gyeonghoru."
-    },
-    {
-     "t": "Full loop",
-     "x": "About half an hour at an easy pace."
-    }
-   ],
-   "eat": [],
-   "story": "Nobody knows who dug it. One legend names Ureuk, the gayageum player, another an official, Park Ui-rim; scholars lean to before the Three Kingdoms. Kings Sejong and Sejo had the bank repaired. A 1972 flood breached it, revealing a large spring below.",
-   "best": "An hour before sunset in spring or autumn. Jecheon is very cold in January.",
-   "tip": "Do the whole loop, as the pavilions and old trees are spread along it. Bring food for a bench.",
-   "skip": null,
-   "getThere": "City bus or a short taxi north from Jecheon station.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": "Free",
-   "time": "1 hour",
-   "warn": null,
-   "sources": [
-    {
-     "title": "의림지 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/의림지",
-     "lang": "ko"
-    },
-    {
-     "title": "Jecheon (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/Jecheon",
-     "lang": "en"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "danyang-ondal",
-   "en": "Ondal Tourist Park",
-   "local": "온달관광지",
-   "he": "אתר אונדל",
-   "ll": [
-    37.06278,
-    128.4913
-   ],
-   "cat": "kpop",
-   "art": "garden",
-   "address": "충청북도 단양군 영춘면",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "fame": 3,
-   "fit": 3,
-   "rank": 11,
-   "short": "Historical drama sets, a cave and legend",
-   "desc": "Palaces, gates and walls of a Goguryeo-era film set, used for The Legend and The Kingdom of the Winds, plus a limestone cave and small museums. Pleasant and no more: pair it with Guinsa, or skip it if you never watch historical dramas. The fortress above is a real climb.",
-   "do": [
-    {
-     "t": "Palace courtyards",
-     "x": "Look for angles you remember from series."
-    },
-    {
-     "t": "Old market street",
-     "x": "A recreated lane of stalls and houses, good for photos."
-    },
-    {
-     "t": "Ondal Cave",
-     "x": "Go in if you skipped Gosu. Legend says the general trained here."
-    }
-   ],
-   "eat": [],
-   "story": "Ondal, the story goes, was a poor man who begged to feed his mother and was called Ondal the Fool. Princess Pyeonggang insisted on marrying him, and he became a great Goguryeo general. He died by an arrow in 590, by local tradition here.",
-   "best": "Midweek, when the sets are nearly empty. Cultural events in October make it lively.",
-   "tip": "Watch an episode of a series filmed here before you come. It changes the walk.",
-   "skip": null,
-   "getThere": "In Yeongchun near Guinsa: rural bus from Danyang, or a short taxi from Guinsa.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "1.5 to 2 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "온달관광지 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/온달관광지",
-     "lang": "ko"
-    },
-    {
-     "title": "구인사 방문 코스 기사",
-     "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22229",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "danyang-gugyeong-market",
-   "en": "Danyang Gugyeong Market",
-   "local": "단양구경시장",
-   "he": "שוק גוגיונג בדאניאנג",
-   "ll": [
-    36.9828,
-    128.36989
-   ],
-   "cat": "food",
-   "art": "food",
-   "address": "충청북도 단양군 단양읍 도전5길 31",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "fame": 3,
-   "fit": 4,
-   "rank": 12,
-   "short": "Small market where everything is garlic",
-   "desc": "Danyang is proud of its garlic and this market takes it all the way: black garlic bread and ice cream, dumplings, fried chicken and grilled rib patties. Start savoury and leave ice cream for last. Small, so an hour or two covers it with a riverside stroll.",
-   "do": [
-    {
-     "t": "Loop before buying",
-     "x": "See which queues are moving and what is made in front of you."
-    },
-    {
-     "t": "Order chicken early",
-     "x": "Ask for a box of black garlic chicken first and collect it when ready."
-    },
-    {
-     "t": "River promenade",
-     "x": "Take your ice cream to the water and sit facing the bridge."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Black garlic chicken",
-     "local": "흑마늘닭강정",
-     "x": "Sweet-sauced fried chicken, about ₩6,000 to ₩8,000."
-    },
-    {
-     "name": "Garlic sausage soup",
-     "local": "마늘순대국밥",
-     "x": "A hot sit-down meal in and around the market."
-    }
-   ],
-   "story": "Danyang is a county of mountains, river and limestone with no big plains, and garlic became the crop it is known for. The market built a whole menu around it. You will meet the same idea elsewhere in Korea with apples, ginseng and wild berries.",
-   "best": "Late morning or lunch on a weekday market day. At weekends the chicken queue can reach an hour.",
-   "tip": "Big market days end in 1 or 6, and outdoor stalls pack up around 16:00-17:00. Black garlic bread starts around ₩5,000 for eight.",
-   "skip": "Big garlic gift packs. They are heavy and you have to carry them home by train.",
-   "getThere": "Train to Danyang station (단양역), then taxi or local bus to the town centre.",
-   "hours": "About 8:00-20:00, varies by business",
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "1 to 2 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "단양구경시장 가이드",
-     "url": "https://www.trvlogue.com/ko/danyang-gugyeong-market-guide",
-     "lang": "ko"
-    },
-    {
-     "title": "단양구경시장 5일장 안내",
-     "url": "https://information.ggudol.com/2026/06/5_01028013527.html",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "cheongju-yukgeori-market",
-   "en": "Yukgeori Market",
-   "local": "청주 육거리종합시장",
-   "he": "שוק שש הדרכים בצ'אונגג'ו",
-   "ll": [
-    36.62761,
-    127.48932
-   ],
-   "cat": "food",
-   "art": "food",
-   "address": "충청북도 청주시 상당구 석교동",
+   "art": "museum",
+   "address": "충청북도 청주시 상당구 명암로 143",
    "months": [
     1,
     2,
@@ -1069,66 +1102,68 @@
     11,
     12
    ],
-   "rain": false,
+   "rain": true,
    "quiet": true,
    "free": false,
-   "fame": 3,
-   "fit": 4,
+   "fame": 2,
+   "fit": 3,
    "rank": 13,
-   "short": "Huge everyday market for locals",
-   "desc": "Not a tourist market: this is where the city buys vegetables, fish, kimchi, clothes and housewares. Twelve markets merged into one with about 1,200 shops and 50,000 to 60,000 people a day. Fresh pancakes, dumplings and soup with rice make a cheap meal.",
+   "short": "Local history in a building on a hill",
+   "desc": "The museum has pottery, finds from old tombs and Buddhist objects from the province, and it is small enough not to tire you. Half of the interest is the building by Kim Swoo-geun. Low blocks climb a green slope, with yards between them. It is good for rain or a quiet hour.",
    "do": [
     {
-     "t": "Loop first",
-     "x": "See where middle-aged Koreans stand, and eat there."
+     "t": "The regular halls",
+     "x": "Go in order, from before written history to the Joseon period."
     },
     {
-     "t": "Prepared food lane",
-     "x": "Look at kimchi and side dishes, and taste if offered."
+     "t": "The yards",
+     "x": "Step outside and see how the roofs sit among the trees."
     },
     {
-     "t": "Out to the stream",
-     "x": "Walk to Musimcheon, or on to Seongan-gil for coffee and shops."
+     "t": "The extra wing",
+     "x": "Check if Cheongmyeonggwan has a special show."
     }
    ],
    "eat": [],
-   "story": "The name means six roads, after the junction where the market grew by itself. In Joseon times cattle, produce and firewood markets, soup houses and smithies lined Musim Stream here, the seed of Cheongju's market. The present name dates from 1973.",
-   "best": "Saturday morning is liveliest. A weekday lunch makes it easier to sit.",
-   "tip": "Come hungry at noon. Ask \"eolmayeyo?\" (how much) if there is no sign, and carry a little cash.",
+   "story": "The museum opened at the end of October 1987, to bring the heritage of North Chungcheong together in one place. Kim Swoo-geun got the job of designing it. He was one of the architects who shaped modern Korea, and he spread the buildings over the slope instead of making one big box.",
+   "best": "Go in the morning, before the market and the city make you tired.",
+   "tip": "The separate wing for children is loud on weekends, so see the regular halls in the morning.",
    "skip": null,
-   "getThere": "Bus from Seoul to Cheongju, then city bus or taxi to the 육거리시장 stop.",
+   "getThere": "It is in the east of Cheongju, toward the hills. Take a city bus or taxi from the centre.",
    "hours": null,
    "closed": null,
    "closedDays": [],
    "price": null,
-   "time": "1.5 hours",
+   "time": null,
    "warn": null,
    "sources": [
     {
-     "title": "육거리종합시장 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/육거리종합시장",
+     "title": "국립청주박물관 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/국립청주박물관",
      "lang": "ko"
     },
     {
-     "title": "상당구 (위키백과)",
-     "url": "https://ko.wikipedia.org/wiki/상당구",
-     "lang": "ko"
+     "title": "Cheongju National Museum - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cheongju_National_Museum",
+     "lang": "en"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "museum"
+   ]
   },
   {
    "id": "cheongju-mmca",
    "en": "MMCA Cheongju",
    "local": "국립현대미술관 청주",
-   "he": "המוזיאון הלאומי לאמנות בצ'אונגג'ו",
+   "he": "המוזיאון הלאומי לאמנות בצ׳אונגג׳ו",
    "ll": [
     36.65532,
     127.49008
    ],
-   "cat": "art",
    "art": "museum",
    "address": "충청북도 청주시 청원구",
    "months": [
@@ -1151,28 +1186,28 @@
    "fame": 3,
    "fit": 4,
    "rank": 14,
-   "short": "Art storage you can walk through",
-   "desc": "Most museums show what they chose; here you walk into the storeroom. This branch of the national modern art museum is open storage: sculptures on metal shelves, paintings on racks, windows into conservation rooms. It fills an old tobacco factory, with huge, high rooms.",
+   "short": "An art store room you can walk through",
+   "desc": "Most museums show only what they chose, but here you walk into the store room. This branch of the national museum of modern art keeps its works in the open: statues on metal shelves, paintings on racks, and windows into rooms where art is repaired. It is in an old tobacco factory, with huge, high rooms.",
    "do": [
     {
-     "t": "Open storage",
-     "x": "Start on the sculpture floor among the shelves."
+     "t": "The open store room",
+     "x": "Start on the statue floor, between the shelves."
     },
     {
-     "t": "Conservation windows",
-     "x": "Find the rooms where works are repaired."
+     "t": "Repair windows",
+     "x": "Find the rooms where works of art are repaired."
     },
     {
      "t": "Upper floors",
-     "x": "Check the changing exhibition, then look at the old factory chimneys outside."
+     "x": "See the changing show, and then look at the old factory chimneys outside."
     }
    ],
    "eat": [],
-   "story": "Cigarettes were rolled here. After the national tobacco company's factory closed, the site became a culture district, and in 2018 the museum's fourth branch opened in it. The collection faces the public instead of hiding in a basement, a display unique in Korea.",
-   "best": "A weekday, after lunch at the market. Also good in rain, cold or heat.",
-   "tip": "Some storage areas open only at set times or on a tour, so ask at the desk as you enter.",
+   "story": "Workers once made cigarettes here. The factory of the national tobacco company closed, and the place became a culture area. In 2018 the fourth branch of the museum opened in it. The collection is open to the public and not hidden in a basement, which you will not find anywhere else in Korea.",
+   "best": "Go on a weekday, after lunch at the market. It is also good in rain, cold or heat.",
+   "tip": "Some storage areas open only at set times or on a tour, so ask at the desk when you go in.",
    "skip": null,
-   "getThere": "North Cheongju. Taxi or city bus from the intercity bus terminal.",
+   "getThere": "It is in the north of Cheongju. Take a taxi or city bus from the bus terminal for trips between cities.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -1193,7 +1228,10 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "museum"
+   ]
   },
   {
    "id": "cheongju-suamgol",
@@ -1204,7 +1242,6 @@
     36.6459,
     127.49554
    ],
-   "cat": "kpop",
    "art": "village",
    "address": "충청북도 청주시 상당구 수암골",
    "months": [
@@ -1222,28 +1259,28 @@
    "fame": 3,
    "fit": 4,
    "rank": 15,
-   "short": "Hillside murals, cafes and city lights",
-   "desc": "A steep neighbourhood with murals, people still living below and big-windowed cafes above. Several dramas were filmed here. The paintings are small and not always fresh, so come mainly for evening: climb, sit with a drink and watch the city light up.",
+   "short": "Wall paintings, cafes and city lights on a hill",
+   "desc": "This is a steep area with paintings on the walls, people who still live below and cafes with big windows above. A few dramas were filmed here. The paintings are small and not always fresh, so come mainly in the evening. Climb up, sit with a drink and watch the city lights come on.",
    "do": [
     {
-     "t": "Mural lanes",
-     "x": "Climb through them, with the mural map if you find one."
+     "t": "Lanes with paintings",
+     "x": "Climb through them, with the map of the paintings if you find one."
     },
     {
      "t": "Palbong Bakery",
-     "x": "The drama bakery, now a cafe."
+     "x": "It is the bakery from the drama, which is now a cafe."
     },
     {
-     "t": "Sunset lookout",
-     "x": "Reach the viewpoint, then take a window table for the lights."
+     "t": "Sunset viewpoint",
+     "x": "Go to the viewpoint, and then take a table by a window to see the lights."
     }
    ],
    "eat": [],
-   "story": "After the Korean War refugees built shacks here because nobody else wanted the slope, and it stayed poor for years. In 2007 artists painted the lanes, and film crews followed. The bakery from a hit 2010 drama about a baker, Kim Tak-gu, remains as a cafe.",
-   "best": "An hour before sunset. Cafes are full at weekends.",
-   "tip": "People live here, so keep your voice down in the lanes and do not photograph into windows.",
+   "story": "After the Korean War, refugees built small huts here because nobody else wanted the slope, and the area stayed poor for years. In 2007 artists painted the lanes, and film teams came after them. The bakery from a famous 2010 drama about a baker, Kim Tak-gu, is still here as a cafe.",
+   "best": "Go an hour before sunset. The cafes are full on weekends.",
+   "tip": "People live here, so speak quietly in the lanes and do not take photos into windows.",
    "skip": null,
-   "getThere": "East of central Cheongju: a short taxi from Seongan-gil, then walk up.",
+   "getThere": "It is east of central Cheongju. Take a short taxi from Seongan-gil, then walk up.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -1264,7 +1301,11 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "village",
+    "cafe"
+   ]
   },
   {
    "id": "jincheon-nongdari",
@@ -1275,7 +1316,6 @@
     36.82583,
     127.49333
    ],
-   "cat": "village",
    "art": "lake",
    "address": "충청북도 진천군 문백면 구산동리",
    "months": [
@@ -1291,28 +1331,28 @@
    "fame": 2,
    "fit": 3,
    "rank": 16,
-   "short": "Stone centipede bridge without any mortar",
-   "desc": "A winding line of low piles of reddish stone with slabs between, about 94 m over a stream, with no rail. You cross slowly, sit on the bank and cross back. Small, rarely seen by people from Seoul, and getting there is most of the effort.",
+   "short": "A long stone bridge built with no cement",
+   "desc": "A winding line of low piles of reddish stone, with flat stones between them, goes about 94 m over a stream, with no rail. You cross slowly, sit on the bank and cross back. It is small, people from Seoul rarely see it, and getting there is most of the work.",
    "do": [
     {
      "t": "Look from the bank",
-     "x": "See the whole winding shape first."
+     "x": "First see the whole winding shape."
     },
     {
-     "t": "Cross",
-     "x": "Walk in the middle of the slabs and pause halfway."
+     "t": "Cross it",
+     "x": "Walk in the middle of the flat stones and stop halfway."
     },
     {
-     "t": "Up close",
-     "x": "Study how the stones lock together with nothing binding them."
+     "t": "Look up close",
+     "x": "See how the stones hold together with nothing to glue them."
     }
    ],
    "eat": [],
-   "story": "Local writings say a General Im built it early in the Goryeo period, about a thousand years ago. Stones were stacked like fish scales, without lime, in 28 sections matching the traditional constellations. The shape resists floods. Lost sections were restored in 2008.",
-   "best": "A spring or early autumn weekday with low water; heavy rain can close it. The May or June festival is lively.",
-   "tip": "Slabs are uneven. Wear flat shoes and do not photograph while walking.",
+   "story": "Local writings say that a General Im built it early in the Goryeo period, about a thousand years ago. The stones were stacked like fish scales, without lime, in 28 parts that match the old star groups. The shape stands up well to floods. The lost parts were repaired in 2008.",
+   "best": "Go on a weekday in spring or early autumn, when the water is low. Heavy rain can close it. The festival in May or June is lively.",
+   "tip": "The stones are not even. Wear flat shoes and do not take photos while you walk.",
    "skip": null,
-   "getThere": "Bus from Seoul to Jincheon (진천), then a taxi to Gulti village in Munbaek township.",
+   "getThere": "Take a bus from Seoul to Jincheon (진천), then a taxi to Gulti village in Munbaek.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -1333,78 +1373,90 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "history",
+    "water"
+   ],
+   "why": "A lively festival in May or June."
   },
   {
-   "id": "boeun-samnyeon",
-   "en": "Samnyeon Mountain Fortress",
-   "local": "삼년산성",
-   "he": "מבצר סאמניון",
+   "id": "cheongju-yukgeori-market",
+   "en": "Yukgeori Market",
+   "local": "청주 육거리종합시장",
+   "he": "שוק שש הדרכים בצ׳אונגג׳ו",
    "ll": [
-    36.48808,
-    127.74253
+    36.62761,
+    127.48932
    ],
-   "cat": "history",
-   "art": "palace",
-   "address": "충청북도 보은군 보은읍",
+   "art": "food",
+   "address": "충청북도 청주시 상당구 석교동",
    "months": [
+    1,
+    2,
     3,
     4,
     5,
     6,
+    7,
+    8,
     9,
     10,
-    11
+    11,
+    12
    ],
    "rain": false,
    "quiet": true,
    "free": false,
-   "fame": 2,
-   "fit": 3,
+   "fame": 3,
+   "fit": 4,
    "rank": 17,
-   "short": "Fifth-century stone walls almost to yourself",
-   "desc": "A Silla fortress on the old border with Baekje, with long, high stretches of tightly laid flat stones, gates, a pond bed, wells and rock inscriptions. About 1.8 km round, but one section with a view of town and tombs is enough. No stalls, no queues.",
+   "short": "A huge everyday market for local people",
+   "desc": "This is not a tourist market. This is where the city buys vegetables, fish, kimchi, clothes and things for the home. Twelve markets joined into one, with about 1,200 shops and 50,000 to 60,000 people a day. Fresh pancakes, dumplings and soup with rice make a cheap meal.",
    "do": [
     {
-     "t": "A gate",
-     "x": "Enter and notice that each gate is built differently."
+     "t": "Walk around first",
+     "x": "See where Koreans of middle age are standing, and eat there."
     },
     {
-     "t": "Wall section",
-     "x": "Walk a few hundred metres to a view."
+     "t": "The lane of ready food",
+     "x": "Look at the kimchi and side dishes, and taste if someone offers."
     },
     {
-     "t": "Pond and inscriptions",
-     "x": "Go down to the pond remains and wells, and find the carved letters."
+     "t": "Out to the stream",
+     "x": "Walk to Musimcheon stream, or continue to Seongan-gil for coffee and shops."
     }
    ],
    "eat": [],
-   "story": "Work began in 470 and, according to the chronicles, took three years, hence the name Three Year Fortress. It was repaired in 486. In places the wall is over ten metres high and five to eight metres thick. It is on Korea's tentative UNESCO list.",
-   "best": "A clear autumn afternoon. Summer sun is harsh on the wall and winter stones are frozen.",
-   "tip": "Most of the wall has no rail. Walk on the inner side and do not climb onto the edge for photos.",
+   "story": "The name means six roads, after the road crossing where the market grew by itself. In the Joseon period there were markets for cows, farm food and firewood along Musim Stream, with soup houses and metal workshops. This was the start of Cheongju's market. The name of today is from 1973.",
+   "best": "Saturday morning is the busiest and most fun. At lunch on a weekday it is easier to sit.",
+   "tip": "Come hungry at noon. If there is no price sign, ask eolmayeyo (how much), and carry a little cash.",
    "skip": null,
-   "getThere": "About 2 km from central Boeun. Intercity bus to Boeun, then a short taxi.",
+   "getThere": "Take a bus from Seoul to Cheongju, then a city bus or taxi to the 육거리시장 stop.",
    "hours": null,
    "closed": null,
    "closedDays": [],
    "price": null,
-   "time": null,
+   "time": "1.5 hours",
    "warn": null,
    "sources": [
     {
-     "title": "보은 삼년산성 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/보은_삼년산성",
+     "title": "육거리종합시장 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/육거리종합시장",
      "lang": "ko"
     },
     {
-     "title": "Samnyeonsanseong - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Samnyeonsanseong",
-     "lang": "en"
+     "title": "상당구 (위키백과)",
+     "url": "https://ko.wikipedia.org/wiki/상당구",
+     "lang": "ko"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "food"
+   ]
   },
   {
    "id": "chungju-tangeumdae",
@@ -1415,7 +1467,6 @@
     36.98833,
     127.89778
    ],
-   "cat": "history",
    "art": "palace",
    "address": "충청북도 충주시 칠금동",
    "months": [
@@ -1432,28 +1483,28 @@
    "fame": 2,
    "fit": 3,
    "rank": 18,
-   "short": "Pine hill with music and a battle",
-   "desc": "A low city park of dense pines and a cliff above the winding Namhan River, with views to town and plain. A short, easy walk, no palace or big museum: come for quiet and two stories. Worth it if already in Chungju, not from Seoul specially.",
+   "short": "A pine hill with music and a battle",
+   "desc": "This is a low city park with thick pine trees and a cliff over the Namhan River. The river bends here, and you can see the town and the plain. The walk is short and easy, with no palace and no big museum, so come for the quiet and two stories. It is worth it if you are already in Chungju, but not for a special trip from Seoul.",
    "do": [
     {
      "t": "Up through the pines",
-     "x": "A short path from the car park."
+     "x": "Take the short path from the car park."
     },
     {
      "t": "The cliff",
-     "x": "Stand at the rail where General Sin Rip is said to have leapt."
+     "x": "Stand at the rail where, people say, General Sin Rip jumped."
     },
     {
      "t": "Sit with music",
-     "x": "Find a shaded bench and play some gayageum on your headphones."
+     "x": "Find a bench in the shade and play some gayageum music on your headphones."
     }
    ],
    "eat": [],
-   "story": "Ureuk, a Gaya musician who moved to Silla, is said to have played the gayageum here, giving the hill its name. In April 1592 General Sin Rip made his stand with the river behind him, trusting his cavalry. The Japanese won and Seoul lay open.",
-   "best": "A weekday afternoon. Residents stroll here at weekends.",
-   "tip": "Read about the battle before climbing. Choose a dry day, as the ground turns muddy after rain.",
+   "story": "People say that Ureuk played the gayageum (a Korean string instrument) here, and that is why the hill has this name. He was a musician from Gaya who moved to Silla. In April 1592 General Sin Rip fought with the river behind him, because he trusted his horse soldiers. The Japanese won, and the way to Seoul was open.",
+   "best": "Go on a weekday afternoon. On weekends local people walk here.",
+   "tip": "Read about the battle before you go up. Choose a dry day, because the ground gets muddy after rain.",
    "skip": null,
-   "getThere": "Bus or train to Chungju, then city bus or short taxi to Chilgeum-dong.",
+   "getThere": "Take a bus or train to Chungju, then a city bus or short taxi to Chilgeum-dong.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -1474,20 +1525,103 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "history",
+    "garden"
+   ]
   },
   {
-   "id": "cheongju-national-museum",
-   "en": "Cheongju National Museum",
-   "local": "국립청주박물관",
-   "he": "המוזיאון הלאומי של צ'אונגג'ו",
+   "id": "goesan-sanmagi",
+   "en": "Sanmagi Old Trail",
+   "local": "산막이옛길",
+   "he": "שביל סנמאגי",
    "ll": [
-    36.64916,
-    127.51219
+    36.75961,
+    127.83672
    ],
-   "cat": "history",
-   "art": "museum",
-   "address": "충청북도 청주시 상당구 명암로 143",
+   "art": "mountain",
+   "address": "충청북도 괴산군 칠성면",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 7000,
+   "fame": 2,
+   "fit": 3,
+   "rank": 19,
+   "short": "A walkway by a lake, with a boat back",
+   "desc": "The trail goes four km along a lake on wooden walkways and a good path. There is a small hanging bridge, viewpoints and rocks in funny shapes. It is free, it takes 1.5 to 2 hours each way, and you can sail back. If that is too long, half an hour of walking already gives you the lake.",
+   "do": [
+    {
+     "t": "The pine forest",
+     "x": "It is the first part, with a tree whose two trunks have grown into one."
+    },
+    {
+     "t": "The hanging bridge",
+     "x": "It is short and it shakes, and you can walk around it."
+    },
+    {
+     "t": "The boat back",
+     "x": "It leaves from the pier at the end and costs about ₩7,000, if it is running."
+    }
+   ],
+   "eat": [
+    {
+     "name": "River snail soup",
+     "local": "올갱이국",
+     "x": "It is a soup with soybean paste, a special dish of Goesan, at local restaurants."
+    }
+   ],
+   "story": "The lake of Goesan is in Chilseong, between mountains and valleys, and people who fish know it for carp. The county is almost all hills, and in the past people found it hard to grow enough food. In Korean, the name Sanmagi sounds like closed in by mountains.",
+   "best": "Go on a weekday morning in autumn. Winter days are short, so finish early.",
+   "tip": "Before you start, ask if the boat runs and when the last one leaves. Buy the ticket back only when you see it sailing.",
+   "skip": null,
+   "getThere": "Take a bus from Seoul to Goesan (괴산), then a taxi to the start of the trail in Chilseong.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "The trail is free, and the boat costs about ₩7,000",
+   "time": "3 to 4 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "산막이옛길 유람선 여행",
+     "url": "https://thetravelnews.co.kr/2026/12/goesan-sanmagi-old-trail-cruise-travel/",
+     "lang": "ko"
+    },
+    {
+     "title": "배 없이 걷는 산막이옛길",
+     "url": "https://www.news-wa.com/article/travel/tour-korea/2026/08/20/20260820500061",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "water",
+    "mountain"
+   ]
+  },
+  {
+   "id": "jecheon-herb-market",
+   "en": "Jecheon Herb and Central Market",
+   "local": "제천 약초시장·중앙시장",
+   "he": "שוק צמחי המרפא והשוק המרכזי של ג׳צ׳ון",
+   "ll": [
+    37.13624,
+    128.21097
+   ],
+   "art": "food",
+   "address": "충청북도 제천시 중앙시장",
    "months": [
     1,
     2,
@@ -1500,34 +1634,45 @@
     11,
     12
    ],
-   "rain": true,
+   "rain": false,
    "quiet": true,
    "free": false,
    "fame": 2,
-   "fit": 3,
-   "rank": 19,
-   "short": "Province history in a hillside building",
-   "desc": "Pottery, finds from old tombs and Buddhist pieces from the province, in a museum small enough not to tire you. Half the interest is the building by Kim Swoo-geun: low blocks climbing a green slope with courtyards between. Good for rain or a quiet hour.",
+   "fit": 4,
+   "rank": 20,
+   "short": "Sacks of herbs, then spicy red fish cake",
+   "desc": "The town smells like tea. The herb market sells about sixty herbs and roots. One is milkvetch root, which Koreans add to chicken soup, and people say most of it passes through here. You do not need to buy, because sellers like to explain. Then eat red fish cake at the markets next door.",
    "do": [
     {
-     "t": "Permanent galleries",
-     "x": "Go in order from prehistory to Joseon."
+     "t": "The herb market",
+     "x": "Walk among the sacks and try to name things, among them milkvetch."
     },
     {
-     "t": "Courtyards",
-     "x": "Step out and see how the roofs sit among the trees."
+     "t": "Something hot",
+     "x": "Drink a herb tea made from what is sold here."
     },
     {
-     "t": "Extra wing",
-     "x": "Check Cheongmyeonggwan for a temporary show."
+     "t": "Red fish cake",
+     "x": "Cross to Jungang and Naeto markets, next to a lane of sundae (Korean sausage)."
     }
    ],
-   "eat": [],
-   "story": "The museum opened in late October 1987 to gather North Chungcheong's heritage in one place. The design went to Kim Swoo-geun, one of the architects who shaped modern Korea. He spread the buildings over the slope instead of making one big box.",
-   "best": "In the morning, before the market and city tire you out.",
-   "tip": "The separate children's wing is noisy at weekends, so see the permanent galleries in the morning.",
+   "eat": [
+    {
+     "name": "Red fish cake",
+     "local": "빨간오뎅",
+     "x": "These are sticks of fish cake in gochujang (red pepper paste) sauce, at market stalls."
+    },
+    {
+     "name": "Sweet rice cakes",
+     "local": "찹쌀떡",
+     "x": "Get them at Deoksil Bunsik, a place that has been there for a long time."
+    }
+   ],
+   "story": "Jecheon is among mountains that give roots and herbs, where roads and railways meet, so it became a trade town. Now it is counted as one of the three big herb markets in Korea. Local cooking follows the idea that food is medicine, with herbs in the rice.",
+   "best": "Go at lunch time on a weekday. It is a spicy, cheap meal that is good on a cold day.",
+   "tip": "The food tour with a guide needs at least four people, so find people at your hostel, or make your own tour.",
    "skip": null,
-   "getThere": "East Cheongju, towards the hills. City bus or taxi from the centre.",
+   "getThere": "It is in central Jecheon. Take a taxi or a short city bus from the station.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -1536,19 +1681,23 @@
    "warn": null,
    "sources": [
     {
-     "title": "국립청주박물관 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/국립청주박물관",
+     "title": "비바100: 제천 역사·미식·자연",
+     "url": "https://viva100.com/article/20260316500352",
      "lang": "ko"
     },
     {
-     "title": "Cheongju National Museum - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Cheongju_National_Museum",
-     "lang": "en"
+     "title": "제천시 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/제천시",
+     "lang": "ko"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "food",
+    "shopping"
+   ]
   },
   {
    "id": "cheongju-unbo-house",
@@ -1559,7 +1708,6 @@
     36.692,
     127.56496
    ],
-   "cat": "art",
    "art": "village",
    "address": "충북 청주시 청원구 내수읍 형동2길 92-41",
    "months": [
@@ -1575,30 +1723,30 @@
    "free": false,
    "fame": 2,
    "fit": 3,
-   "rank": 20,
+   "rank": 21,
    "short": "A painter's traditional house and garden",
-   "desc": "A large Korean house where a painter lived, a museum of his work, and a garden of rocks with pond and pavilion. Few foreigners come. Worth it if you like Korean painting or traditional houses and have half a day. No cafes nearby, so bring a snack.",
+   "desc": "Here you find a large Korean house where a painter lived, and a museum of his work. There is also a garden of rocks with a pond and a pavilion. Few foreigners come. It is worth it if you like Korean painting or traditional houses and have half a day. There are no cafes nearby, so bring a snack.",
    "do": [
     {
      "t": "The house",
-     "x": "See the courtyard and working rooms from outside."
+     "x": "See the yard and the work rooms from outside."
     },
     {
-     "t": "Museum",
-     "x": "Watch how the style changes over the years."
+     "t": "The museum",
+     "x": "Watch how his style changes over the years."
     },
     {
-     "t": "Rock garden",
-     "x": "Circle the stones, then sit by the pond and pavilion."
+     "t": "The rock garden",
+     "x": "Walk around the stones, then sit by the pond and the pavilion."
     }
    ],
    "eat": [],
-   "story": "Kim Ki-chang (1913-2001), pen name Unbo, is among Korea's best-known 20th-century painters, in ink and colour on paper. He painted through the occupation, war and after. Late in life he settled in this village and made a garden and display space round his home.",
-   "best": "Midweek in autumn, when the trees turn yellow and it is nearly empty.",
-   "tip": "Have the driver come back or keep their number. Ask a Korean speaker to call 043-213-0570 about the entry fee.",
+   "story": "Kim Ki-chang (1913-2001), pen name Unbo, is one of Korea's best-known painters of the 20th century, with ink and colour on paper. He painted through the Japanese rule, the war and after it. Late in life he moved to this village and made a garden and a place to show art around his home.",
+   "best": "Go in the middle of the week in autumn, when the trees turn yellow and it is almost empty.",
+   "tip": "Ask the driver to come back for you, or keep their number. Ask a Korean speaker to call 043-213-0570 about the price of entry.",
    "skip": null,
-   "getThere": "Taxi from Cheongju to Naesu (내수읍 형동리), or train to Naesu station and a short taxi.",
-   "hours": "Weekdays from 9:30",
+   "getThere": "Take a taxi from Cheongju to Naesu (내수읍 형동리), or a train to Naesu station and a short taxi.",
+   "hours": "On weekdays it opens from 9:30",
    "closed": "Mondays",
    "closedDays": [
     {
@@ -1622,21 +1770,26 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "museum",
+    "garden"
+   ],
+   "why": "Trees turn yellow in autumn."
   },
   {
-   "id": "goesan-sanmagi",
-   "en": "Sanmagi Old Trail",
-   "local": "산막이옛길",
-   "he": "שביל סנמאגי",
+   "id": "boeun-samnyeon",
+   "en": "Samnyeon Mountain Fortress",
+   "local": "삼년산성",
+   "he": "מבצר סאמניון",
    "ll": [
-    36.75961,
-    127.83672
+    36.48808,
+    127.74253
    ],
-   "cat": "village",
-   "art": "mountain",
-   "address": "충청북도 괴산군 칠성면",
+   "art": "palace",
+   "address": "충청북도 보은군 보은읍",
    "months": [
+    3,
     4,
     5,
     6,
@@ -1647,70 +1800,66 @@
    "rain": false,
    "quiet": true,
    "free": false,
-   "amount": 7000,
    "fame": 2,
    "fit": 3,
-   "rank": 21,
-   "short": "Lakeside boardwalk path with boat back",
-   "desc": "Four km along a lake on boardwalks and good path, with a small suspension bridge, lookouts and rock shapes. It is free, 1.5 to 2 hours each way, and you can sail back. Too long? Half an hour out already gives you the lake.",
+   "rank": 22,
+   "short": "Fifth century stone walls, almost all to yourself",
+   "desc": "This is a fortress of the Silla kingdom on the old border with Baekje. It has long, high walls of flat stones packed tightly, gates, the bed of a pond, wells and writing cut in rock. The full circle is about 1.8 km, but one part with a view of the town and old tombs is enough. There are no stalls and no lines.",
    "do": [
     {
-     "t": "Pine wood",
-     "x": "The first stretch, with a tree whose two trunks have joined."
+     "t": "A gate",
+     "x": "Go in and notice that each gate is built in a different way."
     },
     {
-     "t": "Suspension bridge",
-     "x": "Short and wobbly, and you can go round."
+     "t": "Part of the wall",
+     "x": "Walk a few hundred metres to a view."
     },
     {
-     "t": "Boat back",
-     "x": "From the pier at the end, about ₩7,000, if it is running."
+     "t": "Pond and rock writing",
+     "x": "Go down to what is left of the pond and the wells, and find the letters in the rock."
     }
    ],
-   "eat": [
-    {
-     "name": "River snail soup",
-     "local": "올갱이국",
-     "x": "Soybean paste broth, a Goesan speciality at local restaurants."
-    }
-   ],
-   "story": "Goesan's lake lies in Chilseong township among mountains and valleys, known to anglers for carp. The county is nearly all hills, and people once struggled to get enough food. The name Sanmagi sounds in Korean like blocked in by mountains.",
-   "best": "A weekday morning in autumn. Winter days are short, so finish early.",
-   "tip": "Ask before you set out whether the boat runs and its last time. Buy the return only once you see it sailing.",
+   "eat": [],
+   "story": "Work started in 470 and took three years, the old history books say, so it is called the Three Year Fortress. It was repaired in 486. In some places the wall is over ten metres high and five to eight metres thick. It is on Korea's waiting list for UNESCO.",
+   "best": "Go on a clear autumn afternoon. The summer sun is very strong on the wall, and in winter the stones are frozen.",
+   "tip": "Most of the wall has no rail. Walk on the inner side and do not climb onto the edge for photos.",
    "skip": null,
-   "getThere": "Bus from Seoul to Goesan (괴산), then a taxi to the trailhead in Chilseong.",
+   "getThere": "It is about 2 km from central Boeun. Take a bus to Boeun, then a short taxi.",
    "hours": null,
    "closed": null,
    "closedDays": [],
-   "price": "Trail free; boat about ₩7,000",
-   "time": "3 to 4 hours",
+   "price": null,
+   "time": null,
    "warn": null,
    "sources": [
     {
-     "title": "산막이옛길 유람선 여행",
-     "url": "https://thetravelnews.co.kr/2026/12/goesan-sanmagi-old-trail-cruise-travel/",
+     "title": "보은 삼년산성 - 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/보은_삼년산성",
      "lang": "ko"
     },
     {
-     "title": "배 없이 걷는 산막이옛길",
-     "url": "https://www.news-wa.com/article/travel/tour-korea/2026/08/20/20260820500061",
-     "lang": "ko"
+     "title": "Samnyeonsanseong - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Samnyeonsanseong",
+     "lang": "en"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "palace",
+    "history"
+   ]
   },
   {
    "id": "okcheon-jeongjiyong",
    "en": "Jeong Ji-yong Birthplace",
    "local": "정지용 생가",
-   "he": "בית המשורר ג'ונג ג'י-יונג",
+   "he": "בית המשורר ג׳ונג ג׳י-יונג",
    "ll": [
     36.31498,
     127.58159
    ],
-   "cat": "village",
    "art": "cafe",
    "address": "충청북도 옥천군 옥천읍 하계리",
    "months": [
@@ -1727,17 +1876,17 @@
    "free": false,
    "fame": 2,
    "fit": 2,
-   "rank": 22,
-   "short": "Thatched birthplace of a once-banned poet",
-   "desc": "Two small thatched buildings, a literature museum and a little park for Jeong Ji-yong, whose poem Nostalgia every Korean pupil knows. There is not much to see and it is not for everyone: quiet, a village yard and a powerful story. Best if on your way.",
+   "rank": 23,
+   "short": "The straw-roof home of a once banned poet",
+   "desc": "Here are two small buildings with straw roofs, a literature museum and a little park for Jeong Ji-yong. Every Korean school child knows his poem Nostalgia. There is not much to see and it is not for everyone: it is quiet, with a village yard and a strong story. It is best if it is on your way.",
    "do": [
     {
-     "t": "Thatched houses",
-     "x": "Peek into the rooms and kitchen."
+     "t": "The straw-roof houses",
+     "x": "Look into the rooms and the kitchen."
     },
     {
-     "t": "Literature museum",
-     "x": "Go in and listen to the poems if there is a station."
+     "t": "The literature museum",
+     "x": "Go in, and listen to the poems if there is a listening station."
     },
     {
      "t": "Jiyong park",
@@ -1745,11 +1894,11 @@
     }
    ],
    "eat": [],
-   "story": "Jeong was born here in 1902, a herbal medicine dealer's son, and stayed until 17. He studied English literature in Kyoto and taught in Seoul. He vanished in the 1950 war; suspected of going North, his poems were banned until 1988.",
-   "best": "A weekday in autumn, when the yard is quiet.",
-   "tip": "Read a translation of Nostalgia on the train, then look for the stream by the house.",
+   "story": "Jeong was born here in 1902, the son of a man who sold herb medicine, and he stayed until he was 17. He studied English literature in Kyoto and taught in Seoul. He disappeared in the war of 1950. People suspected that he went to the North, so his poems were banned until 1988.",
+   "best": "Go on a weekday in autumn, when the yard is quiet.",
+   "tip": "Read a translation of Nostalgia on the train, and then look for the stream by the house.",
    "skip": null,
-   "getThere": "Train to Okcheon station, then a short taxi to the Hagye neighbourhood.",
+   "getThere": "Take the train to Okcheon station, then a short taxi to the Hagye area.",
    "hours": null,
    "closed": "Mondays, 1 January and public holidays",
    "closedDays": [
@@ -1774,99 +1923,18 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "jecheon-herb-market",
-   "en": "Jecheon Herb and Central Market",
-   "local": "제천 약초시장·중앙시장",
-   "he": "שוק צמחי המרפא והשוק המרכזי של ג'צ'ון",
-   "ll": [
-    37.13624,
-    128.21097
-   ],
-   "cat": "food",
-   "art": "food",
-   "address": "충청북도 제천시 중앙시장",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": false,
-   "fame": 2,
-   "fit": 4,
-   "rank": 23,
-   "short": "Herb sacks, then spicy red fish cake",
-   "desc": "A town that smells like tea. The herb market trades about sixty herbs and roots, and most milkvetch root, added to chicken soup, is said to pass through. No need to buy; sellers like explaining. Then eat red fish cake at the neighbouring markets.",
-   "do": [
-    {
-     "t": "Herb market",
-     "x": "Wander the sacks and try to identify things, including milkvetch."
-    },
-    {
-     "t": "Something hot",
-     "x": "Drink an herbal tea from what is sold."
-    },
-    {
-     "t": "Red fish cake",
-     "x": "Cross to Jungang and Naeto markets, beside a sundae lane."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Red fish cake",
-     "local": "빨간오뎅",
-     "x": "Fish skewers in gochujang sauce at market stalls."
-    },
-    {
-     "name": "Sweet rice cakes",
-     "local": "찹쌀떡",
-     "x": "At Deoksil Bunsik, a long-standing spot."
-    }
-   ],
-   "story": "Jecheon sits among mountains that supply roots and herbs, at a junction of roads and railways, so it became a trading town. It is now counted among Korea's three big herb markets, and local cooking follows with food as medicine, herbs in the rice.",
-   "best": "A weekday lunchtime. A spicy, cheap meal that suits a cold day.",
-   "tip": "The guided food tour needs at least four people, so recruit from your hostel, or make your own round.",
-   "skip": null,
-   "getThere": "Central Jecheon: taxi or a short city bus from the station.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": null,
-   "warn": null,
-   "sources": [
-    {
-     "title": "비바100: 제천 역사·미식·자연",
-     "url": "https://viva100.com/article/20260316500352",
-     "lang": "ko"
-    },
-    {
-     "title": "제천시 - 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/제천시",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "history",
+    "museum"
+   ]
   }
  ],
  "routes": [
   {
    "id": "nc-danyang-1day",
    "title": "One day in Danyang",
-   "summary": "Peaks in the morning, market at lunch, lookout and river path later.",
+   "summary": "See the peaks in the morning, eat at the market at lunch, and do the viewpoint and river path later.",
    "months": [
     4,
     5,
@@ -1878,7 +1946,7 @@
    "days": [
     {
      "title": "River and garlic",
-     "text": "Avoid Tuesday, when the lookout's rides close. See Dodamsambong in the morning, lunch at the market, then taxi to the skywalk and the cliff boardwalk. Everything is within a few kilometres.",
+     "text": "Do not come on a Tuesday, when the rides at the viewpoint are closed. See Dodamsambong in the morning and eat lunch at the market. Then take a taxi to the skywalk and the walkway on the cliff. Everything is within a few kilometres.",
      "stops": [
       "danyang-mancheonha",
       "danyang-dodamsambong",
@@ -1889,8 +1957,8 @@
   },
   {
    "id": "nc-cheongju-rain",
-   "title": "Rainy day in Cheongju",
-   "summary": "Early printing, a big market and maybe a painter's house.",
+   "title": "A rainy day in Cheongju",
+   "summary": "See early printing, a big market and maybe the house of a painter.",
    "months": [
     1,
     2,
@@ -1908,7 +1976,7 @@
    "days": [
     {
      "title": "Type and market",
-     "text": "Go Friday to Sunday with the demonstration booked. Museum in the morning, then a taxi of a few kilometres to the market for lunch. Add Unbo's house, north of town, only if you have energy.",
+     "text": "Go on Friday to Sunday, and book the demonstration. See the museum in the morning, then take a taxi a few kilometres to the market for lunch. Add Unbo's house, north of town, only if you still have energy.",
      "stops": [
       "cheongju-jikji-museum",
       "cheongju-yukgeori-market",
@@ -1919,8 +1987,8 @@
   },
   {
    "id": "nc-jecheon-1day",
-   "title": "Jecheon: lake view and reservoir",
-   "summary": "Cable car on a clear morning, Uirimji towards evening.",
+   "title": "Jecheon: a lake view and a reservoir",
+   "summary": "Take the cable car on a clear morning, and go to Uirimji near evening.",
    "months": [
     4,
     5,
@@ -1932,7 +2000,7 @@
    "days": [
     {
      "title": "Two lakes",
-     "text": "The cable car is south of town and the reservoir north, so expect two long rides. If tired, skip the reservoir and head for the station. Finish with red fish cake at Jecheon's market.",
+     "text": "The cable car is south of town and the reservoir is north, so expect two long rides. If you are tired, skip the reservoir and go to the station. End with red fish cake at Jecheon's market.",
      "stops": [
       "jecheon-cheongpung-cablecar",
       "jecheon-uirimji",
@@ -1943,8 +2011,8 @@
   },
   {
    "id": "nc-danyang-2days",
-   "title": "Two days: cave, market, valley temple",
-   "summary": "One day in town, one trip to Guinsa and the sets.",
+   "title": "Two days: cave, market, temple in a valley",
+   "summary": "Spend one day in town, and make one trip to Guinsa and the film sets.",
    "months": [
     4,
     5,
@@ -1956,7 +2024,7 @@
    "days": [
     {
      "title": "The town",
-     "text": "Visit the cave in the morning before queues, then cross Gosu Bridge to the market. In the afternoon taxi to Dodamsambong and rest by the water.",
+     "text": "Go to the cave in the morning, before there are lines, and then cross Gosu Bridge to the market. In the afternoon, take a taxi to Dodamsambong and rest by the water.",
      "stops": [
       "danyang-gosu-cave",
       "danyang-gugyeong-market",
@@ -1965,7 +2033,7 @@
     },
     {
      "title": "Yeongchun",
-     "text": "Leave early for Guinsa and give it two to three hours. Ondal park is about ten minutes on if you have energy. Check the last bus back before leaving Danyang.",
+     "text": "Leave early for Guinsa and give it two to three hours. If you still have energy, Ondal park is about ten minutes further. Check the time of the last bus back before you leave Danyang.",
      "stops": [
       "danyang-guinsa",
       "danyang-ondal"
@@ -1994,6 +2062,78 @@
    "title": "문경새재 가을 산책 안내",
    "url": "https://thetravelnews.co.kr/2026/11/mungyeong-saejae-autumn-trail-juhulgwan-family-travel-2026/",
    "lang": "ko"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Klook: North Chungcheong tours and attractions",
+   "url": "https://www.klook.com/destination/c6936-chungcheongbuk-do/"
+  },
+  {
+   "title": "Wikivoyage: Danyang",
+   "url": "https://en.wikivoyage.org/wiki/Danyang"
+  },
+  {
+   "title": "KPI News: Chungbuk attraction visitors, 2024",
+   "url": "https://kpinews.kr/newsView/1065569374019817"
+  },
+  {
+   "title": "News1: Mancheonha Skywalk visitors",
+   "url": "https://www.news1.kr/amp/local/sejong-chungbuk/5642715"
+  },
+  {
+   "title": "Trip.com: things to do in Cheongju",
+   "url": "https://us.trip.com/things-to-do/cheongju-1468/"
+  }
+ ],
+ "months": [
+  {
+   "adj": 0,
+   "text": "Very cold and dry, colder in the mountains. Caves and museums are good."
+  },
+  {
+   "adj": 0,
+   "text": "Cold and dry. Mountain paths can still be icy."
+  },
+  {
+   "adj": -1,
+   "text": "Days warm up, but fine dust is often at its worst."
+  },
+  {
+   "adj": 0,
+   "text": "Mild, dry days with spring blossom. Great for being outdoors."
+  },
+  {
+   "adj": 0,
+   "text": "Warm, dry and green. Very comfortable for lakes and temples."
+  },
+  {
+   "adj": 0,
+   "text": "Hot days and rain growing later in the month."
+  },
+  {
+   "adj": 0,
+   "text": "The rainy season. Heavy rain can close low bridges and paths."
+  },
+  {
+   "adj": 0,
+   "text": "Very hot, sticky and rainy. Caves give some relief."
+  },
+  {
+   "adj": 0,
+   "text": "Still warm, with less rain. Early days can feel sticky."
+  },
+  {
+   "adj": 0,
+   "text": "Clear, dry days and autumn leaves. Mountain temples get crowded."
+  },
+  {
+   "adj": 0,
+   "text": "Cool days and cold nights, with late autumn colors early on."
+  },
+  {
+   "adj": 0,
+   "text": "Cold and dry. Short days, so plan outdoor visits early."
   }
  ]
 }

@@ -1,0 +1,8 @@
+---
+import Base from '../../../layouts/Base.astro';import Itinerary from '../../../islands/Itinerary.svelte';import {data} from '../../../lib/data.mjs';import {events} from '../../../lib/cal.mjs';import {code} from '../../../lib/months.mjs';import {ctx} from '../../../i18n/page.mjs';import {both} from '../../../i18n/index.mjs';
+export const getStaticPaths=both;const {T,lang,regions}=ctx(Astro);
+// en: names for the English document. name: names on the screen.
+const E=data('en'),F=events('en');const R=regions.filter(r=>r.c==='kr').map(r=>{const er=E.region(r.id);const top=[...er.places].sort((a,b)=>b.fame*2+b.fit-(a.fame*2+a.fit)||a.rank-b.rank).slice(0,4);return{id:r.id,en:er.en,name:r.name,area:r.area,m:code(r.levels),pop:top.reduce((s,p)=>s+p.fame,0)/3,top:top.map(p=>p.en),f:F.filter(e=>e.k==='festival'&&e.s&&e.r===r.id).map(({n,s,e,ok})=>({n,s,e,ok}))}});
+---
+<Base title={T('Visa travel plan')} tab="explore" back={{href:'/visa/',label:T('Visa')}} desc={T('Makes the travel plan for the working holiday visa, month by month, ready to print.')}><div class="noprint"><h1>{T('Visa travel plan')}</h1><p class="lead">{T('The visa application asks for a travel plan in English. Fill this in and print it. Your months are saved on all your devices. Your name and savings stay only on this device.')}</p></div><Itinerary client:load lang={lang} R={R}/></Base>
+<style is:global>@media print{@page{margin:18mm}.page{padding:0!important}.page>.in{max-width:none}}</style>

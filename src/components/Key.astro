@@ -1,4 +1,4 @@
 ---
-import {LEVEL,bloom} from '../lib/months.mjs';
+import {LEVEL,word} from '../lib/months.mjs';import {ctx} from '../i18n/page.mjs';const {lang}=ctx(Astro);
 ---
-<p class="key">{Object.entries(LEVEL).map(([k,n])=><span><Fragment set:html={bloom(k)}/>{n}</span>)}</p>
+<p class="key">{Object.keys(LEVEL).map(k=><span><i class={`wd ${k}`}></i>{word(k,lang)}</span>)}</p>

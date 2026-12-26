@@ -1,0 +1,5 @@
+---
+import Base from '../../layouts/Base.astro';import Art from '../../components/Art.astro';import {ctx} from '../../i18n/page.mjs';import {both} from '../../i18n/index.mjs';
+export const getStaticPaths=both;const {T,to}=ctx(Astro);
+---
+<Base title={T('No connection')}><div class="empty" style="padding-top:90px"><span class="d"><Art n="offline"/></span><h1 style="font-size:1.625rem">{T('No connection')}</h1><p>{T('This page is not on your device yet. Saved places, trips and the emergency page are.')}</p><div class="btns" style="justify-content:center"><a class="btn" href={to('/saved/')}>{T('Saved')}</a><a class="btn q" href={to('/emergency/')}>{T('Emergency')}</a></div></div></Base>

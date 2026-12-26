@@ -9,9 +9,9 @@
   36.2,
   137.75
  ],
- "tagline": "Old Japan in the mountains: castle, temple, snow monkeys, wooden streets",
- "intro": "Come for an original castle in Matsumoto, Zenko-ji temple in Nagano, merchant streets in Takayama, thatched villages and samurai-era post towns. Food is mountain food. Distances mislead, so pick one or two bases.",
- "weather": "April, May and October are best. Winter is very cold and snowy, and Kamikochi is closed. July and August are hot in towns, cooler up high.",
+ "tagline": "Old Japan in the mountains: a castle, a temple, snow monkeys, wooden streets",
+ "intro": "Come for an original castle in Matsumoto and Zenko-ji temple in Nagano. There are also merchant streets in Takayama, villages with straw roofs and old post towns (rest stops) from samurai times. The food is mountain food. Places are farther apart than they look, so choose one or two bases.",
+ "weather": "April, May, October and November are best. Winters are freezing. Summer is hot below and cool higher up.",
  "climate": [
   [
    5.1,
@@ -75,75 +75,160 @@
   ]
  ],
  "station": {
-  "name": "מטסומוטו",
-  "url": "https://en.wikipedia.org/wiki/Matsumoto,_Nagano"
+  "name": "Matsumoto, 1991-2020",
+  "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=48&block_no=47618"
  },
  "getThere": [
   {
    "from": "Seoul",
-   "how": "Fly to Tokyo or Nagoya and continue by train, or fly Korean Air to Komatsu near Kanazawa. Compare prices for all three."
+   "how": "Fly to Tokyo or Nagoya and go on by train, or fly Korean Air to Komatsu, near Kanazawa. Compare the prices of all three."
   },
   {
    "from": "Tokyo",
-   "how": "Hokuriku shinkansen to Nagano. Trains and express buses run to Matsumoto from Shinjuku."
+   "how": "Take the Hokuriku shinkansen (the fast train) to Nagano. Trains and express buses go to Matsumoto from Shinjuku."
   },
   {
    "from": "Nagoya",
-   "how": "JR Hida train to Takayama, Shinano train to Matsumoto and the Kiso valley, express bus to Gujo Hachiman."
+   "how": "Take the JR Hida train to Takayama, or the Shinano train to Matsumoto and the Kiso valley. An express bus goes to Gujo Hachiman."
   }
  ],
- "getAround": "Base in Takayama for Shirakawa-go, Kamikochi and Furukawa; Nagano for Obuse and the monkeys; Matsumoto for Narai. Check the last mountain bus. The Kurobe routes are easiest from Toyama or Kanazawa.",
+ "getAround": "Stay in Takayama for Shirakawa-go, Kamikochi and Furukawa. Stay in Nagano for Obuse and the monkeys, and in Matsumoto for Narai. Check the time of the last mountain bus. The Kurobe routes (a way across the high mountains) are easiest from Toyama or Kanazawa.",
  "stay": [
   {
    "area": "Takayama, near the station",
-   "why": "Close to buses and trains, about 10 minutes' walk from the market. A small, easy town."
+   "why": "It is close to the buses and trains, and about 10 minutes on foot from the market. It is a small, easy town."
   },
   {
-   "area": "Matsumoto, between station and castle",
-   "why": "Castle, museum and food streets are all walkable, and main streets are comfortable walking back alone at night."
+   "area": "Matsumoto, between the station and the castle",
+   "why": "You can walk to the castle, the museum and the food streets. It is comfortable to walk back alone at night on the main streets."
   },
   {
    "area": "Nagano, near the station",
-   "why": "Practical for Zenko-ji, Obuse and the monkey bus, with food and shops nearby. Book far ahead during Gokaicho."
+   "why": "It is practical for Zenko-ji, Obuse and the monkey bus, with food and shops close by. During Gokaicho (a rare temple event) book long before."
   },
   {
    "area": "Guesthouse in Shirakawa-go",
-   "why": "Only if seeing the village without crowds matters to you. Book early."
+   "why": "Only if it matters to you to see the village without crowds. Book early."
   }
  ],
  "food": [
   {
    "name": "Shinshu soba",
    "local": "信州そば",
-   "text": "Buckwheat noodles, Nagano's dish. In Narai they come with wasabi leaves."
+   "text": "These are noodles made from buckwheat, the dish of Nagano. In Narai they come with wasabi leaves."
   },
   {
    "name": "Oyaki",
    "local": "おやき",
-   "text": "A dumpling filled with vegetables or beans. Cheap and filling, great on the street up to Zenko-ji."
+   "text": "A dumpling filled with vegetables or beans. It is cheap and filling, and great to eat on the street up to Zenko-ji."
   },
   {
    "name": "Mitarashi dango",
    "local": "みだらしだんご",
-   "text": "Skewered rice balls in soy sauce, savoury in the Takayama version."
+   "text": "Balls of rice dough on a stick with soy sauce. In Takayama they are salty, not sweet."
   },
   {
    "name": "Mountain pickles",
    "local": "漬物",
-   "text": "From Takayama's morning markets. A small pack and rice make a cheap dinner."
+   "text": "Buy them at the morning markets in Takayama. A small pack with rice makes a cheap dinner."
   },
   {
    "name": "Chestnut rice",
    "local": "栗おこわ",
-   "text": "Obuse's speciality, mainly in autumn."
+   "text": "This is the special dish of Obuse, mostly in autumn."
   },
   {
    "name": "Sanzoku-yaki",
    "local": "山賊焼",
-   "text": "Fried chicken in the Matsumoto area style."
+   "text": "Fried chicken the way they make it around Matsumoto."
   }
  ],
  "places": [
+  {
+   "id": "shirakawago-ogimachi",
+   "en": "Shirakawa-go",
+   "local": "白川郷",
+   "he": "שיראקאווה-גו",
+   "ll": [
+    36.25735,
+    136.90683
+   ],
+   "art": "village",
+   "address": "岐阜県大野郡白川村荻町",
+   "months": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 2900,
+   "fame": 5,
+   "fit": 4,
+   "rank": 1,
+   "short": "Farmhouses with steep straw roofs, book the bus",
+   "desc": "This is the village in every photo of the Japanese Alps. It has gassho-zukuri houses, with steep straw roofs that look like hands in prayer. It is beautiful and crowded, so plan ahead. Three or four hours are enough for a day visit. A night in a family guesthouse (民宿) gives you quiet mornings and evenings.",
+   "do": [
+    {
+     "t": "Viewpoint first",
+     "x": "Take the small bus from near Wada House, ¥300 in cash each way. It runs 9:00-15:40, but not at 12:00."
+    },
+    {
+     "t": "Wada House",
+     "x": "It is open 9:00-17:00. Go upstairs to see how the roof beams are tied together."
+    },
+    {
+     "t": "Field paths",
+     "x": "Walk away from the main street, but do not go into people's yards."
+    }
+   ],
+   "eat": [],
+   "story": "The steep roofs let heavy snow slide off. Under them are two or three floors where families raised silkworms (for silk) in the middle of the Edo period. Putting on new straw needs the whole village, through a system of helping each other called yui (結). UNESCO added the village to its list in 1995, together with nearby Gokayama.",
+   "best": "Go on a weekday, early or late. In January 2027 there are evenings with lights (11, 17, 24, 31, 17:30-19:30), and you must book before.",
+   "tip": "Book on Hatsusha-On-Line, which opens a month before, and pay on time. In winter snow can make buses two hours late, so do not plan a tight connection.",
+   "skip": "Do not come on a winter weekend without a booking and hope for a seat on the bus.",
+   "getThere": "Take a bus from Takayama (about 50 minutes) or from the west exit of Kanazawa Station, stand 4 (about 1 hour 15). Do not take the direct bus between Takayama and Kanazawa, because it does not stop here.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "The bus costs ¥2,900 each way, and the bus to the viewpoint ¥300",
+   "time": "3 to 4 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "watabi: 白川郷アクセスガイド",
+     "url": "https://watabi.org/articles/shirakawa-go-access-guide",
+     "lang": "ja"
+    },
+    {
+     "title": "まっぷる: 白川郷荻町合掌集落",
+     "url": "https://www.mapple.net/article/48829/",
+     "lang": "ja"
+    },
+    {
+     "title": "バス比較なび: 白川郷ライトアップ",
+     "url": "https://www.bushikaku.net/article/164088/",
+     "lang": "ja"
+    },
+    {
+     "title": "白川郷ライトアップ 2027",
+     "url": "https://www.veltra.com/jp/yokka/article/shirakawago-winter-2027/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "village"
+   ],
+   "why": "Famous for deep snow roofs, and green rice in early summer."
+  },
   {
    "id": "matsumoto-castle",
    "en": "Matsumoto Castle",
@@ -153,7 +238,6 @@
     36.23864,
     137.96887
    ],
-   "cat": "history",
    "art": "palace",
    "address": "長野県松本市丸の内4-1",
    "months": [
@@ -174,33 +258,33 @@
    "amount": 1300,
    "fame": 5,
    "fit": 4,
-   "rank": 1,
-   "short": "Original dark castle keep above its moat",
-   "desc": "One of the loveliest castles to see from outside: a six-storey dark keep over the moat, with mountains behind on clear days. Inside is different, with about 140 stairs as steep as 61 degrees and no lift. If your knees say no, enjoy the moat and garden.",
+   "rank": 2,
+   "short": "An original dark castle tower above its moat",
+   "desc": "This is one of the most beautiful castles to see from outside. A dark tower with six floors stands over the moat (the water around it), with mountains behind on clear days. Inside is different. There are about 140 stairs, as steep as 61 degrees, and no lift. If your knees say no, enjoy the moat and the garden.",
    "do": [
     {
-     "t": "Walk the moat",
-     "x": "See the keep from several angles before going in."
+     "t": "Walk round the moat",
+     "x": "See the tower from a few sides before you go in."
     },
     {
-     "t": "Moon-viewing wing",
-     "x": "A red-railed wing added for a shogun's visit that was cancelled."
+     "t": "Moon viewing wing",
+     "x": "This part with a red rail was added for a visit by the shogun (the military ruler), but the visit was cancelled."
     },
     {
      "t": "Top floor",
-     "x": "Climb slowly for the view of town and mountains."
+     "x": "Climb slowly, and see the town and the mountains from the top."
     }
    ],
    "eat": [],
-   "story": "Ishikawa Kazumasa, who had defected from Tokugawa Ieyasu to his rival, and his son built the keep after 1590; some say it was meant to face Ieyasu down. In 1872 it was auctioned for demolition, until a townsman, Ichikawa Ryozo, raised money to save it.",
-   "best": "At 8:30 opening on a weekday. Golden Week (open 8:00-18:00) and mid-August bring queues and entry limits.",
-   "tip": "You climb in socks, so wear thick ones in winter. No outside food, and re-entry means paying again.",
-   "skip": "Climbing with a big bag or a tight skirt: the stairs are very steep.",
-   "getThere": "Walk or take a city bus from Matsumoto Station.",
+   "story": "Ishikawa Kazumasa left the lord Tokugawa Ieyasu and joined his rival. He and his son built the tower after 1590, and some say it was meant to stand against Ieyasu. In 1872 it was sold at auction to be pulled down, until a man from the town, Ichikawa Ryozo, raised money to save it.",
+   "best": "Come when it opens at 8:30 on a weekday. In Golden Week (a week of holidays, open 8:00-18:00) and in the middle of August there are queues and limits on entry.",
+   "tip": "You climb in socks, so wear thick ones in winter. You cannot bring food from outside, and if you go out you pay again to come back.",
+   "skip": "Do not climb with a big bag or a tight skirt, because the stairs are very steep.",
+   "getThere": "Walk from Matsumoto Station or take a city bus.",
    "hours": "8:30-17:00, last entry 16:30",
    "closed": "29-31 December",
    "closedDays": [],
-   "price": "¥1,300 paper ticket, ¥1,200 electronic",
+   "price": "¥1,300 for a paper ticket, ¥1,200 for an electronic one",
    "time": "45 to 60 minutes",
    "warn": null,
    "sources": [
@@ -230,18 +314,344 @@
     "by": "official",
     "url": "https://visitmatsumoto.com/spot/matsumotocastle/",
     "title": "国宝 松本城｜松本市公式観光サイト"
-   }
+   },
+   "cats": [
+    "palace"
+   ]
+  },
+  {
+   "id": "takayama-sanmachi",
+   "en": "Sanmachi Old Town",
+   "local": "古い町並（三町）",
+   "he": "רחובות סאנמאצ׳י, העיר העתיקה",
+   "ll": [
+    36.14169,
+    137.25951
+   ],
+   "art": "village",
+   "address": "岐阜県高山市上三之町",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    1,
+    2
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 3,
+   "short": "Old wooden shopping streets and sake breweries",
+   "desc": "These are three streets of low merchant houses with dark wooden screens and narrow water channels. Today most are shops, cafes and sake breweries. It is the postcard view of Takayama, and it is packed in the middle of the day. Walk once when it is quiet to see the buildings, and once later to taste. About 1.5 hours is enough.",
+   "do": [
+    {
+     "t": "Come in from the river",
+     "x": "Cross from the market or the red Nakabashi bridge into Kami-Sannomachi street."
+    },
+    {
+     "t": "Cedar balls",
+     "x": "A big ball of cedar branches over a door shows that it is a sake brewery."
+    },
+    {
+     "t": "Up to Shiroyama",
+     "x": "If you still have energy, climb to the park where the castle once stood."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Mitarashi dango",
+     "local": "みだらしだんご",
+     "x": "Grilled rice balls in salty soy sauce, sold at stalls in the old town."
+    }
+   ],
+   "story": "Kanamori Nagachika, a general of the ruler Hideyoshi, took the Hida area in 1585 and built a castle town. Samurai lived on the hill, and merchants lived below on three streets. In 1692 the shogun moved the family away and ruled the area himself. The castle was pulled down, but the merchant streets stayed.",
+   "best": "Come on a weekday before 9:00. It is very crowded from 11:00, above all during the April and October festivals.",
+   "tip": "The streets are Kami-Ichi, Kami-Ni and Kami-Sannomachi. If one is jammed, try the next one.",
+   "skip": "Do not eat a full Hida beef meal on the main street. A small taste is enough.",
+   "getThere": "Walk about 10-15 minutes east from Takayama Station, across the river.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "まっぷる: 高山の朝市とさんまち",
+     "url": "https://www.mapple.net/article/48134/",
+     "lang": "ja"
+    },
+    {
+     "title": "Wikipedia: 高山城",
+     "url": "https://ja.wikipedia.org/wiki/高山城_(飛騨国)",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "village",
+    "shopping",
+    "food"
+   ]
+  },
+  {
+   "id": "yamanouchi-jigokudani",
+   "en": "Jigokudani Monkey Park",
+   "local": "地獄谷野猿公苑",
+   "he": "קופי השלג בג׳יגוקודאני",
+   "ll": [
+    36.73281,
+    138.46232
+   ],
+   "art": "garden",
+   "address": "長野県下高井郡山ノ内町",
+   "months": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 1000,
+   "fame": 4,
+   "fit": 3,
+   "rank": 4,
+   "short": "Wild monkeys bathing in a snowy hot spring",
+   "desc": "Wild macaques (a kind of monkey) sit right in front of you, with no fence, in a small hot pool. It is a winter thing, from December to March, because in warm weather they almost do not bathe. Go if you love animals and there is snow. The trip and the walk take longer than the visit.",
+   "do": [
+    {
+     "t": "Dress at the bus stop",
+     "x": "Fix your shoes and warm layers before the walk."
+    },
+    {
+     "t": "Forest path",
+     "x": "It is about 35 minutes each way, on a dirt path with steps and slopes. On the way, steam shoots out of a hot spring."
+    },
+    {
+     "t": "Wait by the pool",
+     "x": "Half an hour of waiting is better than a quick round. Look along the stream too."
+    }
+   ],
+   "eat": [],
+   "story": "After the war, people cut down forests, so the monkeys moved into apple gardens, and farmers were allowed to shoot them. Hara Sogo was against it and fed the monkeys up the valley for three years. The park opened in 1964. One young monkey tried the bath of a nearby inn, others copied it, and they got their own pool.",
+   "best": "Go on a winter weekday morning. In winter, enter by 15:30.",
+   "tip": "Buy online, because it is cheaper. From December to April people with online tickets go in first, and others may have to wait or may be turned away.",
+   "skip": "Do not show food, touch the monkeys or go close. It is forbidden for a good reason.",
+   "getThere": "Take the Shiga Kogen express bus from Nagano Station to Snow Monkey Park, about 41 minutes, then walk 35 minutes.",
+   "hours": "November-March 9:00-16:00, April-October 8:30-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥1,000 at the gate, ¥880 online",
+   "time": "2 to 3 hours",
+   "warn": "In winter the path is icy in places. Wear shoes that do not slip, and do not run for the bus.",
+   "sources": [
+    {
+     "title": "Wikipedia: 地獄谷野猿公苑",
+     "url": "https://ja.wikipedia.org/wiki/地獄谷野猿公苑",
+     "lang": "ja"
+    },
+    {
+     "title": "地獄谷野猿公苑は徒歩35分",
+     "url": "https://tabi-shiori-map.com/spots/jigokudani-yaen-koen/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "fun"
+   ],
+   "why": "Monkeys soak in the hot water in the cold months."
+  },
+  {
+   "id": "matsumoto-kamikochi",
+   "en": "Kamikochi",
+   "local": "上高地",
+   "he": "עמק קאמיקוצ׳י",
+   "ll": [
+    36.24878,
+    137.63797
+   ],
+   "art": "mountain",
+   "address": "長野県松本市安曇上高地",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 5,
+   "fit": 4,
+   "rank": 5,
+   "short": "A flat high mountain valley with a clear river",
+   "desc": "This is a wide valley at 1,500 metres with mountain tops all around. You do not need to climb. The flat walk from Taisho Pond to Kappa Bridge takes about an easy hour and has the big views. In July and August it is around 22 degrees in the middle of the day. Low clouds hide the mountains.",
+   "do": [
+    {
+     "t": "Taisho Pond",
+     "x": "Get off the bus here and look at Mount Yake across the water."
+    },
+    {
+     "t": "River path",
+     "x": "Walk north through forest and wet ground, past the metal sign that remembers Weston."
+    },
+    {
+     "t": "Kappa Bridge",
+     "x": "Cross it and sit on the bank facing the Hotaka mountain tops. Myojin Pond is farther, if you have energy."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Sanzoku-yaki",
+     "local": "山賊焼",
+     "x": "A fried chicken meal at Gosenjaku Kitchen (五千尺キッチン) next to Kappa Bridge."
+    }
+   ],
+   "story": "People believed that the mountain god of Hotaka came down here. In 1896 an Englishman, Walter Weston, wrote a book about the Japanese Alps, and it brought Western climbers. Mount Yake erupted in 1915 and blocked the river, and this made Taisho Pond. This bridge is in Kappa, a short book by Akutagawa from 1927.",
+   "best": "The best time is 7:30-9:30. The autumn leaf season and holidays are crowded, with queues for the bus in the afternoon.",
+   "tip": "Start at Taisho Pond and take the bus back from Kappa Bridge. Bring food, water and one more layer of clothes.",
+   "skip": "Do not come on a cloudy day without another plan. Check the weather the night before.",
+   "getThere": "Take a bus from Matsumoto through Shin-Shimashima, or from Takayama through Hirayu. Private cars are not allowed.",
+   "hours": null,
+   "closed": "Winter, from about the middle of November to the middle of April",
+   "closedDays": [],
+   "price": null,
+   "time": "a full day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "Wikipedia: 上高地",
+     "url": "https://ja.wikipedia.org/wiki/上高地",
+     "lang": "ja"
+    },
+    {
+     "title": "上高地・半日4時間モデル",
+     "url": "https://tabibei.com/kamikouchi-sightseeing-model-course/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "mountain",
+    "water"
+   ],
+   "why": "Open from mid April to 15 November only."
+  },
+  {
+   "id": "takayama-miyagawa",
+   "en": "Takayama Miyagawa Morning Market",
+   "local": "宮川朝市",
+   "he": "שוק הבוקר מיאגאווה בטאקאיאמה",
+   "ll": [
+    36.14469,
+    137.25785
+   ],
+   "art": "food",
+   "address": "岐阜県高山市下三之町",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 5,
+   "rank": 6,
+   "short": "Riverside stalls with pickles, vegetables and mochi",
+   "desc": "About 700 metres of stalls stand on the east bank of the Miyagawa river, with vegetables, mountain greens, pickles, crafts and flowers. It is more a market for food to take home than for hot food. It is small and polite, and the fun is talking with the farmers. In winter, in rain or snow, there may be only about ten stalls.",
+   "do": [
+    {
+     "t": "Start at Kajibashi bridge",
+     "x": "The bridge has a statue with very long arms and legs (手長足長). It is an easy place to start."
+    },
+    {
+     "t": "Pickle stalls",
+     "x": "Taste and compare a few, and then buy one small pack for dinner."
+    },
+    {
+     "t": "The second market",
+     "x": "If the river market is packed, try the Jinya-mae market (陣屋前朝市)."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Hida pickles",
+     "local": "漬物",
+     "x": "Buy a small pack at a river stall and eat them with rice."
+    },
+    {
+     "name": "Mochi",
+     "local": "餅",
+     "x": "Soft, sticky rice cakes. They are still sold in winter."
+    }
+   ],
+   "story": "Takayama started as a castle town in the late 16th century, and mountain snow closed it off for months every year. That is why pickles here are not just something on the side. They are how people lived through the winter. A second morning market still takes place outside the old government house.",
+   "best": "Go in the first two hours. Some stalls pack up later, and weekends and the autumn leaf season are crowded.",
+   "tip": "From December to March the market opens an hour later.",
+   "skip": "Do not come after 11:00 and expect a full market, above all in winter.",
+   "getThere": "It is about 10 minutes on foot from Takayama Station.",
+   "hours": "April-November 7:00-12:00, December-March 8:00-12:00",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "30 to 60 minutes",
+   "warn": null,
+   "sources": [
+    {
+     "title": "岐阜県観光公式: 飛騨高山宮川朝市",
+     "url": "https://www.kankou-gifu.jp/spot/detail_1241.html",
+     "lang": "ja"
+    },
+    {
+     "title": "まっぷる: 高山の朝市とさんまち",
+     "url": "https://www.mapple.net/article/48134/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "food"
+   ]
   },
   {
    "id": "nagano-zenkoji",
    "en": "Zenko-ji",
    "local": "善光寺",
-   "he": "מקדש זנקוג'י, נאגאנו",
+   "he": "מקדש זנקוג׳י, נאגאנו",
    "ll": [
     36.66175,
     138.1877
    ],
-   "cat": "history",
    "art": "palace",
    "address": "長野県長野市元善町",
    "months": [
@@ -261,49 +671,49 @@
    "amount": 800,
    "fame": 5,
    "fit": 5,
-   "rank": 2,
-   "short": "Great temple with a pitch-black passage",
-   "desc": "One of Japan's biggest temples, with a street of food leading up. The inner hall ticket includes a passage under the altar, walked in total darkness to find the key to paradise. In spring 2027, 4 April to 19 June, the rare Gokaicho viewing is held.",
+   "rank": 7,
+   "short": "A great temple with a completely dark passage",
+   "desc": "This is one of the biggest temples in Japan, and a street full of food leads up to it. The ticket for the inner hall includes a passage under the altar. You walk it in total darkness to find the key to paradise. In spring 2027, from 4 April to 19 June, there is the Gokaicho, a rare time when a holy statue is shown.",
    "do": [
     {
      "t": "Dark passage",
-     "x": "Right hand on the wall, go slowly and feel for the lock. About five minutes."
+     "x": "Keep your right hand on the wall, go slowly and feel for the lock. It takes about five minutes."
     },
     {
      "t": "Gokaicho pillar",
-     "x": "In spring 2027, touch the ten metre wooden pillar before the hall. A replica of the hidden statue is shown."
+     "x": "In spring 2027, touch the wooden pillar, ten metres tall, in front of the hall. A copy of the hidden statue is shown."
     },
     {
-     "t": "Mix your spice",
-     "x": "At Yawataya Isogoro, a shop dating from 1736, blend your own shichimi."
+     "t": "Mix your own spice",
+     "x": "At Yawataya Isogoro, a shop from 1736, you can mix your own shichimi (a spice mix)."
     }
    ],
    "eat": [
     {
      "name": "Oyaki",
      "local": "おやき",
-     "x": "Filled dumpling, usually steamed here, on the approach street."
+     "x": "A filled dumpling, usually steamed here, sold on the street up to the temple."
     },
     {
      "name": "Shinshu soba",
      "local": "信州そば",
-     "x": "Local buckwheat noodles on the way to the temple."
+     "x": "Local buckwheat noodles, on the way to the temple."
     },
     {
      "name": "Shichimi",
      "local": "七味唐辛子",
-     "x": "Seven-spice blend from Yawataya Isogoro, an easy gift."
+     "x": "A mix of seven spices from Yawataya Isogoro. It is an easy gift."
     }
    ],
-   "story": "Tradition says it holds one of Japan's oldest Buddha statues, brought from the Korean kingdom of Baekje and hidden even from the monks. Warlords carried it off as a symbol of power. The temple welcomed all schools, and women when other holy places shut them out.",
-   "best": "The sunrise service, about 5:30-7:00. In 2027 pick midweek, avoiding Golden Week, the 12 April procession and 5 May flower festival.",
-   "tip": "For just the passage, the inner hall ticket is enough. Gokaicho comes every six years, so book lodging early.",
-   "skip": "The pricier combined ticket if you only care about the passage.",
-   "getThere": "Bus from Nagano Station to Zenkoji Daimon (5-10 minutes, about ¥190), or walk about 20 minutes.",
+   "story": "The tradition says the temple keeps one of the oldest Buddha statues in Japan. It came from the Korean kingdom of Baekje, and it is hidden even from the monks. War lords took it away as a sign of power. The temple welcomed every Buddhist school, and also women, when other holy places kept them out.",
+   "best": "The best time is the sunrise prayer, about 5:30-7:00. In 2027 choose the middle of the week. Avoid Golden Week (a week of holidays), the 12 April parade and the flower festival on 5 May.",
+   "tip": "If you only want the passage, the inner hall ticket is enough. Gokaicho happens every six years, so book a room early.",
+   "skip": "Do not buy the more expensive combined ticket if you care only about the passage.",
+   "getThere": "Take a bus from Nagano Station to Zenkoji Daimon (5-10 minutes, about ¥190), or walk about 20 minutes.",
    "hours": null,
    "closed": null,
    "closedDays": [],
-   "price": "Grounds free, inner hall and passage ¥800",
+   "price": "The grounds are free, the inner hall and passage cost ¥800",
    "time": "60 to 90 minutes",
    "warn": null,
    "sources": [
@@ -333,234 +743,10 @@
     "by": "official",
     "url": "https://www.zenkoji.jp/2026/03/30/23736/",
     "title": "参拝料金および参拝券種を改定のおしらせ｜善光寺"
-   }
-  },
-  {
-   "id": "shirakawago-ogimachi",
-   "en": "Shirakawa-go",
-   "local": "白川郷",
-   "he": "שיראקאווה-גו",
-   "ll": [
-    36.25735,
-    136.90683
-   ],
-   "cat": "village",
-   "art": "village",
-   "address": "岐阜県大野郡白川村荻町",
-   "months": [
-    1,
-    2,
-    4,
-    5,
-    6,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "amount": 2900,
-   "fame": 5,
-   "fit": 4,
-   "rank": 3,
-   "short": "Steep thatched farmhouses, book the bus",
-   "desc": "The village in every picture of the Japanese Alps: gassho-zukuri houses with steep thatch like hands in prayer. It is beautiful and crowded, so plan. Three or four hours is enough for a day visit; a night in a family guesthouse (民宿) gives you quiet mornings and evenings.",
-   "do": [
-    {
-     "t": "Lookout first",
-     "x": "Take the shuttle from near Wada House, ¥300 cash each way, 9:00-15:40, none at 12:00."
-    },
-    {
-     "t": "Wada House",
-     "x": "Open 9:00-17:00. Climb upstairs to see how the roof beams are tied."
-    },
-    {
-     "t": "Field paths",
-     "x": "Leave the main street, but stay out of people's yards."
-    }
-   ],
-   "eat": [],
-   "story": "The steep roofs shed heavy snow, leaving two or three attic floors where families raised silkworms in the mid Edo period. Rethatching takes the whole village, through a system of mutual help called yui (結). UNESCO listed it in 1995 with neighbouring Gokayama.",
-   "best": "A weekday, early or late. January 2027 illumination evenings (11, 17, 24, 31, 17:30-19:30) need advance booking.",
-   "tip": "Reserve on Hatsusha-On-Line, open a month ahead, and pay on time. Winter snow can delay buses two hours, so avoid tight connections.",
-   "skip": "Turning up without a booking on a winter weekend hoping for a bus seat.",
-   "getThere": "Bus from Takayama (about 50 minutes) or Kanazawa Station west exit, stand 4 (about 1 hour 15). Skip the direct Takayama-Kanazawa bus; it doesn't stop here.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": "Bus ¥2,900 each way, lookout shuttle ¥300",
-   "time": "3 to 4 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "watabi: 白川郷アクセスガイド",
-     "url": "https://watabi.org/articles/shirakawa-go-access-guide",
-     "lang": "ja"
-    },
-    {
-     "title": "まっぷる: 白川郷荻町合掌集落",
-     "url": "https://www.mapple.net/article/48829/",
-     "lang": "ja"
-    },
-    {
-     "title": "バス比較なび: 白川郷ライトアップ",
-     "url": "https://www.bushikaku.net/article/164088/",
-     "lang": "ja"
-    },
-    {
-     "title": "白川郷ライトアップ 2027",
-     "url": "https://www.veltra.com/jp/yokka/article/shirakawago-winter-2027/",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "matsumoto-kamikochi",
-   "en": "Kamikochi",
-   "local": "上高地",
-   "he": "עמק קאמיקוצ'י",
-   "ll": [
-    36.24878,
-    137.63797
-   ],
-   "cat": "photo",
-   "art": "mountain",
-   "address": "長野県松本市安曇上高地",
-   "months": [
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "fame": 5,
-   "fit": 4,
-   "rank": 4,
-   "short": "Flat alpine valley with clear river",
-   "desc": "A wide valley at 1,500 metres ringed by peaks. You need not climb: the flat walk from Taisho Pond to Kappa Bridge takes about an easy hour and has the big views. Midday is around 22 degrees in July and August. Low cloud hides the mountains.",
-   "do": [
-    {
-     "t": "Taisho Pond",
-     "x": "Get off here and look at Mount Yake over the water."
-    },
-    {
-     "t": "River path",
-     "x": "Walk north through forest and marsh, past the Weston memorial plaque."
-    },
-    {
-     "t": "Kappa Bridge",
-     "x": "Cross and sit on the bank facing the Hotaka peaks. Myojin Pond is farther, if you have energy."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Sanzoku-yaki",
-     "local": "山賊焼",
-     "x": "A fried chicken meal at Gosenjaku Kitchen (五千尺キッチン) by Kappa Bridge."
-    }
-   ],
-   "story": "The mountain god of Hotaka was believed to have come down here. Englishman Walter Weston's 1896 book on the Japanese Alps drew Western climbers. Mount Yake erupted in 1915, damming the river to make Taisho Pond. Akutagawa's 1927 novella Kappa has this bridge in it.",
-   "best": "7:30-9:30. Leaf season and holidays are crowded, with afternoon bus queues.",
-   "tip": "Start at Taisho Pond and ride back from Kappa Bridge. Bring food, water and a layer.",
-   "skip": "Coming on a cloudy day without a backup plan. Check the forecast the night before.",
-   "getThere": "Bus from Matsumoto via Shin-Shimashima, or from Takayama via Hirayu. Private cars are banned.",
-   "hours": null,
-   "closed": "Winter, about mid-November to mid-April",
-   "closedDays": [],
-   "price": null,
-   "time": "a full day",
-   "warn": null,
-   "sources": [
-    {
-     "title": "Wikipedia: 上高地",
-     "url": "https://ja.wikipedia.org/wiki/上高地",
-     "lang": "ja"
-    },
-    {
-     "title": "上高地・半日4時間モデル",
-     "url": "https://tabibei.com/kamikouchi-sightseeing-model-course/",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "yamanouchi-jigokudani",
-   "en": "Jigokudani Monkey Park",
-   "local": "地獄谷野猿公苑",
-   "he": "קופי השלג בג'יגוקודאני",
-   "ll": [
-    36.73281,
-    138.46232
-   ],
-   "cat": "animals",
-   "art": "garden",
-   "address": "長野県下高井郡山ノ内町",
-   "months": [
-    1,
-    2,
-    3,
-    12
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "amount": 1000,
-   "fame": 4,
-   "fit": 3,
-   "rank": 5,
-   "short": "Wild monkeys bathing in snowy hot spring",
-   "desc": "Wild macaques sit right in front of you, no fence, in a small hot pool. It is a winter thing, December to March: in warm weather they hardly bathe. Go if you love animals and there is snow; the journey and walk take longer than the visit.",
-   "do": [
-    {
-     "t": "Dress at the bus stop",
-     "x": "Fix shoes and layers before the walk."
-    },
-    {
-     "t": "Forest path",
-     "x": "About 35 minutes each way, unpaved, with steps and slopes. Steam bursts from a spring."
-    },
-    {
-     "t": "Wait by the pool",
-     "x": "Half an hour of patience beats a quick lap. Look along the stream too."
-    }
-   ],
-   "eat": [],
-   "story": "After the war, forest felling drove monkeys into apple orchards, and farmers got permission to shoot them. Hara Sogo objected and fed them up the valley for three years. The park opened in 1964. A young monkey tried a neighbouring inn's bath, others copied, and they got their own.",
-   "best": "A winter weekday morning. Enter by 15:30 in winter.",
-   "tip": "Buy online: it is cheaper, and from December to April online ticket holders get priority, while others may wait or be turned away.",
-   "skip": "Showing food, touching or getting close. It is forbidden for good reason.",
-   "getThere": "Shiga Kogen express bus from Nagano Station to Snow Monkey Park, about 41 minutes, then 35 minutes on foot.",
-   "hours": "November-March 9:00-16:00, April-October 8:30-17:00",
-   "closed": null,
-   "closedDays": [],
-   "price": "¥1,000 at the gate, ¥880 online",
-   "time": "2 to 3 hours",
-   "warn": "The winter path is icy in places. Wear shoes with grip and don't run for the bus.",
-   "sources": [
-    {
-     "title": "Wikipedia: 地獄谷野猿公苑",
-     "url": "https://ja.wikipedia.org/wiki/地獄谷野猿公苑",
-     "lang": "ja"
-    },
-    {
-     "title": "地獄谷野猿公苑は徒歩35分",
-     "url": "https://tabi-shiori-map.com/spots/jigokudani-yaen-koen/",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "temple"
+   ]
   },
   {
    "id": "tateyama-kurobe-route",
@@ -571,13 +757,14 @@
     36.57719,
     137.59579
    ],
-   "cat": "photo",
    "art": "mountain",
    "address": "富山県中新川郡立山町",
    "months": [
     4,
     5,
     6,
+    7,
+    8,
     9,
     10,
     11
@@ -587,29 +774,29 @@
    "free": false,
    "fame": 4,
    "fit": 3,
-   "rank": 6,
-   "short": "Across the mountains by many vehicles",
-   "desc": "A chain of funiculars, buses, a ropeway and a walk across Kurobe Dam, from Toyama to Nagano, reaching 2,450 metres. Spring brings walls of snow. It is expensive and grey weather erases most of it, so decide by the forecast. Bring a warm coat and sunglasses.",
+   "rank": 8,
+   "short": "Cross the mountains on many kinds of vehicles",
+   "desc": "This is a chain of funiculars (trains that climb on a cable), buses and a ropeway (cable car). You also walk over Kurobe Dam. It goes from Toyama to Nagano and up to 2,450 metres. Spring brings high walls of snow. It is expensive, and grey weather hides most of the view, so decide by the weather forecast. Bring a warm coat and sunglasses.",
    "do": [
     {
      "t": "Snow walls",
-     "x": "At Murodo, walk the Yuki-no-Otani road section, 15 April to 25 June 2027."
+     "x": "At Murodo, walk the Yuki-no-Otani part of the road, from 15 April to 25 June 2027."
     },
     {
      "t": "Mikurigaike Pond",
-     "x": "A short loop near Murodo, only if the path is clear."
+     "x": "A short round walk near Murodo, only if the path is clear."
     },
     {
      "t": "Kurobe Dam",
-     "x": "Cross Japan's tallest dam on foot."
+     "x": "Walk across the tallest dam in Japan."
     }
    ],
    "eat": [],
-   "story": "The route grew out of building Kurobe Dam: the eastern tunnel you ride through was used to carry materials to the site. The whole crossing opened in 1971 and spans almost 2,000 metres of height, so parts still feel like an underground work site.",
-   "best": "A clear weekday, on the first morning departure. The 2027 season should run 15 April to 30 November.",
-   "tip": "Book online ahead to avoid most queues. 2027 fares are due in February, bookings in early March.",
-   "skip": "The full crossing on a cloudy day. Save your money.",
-   "getThere": "Local train from Toyama to Tateyama (立山), then funicular and bus. The Nagano end is Ogizawa.",
+   "story": "The route started with the building of Kurobe Dam. The eastern tunnel that you ride through was used to carry building materials to the site. The whole way opened in 1971. It covers almost 2,000 metres of height, so some parts still feel like a work site under the ground.",
+   "best": "Go on a clear weekday, on the first departure in the morning. The 2027 season should run from 15 April to 30 November.",
+   "tip": "Book online before you go, to miss most of the queues. The 2027 prices come out in February, and booking opens in early March.",
+   "skip": "Do not do the full crossing on a cloudy day. Save your money.",
+   "getThere": "Take the local train from Toyama to Tateyama (立山), then the funicular and a bus. The Nagano end of the route is Ogizawa.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -630,318 +817,12 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "unazuki-kurobe-railway",
-   "en": "Kurobe Gorge Railway",
-   "local": "黒部峡谷鉄道（トロッコ電車）",
-   "he": "רכבת נקיק קורובה מאונאזוקי",
-   "ll": [
-    36.81481,
-    137.58561
+   },
+   "cats": [
+    "mountain",
+    "fun"
    ],
-   "cat": "photo",
-   "art": "train",
-   "address": "富山県黒部市黒部峡谷口",
-   "months": [
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "fame": 4,
-   "fit": 4,
-   "rank": 7,
-   "short": "Open little train into a deep gorge",
-   "desc": "Small cars on narrow track cross tunnels and bridges above a greenish river, a treat when you don't feel like walking. Closed beyond Nekomata after the 2024 earthquake, it has run to Keyakidaira again since 1 October 2026. Paths there are still restricted.",
-   "do": [
-    {
-     "t": "Book both ways",
-     "x": "From Unazuki, with a set time each direction."
-    },
-    {
-     "t": "Open car",
-     "x": "Ride one if the weather allows, for clear photos."
-    },
-    {
-     "t": "Red bridge",
-     "x": "Have your camera ready just after departure."
-    }
-   ],
-   "eat": [],
-   "story": "The line was not built for sightseers. From 1923 narrow track carried materials up for power stations on the Kurobe River, and organised passenger service began only in 1953. You still see the dams and plants it was all made for.",
-   "best": "A weekday in autumn or early summer. Leaf season tickets go fast.",
-   "tip": "Book up to three months ahead, some destinations only by phone. Check the timetable for your date and bring a layer.",
-   "skip": null,
-   "getThere": "Go to Unazuki Onsen in eastern Toyama; the small Unazuki station is the start. Eat in the hot spring town afterwards.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "half a day",
-   "warn": null,
-   "sources": [
-    {
-     "title": "トラベルボイス: 黒部峡谷鉄道、全線運行再開",
-     "url": "https://www.travelvoice.jp/20260706-160118",
-     "lang": "ja"
-    },
-    {
-     "title": "黒部峡谷鉄道 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E9%83%A8%E5%B3%A1%E8%B0%B7%E9%89%84%E9%81%93",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "karuizawa-town",
-   "en": "Karuizawa",
-   "local": "軽井沢",
-   "he": "קרואיזאווה, קייט ישן ביער",
-   "ll": [
-    36.36014,
-    138.63711
-   ],
-   "cat": "cafe",
-   "art": "cafe",
-   "address": "長野県北佐久郡軽井沢町軽井沢",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "fame": 4,
-   "fit": 3,
-   "rank": 8,
-   "short": "Cool hill resort of bakeries and trees",
-   "desc": "Where Tokyo escapes the humidity, at nearly a kilometre up. The old Ginza street has bakeries, jam, cheese and cafes. It is groomed, not cheap and very crowded in August. Come for coffee, pastry and trees, not old Japan.",
-   "do": [
-    {
-     "t": "Old Ginza street",
-     "x": "Start at the lower end and taste as you go."
-    },
-    {
-     "t": "Kumoba Pond",
-     "x": "A short flat loop among trees, lovely in autumn. The small St Paul's church is also worth a detour."
-    },
-    {
-     "t": "Coffee",
-     "x": "At Mikado (ミカド珈琲), in Karuizawa since 1952."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Chimoto mochi",
-     "local": "ちもと餅",
-     "x": "At Chimoto (ちもと), with brown sugar and walnuts. Also natural-ice shaved ice."
-    }
-   ],
-   "story": "An overnight stop between Edo and Kyoto, it declined when transport changed. Late in the 19th century the Canadian missionary Alexander Croft Shaw found the climate reminded him of home and summered here. Diplomats, clergy and then Japanese aristocrats followed, creating a villa culture.",
-   "best": "A weekday in September or late October. Weekends and August are busy.",
-   "tip": "Some businesses cut hours in winter, so check before making a special trip.",
-   "skip": null,
-   "getThere": "Hokuriku shinkansen from Tokyo or Nagano to Karuizawa, then a bus to Kyu-Karuizawa or about 25 minutes on foot.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "1 day",
-   "warn": null,
-   "sources": [
-    {
-     "title": "軽井沢町 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/軽井沢町",
-     "lang": "ja"
-    },
-    {
-     "title": "GOOD LUCK TRIP: 旧軽井沢銀座通り",
-     "url": "https://www.gltjp.com/ja/article/item/20587/",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "takayama-miyagawa",
-   "en": "Takayama Miyagawa Morning Market",
-   "local": "宮川朝市",
-   "he": "שוק הבוקר מיאגאווה בטאקאיאמה",
-   "ll": [
-    36.14469,
-    137.25785
-   ],
-   "cat": "food",
-   "art": "food",
-   "address": "岐阜県高山市下三之町",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "fame": 4,
-   "fit": 5,
-   "rank": 9,
-   "short": "Riverside stalls of pickles, vegetables, mochi",
-   "desc": "About 700 metres of stalls on the east bank of the Miyagawa: vegetables, mountain greens, pickles, crafts and flowers. It is a produce market more than hot food, small and polite, and the fun is chatting with growers. In winter, rain or snow there may be only about ten stalls.",
-   "do": [
-    {
-     "t": "Start at Kajibashi",
-     "x": "The bridge has a statue with very long arms and legs (手長足長), a handy starting point."
-    },
-    {
-     "t": "Pickle stalls",
-     "x": "Compare a few, then buy one small pack for dinner."
-    },
-    {
-     "t": "The second market",
-     "x": "If the river is packed, try the Jinya-mae market (陣屋前朝市)."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Hida pickles",
-     "local": "漬物",
-     "x": "A small pack from a river stall, eaten with rice."
-    },
-    {
-     "name": "Mochi",
-     "local": "餅",
-     "x": "Sticky rice cakes, still sold in winter."
-    }
-   ],
-   "story": "Takayama began as a castle town in the late 16th century, and mountain snow shut it in for months each year. That is why pickles here are not a garnish but how people got through winter. A second morning market still runs outside the old government house.",
-   "best": "The first two hours. Some stalls pack up later, and weekends and leaf season are crowded.",
-   "tip": "Opening is an hour later from December to March.",
-   "skip": "Arriving after 11:00 expecting a full market, especially in winter.",
-   "getThere": "About 10 minutes on foot from Takayama Station.",
-   "hours": "April-November 7:00-12:00, December-March 8:00-12:00",
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "30 to 60 minutes",
-   "warn": null,
-   "sources": [
-    {
-     "title": "岐阜県観光公式: 飛騨高山宮川朝市",
-     "url": "https://www.kankou-gifu.jp/spot/detail_1241.html",
-     "lang": "ja"
-    },
-    {
-     "title": "まっぷる: 高山の朝市とさんまち",
-     "url": "https://www.mapple.net/article/48134/",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "takayama-sanmachi",
-   "en": "Sanmachi Old Town",
-   "local": "古い町並（三町）",
-   "he": "רחובות סאנמאצ'י, העיר העתיקה",
-   "ll": [
-    36.14169,
-    137.25951
-   ],
-   "cat": "history",
-   "art": "village",
-   "address": "岐阜県高山市上三之町",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    1,
-    2
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "fame": 4,
-   "fit": 4,
-   "rank": 10,
-   "short": "Dark wooden merchant streets and sake breweries",
-   "desc": "Three streets of low merchant houses with dark lattices and narrow water channels, now mostly shops, cafes and sake breweries. It is Takayama's postcard and packed at midday. Make one quiet pass to see the buildings and a later one to taste. About 1.5 hours covers it.",
-   "do": [
-    {
-     "t": "Enter from the river",
-     "x": "Cross from the market or the red Nakabashi bridge into Kami-Sannomachi."
-    },
-    {
-     "t": "Cedar balls",
-     "x": "A big ball of cedar sprigs over a door marks a sake brewery."
-    },
-    {
-     "t": "Up to Shiroyama",
-     "x": "With energy left, climb to the park where the castle stood."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Mitarashi dango",
-     "local": "みだらしだんご",
-     "x": "Grilled rice balls in savoury soy, from stalls in the old town."
-    }
-   ],
-   "story": "Kanamori Nagachika, a general of Hideyoshi, took Hida in 1585 and built a castle town, samurai on the hill and merchants below on three streets. In 1692 the shogun moved the family away and ruled directly. The castle was demolished; the merchant streets survived.",
-   "best": "A weekday before 9:00. Very crowded from 11:00, especially during the April and October festivals.",
-   "tip": "The streets are Kami-Ichi, Kami-Ni and Kami-Sannomachi. If one is jammed, try the next.",
-   "skip": "A full Hida beef meal on the main street. A small taste is enough.",
-   "getThere": "About 10-15 minutes' walk east from Takayama Station, across the river.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "1.5 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "まっぷる: 高山の朝市とさんまち",
-     "url": "https://www.mapple.net/article/48134/",
-     "lang": "ja"
-    },
-    {
-     "title": "Wikipedia: 高山城",
-     "url": "https://ja.wikipedia.org/wiki/高山城_(飛騨国)",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   "why": "Tall snow walls in spring, leaves in autumn. Closed in winter."
   },
   {
    "id": "nagiso-tsumago",
@@ -952,7 +833,6 @@
     35.57704,
     137.59582
    ],
-   "cat": "village",
    "art": "village",
    "address": "長野県木曽郡南木曽町吾妻",
    "months": [
@@ -969,35 +849,35 @@
    "free": false,
    "fame": 4,
    "fit": 4,
-   "rank": 11,
-   "short": "Two preserved post towns in Kiso valley",
-   "desc": "Tsumago is carefully preserved, fairly flat and less commercial; Magome climbs a stone-paved slope with more shops and views of Mount Ena. The popular walk between them is 9 kilometres over a pass, 2.5 to 3 hours. Skip it without guilt: a bus links them.",
+   "rank": 9,
+   "short": "Two old post towns in the Kiso valley",
+   "desc": "These are two post towns (old rest stops). Tsumago is kept with great care, is quite flat and has fewer shops. Magome goes up a stone slope, with more shops and views of Mount Ena. The popular walk between them is 9 kilometres over a mountain pass and takes 2.5 to 3 hours. It is fine to skip it, because a bus goes between them.",
    "do": [
     {
      "t": "Down through Magome",
-     "x": "Start at the top. The Toson museum stands where the writer grew up."
+     "x": "Start at the top. The Toson museum is where the writer of that name grew up."
     },
     {
      "t": "Waki-honjin Okuya",
-     "x": "In Tsumago, an 1877 lodging house of Kiso cypress, a once protected wood."
+     "x": "In Tsumago, this is a guest house from 1877, built from Kiso cypress (a kind of wood that was once protected)."
     },
     {
      "t": "The sharp bend",
-     "x": "Tsumago's kink (枡形) was designed to slow attackers."
+     "x": "The bend in Tsumago's street (枡形) was made to slow down attackers."
     }
    ],
    "eat": [],
-   "story": "Tsumago, station 42 on the Nakasendo, was emptying in the sixties, and residents decided their one asset was the past. In 1968 they drew up a preservation charter, and in 1976 it became one of Japan's first protected districts, fields and forest included.",
-   "best": "A weekday; Tsumago is nice towards evening. November and Golden Week are busy.",
-   "tip": "If walking, start in Magome and send your bag: ¥1,000, 20 March to 30 November, drop 8:30-11:30, collect from 13:00.",
-   "skip": "Setting out on the trail in the afternoon. Light and buses run out.",
-   "getThere": "JR to Nagiso, then bus to Tsumago, or to Nakatsugawa, then bus to Magome. Bus between them ¥1,000, cash.",
+   "story": "Tsumago was station 42 on the Nakasendo road, and in the 1960s it was losing its people. The people decided that the past was the one thing they had. In 1968 they wrote rules to protect the town. In 1976 it became one of the first protected areas in Japan, with its fields and forest.",
+   "best": "Come on a weekday. Tsumago is nice towards evening. November and Golden Week (a week of holidays) are busy.",
+   "tip": "If you walk, start in Magome and send your bag: ¥1,000, from 20 March to 30 November. Leave it 8:30-11:30 and pick it up from 13:00.",
+   "skip": "Do not start the trail in the afternoon. The light and the buses run out.",
+   "getThere": "Take the JR train to Nagiso and then a bus to Tsumago, or go to Nakatsugawa and take a bus to Magome. The bus between the two towns is ¥1,000, in cash.",
    "hours": null,
    "closed": null,
    "closedDays": [],
    "price": null,
    "time": "a full day",
-   "warn": "Bears are reported. Carry a bell on the trail; tourist offices lend them for a ¥2,100 deposit.",
+   "warn": "Bears have been seen here. Carry a bell on the trail. The tourist offices lend one for a ¥2,100 deposit.",
    "sources": [
     {
      "title": "Wikipedia: 妻籠宿",
@@ -1017,103 +897,26 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "village",
+    "history"
+   ]
   },
   {
-   "id": "shimosuwa-taisha",
-   "en": "Suwa Taisha Shimosha",
-   "local": "諏訪大社下社・下諏訪",
-   "he": "מקדש סוואה ושימוסוואה",
+   "id": "takayama-hida-no-sato",
+   "en": "Hida Folk Village",
+   "local": "飛騨の里",
+   "he": "כפר המוזיאון הידה נו סאטו",
    "ll": [
-    36.07486,
-    138.09033
+    36.13173,
+    137.23572
    ],
-   "cat": "history",
-   "art": "palace",
-   "address": "長野県諏訪郡下諏訪町",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": false,
-   "fame": 4,
-   "fit": 5,
-   "rank": 12,
-   "short": "Giant fir pillars and an old onsen town",
-   "desc": "Suwa Taisha has four shrines around Lake Suwa. Take the two in Shimosuwa, Harumiya and Akimiya, which are walkable. Four tall smooth fir trunks stand at each shrine's corners. Between them are quiet streets, bathhouses and sweet shops in a town not trying to impress.",
-   "do": [
-    {
-     "t": "Harumiya",
-     "x": "Wooden shrine among cedars, with listed buildings."
-    },
-    {
-     "t": "Manji stone Buddha",
-     "x": "A huge rock body with a small head, dated 1660, minutes from Harumiya."
-    },
-    {
-     "t": "Fushimiya house",
-     "x": "A restored merchant house to rest in free, on the way to Akimiya."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Salted yokan",
-     "local": "塩羊羹",
-     "x": "Sweet-salty bean jelly from Shinzuru (新鶴本店), since 1873. 9:00-17:30, closed Wednesdays."
-    }
-   ],
-   "story": "Suwa, among Japan's oldest shrines, heads thousands of Suwa shrines. Every six years the Onbashira festival hauls whole trunks down the mountain by hand to replace the pillars. Legend says a mason drove a chisel into the Manji rock, it bled, and he carved a Buddha.",
-   "best": "A midweek morning. In Onbashira years, Tiger and Monkey years, the town is completely different.",
-   "tip": "Avoid Wednesdays if you can: the station tourist office and the famous yokan shop are closed.",
-   "skip": null,
-   "getThere": "JR to Shimosuwa Station. Akimiya is about 10 minutes on foot, Harumiya about 20 more from there.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "3 to 4 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "諏訪大社 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E5%A4%A7%E7%A4%BE",
-     "lang": "ja"
-    },
-    {
-     "title": "下諏訪温泉観光協会: まちあるき基本コース",
-     "url": "https://shimosuwaonsen.jp/course/522/",
-     "lang": "ja"
-    },
-    {
-     "title": "まっぷる: 下諏訪のグルメとみやげ",
-     "url": "https://www.mapple.net/article/60144/",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "narai-juku",
-   "en": "Narai-juku",
-   "local": "奈良井宿",
-   "he": "נאראי-ג'וקו",
-   "ll": [
-    35.96814,
-    137.81426
-   ],
-   "cat": "village",
    "art": "village",
-   "address": "長野県塩尻市奈良井",
+   "address": "岐阜県高山市上岡本町1-590",
    "months": [
-    3,
+    1,
+    2,
     4,
     5,
     6,
@@ -1124,567 +927,67 @@
    "rain": false,
    "quiet": false,
    "free": false,
+   "amount": 700,
    "fame": 3,
    "fit": 4,
-   "rank": 13,
-   "short": "Long wooden post-town street in a valley",
-   "desc": "A post town on the Nakasendo, the mountain road between Edo and Kyoto. One long street of dark wooden houses, about a kilometre, with no ticket or gate and hills on both sides. Walk it slowly and stop for a drink. An easy half day from Matsumoto.",
+   "rank": 10,
+   "short": "An outdoor museum of old farmhouses",
+   "desc": "About 30 old houses were moved to a hillside above the town. Nobody lives here, so you can go inside, climb to the top floors and compare straw roofs with board roofs held down by stones. It does not have the life of a village, but it is a close replacement if Shirakawa-go does not fit your money or time.",
    "do": [
     {
-     "t": "Water troughs",
-     "x": "Look for the water points on the hill side, where travellers stopped."
+     "t": "The pond",
+     "x": "Start at the lower pond, where you see the houses in the water."
     },
     {
-     "t": "Comb merchant's house",
-     "x": "元櫛問屋中村屋, at the top end, is a small museum. Look at the beams."
+     "t": "Wakayama House",
+     "x": "A gassho house (with a steep straw roof) with four floors. Go up to see how the roof is built."
     },
     {
-     "t": "Shizume Shrine",
-     "x": "鎮神社, at the end of the street, your turning point."
+     "t": "Craft corner",
+     "x": "Watch people work with straw, weave and dye cloth with plants, or ask about a doll workshop."
     }
    ],
-   "eat": [
-    {
-     "name": "Wasabi leaf soba",
-     "local": "わさび葉そば",
-     "x": "At the small restaurants on the street. Expect a wait at lunch."
-    },
-    {
-     "name": "Toji soba",
-     "local": "とうじそば",
-     "x": "Noodles dipped into a hot pot, for cold days."
-    }
-   ],
-   "story": "This was the highest of the eleven Kiso road post towns, with a hard pass ahead, so everyone rested here; it was nicknamed Narai of a thousand houses. Locals also made bentwood ware, combs and Kiso lacquer for travellers, and some shops still do.",
-   "best": "A weekday, 10:30-12:00 or after 13:30. Most shops and restaurants run only about 10:30-16:00.",
-   "tip": "Check your return train time as you arrive; this is a mountain line.",
-   "skip": "Staying into the evening. After 16:00 most doors close.",
-   "getThere": "Local JR Chuo line train from Matsumoto to Narai, about 45-50 minutes.",
-   "hours": null,
+   "eat": [],
+   "story": "In the 1950s, new dams put whole mountain villages in danger. Special houses were taken apart and sold far away, one as far as Yokohama. Takayama chose to save what it could here. The first house opened in 1959. It was the house of the Wakayama family, built in 1797.",
+   "best": "Come on a weekday morning. Snow makes it extra beautiful, but slippery.",
+   "tip": "A two day city bus pass is ¥1,000. One trip there and back, at ¥210 each way, is cheaper.",
+   "skip": "If you have little time, do not do both this and Shirakawa-go. Choose one.",
+   "getThere": "Take the Sarubobo bus from the bus centre next to Takayama Station, about 9 minutes, or walk 20 minutes uphill.",
+   "hours": "8:30-17:00",
    "closed": null,
    "closedDays": [],
-   "price": null,
+   "price": "¥700",
    "time": "half a day",
    "warn": null,
    "sources": [
     {
-     "title": "奈良井宿 公式サイト",
-     "url": "https://www.naraijuku.com/?p=572",
+     "title": "Wikipedia: 飛騨民俗村",
+     "url": "https://ja.wikipedia.org/wiki/飛騨民俗村",
      "lang": "ja"
     },
     {
-     "title": "trvlogue: 奈良井宿の日帰りガイド",
-     "url": "https://www.trvlogue.com/ja/nagoya-narai-juku-daytrip",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "gero-onsen",
-   "en": "Gero Onsen",
-   "local": "下呂温泉",
-   "he": "גרו אונסן",
-   "ll": [
-    35.80899,
-    137.24421
-   ],
-   "cat": "village",
-   "art": "spring",
-   "address": "岐阜県下呂市湯之島",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "amount": 1300,
-   "fame": 3,
-   "fit": 3,
-   "rank": 14,
-   "short": "Silky springs and free street foot baths",
-   "desc": "A riverside town on the Nagoya-Takayama line, one of Japan's three famous springs, with very alkaline water that leaves skin smooth. You can enjoy it without undressing at the foot baths, some free. The concrete hotels are not pretty; come for water and snacks.",
-   "do": [
-    {
-     "t": "Egret foot bath",
-     "x": "Free and open all day, a good way into town."
-    },
-    {
-     "t": "Gassho village",
-     "x": "Thatched houses moved from Shirakawa and Gokayama, with painting workshops. 5 minutes by Nohi bus."
-    },
-    {
-     "t": "Hotel baths",
-     "x": "The yumeguri tegata pass (湯めぐり手形) admits you to three."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Onsen egg soft serve",
-     "local": "温玉ソフト",
-     "x": "At Yuamiya (ゆあみ屋), ¥470. Stir it together."
-    }
-   ],
-   "story": "The spring is said to have been found in the 10th century on a mountaintop, and vanished in 1265. Legend says a white egret, really the Medicine Buddha, kept landing in the river to show where the water now rose.",
-   "best": "An autumn or winter weekday, when the water feels best.",
-   "tip": "Bring a small towel, or a foot bath ends in wet socks.",
-   "skip": null,
-   "getThere": "JR Takayama line to Gero, from Nagoya or Takayama.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": "Three-bath pass ¥1,300, gassho village ¥800",
-   "time": "an afternoon",
-   "warn": null,
-   "sources": [
-    {
-     "title": "まっぷる: 下呂温泉",
-     "url": "https://www.mapple.net/article/48973/",
-     "lang": "ja"
-    },
-    {
-     "title": "GOOD LUCK TRIP: 下呂温泉",
-     "url": "https://www.gltjp.com/ja/article/item/20630/",
-     "lang": "ja"
-    },
-    {
-     "title": "下呂温泉 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/下呂温泉",
+     "title": "飛騨の里へ車なしで行く方法",
+     "url": "https://travel.ava-intel.com/feature/domestic/gifu/nocar-hida-no-sato-koyo/",
      "lang": "ja"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "azumino-daio-wasabi",
-   "en": "Daio Wasabi Farm",
-   "local": "大王わさび農場",
-   "he": "חוות הוואסאבי דאיו",
-   "ll": [
-    36.33878,
-    137.90911
-   ],
-   "cat": "food",
-   "art": "cafe",
-   "address": "長野県安曇野市穂高3640",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": true,
-   "fame": 3,
-   "fit": 4,
-   "rank": 15,
-   "short": "Wasabi fields in clear spring water",
-   "desc": "Long rows of wasabi leaves in cold alpine spring water running over gravel, on a free farm with flat paths. Water temperature stays steady, so it grows all winter. From April to late September dark sheets shade the fields, which is less pretty.",
-   "do": [
-    {
-     "t": "Follow the water",
-     "x": "Walk between the plots and watch the flow."
-    },
-    {
-     "t": "Water mills",
-     "x": "On the Tade River, built for Akira Kurosawa's film Dreams and left in place."
-    },
-    {
-     "t": "Taste the spring",
-     "x": "Drink at the spring water point, among Japan's hundred fine waters."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Wasabi soft serve",
-     "local": "本わさびソフトクリーム",
-     "x": "At the farm shop, ¥450, much milder than it sounds."
-    },
-    {
-     "name": "Wasabi croquette",
-     "local": "わさびコロッケ",
-     "x": "With wasabi stems, ¥250."
-    }
-   ],
-   "story": "In 1915 the first owner set out to turn stony, weedy land into a wasabi field. Buying it from its various owners took two years, and digging about twenty more. He died in 1941 at 55. Today it is one of Japan's biggest wasabi farms.",
-   "best": "A weekday morning in spring or autumn. Holidays and summer bring many coaches.",
-   "tip": "Ask your taxi driver for a number to book the ride back.",
-   "skip": null,
-   "getThere": "Oito line to Hotaka Station, then about 10 minutes by taxi.",
-   "hours": "March-November 8:00-17:00, December-February 9:00-16:00",
-   "closed": null,
-   "closedDays": [],
-   "price": "Free",
-   "time": "1 to 2 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "るるぶ: 大王わさび農場",
-     "url": "https://rurubu.jp/andmore/spot/80019517",
-     "lang": "ja"
-    },
-    {
-     "title": "大王わさび農場 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%8E%8B%E3%82%8F%E3%81%95%E3%81%B3%E8%BE%B2%E5%A0%B4",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "togakushi-shrine-soba",
-   "en": "Togakushi Shrine cedar path and soba",
-   "local": "戸隠神社",
-   "he": "טוגאקושי: שדרת הארזים והסובה",
-   "ll": [
-    36.76566,
-    138.06247
-   ],
-   "cat": "history",
-   "art": "palace",
-   "address": "長野県長野市戸隠",
-   "months": [
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": false,
-   "fame": 3,
-   "fit": 4,
-   "rank": 16,
-   "short": "Ancient cedar avenue and bundled soba",
-   "desc": "Five shrines scattered on a mountain an hour from Nagano. Focus on two: Chusha by the bus stop, and the path to the inner Okusha, about 2 kilometres each way. You can walk to the 400-year-old cedar avenue and turn back before the steep end.",
-   "do": [
-    {
-     "t": "Chusha",
-     "x": "Start at the central shrine, near the soba shops."
-    },
-    {
-     "t": "Bus to Okusha",
-     "x": "Get off at the start of the inner shrine path."
-    },
-    {
-     "t": "Cedar avenue",
-     "x": "Walk to the middle of the half-kilometre row and look up."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Togakushi soba",
-     "local": "戸隠そば",
-     "x": "Around Chusha, served as five or six small bundles on a bamboo tray."
-    }
-   ],
-   "story": "In myth the sun goddess hid in a cave and the world went dark. A strong god pulled away the rock door and flung it here, where it became Mount Togakushi. Mountain ascetics trained on it for centuries, and warlords courted them for information and herbal knowledge.",
-   "best": "A weekday morning, May to early November. Holidays and leaf season bring soba queues.",
-   "tip": "There is also a reservation express bus; check it before a weekend. Winter snow is deep.",
-   "skip": null,
-   "getThere": "Alpico bus on the Togakushi route from Nagano Station to Togakushi Chusha, about an hour.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": "Shrines free",
-   "time": "half a day or more",
-   "warn": null,
-   "sources": [
-    {
-     "title": "Go! NAGANO: 戸隠",
-     "url": "https://www.go-nagano.net/tradition-and-culture/id21379",
-     "lang": "ja"
-    },
-    {
-     "title": "まっぷる: 戸隠神社",
-     "url": "https://www.mapple.net/article/59173/",
-     "lang": "ja"
-    },
-    {
-     "title": "戸隠神社 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/戸隠神社",
-     "lang": "ja"
-    },
-    {
-     "title": "戸隠そば - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/戸隠そば",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "obuse-town",
-   "en": "Obuse",
-   "local": "小布施",
-   "he": "אובוסה: הוקוסאי וערמונים",
-   "ll": [
-    36.69407,
-    138.31721
-   ],
-   "cat": "art",
-   "art": "museum",
-   "address": "長野県上高井郡小布施町",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "rain": true,
-   "quiet": false,
-   "free": false,
-   "amount": 1500,
-   "fame": 3,
-   "fit": 4,
-   "rank": 17,
-   "short": "Hokusai's old-age paintings and chestnuts everywhere",
-   "desc": "A tiny town where Hokusai painted late in life. The museum, Hokusai-kan, shows hand-painted work including festival float ceilings, not The Great Wave. At Ganshoin temple a whole ceiling phoenix watches you from every angle; if you have time for only one, choose it.",
-   "do": [
-    {
-     "t": "Hokusai-kan",
-     "x": "About 12 minutes' walk from the station."
-    },
-    {
-     "t": "Chestnut path",
-     "x": "栗の小径 is paved with blocks of chestnut wood, leading to Kozan's house."
-    },
-    {
-     "t": "Ganshoin ceiling",
-     "x": "Look up from several corners of the hall."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Chestnut rice",
-     "local": "栗おこわ",
-     "x": "At Chikufudo (竹風堂), set meals from ¥1,540."
-    },
-    {
-     "name": "Chestnut ice cream",
-     "local": "栗アイス",
-     "x": "Also at Chikufudo, ¥400."
-    }
-   ],
-   "story": "Takai Kozan was a rich sake merchant whose family opened its storehouses to the hungry. In 1842 an 83-year-old guest arrived: Hokusai. Kozan built him a studio and became his pupil, Hokusai called him master; Kozan said teacher. At 89 Hokusai painted the Ganshoin ceiling.",
-   "best": "A weekday outside autumn. September and October have fresh chestnuts and long queues.",
-   "tip": "The loop bus to Ganshoin runs mid-April to November, mainly weekends and holidays, ¥600 a day. Otherwise a 5-minute taxi.",
-   "skip": "The big boxes of sweets. One taste on the spot is enough.",
-   "getThere": "Nagano Electric train from Nagano Station to Obuse, about 35 minutes, ¥680.",
-   "hours": "Hokusai-kan 9:00-17:00, last entry 16:30",
-   "closed": null,
-   "closedDays": [],
-   "price": "Hokusai-kan ¥1,000, Ganshoin ¥500",
-   "time": "half a day",
-   "warn": null,
-   "sources": [
-    {
-     "title": "Wikipedia: 岩松院",
-     "url": "https://ja.wikipedia.org/wiki/岩松院",
-     "lang": "ja"
-    },
-    {
-     "title": "まっぷる: 小布施観光のモデルコース",
-     "url": "https://www.mapple.net/article/59359/",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "shibu-onsen",
-   "en": "Shibu Onsen",
-   "local": "渋温泉",
-   "he": "שיבו אונסן, רחוב האבן של המרחצאות",
-   "ll": [
-    36.73376,
-    138.4332
-   ],
-   "cat": "village",
-   "art": "spring",
-   "address": "長野県下高井郡山ノ内町渋温泉",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "amount": 800,
-   "fame": 3,
-   "fit": 4,
-   "rank": 18,
-   "short": "Stone lane of ryokan and bathhouses",
-   "desc": "The town that pairs with the snow monkeys: wooden houses, cobbles, steam from the drains and guests in light kimono and clogs. Nine public baths are open only to ryokan guests. Day visitors can use just Oyu, so a night here is worth far more.",
-   "do": [
-    {
-     "t": "Oyu ticket",
-     "x": "Buy at the ryokan association office by Wago bridge; someone nearby unlocks the bath."
-    },
-    {
-     "t": "Stamp towel",
-     "x": "Ryokan guests collect a stamp at each of the nine baths."
-    },
-    {
-     "t": "Takayakushi",
-     "x": "Short steps to a temple overlooking the roofs."
-    }
-   ],
-   "eat": [],
-   "story": "The monk Gyoki is said to have found the spring about 1,300 years ago. The warlord Takeda Shingen used it to heal wounded soldiers and donated the nearby temple. The nine baths wash away suffering, a pun: nine and suffering both sound like ku in Japanese.",
-   "best": "A winter evening stroll after the monkeys. Day bathing at Oyu is 10:00-17:00, from 13:00 Monday, Wednesday and Friday.",
-   "tip": "Bring a towel; there are none, and no soap. No hair washing. The water is very hot, so ease in.",
-   "skip": null,
-   "getThere": "Nagaden train from Nagano to Yudanaka, then a bus about 10 minutes to Shibu Wagobashi.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": "Oyu ¥800 for day visitors",
-   "time": "an evening or overnight",
-   "warn": null,
-   "sources": [
-    {
-     "title": "るるぶ: 渋大湯",
-     "url": "https://rurubu.jp/andmore/spot/80020444",
-     "lang": "ja"
-    },
-    {
-     "title": "まっぷる: 湯田中渋温泉郷",
-     "url": "https://www.mapple.net/article/59401/",
-     "lang": "ja"
-    },
-    {
-     "title": "渋温泉 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/渋温泉",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "gujo-hachiman-town",
-   "en": "Gujo Hachiman",
-   "local": "郡上八幡",
-   "he": "גוג'ו האצ'ימאן",
-   "ll": [
-    35.75308,
-    136.96145
-   ],
-   "cat": "village",
-   "art": "village",
-   "address": "岐阜県郡上市八幡町",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": false,
-   "amount": 400,
-   "fame": 3,
-   "fit": 4,
-   "rank": 19,
-   "short": "Water-laced castle town that dances all summer",
-   "desc": "A town between mountains and two rivers, with canals along the lanes and springs still in use. Few foreigners come. In summer the Gujo Odori runs 32 evenings, mid-July to early September, and anyone can join the circle. It is out of the way, so check connections.",
-   "do": [
-    {
-     "t": "Sogi spring",
-     "x": "Ten minutes from the centre, first on Japan's list of 100 fine waters."
-    },
-    {
-     "t": "Water lane",
-     "x": "Igawa-komichi (いがわ小径) follows a channel full of fish."
-    },
-    {
-     "t": "Food model workshop",
-     "x": "Make fake tempura or lettuce like restaurant window displays, and keep it."
-    }
-   ],
-   "eat": [],
-   "story": "A 1919 fire destroyed about 800 houses in the north of town. It was rebuilt in one style, with firebreak walls, around canals dug in the 17th century for firefighting. The hilltop castle is a 1933 wooden reconstruction. The writer Shiba Ryotaro called it Japan's most beautiful mountain castle.",
-   "best": "A spring or autumn weekday for calm; a summer dance night if heat and crowds are fine.",
-   "tip": "The castle closes 20 December to 10 January. A castle and town museum ticket is ¥750; the museum demonstrates the dance.",
-   "skip": "A day trip at Obon in mid-August without a bed: dancing runs until morning.",
-   "getThere": "Express bus from Gifu Station, ¥1,800, no booking. From Nagoya, one a day, booked, ¥2,400.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": "Castle ¥400",
-   "time": "1 day",
-   "warn": null,
-   "sources": [
-    {
-     "title": "Wikipedia: 郡上おどり",
-     "url": "https://ja.wikipedia.org/wiki/郡上おどり",
-     "lang": "ja"
-    },
-    {
-     "title": "郡上八幡を車なしで日帰り",
-     "url": "https://travel.ava-intel.com/feature/domestic/gifu/nocar-gujo/",
-     "lang": "ja"
-    },
-    {
-     "title": "さんぷる工房",
-     "url": "https://samplekobo.com/",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "village",
+    "museum"
+   ]
   },
   {
    "id": "takayama-jinya",
    "en": "Takayama Jinya",
    "local": "高山陣屋",
-   "he": "טאקאיאמה ג'ינייה, בית הממשל",
+   "he": "טאקאיאמה ג׳ינייה, בית הממשל",
    "ll": [
     36.13969,
     137.25762
    ],
-   "cat": "history",
    "art": "palace",
    "address": "岐阜県高山市八軒町",
    "months": [
@@ -1706,29 +1009,29 @@
    "free": false,
    "fame": 3,
    "fit": 4,
-   "rank": 20,
-   "short": "Shogun's mountain government house, mostly indoors",
-   "desc": "The office from which the shogun ruled Hida. You walk in socks through reception rooms, offices, an interrogation area and rice stores, just wood, mats and paper around courtyards. It sounds dry, but it explains Takayama well, and it is a great rain or snow option.",
+   "rank": 11,
+   "short": "The shogun's government house, mostly indoors",
+   "desc": "From this office the shogun (the military ruler) ruled the Hida area. You walk in socks through guest rooms, offices, a room for questioning people and rice stores, all wood, mats and paper around inner yards. It sounds dry, but it explains Takayama well, and it is great on a rainy or snowy day.",
    "do": [
     {
      "t": "Main rooms",
-     "x": "Notice how rooms differ by the visitor's rank."
+     "x": "See how the rooms change with the rank of the visitor."
     },
     {
-     "t": "Interrogation area",
-     "x": "A small plain room where cases were judged."
+     "t": "Questioning area",
+     "x": "A small plain room where people's cases were judged."
     },
     {
      "t": "Rice stores",
-     "x": "The oldest part, moved from the castle, with a display on tax."
+     "x": "This is the oldest part, moved here from the castle, with a display about tax."
     }
    ],
    "eat": [],
-   "story": "In 1692 the shogun took direct control of Hida, partly for its forests, and this became his deputy's office. Government offices stayed until 1969. It is the only jinya of its kind left in Japan. Its roofs are wooden shingles because tiles then cracked in snow.",
-   "best": "At opening or in the afternoon, when tour groups are elsewhere.",
-   "tip": "Bring thick socks in winter, and browse the small morning market at the gate.",
+   "story": "In 1692 the shogun took direct control of Hida, partly because of its forests, and this became the office of his deputy. Government offices stayed here until 1969. It is the only jinya (government house) of its kind left in Japan. Its roofs are made of wood pieces, because roof tiles cracked in the snow at that time.",
+   "best": "Come when it opens or in the afternoon, when the tour groups are somewhere else.",
+   "tip": "Bring thick socks in winter, and have a look at the small morning market at the gate.",
    "skip": null,
-   "getThere": "About 10 minutes on foot from Takayama Station.",
+   "getThere": "It is about 10 minutes on foot from Takayama Station.",
    "hours": null,
    "closed": "29 December, 31 December and 1 January",
    "closedDays": [],
@@ -1749,26 +1052,28 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "history",
+    "museum"
+   ]
   },
   {
-   "id": "takayama-hida-no-sato",
-   "en": "Hida Folk Village",
-   "local": "飛騨の里",
-   "he": "כפר המוזיאון הידה נו סאטו",
+   "id": "unazuki-kurobe-railway",
+   "en": "Kurobe Gorge Railway",
+   "local": "黒部峡谷鉄道（トロッコ電車）",
+   "he": "רכבת נקיק קורובה מאונאזוקי",
    "ll": [
-    36.13173,
-    137.23572
+    36.81481,
+    137.58561
    ],
-   "cat": "village",
-   "art": "village",
-   "address": "岐阜県高山市上岡本町1-590",
+   "art": "train",
+   "address": "富山県黒部市黒部峡谷口",
    "months": [
-    1,
-    2,
-    4,
     5,
     6,
+    7,
+    8,
     9,
     10,
     11
@@ -1776,66 +1081,151 @@
    "rain": false,
    "quiet": false,
    "free": false,
-   "amount": 700,
-   "fame": 3,
+   "fame": 4,
    "fit": 4,
-   "rank": 21,
-   "short": "Open-air village of relocated farmhouses",
-   "desc": "About 30 old houses moved to a hillside above town. Nobody lives here, so you can go in, climb into attics and compare thatch with stone-weighted board roofs. It lacks village life, but it is the close substitute if Shirakawa-go doesn't fit your budget or timing.",
+   "rank": 12,
+   "short": "A small open train into a deep gorge",
+   "desc": "Small cars on a narrow track go through tunnels and over bridges above a green river. It is a treat when you do not feel like walking. After the earthquake of 2024 the line was closed past Nekomata, but since 1 October 2026 it goes to Keyakidaira again. Some paths there are still closed or limited.",
    "do": [
     {
-     "t": "The pond",
-     "x": "Start at the lower pond, where the houses reflect."
+     "t": "Book both ways",
+     "x": "Book from Unazuki, with a fixed time for each direction."
     },
     {
-     "t": "Wakayama House",
-     "x": "A four-storey gassho house. Go up to see the roof structure."
+     "t": "Open car",
+     "x": "Ride in one if the weather is good, for clear photos."
     },
     {
-     "t": "Craft corner",
-     "x": "Watch straw work, weaving and plant dyeing, or ask about a doll workshop."
+     "t": "Red bridge",
+     "x": "Have your camera ready just after the train leaves."
     }
    ],
    "eat": [],
-   "story": "Dam building in the fifties threatened whole mountain villages, and notable houses were dismantled and sold far away, one as far as Yokohama. Takayama chose to save what it could here. The first house opened in 1959: the Wakayama family's, built in 1797.",
-   "best": "A weekday morning. Snow makes it especially lovely but slippery.",
-   "tip": "A two-day city bus pass is ¥1,000; a single round trip at ¥210 each way is cheaper.",
-   "skip": "Doing both this and Shirakawa-go when time is short. Choose one.",
-   "getThere": "Sarubobo bus from the bus centre by Takayama Station, about 9 minutes, or 20 minutes uphill on foot.",
-   "hours": "8:30-17:00",
+   "story": "The line was not built for visitors. From 1923 a narrow track carried materials up to build power stations on the Kurobe River. Regular trips for passengers started only in 1953. You still see the dams and stations that it was all built for.",
+   "best": "Go on a weekday in autumn or early summer. Tickets in the autumn leaf season sell out fast.",
+   "tip": "You can book up to three months before, and some stops only by phone. Check the train times for your date, and bring one more layer of clothes.",
+   "skip": null,
+   "getThere": "Go to Unazuki Onsen in the east of Toyama. The small Unazuki station is where the train starts. Eat in the hot spring town after the ride.",
+   "hours": null,
    "closed": null,
    "closedDays": [],
-   "price": "¥700",
+   "price": null,
    "time": "half a day",
    "warn": null,
    "sources": [
     {
-     "title": "Wikipedia: 飛騨民俗村",
-     "url": "https://ja.wikipedia.org/wiki/飛騨民俗村",
+     "title": "トラベルボイス: 黒部峡谷鉄道、全線運行再開",
+     "url": "https://www.travelvoice.jp/20260706-160118",
      "lang": "ja"
     },
     {
-     "title": "飛騨の里へ車なしで行く方法",
-     "url": "https://travel.ava-intel.com/feature/domestic/gifu/nocar-hida-no-sato-koyo/",
+     "title": "黒部峡谷鉄道 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E9%83%A8%E5%B3%A1%E8%B0%B7%E9%89%84%E9%81%93",
      "lang": "ja"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "water",
+    "fun"
+   ],
+   "why": "Open trains run through the gorge. Autumn is the highlight."
   },
   {
-   "id": "ueda-castle",
-   "en": "Ueda Castle",
-   "local": "上田城跡公園",
-   "he": "טירת אואדה",
+   "id": "karuizawa-town",
+   "en": "Karuizawa",
+   "local": "軽井沢",
+   "he": "קרואיזאווה, קייט ישן ביער",
    "ll": [
-    36.40404,
-    138.24375
+    36.36014,
+    138.63711
    ],
-   "cat": "history",
-   "art": "palace",
-   "address": "長野県上田市二の丸",
+   "art": "cafe",
+   "address": "長野県北佐久郡軽井沢町軽井沢",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 13,
+   "short": "A cool hill town with bakeries and trees",
+   "desc": "This is where people from Tokyo go to get away from the wet heat, almost a kilometre high. The old Ginza street has bakeries, jam, cheese and cafes. It is very neat, not cheap and very crowded in August. Come for coffee, pastry and trees, not for old Japan.",
+   "do": [
+    {
+     "t": "Old Ginza street",
+     "x": "Start at the low end and taste things as you go."
+    },
+    {
+     "t": "Kumoba Pond",
+     "x": "A short flat round walk between trees, lovely in autumn. The small St Paul's church is also worth a detour."
+    },
+    {
+     "t": "Coffee",
+     "x": "At Mikado (ミカド珈琲), in Karuizawa since 1952."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Chimoto mochi (soft rice cakes)",
+     "local": "ちもと餅",
+     "x": "At Chimoto (ちもと), with brown sugar and walnuts. They also have shaved ice made from natural ice."
+    }
+   ],
+   "story": "It was a place to sleep on the road between Edo and Kyoto, and it declined when transport changed. Late in the 19th century a Canadian missionary, Alexander Croft Shaw, felt that the weather was like home and spent his summers here. Diplomats, church people and then Japanese nobles followed, and it became a town of summer houses.",
+   "best": "Come on a weekday in September or late October. Weekends and August are busy.",
+   "tip": "Some businesses are open for fewer hours in winter, so check before you make a special trip.",
+   "skip": null,
+   "getThere": "Take the Hokuriku shinkansen (fast train) from Tokyo or Nagano to Karuizawa. Then take a bus to Kyu-Karuizawa or walk about 25 minutes.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "軽井沢町 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/軽井沢町",
+     "lang": "ja"
+    },
+    {
+     "title": "GOOD LUCK TRIP: 旧軽井沢銀座通り",
+     "url": "https://www.gltjp.com/ja/article/item/20587/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "city",
+    "cafe"
+   ],
+   "why": "A cool summer escape, though August is busy."
+  },
+  {
+   "id": "narai-juku",
+   "en": "Narai-juku",
+   "local": "奈良井宿",
+   "he": "נאראי-ג׳וקו",
+   "ll": [
+    35.96814,
+    137.81426
+   ],
+   "art": "village",
+   "address": "長野県塩尻市奈良井",
    "months": [
     3,
     4,
@@ -1846,60 +1236,68 @@
     11
    ],
    "rain": false,
-   "quiet": true,
+   "quiet": false,
    "free": false,
-   "amount": 500,
    "fame": 3,
-   "fit": 3,
-   "rank": 22,
-   "short": "Samurai stronghold ruins in a free park",
-   "desc": "No tall keep here: stone walls, a moat, a gate and three turrets in a town park. The draw is the story of the Sanada, a small local family who twice beat off a far bigger Tokugawa army. Stop on the way; don't make a special trip.",
+   "fit": 4,
+   "rank": 14,
+   "short": "A long street of wooden houses in a valley",
+   "desc": "This was a post town (a rest stop for travellers) on the Nakasendo, the mountain road between Edo (old Tokyo) and Kyoto. It is one long street of dark wooden houses, about a kilometre, with no ticket and no gate, and hills on both sides. Walk it slowly and stop for a drink. It is an easy half day from Matsumoto.",
    "do": [
     {
-     "t": "East entrance",
-     "x": "Find the huge Sanada stone set in the wall."
+     "t": "Water points",
+     "x": "Look for the water points on the hill side, where travellers stopped."
     },
     {
-     "t": "Turrets and museum",
-     "x": "One ticket, ¥500, last entry 16:30."
+     "t": "Comb seller's house",
+     "x": "元櫛問屋中村屋, at the top end of the street, is a small museum. Look at the wood beams."
     },
     {
-     "t": "Moat loop",
-     "x": "A short outer walk, with a view of the cliff from the south."
+     "t": "Shizume Shrine",
+     "x": "鎮神社 is at the end of the street, and it is the place to turn back."
     }
    ],
-   "eat": [],
-   "story": "Sanada Masayuki began building in 1583 on a cliff above the Chikuma River. After backing the losing side at Sekigahara in 1600 he was exiled and the castle dismantled; later lords rebuilt it. His son Nobuyuki, who sided with the winners, kept the family lands.",
-   "best": "Mid-April for cherry blossom and November for leaves, which are also busiest.",
-   "tip": "The turret gate is shut early November to March, and the museum closes on Wednesdays.",
-   "skip": null,
-   "getThere": "About 12 minutes on foot from Ueda Station, on the shinkansen line to Nagano.",
-   "hours": "Museum and gate 9:00-17:00",
-   "closed": "Museum closed Wednesdays",
-   "closedDays": [
+   "eat": [
     {
-     "d": 3,
-     "part": true
+     "name": "Wasabi leaf soba",
+     "local": "わさび葉そば",
+     "x": "Buckwheat noodles at the small restaurants on the street. At lunch you will probably wait."
+    },
+    {
+     "name": "Toji soba",
+     "local": "とうじそば",
+     "x": "You dip the noodles into a hot pot. It is good on cold days."
     }
    ],
-   "price": "Park free, museum and gate ¥500",
-   "time": "1 to 2 hours",
+   "story": "This was the highest of the eleven post towns on the Kiso road, with a hard mountain pass ahead, so everyone rested here. People called it Narai of a thousand houses. Local people also made bent wood boxes, combs and Kiso lacquer (shiny wood ware) for travellers, and some shops still do.",
+   "best": "Come on a weekday, 10:30-12:00 or after 13:30. Most shops and restaurants are open only about 10:30-16:00.",
+   "tip": "When you arrive, check the time of your train back, because this is a mountain line.",
+   "skip": "Do not stay into the evening. After 16:00 most doors close.",
+   "getThere": "Take the local JR Chuo line train from Matsumoto to Narai, about 45-50 minutes.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "half a day",
    "warn": null,
    "sources": [
     {
-     "title": "るるぶ: 上田城跡公園",
-     "url": "https://rurubu.jp/andmore/spot/80018894/",
+     "title": "奈良井宿 公式サイト",
+     "url": "https://www.naraijuku.com/?p=572",
      "lang": "ja"
     },
     {
-     "title": "上田城 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E5%9F%8E",
+     "title": "trvlogue: 奈良井宿の日帰りガイド",
+     "url": "https://www.trvlogue.com/ja/nagoya-narai-juku-daytrip",
      "lang": "ja"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "village"
+   ]
   },
   {
    "id": "takayama-yatai-kaikan",
@@ -1910,7 +1308,6 @@
     36.14842,
     137.2601
    ],
-   "cat": "festival",
    "art": "museum",
    "address": "岐阜県高山市桜町178",
    "months": [
@@ -1933,29 +1330,29 @@
    "amount": 1000,
    "fame": 3,
    "fit": 4,
-   "rank": 23,
-   "short": "Towering festival floats, on show all year",
-   "desc": "The Takayama festivals happen only in April and October. Here four of the eleven autumn floats stand in a tall hall, rotated three times a year, with gold leaf, dense carving and textiles up close. It takes about forty minutes and is pricey for that.",
+   "rank": 15,
+   "short": "Very tall festival carts, on show all year",
+   "desc": "The Takayama festivals take place only in April and October. Here four of the eleven autumn floats (tall decorated carts) stand in a high hall, and they are changed three times a year. You can see the gold, the thick wood carving and the fabrics from close up. It takes about forty minutes, and it is expensive for that.",
    "do": [
     {
-     "t": "Which floats",
-     "x": "Four per rotation, each labelled with its neighbourhood."
+     "t": "Which carts",
+     "x": "There are four at a time, and each has a sign with the name of its neighbourhood."
     },
     {
      "t": "Look closely",
-     "x": "Check the lower carvings and roof ornaments, with festival music playing."
+     "x": "Check the carvings low down and the decorations on the roof, while festival music plays."
     },
     {
      "t": "Nikko hall",
-     "x": "Models in the next building, on the same ticket."
+     "x": "There are small models in the next building, on the same ticket."
     }
    ],
    "eat": [],
-   "story": "Each float belongs to a group of residents who maintain it. The oldest were built in the mid 18th century, and a great fire in 1796 destroyed many. The festival ranks among Japan's three finest float festivals and is on UNESCO's list.",
-   "best": "Right at opening or late afternoon, after groups leave.",
-   "tip": "For the festival itself, book a room far ahead. If you are here then, skip the hall and see the floats outside.",
+   "story": "Each cart belongs to a group of local people who take care of it. The oldest were built in the middle of the 18th century, and a great fire in 1796 destroyed many. The festival is one of the three best cart festivals in Japan, and it is on the UNESCO list.",
+   "best": "Come right when it opens or late in the afternoon, after the groups leave.",
+   "tip": "For the festival itself, book a room long before. If you are here then, skip the hall and see the carts outside.",
    "skip": null,
-   "getThere": "About 20 minutes on foot from Takayama Station, inside Sakurayama Hachimangu shrine grounds.",
+   "getThere": "It is about 20 minutes on foot from Takayama Station, inside the grounds of Sakurayama Hachimangu shrine.",
    "hours": "March-November 9:00-17:00, December-February 9:00-16:30",
    "closed": null,
    "closedDays": [],
@@ -1981,22 +1378,24 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "museum",
+    "workshop"
+   ]
   },
   {
-   "id": "hidafurukawa-town",
-   "en": "Hida-Furukawa",
-   "local": "飛騨古川",
-   "he": "הידה-פורוקאווה",
+   "id": "azumino-daio-wasabi",
+   "en": "Daio Wasabi Farm",
+   "local": "大王わさび農場",
+   "he": "חוות הוואסאבי דאיו",
    "ll": [
-    36.23552,
-    137.1867
+    36.33878,
+    137.90911
    ],
-   "cat": "village",
-   "art": "village",
-   "address": "岐阜県飛騨市古川町壱之町",
+   "art": "cafe",
+   "address": "長野県安曇野市穂高3640",
    "months": [
-    3,
     4,
     5,
     6,
@@ -2005,81 +1404,79 @@
     11
    ],
    "rain": false,
-   "quiet": true,
-   "free": false,
+   "quiet": false,
+   "free": true,
    "fame": 3,
-   "fit": 5,
-   "rank": 24,
-   "short": "Carp canal, white storehouses and master carpenters",
-   "desc": "A quiet escape if Takayama feels busy, 15 minutes away. White-walled storehouses line the Setogawa canal, home to about a thousand carp from early April to late November. Fans of the film Your Name will recognise the station. There is no checklist, and that is the point.",
+   "fit": 4,
+   "rank": 16,
+   "short": "Wasabi fields in clear spring water",
+   "desc": "Long rows of wasabi leaves grow in cold mountain spring water that runs over small stones. The farm is free to enter and has flat paths. The water stays at the same temperature, so wasabi grows all winter. From April to late September dark covers shade the fields, and it is less pretty.",
    "do": [
     {
-     "t": "Setogawa canal",
-     "x": "Walk along it past the storehouses. Fish food is sold on the bank."
+     "t": "Follow the water",
+     "x": "Walk between the plots and watch the water flow."
     },
     {
-     "t": "Spot the clouds",
-     "x": "Carpenters mark houses with cloud-shaped carvings under the eaves, about 170 kinds."
+     "t": "Water mills",
+     "x": "They are on the Tade River. They were built for the film Dreams by Akira Kurosawa and were left there."
     },
     {
-     "t": "Carpenters' museum",
-     "x": "飛騨の匠文化館, built without nails, with hands-on displays. ¥300."
+     "t": "Taste the spring",
+     "x": "Drink at the spring water point. It is one of Japan's hundred best waters."
     }
    ],
    "eat": [
     {
-     "name": "Miso crackers",
-     "local": "味噌煎餅",
-     "x": "From Inohiro (井之廣), over 100 years old. Closed Sundays."
+     "name": "Wasabi soft ice cream",
+     "local": "本わさびソフトクリーム",
+     "x": "At the farm shop, ¥450. It is much less sharp than it sounds."
     },
     {
-     "name": "Kuromoji cola",
-     "local": "クロモジコーラ",
-     "x": "A fragrant local herb drink at FabCafe Hida, ¥600. Closed Wednesdays."
+     "name": "Wasabi croquette (a fried patty)",
+     "local": "わさびコロッケ",
+     "x": "It has wasabi stems in it, ¥250."
     }
    ],
-   "story": "A great fire in 1904 destroyed parts of the town, including some festival floats. People kept what survived. The Furukawa Festival, on 19 and 20 April, with a giant drum that wakes the town at night and nine floats, is on UNESCO's intangible heritage list.",
-   "best": "19 April for the festival and big crowds. Otherwise a Monday, Tuesday, Friday or Saturday, when the museum and shops should be open.",
-   "tip": "Museum hours are 9:00-17:00, to 16:30 December to February.",
-   "skip": "A winter trip for the carp; they are only in the canal April to November.",
-   "getThere": "Local JR train from Takayama to Hida-Furukawa, about 15 minutes.",
-   "hours": null,
-   "closed": "Carpenters' museum: Thursdays and New Year",
-   "closedDays": [
-    {
-     "d": 4,
-     "part": true
-    }
-   ],
-   "price": null,
-   "time": "half a day",
+   "story": "In 1915 the first owner decided to turn land full of stones and weeds into a wasabi field. It took two years to buy the land from its different owners, and about twenty more years to dig it. He died in 1941, when he was 55. Today it is one of the biggest wasabi farms in Japan.",
+   "best": "Go on a weekday morning in spring or autumn. Holidays and summer bring many tour buses.",
+   "tip": "Ask your taxi driver for a phone number, so you can book the ride back.",
+   "skip": null,
+   "getThere": "Take the Oito line to Hotaka Station, then a taxi for about 10 minutes.",
+   "hours": "March-November 8:00-17:00, December-February 9:00-16:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 to 2 hours",
    "warn": null,
    "sources": [
     {
-     "title": "tabiiro: 飛騨古川を歩く",
-     "url": "https://tabiiro.jp/likes/articles/view/1718/",
+     "title": "るるぶ: 大王わさび農場",
+     "url": "https://rurubu.jp/andmore/spot/80019517",
      "lang": "ja"
     },
     {
-     "title": "tabi-mag: 飛騨古川",
-     "url": "https://tabi-mag.jp/gi0555/",
+     "title": "大王わさび農場 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%8E%8B%E3%82%8F%E3%81%95%E3%81%B3%E8%BE%B2%E5%A0%B4",
      "lang": "ja"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "garden",
+    "food"
+   ]
   },
   {
    "id": "matsumoto-nakamachi",
    "en": "Nakamachi and Nawate Streets",
    "local": "中町通り・縄手通り",
-   "he": "נאקאמאצ'י ונאוואטה במטסומוטו",
+   "he": "נאקאמאצ׳י ונאוואטה במטסומוטו",
    "ll": [
     36.23386,
     137.97362
    ],
-   "cat": "shop",
    "art": "village",
    "address": "長野県松本市中央",
    "months": [
@@ -2101,9 +1498,9 @@
    "free": false,
    "fame": 3,
    "fit": 5,
-   "rank": 25,
-   "short": "Black-and-white storehouses and a frog street",
-   "desc": "Two streets either side of the river, on your way back from the castle. Nakamachi has storehouses with black-and-white lattice walls holding homeware, glass, wood shops, galleries and cafes. Nawate is a low-stalled pedestrian lane where frogs are everywhere, for snacking and peeking.",
+   "rank": 17,
+   "short": "Black and white storehouses and a frog street",
+   "desc": "These are two streets on the two sides of the river, on your way back from the castle. Nakamachi has storehouses with black and white walls in a square pattern, with shops for home things, glass and wood, galleries and cafes. Nawate is a walking lane with low stalls and frogs everywhere, good for snacks and a look.",
    "do": [
     {
      "t": "Nawate frogs",
@@ -2111,32 +1508,32 @@
     },
     {
      "t": "Open storehouse",
-     "x": "Kurashikku-kan (蔵シック館), a former brewery store with a garden. Free, 9:00-17:00."
+     "x": "Kurashikku-kan (蔵シック館) was a brewery storehouse, and it has a garden. It is free, 9:00-17:00."
     },
     {
      "t": "Coffee at Marumo",
-     "x": "An old cafe on Nakamachi, house coffee ¥680, open 9:00-15:30."
+     "x": "An old cafe on Nakamachi. The house coffee is ¥680, and it is open 9:00-15:30."
     }
    ],
    "eat": [
     {
      "name": "Taiyaki",
      "local": "たい焼き",
-     "x": "Fish-shaped bean cake at Furusato (たい焼きふるさと), ¥250. Closed Tuesdays, Wednesdays."
+     "x": "A cake shaped like a fish, filled with sweet beans, at Furusato (たい焼きふるさと), ¥250. Closed on Tuesdays and Wednesdays."
     },
     {
      "name": "Azumino pork",
      "local": "安曇野放牧豚",
-     "x": "At Okinado (おきな堂), about ¥2,000. Closed 2nd and 4th Wednesdays."
+     "x": "At Okinado (おきな堂), about ¥2,000. Closed on the 2nd and 4th Wednesdays of the month."
     }
    ],
-   "story": "Matsumoto grew as a castle town where trade roads crossed. It escaped Second World War bombing, so old buildings remain. Folk craft is strong here, from wooden furniture to coloured thread balls called temari. The lattice namako walls belong to fireproof storehouse building.",
-   "best": "11:00-15:00, when cafes and shops are both open. Nawate fills at weekends.",
-   "tip": "Much is shut Tuesdays and Wednesdays, and Marumo closes Mondays and Tuesdays. Thursday to Sunday is safest.",
+   "story": "Matsumoto grew as a castle town where trade roads met. It was not bombed in the Second World War, so old buildings are still here. Folk craft is strong, from wood furniture to temari (balls wrapped in coloured thread). The black and white walls are part of a way of building storehouses that do not burn.",
+   "best": "The best time is 11:00-15:00, when both cafes and shops are open. Nawate fills up on weekends.",
+   "tip": "Many places are closed on Tuesdays and Wednesdays, and Marumo is closed on Mondays and Tuesdays. Thursday to Sunday is the safest.",
    "skip": null,
-   "getThere": "About 10-15 minutes on foot from Matsumoto Station.",
+   "getThere": "It is about 10-15 minutes on foot from Matsumoto Station.",
    "hours": null,
-   "closed": "Much is shut Tuesdays and Wednesdays",
+   "closed": "Many places are closed on Tuesdays and Wednesdays",
    "closedDays": [
     {
      "d": 2,
@@ -2164,21 +1561,107 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "village",
+    "shopping"
+   ]
   },
   {
-   "id": "tomi-unnojuku",
-   "en": "Unno-juku",
-   "local": "海野宿",
-   "he": "אונו-ג'וקו",
+   "id": "shibu-onsen",
+   "en": "Shibu Onsen",
+   "local": "渋温泉",
+   "he": "שיבו אונסן, רחוב האבן של המרחצאות",
    "ll": [
-    36.36093,
-    138.31489
+    36.73376,
+    138.4332
    ],
-   "cat": "village",
-   "art": "village",
-   "address": "長野県東御市本海野",
+   "art": "spring",
+   "address": "長野県下高井郡山ノ内町渋温泉",
    "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 800,
+   "fame": 3,
+   "fit": 4,
+   "rank": 18,
+   "short": "A stone lane with old inns and bathhouses",
+   "desc": "This town goes together with the snow monkeys. It has wooden houses, stone paving, steam from the drains and guests in light kimono and wooden sandals. There are nine public baths only for guests of the ryokan (traditional inns). Day visitors can use only one, called Oyu, so a night here is worth much more.",
+   "do": [
+    {
+     "t": "Oyu ticket",
+     "x": "Buy it at the office of the ryokan association by Wago bridge. Someone close by opens the bath for you."
+    },
+    {
+     "t": "Stamp towel",
+     "x": "Ryokan guests get a stamp at each of the nine baths."
+    },
+    {
+     "t": "Takayakushi",
+     "x": "A few short steps go up to a temple that looks over the roofs."
+    }
+   ],
+   "eat": [],
+   "story": "People say that a monk called Gyoki found the spring about 1,300 years ago. The war lord Takeda Shingen used it to heal hurt soldiers and gave the nearby temple as a gift. The nine baths wash away suffering. It is a word game, because nine and suffering both sound like ku in Japanese.",
+   "best": "Take a winter evening walk after the monkeys. Day visitors can bathe at Oyu 10:00-17:00, and on Monday, Wednesday and Friday from 13:00.",
+   "tip": "Bring a towel, because there are no towels and no soap. Do not wash your hair. The water is very hot, so get in slowly.",
+   "skip": null,
+   "getThere": "Take the Nagaden train from Nagano to Yudanaka. Then take a bus for about 10 minutes to Shibu Wagobashi.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Oyu costs ¥800 for day visitors",
+   "time": "an evening or a night",
+   "warn": null,
+   "sources": [
+    {
+     "title": "るるぶ: 渋大湯",
+     "url": "https://rurubu.jp/andmore/spot/80020444",
+     "lang": "ja"
+    },
+    {
+     "title": "まっぷる: 湯田中渋温泉郷",
+     "url": "https://www.mapple.net/article/59401/",
+     "lang": "ja"
+    },
+    {
+     "title": "渋温泉 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/渋温泉",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "spring",
+    "village"
+   ]
+  },
+  {
+   "id": "hidafurukawa-town",
+   "en": "Hida-Furukawa",
+   "local": "飛騨古川",
+   "he": "הידה-פורוקאווה",
+   "ll": [
+    36.23552,
+    137.1867
+   ],
+   "art": "village",
+   "address": "岐阜県飛騨市古川町壱之町",
+   "months": [
+    3,
     4,
     5,
     6,
@@ -2189,52 +1672,420 @@
    "rain": false,
    "quiet": true,
    "free": false,
-   "fame": 2,
-   "fit": 3,
-   "rank": 26,
-   "short": "Quiet old street with a water channel",
-   "desc": "About 100 old houses along a wide 650 metre street with water down the middle, almost tourist-free. There are few shops, so come to walk and look. English explanations are scarce. If it would be your only post town, go to Tsumago or Narai instead.",
+   "fame": 3,
+   "fit": 5,
+   "rank": 19,
+   "short": "Carp canal, white storehouses and master carpenters",
+   "desc": "Go here for some quiet if Takayama feels busy. It is 15 minutes away. Storehouses with white walls stand along the Setogawa canal, where about a thousand carp (large fish) live from early April to late November. Fans of the film Your Name will know the station. There is no list of things to see, and that is the point.",
    "do": [
     {
-     "t": "Shiratori Shrine",
-     "x": "Big trees and seats at the end of the street; a famous sumo wrestler, Raiden, is said to have donated a ring."
+     "t": "Setogawa canal",
+     "x": "Walk next to it, past the storehouses. Fish food is sold on the side."
     },
     {
-     "t": "Fire walls",
-     "x": "Look for udatsu, small walls rising above roofs to stop flames."
+     "t": "Look for the clouds",
+     "x": "Carpenters mark houses with cloud shapes cut into the wood under the roof. There are about 170 kinds."
     },
     {
-     "t": "Little museum",
-     "x": "A small old house on post-town life, if open."
+     "t": "Carpenters' museum",
+     "x": "飛騨の匠文化館 is built without nails, and you can touch and try things there. ¥300."
     }
    ],
-   "eat": [],
-   "story": "It became a station on the northern road in 1625, passed by gold convoys from Sado, Zenko-ji pilgrims and lords. The railway station was built elsewhere and travellers vanished. Residents turned to silkworms and reshaped their houses. The famous Sanada samurai family has links here.",
-   "best": "An ordinary weekday, when you mainly hear water. A local fair on 23 November draws more people.",
-   "tip": "Eat before you come. About 1.5 hours is enough.",
-   "skip": "Expecting a street of food stalls.",
-   "getThere": "Shinano Railway to Tanaka, then about 1.5 kilometres on foot or a few minutes by taxi.",
+   "eat": [
+    {
+     "name": "Miso crackers",
+     "local": "味噌煎餅",
+     "x": "Buy them at Inohiro (井之廣), a shop more than 100 years old. It is closed on Sundays."
+    },
+    {
+     "name": "Kuromoji cola",
+     "local": "クロモジコーラ",
+     "x": "A drink with a local herb that smells good, at FabCafe Hida, ¥600. It is closed on Wednesdays."
+    }
+   ],
+   "story": "A big fire in 1904 destroyed parts of the town, with some of the festival floats (tall decorated carts). People kept what was left. At the Furukawa Festival, on 19 and 20 April, a giant drum wakes the town at night and there are nine floats. The festival is on the UNESCO list of living traditions.",
+   "best": "Come on 19 April for the festival and big crowds. If not, come on a Monday, Tuesday, Friday or Saturday, when the museum and shops should be open.",
+   "tip": "The museum is open 9:00-17:00, and until 16:30 from December to February.",
+   "skip": "Do not come in winter for the carp. They are in the canal only from April to November.",
+   "getThere": "Take the local JR train from Takayama to Hida-Furukawa, about 15 minutes.",
    "hours": null,
-   "closed": null,
-   "closedDays": [],
+   "closed": "Carpenters' museum: Thursdays and New Year",
+   "closedDays": [
+    {
+     "d": 4,
+     "part": true
+    }
+   ],
    "price": null,
-   "time": "1.5 hours",
+   "time": "half a day",
    "warn": null,
    "sources": [
     {
-     "title": "Wikipedia: 海野宿",
-     "url": "https://ja.wikipedia.org/wiki/海野宿",
+     "title": "tabiiro: 飛騨古川を歩く",
+     "url": "https://tabiiro.jp/likes/articles/view/1718/",
      "lang": "ja"
     },
     {
-     "title": "信州とうみ観光協会: 海野宿資料館",
-     "url": "https://tomikan.jp/area/tanaka-unno/%E6%B5%B7%E9%87%8E%E5%AE%BF%E6%AD%B4%E5%8F%B2%E6%B0%91%E4%BF%97%E8%B3%87%E6%96%99%E9%A4%A8/?lang=area",
+     "title": "tabi-mag: 飛騨古川",
+     "url": "https://tabi-mag.jp/gi0555/",
      "lang": "ja"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "village"
+   ]
+  },
+  {
+   "id": "gujo-hachiman-town",
+   "en": "Gujo Hachiman",
+   "local": "郡上八幡",
+   "he": "גוג׳ו האצ׳ימאן",
+   "ll": [
+    35.75308,
+    136.96145
+   ],
+   "art": "village",
+   "address": "岐阜県郡上市八幡町",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 400,
+   "fame": 3,
+   "fit": 4,
+   "rank": 20,
+   "short": "A castle town full of water that dances all summer",
+   "desc": "The town sits between mountains and two rivers, with canals along the lanes and water springs that people still use. Few foreigners come. In summer there is the Gujo Odori dance on 32 evenings, from the middle of July to early September. Anyone can join the circle. The town is out of the way, so check how to get there and back.",
+   "do": [
+    {
+     "t": "Sogi spring",
+     "x": "It is ten minutes from the centre, and it is first on Japan's list of 100 best waters."
+    },
+    {
+     "t": "Water lane",
+     "x": "Igawa-komichi (いがわ小径) is a path next to a channel full of fish."
+    },
+    {
+     "t": "Food model workshop",
+     "x": "Make fake tempura or lettuce, like the models in restaurant windows, and keep it."
+    }
+   ],
+   "eat": [],
+   "story": "A fire in 1919 destroyed about 800 houses in the north of the town. It was built again in one style, with walls to stop fire, around canals dug in the 17th century for fighting fires. The castle on the hill was built again from wood in 1933. The writer Shiba Ryotaro called it the most beautiful mountain castle in Japan.",
+   "best": "For calm, come on a weekday in spring or autumn. Come on a summer dance night if you are fine with heat and crowds.",
+   "tip": "The castle is closed from 20 December to 10 January. One ticket for the castle and the town museum is ¥750, and at the museum they show the dance.",
+   "skip": "Obon is a holiday in mid August. Do not come then for one day if you have no bed, because the dancing goes on until morning.",
+   "getThere": "Take the express bus from Gifu Station, ¥1,800, with no booking. From Nagoya there is one bus a day, you must book it, and it is ¥2,400.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Castle ¥400",
+   "time": "1 day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "Wikipedia: 郡上おどり",
+     "url": "https://ja.wikipedia.org/wiki/郡上おどり",
+     "lang": "ja"
+    },
+    {
+     "title": "郡上八幡を車なしで日帰り",
+     "url": "https://travel.ava-intel.com/feature/domestic/gifu/nocar-gujo/",
+     "lang": "ja"
+    },
+    {
+     "title": "さんぷる工房",
+     "url": "https://samplekobo.com/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "village",
+    "water"
+   ],
+   "why": "Summer dance nights run from July to early September."
+  },
+  {
+   "id": "obuse-town",
+   "en": "Obuse",
+   "local": "小布施",
+   "he": "אובוסה: הוקוסאי וערמונים",
+   "ll": [
+    36.69407,
+    138.31721
+   ],
+   "art": "museum",
+   "address": "長野県上高井郡小布施町",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 1500,
+   "fame": 3,
+   "fit": 4,
+   "rank": 21,
+   "short": "Hokusai's paintings from old age, and many chestnuts",
+   "desc": "This is a very small town where the artist Hokusai painted late in his life. The Hokusai-kan museum shows works painted by hand, such as ceilings of festival floats, but not The Great Wave. At Ganshoin temple, a phoenix (a magic bird) on the ceiling watches you from every side. If you have time for only one, choose it.",
+   "do": [
+    {
+     "t": "Hokusai-kan",
+     "x": "It is about 12 minutes on foot from the station."
+    },
+    {
+     "t": "Chestnut path",
+     "x": "栗の小径 is a path made of blocks of chestnut wood, and it leads to Kozan's house."
+    },
+    {
+     "t": "Ganshoin ceiling",
+     "x": "Look up from several corners of the hall."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Chestnut rice",
+     "local": "栗おこわ",
+     "x": "At Chikufudo (竹風堂), set meals start from ¥1,540."
+    },
+    {
+     "name": "Chestnut ice cream",
+     "local": "栗アイス",
+     "x": "Also at Chikufudo, ¥400."
+    }
+   ],
+   "story": "Takai Kozan was a rich sake merchant whose family opened its storehouses to hungry people. In 1842 an 83-year-old guest arrived, and it was Hokusai. Kozan built him a studio and became his student. Hokusai called him master, and Kozan called Hokusai teacher. At 89, Hokusai painted the Ganshoin ceiling.",
+   "best": "Go on a weekday that is not in autumn. In September and October there are fresh chestnuts and long queues.",
+   "tip": "The loop bus to Ganshoin runs from the middle of April to November, mostly on weekends and holidays, ¥600 for a day. At other times, take a 5-minute taxi ride.",
+   "skip": "Do not buy the big boxes of sweets. One taste there is enough.",
+   "getThere": "Take the Nagano Electric train from Nagano Station to Obuse, about 35 minutes, ¥680.",
+   "hours": "Hokusai-kan 9:00-17:00, last entry 16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Hokusai-kan ¥1,000, Ganshoin ¥500",
+   "time": "half a day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "Wikipedia: 岩松院",
+     "url": "https://ja.wikipedia.org/wiki/岩松院",
+     "lang": "ja"
+    },
+    {
+     "title": "まっぷる: 小布施観光のモデルコース",
+     "url": "https://www.mapple.net/article/59359/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "museum",
+    "village",
+    "food"
+   ]
+  },
+  {
+   "id": "gero-onsen",
+   "en": "Gero Onsen",
+   "local": "下呂温泉",
+   "he": "גרו אונסן",
+   "ll": [
+    35.80899,
+    137.24421
+   ],
+   "art": "spring",
+   "address": "岐阜県下呂市湯之島",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 1300,
+   "fame": 3,
+   "fit": 3,
+   "rank": 22,
+   "short": "Smooth hot spring water and free foot baths",
+   "desc": "This is a town by a river on the train line between Nagoya and Takayama. It is one of the three famous hot springs of Japan, and the water leaves your skin very smooth. You can enjoy it with your clothes on at the foot baths, and some are free. The concrete hotels are not pretty, so come for the water and the snacks.",
+   "do": [
+    {
+     "t": "Egret foot bath",
+     "x": "It is free and open all day, a good way to start in the town."
+    },
+    {
+     "t": "Gassho village",
+     "x": "Houses with straw roofs, moved here from Shirakawa and Gokayama, with painting workshops. 5 minutes on the Nohi bus."
+    },
+    {
+     "t": "Hotel baths",
+     "x": "The yumeguri tegata pass (湯めぐり手形) lets you into three of them."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Soft ice cream with onsen egg",
+     "local": "温玉ソフト",
+     "x": "At Yuamiya (ゆあみ屋), ¥470. Mix it together."
+    }
+   ],
+   "story": "People say the spring was found on a mountain top in the 10th century, and that it disappeared in 1265. A story says that a white bird, an egret, kept landing in the river to show where the water now came up. It was really the Medicine Buddha.",
+   "best": "Come on a weekday in autumn or winter, when the water feels best.",
+   "tip": "Bring a small towel, or after a foot bath you will have wet socks.",
+   "skip": null,
+   "getThere": "Take the JR Takayama line to Gero, from Nagoya or Takayama.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Pass for three baths ¥1,300, gassho village ¥800",
+   "time": "an afternoon",
+   "warn": null,
+   "sources": [
+    {
+     "title": "まっぷる: 下呂温泉",
+     "url": "https://www.mapple.net/article/48973/",
+     "lang": "ja"
+    },
+    {
+     "title": "GOOD LUCK TRIP: 下呂温泉",
+     "url": "https://www.gltjp.com/ja/article/item/20630/",
+     "lang": "ja"
+    },
+    {
+     "title": "下呂温泉 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/下呂温泉",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "spring"
+   ]
+  },
+  {
+   "id": "togakushi-shrine-soba",
+   "en": "Togakushi Shrine cedar path and soba",
+   "local": "戸隠神社",
+   "he": "טוגאקושי: שדרת הארזים והסובה",
+   "ll": [
+    36.76566,
+    138.06247
+   ],
+   "art": "palace",
+   "address": "長野県長野市戸隠",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 23,
+   "short": "An old cedar tree road and bundles of soba",
+   "desc": "Five shrines are spread over a mountain, an hour from Nagano. Choose two: Chusha, next to the bus stop, and the path to Okusha, the inner shrine, about 2 kilometres each way. You can walk to the 400 year old cedar trees and turn back before the steep end.",
+   "do": [
+    {
+     "t": "Chusha",
+     "x": "Start at the middle shrine, near the soba noodle shops."
+    },
+    {
+     "t": "Bus to Okusha",
+     "x": "Get off where the path to the inner shrine starts."
+    },
+    {
+     "t": "Cedar road",
+     "x": "Walk to the middle of the row, which is half a kilometre long, and look up."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Togakushi soba",
+     "local": "戸隠そば",
+     "x": "Buckwheat noodles around Chusha, served as five or six small bundles on a bamboo tray."
+    }
+   ],
+   "story": "In an old myth the sun goddess hid in a cave and the world became dark. A strong god pulled away the stone door and threw it here, and it became Mount Togakushi. For hundreds of years mountain monks trained on it. War lords tried to win their friendship to get information and knowledge about herbs.",
+   "best": "Go on a weekday morning, from May to early November. Holidays and the autumn leaf season bring queues for soba.",
+   "tip": "There is also an express bus that you book, so check it before a weekend. In winter the snow is deep.",
+   "skip": null,
+   "getThere": "Take the Alpico bus on the Togakushi route from Nagano Station to Togakushi Chusha, about an hour.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "The shrines are free",
+   "time": "half a day or more",
+   "warn": null,
+   "sources": [
+    {
+     "title": "Go! NAGANO: 戸隠",
+     "url": "https://www.go-nagano.net/tradition-and-culture/id21379",
+     "lang": "ja"
+    },
+    {
+     "title": "まっぷる: 戸隠神社",
+     "url": "https://www.mapple.net/article/59173/",
+     "lang": "ja"
+    },
+    {
+     "title": "戸隠神社 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/戸隠神社",
+     "lang": "ja"
+    },
+    {
+     "title": "戸隠そば - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/戸隠そば",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "temple",
+    "garden",
+    "food"
+   ]
   },
   {
    "id": "matsumoto-art-museum",
@@ -2245,7 +2096,6 @@
     36.23156,
     137.97665
    ],
-   "cat": "art",
    "art": "museum",
    "address": "長野県松本市中央4-2-22",
    "months": [
@@ -2268,31 +2118,31 @@
    "amount": 800,
    "fame": 2,
    "fit": 4,
-   "rank": 27,
-   "short": "Yayoi Kusama in her home town",
-   "desc": "Kusama was born in Matsumoto, and a permanent display is devoted mainly to her. Giant spotted tulips stand at the entrance, visible without a ticket. Don't expect huge mirror rooms; the strength is seeing motifs grow over decades. The repeating dots can feel intense.",
+   "rank": 24,
+   "short": "Yayoi Kusama's art in her home town",
+   "desc": "The artist Yayoi Kusama was born in Matsumoto, and a permanent display is mostly about her. Giant spotted tulips stand at the entrance, and you can see them without a ticket. Do not expect huge mirror rooms. The good part is seeing her shapes grow over many years. The dots that repeat can feel very strong.",
    "do": [
     {
-     "t": "Entrance sculpture",
-     "x": "Circle the Visionary Flowers (幻の華) outside."
+     "t": "The sculpture at the entrance",
+     "x": "Walk round the Visionary Flowers (幻の華) outside."
     },
     {
      "t": "Kusama rooms",
-     "x": "Take your time with the early works."
+     "x": "Take your time with her early works."
     },
     {
-     "t": "Rest of the collection",
-     "x": "Quiet rooms for calligrapher Kamijo Shinzan and painter Tamura Kazuo."
+     "t": "The rest of the collection",
+     "x": "There are quiet rooms for Kamijo Shinzan, who did beautiful writing, and Tamura Kazuo, a painter."
     }
    ],
    "eat": [],
-   "story": "Born in 1929 near Matsumoto Station to a family trading in seeds and seedlings, Kusama grew up among flowers. From childhood she had hallucinations and painted dots and nets to cope. After her first solo show here in 1952, a passing psychiatrist bought a painting and championed her.",
-   "best": "A weekday morning, Tuesday to Friday.",
-   "tip": "An electronic ticket for the permanent display is ¥100 cheaper. Changing exhibitions cost extra.",
+   "story": "Kusama was born in 1929 near Matsumoto Station. Her family sold seeds and young plants, and she grew up among flowers. From childhood she saw things that were not there, and she painted dots and nets to cope. After her first solo show here in 1952, a psychiatrist who passed by bought a painting and supported her.",
+   "best": "Come on a weekday morning, Tuesday to Friday.",
+   "tip": "An electronic ticket for the permanent display is ¥100 cheaper. Shows that change cost extra.",
    "skip": null,
-   "getThere": "About 12 minutes on foot from Matsumoto Station, or the Town Sneaker bus, eastern route.",
+   "getThere": "It is about 12 minutes on foot from Matsumoto Station, or take the Town Sneaker bus, eastern route.",
    "hours": "9:00-17:00, last entry 16:30",
-   "closed": "Mondays (the next day if a holiday) and around New Year",
+   "closed": "Mondays (if Monday is a holiday, the next day) and around New Year",
    "closedDays": [
     {
      "d": 1
@@ -2315,14 +2165,253 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "museum"
+   ]
+  },
+  {
+   "id": "shimosuwa-taisha",
+   "en": "Suwa Taisha Shimosha",
+   "local": "諏訪大社下社・下諏訪",
+   "he": "מקדש סוואה ושימוסוואה",
+   "ll": [
+    36.07486,
+    138.09033
+   ],
+   "art": "palace",
+   "address": "長野県諏訪郡下諏訪町",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 4,
+   "fit": 5,
+   "rank": 25,
+   "short": "Giant fir tree posts and an old onsen town",
+   "desc": "Suwa Taisha has four shrines around Lake Suwa. Visit the two in Shimosuwa, Harumiya and Akimiya, because you can walk between them. Four tall smooth fir tree trunks stand at the corners of each shrine. Between the shrines are quiet streets, bathhouses and sweet shops, in a town that does not try to impress.",
+   "do": [
+    {
+     "t": "Harumiya",
+     "x": "A wooden shrine between cedar trees, with protected buildings."
+    },
+    {
+     "t": "Manji stone Buddha",
+     "x": "A huge rock body with a small head, from 1660, a few minutes from Harumiya."
+    },
+    {
+     "t": "Fushimiya house",
+     "x": "A repaired merchant house where you can rest for free, on the way to Akimiya."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Salted yokan (bean jelly)",
+     "local": "塩羊羹",
+     "x": "Sweet and salty, from the shop Shinzuru (新鶴本店), which has made it since 1873. 9:00-17:30, closed on Wednesdays."
+    }
+   ],
+   "story": "Suwa is one of the oldest shrines in Japan, and it is the head of thousands of Suwa shrines. Every six years, at the Onbashira festival, people pull whole tree trunks down the mountain by hand to replace the posts. A story says that a stone worker hit the Manji rock with his tool, it bled, and he carved a Buddha.",
+   "best": "Come on a morning in the middle of the week. In Onbashira years, the Tiger and Monkey years of the Japanese calendar, the town is completely different.",
+   "tip": "Try not to come on a Wednesday, because the tourist office at the station and the famous yokan shop are closed.",
+   "skip": null,
+   "getThere": "Take the JR train to Shimosuwa Station. Akimiya is about 10 minutes on foot, and Harumiya about 20 more from there.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "3 to 4 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "諏訪大社 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E5%A4%A7%E7%A4%BE",
+     "lang": "ja"
+    },
+    {
+     "title": "下諏訪温泉観光協会: まちあるき基本コース",
+     "url": "https://shimosuwaonsen.jp/course/522/",
+     "lang": "ja"
+    },
+    {
+     "title": "まっぷる: 下諏訪のグルメとみやげ",
+     "url": "https://www.mapple.net/article/60144/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "temple",
+    "spring"
+   ]
+  },
+  {
+   "id": "ueda-castle",
+   "en": "Ueda Castle",
+   "local": "上田城跡公園",
+   "he": "טירת אואדה",
+   "ll": [
+    36.40404,
+    138.24375
+   ],
+   "art": "palace",
+   "address": "長野県上田市二の丸",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 500,
+   "fame": 3,
+   "fit": 3,
+   "rank": 26,
+   "short": "Old samurai castle walls in a free park",
+   "desc": "There is no tall tower here. There are stone walls, a moat (water around the castle), a gate and three small towers in a town park. The reason to come is the story of the Sanada, a small local family who twice pushed back a much bigger Tokugawa army. Stop on your way, but do not make a special trip.",
+   "do": [
+    {
+     "t": "East entrance",
+     "x": "Find the huge Sanada stone built into the wall."
+    },
+    {
+     "t": "Towers and museum",
+     "x": "One ticket for ¥500, and last entry is at 16:30."
+    },
+    {
+     "t": "Walk round the moat",
+     "x": "A short walk outside, with a view of the cliff from the south."
+    }
+   ],
+   "eat": [],
+   "story": "Sanada Masayuki started to build in 1583 on a cliff above the Chikuma River. In 1600 he chose the losing side in the great battle of Sekigahara, so he was sent away and the castle was pulled down. Later lords built it again. His son Nobuyuki chose the winners and kept the family lands.",
+   "best": "The best times are the middle of April for cherry flowers and November for autumn leaves. These are also the busiest times.",
+   "tip": "The tower gate is closed from early November to March, and the museum is closed on Wednesdays.",
+   "skip": null,
+   "getThere": "It is about 12 minutes on foot from Ueda Station, on the shinkansen (fast train) line to Nagano.",
+   "hours": "Museum and gate 9:00-17:00",
+   "closed": "The museum is closed on Wednesdays",
+   "closedDays": [
+    {
+     "d": 3,
+     "part": true
+    }
+   ],
+   "price": "The park is free, the museum and gate cost ¥500",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "るるぶ: 上田城跡公園",
+     "url": "https://rurubu.jp/andmore/spot/80018894/",
+     "lang": "ja"
+    },
+    {
+     "title": "上田城 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E5%9F%8E",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "palace",
+    "history"
+   ]
+  },
+  {
+   "id": "tomi-unnojuku",
+   "en": "Unno-juku",
+   "local": "海野宿",
+   "he": "אונו-ג׳וקו",
+   "ll": [
+    36.36093,
+    138.31489
+   ],
+   "art": "village",
+   "address": "長野県東御市本海野",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 3,
+   "rank": 27,
+   "short": "A quiet old street with a water channel",
+   "desc": "About 100 old houses stand along a wide street, 650 metres long, with water running down the middle, and there are almost no tourists. There are few shops, so come to walk and look. There is not much in English. If this would be your only post town (old rest stop), go to Tsumago or Narai instead.",
+   "do": [
+    {
+     "t": "Shiratori Shrine",
+     "x": "There are big trees and seats at the end of the street. People say that Raiden, a famous sumo wrestler, gave a ring here."
+    },
+    {
+     "t": "Fire walls",
+     "x": "Look for udatsu, small walls that stick up above the roofs to stop fire."
+    },
+    {
+     "t": "Little museum",
+     "x": "A small old house that shows life in a post town, if it is open."
+    }
+   ],
+   "eat": [],
+   "story": "In 1625 it became a stop on the northern road. Groups carrying gold from Sado, pilgrims to Zenko-ji temple and lords passed here. The train station was built in another place, and the travellers disappeared. The people started to raise silkworms (for silk) and changed their houses for it. The famous Sanada samurai family has links here.",
+   "best": "Come on a normal weekday, when you mostly hear water. A local fair on 23 November brings more people.",
+   "tip": "Eat before you come. About 1.5 hours is enough.",
+   "skip": "Do not expect a street full of food stalls.",
+   "getThere": "Take the Shinano Railway to Tanaka, then walk about 1.5 kilometres or take a taxi for a few minutes.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "Wikipedia: 海野宿",
+     "url": "https://ja.wikipedia.org/wiki/海野宿",
+     "lang": "ja"
+    },
+    {
+     "title": "信州とうみ観光協会: 海野宿資料館",
+     "url": "https://tomikan.jp/area/tanaka-unno/%E6%B5%B7%E9%87%8E%E5%AE%BF%E6%AD%B4%E5%8F%B2%E6%B0%91%E4%BF%97%E8%B3%87%E6%96%99%E9%A4%A8/?lang=area",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "village"
+   ]
   }
  ],
  "routes": [
   {
    "id": "nagano-zenkoji-day",
    "title": "Zenko-ji and chestnuts",
-   "summary": "A temple in the morning, Hokusai's town after.",
+   "summary": "A temple in the morning, and then the town of the painter Hokusai.",
    "months": [
     4,
     5,
@@ -2334,7 +2423,7 @@
    "days": [
     {
      "title": "Zenko-ji and Obuse",
-     "text": "Arrive early for the dark passage and oyaki, then ride 35 minutes to Obuse for the museum and chestnut path. For the ceiling, do Ganshoin first. During spring 2027 Gokaicho, go midweek.",
+     "text": "Arrive early for the dark passage and oyaki. Then ride 35 minutes to Obuse for the museum and the chestnut path. If you want to see the painted ceiling, go to Ganshoin temple first. During the spring 2027 Gokaicho, go in the middle of the week.",
      "stops": [
       "nagano-zenkoji",
       "obuse-town"
@@ -2345,7 +2434,7 @@
   {
    "id": "matsumoto-rain",
    "title": "A rainy day in Matsumoto",
-   "summary": "Museum under cover, castle if the rain eases.",
+   "summary": "A museum with a roof over you, and the castle if the rain gets lighter.",
    "months": [
     1,
     2,
@@ -2357,7 +2446,7 @@
    "days": [
     {
      "title": "Kusama and storehouses",
-     "text": "Start at the museum at 9:00 and lunch on Nakamachi. If the rain eases, walk about a kilometre to see the castle across the moat. Not on a Monday.",
+     "text": "Start at the museum at 9:00, where the art of Yayoi Kusama is, and eat lunch on Nakamachi street. If the rain gets lighter, walk about a kilometre to see the castle across the moat (the water around it). Do not do this on a Monday.",
      "stops": [
       "matsumoto-art-museum",
       "matsumoto-castle"
@@ -2368,7 +2457,7 @@
   {
    "id": "takayama-two-days",
    "title": "Takayama and Furukawa, two days",
-   "summary": "One base, the famous and the quiet.",
+   "summary": "One base, for the famous town and the quiet one.",
    "months": [
     4,
     5,
@@ -2380,7 +2469,7 @@
    "days": [
     {
      "title": "Takayama",
-     "text": "See the old streets before the crowds, then the river market and Takayama Jinya a few minutes away. Rest in the afternoon. Everything is walkable.",
+     "text": "See the old streets before the crowds come. Then go to the river market and to Takayama Jinya (the old government house), a few minutes away. Rest in the afternoon. You can walk everywhere.",
      "stops": [
       "takayama-sanmachi",
       "takayama-miyagawa",
@@ -2389,7 +2478,7 @@
     },
     {
      "title": "Hida-Furukawa",
-     "text": "A 15 minute local train, then the canal, carpenters' museum and miso crackers. Not on a Thursday, when the museum is closed. Head back in the afternoon.",
+     "text": "Take the local train for 15 minutes, then see the canal, the carpenters' museum and the miso crackers. Do not go on a Thursday, because the museum is closed. Go back in the afternoon.",
      "stops": [
       "hidafurukawa-town"
      ]
@@ -2399,7 +2488,7 @@
   {
    "id": "matsumoto-narai",
    "title": "Castle and post town",
-   "summary": "Two days: Matsumoto's castle and museum, then Narai.",
+   "summary": "Two days: the castle and the museum in Matsumoto, and then Narai.",
    "months": [
     3,
     4,
@@ -2412,7 +2501,7 @@
    "days": [
     {
      "title": "Matsumoto Castle",
-     "text": "Be at the castle for opening. Then walk about 1.5 kilometres through Nawate and Nakamachi to the art museum. Not on a Monday, when the museum is closed.",
+     "text": "Be at the castle when it opens. Then walk about 1.5 kilometres through Nawate and Nakamachi streets to the art museum. Do not do this on a Monday, when the museum is closed.",
      "stops": [
       "matsumoto-castle",
       "matsumoto-art-museum"
@@ -2420,7 +2509,7 @@
     },
     {
      "title": "Narai-juku",
-     "text": "Take the Chuo line, 45-50 minutes. Arrive around 10:30, walk the street, have an early soba lunch and head back before 16:00.",
+     "text": "Take the Chuo line, 45-50 minutes. Arrive at about 10:30, walk the street, eat an early soba lunch and start back before 16:00.",
      "stops": [
       "narai-juku"
      ]
@@ -2448,6 +2537,78 @@
    "title": "訪日ラボ: 大韓航空の2026年夏ダイヤ",
    "url": "https://honichi.com/news/2026/02/20/korean_air-2026summer/",
    "lang": "ja"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Tripadvisor: Things to do in Takayama",
+   "url": "https://www.tripadvisor.co.uk/Attractions-g298113-Activities-Takayama_Gifu_Prefecture_Tokai_Chubu.html"
+  },
+  {
+   "title": "Tripadvisor: Things to do in Matsumoto",
+   "url": "https://www.tripadvisor.co.uk/Attractions-g298118-Activities-Matsumoto_Nagano_Prefecture_Koshinetsu_Chubu.html"
+  },
+  {
+   "title": "Japan Guide: Chubu region",
+   "url": "https://www.japan-guide.com/list/e1104.html"
+  },
+  {
+   "title": "Honichi (訪日ラボ): Gifu inbound ranking 2024",
+   "url": "https://honichi.com/news/2024/07/03/202407_inboundranking_gifu/"
+  },
+  {
+   "title": "Honichi (訪日ラボ): Nagano inbound ranking 2024",
+   "url": "https://honichi.com/news/2024/08/30/202408_inboundranking_nagano/"
+  }
+ ],
+ "months": [
+  {
+   "adj": 0,
+   "text": "Cold and dry in the valley, snowy in the mountains. Nights are freezing."
+  },
+  {
+   "adj": 0,
+   "text": "Still very cold. Snow monkeys and snowy villages look their best."
+  },
+  {
+   "adj": -1,
+   "text": "Towns feel like early spring, but high mountain routes are still closed."
+  },
+  {
+   "adj": 0,
+   "text": "Mild, dry days. Cherry blossom, Takayama festival and the mountain routes reopen."
+  },
+  {
+   "adj": 0,
+   "text": "Fresh, warm days with cool nights. Golden Week is very crowded."
+  },
+  {
+   "adj": 0,
+   "text": "Warm with rainy spells. Mountain valleys stay fresh and very green."
+  },
+  {
+   "adj": 0,
+   "text": "Hot in the towns, much cooler up high. Rain early in the month."
+  },
+  {
+   "adj": 0,
+   "text": "Very hot in the valleys. Hike high up to cool off. Holiday crowds."
+  },
+  {
+   "adj": 0,
+   "text": "Still warm, with some storms. It cools nicely late in the month."
+  },
+  {
+   "adj": 0,
+   "text": "Clear cool days and brilliant autumn leaves. Popular places get busy."
+  },
+  {
+   "adj": 0,
+   "text": "Crisp and dry. Late leaves in towns, and Kamikochi closes mid month."
+  },
+  {
+   "adj": 0,
+   "text": "Cold and quiet. Snow arrives, and high routes are closed."
   }
  ]
 }

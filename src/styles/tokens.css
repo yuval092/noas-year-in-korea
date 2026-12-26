@@ -1,12 +1,37 @@
-/* Every colour, size and radius of the site. A new theme = a new set of these values. */
+/* Every colour, size and radius of the site. A theme is one set of the colours: copy a block, change it, and add its name to src/lib/themes.mjs. */
 :root{
- --ink:#141416;--graphite:#1F1F22;--slate:#2A2A2E;--slate-2:#35353B;--line:#ffffff14;
- --rose:#E3A1B2;--rose-deep:#B4667D;--rose-wash:#3A2830;--rose-wash-2:#4C3640;--on-rose:#2A1219;
- --celadon:#8FB8A8;--celadon-deep:#5F8778;--lantern:#E8C48E;--blossom:#F3D3DA;--cream:#F1E8E3;
- --text:#F4F1F2;--text-2:#B0ABB0;--text-3:#928D94;
- --land:#26262B;--sea:#15171C;
+ --line:#ffffff14;
  --round:ui-rounded,"SF Pro Rounded","Nunito Variable",system-ui,sans-serif;
  --read:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter Variable",system-ui,"Apple SD Gothic Neo","Hiragino Sans","PingFang TC","Noto Sans CJK KR","Malgun Gothic",sans-serif;
  --edge:20px;--r-sheet:24px;--r-list:18px;--r-btn:14px;
  --bar:62px;--bar-gap:calc(max(12px,env(safe-area-inset-bottom) - 8px));--top:calc(env(safe-area-inset-top) + 48px);
  --ease:cubic-bezier(.32,.72,0,1);color-scheme:dark}
+/* surfaces, then the accent, then nature and food, then text, then the map, then the greys of the drawings */
+:root,[data-theme=rose]{
+ --ink:#141416;--graphite:#1F1F22;--slate:#2A2A2E;--slate-2:#35353B;--raise:#2C2C31;--hover:#26262A;--handle:#5A5A64;
+ --accent:#E3A1B2;--accent-deep:#B4667D;--accent-wash:#3A2830;--accent-wash-2:#4C3640;--on-accent:#2A1219;--on-wash:#DDD2D6;--sign:#8E4A5E;--bud:#C58A9A;
+ --celadon:#8FB8A8;--celadon-deep:#5F8778;--lantern:#E8C48E;--lantern-deep:#CFA668;--blossom:#F3D3DA;--cream:#F1E8E3;
+ --text:#F4F1F2;--text-2:#B0ABB0;--text-3:#969199;
+ --land:#26262B;--sea:#15171C;--road:#303036;--road-2:#36363C;--road-3:#46464E;--park:#24302C;--me:#7FB2F0;
+ --art-1:#6D6D78;--art-2:#5A5A64;--art-3:#4A4A53;--art-4:#3A3A41;--art-5:#2C2C31}
+[data-theme=peach]{
+ --ink:#161311;--graphite:#211D1A;--slate:#2D2824;--slate-2:#39332E;--raise:#2F2A26;--hover:#28231F;--handle:#635A53;
+ --accent:#F0A98C;--accent-deep:#B56A4E;--accent-wash:#3D2A22;--accent-wash-2:#50392F;--on-accent:#2E150B;--on-wash:#E8D8CF;--sign:#8A4A33;--bud:#CD917A;
+ --celadon:#8FB8A8;--celadon-deep:#5F8778;--lantern:#EBD47F;--lantern-deep:#CDB35A;--blossom:#F8DACB;--cream:#F4EADF;
+ --text:#F6F1ED;--text-2:#B8AEA6;--text-3:#9A9088;
+ --land:#2A2623;--sea:#171819;--road:#342F2B;--road-2:#3B3530;--road-3:#4C453F;--park:#26302A;--me:#7FB2F0;
+ --art-1:#776C64;--art-2:#635A53;--art-3:#524A44;--art-4:#403934;--art-5:#302B27}
+[data-theme=lilac]{
+ --ink:#141318;--graphite:#1E1D25;--slate:#292833;--slate-2:#353342;--raise:#2B2A35;--hover:#25242E;--handle:#5B5869;
+ --accent:#BFAAE6;--accent-deep:#8468B8;--accent-wash:#302A42;--accent-wash-2:#413955;--on-accent:#1D1433;--on-wash:#DAD3E7;--sign:#5D4A8A;--bud:#A592C9;
+ --celadon:#8FB8A8;--celadon-deep:#5F8778;--lantern:#E8C48E;--lantern-deep:#CFA668;--blossom:#E3DAF5;--cream:#EFEAF3;
+ --text:#F3F1F7;--text-2:#AFABB9;--text-3:#928E9E;
+ --land:#262530;--sea:#14151D;--road:#302F3C;--road-2:#363443;--road-3:#464456;--park:#232F30;--me:#7FB2F0;
+ --art-1:#6D697E;--art-2:#5B5869;--art-3:#4A4758;--art-4:#3A3846;--art-5:#2C2A36}
+[data-theme=sky]{
+ --ink:#111418;--graphite:#1A1F25;--slate:#252B33;--slate-2:#303841;--raise:#272E36;--hover:#212730;--handle:#525D69;
+ --accent:#98C1E6;--accent-deep:#4F7FAE;--accent-wash:#213243;--accent-wash-2:#2E4459;--on-accent:#0B1D2E;--on-wash:#CEDBE7;--sign:#2F5F8C;--bud:#7FA5C7;
+ --celadon:#93BFA0;--celadon-deep:#5E8A6C;--lantern:#E8C48E;--lantern-deep:#CFA668;--blossom:#D5E6F5;--cream:#EEF0F1;
+ --text:#F0F3F6;--text-2:#A8B0B9;--text-3:#8A939D;
+ --land:#222830;--sea:#10151C;--road:#2B323B;--road-2:#313943;--road-3:#414B57;--park:#20302C;--me:#F5F7FA;
+ --art-1:#64707E;--art-2:#525D69;--art-3:#434D58;--art-4:#333C46;--art-5:#272E36}

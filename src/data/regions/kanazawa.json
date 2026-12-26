@@ -10,8 +10,8 @@
   136.65
  ],
  "tagline": "Markets, tea houses and samurai lanes, plus Zen temples and craft villages",
- "intro": "Hokuriku is the strip facing the Sea of Japan: Kanazawa in the middle, Fukui to the south, Toyama to the north. Kanazawa is easy to do alone, with sights a short bus ride apart, and it makes a good base for day trips.",
- "weather": "April, May and October are most comfortable. July and August are hot and humid. Winter is cold and very wet, with snow in the mountains. Plan indoor backups.",
+ "intro": "Hokuriku is the strip of land by the Sea of Japan. Kanazawa is in the middle, with Fukui to the south and Toyama to the north. Kanazawa is easy to visit alone, and its sights are a short bus ride apart. It is also a good base for day trips.",
+ "weather": "April, May and October are most comfortable. Summers are hot and sticky. Winters are very wet, with snow.",
  "climate": [
   [
    7.1,
@@ -75,166 +75,71 @@
   ]
  ],
  "station": {
-  "name": "קנזאווה",
-  "url": "https://en.wikipedia.org/wiki/Kanazawa"
+  "name": "Kanazawa, 1991-2020",
+  "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=56&block_no=47605"
  },
  "getThere": [
   {
    "from": "Seoul",
-   "how": "Easiest is a direct Korean Air flight from Incheon to Komatsu (daily in summer 2026, frequency varies), then about 40 minutes by bus. From Tokyo airports take the shinkansen; from Nagoya go via Tsuruga."
+   "how": "The easiest way is a direct Korean Air flight from Incheon to Komatsu (daily in summer 2026, but the number changes). Then it is about 40 minutes by bus. From the Tokyo airports, take the shinkansen (the fast train). From Nagoya, go through Tsuruga."
   },
   {
    "from": "Tokyo",
-   "how": "The Hokuriku Shinkansen runs direct to Toyama, Kanazawa, Fukui and Tsuruga."
+   "how": "The Hokuriku Shinkansen goes straight to Toyama, Kanazawa, Fukui and Tsuruga."
   },
   {
    "from": "Osaka",
-   "how": "Take an express train to Tsuruga, then change to the Hokuriku Shinkansen heading north."
+   "how": "Take an express train to Tsuruga, then change to the Hokuriku Shinkansen going north."
   }
  ],
- "getAround": "Buses and walking in Kanazawa. The shinkansen is fastest to Fukui and Toyama, but stops at Shin-Takaoka, not Takaoka. Local lines on that route are no longer JR, so a JR pass may not cover them.",
+ "getAround": "In Kanazawa you walk and take buses. The shinkansen is the fastest way to Fukui and Toyama, but it stops at Shin-Takaoka, not at Takaoka. The local lines on that way are not JR lines any more. So a JR pass (a travel card for JR trains) may not work on them.",
  "stay": [
   {
    "area": "Kanazawa, between the station and Omicho",
-   "why": "Your base for most days: buses to all city sights, trains to Takaoka and Fukui, and main streets that are comfortable to walk back alone."
+   "why": "This is your base for most days. Buses go to all the city sights, trains go to Takaoka and Fukui, and the main streets are comfortable to walk back alone."
   },
   {
    "area": "Near Fukui station",
-   "why": "A night or two if you are doing Eiheiji, Tojinbo and the dinosaurs. It saves morning travel."
+   "why": "Stay a night or two if you want to see Eiheiji, Tojinbo and the dinosaurs. It saves travel time in the morning."
   },
   {
    "area": "Near Takaoka station",
-   "why": "Only if you want an early start for Gokayama and Inami. The town is very quiet in the evening."
+   "why": "Stay here only if you want an early start to Gokayama and Inami. The town is very quiet in the evening."
   }
  ],
  "food": [
   {
-   "name": "Kaisendon",
+   "name": "Kaisendon (seafood rice bowl)",
    "local": "海鮮丼",
-   "text": "A rice bowl topped with fish and seafood. At Omicho Market in Kanazawa most places charge about ¥2,500 to ¥3,300."
+   "text": "It is a bowl of rice with fish and seafood on top. At Omicho Market in Kanazawa most places ask about ¥2,500 to ¥3,300."
   },
   {
    "name": "Nodoguro",
    "local": "のどぐろ",
-   "text": "A rich, fatty fish, seared over flame. At Omicho you can add a piece on top of your bowl."
+   "text": "A rich, fatty fish that is burned lightly with a flame. At Omicho you can add a piece on top of your bowl."
   },
   {
    "name": "Kaga roasted stem tea",
    "local": "加賀棒茶",
-   "text": "A hojicha made from tea stems, served in the tea houses of the Higashi district."
+   "text": "This is a hojicha (roasted green tea) made from the stems of the tea plant. They serve it in the tea houses of the Higashi quarter."
   },
   {
-   "name": "Gold leaf soft serve",
+   "name": "Gold leaf soft ice cream",
    "local": "金箔ソフト",
-   "text": "Kanazawa's signature dessert. It costs more than ordinary ice cream, so once is enough."
+   "text": "This is the famous dessert of Kanazawa, with a very thin sheet of gold on it. It costs more than normal ice cream, so once is enough."
   },
   {
    "name": "Sesame tofu",
    "local": "胡麻豆腐",
-   "text": "Thick and smooth, eaten with soba on the street below the gate of Eiheiji."
+   "text": "It is thick and smooth, and you eat it with soba (buckwheat noodles) on the street below the gate of Eiheiji."
   },
   {
    "name": "Seafood grilled on the spot",
    "local": "浜焼き",
-   "text": "Squid and shellfish from the stalls at Tojinbo, eaten standing up."
+   "text": "Squid and shellfish from the stalls at Tojinbo, which you eat standing up."
   }
  ],
  "places": [
-  {
-   "id": "fukui-eiheiji",
-   "en": "Eiheiji Temple",
-   "local": "永平寺",
-   "he": "מקדש אייהייג'י",
-   "ll": [
-    36.05306,
-    136.35556
-   ],
-   "cat": "history",
-   "art": "palace",
-   "address": "福井県吉田郡永平寺町",
-   "months": [
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "rain": true,
-   "quiet": false,
-   "free": false,
-   "amount": 700,
-   "fame": 5,
-   "fit": 5,
-   "rank": 1,
-   "short": "A working Zen monastery in a cedar forest",
-   "desc": "One of the two head temples of Soto Zen, where monks still live and train. You walk in socks along covered corridors, up and down between halls, among tall cedars and moss. It is a monastery, not a museum, so speak softly and don't photograph the monks.",
-   "do": [
-    {
-     "t": "Sanshokaku ceiling",
-     "x": "230 paintings of flowers and birds by 144 artists. Look for the animals hiding among them."
-    },
-    {
-     "t": "Monks' hall",
-     "x": "See from outside where they sleep, eat and practise on a single mat."
-    },
-    {
-     "t": "Sanmon gate",
-     "x": "Study the carvings, each one different. It dates to 1749, the oldest building here."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Sesame tofu",
-     "local": "胡麻豆腐",
-     "x": "At the eateries on the street below the gate."
-    },
-    {
-     "name": "Soba",
-     "local": "そば",
-     "x": "On the same street."
-    }
-   ],
-   "story": "Dogen went to China at 24 and came back with a simple way of seated Zen, but was hounded in Kyoto by the monks of Mount Hiei. A samurai invited him to this snowy area in 1243, and in 1244 he founded the monastery. It burned several times.",
-   "best": "Spring or autumn. At weekends the 8:40 bus beats most groups. Early November leaves are lovely and busy.",
-   "tip": "Photograph the return timetable as you arrive. The last bus leaves at 16:20, with no reservations, so a full bus means you don't board.",
-   "skip": "Shoes that are hard to take off, or thin socks in winter. The wooden floors are freezing.",
-   "getThere": "Eiheiji Liner from Fukui station east exit, stop 1, 28 minutes, ¥1,000. From 9:50 hourly to 14:50, plus 8:40 weekends and holidays.",
-   "hours": "8:30-16:30, last entry 16:00",
-   "closed": null,
-   "closedDays": [],
-   "price": "¥700",
-   "time": "1.5 to 2 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "大本山永平寺 参拝",
-     "url": "https://daihonzan-eiheiji.com/sanpai.html",
-     "lang": "ja"
-    },
-    {
-     "title": "福井駅から永平寺への直通バス",
-     "url": "https://travel.ava-intel.com/feature/domestic/fukui/nocar-eiheiji/",
-     "lang": "ja"
-    },
-    {
-     "title": "永平寺 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/永平寺",
-     "lang": "ja"
-    },
-    {
-     "title": "京福バス 特急永平寺ライナー",
-     "url": "https://bus.keifuku.co.jp/rosen-season/eiheiji-liner/",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-26",
-    "by": "official",
-    "url": "https://daihonzan-eiheiji.com/sanpai.html",
-    "title": "大本山永平寺 参拝"
-   }
-  },
   {
    "id": "kanazawa-kenrokuen",
    "en": "Kenrokuen Garden",
@@ -244,7 +149,6 @@
     36.56243,
     136.66235
    ],
-   "cat": "photo",
    "art": "garden",
    "address": "石川県金沢市兼六町",
    "months": [
@@ -263,17 +167,17 @@
    "amount": 320,
    "fame": 5,
    "fit": 4,
-   "rank": 2,
+   "rank": 1,
    "short": "A great garden, free in the early morning",
-   "desc": "One of Japan's best known gardens, so by midday it is full of tour groups. Go early instead, take a slow loop around the water and sit down. You don't need to cover every corner. The castle park is right across.",
+   "desc": "This is one of the most famous gardens in Japan, so by the middle of the day it is full of tour groups. Go early, walk slowly round the water and sit down. You do not need to see every corner. The castle park is right across the road.",
    "do": [
     {
      "t": "Kasumi Pond",
-     "x": "The loop around the pond is the heart of the garden, at your own pace."
+     "x": "The walk round the pond is the heart of the garden. Go at your own speed."
     },
     {
      "t": "Shigure-tei tea house",
-     "x": "Tea for a separate fee, once the garden is officially open."
+     "x": "Tea costs extra, once the garden is officially open."
     },
     {
      "t": "Cross to the castle",
@@ -284,15 +188,15 @@
     {
      "name": "Tea in the tea house",
      "local": "時雨亭",
-     "x": "Inside the garden, paid separately from the entry ticket."
+     "x": "It is inside the garden, and you pay for it separately from the entry ticket."
     }
    ],
-   "story": "Lord Maeda Tsunanori built a villa below the castle in 1676 and laid a garden around it. A great fire wiped it out in 1759, and his successors restored and enlarged it. It got the name Kenrokuen in 1822 and officially opened to everyone in 1874.",
-   "best": "Early morning. Groups arrive from late morning, and cherry blossom and autumn leaf seasons are especially crowded.",
-   "tip": "Free early entry November to February is 6:00-7:45 (last entry 7:30), only by Renchimon or Zuishinzaka gates. Wear non-slip shoes in winter.",
-   "skip": "Midday in July and August. It is hot, humid and full.",
-   "getThere": "Bus from Kanazawa station to Kenrokuen-shita Kanazawa Castle (兼六園下・金沢城), at the foot of the garden.",
-   "hours": "16 October to end February 8:00-17:00, March to 15 October 7:00-18:00",
+   "story": "The lord Maeda Tsunanori built a house below the castle in 1676 and made a garden around it. A big fire destroyed it in 1759, and the lords after him built it again and made it bigger. It got the name Kenrokuen in 1822, and it officially opened to everyone in 1874.",
+   "best": "Come early in the morning. Groups arrive from late morning, and the cherry flower and autumn leaf seasons are very crowded.",
+   "tip": "From November to February there is free early entry 6:00-7:45 (last entry 7:30), only through the Renchimon or Zuishinzaka gates. In winter wear shoes that do not slip.",
+   "skip": "Do not come in the middle of the day in July or August. It is hot, wet and full.",
+   "getThere": "Take the bus from Kanazawa station to Kenrokuen-shita Kanazawa Castle (兼六園下・金沢城), at the foot of the garden.",
+   "hours": "From 16 October to the end of February 8:00-17:00, and from March to 15 October 7:00-18:00",
    "closed": null,
    "closedDays": [],
    "price": "Adults ¥320, free in the early morning hours",
@@ -330,21 +234,216 @@
     "by": "official",
     "url": "https://shiro-niwa.pref.ishikawa.lg.jp/kenrokuen-garden/info.html",
     "title": "利用案内｜兼六園"
-   }
+   },
+   "cats": [
+    "garden"
+   ],
+   "why": "Blossom in April, red leaves in November, roped pines in winter."
   },
   {
-   "id": "fukui-tojinbo",
-   "en": "Tojinbo Cliffs",
-   "local": "東尋坊",
-   "he": "צוקי טוג'ינבו",
+   "id": "kanazawa-higashi-chaya",
+   "en": "Higashi Chaya District",
+   "local": "ひがし茶屋街",
+   "he": "רובע בתי התה היגאשי, ועלי זהב",
    "ll": [
-    36.23778,
-    136.12528
+    36.57256,
+    136.66668
    ],
-   "cat": "photo",
-   "art": "sea",
-   "address": "福井県坂井市三国町安島",
+   "art": "village",
+   "address": "石川県金沢市東山1丁目",
    "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 500,
+   "fame": 4,
+   "fit": 5,
+   "rank": 2,
+   "short": "Wooden tea houses, gold leaf and lanterns",
+   "desc": "This is the old entertainment quarter of Kanazawa, a street of wooden tea houses with thin wooden screens on the front. Two are open to visitors, and you can put gold leaf (very thin gold) on something of your own. Do not look into tea houses that still work. They take only guests who come with an introduction from someone they know.",
+   "do": [
+    {
+     "t": "Shima tea house",
+     "x": "It was built in 1820, costs ¥500 and takes about 15 minutes. Kaikaro is grander and costs ¥750, but Shima has more of the old feeling."
+    },
+    {
+     "t": "Gold leaf workshop",
+     "x": "At Sakuda you take about an hour to decorate chopsticks or two pencils, ¥1,980 from January 2027. Book before."
+    },
+    {
+     "t": "Cross to Kazue-machi",
+     "x": "It is a smaller, quieter tea quarter by the Asanogawa bridge."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Gold leaf soft ice cream",
+     "local": "金箔ソフト",
+     "x": "Buy it at Hakuichi and eat it inside the shop, because eating while walking is not allowed here."
+    },
+    {
+     "name": "Kaga roasted stem tea",
+     "local": "加賀棒茶",
+     "x": "Drink it at the Isshou tea house, closed on Mondays and Tuesdays."
+    }
+   ],
+   "story": "In 1820 the Kaga rulers allowed two tea house quarters, one by the Sai River and this one east of the Asano River. Curved lanes were made straight to build a planned quarter. About two thirds of the buildings are still old style, and many still have the shape of a tea house.",
+   "best": "Come after 17:00, when the lanterns are lit and the street gets empty. In the middle of the day it is packed, above all on weekends.",
+   "tip": "Shop and get your ice cream before 17:00, when most shops close. Shima is open 9:30-17:30, and until 17:00 from December to February.",
+   "skip": "Do not visit both tea houses on the same day. One is enough to understand how it worked.",
+   "getThere": "Take the Right Loop bus from stop 7 at the east exit of Kanazawa station to Hashibacho (橋場町), about 12 minutes, ¥220. Then walk 5 minutes.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "Shima ¥500, Kaikaro ¥750, gold leaf workshop ¥1,980",
+   "time": null,
+   "warn": null,
+   "sources": [
+    {
+     "title": "ジープ: ひがし茶屋街ガイド",
+     "url": "https://www.jeepe.jp/ja/articles/higashi-chayagai-guide-1148",
+     "lang": "ja"
+    },
+    {
+     "title": "まっぷる: 東山・卯辰山",
+     "url": "https://www.mapple.net/article/43801/",
+     "lang": "ja"
+    },
+    {
+     "title": "ひがし茶屋街 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B1%B1%E3%81%B2%E3%81%8C%E3%81%97",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "village",
+    "cafe",
+    "shopping"
+   ]
+  },
+  {
+   "id": "kanazawa-omicho",
+   "en": "Omicho Market",
+   "local": "近江町市場",
+   "he": "שוק אומיצ׳ו",
+   "ll": [
+    36.57187,
+    136.65578
+   ],
+   "art": "food",
+   "address": "石川県金沢市上近江町",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 5,
+   "rank": 3,
+   "short": "Fish market with seafood rice bowls",
+   "desc": "This has been the market of Kanazawa since the Edo period. It has about 170 shops with fresh fish, vegetables and ready food, and places to sit. Come for lunch and to see what the city eats. The sellers are right across the counter, so ask them how to eat or keep things.",
+   "do": [
+    {
+     "t": "Come in at Musashigatsuji",
+     "x": "This is the north west corner, where the bus stop is. It is about 15 minutes on foot from Kanazawa station."
+    },
+    {
+     "t": "Fish street first",
+     "x": "See what is fresh today before you choose where to eat."
+    },
+    {
+     "t": "Upstairs at Ichiba-kan",
+     "x": "There are more seats on the second floor, which helps in rain or when queues are long."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Kaisendon (seafood rice bowl)",
+     "local": "海鮮丼",
+     "x": "At Omicho Shokudo, open since 1930, it is ¥2,580, and a smaller bowl starts from ¥1,600."
+    },
+    {
+     "name": "Seared nodoguro (a fatty fish)",
+     "local": "のどぐろ",
+     "x": "At Omicho Shokudo you can add a piece to your bowl for ¥280."
+    }
+   ],
+   "story": "The market started in 1721, when the fish markets of the city were moved here to supply the kitchen of the Kaga lords. One story says the name comes from merchants from the Omi area. Since the shinkansen (fast train) arrived in 2015, more visitors come, and local people feel it.",
+   "best": "Come before noon. At lunch there are queues at the seafood bowl places, and most stalls are closed after 17:00.",
+   "tip": "Eat first, then walk past the stalls and choose what to take for the evening. If one counter is full, other places serve kaisendon too.",
+   "skip": null,
+   "getThere": "Take the bus from Kanazawa station to Musashigatsuji Omicho Ichiba (武蔵ヶ辻・近江町市場), right next to the market.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": null,
+   "warn": null,
+   "sources": [
+    {
+     "title": "るるぶ: 近江町市場の海鮮丼",
+     "url": "https://rurubu.jp/andmore/article/25755",
+     "lang": "ja"
+    },
+    {
+     "title": "まっぷる: 近江町市場・武蔵ヶ辻",
+     "url": "https://www.mapple.net/article/44229/",
+     "lang": "ja"
+    },
+    {
+     "title": "近江町市場 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/近江町市場",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "food"
+   ]
+  },
+  {
+   "id": "kanazawa-castle",
+   "en": "Kanazawa Castle Park",
+   "local": "金沢城公園",
+   "he": "פארק טירת קנזאווה",
+   "ll": [
+    36.5643,
+    136.6592
+   ],
+   "art": "palace",
+   "address": "石川県金沢市丸の内1-1",
+   "months": [
+    3,
     4,
     5,
     6,
@@ -355,68 +454,62 @@
    "rain": false,
    "quiet": false,
    "free": true,
-   "fame": 5,
-   "fit": 3,
-   "rank": 3,
-   "short": "Basalt column cliffs over the sea",
-   "desc": "A cliff of hexagonal rock columns up to 25 metres high above the Sea of Japan. You reach it through a street of shops and seafood stalls that opens straight onto the rocks. In winter the sea is wild and the wind very strong.",
+   "fame": 4,
+   "fit": 4,
+   "rank": 4,
+   "short": "Stone walls, rebuilt gates and free lawns",
+   "desc": "This is the land of the castle of the Kaga lords. There is no palace full of treasures. You get big lawns, stone walls in a few styles and white buildings with lead roof tiles, built again with traditional wood joints. If you have little time, just walk through it between the garden and the market.",
    "do": [
     {
-     "t": "Onto the rocks",
-     "x": "Walk down slowly to the stone ledges and see the columns up close."
+     "t": "Ishikawa Gate",
+     "x": "It faces Kenrokuen and is one of the few buildings that survived the fire of 1881."
     },
     {
-     "t": "Boat trip",
-     "x": "See the cliffs from below, ¥1,800, about half an hour. April to October 9:00-16:00, calm seas only."
+     "t": "The long storehouse",
+     "x": "Buy a ticket, take off your shoes and look closely at the wood joints from inside."
     },
     {
-     "t": "Coast path",
-     "x": "Carry on towards Oshima island, past stones carved with poems."
+     "t": "Gyokusen'inmaru Garden",
+     "x": "A restored garden on the west side, with its own tea house."
     }
    ],
    "eat": [
     {
-     "name": "Grilled seafood",
-     "local": "浜焼き",
-     "x": "Squid, scallops and shellfish at the stalls, about ¥1,000-2,000."
-    },
-    {
-     "name": "Seafood bowl",
-     "local": "海鮮丼",
-     "x": "For example at Yamani Suisan, 8:30-16:30, about ¥1,500-3,000."
+     "name": "Matcha and a seasonal sweet",
+     "local": "抹茶と生菓子",
+     "x": "Matcha is powdered green tea. At Gyokusen-an, 9:00-16:30, last entry 16:00. Closed from 29 December to 3 January."
     }
    ],
-   "story": "Tradition at the nearby Oshima shrine says Tojinbo was a violent monk of Heisenji temple. In 1182 the other monks took him to the cliff, got him drunk and pushed him off, and the sea raged for 49 days. The rock itself is lava from about 12 million years ago.",
-   "best": "A clear spring or autumn afternoon, as the sun drops towards the sea. Weekends are crowded.",
-   "tip": "Check the return bus when you get off. A two-day Keifuku pass also covers Eiheiji, so compare if you do both.",
-   "skip": "Tojinbo Tower. The main view is from the rocks.",
-   "getThere": "Keifuku bus on the Tojinbo line from Awara Onsen (芦原温泉) station, a shinkansen stop, about 40 minutes. More departures at weekends.",
-   "hours": null,
+   "story": "Before the castle there was a strong temple here of the Ikko-ikki, farmers and believers who ruled Kaga. The army of the war lord Oda Nobunaga took it in 1580, and Maeda Toshiie moved in three years later. Lightning burned the main tower in 1602. A university was on the site until 1995.",
+   "best": "Come in the morning, together with Kenrokuen, or on a weekend evening when it is lit.",
+   "tip": "The buildings are open 9:00-16:30, last entry 16:00. People over 65 go in free with ID, which helps if a parent or grandparent visits you.",
+   "skip": "Do not pay to go inside if wood buildings do not interest you. Most of the beauty is free from outside.",
+   "getThere": "Take the bus from Kanazawa station to Kenrokuen-shita Kanazawa Castle (兼六園下・金沢城), then walk about 5 minutes.",
+   "hours": "From 1 March to 15 October 7:00-18:00, at other times 8:00-17:00",
    "closed": null,
    "closedDays": [],
-   "price": "Free, boat ¥1,800",
+   "price": "The park is free, the buildings cost ¥320",
    "time": null,
-   "warn": "Most of the cliff has no railings. Stay back from the edge in strong wind or when the rock is wet.",
+   "warn": null,
    "sources": [
     {
-     "title": "東尋坊の食べ歩きガイド",
-     "url": "https://travel.ava-intel.com/feature/domestic/toujinbou-tabearuki/",
+     "title": "金沢旅物語: 金沢城公園・玉泉院丸庭園",
+     "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10060.html",
      "lang": "ja"
     },
     {
-     "title": "東尋坊 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/東尋坊",
-     "lang": "ja"
-    },
-    {
-     "title": "京福バス 2日フリーきっぷ",
-     "url": "https://bus.keifuku.co.jp/rosen-deals-ticket/1191/",
+     "title": "金沢城 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/金沢城",
      "lang": "ja"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "palace",
+    "garden"
+   ]
   },
   {
    "id": "kanazawa-21museum",
@@ -427,7 +520,6 @@
     36.56085,
     136.65821
    ],
-   "cat": "art",
    "art": "museum",
    "address": "石川県金沢市広坂1丁目",
    "months": [
@@ -442,38 +534,38 @@
    "amount": 1200,
    "fame": 5,
    "fit": 4,
-   "rank": 4,
-   "short": "Round glass museum, closing for works May 2027",
-   "desc": "A round, see-through building with four entrances that you wander like an indoor park, easy to like even if art isn't your thing. It has free areas. It is scheduled to close from 6 May 2027 until around March 2028, so plan Kanazawa before May.",
+   "rank": 5,
+   "short": "Round glass museum, closing for work May 2027",
+   "desc": "This is a round building you can see through, with four entrances. You walk in it like in an indoor park, and it is easy to like even if art is not your thing. Some areas are free. It is planned to close from 6 May 2027 until around March 2028, so plan your visit to Kanazawa before May.",
    "do": [
     {
      "t": "Turrell room",
-     "x": "In the free zone: sit and watch the sky through the ceiling."
+     "x": "In the free area, sit and watch the sky through the hole in the ceiling."
     },
     {
      "t": "The swimming pool",
-     "x": "From above you see people under the water. Going below has separate conditions, so ask at the desk."
+     "x": "From above you see people under the water. Going down has its own rules, so ask at the desk."
     },
     {
      "t": "The exhibition",
-     "x": "¥1,200 for the show running until 18 April 2027. Tickets from 9:30."
+     "x": "¥1,200 for the show that runs until 18 April 2027. Tickets are sold from 9:30."
     }
    ],
    "eat": [],
-   "story": "It opened in 2004 where Kanazawa University's schools once stood. The architects, Sejima and Nishizawa of SANAA, merged museum and public space into one circle 112 metres across, with no main front. The design won a Golden Lion in Venice. Earthquake damage in 2024 led to the planned renovation.",
-   "best": "Towards evening, when the glass is lit, ideally a Friday. Expect queues at weekends and holidays.",
-   "tip": "Check which exhibition is on for your date. If the galleries are full, pick one part and see the rest through the glass.",
-   "skip": "Coming on a Monday for the galleries. They are shut and only the public zone is open.",
-   "getThere": "Bus from Kanazawa station to the Korinbo and Hirosaka area, then a few minutes on foot. It is next to Kenrokuen and the castle.",
-   "hours": "Galleries 10:00-18:00, Friday and Saturday to 20:00. Public zone 9:00-22:00",
-   "closed": "Galleries on Mondays. Closed for renovation from May 2027",
+   "story": "It opened in 2004 on the land where the schools of Kanazawa University once stood. The architects Sejima and Nishizawa of SANAA put the museum and public space into one circle, 112 metres across, with no main front. The design won a Golden Lion prize in Venice. Damage from the 2024 earthquake led to the planned repair work.",
+   "best": "Come towards evening, when the glass is lit, best of all on a Friday. Expect queues on weekends and holidays.",
+   "tip": "Check which exhibition is on for your date. If the galleries are full, choose one part and see the rest through the glass.",
+   "skip": "Do not come on a Monday for the galleries. They are closed, and only the public area is open.",
+   "getThere": "Take the bus from Kanazawa station to the Korinbo and Hirosaka area, then walk a few minutes. It is next to Kenrokuen and the castle.",
+   "hours": "Galleries 10:00-18:00, on Friday and Saturday until 20:00. Public area 9:00-22:00",
+   "closed": "The galleries are closed on Mondays. Closed for repair work from May 2027",
    "closedDays": [
     {
      "d": 1,
      "part": true
     }
    ],
-   "price": "Exhibition ¥1,200, public zone free",
+   "price": "Exhibition ¥1,200, public area free",
    "time": null,
    "warn": null,
    "sources": [
@@ -498,22 +590,268 @@
     "by": "official",
     "url": "https://x.com/Kanazawa_21/status/2064238566054719800",
     "title": "金沢21世紀美術館 休館のお知らせ"
-   }
+   },
+   "cats": [
+    "museum"
+   ],
+   "why": "Closes for big repairs from 6 May 2027 until March 2028."
   },
   {
-   "id": "kanazawa-castle",
-   "en": "Kanazawa Castle Park",
-   "local": "金沢城公園",
-   "he": "פארק טירת קנזאווה",
+   "id": "kanazawa-nagamachi",
+   "en": "Nagamachi Samurai District",
+   "local": "長町武家屋敷跡・野村家",
+   "he": "נגמאצ׳י, שכונת הסמוראים",
    "ll": [
-    36.5643,
-    136.6592
+    36.56408,
+    136.65
    ],
-   "cat": "history",
    "art": "palace",
-   "address": "石川県金沢市丸の内1-1",
+   "address": "石川県金沢市長町1丁目",
    "months": [
+    1,
+    2,
     3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 550,
+   "fame": 4,
+   "fit": 4,
+   "rank": 6,
+   "short": "Earth walls and a samurai house with a garden",
+   "desc": "These are stone lanes and earth walls where the samurai of Kaga lived, a short quiet walk near the Korinbo shops. People still live in most of the houses, so look from outside. The one to go into is the Nomura house, with a small, full garden that you see from very close.",
+   "do": [
+    {
+     "t": "Follow the canal",
+     "x": "Start at Korinbo and walk next to the water and the walls."
+    },
+    {
+     "t": "Nomura house",
+     "x": "Sit on the porch facing the garden and watch the fish and the stones."
+    },
+    {
+     "t": "Ashigaru museum",
+     "x": "It is free, like the Takada house. You see how foot soldiers lived, 9:30-17:00."
+    }
+   ],
+   "eat": [],
+   "story": "Middle and high rank samurai of the Kaga lands, one of the richest in Japan, lived here. Kanazawa was not bombed in the Second World War, so the walls and the street plan are still here. The Onosho canal runs next to the lane. The Nomura family served the Maeda lords in high positions.",
+   "best": "Come when it opens, before groups fill the small Nomura house. It is lovely in winter after snow.",
+   "tip": "From early December to the middle of March the walls are wrapped in straw mats to protect them from snow. It is worth seeing, even if you came in summer.",
+   "skip": null,
+   "getThere": "Take the bus from Kanazawa station to Korinbo (香林坊), about 15 minutes, then walk about 5 minutes.",
+   "hours": "Nomura house 8:30-17:30, and from October to March until 16:30",
+   "closed": "Nomura house: 26-27 December and 1-2 January",
+   "closedDays": [],
+   "price": "Nomura house ¥550",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "里海: 長町武家屋敷跡ガイド",
+     "url": "https://sato-umi.com/nagamachi-samurai-district/",
+     "lang": "ja"
+    },
+    {
+     "title": "長町武家屋敷跡 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/長町武家屋敷跡",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "history",
+    "village"
+   ]
+  },
+  {
+   "id": "kanazawa-myoryuji",
+   "en": "Myoryuji Temple",
+   "local": "妙立寺",
+   "he": "מיוריו-ג׳י, מקדש הנינג׳ה",
+   "ll": [
+    36.55538,
+    136.64903
+   ],
+   "art": "palace",
+   "address": "石川県金沢市野町1-2-12",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 3,
+   "rank": 7,
+   "short": "The ninja temple full of tricks, guided tour",
+   "desc": "It looks normal from outside. Inside there are secret stairs, hidden rooms and traps, and you notice them only when the guide shows you. Do not expect ninjas in black, because the interesting thing is how it is built. It is good for a wet or cold afternoon.",
+   "do": [
+    {
+     "t": "The money box",
+     "x": "It is at the entrance, and it was built so it can become a hole to fall into."
+    },
+    {
+     "t": "The stairs",
+     "x": "There are 29 sets of stairs and 23 rooms, some hidden behind what looks like a cupboard."
+    },
+    {
+     "t": "The well",
+     "x": "There is a deep well in the middle. A story says a tunnel goes from it to the castle, but nobody has proved it."
+    }
+   ],
+   "eat": [],
+   "story": "In 1643 the third Kaga lord, Maeda Toshitsune, moved the temple here from near the castle. He was afraid that the shogun (the military ruler) would destroy his land. People say he acted like a fool and even let his nose hair grow. At the same time he built a secret post, with two floors seen from outside and four inside.",
+   "best": "Go in the middle of a weekday, when it is easier to get a place. For weekends and holidays, book as early as you can.",
+   "tip": "You can book only by phone, and booking opens a month before. If calling in Japanese feels hard, ask the front desk at your hostel. Arrive 10 minutes early at the main hall.",
+   "skip": null,
+   "getThere": "Take a city bus from Kanazawa station to Hirokoji (広小路), then walk about 2 minutes.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "about 40 minutes",
+   "warn": null,
+   "sources": [
+    {
+     "title": "エアトリ: 妙立寺の見どころ",
+     "url": "https://www.airtrip.jp/travel-column/23081",
+     "lang": "ja"
+    },
+    {
+     "title": "GLTJP: 妙立寺",
+     "url": "https://www.gltjp.com/ja/directory/item/12569/",
+     "lang": "ja"
+    },
+    {
+     "title": "妙立寺 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/妙立寺",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "temple"
+   ]
+  },
+  {
+   "id": "gokayama-ainokura",
+   "en": "Gokayama Ainokura Village",
+   "local": "相倉合掌造り集落",
+   "he": "איינוקורה בגוקאיאמה",
+   "ll": [
+    36.42618,
+    136.93556
+   ],
+   "art": "village",
+   "address": "富山県南砺市相倉",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 5,
+   "rank": 8,
+   "short": "A quiet village of straw roofs in the mountains",
+   "desc": "If you want to see farmhouses with steep straw roofs (gassho-zukuri) without the queues, come here. It is the same building style as Shirakawa-go, but smaller and calmer. People live in these houses, so be quiet, stay on the paths and do not go into the yards.",
+   "do": [
+    {
+     "t": "Walk between the houses",
+     "x": "Stay on the paths. These are people's homes and fields."
+    },
+    {
+     "t": "Folk museum",
+     "x": "It is small and shows the tools and the life on the top floors, under the roof."
+    },
+    {
+     "t": "Go on to Suganuma",
+     "x": "Another tiny village on the same bus line. A two day ticket to get on and off costs ¥4,000."
+    }
+   ],
+   "eat": [],
+   "story": "Gokayama is a valley that was cut off and ruled by the Kaga lords. People here secretly made saltpetre (used for gunpowder) from weeds and silkworm droppings. The valley was so far away that the secret stayed safe, and people were also sent here as a punishment. The tall roof floors grew with silk farming, and in 1995 the villages joined the UNESCO list.",
+   "best": "Go on a morning in the middle of the week, in spring or autumn. Winter is lovely, but snow makes walking harder and buses are late.",
+   "tip": "Take a photo of the bus times when you get off. If you go Takaoka, Ainokura, Suganuma, Shirakawa-go, you see the famous one last, close to the Takayama bus.",
+   "skip": null,
+   "getThere": "Take the World Heritage bus from Shin-Takaoka or Takaoka to Ainokura-guchi (相倉口), then walk about 5 minutes. You can book, but you do not have to.",
+   "hours": "8:30-17:00, all year",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "GLTJP: 五箇山 相倉・菅沼合掌造り集落",
+     "url": "https://www.gltjp.com/ja/directory/item/12688/",
+     "lang": "ja"
+    },
+    {
+     "title": "まっぷる: 相倉合掌造り集落",
+     "url": "https://www.mapple.net/spot/16000460/",
+     "lang": "ja"
+    },
+    {
+     "title": "watabi: 白川郷アクセスガイド",
+     "url": "https://watabi.org/articles/shirakawa-go-access-guide",
+     "lang": "ja"
+    },
+    {
+     "title": "白川郷・五箇山の合掌造り集落 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白川郷・五箇山の合掌造り集落",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "village"
+   ],
+   "why": "Green in summer, gold in autumn. Winter snow slows buses."
+  },
+  {
+   "id": "fukui-tojinbo",
+   "en": "Tojinbo Cliffs",
+   "local": "東尋坊",
+   "he": "צוקי טוג׳ינבו",
+   "ll": [
+    36.23778,
+    136.12528
+   ],
+   "art": "sea",
+   "address": "福井県坂井市三国町安島",
+   "months": [
     4,
     5,
     6,
@@ -524,58 +862,169 @@
    "rain": false,
    "quiet": false,
    "free": true,
-   "fame": 4,
-   "fit": 4,
-   "rank": 5,
-   "short": "Stone walls, rebuilt gates and free lawns",
-   "desc": "The grounds of the Kaga lords' castle. There is no palace full of treasures: you get big lawns, stone walls in several styles and white buildings with lead roof tiles, rebuilt with traditional joinery. Short on time? Just walk through between the garden and the market.",
+   "fame": 5,
+   "fit": 3,
+   "rank": 9,
+   "short": "Cliffs of rock columns above the sea",
+   "desc": "This is a cliff of rock columns with six sides, up to 25 metres high, above the Sea of Japan. You reach it through a street of shops and seafood stalls that opens right onto the rocks. In winter the sea is wild and the wind is very strong.",
    "do": [
     {
-     "t": "Ishikawa Gate",
-     "x": "Facing Kenrokuen, one of the few structures that survived the fire of 1881."
+     "t": "Onto the rocks",
+     "x": "Walk down slowly to the stone steps in the rock and see the columns from close."
     },
     {
-     "t": "The long storehouse",
-     "x": "Buy a ticket, take your shoes off and study the wooden joints from inside."
+     "t": "Boat trip",
+     "x": "See the cliffs from below, ¥1,800, about half an hour. April to October 9:00-16:00, only when the sea is calm."
     },
     {
-     "t": "Gyokusen'inmaru Garden",
-     "x": "The restored garden on the west side, with its tea house."
+     "t": "Coast path",
+     "x": "Go on towards Oshima island, past stones with poems cut into them."
     }
    ],
    "eat": [
     {
-     "name": "Matcha and seasonal sweet",
-     "local": "抹茶と生菓子",
-     "x": "At Gyokusen-an, 9:00-16:30, last entry 16:00. Closed 29 December to 3 January."
+     "name": "Grilled seafood",
+     "local": "浜焼き",
+     "x": "Squid, scallops and shellfish at the stalls, about ¥1,000-2,000."
+    },
+    {
+     "name": "Seafood bowl",
+     "local": "海鮮丼",
+     "x": "For example at Yamani Suisan, 8:30-16:30, about ¥1,500-3,000."
     }
    ],
-   "story": "Before the castle, this was a fortified temple of the Ikko-ikki, farmers and believers who ruled Kaga. Oda Nobunaga's army took it in 1580, and Maeda Toshiie moved in three years later. Lightning burned the main tower in 1602. A university occupied the site until 1995.",
-   "best": "Morning, together with Kenrokuen, or weekend evenings when it is lit up.",
-   "tip": "The buildings open 9:00-16:30, last entry 16:00. Over-65s get in free with ID, handy if a parent or grandparent visits.",
-   "skip": "Paying to go inside if wooden architecture doesn't interest you. Most of the beauty is free from outside.",
-   "getThere": "Bus from Kanazawa station to Kenrokuen-shita Kanazawa Castle (兼六園下・金沢城), then about 5 minutes on foot.",
-   "hours": "1 March to 15 October 7:00-18:00, otherwise 8:00-17:00",
+   "story": "The tradition of the nearby Oshima shrine says Tojinbo was a violent monk from Heisenji temple. In 1182 the other monks took him to the cliff, got him drunk and pushed him off. Then the sea was wild for 49 days. The rock itself is old lava from about 12 million years ago.",
+   "best": "Come on a clear spring or autumn afternoon, when the sun goes down towards the sea. Weekends are crowded.",
+   "tip": "Check the bus back when you get off. A two day Keifuku pass also covers Eiheiji, so compare prices if you do both.",
+   "skip": "Skip Tojinbo Tower. The main view is from the rocks.",
+   "getThere": "Take the Keifuku bus on the Tojinbo line from Awara Onsen (芦原温泉) station, a shinkansen stop, about 40 minutes. There are more buses on weekends.",
+   "hours": null,
    "closed": null,
    "closedDays": [],
-   "price": "Park free, buildings ¥320",
+   "price": "Free, the boat costs ¥1,800",
    "time": null,
-   "warn": null,
+   "warn": "Most of the cliff has no rails. Stay back from the edge in strong wind or when the rock is wet.",
    "sources": [
     {
-     "title": "金沢旅物語: 金沢城公園・玉泉院丸庭園",
-     "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10060.html",
+     "title": "東尋坊の食べ歩きガイド",
+     "url": "https://travel.ava-intel.com/feature/domestic/toujinbou-tabearuki/",
      "lang": "ja"
     },
     {
-     "title": "金沢城 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/金沢城",
+     "title": "東尋坊 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/東尋坊",
+     "lang": "ja"
+    },
+    {
+     "title": "京福バス 2日フリーきっぷ",
+     "url": "https://bus.keifuku.co.jp/rosen-deals-ticket/1191/",
      "lang": "ja"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "sea"
+   ]
+  },
+  {
+   "id": "fukui-eiheiji",
+   "en": "Eiheiji Temple",
+   "local": "永平寺",
+   "he": "מקדש אייהייג׳י",
+   "ll": [
+    36.05306,
+    136.35556
+   ],
+   "art": "palace",
+   "address": "福井県吉田郡永平寺町",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 700,
+   "fame": 5,
+   "fit": 5,
+   "rank": 10,
+   "short": "A working Zen monastery in a cedar forest",
+   "desc": "This is one of the two main temples of Soto Zen (a school of Zen), and monks still live and train here. You walk in socks along covered halls, up and down between buildings, among tall cedars and moss. It is a monastery, not a museum, so speak softly and do not take photos of the monks.",
+   "do": [
+    {
+     "t": "Sanshokaku ceiling",
+     "x": "There are 230 paintings of flowers and birds by 144 artists. Look for the animals that hide between them."
+    },
+    {
+     "t": "Monks' hall",
+     "x": "See from outside where they sleep, eat and practise, each on one mat."
+    },
+    {
+     "t": "Sanmon gate",
+     "x": "Look closely at the carvings, each one different. It is from 1749, the oldest building here."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Sesame tofu",
+     "local": "胡麻豆腐",
+     "x": "At the small restaurants on the street below the gate."
+    },
+    {
+     "name": "Soba (buckwheat noodles)",
+     "local": "そば",
+     "x": "On the same street."
+    }
+   ],
+   "story": "The monk Dogen went to China at 24 and came back with a simple way of sitting Zen. In Kyoto the monks of Mount Hiei made trouble for him. A samurai invited him to this snowy area in 1243, and in 1244 he started the monastery. It burned several times.",
+   "best": "Come in spring or autumn. On weekends the 8:40 bus gets you there before most groups. The leaves in early November are lovely, and it is busy.",
+   "tip": "When you arrive, take a photo of the bus times back. The last bus leaves at 16:20 and you cannot book it, so if it is full you do not get on.",
+   "skip": "Do not wear shoes that are hard to take off, or thin socks in winter. The wood floors are freezing.",
+   "getThere": "Take the Eiheiji Liner bus from stop 1 at the east exit of Fukui station, 28 minutes, ¥1,000. It runs every hour from 9:50 to 14:50, and also at 8:40 on weekends and holidays.",
+   "hours": "8:30-16:30, last entry 16:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥700",
+   "time": "1.5 to 2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "大本山永平寺 参拝",
+     "url": "https://daihonzan-eiheiji.com/sanpai.html",
+     "lang": "ja"
+    },
+    {
+     "title": "福井駅から永平寺への直通バス",
+     "url": "https://travel.ava-intel.com/feature/domestic/fukui/nocar-eiheiji/",
+     "lang": "ja"
+    },
+    {
+     "title": "永平寺 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/永平寺",
+     "lang": "ja"
+    },
+    {
+     "title": "京福バス 特急永平寺ライナー",
+     "url": "https://bus.keifuku.co.jp/rosen-season/eiheiji-liner/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://daihonzan-eiheiji.com/sanpai.html",
+    "title": "大本山永平寺 参拝"
+   },
+   "cats": [
+    "temple"
+   ],
+   "why": "Autumn leaves in early November are lovely."
   },
   {
    "id": "fukui-dinosaur",
@@ -586,7 +1035,6 @@
     36.08306,
     136.50667
    ],
-   "cat": "games",
    "art": "museum",
    "address": "福井県勝山市村岡町",
    "months": [
@@ -609,9 +1057,9 @@
    "amount": 1000,
    "fame": 4,
    "fit": 3,
-   "rank": 6,
-   "short": "Huge dome of skeletons, fun for adults",
-   "desc": "A seriously big natural history museum. The main hall, a 37 metre dome without pillars, holds 51 complete skeletons, ten with real fossils, some dug up nearby. Getting there takes a good part of the day. If dinosaurs bore you, go to Eiheiji instead.",
+   "rank": 11,
+   "short": "A huge dome of skeletons, fun for adults",
+   "desc": "This is a really big natural history museum. The main hall is a 37 metre dome with no posts, and it has 51 full skeletons. Ten of them have real fossils (old bones in stone), some found nearby. Getting there takes a good part of the day. If dinosaurs bore you, go to Eiheiji.",
    "do": [
     {
      "t": "The dome hall",
@@ -623,17 +1071,17 @@
     },
     {
      "t": "The mummy",
-     "x": "A Brachylophosaurus with skin traces, on loan from a foreign museum."
+     "x": "A Brachylophosaurus with marks of skin, borrowed from a museum abroad."
     }
    ],
    "eat": [],
-   "story": "It started in 1982 with a Cretaceous crocodile skeleton found near Katsuyama. Digging in 1988 turned up a tooth from a meat-eating dinosaur, and new species have been named since. The museum opened in 2000, was renewed in 2023 and is called one of the world's three great dinosaur museums.",
-   "best": "A weekday outside school holidays, at opening time.",
-   "tip": "Buy your ticket online in advance. Outdoor fossil-dig bus tours are separate, so check availability early if you want one.",
-   "skip": "Coming in summer holidays or Golden Week without a ticket.",
-   "getThere": "Echizen Railway from Fukui to Katsuyama, then a community bus, about 15 minutes, or a taxi.",
+   "story": "It started in 1982 with the skeleton of a very old crocodile found near Katsuyama. Digging in 1988 found a tooth of a meat eating dinosaur, and since then new kinds have been named. The museum opened in 2000 and was renewed in 2023. People call it one of the three great dinosaur museums in the world.",
+   "best": "Go on a weekday that is not in the school holidays, when it opens.",
+   "tip": "Buy your ticket online before you go. Bus tours to dig for fossils outside are separate, so check early if there are places.",
+   "skip": "Do not come in the summer holidays or in Golden Week (a week of holidays) without a ticket.",
+   "getThere": "Take the Echizen Railway from Fukui to Katsuyama, then a community bus, about 15 minutes, or a taxi.",
    "hours": "9:00-17:00, last entry 16:30",
-   "closed": "2nd and 4th Wednesday (except summer holidays), 31 December and 1 January",
+   "closed": "The 2nd and 4th Wednesday of the month (but not in the summer holidays), 31 December and 1 January",
    "closedDays": [
     {
      "d": 3,
@@ -673,430 +1121,11 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "kanazawa-omicho",
-   "en": "Omicho Market",
-   "local": "近江町市場",
-   "he": "שוק אומיצ'ו",
-   "ll": [
-    36.57187,
-    136.65578
-   ],
-   "cat": "food",
-   "art": "food",
-   "address": "石川県金沢市上近江町",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": true,
-   "quiet": false,
-   "free": false,
-   "fame": 4,
-   "fit": 5,
-   "rank": 7,
-   "short": "Fish market with seafood rice bowls",
-   "desc": "Kanazawa's market since the Edo period, with about 170 shops selling fresh fish, vegetables and ready food, plus places to sit. Come for lunch and to see what the city eats. The sellers are right across the counter, so ask them how to eat or store things.",
-   "do": [
-    {
-     "t": "Enter at Musashigatsuji",
-     "x": "The north-west corner, where the bus stop is. About 15 minutes on foot from Kanazawa station."
-    },
-    {
-     "t": "Fish street first",
-     "x": "See what is fresh today before you choose where to eat."
-    },
-    {
-     "t": "Ichiba-kan upstairs",
-     "x": "More seating on the second floor, useful in rain or when queues are long."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Kaisendon",
-     "local": "海鮮丼",
-     "x": "At Omicho Shokudo, open since 1930: ¥2,580, with a smaller bowl from ¥1,600."
-    },
-    {
-     "name": "Seared nodoguro",
-     "local": "のどぐろ",
-     "x": "Add a piece to your bowl at Omicho Shokudo for ¥280."
-    }
-   ],
-   "story": "The market dates to 1721, when the city's fish markets were gathered here to supply the kitchen of the Kaga lords. One version says the name comes from merchants from the Omi area. Since the shinkansen arrived in 2015, visitor numbers have grown, and locals feel it.",
-   "best": "Before noon. Queues form at the seafood bowl places at lunch, and most stalls are closed after 17:00.",
-   "tip": "Eat first, then walk the stalls and choose what to take for the evening. If one counter is full, others serve kaisendon too.",
-   "skip": null,
-   "getThere": "Bus from Kanazawa station to Musashigatsuji Omicho Ichiba (武蔵ヶ辻・近江町市場), right beside the market.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": null,
-   "warn": null,
-   "sources": [
-    {
-     "title": "るるぶ: 近江町市場の海鮮丼",
-     "url": "https://rurubu.jp/andmore/article/25755",
-     "lang": "ja"
-    },
-    {
-     "title": "まっぷる: 近江町市場・武蔵ヶ辻",
-     "url": "https://www.mapple.net/article/44229/",
-     "lang": "ja"
-    },
-    {
-     "title": "近江町市場 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/近江町市場",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "kanazawa-higashi-chaya",
-   "en": "Higashi Chaya District",
-   "local": "ひがし茶屋街",
-   "he": "רובע בתי התה היגאשי, ועלי זהב",
-   "ll": [
-    36.57256,
-    136.66668
-   ],
-   "cat": "history",
-   "art": "village",
-   "address": "石川県金沢市東山1丁目",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": true,
-   "quiet": false,
-   "free": false,
-   "amount": 500,
-   "fame": 4,
-   "fit": 5,
-   "rank": 8,
-   "short": "Wooden tea houses, gold leaf and lanterns",
-   "desc": "Kanazawa's old entertainment quarter, a street of wooden tea houses with fine lattice fronts. Two are open to visit, and you can apply gold leaf to something of your own. Don't peek into working tea houses; they only take guests who come with an introduction.",
-   "do": [
-    {
-     "t": "Shima tea house",
-     "x": "Built in 1820, ¥500, about 15 minutes. Kaikaro is grander at ¥750, but Shima has more old atmosphere."
-    },
-    {
-     "t": "Gold leaf workshop",
-     "x": "At Sakuda, about an hour on chopsticks or two pencils, ¥1,980 from January 2027. Book ahead."
-    },
-    {
-     "t": "Cross to Kazue-machi",
-     "x": "A smaller, quieter tea quarter by the Asanogawa bridge."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Gold leaf soft serve",
-     "local": "金箔ソフト",
-     "x": "At Hakuichi. Eat inside the shop, as eating while walking is banned here."
-    },
-    {
-     "name": "Kaga roasted stem tea",
-     "local": "加賀棒茶",
-     "x": "At the Isshou tea house, closed Mondays and Tuesdays."
-    }
-   ],
-   "story": "In 1820 the Kaga domain approved two tea house quarters, one by the Sai River and this one east of the Asano. Crooked lanes were straightened to lay out a planned district. About two thirds of the buildings are still traditional, many keeping their tea house form.",
-   "best": "After 17:00, when the lanterns come on and the street empties. It is packed in the middle of the day, especially at weekends.",
-   "tip": "Shop and get your ice cream before 17:00, when most shops close. Shima opens 9:30-17:30, until 17:00 from December to February.",
-   "skip": "Both tea houses on the same day. One is enough to understand how it worked.",
-   "getThere": "Right Loop bus from Kanazawa station east exit, stop 7, to Hashibacho (橋場町), about 12 minutes, ¥220, then 5 minutes on foot.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": "Shima ¥500, Kaikaro ¥750, gold leaf workshop ¥1,980",
-   "time": null,
-   "warn": null,
-   "sources": [
-    {
-     "title": "ジープ: ひがし茶屋街ガイド",
-     "url": "https://www.jeepe.jp/ja/articles/higashi-chayagai-guide-1148",
-     "lang": "ja"
-    },
-    {
-     "title": "まっぷる: 東山・卯辰山",
-     "url": "https://www.mapple.net/article/43801/",
-     "lang": "ja"
-    },
-    {
-     "title": "ひがし茶屋街 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B1%B1%E3%81%B2%E3%81%8C%E3%81%97",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "kanazawa-nagamachi",
-   "en": "Nagamachi Samurai District",
-   "local": "長町武家屋敷跡・野村家",
-   "he": "נגמאצ'י, שכונת הסמוראים",
-   "ll": [
-    36.56408,
-    136.65
-   ],
-   "cat": "history",
-   "art": "palace",
-   "address": "石川県金沢市長町1丁目",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "amount": 550,
-   "fame": 4,
-   "fit": 4,
-   "rank": 9,
-   "short": "Earthen walls and a samurai house garden",
-   "desc": "Stone lanes and earthen walls where Kaga samurai lived, a short quiet walk near the Korinbo shops. Most houses are still lived in, so look from outside. The one to enter is the Nomura house, with a small, dense garden you view up close.",
-   "do": [
-    {
-     "t": "Follow the canal",
-     "x": "Start at Korinbo and walk along the water and the walls."
-    },
-    {
-     "t": "Nomura house",
-     "x": "Sit on the veranda facing the garden and watch the fish and stones."
-    },
-    {
-     "t": "Ashigaru museum",
-     "x": "Free, like the Takada house: see how foot soldiers lived, 9:30-17:00."
-    }
-   ],
-   "eat": [],
-   "story": "Middle and upper ranking samurai of the Kaga domain, one of Japan's richest, lived here. Kanazawa wasn't bombed in the Second World War, so the walls and street plan survived. The Onosho canal runs along the lane. The Nomura family were senior retainers of the Maeda house.",
-   "best": "At opening time, before groups fill the small Nomura house. Lovely in winter after snow.",
-   "tip": "From early December to mid March the walls are wrapped in straw mats against snow, worth seeing even if you came in summer.",
-   "skip": null,
-   "getThere": "Bus from Kanazawa station to Korinbo (香林坊), about 15 minutes, then about 5 minutes on foot.",
-   "hours": "Nomura house 8:30-17:30, October to March to 16:30",
-   "closed": "Nomura house: 26-27 December and 1-2 January",
-   "closedDays": [],
-   "price": "Nomura house ¥550",
-   "time": "1 to 2 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "里海: 長町武家屋敷跡ガイド",
-     "url": "https://sato-umi.com/nagamachi-samurai-district/",
-     "lang": "ja"
-    },
-    {
-     "title": "長町武家屋敷跡 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/長町武家屋敷跡",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "fukui-ichijodani",
-   "en": "Ichijodani Asakura ruins",
-   "local": "一乗谷朝倉氏遺跡",
-   "he": "איצ'יג'ודאני, עיר שנקברה בעמק",
-   "ll": [
-    35.99871,
-    136.29343
-   ],
-   "cat": "history",
-   "art": "palace",
-   "address": "福井県福井市城戸ノ内町28-37",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": false,
-   "amount": 330,
-   "fame": 3,
-   "fit": 4,
-   "rank": 10,
-   "short": "A lost castle town with a rebuilt street",
-   "desc": "A narrow valley with a river, hills on both sides and a reconstructed street of samurai and merchant houses on the excavated foundations. Across the river are the lord's residence remains and four stone gardens. It is history for the imagination; there is no shining castle.",
-   "do": [
-    {
-     "t": "The rebuilt street",
-     "x": "Start here, walk between the walls and look into the houses."
-    },
-    {
-     "t": "The lone gate",
-     "x": "Cross the river to the wooden gate of the lord's residence, standing alone in the grass."
-    },
-    {
-     "t": "The stone gardens",
-     "x": "Climb to the Yudono garden and look over the valley."
-    }
-   ],
-   "eat": [],
-   "story": "The Asakura family ruled the Echizen region from here and built a lively town. In 1573 Oda Nobunaga defeated them, his army burned the valley for three days and nights, and the lord took his own life. It became rice fields, and digging since 1967 has revealed a whole town.",
-   "best": "April, May or November, on a weekday. The street opens 9:00-17:00, last entry 16:30.",
-   "tip": "Buses are infrequent, so photograph the return timetable as soon as you get off.",
-   "skip": null,
-   "getThere": "Keifuku bus, Ichijo Togo line, from Fukui station, about 28 minutes. By train, Ichijodani station plus 15 to 20 minutes on foot.",
-   "hours": null,
-   "closed": "Rebuilt street: 28 December to 4 January",
-   "closedDays": [],
-   "price": "Rebuilt street ¥330",
-   "time": "about an hour",
-   "warn": null,
-   "sources": [
-    {
-     "title": "るるぶ: 一乗谷朝倉氏遺跡",
-     "url": "https://rurubu.jp/andmore/spot/80017223",
-     "lang": "ja"
-    },
-    {
-     "title": "るるぶ: 復原町並",
-     "url": "https://rurubu.jp/andmore/spot/80017172",
-     "lang": "ja"
-    },
-    {
-     "title": "福いろ: 一乗谷朝倉氏遺跡へのアクセス",
-     "url": "https://fuku-iro.jp/feature/3",
-     "lang": "ja"
-    },
-    {
-     "title": "一乗谷朝倉氏遺跡 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/一乗谷朝倉氏遺跡",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "kanazawa-myoryuji",
-   "en": "Myoryuji Temple",
-   "local": "妙立寺",
-   "he": "מיוריו-ג'י, מקדש הנינג'ה",
-   "ll": [
-    36.55538,
-    136.64903
-   ],
-   "cat": "history",
-   "art": "palace",
-   "address": "石川県金沢市野町1-2-12",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": true,
-   "quiet": false,
-   "free": false,
-   "fame": 3,
-   "fit": 3,
-   "rank": 11,
-   "short": "The trick-filled ninja temple, by guided tour",
-   "desc": "It looks ordinary outside, but inside are secret stairs, hidden rooms and traps that you only notice when the guide shows you. Don't expect ninjas in black; the interest is the construction. Good for a wet or cold afternoon.",
-   "do": [
-    {
-     "t": "The offering box",
-     "x": "At the entrance, built so it can be turned into a pit trap."
-    },
-    {
-     "t": "The stairs",
-     "x": "29 staircases and 23 rooms, some hidden behind what looks like a cupboard."
-    },
-    {
-     "t": "The well",
-     "x": "A deep well in the middle, with an unproven legend of a tunnel to the castle."
-    }
-   ],
-   "eat": [],
-   "story": "In 1643 the third Kaga lord, Maeda Toshitsune, moved the temple here from near the castle. Fearing the shogun would destroy his domain, he reportedly played the fool, even growing out his nose hair. Meanwhile he built a disguised outpost: two storeys outside, four inside.",
-   "best": "Midday on a weekday, when places are easier to get. For weekends and holidays, book as early as you can.",
-   "tip": "Phone booking only, opening a month ahead. If calling in Japanese is daunting, ask your hostel desk. Arrive 10 minutes early at the main hall.",
-   "skip": null,
-   "getThere": "City bus from Kanazawa station to Hirokoji (広小路), then about 2 minutes on foot.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "about 40 minutes",
-   "warn": null,
-   "sources": [
-    {
-     "title": "エアトリ: 妙立寺の見どころ",
-     "url": "https://www.airtrip.jp/travel-column/23081",
-     "lang": "ja"
-    },
-    {
-     "title": "GLTJP: 妙立寺",
-     "url": "https://www.gltjp.com/ja/directory/item/12569/",
-     "lang": "ja"
-    },
-    {
-     "title": "妙立寺 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/妙立寺",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "museum",
+    "fun"
+   ]
   },
   {
    "id": "kanazawa-suzuki",
@@ -1107,7 +1136,6 @@
     36.55764,
     136.66097
    ],
-   "cat": "art",
    "art": "museum",
    "address": "石川県金沢市本多町",
    "months": [
@@ -1130,29 +1158,29 @@
    "fit": 3,
    "rank": 12,
    "short": "A still pool and a quiet room",
-   "desc": "Three small buildings and a shallow pool, dedicated to the man who explained Zen to the West. There are few exhibits and little text, on purpose. Skip it if you want lots to see; if you like architecture and places where nothing happens, you will remember it.",
+   "desc": "There are three small buildings and a shallow pool, for the man who explained Zen to the West. There are few things on show and little text, on purpose. Skip it if you want a lot to see. If you like architecture and places where nothing happens, you will remember it.",
    "do": [
     {
-     "t": "Contemplation room",
-     "x": "Sit facing the Water Mirror Garden and wait for the next ripple."
+     "t": "Quiet thinking room",
+     "x": "Sit facing the Water Mirror Garden and wait for the next small wave."
     },
     {
      "t": "Study corner",
-     "x": "Leaf through his books by the window."
+     "x": "Look through his books by the window."
     },
     {
      "t": "The green path",
-     "x": "Leave through the grove behind, no ticket needed, along the water towards the other museums."
+     "x": "Leave through the small wood behind, with no ticket needed, and walk by the water towards the other museums."
     }
    ],
    "eat": [],
-   "story": "Daisetsu Teitaro Suzuki was born in Kanazawa, not far from here, and wrote about Buddhism and Zen in English, bringing Zen to Western readers. The city opened the museum in 2011, on his birthday. Architect Yoshio Taniguchi based the contemplation room on a Zen abbot's quarters.",
-   "best": "A weekday morning, when it is nearly empty. After rain or on a windless day the water reflects the walls.",
-   "tip": "A one-day pass to Kanazawa's cultural sites costs ¥520 and pays off if you visit two or more that it covers.",
+   "story": "Daisetsu Teitaro Suzuki was born in Kanazawa, not far from here. He wrote about Buddhism and Zen in English and brought Zen to readers in the West. The city opened the museum in 2011, on his birthday. The architect Yoshio Taniguchi based the quiet room on the rooms of a Zen temple head.",
+   "best": "Come on a weekday morning, when it is almost empty. After rain or on a day with no wind, the water reflects the walls.",
+   "tip": "A one day pass to Kanazawa's culture sites costs ¥520. It is worth it if you visit two or more sites that it includes.",
    "skip": null,
-   "getThere": "Bus from Kanazawa station to Honda-machi (本多町), then about 4 minutes on foot.",
+   "getThere": "Take the bus from Kanazawa station to Honda-machi (本多町), then walk about 4 minutes.",
    "hours": "9:30-17:00, last entry 16:30",
-   "closed": "Mondays (next weekday if a holiday), and 29 December to 3 January",
+   "closed": "Mondays (if Monday is a holiday, the next weekday), and from 29 December to 3 January",
    "closedDays": [
     {
      "d": 1
@@ -1175,82 +1203,10 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "takaoka-zuiryuji",
-   "en": "Zuiryuji Temple",
-   "local": "瑞龍寺",
-   "he": "זוירי-ג'י בטקאוקה",
-   "ll": [
-    36.7356,
-    137.0105
-   ],
-   "cat": "history",
-   "art": "palace",
-   "address": "富山県高岡市関本町35",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": false,
-   "amount": 500,
-   "fame": 3,
-   "fit": 4,
-   "rank": 13,
-   "short": "A perfectly symmetrical Zen temple",
-   "desc": "This is what a Zen temple planned all at once looks like: gate, Buddha hall and Dharma hall in one straight line, framed by corridors, all three National Treasures. It is calm. If you have seen many temples and architecture leaves you cold, go straight to Inami.",
-   "do": [
-    {
-     "t": "Stand in the gate",
-     "x": "See how the three buildings line up."
-    },
-    {
-     "t": "Buddha hall roof",
-     "x": "It is covered in lead sheets, which is rare."
-    },
-    {
-     "t": "Dharma hall ceiling",
-     "x": "Look up for the paintings of grasses and flowers by Kano Yasunobu."
-    }
-   ],
-   "eat": [],
-   "story": "Maeda Toshinaga, the second Kaga lord, had no son. He handed power to his brother Toshitsune, thirty years younger, and built a castle in Takaoka, where he died in 1614. Toshitsune raised this temple in his memory, building for about twenty years, finished for the 50th anniversary.",
-   "best": "A weekday morning with an empty courtyard. Snow makes the symmetry stand out even more.",
-   "tip": "Bring cash, cards aren't accepted. Last entry is half an hour before closing. Free Zen sitting on Sundays at 5:15.",
-   "skip": null,
-   "getThere": "About 10 minutes on foot from Takaoka station (高岡).",
-   "hours": "9:00-16:30, in winter (10 December to 31 January) to 16:00",
-   "closed": null,
-   "closedDays": [],
-   "price": "¥500",
-   "time": "about an hour",
-   "warn": null,
-   "sources": [
-    {
-     "title": "GLTJP: 瑞龍寺",
-     "url": "https://www.gltjp.com/ja/directory/item/12686/",
-     "lang": "ja"
-    },
-    {
-     "title": "瑞龍寺 (高岡市) - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E7%91%9E%E9%BE%8D%E5%AF%BA_(%E9%AB%98%E5%B2%A1%E5%B8%82)",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "museum"
+   ]
   },
   {
    "id": "kanazawa-nishi-chaya",
@@ -1261,7 +1217,6 @@
     36.55671,
     136.64743
    ],
-   "cat": "cafe",
    "art": "cafe",
    "address": "石川県金沢市野町2丁目",
    "months": [
@@ -1283,40 +1238,40 @@
    "free": false,
    "fame": 3,
    "fit": 4,
-   "rank": 14,
+   "rank": 13,
    "short": "A quieter tea house street with sweets",
-   "desc": "One short street of wooden tea houses across the Sai River, much calmer than Higashi. You could cross it in five minutes, but don't. It has the most geisha of any Kanazawa quarter and is still a working district, not a museum.",
+   "desc": "This is one short street of wooden tea houses across the Sai River, much calmer than Higashi. You could cross it in five minutes, but do not. It has the most geisha of any quarter in Kanazawa, and it is still a working area, not a museum.",
    "do": [
     {
      "t": "Nishi Chaya museum",
-     "x": "Small and free, 9:30-17:00, showing how a guest room looked."
+     "x": "It is small and free, 9:30-17:00, and shows how a guest room looked."
     },
     {
      "t": "Walk slowly",
-     "x": "Look at the fine wooden lattices. Don't photograph into houses."
+     "x": "Look at the thin wooden screens. Do not take photos into the houses."
     },
     {
      "t": "On to Myoryuji",
-     "x": "The ninja temple is a short walk, if you have booked a tour."
+     "x": "The ninja temple is a short walk away, if you booked a tour."
     }
    ],
    "eat": [
     {
-     "name": "Amanatto plate and tea",
+     "name": "Amanatto (sweet beans) plate and tea",
      "local": "かわむらプレートと加賀棒茶",
-     "x": "Sugared beans and roasted tea at Salon de the Kawamura, ¥1,850. Closed first Tuesday."
+     "x": "Sweet beans and roasted tea at Salon de the Kawamura, ¥1,850. Closed on the first Tuesday of the month."
     },
     {
      "name": "Tofu ice cream",
      "local": "とうふアイスクリーム",
-     "x": "At Nakatani tofu shop, ¥400. Closed Sundays."
+     "x": "At the Nakatani tofu shop, ¥400. Closed on Sundays."
     }
    ],
-   "story": "In 1820 the Kaga lord Maeda Narinaga approved two organised entertainment quarters, one east and one west. The writer Seijiro Shimada spent his childhood here and became a young literary star. The tea houses still operate; they are not a stage set.",
-   "best": "Late afternoon midweek, when places are still open and the light is soft.",
-   "tip": "Some places close Wednesday or Sunday. You can't walk into a traditional tea house in the evening without an introduction.",
+   "story": "In 1820 the Kaga lord Maeda Narinaga allowed two planned entertainment quarters, one in the east and one in the west. The writer Seijiro Shimada spent his childhood here and became a young star of literature. The tea houses still work, and they are not a stage set.",
+   "best": "Come late in the afternoon in the middle of the week, when places are still open and the light is soft.",
+   "tip": "Some places close on Wednesday or Sunday. In the evening you cannot walk into a traditional tea house without an introduction.",
    "skip": null,
-   "getThere": "Bus to Hirokoji (広小路), then 2 minutes on foot. About 7 minutes' walk from Katamachi.",
+   "getThere": "Take the bus to Hirokoji (広小路), then walk 2 minutes. It is about 7 minutes on foot from Katamachi.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -1337,87 +1292,180 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "village",
+    "cafe"
+   ]
   },
   {
-   "id": "gokayama-ainokura",
-   "en": "Gokayama Ainokura Village",
-   "local": "相倉合掌造り集落",
-   "he": "איינוקורה בגוקאיאמה",
+   "id": "toyama-glass-museum",
+   "en": "Toyama Glass Art Museum",
+   "local": "富山市ガラス美術館",
+   "he": "מוזיאון הזכוכית של טויאמה",
    "ll": [
-    36.42618,
-    136.93556
+    36.68835,
+    137.21494
    ],
-   "cat": "village",
-   "art": "village",
-   "address": "富山県南砺市相倉",
+   "art": "museum",
+   "address": "富山県富山市西町5-1",
    "months": [
+    1,
+    2,
+    3,
     4,
     5,
     6,
+    7,
+    8,
     9,
     10,
-    11
+    11,
+    12
    ],
-   "rain": false,
+   "rain": true,
    "quiet": true,
    "free": false,
-   "fame": 3,
-   "fit": 5,
-   "rank": 15,
-   "short": "A quiet thatched village in the mountains",
-   "desc": "If you want to see steep-roofed gassho-zukuri farmhouses without the queues, come here. It is the same architecture as Shirakawa-go on a smaller, calmer scale. People live in these houses, so keep quiet, stay on the paths and out of yards.",
+   "amount": 200,
+   "fame": 2,
+   "fit": 4,
+   "rank": 14,
+   "short": "Glass art in a Kengo Kuma building",
+   "desc": "This is a surprise in a city that few people dream about. Art made of glass is shown in the TOYAMA Kirari building, designed by the office of the architect Kengo Kuma with partners. The city library is in the same building. It is a good stop between Kanazawa and the mountains, with time to sit among the bookshelves.",
    "do": [
     {
-     "t": "Walk among the houses",
-     "x": "Paths only. These are people's homes and their fields."
+     "t": "Start at the top",
+     "x": "The Glass Art Garden on the sixth floor has big, twisting works with strong colours by Dale Chihuly."
     },
     {
-     "t": "Folk museum",
-     "x": "Small, showing the tools and life in the attic."
+     "t": "Permanent display",
+     "x": "Art glass from the 1950s until now, with artists who studied here too. ¥200."
     },
     {
-     "t": "Continue to Suganuma",
-     "x": "Another tiny village on the same bus line. A two-day hop-on pass costs ¥4,000."
+     "t": "Look at the building",
+     "x": "From the escalators you see the slanted open space in the middle and the wood panels."
     }
    ],
    "eat": [],
-   "story": "In Gokayama, an isolated valley ruled by the Kaga domain, people secretly made saltpetre for gunpowder from weeds and silkworm droppings. The isolation kept the secret, and the area was also used for exile. The tall attics grew with silk farming, and the villages joined the UNESCO list in 1995.",
-   "best": "A midweek morning in spring or autumn. Winter is lovely, but snow makes walking harder and buses run late.",
-   "tip": "Photograph the bus timetable when you get off. Going Takaoka, Ainokura, Suganuma, Shirakawa-go saves the famous one for last, near the Takayama bus.",
+   "story": "For hundreds of years Toyama was known for its travelling medicine sellers, and this created an industry of small glass bottles. After the war the industry declined. In 1985 the city decided to bring glass back with courses, a school for glass artists and studios. The museum opened in 2015.",
+   "best": "Go on a Friday afternoon, when it stays open late and is quieter.",
+   "tip": "It is closed on the first and third Wednesday of the month, which is easy to miss when you count weeks.",
    "skip": null,
-   "getThere": "World Heritage bus from Shin-Takaoka or Takaoka to Ainokura-guchi (相倉口), then about 5 minutes on foot. Booking is optional.",
-   "hours": "8:30-17:00, all year",
-   "closed": null,
-   "closedDays": [],
-   "price": null,
+   "getThere": "Take the tram from Toyama station for about 12 minutes to Grand Plaza-mae (グランドプラザ前), then walk 2 minutes.",
+   "hours": "9:30-18:00, on Friday and Saturday until 20:00",
+   "closed": "The 1st and 3rd Wednesday of the month, and around New Year",
+   "closedDays": [
+    {
+     "d": 3,
+     "n": [
+      1,
+      3
+     ]
+    }
+   ],
+   "price": "Permanent display ¥200",
    "time": "1 to 2 hours",
    "warn": null,
    "sources": [
     {
-     "title": "GLTJP: 五箇山 相倉・菅沼合掌造り集落",
-     "url": "https://www.gltjp.com/ja/directory/item/12688/",
+     "title": "るるぶ: 富山市ガラス美術館",
+     "url": "https://rurubu.jp/andmore/spot/80089676",
      "lang": "ja"
     },
     {
-     "title": "まっぷる: 相倉合掌造り集落",
-     "url": "https://www.mapple.net/spot/16000460/",
+     "title": "富山市ガラス美術館 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%B8%82%E3%82%AC%E3%83%A9%E3%82%B9%E7%BE%8E%E8%A1%93%E9%A4%A8",
      "lang": "ja"
     },
     {
-     "title": "watabi: 白川郷アクセスガイド",
-     "url": "https://watabi.org/articles/shirakawa-go-access-guide",
-     "lang": "ja"
-    },
-    {
-     "title": "白川郷・五箇山の合掌造り集落 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/白川郷・五箇山の合掌造り集落",
+     "title": "TOYAMAキラリ - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/TOYAMA%E3%82%AD%E3%83%A9%E3%83%AA",
      "lang": "ja"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "museum"
+   ]
+  },
+  {
+   "id": "takaoka-zuiryuji",
+   "en": "Zuiryuji Temple",
+   "local": "瑞龍寺",
+   "he": "זוירי-ג׳י בטקאוקה",
+   "ll": [
+    36.7356,
+    137.0105
+   ],
+   "art": "palace",
+   "address": "富山県高岡市関本町35",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 500,
+   "fame": 3,
+   "fit": 4,
+   "rank": 15,
+   "short": "A perfectly symmetrical Zen temple",
+   "desc": "This is how a Zen temple looks when it was planned all at once. The gate, Buddha hall and teaching hall stand in one straight line, with covered walkways around, and all three are National Treasures. It is calm. If you have seen many temples and architecture does not move you, go straight to Inami.",
+   "do": [
+    {
+     "t": "Stand in the gate",
+     "x": "See how the three buildings stand in one line."
+    },
+    {
+     "t": "Buddha hall roof",
+     "x": "It is covered with sheets of lead, which is rare."
+    },
+    {
+     "t": "Teaching hall ceiling",
+     "x": "Look up to see the paintings of grasses and flowers by Kano Yasunobu."
+    }
+   ],
+   "eat": [],
+   "story": "The second Kaga lord, Maeda Toshinaga, had no son. He gave the power to his brother Toshitsune, thirty years younger, and built a castle in Takaoka, where he died in 1614. Toshitsune built this temple to remember him. The building took about twenty years and was finished for the 50th year after his death.",
+   "best": "Come on a weekday morning, when the yard is empty. Snow makes the even shapes stand out more.",
+   "tip": "Bring cash, because they do not take cards. Last entry is half an hour before closing. There is free Zen sitting on Sundays at 5:15.",
+   "skip": null,
+   "getThere": "It is about 10 minutes on foot from Takaoka station (高岡).",
+   "hours": "9:00-16:30, and in winter (10 December to 31 January) until 16:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "¥500",
+   "time": "about an hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "GLTJP: 瑞龍寺",
+     "url": "https://www.gltjp.com/ja/directory/item/12686/",
+     "lang": "ja"
+    },
+    {
+     "title": "瑞龍寺 (高岡市) - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%91%9E%E9%BE%8D%E5%AF%BA_(%E9%AB%98%E5%B2%A1%E5%B8%82)",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "temple"
+   ]
   },
   {
    "id": "kaga-yamanaka-onsen",
@@ -1428,7 +1476,6 @@
     36.24716,
     136.37284
    ],
-   "cat": "village",
    "art": "spring",
    "address": "石川県加賀市山中温泉湯の出町",
    "months": [
@@ -1452,12 +1499,12 @@
    "fame": 3,
    "fit": 4,
    "rank": 16,
-   "short": "Hot spring town beside a green gorge",
-   "desc": "A slow day in a small spa town: a cheap public bath, lacquerware shops, croquettes, old cafes and an easy path through the Kakusenkei gorge with a wooden bridge and a twisting purple one. If bathing naked with strangers isn't for you, come for the gorge.",
+   "short": "A hot spring town next to a green gorge",
+   "desc": "This is for a slow day in a small hot spring town. It has a cheap public bath, lacquer (shiny wood ware) shops, croquettes and old cafes. There is also an easy path through the Kakusenkei gorge, with a wooden bridge and a curved purple one. If bathing naked with strangers is not for you, come for the gorge.",
    "do": [
     {
      "t": "Kiku no Yu bath",
-     "x": "Separate buildings for men and women, ¥500, very deep. Bring a small towel; closed 2nd and 4th Tuesdays."
+     "x": "Men and women have separate buildings, ¥500, and the bath is very deep. Bring a small towel. Closed on the 2nd and 4th Tuesdays."
     },
     {
      "t": "Gorge path",
@@ -1465,28 +1512,28 @@
     },
     {
      "t": "Basho's House",
-     "x": "Matcha facing the garden. Closed Wednesdays."
+     "x": "Drink matcha (powdered green tea) facing the garden. Closed on Wednesdays."
     }
    ],
    "eat": [
     {
      "name": "Hot spring eggs",
      "local": "温泉たまご",
-     "x": "Buy eggs and cook them yourself in the spring water opposite the men's bath."
+     "x": "Buy eggs and cook them yourself in the spring water across from the men's bath."
     },
     {
-     "name": "Old-style coffee",
+     "name": "Old style coffee",
      "local": "芭蕉珈琲",
-     "x": "A cafe from 1966 with its own roasting and ice cream sodas."
+     "x": "A cafe from 1966 that roasts its own coffee and serves ice cream sodas."
     }
    ],
-   "story": "The spring is said to have been found 1,300 years ago. In 1689 the poet Matsuo Basho stopped on his great journey, counted it among Japan's three best springs and wrote of the water's scent. The bath takes its name, chrysanthemum, from that poem. Lacquer woodturning grew up alongside.",
-   "best": "November for autumn leaves, or midweek in spring. Evenings are lovely when the bathhouse is lit.",
-   "tip": "The bath water is hot, so drink something before and after. Stay overnight and the evening town is nearly yours.",
+   "story": "People say the spring was found 1,300 years ago. In 1689 the poet Matsuo Basho stopped here on his long journey. He named it one of the three best springs in Japan and wrote about the smell of the water. The bath is named after the chrysanthemum flower from that poem. Turning wood bowls for lacquer grew up here too.",
+   "best": "Come in November for autumn leaves, or in the middle of the week in spring. Evenings are lovely when the bathhouse is lit.",
+   "tip": "The bath water is hot, so drink something before and after. If you stay the night, the town in the evening is almost all yours.",
    "skip": null,
-   "getThere": "Hokutetsu bus, Yamanaka line, from Kaga-Onsen shinkansen station, about 35 minutes.",
+   "getThere": "Take the Hokutetsu bus, Yamanaka line, from Kaga-Onsen shinkansen station, about 35 minutes.",
    "hours": "Bathhouse 6:45-22:00",
-   "closed": "Public bath: 2nd and 4th Tuesdays",
+   "closed": "Public bath: the 2nd and 4th Tuesdays",
    "closedDays": [
     {
      "d": 2,
@@ -1519,20 +1566,24 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "spring",
+    "water"
+   ],
+   "why": "The gorge is at its best with November leaves."
   },
   {
-   "id": "toyama-glass-museum",
-   "en": "Toyama Glass Art Museum",
-   "local": "富山市ガラス美術館",
-   "he": "מוזיאון הזכוכית של טויאמה",
+   "id": "takaoka-daibutsu-kanayamachi",
+   "en": "Takaoka Great Buddha and Kanayamachi",
+   "local": "高岡大仏・金屋町",
+   "he": "טאקאוקה: הבודהה היפה ורחוב היוצקים",
    "ll": [
-    36.68835,
-    137.21494
+    36.74557,
+    137.01712
    ],
-   "cat": "art",
-   "art": "museum",
-   "address": "富山県富山市西町5-1",
+   "art": "palace",
+   "address": "富山県高岡市大手町11-29",
    "months": [
     1,
     2,
@@ -1547,80 +1598,159 @@
     11,
     12
    ],
-   "rain": true,
+   "rain": false,
    "quiet": true,
    "free": false,
-   "amount": 200,
+   "amount": 300,
    "fame": 2,
    "fit": 4,
    "rank": 17,
-   "short": "Glass art in a Kengo Kuma building",
-   "desc": "A surprise in a city few people dream about. Art glass sits in the TOYAMA Kirari building, designed by Kengo Kuma's office with partners and shared with the city library. A good stop between Kanazawa and the mountains, with time to sit among the bookshelves.",
+   "short": "A bronze Buddha and a metal workers' street",
+   "desc": "A green bronze Buddha, about 7.5 metres tall, sits in a normal neighbourhood. It is smaller than the one in Nara, but people say its face is very fine. Fifteen minutes away, Kanayamachi is a narrow stone street of houses with wooden screens and copper and iron shops. It is a simple, pleasant town.",
    "do": [
     {
-     "t": "Start at the top",
-     "x": "The sixth floor Glass Art Garden has large, twisting, strongly coloured works by Dale Chihuly."
+     "t": "Under the Buddha",
+     "x": "Walk around it, then go down to the painted passage with the burned head of an older statue."
     },
     {
-     "t": "Permanent collection",
-     "x": "Art glass from the fifties on, including artists who studied here. ¥200."
+     "t": "Stone street",
+     "x": "Look for small metal shapes set in the paving. There are hearts."
     },
     {
-     "t": "Look at the building",
-     "x": "From the escalators you see the slanting atrium and timber panels."
+     "t": "Cast some tin",
+     "x": "At the Rizaburo foundry (a metal workshop), shape a sand mould and pour a small dish."
     }
    ],
    "eat": [],
-   "story": "Toyama has been known for centuries for its travelling medicine sellers, which gave rise to an industry of small glass bottles. After the war it declined, and in 1985 the city set out to revive glass with courses, a school for glass artists and studios. The museum opened in 2015.",
-   "best": "Friday afternoon, when it stays open late and is quieter.",
-   "tip": "It closes on the first and third Wednesday of the month, easy to miss when counting weeks.",
+   "story": "Maeda Toshinaga built a castle here in 1609. Two years later he invited seven metal casters and gave them land across the river, because of the danger of fire. They started with pots and pans and moved on to copper. The wooden Buddha burned twice, so a metal one was made, finished in 1933.",
+   "best": "Go on a weekday morning. The passage under the Buddha is open 6:00-18:00.",
+   "tip": "Do it on the same day as Zuiryuji, because both are in Takaoka. There is also a small casting museum for ¥300.",
    "skip": null,
-   "getThere": "About 12 minutes by tram from Toyama station to Grand Plaza-mae (グランドプラザ前), then 2 minutes on foot.",
-   "hours": "9:30-18:00, Friday and Saturday to 20:00",
-   "closed": "1st and 3rd Wednesday of the month, and around New Year",
-   "closedDays": [
-    {
-     "d": 3,
-     "n": [
-      1,
-      3
-     ]
-    }
-   ],
-   "price": "Permanent collection ¥200",
-   "time": "1 to 2 hours",
+   "getThere": "It is about 10 minutes on foot from Takaoka station to the Buddha, and then about 15 minutes to Kanayamachi.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "For the Buddha you give what you want, the casting museum costs ¥300",
+   "time": null,
    "warn": null,
    "sources": [
     {
-     "title": "るるぶ: 富山市ガラス美術館",
-     "url": "https://rurubu.jp/andmore/spot/80089676",
+     "title": "nippon.com: 高岡大仏と金屋町",
+     "url": "https://www.nippon.com/ja/guide-to-japan/gu900180/",
      "lang": "ja"
     },
     {
-     "title": "富山市ガラス美術館 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%B8%82%E3%82%AC%E3%83%A9%E3%82%B9%E7%BE%8E%E8%A1%93%E9%A4%A8",
+     "title": "まっぷる: 高岡",
+     "url": "https://www.mapple.net/article/71334/",
      "lang": "ja"
     },
     {
-     "title": "TOYAMAキラリ - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/TOYAMA%E3%82%AD%E3%83%A9%E3%83%AA",
+     "title": "高岡大仏 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/高岡大仏",
      "lang": "ja"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "temple",
+    "village"
+   ]
+  },
+  {
+   "id": "fukui-ichijodani",
+   "en": "Ichijodani Asakura ruins",
+   "local": "一乗谷朝倉氏遺跡",
+   "he": "איצ׳יג׳ודאני, עיר שנקברה בעמק",
+   "ll": [
+    35.99871,
+    136.29343
+   ],
+   "art": "palace",
+   "address": "福井県福井市城戸ノ内町28-37",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 330,
+   "fame": 3,
+   "fit": 4,
+   "rank": 18,
+   "short": "A lost castle town with a rebuilt street",
+   "desc": "This is a narrow valley with a river and hills on both sides. A street of samurai and merchant houses has been built again on the old bases that were dug up. Across the river are the remains of the lord's home and four stone gardens. It is history for your imagination, and there is no shining castle.",
+   "do": [
+    {
+     "t": "The rebuilt street",
+     "x": "Start here, walk between the walls and look into the houses."
+    },
+    {
+     "t": "The lone gate",
+     "x": "Cross the river to the wooden gate of the lord's home, which stands alone in the grass."
+    },
+    {
+     "t": "The stone gardens",
+     "x": "Climb to the Yudono garden and look over the valley."
+    }
+   ],
+   "eat": [],
+   "story": "The Asakura family ruled the Echizen area from here and built a lively town. In 1573 the war lord Oda Nobunaga beat them. His army burned the valley for three days and nights, and the lord killed himself. The land became rice fields, and digging since 1967 has shown a whole town.",
+   "best": "Go on a weekday in April, May or November. The street is open 9:00-17:00, last entry 16:30.",
+   "tip": "Buses do not come often, so take a photo of the times back as soon as you get off.",
+   "skip": null,
+   "getThere": "Take the Keifuku bus, Ichijo Togo line, from Fukui station, about 28 minutes. By train, go to Ichijodani station and walk 15 to 20 minutes.",
+   "hours": null,
+   "closed": "Rebuilt street: from 28 December to 4 January",
+   "closedDays": [],
+   "price": "Rebuilt street ¥330",
+   "time": "about an hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "るるぶ: 一乗谷朝倉氏遺跡",
+     "url": "https://rurubu.jp/andmore/spot/80017223",
+     "lang": "ja"
+    },
+    {
+     "title": "るるぶ: 復原町並",
+     "url": "https://rurubu.jp/andmore/spot/80017172",
+     "lang": "ja"
+    },
+    {
+     "title": "福いろ: 一乗谷朝倉氏遺跡へのアクセス",
+     "url": "https://fuku-iro.jp/feature/3",
+     "lang": "ja"
+    },
+    {
+     "title": "一乗谷朝倉氏遺跡 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/一乗谷朝倉氏遺跡",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "history"
+   ]
   },
   {
    "id": "fukui-washi",
    "en": "Echizen Washi Village",
    "local": "越前和紙の里",
-   "he": "כפר הנייר של אצ'יזן",
+   "he": "כפר הנייר של אצ׳יזן",
    "ll": [
     35.91032,
     136.24618
    ],
-   "cat": "workshop",
    "art": "museum",
    "address": "福井県越前市",
    "months": [
@@ -1641,31 +1771,31 @@
    "amount": 600,
    "fame": 2,
    "fit": 4,
-   "rank": 18,
+   "rank": 19,
    "short": "Make your own sheet of Japanese paper",
-   "desc": "A valley of papermaking workshops where you make a sheet yourself and visit the shrine of the paper goddess. It is not action packed. The pleasure is seeing how much work goes into one sheet, and it packs flat in your suitcase.",
+   "desc": "This is a valley of paper making workshops where you make a sheet yourself and visit the shrine of the paper goddess. It is not full of action. The fun is seeing how much work goes into one sheet, and it lies flat in your suitcase.",
    "do": [
     {
      "t": "Papyrus-kan workshop",
-     "x": "Free entry. From ¥600, 20 to 40 minutes with staff helping; fans and lampshades too."
+     "x": "It is free to enter. From ¥600, 20 to 40 minutes with staff helping you. You can also make fans and lamp covers."
     },
     {
      "t": "Udatsu workshop",
-     "x": "Watch a craftsperson make a large sheet. A combined ticket with the paper museum is ¥200."
+     "x": "Watch a craft worker make a large sheet. One ticket with the paper museum is ¥200."
     },
     {
      "t": "Okamoto Otaki Shrine",
-     "x": "Climb to the lower building and look at its curving roof."
+     "x": "Climb to the lower building and look at its curved roof."
     }
    ],
    "eat": [],
-   "story": "Legend says that about 1,500 years ago a beautiful woman appeared upstream and taught villagers, short of farmland, to make paper. She is worshipped as Kawakami Gozen. Echizen paper served nobles and officials, and the Meiji government printed its first banknotes on it in 1868.",
-   "best": "A weekday morning, but not Tuesday.",
-   "tip": "Start with the workshop: your sheet needs drying, so visit the museum and shrine meanwhile. Bring a snack, as food nearby is uncertain.",
+   "story": "A story says that about 1,500 years ago a beautiful woman appeared up the river. The villagers had little land for farming, and she taught them to make paper. People pray to her as Kawakami Gozen. Echizen paper was used by nobles and officials, and in 1868 the Meiji government printed its first paper money on it.",
+   "best": "Go on a weekday morning, but not on a Tuesday.",
+   "tip": "Start with the workshop, because your sheet needs time to dry, and visit the museum and shrine while you wait. Bring a snack, because you may not find food nearby.",
    "skip": null,
-   "getThere": "From Takefu station (not Echizen-Takefu), Fukutetsu bus, Nanetsu or Ikeda line, about 30 minutes to 和紙の里, then 3 minutes on foot.",
+   "getThere": "From Takefu station (not Echizen-Takefu), take the Fukutetsu bus, Nanetsu or Ikeda line, about 30 minutes to 和紙の里. Then walk 3 minutes.",
    "hours": "9:00-16:00",
-   "closed": "Tuesdays (open if a holiday)",
+   "closed": "Tuesdays (open if Tuesday is a holiday)",
    "closedDays": [
     {
      "d": 2
@@ -1698,7 +1828,11 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "workshop",
+    "museum"
+   ]
   },
   {
    "id": "inami-woodcarving",
@@ -1709,7 +1843,6 @@
     36.55859,
     136.97224
    ],
-   "cat": "village",
    "art": "village",
    "address": "富山県南砺市井波",
    "months": [
@@ -1727,37 +1860,37 @@
    "amount": 500,
    "fame": 2,
    "fit": 5,
-   "rank": 19,
-   "short": "A street of woodcarving studios and temple",
-   "desc": "A town with about 300 woodcarvers. On stone-paved Yokamachi street you peer into studios and spot carvings in odd places, even on bus stop signs and phone booths. There is no single big sight, and that is fine: walk slowly and ask before photographing a carver.",
+   "rank": 20,
+   "short": "A street of wood carving studios and a temple",
+   "desc": "This town has about 300 wood carvers. On Yokamachi street, paved with stone, you look into studios and find carvings in strange places, even on bus stop signs and phone booths. There is no one big sight, and that is fine. Walk slowly and ask before you take a photo of a carver.",
    "do": [
     {
      "t": "Zuisenji Temple",
-     "x": "At the top of the street, 9:00-16:30, ¥500. Follow the carvings on the gate's beams."
+     "x": "It is at the top of the street, 9:00-16:30, ¥500. Follow the carvings on the beams of the gate."
     },
     {
-     "t": "Woodcarving hall",
-     "x": "Large works up close, free. Open every day except 1 January."
+     "t": "Wood carving hall",
+     "x": "See large works from close, for free. It is open every day except 1 January."
     },
     {
      "t": "Carve something",
-     "x": "At Soyukan, sessions from half an hour. Closed 2nd and 4th Wednesdays."
+     "x": "At Soyukan, sessions start from half an hour. Closed on the 2nd and 4th Wednesdays."
     }
    ],
    "eat": [
     {
      "name": "Chiffon cake and coffee",
      "local": "シフォンケーキ",
-     "x": "At Gallery Zuian, 10:00-17:00, closed Wednesdays. Cake ¥400, ¥850 with coffee."
+     "x": "At Gallery Zuian, 10:00-17:00, closed on Wednesdays. The cake is ¥400, or ¥850 with coffee."
     }
    ],
-   "story": "Founded in 1390, the temple was ringed with stone walls in the 16th century as an Ikko-ikki stronghold, and burned repeatedly. For an 18th century rebuild, Kyoto's Honganji sent the carver Maekawa Sanshiro, and local carpenters learned from him. The craft still makes transom panels and festival lion heads.",
-   "best": "A weekday during working hours, when the studios are busy. Some places close on Wednesday.",
-   "tip": "A two-day hop-on pass for the bus line from Takaoka costs ¥1,800. Listen for chisels in the side streets.",
-   "skip": "The nearby sweetfish restaurant Ayu no Sho, about ¥5,000 a meal. It isn't why you came.",
-   "getThere": "Kaetsunou bus from Takaoka or Shin-Takaoka, about an hour, to 井波中央. From Kanazawa, Nanto bus, 65 to 80 minutes, to 瑞泉寺口.",
+   "story": "The temple was started in 1390. In the 16th century it got stone walls, as a fort of the Ikko-ikki (farmers and believers who fought the lords). It burned again and again. When it was rebuilt in the 18th century, Honganji temple in Kyoto sent the carver Maekawa Sanshiro, and local builders learned from him. The craft still makes carved panels above doors and lion heads for festivals.",
+   "best": "Go on a weekday in working hours, when the studios are busy. Some places close on Wednesday.",
+   "tip": "A two day ticket to get on and off the bus line from Takaoka costs ¥1,800. Listen for the sound of carving tools in the side streets.",
+   "skip": "Skip the nearby sweetfish restaurant Ayu no Sho, about ¥5,000 a meal. It is not why you came.",
+   "getThere": "Take the Kaetsunou bus from Takaoka or Shin-Takaoka, about an hour, to 井波中央. From Kanazawa, take the Nanto bus, 65 to 80 minutes, to 瑞泉寺口.",
    "hours": null,
-   "closed": "Soyukan: 2nd and 4th Wednesdays. Gallery Zuian: Wednesdays",
+   "closed": "Soyukan: the 2nd and 4th Wednesdays. Gallery Zuian: Wednesdays",
    "closedDays": [
     {
      "d": 3,
@@ -1791,89 +1924,11 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "takaoka-daibutsu-kanayamachi",
-   "en": "Takaoka Great Buddha and Kanayamachi",
-   "local": "高岡大仏・金屋町",
-   "he": "טאקאוקה: הבודהה היפה ורחוב היוצקים",
-   "ll": [
-    36.74557,
-    137.01712
-   ],
-   "cat": "village",
-   "art": "palace",
-   "address": "富山県高岡市大手町11-29",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": false,
-   "amount": 300,
-   "fame": 2,
-   "fit": 4,
-   "rank": 20,
-   "short": "A bronze Buddha and a metalworkers' street",
-   "desc": "A green bronze Buddha, about 7.5 metres, sits in an ordinary neighbourhood, smaller than Nara's but with a face considered especially fine. A quarter of an hour away, Kanayamachi is a narrow stone street of latticed houses with copper and iron shops. An unshowy, pleasant town.",
-   "do": [
-    {
-     "t": "Under the Buddha",
-     "x": "Walk around it, then go down to the painted corridor with the burnt head of an earlier statue."
-    },
-    {
-     "t": "Stone street",
-     "x": "Hunt for little metal shapes set in the paving. There are hearts."
-    },
-    {
-     "t": "Cast some tin",
-     "x": "At the Rizaburo foundry, carve a sand mould and pour a small dish."
-    }
-   ],
-   "eat": [],
-   "story": "Maeda Toshinaga built a castle here in 1609, and two years later invited seven metal casters, giving them land across the river because of fire risk. They began with pots and pans and moved on to copper. The wooden Buddha burned twice, so a metal one was cast, finished in 1933.",
-   "best": "A weekday morning. The corridor under the Buddha is open 6:00-18:00.",
-   "tip": "Do it the same day as Zuiryuji, both are in Takaoka. There is also a small casting museum for ¥300.",
-   "skip": null,
-   "getThere": "About 10 minutes on foot from Takaoka station to the Buddha, then about 15 minutes to Kanayamachi.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": "Buddha by donation, casting museum ¥300",
-   "time": null,
-   "warn": null,
-   "sources": [
-    {
-     "title": "nippon.com: 高岡大仏と金屋町",
-     "url": "https://www.nippon.com/ja/guide-to-japan/gu900180/",
-     "lang": "ja"
-    },
-    {
-     "title": "まっぷる: 高岡",
-     "url": "https://www.mapple.net/article/71334/",
-     "lang": "ja"
-    },
-    {
-     "title": "高岡大仏 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/高岡大仏",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "village",
+    "workshop"
+   ]
   },
   {
    "id": "sabae-glasses",
@@ -1884,7 +1939,6 @@
     35.94277,
     136.19885
    ],
-   "cat": "workshop",
    "art": "museum",
    "address": "福井県鯖江市新横江2-3-4",
    "months": [
@@ -1907,29 +1961,29 @@
    "fame": 2,
    "fit": 3,
    "rank": 21,
-   "short": "Free spectacles museum, shop and workshop",
-   "desc": "Sabae is at the heart of Japan's eyeglass frame industry. One building, with giant glasses on the front, holds a small museum, a shop with about 3,000 local frames, a cafe and a workshop. Great if you wear glasses; otherwise a one-hour stop.",
+   "short": "Free glasses museum, shop and workshop",
+   "desc": "Sabae is the heart of the eyeglass frame industry in Japan. One building, with giant glasses on the front, has a small museum, a shop with about 3,000 local frames, a cafe and a workshop. It is great if you wear glasses. If not, it is a one hour stop.",
    "do": [
     {
      "t": "The museum",
-     "x": "Tools and frames from the Edo period to now, showing how hinges and frames were made by hand."
+     "x": "Tools and frames from the Edo period until now show how hinges and frames were made by hand."
     },
     {
      "t": "The shop",
-     "x": "Try on lots; fitting is done on the spot."
+     "x": "Try on as many as you like. They fit them to your face on the spot."
     },
     {
      "t": "Workshop",
-     "x": "An hour for a keyring, or 4 to 6 hours to make your own glasses. Book ahead."
+     "x": "Spend an hour to make a key ring, or 4 to 6 hours to make your own glasses. Book before."
     }
    ],
    "eat": [],
-   "story": "Long Hokuriku winters left farmers without work, and in the early 20th century they began making spectacles at home. The skill passed between families, and the town became one long chain, each workshop doing a single step. Today most frames made in Japan come from Fukui Prefecture.",
-   "best": "A weekday or Saturday, not Wednesday. The museum and workshop close at 17:00.",
-   "tip": "You can order lenses in the shop, so bring your prescription.",
+   "story": "Farmers had no work in the long Hokuriku winters, and early in the 20th century they started to make glasses at home. The skill passed from family to family, and the town became one long chain, where each workshop does one step. Today most frames made in Japan come from Fukui Prefecture.",
+   "best": "Go on a weekday or a Saturday, not on a Wednesday. The museum and workshop close at 17:00.",
+   "tip": "You can order lenses in the shop, so bring your prescription (the paper with your eye numbers).",
    "skip": null,
-   "getThere": "About 10 minutes on foot from Sabae station on the Hapi-line Fukui.",
-   "hours": "10:00-19:00, museum and workshop to 17:00",
+   "getThere": "It is about 10 minutes on foot from Sabae station on the Hapi-line Fukui.",
+   "hours": "10:00-19:00, museum and workshop until 17:00",
    "closed": "Wednesdays",
    "closedDays": [
     {
@@ -1958,14 +2012,19 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "museum",
+    "workshop",
+    "shopping"
+   ]
   }
  ],
  "routes": [
   {
    "id": "kanazawa-one-day",
    "title": "One day in Kanazawa",
-   "summary": "Garden in the morning, market lunch, tea quarter in the afternoon",
+   "summary": "The garden in the morning, lunch at the market and the tea quarter in the afternoon",
    "months": [
     1,
     2,
@@ -1979,7 +2038,7 @@
    "days": [
     {
      "title": "Garden, market, tea houses",
-     "text": "Start early at Kenrokuen, in winter during the free hours. Lunch at Omicho Market, about 1.5 kilometres away. In the afternoon, book a gold leaf workshop in Higashi Chaya and stay for the lanterns. Don't plan tea at Isshou on a Monday or Tuesday.",
+     "text": "Start early at Kenrokuen garden, and in winter come in the free hours. Eat lunch at Omicho Market, about 1.5 kilometres away. In the afternoon, book a gold leaf workshop in Higashi Chaya and stay to see the lanterns. Do not plan tea at Isshou on a Monday or Tuesday.",
      "stops": [
       "kanazawa-higashi-chaya",
       "kanazawa-kenrokuen",
@@ -1991,7 +2050,7 @@
   {
    "id": "kanazawa-rain",
    "title": "A rainy day in Kanazawa",
-   "summary": "Museums and quiet, all close together. Not on a Monday",
+   "summary": "Museums and quiet, all close to each other. Not on a Monday",
    "months": [
     1,
     2,
@@ -2000,8 +2059,8 @@
    ],
    "days": [
     {
-     "title": "Art and stillness",
-     "text": "Early lunch at the covered market, bus to the Suzuki Museum, then a short walk to the 21st Century Museum, open to 20:00 on Fridays and Saturdays. It closes from 6 May 2027 to around March 2028, so then stick to Suzuki and the market.",
+     "title": "Art and quiet",
+     "text": "Eat an early lunch at the covered market and take a bus to the Suzuki Museum. Then walk a short way to the 21st Century Museum, open until 20:00 on Fridays and Saturdays. It closes from 6 May 2027 to around March 2028, so in that time stay with Suzuki and the market.",
      "stops": [
       "kanazawa-21museum",
       "kanazawa-suzuki",
@@ -2013,7 +2072,7 @@
   {
    "id": "kanazawa-two-days",
    "title": "Kanazawa and Eiheiji",
-   "summary": "A castle and samurai day, then Zen in the forest",
+   "summary": "A day of castle and samurai, then Zen in the forest",
    "months": [
     4,
     5,
@@ -2025,7 +2084,7 @@
    "days": [
     {
      "title": "Castle and samurai",
-     "text": "Kenrokuen in the free morning hours, cross to the castle, then in the afternoon head about a kilometre west to Nagamachi. The Nomura house closes at 16:30 or 17:30, depending on the season.",
+     "text": "See Kenrokuen in the free morning hours and cross to the castle. In the afternoon walk about a kilometre west to Nagamachi. The Nomura house closes at 16:30 or 17:30, depending on the season.",
      "stops": [
       "kanazawa-castle",
       "kanazawa-kenrokuen",
@@ -2034,7 +2093,7 @@
     },
     {
      "title": "Eiheiji",
-     "text": "Shinkansen to Fukui, then the direct bus, about half an hour. The first weekday bus leaves at 9:50 and the last one back at 16:20. Temple, soba on the street below, and home. Don't squeeze in another sight.",
+     "text": "Take the shinkansen to Fukui, then the direct bus, about half an hour. The first weekday bus leaves at 9:50 and the last one back is at 16:20. See the temple, eat soba on the street below and go home. Do not try to fit in another sight.",
      "stops": [
       "fukui-eiheiji"
      ]
@@ -2043,8 +2102,8 @@
   },
   {
    "id": "kanazawa-toyama-villages",
-   "title": "Toyama: Zen, wood and thatch",
-   "summary": "Two quiet days based in Takaoka or Kanazawa",
+   "title": "Toyama: Zen, wood and straw roofs",
+   "summary": "Two quiet days with a base in Takaoka or Kanazawa",
    "months": [
     4,
     5,
@@ -2055,8 +2114,8 @@
    ],
    "days": [
     {
-     "title": "Temple and carvers",
-     "text": "Zuiryuji at its 9:00 opening, then the Kaetsunou bus from Takaoka to Inami, about an hour, getting off at Inami-chuo. Avoid Wednesdays, when some places in Inami are closed.",
+     "title": "Temple and wood carvers",
+     "text": "Be at Zuiryuji temple when it opens at 9:00. Then take the Kaetsunou bus from Takaoka to Inami, about an hour, and get off at Inami-chuo. Do not go on a Wednesday, when some places in Inami are closed.",
      "stops": [
       "inami-woodcarving",
       "takaoka-zuiryuji"
@@ -2064,7 +2123,7 @@
     },
     {
      "title": "Ainokura",
-     "text": "Take the World Heritage bus from Takaoka to Ainokura. Spend an hour or two in the village and, if it works out, stop at Suganuma. Check return times in advance.",
+     "text": "Take the World Heritage bus from Takaoka to Ainokura. Spend an hour or two in the village and, if the times work, stop at Suganuma too. Check the times back before you go.",
      "stops": [
       "gokayama-ainokura"
      ]
@@ -2097,6 +2156,78 @@
    "title": "輪島朝市 - Wikipedia",
    "url": "https://ja.wikipedia.org/wiki/輪島朝市",
    "lang": "ja"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Tripadvisor: Things to do in Kanazawa",
+   "url": "https://www.tripadvisor.co.uk/Attractions-g298115-Activities-Kanazawa_Ishikawa_Prefecture_Hokuriku_Chubu.html"
+  },
+  {
+   "title": "Japan Guide: Chubu region",
+   "url": "https://www.japan-guide.com/list/e1104.html"
+  },
+  {
+   "title": "Trip.com: Best things to do in Kanazawa",
+   "url": "https://uk.trip.com/toplist/tripbest/kanazawa-100000001735"
+  },
+  {
+   "title": "Kanazawa City: 2025 tourism survey report",
+   "url": "https://www4.city.kanazawa.lg.jp/material/files/group/32/kankouchousakekkahoukokusho2025.pdf"
+  },
+  {
+   "title": "Tripadvisor: Kanazawa",
+   "url": "https://www.tripadvisor.com/298115"
+  }
+ ],
+ "months": [
+  {
+   "adj": 0,
+   "text": "Cold and very wet, with snow. Gardens and temples look beautiful under it."
+  },
+  {
+   "adj": 0,
+   "text": "Chilly, with sleet or snow. Winter crab is in the markets."
+  },
+  {
+   "adj": 0,
+   "text": "Getting milder, with changeable skies. Bring an umbrella."
+  },
+  {
+   "adj": 0,
+   "text": "Mild and pleasant. Cherry blossom fills Kenrokuen early in the month."
+  },
+  {
+   "adj": 0,
+   "text": "Warm, fairly dry and green. Golden Week is very crowded."
+  },
+  {
+   "adj": 0,
+   "text": "A city festival early on, then the rainy season begins."
+  },
+  {
+   "adj": 0,
+   "text": "Rainy season, then real heat. The air is heavy and sticky."
+  },
+  {
+   "adj": 0,
+   "text": "Very hot and humid. Plan indoor breaks in the afternoon."
+  },
+  {
+   "adj": 0,
+   "text": "Still humid and rainy, with storms. It eases late in the month."
+  },
+  {
+   "adj": 0,
+   "text": "Comfortable temperatures with some showers. Good for walking."
+  },
+  {
+   "adj": 0,
+   "text": "Beautiful autumn leaves and crab season, but it rains often."
+  },
+  {
+   "adj": 0,
+   "text": "The wettest month, cold and grey, with thunder and early snow."
   }
  ]
 }

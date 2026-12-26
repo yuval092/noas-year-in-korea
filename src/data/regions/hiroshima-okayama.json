@@ -9,9 +9,9 @@
   34.55,
   133.1
  ],
- "tagline": "Memory, a gate in the sea, canals and quiet Inland Sea towns",
- "intro": "Japan's Inland Sea coast has a museum you will not forget, a shrine on the water, griddle food and oysters, and towns time passed by. Trains are good and most places flat. Three days cover one side, five cover both.",
- "weather": "April, May, October and November are best. June and July are very wet, August hits about 33°C and humid, winter is cool and dry.",
+ "tagline": "A place of memory, a gate in the sea, canals and quiet towns on the Inland Sea",
+ "intro": "The coast of Japan's Inland Sea has a museum you will not forget and a shrine on the water. It has oysters, food cooked on a griddle (a hot metal plate), and old towns that time passed by. Trains are good and most places are flat. Three days are enough for one side, and five days cover both.",
+ "weather": "Spring and autumn are best. June and July are very wet, August is very hot, and winter is cool and dry.",
  "climate": [
   [
    9.9,
@@ -75,87 +75,174 @@
   ]
  ],
  "station": {
-  "name": "הירושימה",
-  "url": "https://en.wikipedia.org/wiki/Hiroshima"
+  "name": "Hiroshima, 1991-2020",
+  "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=67&block_no=47765&year=&month=&day=&view="
  },
  "getThere": [
   {
    "from": "Seoul",
-   "how": "Fly from Incheon to Hiroshima Airport, then take the limousine bus to the city centre."
+   "how": "Fly from Incheon to Hiroshima Airport. Then take the limousine bus (airport bus) to the city centre."
   },
   {
    "from": "Tokyo or Osaka",
-   "how": "Shinkansen to Okayama or Hiroshima Station."
+   "how": "Take the Shinkansen (fast train) to Okayama Station or Hiroshima Station."
   }
  ],
- "getAround": "JR trains link the towns, or Shinkansen when rushed. Hiroshima and Okayama have trams. Ferries go to Miyajima and Okunoshima, a bus runs from Fukuyama to Tomonoura, and an express bus or the Kure Line reaches Takehara.",
+ "getAround": "JR trains connect the towns, and you can take the Shinkansen (fast train) when you are in a hurry. Hiroshima and Okayama have trams. Ferries go to Miyajima and Okunoshima. A bus runs from Fukuyama to Tomonoura, and you can get to Takehara by express bus or on the Kure Line.",
  "stay": [
   {
    "area": "Hiroshima, between Hondori and Peace Park",
-   "why": "Central, well lit, lots of food and near trams. Avoid picking your street in the Nagarekawa nightlife district."
+   "why": "It is central and well lit, with lots of food and trams nearby. Try not to choose a street in Nagarekawa, the nightlife district."
   },
   {
    "area": "Near Okayama Station",
-   "why": "Easy base for Kurashiki, Imbe and Kojima, with a short ride back in the evening."
+   "why": "This is an easy base for Kurashiki, Imbe and Kojima. The ride back in the evening is short."
   },
   {
    "area": "Kurashiki, by the station",
-   "why": "For one night, to see the canal lit up after the day trippers leave."
+   "why": "Stay one night here, so you can see the canal lit up after the day visitors leave."
   }
  ],
  "food": [
   {
    "name": "Hiroshima okonomiyaki",
    "local": "広島風お好み焼き",
-   "text": "Layers of crepe, cabbage, noodles and egg. Sit at the counter and eat off the griddle."
+   "text": "This is a savoury pancake with layers of thin crepe, cabbage, noodles and egg. Sit at the counter and eat straight from the griddle (the hot metal plate)."
   },
   {
    "name": "Oysters",
    "local": "牡蠣",
-   "text": "From the Inland Sea, grilled or fried. Winter is their season."
+   "text": "They come from the Inland Sea and are grilled or fried. Winter is their season."
   },
   {
    "name": "Anago-meshi",
    "local": "あなご飯",
-   "text": "Conger eel on rice, the dish of Miyajimaguchi."
+   "text": "This is conger eel (a sea eel) on rice. It is the special dish of Miyajimaguchi."
   },
   {
    "name": "Demi-glace katsudon",
    "local": "デミカツ丼",
-   "text": "Okayama's version: pork cutlet on rice with dark sauce instead of egg. Born in the city in 1931."
+   "text": "Okayama makes its own version, a fried pork cutlet on rice with a dark sauce instead of egg. It started in the city in 1931."
   },
   {
    "name": "Kakioko",
    "local": "カキオコ",
-   "text": "A savoury pancake full of oysters from Hinase in Bizen, mainly late October to March."
+   "text": "A savoury pancake full of oysters from Hinase in Bizen. You can get it mainly from late October to March."
   },
   {
    "name": "Onomichi ramen",
    "local": "尾道ラーメン",
-   "text": "Soy-flavoured broth, flat noodles and chopped pork fat."
+   "text": "Noodle soup with a soy-flavoured broth, flat noodles and small pieces of pork fat."
   }
  ],
  "places": [
   {
+   "id": "hiroshima-peace-park",
+   "en": "Hiroshima Peace Memorial Park and Museum",
+   "local": "広島平和記念公園・平和記念資料館",
+   "he": "פארק ומוזיאון השלום",
+   "ll": [
+    34.39155,
+    132.4531
+   ],
+   "art": "museum",
+   "address": "広島県広島市中区中島町1-2",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 200,
+   "fame": 5,
+   "fit": 5,
+   "rank": 1,
+   "short": "The A-bomb Dome, the park and the museum",
+   "desc": "Here you see the ruined dome, the park and a museum about what happened to people on 6 August 1945. The main exhibition follows real people through their bodies, clothes and things. It is hard to see, and it is the reason to come to Hiroshima. Do not plan anything serious afterwards.",
+   "do": [
+    {
+     "t": "See the dome from the river",
+     "x": "Walk around the ruin from outside first. A sign nearby shows how the building looked before."
+    },
+    {
+     "t": "See the straight line to the museum",
+     "x": "Stand at the arched memorial and look back. The flame, the arch and the dome stand in one line."
+    },
+    {
+     "t": "Visit the museum",
+     "x": "Start in the east wing and continue to the main building. You can skip some text and stop by the objects."
+    }
+   ],
+   "eat": [],
+   "story": "The building with the dome opened in 1915 as an exhibition hall, and Czech architect Jan Letzel designed it. The bomb exploded in the air about 150 metres away, so the frame stayed standing. A schoolgirl wrote in her diary that only this ruin would keep telling the story, and her words started a petition. The city voted to keep it in 1966.",
+   "best": "Come when it opens at 7:30, or near closing time. You need an online ticket for the first hour, and in winter also for 16:30-17:30. On 6 August there is a ceremony and it is crowded.",
+   "tip": "Give the museum at least two hours. At midday it is very crowded, and sometimes they limit entry.",
+   "skip": "Do not squeeze this visit between two other places. If today is not the right day, the park, the dome and the memorials alone give you a lot.",
+   "getThere": "Take the tram from Hiroshima Station to Genbaku Dome-mae (原爆ドーム前). From there everything is a flat walk.",
+   "hours": "It opens at 7:30. It closes at 18:00 from December to February, 19:00 from March to July and September to November, and 20:00 in August. Last entry is half an hour before closing.",
+   "closed": "30-31 December, and 15-20 February 2027",
+   "closedDays": [],
+   "price": "The museum is ¥200 for an adult, and the park is free",
+   "time": "3 hours with the park",
+   "warn": null,
+   "sources": [
+    {
+     "title": "広島平和記念資料館",
+     "url": "https://hpmmuseum.jp/",
+     "lang": "ja"
+    },
+    {
+     "title": "原爆ドーム - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0",
+     "lang": "ja"
+    },
+    {
+     "title": "広島平和記念資料館 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E8%B3%87%E6%96%99%E9%A4%A8",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://hpmmuseum.jp/",
+    "title": "広島平和記念資料館"
+   },
+   "cats": [
+    "history",
+    "museum"
+   ]
+  },
+  {
    "id": "hiroshima-miyajima",
    "en": "Itsukushima Shrine, Miyajima",
    "local": "厳島神社（宮島）",
-   "he": "מקדש איצוקושימה, האי מיאג'ימה",
+   "he": "מקדש איצוקושימה, האי מיאג׳ימה",
    "ll": [
     34.29653,
     132.31901
    ],
-   "cat": "history",
    "art": "palace",
    "address": "広島県廿日市市宮島町",
    "months": [
+    1,
+    2,
     3,
     4,
     5,
     10,
     11,
-    1,
-    2,
     12
    ],
    "rain": false,
@@ -164,49 +251,49 @@
    "amount": 300,
    "fame": 5,
    "fit": 4,
-   "rank": 1,
-   "short": "Shrine on the water, deer and oysters",
-   "desc": "A shrine standing on the sea, a red gate offshore, and an island with deer and a food street. It is the best known picture of the area and feels like it at noon, but go anyway: the shrine floats at high tide, and at low tide you walk to the gate.",
+   "rank": 2,
+   "short": "A shrine on the water, deer and oysters",
+   "desc": "There is a shrine standing on the sea, a red gate in the water, and an island with deer and a food street. It is the most famous picture of this area, and at noon it feels like it. Go anyway, because the shrine floats at high tide, and at low tide you can walk to the gate.",
    "do": [
     {
-     "t": "The corridors",
-     "x": "Pay to enter and walk one way through the halls, pausing at the stage facing the gate."
+     "t": "Walk the corridors",
+     "x": "You pay to enter, and you walk one way through the halls. Stop at the stage that faces the gate."
     },
     {
-     "t": "The gate at low tide",
-     "x": "When the water is below about 100 cm, walk onto the sand and look up at the pillars."
+     "t": "Go to the gate at low tide",
+     "x": "When the water is lower than about 100 cm, walk onto the sand. Look up at the pillars."
     },
     {
-     "t": "Omotesando street",
-     "x": "Try momiji manju hot from the mould, and look at the wooden rice paddles, the island's oldest souvenir."
+     "t": "Walk Omotesando street",
+     "x": "Try momiji manju (a small cake) hot from the mould. Look at the wooden rice paddles, the island's oldest souvenir."
     }
    ],
    "eat": [
     {
      "name": "Anago-meshi",
      "local": "あなご飯",
-     "x": "Conger eel on rice cooked in its stock, sold as a train meal since 1901."
+     "x": "This is conger eel (a sea eel) on rice cooked in the eel stock. People have bought it as a train meal since 1901."
     },
     {
      "name": "Momiji manju",
      "local": "もみじ饅頭",
-     "x": "A small maple-leaf cake, baked on the spot along the shopping street."
+     "x": "A small cake shaped like a maple leaf. They bake it in front of you along the shopping street."
     },
     {
      "name": "Oysters",
      "local": "牡蠣",
-     "x": "Grilled at stalls and restaurants on the main street, mostly in winter."
+     "x": "Stalls and restaurants on the main street grill them, mostly in winter."
     }
    ],
-   "story": "The island has long been considered sacred. Tradition says the shrine was founded in 593, but its present scale comes from Taira no Kiyomori, the strongman of 12th-century Japan. He built halls above the waterline, as if the island stayed untouched and people only approached it from the sea.",
-   "best": "Early on a weekday. The big crowd comes from late morning to afternoon, especially for November's autumn leaves.",
-   "tip": "Check the Miyajima tourism tide table before choosing a time. The deer are wild and pull paper from bags, so zip maps and tickets away.",
-   "skip": "Arriving without checking the tide. If you expect a floating gate and find dead low water, you will be disappointed.",
-   "getThere": "JR Sanyo Line from Hiroshima to Miyajimaguchi, about 28 minutes, then a 10-minute ferry: ¥200 each way plus ¥100 entry tax.",
-   "hours": "Opens 6:30. Closes between 17:00 and 18:00 by season",
+   "story": "People have seen this island as holy for a very long time. According to tradition, the shrine was founded in 593. Its size today comes from Taira no Kiyomori, a very powerful man in Japan in the 12th century. He built halls above the water, so the island stayed untouched and people only came to it from the sea.",
+   "best": "Come early on a weekday. Most people arrive from late morning until the afternoon, especially for the autumn leaves in November.",
+   "tip": "Check the Miyajima tourism tide table before you choose a time. The deer are wild and pull paper out of bags, so keep maps and tickets in a zipped pocket.",
+   "skip": "Do not come without checking the tide. If you expect a floating gate and find very low water, you will be disappointed.",
+   "getThere": "Take the JR Sanyo Line from Hiroshima to Miyajimaguchi, about 28 minutes. Then take a 10-minute ferry, which costs ¥200 each way plus a ¥100 entry tax.",
+   "hours": "It opens at 6:30 and closes between 17:00 and 18:00, depending on the season",
    "closed": null,
    "closedDays": [],
-   "price": "Shrine entry ¥300",
+   "price": "The shrine costs ¥300 to enter",
    "time": "half a day",
    "warn": null,
    "sources": [
@@ -236,316 +323,12 @@
     "by": "official",
     "url": "https://www.itsukushimajinja.jp/jp-sp/admission.html",
     "title": "御由緒 拝観 嚴島神社【公式サイト】"
-   }
-  },
-  {
-   "id": "hiroshima-peace-park",
-   "en": "Hiroshima Peace Memorial Park and Museum",
-   "local": "広島平和記念公園・平和記念資料館",
-   "he": "פארק ומוזיאון השלום",
-   "ll": [
-    34.39155,
-    132.4531
+   },
+   "cats": [
+    "temple",
+    "sea"
    ],
-   "cat": "history",
-   "art": "museum",
-   "address": "広島県広島市中区中島町1-2",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": true,
-   "quiet": false,
-   "free": false,
-   "amount": 200,
-   "fame": 5,
-   "fit": 5,
-   "rank": 2,
-   "short": "The A-bomb Dome, park and museum",
-   "desc": "The ruined dome, the park and a museum about what happened to people on 6 August 1945. The main exhibition follows individuals through their bodies, clothes and belongings. It is heavy, and it is the reason to come to Hiroshima. Plan nothing serious afterwards.",
-   "do": [
-    {
-     "t": "The dome from the river",
-     "x": "Walk around the ruin from outside first. A nearby sign shows how the building looked before."
-    },
-    {
-     "t": "The line to the museum",
-     "x": "From the arched memorial, look back: flame, arch and dome stand in one line."
-    },
-    {
-     "t": "The museum",
-     "x": "Start in the east wing, continue to the main building, and skip text to stop by the objects."
-    }
-   ],
-   "eat": [],
-   "story": "The domed building opened in 1915 as an exhibition hall, designed by Czech architect Jan Letzel. The bomb exploded in the air about 150 metres away, so the frame stayed standing. A schoolgirl's diary, saying only this ruin would keep telling the story, sparked a petition. The city voted to preserve it in 1966.",
-   "best": "At the 7:30 opening or near closing. The first hour, and winter 16:30-17:30, need online tickets. 6 August brings a ceremony and crowds.",
-   "tip": "Give the museum at least two hours. At midday it is very crowded and entry is sometimes limited.",
-   "skip": "Squeezing it between two other sights. If today is not the day, the park, dome and memorials alone give a lot.",
-   "getThere": "From Hiroshima Station, take the tram to Genbaku Dome-mae (原爆ドーム前). Everything from there is a flat walk.",
-   "hours": "From 7:30. Closes 18:00 December-February, 19:00 March-July and September-November, 20:00 August. Last entry half an hour before",
-   "closed": "30-31 December, and 15-20 February 2027",
-   "closedDays": [],
-   "price": "Museum ¥200 adult, park free",
-   "time": "3 hours with the park",
-   "warn": null,
-   "sources": [
-    {
-     "title": "広島平和記念資料館",
-     "url": "https://hpmmuseum.jp/",
-     "lang": "ja"
-    },
-    {
-     "title": "原爆ドーム - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0",
-     "lang": "ja"
-    },
-    {
-     "title": "広島平和記念資料館 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E8%B3%87%E6%96%99%E9%A4%A8",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-26",
-    "by": "official",
-    "url": "https://hpmmuseum.jp/",
-    "title": "広島平和記念資料館"
-   }
-  },
-  {
-   "id": "takehara-okunoshima",
-   "en": "Okunoshima, Rabbit Island",
-   "local": "大久野島",
-   "he": "אוקונושימה, אי הארנבים",
-   "ll": [
-    34.30912,
-    132.99376
-   ],
-   "cat": "animals",
-   "art": "garden",
-   "address": "広島県竹原市忠海町大久野島",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "amount": 870,
-   "fame": 4,
-   "fit": 4,
-   "rank": 3,
-   "short": "Hundreds of rabbits and a dark past",
-   "desc": "A small car-free island where hundreds of free rabbits come to you, with a mostly flat walk around it. Do not skip the tiny Poison Gas Museum: it costs little and changes how the island looks. Ruins of the power station and warehouses still stand.",
-   "do": [
-    {
-     "t": "Poison Gas Museum",
-     "x": "Photos, equipment and workers' testimonies about the factory hidden here during the war."
-    },
-    {
-     "t": "Walk the shore",
-     "x": "A path along the water passes gun emplacements and ruins."
-    },
-    {
-     "t": "Meet the rabbits",
-     "x": "Get down to their level and wait. No lifting or chasing."
-    }
-   ],
-   "eat": [],
-   "story": "From 1929 until the war ended, the Japanese army made poison gas here and hid the island. The lab rabbits were killed afterwards. Today's are probably descendants of eight from a local school, released in 1971 when the resort island wanted a mascot. About 500 live here now.",
-   "best": "Spring or autumn, on a morning weekday ferry. In summer the rabbits hide, and weekend and holiday port queues are long.",
-   "tip": "Last ferry back: 16:06 November to January, also 17:16 February to October. Bring water, a snack and cash. Read the feeding rules at the port.",
-   "skip": null,
-   "getThere": "JR Kure Line to Tadanoumi, 5 minutes to the port, then a 15-minute ferry. Sailings include 8:30, 9:40, 10:50, 12:00, 14:05, 15:15 and 16:25.",
-   "hours": "Museum 9:00-16:00",
-   "closed": "Museum closed over the New Year holiday",
-   "closedDays": [],
-   "price": "Ferry ¥720 return, museum ¥150",
-   "time": "half to full day",
-   "warn": "Do not touch or enter the ruins.",
-   "sources": [
-    {
-     "title": "大久野島 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%B9%85%E9%87%8E%E5%B3%B6",
-     "lang": "ja"
-    },
-    {
-     "title": "竹原・忠海 1泊2日モデルコース",
-     "url": "https://travel.ava-intel.com/feature/domestic/hiroshima/takehara-1n2d-model-course/",
-     "lang": "ja"
-    },
-    {
-     "title": "大三島フェリー 時刻表",
-     "url": "https://sanyo-shosen.jp/omishima/time.html",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "okayama-castle",
-   "en": "Okayama Castle",
-   "local": "岡山城",
-   "he": "טירת אוקיאמה",
-   "ll": [
-    34.66519,
-    133.93604
-   ],
-   "cat": "history",
-   "art": "palace",
-   "address": "岡山県岡山市北区丸の内2-3-1",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "amount": 800,
-   "fame": 4,
-   "fit": 3,
-   "rank": 4,
-   "short": "Black riverside castle, rebuilt in 1966",
-   "desc": "Called the Crow Castle for its black boards and gold trim, the opposite of white Himeji. It looks best from the river. Inside is a concrete building with displays, renovated in 2022, so if you have seen an original castle, the outside and walls are enough.",
-   "do": [
-    {
-     "t": "From the bridge",
-     "x": "Approach from the garden side and stop in the middle of the bridge."
-    },
-    {
-     "t": "Tsukimi turret",
-     "x": "The surviving original tower by the courtyard, an important cultural property."
-    },
-    {
-     "t": "Stone foundations",
-     "x": "Circle the base and see how irregular the shape of the wall is."
-    }
-   ],
-   "eat": [],
-   "story": "The Ukita family, who ruled much of the region at the end of the warring era, built the base, followed by the Kobayakawa and Ikeda. The main keep burned in the 1945 bombing. The 1966 rebuild relied on prewar measurements made by an Okayama architecture student for his final project.",
-   "best": "Afternoon, after the garden. Holidays and evening events are busier.",
-   "tip": "Go in only with the combined garden ticket. It is not sold during special exhibitions, so check at the counter.",
-   "skip": "Going inside if you want an old interior. After a long day, the view from the garden is enough.",
-   "getThere": "About ten minutes on foot from Shiroshita tram stop, or across the bridge from Korakuen Garden.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": "Combined with garden ¥800",
-   "time": "1 hour",
-   "warn": null,
-   "sources": [
-    {
-     "title": "岡山城 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B1%B1%E5%9F%8E",
-     "lang": "ja"
-    },
-    {
-     "title": "入園案内 - 後楽園（共通券）",
-     "url": "https://okayama-korakuen.jp/goriyo/441.html",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "kure-yamato-museum",
-   "en": "Kure Maritime Museum (Yamato Museum)",
-   "local": "大和ミュージアム（呉市海事歴史科学館）",
-   "he": "מוזיאון ימאטו בקורה",
-   "ll": [
-    34.24119,
-    132.55588
-   ],
-   "cat": "art",
-   "art": "museum",
-   "address": "広島県呉市宝町5-20",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": true,
-   "quiet": false,
-   "free": false,
-   "fame": 4,
-   "fit": 3,
-   "rank": 5,
-   "short": "Navy port museum with a giant battleship",
-   "desc": "The maritime museum of the port that built Japan's largest battleship, reopened in April 2026. It shows the same war as the Peace Museum from the side that made the weapons, with much on technology and local pride. You may leave with mixed feelings, especially knowing Korea's memory of that era.",
-   "do": [
-    {
-     "t": "The Yamato model",
-     "x": "A one-tenth scale ship as long as a sports hall. Circle it below, then view the deck from above."
-    },
-    {
-     "t": "Kure history room",
-     "x": "The human story: the workers, the air raids and the years after."
-    },
-    {
-     "t": "Weapons hall",
-     "x": "A Kaiten torpedo that a man sat inside, and a Zero fighter. Stop at the signs."
-    }
-   ],
-   "eat": [],
-   "story": "Kure had the great naval arsenal where the Yamato was built in secret. After the war the city turned to civilian shipbuilding, and when that hit trouble it looked for something else to lean on. The museum opened in 2005, closed for renovation in March 2025 and returned with more exhibits.",
-   "best": "A weekday morning. Weekends may be crowded since the reopening.",
-   "tip": "E-tickets are sold on the website, and phone guides come in more than 20 languages. A good rainy-day outing.",
-   "skip": "The whole thing if military history and technology do not interest you at all.",
-   "getThere": "JR Kure Line from Hiroshima to Kure Station, then a short walk towards the port.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "2 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "大和ミュージアム",
-     "url": "https://yamato-museum.com/",
-     "lang": "ja"
-    },
-    {
-     "title": "呉市海事歴史科学館 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82%E6%B5%B7%E4%BA%8B%E6%AD%B4%E5%8F%B2%E7%A7%91%E5%AD%A6%E9%A4%A8",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   "why": "Maples turn red in November, and the island is very crowded then."
   },
   {
    "id": "okayama-korakuen",
@@ -556,7 +339,6 @@
     34.6666,
     133.9357
    ],
-   "cat": "history",
    "art": "garden",
    "address": "岡山県岡山市北区後楽園1-5",
    "months": [
@@ -576,30 +358,30 @@
    "amount": 500,
    "fame": 4,
    "fit": 4,
-   "rank": 6,
+   "rank": 3,
    "short": "Open lawns, streams and a black castle",
-   "desc": "One of Japan's three great gardens, flat and calm, with more sky and space than you expect: lawns, a winding stream, tea and rice plots and a small hill, with the castle behind. No plan needed. If you only pass through Okayama on the way to Kurashiki, stop here.",
+   "desc": "This is one of the three great gardens of Japan. It is flat and calm, with more sky and space than you expect. There are lawns, a winding stream, small tea and rice fields and a little hill, with the castle behind. You do not need a plan. If you only pass through Okayama on the way to Kurashiki, stop here.",
    "do": [
     {
-     "t": "Enyo-tei",
-     "x": "The lord's guest house. The landscape was designed around it, so start with its angle."
+     "t": "See Enyo-tei",
+     "x": "This was the lord's guest house. The garden view was designed around it, so start from its angle."
     },
     {
-     "t": "The hill",
-     "x": "A few steps up for a view over the pond, lawns and castle."
+     "t": "Climb the hill",
+     "x": "Go up a few steps for a view over the pond, the lawns and the castle."
     },
     {
-     "t": "Red-crowned cranes",
-     "x": "The garden raises them, a tradition revived in 1956 with a pair received from China."
+     "t": "Look for the red-crowned cranes",
+     "x": "The garden raises these birds. The tradition started again in 1956 with a pair that came from China."
     }
    ],
    "eat": [],
-   "story": "Lord Ikeda Tsunamasa ordered the garden in 1687, on a river island facing his castle, and work took 14 years. He liked rural scenery, so there were many fields. The famous lawns came from lack of money: in 1771, with the treasury empty, grass was planted to save costs.",
-   "best": "Right at opening on a weekday. Cherry blossom weekends and summer event evenings draw big crowds.",
-   "tip": "A combined garden and castle ticket costs ¥800, but is not sold during special castle exhibitions. The lawns have no summer shade.",
+   "story": "In 1687 lord Ikeda Tsunamasa ordered this garden, on a river island facing his castle, and the work took 14 years. He liked country views, so there were many fields. The famous lawns happened because there was no money. In 1771 the treasury was empty, so they planted grass to save costs.",
+   "best": "Come right when it opens on a weekday. Cherry blossom weekends and summer evening events bring big crowds.",
+   "tip": "A ticket for the garden and castle together costs ¥800, but they do not sell it during special castle exhibitions. The lawns have no shade in summer.",
    "skip": null,
-   "getThere": "Tram from Okayama Station to Shiroshita (城下), then about ten minutes on foot and a bridge.",
-   "hours": "7:30-18:00 from 20 March to September, 8:00-17:00 from October to 19 March",
+   "getThere": "Take the tram from Okayama Station to Shiroshita (城下). Then walk about ten minutes and cross a bridge.",
+   "hours": "7:30-18:00 from 20 March to September, and 8:00-17:00 from October to 19 March",
    "closed": null,
    "closedDays": [],
    "price": "¥500",
@@ -619,85 +401,10 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "iwakuni-kintaikyo",
-   "en": "Kintaikyo Bridge, Iwakuni",
-   "local": "錦帯橋",
-   "he": "גשר קינטאי באיוואקוני",
-   "ll": [
-    34.16817,
-    132.17747
-   ],
-   "cat": "history",
-   "art": "lake",
-   "address": "山口県岩国市岩国",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11,
-    1,
-    12
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "amount": 500,
-   "fame": 4,
-   "fit": 3,
-   "rank": 7,
-   "short": "Five-arch wooden bridge over a clear river",
-   "desc": "A wooden bridge of five arches over a wide river, with a park, a ropeway and a small castle beyond. The ride is long for one sight, so come for blossom or autumn leaves, or on your way south. With only one free day from Hiroshima, Miyajima comes first.",
-   "do": [
-    {
-     "t": "Cross it",
-     "x": "Each arch is stairs up and down. Go slowly and stop at the top of the middle one."
-    },
-    {
-     "t": "From below",
-     "x": "Go down to the dry bank and see how the timbers lean on each other."
-    },
-    {
-     "t": "Kikko Park",
-     "x": "Across the river, lawns and old houses from the time of the feudal lords."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Iwakuni sushi",
-     "local": "岩国寿司",
-     "x": "Pressed layered sushi with greens, lotus root and egg, a festive dish cut into squares."
-    }
-   ],
-   "story": "Floods kept washing away bridges here, so lord Kikkawa Hiroyoshi looked for a way across 200 metres of river. The story says rice cakes puffing on a fire inspired the arches. Built in 1673, it fell within a year. The reinforced version lasted 276 years, until a 1950 typhoon.",
-   "best": "A weekday morning. In cherry blossom season the banks are full.",
-   "tip": "The castle ropeway is shut 12 January to 19 February 2027, so buy a bridge-only ticket then. Regional rail passes do not always reach here.",
-   "skip": "A bridge-only ticket if you also want the castle, as you cannot upgrade later. The castle is a reconstruction, visited for the view.",
-   "getThere": "Train from Hiroshima to Iwakuni, then bus from stop 1 towards Shin-Iwakuni, about 20 minutes, ¥300.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": "Bridge ¥500. With ropeway and castle ¥1,550",
-   "time": "half a day with travel",
-   "warn": null,
-   "sources": [
-    {
-     "title": "錦帯橋 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E9%8C%A6%E5%B8%AF%E6%A9%8B",
-     "lang": "ja"
-    },
-    {
-     "title": "錦帯橋のセット券",
-     "url": "https://nonbiri-tabibiyori.com/kintaikyo-set-ticket/",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "garden"
+   ]
   },
   {
    "id": "okayama-kurashiki-bikan",
@@ -708,7 +415,6 @@
     34.59603,
     133.77044
    ],
-   "cat": "art",
    "art": "village",
    "address": "岡山県倉敷市中央1丁目",
    "months": [
@@ -727,31 +433,31 @@
    "amount": 2000,
    "fame": 4,
    "fit": 5,
-   "rank": 8,
-   "short": "Willow canal, white warehouses and El Greco",
-   "desc": "A mostly flat old quarter for wandering: a willow canal, white rice storehouses and the Ohara Museum, worth it even if you are not a museum person. Two minutes from the canal, Honmachi street and its lanes are calmer, with textile, pottery and local denim shops.",
+   "rank": 4,
+   "short": "A willow canal, white storehouses and El Greco",
+   "desc": "This old quarter is mostly flat and good for walking around. It has a canal with willow trees, white rice storehouses and the Ohara Museum. The museum is worth it even if you do not love museums. Two minutes from the canal, Honmachi street and its lanes are calmer. They have local shops for fabric, pottery and denim.",
    "do": [
     {
-     "t": "Ohara Museum",
-     "x": "Start in the main building with El Greco and Monet's water lilies. The ticket includes the craft and Asian wings."
+     "t": "Visit the Ohara Museum",
+     "x": "Start in the main building with El Greco and Monet's water lilies. The ticket also includes the craft and Asian wings."
     },
     {
-     "t": "Achi Shrine",
-     "x": "About ten minutes of stone steps to a view over tiled roofs. Wisteria in early May."
+     "t": "Climb to Achi Shrine",
+     "x": "About ten minutes of stone steps take you to a view over tiled roofs. Wisteria (purple hanging flowers) blooms in early May."
     },
     {
-     "t": "After dark",
-     "x": "Specially designed lighting on the warehouses and water, free, once the day trippers have gone."
+     "t": "Come back after dark",
+     "x": "The storehouses and water have specially designed lights. It is free, and the day visitors have left."
     }
    ],
    "eat": [],
-   "story": "The shogun took direct control of Kurashiki in 1642 and it became a goods hub with boats on the canal. Later, mill owner Ohara Magosaburo sent a painter friend, Kojima Torajiro, to Europe to buy art. Kojima found El Greco's Annunciation in Paris and sent a photo home. The museum opened in 1930.",
-   "best": "Before 9:00 or after 17:00. Weekends 10:00-14:00 are crowded and boat tickets can sell out in the morning.",
-   "tip": "Do the museum in the morning, as it shuts early in winter. Boat tickets are sold same day from 9:00 at Kurashikikan information desk.",
-   "skip": "The boat ride. You see the same from the bank. It also does not run in rain or on the second Monday.",
-   "getThere": "JR from Okayama to Kurashiki, 11 to 17 minutes, then 10 to 15 minutes on foot from the south exit.",
-   "hours": "Museum 9:00-17:00, until 15:00 December-February",
-   "closed": "Museum Mondays, except holidays and August",
+   "story": "In 1642 the shogun (the military ruler) took direct control of Kurashiki, and it became a centre for goods with boats on the canal. Much later, mill owner Ohara Magosaburo sent his friend, painter Kojima Torajiro, to Europe to buy art. Kojima found El Greco's Annunciation in Paris and sent a photo home. The museum opened in 1930.",
+   "best": "Come before 9:00 or after 17:00. On weekends from 10:00 to 14:00 it is crowded, and boat tickets can sell out in the morning.",
+   "tip": "Visit the museum in the morning, because it closes early in winter. Boat tickets are sold on the same day from 9:00 at the Kurashikikan information desk.",
+   "skip": "You can skip the boat ride, because you see the same things from the bank. It also does not run in rain or on the second Monday.",
+   "getThere": "Take the JR train from Okayama to Kurashiki, 11 to 17 minutes. Then walk 10 to 15 minutes from the south exit.",
+   "hours": "The museum is open 9:00-17:00, and only until 15:00 from December to February",
+   "closed": "The museum is closed on Mondays, except on holidays and in August",
    "closedDays": [
     {
      "d": 1,
@@ -771,7 +477,7 @@
      "part": true
     }
    ],
-   "price": "Ohara Museum ¥2,000. Boat ¥1,000. Quarter free",
+   "price": "The Ohara Museum is ¥2,000 and the boat is ¥1,000. The quarter is free",
    "time": "4 to 6 hours",
    "warn": null,
    "sources": [
@@ -798,228 +504,11 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "onomichi-senkoji",
-   "en": "Senkoji Temple and Cat Alley, Onomichi",
-   "local": "千光寺・猫の細道",
-   "he": "מקדש סנקוג'י ושביל החתולים",
-   "ll": [
-    34.41037,
-    133.19868
-   ],
-   "cat": "village",
-   "art": "village",
-   "address": "広島県尾道市東土堂町15-1",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11,
-    1,
-    2,
-    12
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "amount": 500,
-   "fame": 4,
-   "fit": 5,
-   "rank": 9,
-   "short": "Ropeway, hillside temple and cat alley",
-   "desc": "A short ropeway up a hill above a narrow strait, a red temple on the rocks, then a walk down stepped lanes with old houses, stone walls, small cafes and maybe cats. The descent is the main event. There is no set route, and you always end up at the bottom.",
-   "do": [
-    {
-     "t": "The temple",
-     "x": "A red hall hanging on the cliff, facing the strait. It also has cat-shaped fortune slips."
-    },
-    {
-     "t": "Path of Literature",
-     "x": "On the way down, rocks carved with lines by writers who passed through town."
-    },
-    {
-     "t": "Neko no Hosomichi",
-     "x": "The cat alley. Walk slowly and quietly, and do not photograph into windows."
-    }
-   ],
-   "eat": [],
-   "story": "Tradition dates the temple to 806. A rock on the hill is said to have once held a glowing stone that guided sailors. The town below drew writers and filmmakers: Ozu shot Tokyo Story here, and Obayashi's Onomichi films sent a generation of young people looking for the steps.",
-   "best": "Afternoon, when the light is on the water. A clear winter day gives the best view of the islands.",
-   "tip": "Ride up and walk down. The path has dirt and uneven steps that get slippery in rain. Have two backup cafes, as shops close without notice.",
-   "skip": "The walk down if your knees object. Ride back and stroll near the lower station, where you still get the view.",
-   "getThere": "From Onomichi Station, a 5-minute bus (¥150) to Nagaeguchi (長江口), or walk about 15 minutes to the ropeway.",
-   "hours": "Ropeway 9:00-17:15",
-   "closed": null,
-   "closedDays": [],
-   "price": "Ropeway ¥500 one way, ¥700 return",
-   "time": "2 to 3 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "千光寺 (尾道市) - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E5%85%89%E5%AF%BA_(%E5%B0%BE%E9%81%93%E5%B8%82)",
-     "lang": "ja"
-    },
-    {
-     "title": "尾道 千光寺公園 ロープウェイ料金",
-     "url": "https://www.trvlogue.com/ja/senkoji-ropeway-onomichi-guide",
-     "lang": "ja"
-    },
-    {
-     "title": "尾道市 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E9%81%93%E5%B8%82",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "fukuyama-tomonoura",
-   "en": "Tomonoura",
-   "local": "鞆の浦",
-   "he": "טומונאורה",
-   "ll": [
-    34.38088,
-    133.37969
-   ],
-   "cat": "village",
-   "art": "village",
-   "address": "広島県福山市鞆町鞆",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11,
-    1,
-    2,
-    12
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "fame": 3,
-   "fit": 5,
-   "rank": 10,
-   "short": "Old port town that barely changed",
-   "desc": "A small port whose streets have hardly moved since the Edo period: a stone lantern, steps into the water and lanes of merchant houses. Come when you are tired of queues and sit by the water. If you want lots to do, you will be bored after two hours.",
-   "do": [
-    {
-     "t": "Joyato lantern",
-     "x": "At the end of the harbour, with a view of the curved stone pier."
-    },
-    {
-     "t": "Taichoro hall",
-     "x": "At Fukuzen-ji, sit on the tatami facing the window frame and the islands."
-    },
-    {
-     "t": "Boat to Sensuijima",
-     "x": "The city boat crosses to the island opposite, if you have time."
-    }
-   ],
-   "eat": [],
-   "story": "Inland Sea currents meet off Tomonoura and reverse with the tide, so sailing ships had to wait here. Korean missions stayed at Fukuzen-ji, and one envoy called the view the most beautiful east of Korea. Engines ended the waiting, business moved to Onomichi, and the streets stayed as they were.",
-   "best": "A weekday morning. Most shops close by late afternoon, and spring weekend buses fill up.",
-   "tip": "Sit on the right side of the bus if you want to see the sea.",
-   "skip": null,
-   "getThere": "Shinkansen or JR to Fukuyama, then a bus from the station to Tomonoura, about 30 minutes.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "3 to 4 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "鞆の浦 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E9%9E%86%E3%81%AE%E6%B5%A6",
-     "lang": "ja"
-    },
-    {
-     "title": "鞆物語",
-     "url": "http://tomomonogatari.com/",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "hiroshima-shukkeien",
-   "en": "Shukkeien Garden",
-   "local": "縮景園",
-   "he": "גן שוקֵאֵן",
-   "ll": [
-    34.39972,
-    132.46747
-   ],
-   "cat": "history",
-   "art": "garden",
-   "address": "広島県広島市中区上幟町1-11",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "amount": 350,
-   "fame": 3,
-   "fit": 4,
-   "rank": 11,
-   "short": "Calm miniature landscape garden near the station",
-   "desc": "A garden first made in 1620 where mountains, valleys and bays are shrunk into a small space around a pond. The circuit is nearly all flat, with tea houses and small rice plots. A good place to settle after a day at the Peace Park.",
-   "do": [
-    {
-     "t": "Koko-kyo bridge",
-     "x": "A humped stone bridge from 1786, one of the few things that survived the bomb."
-    },
-    {
-     "t": "Tea house",
-     "x": "Circle the pond and pause at Seifukan in the middle."
-    },
-    {
-     "t": "Survivor trees",
-     "x": "Look for the three trees that stood here when the bomb fell."
-    }
-   ],
-   "eat": [],
-   "story": "Asano Nagaakira, lord of Hiroshima, ordered it as a side residence, designed by tea master Ueda Soko. The 1945 bomb wrecked it. Jesuit priests who sheltered here called it Asano Park, the name that appears in John Hersey's book Hiroshima. Restoration lasted into the seventies.",
-   "best": "A weekday morning. Cherry blossom and autumn leaves bring more people.",
-   "tip": "Entry is free on 3 November and 4 May. The art museum next door offers a cheap combined ticket, handy on rainy days.",
-   "skip": null,
-   "getThere": "From Hiroshima Station north exit, Meipuru~pu tourist bus to 県立美術館前, or tram to Hatchobori then the Hakushima line to 縮景園前.",
-   "hours": "9:00-18:00 from 16 March to 15 September, otherwise 9:00-17:00",
-   "closed": "29-31 December",
-   "closedDays": [],
-   "price": "¥350, with museum ¥660",
-   "time": "1 hour",
-   "warn": null,
-   "sources": [
-    {
-     "title": "Dive! Hiroshima: 縮景園",
-     "url": "https://dive-hiroshima.com/information/post-109094/",
-     "lang": "ja"
-    },
-    {
-     "title": "縮景園 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E7%B8%AE%E6%99%AF%E5%9C%92",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "village",
+    "museum"
+   ]
   },
   {
    "id": "hiroshima-okonomimura",
@@ -1030,7 +519,6 @@
     34.3913,
     132.46188
    ],
-   "cat": "food",
    "art": "food",
    "address": "広島県広島市中区新天地5-13",
    "months": [
@@ -1052,29 +540,29 @@
    "free": false,
    "fame": 3,
    "fit": 4,
-   "rank": 12,
+   "rank": 5,
    "short": "A building full of griddle counters",
-   "desc": "A whole building of okonomiyaki stalls in the city centre. In Hiroshima the ingredients are layered, not mixed: thin crepe, a heap of cabbage, noodles and egg, flipped and pressed. Many visitors come, and good neighbourhood stalls exist too, but a single seat here always frees up.",
+   "desc": "This is a whole building of okonomiyaki (savoury pancake) stalls in the city centre. In Hiroshima they do not mix the food, they build it in layers: thin crepe, a big pile of cabbage, noodles and egg. Then they turn it over and press it. Many visitors come here, and there are also good small places in the neighbourhoods. But if you are alone, a seat here always becomes free.",
    "do": [
     {
-     "t": "Do a round",
-     "x": "Look at menus and griddles on each floor, then choose by who is cooking and who is sitting."
+     "t": "Walk around first",
+     "x": "Look at the menus and griddles on each floor. Then choose by who is cooking and who is sitting there."
     },
     {
      "t": "Order",
-     "x": "A base with soba or udon noodles, plus toppings to match your hunger."
+     "x": "Choose a base with soba or udon noodles. Add toppings by how hungry you are."
     },
     {
      "t": "Sit at the counter",
-     "x": "Watch it being built, then eat off the griddle with the small spatula."
+     "x": "Watch them build it. Then eat from the griddle with the small spatula (a flat tool)."
     }
    ],
    "eat": [],
-   "story": "Around 1950, stalls sprang up on the main street selling okonomiyaki, cheap flour food when rice was dear. A writer said the rows looked like an okonomi village, and the name stuck. When they were cleared for a park in 1965, fourteen stalls banded together in one building.",
-   "best": "A late weekday lunch. Weekend evenings have queues.",
-   "tip": "One portion is very filling, so skip side orders. Counters are small and big bags get in the way. Oysters are a good winter topping.",
+   "story": "Around 1950, stalls appeared on the main street and sold okonomiyaki, a cheap food made of flour, because rice was expensive. A writer said the rows of stalls looked like an okonomi village, and the name stayed. In 1965 the city removed them to make a park, and fourteen stalls joined together in one building.",
+   "best": "Come for a late lunch on a weekday. On weekend evenings there are lines.",
+   "tip": "One portion fills you up a lot, so do not order side dishes. The counters are small and big bags get in the way. Oysters are a good topping in winter.",
    "skip": null,
-   "getThere": "In Shintenchi, walkable from Hatchobori or Ebisu-cho tram stops, and about a kilometre from the Peace Park.",
+   "getThere": "It is in the Shintenchi area. You can walk from the Hatchobori or Ebisu-cho tram stops, and it is about a kilometre from the Peace Park.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -1095,18 +583,566 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "food"
+   ]
+  },
+  {
+   "id": "takehara-okunoshima",
+   "en": "Okunoshima, Rabbit Island",
+   "local": "大久野島",
+   "he": "אוקונושימה, אי הארנבים",
+   "ll": [
+    34.30912,
+    132.99376
+   ],
+   "art": "garden",
+   "address": "広島県竹原市忠海町大久野島",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 870,
+   "fame": 4,
+   "fit": 4,
+   "rank": 6,
+   "short": "Hundreds of rabbits and a dark past",
+   "desc": "This is a small island without cars, where hundreds of free rabbits come up to you. There is a mostly flat walk around it. Do not miss the tiny Poison Gas Museum. It costs little and changes how you see the island. The ruins of the power station and storage buildings are still standing.",
+   "do": [
+    {
+     "t": "Visit the Poison Gas Museum",
+     "x": "You see photos, equipment and workers' stories about the factory that was hidden here during the war."
+    },
+    {
+     "t": "Walk along the shore",
+     "x": "A path by the water passes old gun positions and ruins."
+    },
+    {
+     "t": "Meet the rabbits",
+     "x": "Get down to their level and wait. Do not pick them up and do not chase them."
+    }
+   ],
+   "eat": [],
+   "story": "From 1929 until the war ended, the Japanese army made poison gas here and hid the island. The rabbits used for tests were killed afterwards. The rabbits today probably come from eight rabbits from a local school. They were set free in 1971, when the island resort wanted a mascot. About 500 live here now.",
+   "best": "Come in spring or autumn, on a morning ferry on a weekday. In summer the rabbits hide. On weekends and holidays the lines at the port are long.",
+   "tip": "The last ferry back is at 16:06 from November to January, and there is also a 17:16 one from February to October. Bring water, a snack and cash. Read the feeding rules at the port.",
+   "skip": null,
+   "getThere": "Take the JR Kure Line to Tadanoumi and walk 5 minutes to the port. Then take a 15-minute ferry. Ferry times include 8:30, 9:40, 10:50, 12:00, 14:05, 15:15 and 16:25.",
+   "hours": "The museum is open 9:00-16:00",
+   "closed": "The museum is closed over the New Year holiday",
+   "closedDays": [],
+   "price": "The ferry is ¥720 both ways and the museum is ¥150",
+   "time": "half a day to a full day",
+   "warn": "Do not touch the ruins and do not go inside them.",
+   "sources": [
+    {
+     "title": "大久野島 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%B9%85%E9%87%8E%E5%B3%B6",
+     "lang": "ja"
+    },
+    {
+     "title": "竹原・忠海 1泊2日モデルコース",
+     "url": "https://travel.ava-intel.com/feature/domestic/hiroshima/takehara-1n2d-model-course/",
+     "lang": "ja"
+    },
+    {
+     "title": "大三島フェリー 時刻表",
+     "url": "https://sanyo-shosen.jp/omishima/time.html",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "fun",
+    "sea",
+    "history"
+   ]
+  },
+  {
+   "id": "hiroshima-shukkeien",
+   "en": "Shukkeien Garden",
+   "local": "縮景園",
+   "he": "גן שוקֵאֵן",
+   "ll": [
+    34.39972,
+    132.46747
+   ],
+   "art": "garden",
+   "address": "広島県広島市中区上幟町1-11",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 350,
+   "fame": 3,
+   "fit": 4,
+   "rank": 7,
+   "short": "A calm garden with tiny landscapes near the station",
+   "desc": "This garden was first made in 1620. It makes mountains, valleys and bays very small, in a small space around a pond. The path around it is almost all flat, with tea houses and small rice fields. It is a good place to calm down after a day at the Peace Park.",
+   "do": [
+    {
+     "t": "See Koko-kyo bridge",
+     "x": "This rounded stone bridge is from 1786. It is one of the few things that survived the bomb."
+    },
+    {
+     "t": "Stop at the tea house",
+     "x": "Walk around the pond and rest at Seifukan in the middle."
+    },
+    {
+     "t": "Find the survivor trees",
+     "x": "Look for the three trees that were standing here when the bomb fell."
+    }
+   ],
+   "eat": [],
+   "story": "Asano Nagaakira, the lord of Hiroshima, ordered this garden as a second home, and tea master Ueda Soko designed it. The bomb of 1945 destroyed it. Christian priests called Jesuits took shelter here and called it Asano Park, and this name appears in John Hersey's book Hiroshima. The repairs went on into the 1970s.",
+   "best": "Go on a weekday morning. Cherry blossom and autumn leaves bring more people.",
+   "tip": "It is free to enter on 3 November and 4 May. The art museum next door has a cheap ticket for both, which is useful on rainy days.",
+   "skip": null,
+   "getThere": "From the north exit of Hiroshima Station, take the Meipuru~pu tourist bus to 県立美術館前. Or take the tram to Hatchobori and then the Hakushima line to 縮景園前.",
+   "hours": "9:00-18:00 from 16 March to 15 September, and 9:00-17:00 the rest of the year",
+   "closed": "29-31 December",
+   "closedDays": [],
+   "price": "¥350, or ¥660 with the museum",
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "Dive! Hiroshima: 縮景園",
+     "url": "https://dive-hiroshima.com/information/post-109094/",
+     "lang": "ja"
+    },
+    {
+     "title": "縮景園 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B8%AE%E6%99%AF%E5%9C%92",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "garden"
+   ],
+   "why": "Cherry blossom in spring and red leaves in November."
+  },
+  {
+   "id": "okayama-castle",
+   "en": "Okayama Castle",
+   "local": "岡山城",
+   "he": "טירת אוקיאמה",
+   "ll": [
+    34.66519,
+    133.93604
+   ],
+   "art": "palace",
+   "address": "岡山県岡山市北区丸の内2-3-1",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 800,
+   "fame": 4,
+   "fit": 3,
+   "rank": 8,
+   "short": "A black castle by the river, rebuilt in 1966",
+   "desc": "People call it the Crow Castle because of its black boards and gold details. It is the opposite of white Himeji Castle. It looks best from the river. Inside is a concrete building with displays, repaired in 2022. If you have already seen an original castle, the outside and the walls are enough.",
+   "do": [
+    {
+     "t": "See it from the bridge",
+     "x": "Come from the garden side and stop in the middle of the bridge."
+    },
+    {
+     "t": "Find the Tsukimi turret",
+     "x": "This is the original tower that is still standing, next to the courtyard. It is an important cultural property."
+    },
+    {
+     "t": "Look at the stone base",
+     "x": "Walk around the base and see how uneven the shape of the wall is."
+    }
+   ],
+   "eat": [],
+   "story": "The Ukita family ruled much of this region at the end of the time of civil wars. They built the base of the castle. The Kobayakawa and Ikeda families came after them. The main tower burned in the bombing of 1945. In 1966 they rebuilt it with measurements that an Okayama architecture student took before the war for his final project.",
+   "best": "Go in the afternoon, after the garden. It is busier on holidays and at evening events.",
+   "tip": "Go inside only if you have the combined ticket with the garden. They do not sell it during special exhibitions, so check at the counter.",
+   "skip": "Do not go inside if you want to see an old interior. After a long day, the view from the garden is enough.",
+   "getThere": "Walk about ten minutes from the Shiroshita tram stop, or cross the bridge from Korakuen Garden.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "¥800 together with the garden",
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "岡山城 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B1%B1%E5%9F%8E",
+     "lang": "ja"
+    },
+    {
+     "title": "入園案内 - 後楽園（共通券）",
+     "url": "https://okayama-korakuen.jp/goriyo/441.html",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "palace"
+   ]
+  },
+  {
+   "id": "iwakuni-kintaikyo",
+   "en": "Kintaikyo Bridge, Iwakuni",
+   "local": "錦帯橋",
+   "he": "גשר קינטאי באיוואקוני",
+   "ll": [
+    34.16817,
+    132.17747
+   ],
+   "art": "lake",
+   "address": "山口県岩国市岩国",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 500,
+   "fame": 4,
+   "fit": 3,
+   "rank": 9,
+   "short": "A wooden bridge with five arches",
+   "desc": "A wooden bridge with five arches crosses a wide, clear river. On the other side there is a park, a ropeway (cable car) and a small castle. It is a long trip for one sight, so come for the cherry blossom or autumn leaves, or on your way south. If you have only one free day from Hiroshima, Miyajima comes first.",
+   "do": [
+    {
+     "t": "Cross the bridge",
+     "x": "Each arch is stairs up and down. Go slowly and stop at the top of the middle arch."
+    },
+    {
+     "t": "See it from below",
+     "x": "Go down to the dry river bank and see how the wooden beams lean on each other."
+    },
+    {
+     "t": "Walk in Kikko Park",
+     "x": "It is across the river, with lawns and old houses from the time of the local lords."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Iwakuni sushi",
+     "local": "岩国寿司",
+     "x": "Sushi pressed in layers with greens, lotus root and egg, then cut into squares. It is a holiday dish."
+    }
+   ],
+   "story": "Floods kept washing away the bridges here, so lord Kikkawa Hiroyoshi looked for a way to cross 200 metres of river. The story says that rice cakes swelling on a fire gave him the idea for the arches. The bridge was built in 1673 and fell within a year. The stronger version stood for 276 years, until a typhoon in 1950.",
+   "best": "Go on a weekday morning. In cherry blossom season the river banks are full.",
+   "tip": "The castle ropeway is closed from 12 January to 19 February 2027, so buy a ticket for the bridge only then. Regional rail passes do not always cover the trip here.",
+   "skip": "Do not buy the bridge-only ticket if you also want the castle, because you cannot upgrade later. The castle was rebuilt, and you visit it for the view.",
+   "getThere": "Take the train from Hiroshima to Iwakuni. Then take the bus from stop 1 towards Shin-Iwakuni, about 20 minutes, ¥300.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "The bridge is ¥500. With the ropeway and castle it is ¥1,550",
+   "time": "half a day with the travel",
+   "warn": null,
+   "sources": [
+    {
+     "title": "錦帯橋 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%8C%A6%E5%B8%AF%E6%A9%8B",
+     "lang": "ja"
+    },
+    {
+     "title": "錦帯橋のセット券",
+     "url": "https://nonbiri-tabibiyori.com/kintaikyo-set-ticket/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "city",
+    "water"
+   ],
+   "why": "Cherry blossom fills the river banks around early April."
+  },
+  {
+   "id": "kure-yamato-museum",
+   "en": "Kure Maritime Museum (Yamato Museum)",
+   "local": "大和ミュージアム（呉市海事歴史科学館）",
+   "he": "מוזיאון ימאטו בקורה",
+   "ll": [
+    34.24119,
+    132.55588
+   ],
+   "art": "museum",
+   "address": "広島県呉市宝町5-20",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 3,
+   "rank": 10,
+   "short": "A navy port museum with a giant battleship",
+   "desc": "This is the sea museum of the port that built Japan's largest battleship, and it opened again in April 2026. It shows the same war as the Peace Museum, but from the side that made the weapons. There is a lot about technology and local pride. You may leave with mixed feelings, especially if you know how Korea remembers that time.",
+   "do": [
+    {
+     "t": "See the Yamato model",
+     "x": "The ship is shown at one tenth of its real size, and it is as long as a sports hall. Walk around it below, then look at the deck from above."
+    },
+    {
+     "t": "Visit the Kure history room",
+     "x": "This is the human story: the workers, the air raids and the years after."
+    },
+    {
+     "t": "See the weapons hall",
+     "x": "There is a Kaiten torpedo that a man sat inside, and a Zero fighter plane. Stop and read the signs."
+    }
+   ],
+   "eat": [],
+   "story": "Kure had the great navy arms factory where the Yamato was built in secret. After the war the city started building ships for civilians, and when that business had problems, it looked for something else to depend on. The museum opened in 2005. It closed for repairs in March 2025 and came back with more things to see.",
+   "best": "Go on a weekday morning. Weekends may be crowded since it opened again.",
+   "tip": "You can buy e-tickets on the website, and there are phone guides in more than 20 languages. It is a good outing for a rainy day.",
+   "skip": "Skip the whole museum if military history and technology do not interest you at all.",
+   "getThere": "Take the JR Kure Line from Hiroshima to Kure Station. Then walk a short way towards the port.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "大和ミュージアム",
+     "url": "https://yamato-museum.com/",
+     "lang": "ja"
+    },
+    {
+     "title": "呉市海事歴史科学館 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82%E6%B5%B7%E4%BA%8B%E6%AD%B4%E5%8F%B2%E7%A7%91%E5%AD%A6%E9%A4%A8",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "museum",
+    "history"
+   ]
+  },
+  {
+   "id": "onomichi-senkoji",
+   "en": "Senkoji Temple and Cat Alley, Onomichi",
+   "local": "千光寺・猫の細道",
+   "he": "מקדש סנקוג׳י ושביל החתולים",
+   "ll": [
+    34.41037,
+    133.19868
+   ],
+   "art": "village",
+   "address": "広島県尾道市東土堂町15-1",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    1,
+    2,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 500,
+   "fame": 4,
+   "fit": 5,
+   "rank": 11,
+   "short": "A cable car, a hillside temple and cats",
+   "desc": "Take a short ropeway (cable car) up a hill above a narrow sea channel and see a red temple on the rocks. Then walk down lanes with steps, old houses, stone walls, small cafes and maybe some cats. The walk down is the main part. There is no fixed route, and you always end up at the bottom.",
+   "do": [
+    {
+     "t": "Visit the temple",
+     "x": "A red hall hangs on the cliff and faces the channel. You can also get fortune slips shaped like cats."
+    },
+    {
+     "t": "Walk the Path of Literature",
+     "x": "On the way down you pass rocks with lines carved on them by writers who came through the town."
+    },
+    {
+     "t": "Find Neko no Hosomichi",
+     "x": "This is the cat alley. Walk slowly and quietly, and do not take photos into windows."
+    }
+   ],
+   "eat": [],
+   "story": "According to tradition, the temple dates to 806. People say a rock on the hill once held a shining stone that showed sailors the way. The town below attracted writers and film makers. Ozu filmed Tokyo Story here, and Obayashi's Onomichi films made many young people come to look for the steps.",
+   "best": "Go in the afternoon, when the light is on the water. A clear winter day gives the best view of the islands.",
+   "tip": "Ride up and walk down. The path has dirt and uneven steps, and it gets slippery in rain. Have two other cafes in mind, because places close without notice.",
+   "skip": "Skip the walk down if your knees hurt. Ride back and walk around near the lower station, where you still get the view.",
+   "getThere": "From Onomichi Station, take a 5-minute bus (¥150) to Nagaeguchi (長江口). Or walk about 15 minutes to the ropeway.",
+   "hours": "The ropeway runs 9:00-17:15",
+   "closed": null,
+   "closedDays": [],
+   "price": "The ropeway is ¥500 one way and ¥700 both ways",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "千光寺 (尾道市) - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E5%85%89%E5%AF%BA_(%E5%B0%BE%E9%81%93%E5%B8%82)",
+     "lang": "ja"
+    },
+    {
+     "title": "尾道 千光寺公園 ロープウェイ料金",
+     "url": "https://www.trvlogue.com/ja/senkoji-ropeway-onomichi-guide",
+     "lang": "ja"
+    },
+    {
+     "title": "尾道市 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E9%81%93%E5%B8%82",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "temple",
+    "village"
+   ]
+  },
+  {
+   "id": "fukuyama-tomonoura",
+   "en": "Tomonoura",
+   "local": "鞆の浦",
+   "he": "טומונאורה",
+   "ll": [
+    34.38088,
+    133.37969
+   ],
+   "art": "village",
+   "address": "広島県福山市鞆町鞆",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    1,
+    2,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 3,
+   "fit": 5,
+   "rank": 12,
+   "short": "An old port town that hardly changed",
+   "desc": "This is a small port where the streets have hardly changed since the Edo period (before modern Japan). There is a stone lantern, steps that go down into the water and lanes of merchant houses. Come when you are tired of lines, and sit by the water. If you want a lot to do, you will be bored after two hours.",
+   "do": [
+    {
+     "t": "See the Joyato lantern",
+     "x": "It stands at the end of the harbour, with a view of the curved stone pier."
+    },
+    {
+     "t": "Visit Taichoro hall",
+     "x": "It is at Fukuzen-ji temple. Sit on the tatami (straw floor mats) and face the window frame and the islands."
+    },
+    {
+     "t": "Take the boat to Sensuijima",
+     "x": "If you have time, the city boat crosses to the island opposite."
+    }
+   ],
+   "eat": [],
+   "story": "The currents of the Inland Sea meet off Tomonoura and change direction with the tide, so sailing ships had to wait here. Korean missions stayed at Fukuzen-ji, and one envoy called the view the most beautiful east of Korea. When ships got engines, nobody had to wait anymore. Business moved to Onomichi, and the streets stayed as they were.",
+   "best": "Come on a weekday morning. Most shops close by late afternoon, and in spring the weekend buses are full.",
+   "tip": "Sit on the right side of the bus if you want to see the sea.",
+   "skip": null,
+   "getThere": "Take the Shinkansen (fast train) or a JR train to Fukuyama. Then take a bus from the station to Tomonoura, about 30 minutes.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "3 to 4 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "鞆の浦 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9E%86%E3%81%AE%E6%B5%A6",
+     "lang": "ja"
+    },
+    {
+     "title": "鞆物語",
+     "url": "http://tomomonogatari.com/",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "village",
+    "sea"
+   ]
   },
   {
    "id": "onomichi-ramen-street",
    "en": "Onomichi ramen and Hondori arcade",
    "local": "尾道ラーメン・尾道本通り",
-   "he": "ראמן ורחוב החנויות של אונומיצ'י",
+   "he": "ראמן ורחוב החנויות של אונומיצ׳י",
    "ll": [
     34.41022,
     133.20186
    ],
-   "cat": "food",
    "art": "food",
    "address": "広島県尾道市土堂",
    "months": [
@@ -1129,28 +1165,28 @@
    "fame": 3,
    "fit": 4,
    "rank": 13,
-   "short": "Covered arcade and soy-broth noodle bowls",
-   "desc": "A long covered arcade between the hill and the railway, with old shops, bakeries, converted cafes and shuttered fronts. It is the natural stop after the temple steps. Onomichi ramen is chicken and small fish broth with soy, flat noodles and bits of pork fat floating on top.",
+   "short": "A covered shopping street and soy noodle soup",
+   "desc": "A long covered shopping street runs between the hill and the railway. It has old shops, bakeries, old buildings turned into cafes and closed shutters. It is the natural next stop after the temple steps. Onomichi ramen (noodle soup) has a broth of chicken and small fish with soy, flat noodles and small pieces of pork fat on top.",
    "do": [
     {
-     "t": "Walk the arcade",
-     "x": "Head east from the station slowly, peeking into the lanes that climb the hill."
+     "t": "Walk the covered street",
+     "x": "Walk slowly east from the station and look into the lanes that go up the hill."
     },
     {
-     "t": "Have a bowl",
-     "x": "Join a short queue of locals, not the longest one."
+     "t": "Have a bowl of ramen",
+     "x": "Join a short line of local people, not the longest line."
     },
     {
-     "t": "Coffee break",
+     "t": "Take a coffee break",
      "x": "Sit in one of the old buildings before your train back."
     }
    ],
    "eat": [],
-   "story": "There are two origin stories: a migrant from Fujian selling noodles in the street in 1928, or a man from Taiwan who opened a cart in 1947 and later founded the Shukaen shop. In the nineties a Tomonoura maker sold packaged Onomichi ramen with fish broth, which shaped what people now expect.",
-   "best": "Weekday lunch. Famous ramen shops have long weekend queues.",
-   "tip": "Ask for no pork fat if it sounds heavy. Eat before late, as small shops close when broth runs out.",
-   "skip": "Old guidebook directions to Shukaen, which closed in 2019.",
-   "getThere": "A short walk east from Onomichi Station.",
+   "story": "There are two stories about how it started. In one, a person from Fujian in China sold noodles in the street in 1928. In the other, a man from Taiwan opened a food cart in 1947 and later started the Shukaen shop. In the 1990s a company from Tomonoura sold packed Onomichi ramen with fish broth, and that shaped what people expect today.",
+   "best": "Come for lunch on a weekday. On weekends the famous ramen shops have long lines.",
+   "tip": "Ask for no pork fat if it sounds too heavy. Do not eat too late, because small shops close when the broth is finished.",
+   "skip": "Do not follow old guidebooks to Shukaen, because it closed in 2019.",
+   "getThere": "It is a short walk east from Onomichi Station.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -1171,88 +1207,21 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "setoda-kosanji",
-   "en": "Kosanji and the Hill of Hope, Setoda",
-   "local": "耕三寺博物館・未来心の丘",
-   "he": "מקדש קוסאנג'י והגבעה הלבנה בסטודה",
-   "ll": [
-    34.30375,
-    133.09028
-   ],
-   "cat": "art",
-   "art": "palace",
-   "address": "広島県尾道市瀬戸田町瀬戸田",
-   "months": [
-    3,
-    4,
-    5,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": false,
-   "amount": 1400,
-   "fame": 3,
-   "fit": 4,
-   "rank": 14,
-   "short": "Colourful temple replicas and a marble hill",
-   "desc": "Not an ancient temple but a bold set of copies: a Nikko-style gate, a main hall quoting Byodo-in in Kyoto and a pagoda. Above it, the white Italian marble Hill of Hope looks over town and sea. Some say kitsch, but it is hard to stop looking.",
-   "do": [
-    {
-     "t": "The gates",
-     "x": "Climb slowly to Koyomon, the colourful copy of the gate in Nikko."
-    },
-    {
-     "t": "Hell tunnel",
-     "x": "350 metres underground through hell and the afterlife. Not if you dislike closed spaces."
-    },
-    {
-     "t": "Hill of Hope",
-     "x": "5,000 square metres of Carrara marble that sculptor Kuetani Itto worked on for 12 years."
-    }
-   ],
-   "eat": [],
-   "story": "Kanemoto Kozo was a welder, inventor and Osaka businessman. He built his mother a retreat in Setoda, and when she died in 1934 he became a monk and built a temple around it, copying Japan's finest treasures so her town would have them. It took thirty years.",
-   "best": "A weekday morning. At midday the marble throws back harsh sun, so bring sunglasses.",
-   "tip": "The temple ticket includes the marble hill, so do not skip it. The mother's house, Choseikaku, costs extra.",
-   "skip": null,
-   "getThere": "Boat to Setoda port: about 40 minutes from Onomichi or 25 from Mihara, then walk into town.",
-   "hours": "9:00-17:00, last entry 16:30",
-   "closed": null,
-   "closedDays": [],
-   "price": "¥1,400",
-   "time": "2 hours, a day with boat",
-   "warn": null,
-   "sources": [
-    {
-     "title": "耕三寺博物館 公式パンフレット",
-     "url": "https://www.kousanji.or.jp/application_form/kousanji-pamphlet-ja.pdf",
-     "lang": "ja"
-    },
-    {
-     "title": "耕三寺 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E8%80%95%E4%B8%89%E5%AF%BA",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "food",
+    "shopping"
+   ]
   },
   {
    "id": "saijo-sake-street",
    "en": "Saijo Sake Brewery Street",
    "local": "西条酒蔵通り",
-   "he": "רחוב מבשלות הסאקה בסאיג'ו",
+   "he": "רחוב מבשלות הסאקה בסאיג׳ו",
    "ll": [
     34.43055,
     132.74533
    ],
-   "cat": "food",
    "art": "food",
    "address": "広島県東広島市西条本町",
    "months": [
@@ -1270,41 +1239,41 @@
    "free": false,
    "fame": 2,
    "fit": 4,
-   "rank": 15,
-   "short": "Breweries, brick chimneys and free well water",
-   "desc": "Eight hundred metres of sake breweries, white walls and brick chimneys right outside the station, an easy stop east of Hiroshima. Some breweries open their brewing-water wells to the public for free. It is worth a visit even if you do not drink, for the street and the local hotpot.",
+   "rank": 14,
+   "short": "Sake makers, brick chimneys and free well water",
+   "desc": "Right outside the station there are eight hundred metres of sake (rice wine) makers, white walls and brick chimneys. It is an easy stop east of Hiroshima. Some makers open the wells for their brewing water to everyone, for free. It is worth a visit even if you do not drink, for the street and the local hotpot.",
    "do": [
     {
      "t": "Get a map",
-     "x": "Pick up a brewery map at the station and start from the south exit."
+     "x": "Take a map of the sake makers at the station and start from the south exit."
     },
     {
      "t": "Taste the water",
-     "x": "Try two wells and compare."
+     "x": "Try water from two wells and compare them."
     },
     {
-     "t": "Kamotsuru",
-     "x": "One of the big breweries, near the station."
+     "t": "Visit Kamotsuru",
+     "x": "It is one of the big sake makers, near the station."
     }
    ],
    "eat": [
     {
      "name": "Bishu-nabe",
      "local": "美酒鍋",
-     "x": "Chicken, gizzards, pork and vegetables seasoned only with sake, salt and pepper."
+     "x": "A hotpot of chicken, gizzards (a part of the chicken's stomach), pork and vegetables. The only seasoning is sake, salt and pepper."
     }
    ],
-   "story": "This was the main street of a rest town on the old road west. Water in the area is mostly too soft for stable brewing, but wells around here gave good water, so breweries clustered on a small strip. Fourteen chimneys still stand, none of them smoking.",
-   "best": "A weekday midday, though some breweries are quieter then. The October festival draws about 200,000 people.",
-   "tip": "The sake festival is usually the second weekend of October. Decide your cup limit beforehand, since small tastings add up.",
-   "skip": "The festival week if you dislike closed streets and crowds.",
-   "getThere": "JR Sanyo Line from Hiroshima to Saijo. The street starts by the south exit.",
+   "story": "This was the main street of a rest town on the old road to the west. The water in this area is mostly too soft to make sake well, but the wells here gave good water. So the sake makers gathered on one small strip. Fourteen chimneys are still standing, and none of them smokes.",
+   "best": "Come at midday on a weekday, although some sake makers are quieter then. The festival in October brings about 200,000 people.",
+   "tip": "The sake festival is usually on the second weekend of October. Decide how many cups you will drink before you start, because small tastes add up.",
+   "skip": "Skip the festival week if you do not like closed streets and crowds.",
+   "getThere": "Take the JR Sanyo Line from Hiroshima to Saijo. The street starts at the south exit.",
    "hours": null,
    "closed": null,
    "closedDays": [],
    "price": null,
    "time": "2 hours",
-   "warn": "After tasting, take the train, not a bicycle.",
+   "warn": "If you taste sake, take the train afterwards and not a bicycle.",
    "sources": [
     {
      "title": "西条酒蔵通り - Wikipedia",
@@ -1324,7 +1293,12 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "food",
+    "village"
+   ],
+   "why": "The big sake festival is in October."
   },
   {
    "id": "takehara-old-town",
@@ -1335,7 +1309,6 @@
     34.34697,
     132.91133
    ],
-   "cat": "village",
    "art": "village",
    "address": "広島県竹原市本町",
    "months": [
@@ -1354,31 +1327,31 @@
    "amount": 300,
    "fame": 2,
    "fit": 5,
-   "rank": 16,
-   "short": "Quiet street of salt and sake merchants",
-   "desc": "An old quarter of wooden lattices and tiled roofs with almost no crowds, sometimes called the little Kyoto of Aki. It is small enough to walk twice, once for the houses and once for details like window grilles, wooden signs and the cedar ball over the brewery door.",
+   "rank": 15,
+   "short": "A quiet street of salt and sake merchants",
+   "desc": "This old quarter has wooden window bars and tiled roofs, and almost no crowds. Some people call it the little Kyoto of Aki. It is small enough to walk twice. The first time, look at the houses. The second time, look at details like window grilles, wooden signs and the cedar ball over the sake maker's door.",
    "do": [
     {
-     "t": "Fumeikaku",
-     "x": "A few minutes of steps to Saiho-ji temple's free terrace, with the whole quarter below."
+     "t": "Go up to Fumeikaku",
+     "x": "A few minutes of steps take you to the free terrace of Saiho-ji temple. You see the whole quarter below."
     },
     {
-     "t": "Matsusaka House",
-     "x": "A salt merchant's home with front and back rooms. One open house is enough."
+     "t": "Visit Matsusaka House",
+     "x": "This was a salt merchant's home, with rooms at the front and back. One open house is enough."
     },
     {
-     "t": "The main street",
-     "x": "Walk to the end and return by a parallel lane."
+     "t": "Walk the main street",
+     "x": "Walk to the end and come back on a street next to it."
     }
    ],
    "eat": [],
-   "story": "In the Edo period Takehara grew rich from salt fields on the coast and later from sake. The Hiroshima area then supplied a huge share of Japan's salt, shipped to Osaka and Edo. Masataka Taketsuru, from a local brewing family, went to study whisky and founded Nikka.",
-   "best": "Thursday, Friday, Monday or a weekend, so the houses are open. It is almost always quiet.",
-   "tip": "There are few places to eat, so use the michi-no-eki roadside station or bring food. Ask about bus times there.",
+   "story": "In the Edo period (before modern Japan) Takehara became rich from salt fields on the coast, and later from sake (rice wine). The Hiroshima area then made a very large part of Japan's salt and sent it by ship to Osaka and Edo (old Tokyo). Masataka Taketsuru came from a local family of sake makers. He went to study whisky and started the Nikka company.",
+   "best": "Come on a Thursday, Friday, Monday or weekend, so the houses are open. It is almost always quiet.",
+   "tip": "There are few places to eat, so eat at the michi-no-eki (a roadside rest stop) or bring food. Ask about bus times there.",
    "skip": null,
-   "getThere": "Kaguya express bus from Hiroshima bus terminal, about 1 hour 20 minutes (¥1,400), then 15 minutes on foot from Takehara Station.",
-   "hours": "Houses 10:00-16:00",
-   "closed": "Matsusaka House Wednesdays, city museum Tuesdays, houses also 27 December to 3 January",
+   "getThere": "Take the Kaguya express bus from the Hiroshima bus terminal, about 1 hour 20 minutes (¥1,400). Then walk 15 minutes from Takehara Station.",
+   "hours": "The houses are open 10:00-16:00",
+   "closed": "Matsusaka House is closed on Wednesdays and the city museum on Tuesdays. The houses are also closed from 27 December to 3 January",
    "closedDays": [
     {
      "d": 2,
@@ -1389,7 +1362,7 @@
      "part": true
     }
    ],
-   "price": "Matsusaka House ¥300, Morikawa House ¥400, museum ¥200",
+   "price": "Matsusaka House ¥300, Morikawa House ¥400, the museum ¥200",
    "time": "2 to 3 hours",
    "warn": null,
    "sources": [
@@ -1406,90 +1379,93 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "village"
+   ]
   },
   {
-   "id": "bizen-imbe",
-   "en": "Imbe, the Bizen pottery town",
-   "local": "備前焼の里 伊部",
-   "he": "עיירת הקדרים אימבה",
+   "id": "setoda-kosanji",
+   "en": "Kosanji and the Hill of Hope, Setoda",
+   "local": "耕三寺博物館・未来心の丘",
+   "he": "מקדש קוסאנג׳י והגבעה הלבנה בסטודה",
    "ll": [
-    34.73902,
-    134.16121
+    34.30375,
+    133.09028
    ],
-   "cat": "workshop",
-   "art": "museum",
-   "address": "岡山県備前市伊部",
+   "art": "palace",
+   "address": "広島県尾道市瀬戸田町瀬戸田",
    "months": [
-    1,
-    2,
     3,
     4,
     5,
     10,
-    11,
-    12
+    11
    ],
    "rain": false,
    "quiet": true,
    "free": false,
-   "fame": 2,
+   "amount": 1400,
+   "fame": 3,
    "fit": 4,
-   "rank": 17,
-   "short": "Unglazed pottery town right by the station",
-   "desc": "A small potters' street with brick chimneys, making brown ware with no glaze: every mark comes from the kiln, from ash, straw or lack of air, so no two pieces match. You do not have to buy. If you love colourful porcelain, you will be disappointed.",
+   "rank": 16,
+   "short": "Colourful temple copies and a marble hill",
+   "desc": "This is not an old temple but a daring set of copies. There is a gate in the style of Nikko, a main hall like Byodo-in in Kyoto and a pagoda (a tall temple tower). Above them, the Hill of Hope made of white Italian marble looks over the town and the sea. Some people call it kitsch, but it is hard to stop looking.",
    "do": [
     {
-     "t": "Craft hall",
-     "x": "By the north exit. See the style here before walking the street."
+     "t": "See the gates",
+     "x": "Climb slowly to Koyomon, the colourful copy of the gate in Nikko."
     },
     {
-     "t": "Spot the patterns",
-     "x": "Look for hidasuki, red straw stripes, and goma, speckles of ash."
+     "t": "Walk the hell tunnel",
+     "x": "It goes 350 metres under the ground, through hell and the world after death. Do not go if you dislike closed spaces."
     },
     {
-     "t": "Hold a cup",
-     "x": "Weight and texture are the point, so pick one up before deciding."
+     "t": "Climb the Hill of Hope",
+     "x": "It is 5,000 square metres of Carrara marble. The sculptor Kuetani Itto worked on it for 12 years."
     }
    ],
    "eat": [],
-   "story": "Hard pottery was fired here 1,500 years ago, and kilns settled in Imbe from the 12th century. Tea masters loved its roughness, then it fell out of fashion and returned to water jars. In the 20th century Kaneshige Toyo revived the old style and was named a Living National Treasure.",
-   "best": "Late morning, to cover the street in daylight. It is hardly ever crowded.",
-   "tip": "Photograph the train timetable when you arrive. Eat in Okayama. A small sake cup is the cheapest, lightest thing to carry home.",
-   "skip": "Kojima on the same day, which means too many trains. To try clay, ask at the station building about price and shipping to Korea.",
-   "getThere": "JR Ako Line from Okayama to Imbe (伊部).",
-   "hours": null,
+   "story": "Kanemoto Kozo was a welder, an inventor and a businessman from Osaka. He built a quiet home in Setoda for his mother. When she died in 1934, he became a monk and built a temple around it. He copied Japan's finest treasures, so her town would have them too. It took thirty years.",
+   "best": "Come on a weekday morning. At midday the marble reflects strong sun, so bring sunglasses.",
+   "tip": "The temple ticket includes the marble hill, so do not miss it. The mother's house, Choseikaku, costs extra.",
+   "skip": null,
+   "getThere": "Take a boat to Setoda port, about 40 minutes from Onomichi or 25 from Mihara. Then walk into town.",
+   "hours": "9:00-17:00, last entry 16:30",
    "closed": null,
    "closedDays": [],
-   "price": null,
-   "time": "3 hours",
+   "price": "¥1,400",
+   "time": "2 hours, or a day with the boat",
    "warn": null,
    "sources": [
     {
-     "title": "備前焼 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E5%82%99%E5%89%8D%E7%84%BC",
+     "title": "耕三寺博物館 公式パンフレット",
+     "url": "https://www.kousanji.or.jp/application_form/kousanji-pamphlet-ja.pdf",
      "lang": "ja"
     },
     {
-     "title": "伊部駅 - Wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%83%A8%E9%A7%85",
+     "title": "耕三寺 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%80%95%E4%B8%89%E5%AF%BA",
      "lang": "ja"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "temple",
+    "museum"
+   ]
   },
   {
    "id": "kurashiki-kojima-jeans",
    "en": "Kojima Jeans Street",
    "local": "児島ジーンズストリート",
-   "he": "רחוב הג'ינס בקוג'ימה",
+   "he": "רחוב הג׳ינס בקוג׳ימה",
    "ll": [
     34.47037,
     133.80254
    ],
-   "cat": "shop",
    "art": "village",
    "address": "岡山県倉敷市児島味野",
    "months": [
@@ -1507,29 +1483,29 @@
    "free": false,
    "fame": 2,
    "fit": 3,
-   "rank": 18,
-   "short": "Where Japanese jeans were first made",
-   "desc": "A quiet small-town street of local denim makers near the sea, with jeans hanging overhead. It is not a mall, and prices are high next to chain stores. Good for half a day if you love fashion and fabric; for others the ride is too long.",
+   "rank": 17,
+   "short": "The place where Japanese jeans started",
+   "desc": "This is a quiet small-town street near the sea with local denim makers, and jeans hang above your head. It is not a shopping mall, and prices are high compared with chain stores. It is good for half a day if you love fashion and fabric. For other people the ride is too long.",
    "do": [
     {
      "t": "Compare first",
-     "x": "Visit three shops and feel the fabrics before trying anything on."
+     "x": "Visit three shops and touch the fabrics before you try anything on."
     },
     {
-     "t": "Try a pair",
-     "x": "Ask about shortening the length and how long it takes."
+     "t": "Try on a pair",
+     "x": "Ask if they can make the legs shorter and how long it takes."
     },
     {
-     "t": "Nozaki House",
-     "x": "If time allows, see the large home of a family that got rich from salt."
+     "t": "See Nozaki House",
+     "x": "If you have time, see the large home of a family that became rich from salt."
     }
    ],
    "eat": [],
-   "story": "Kojima was once an island, joined to the mainland by land reclamation. The salty soil suited cotton better than rice, so sewing grew: traditional socks, then school uniforms, about seven of every ten in Japan by around 1960. The first Japanese jeans were made here in 1965.",
-   "best": "After 11:00, to avoid shutters. Opening hours differ from shop to shop.",
-   "tip": "The jeans bus costs ¥620 a day, worth it only if you also visit Nozaki House. Small denim accessories are easier on your budget.",
+   "story": "Kojima was once an island. People filled in the sea with land and joined it to the mainland. The salty ground was better for cotton than for rice, so sewing grew here. First they made traditional socks, then school uniforms, and by around 1960 about seven of every ten in Japan came from here. The first Japanese jeans were made here in 1965.",
+   "best": "Come after 11:00, so you do not find closed shutters. Every shop has different opening hours.",
+   "tip": "The jeans bus costs ¥620 for a day. It is worth it only if you also visit Nozaki House. Small denim accessories are easier on your budget.",
    "skip": null,
-   "getThere": "From Kurashiki via Okayama on the Seto-Ohashi Line to Kojima, about 44 minutes (¥770), then 15 minutes' walk or 5 by bus.",
+   "getThere": "From Kurashiki, go through Okayama and take the Seto-Ohashi Line to Kojima, about 44 minutes (¥770). Then walk 15 minutes or take a bus for 5.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -1550,14 +1526,92 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "bizen-imbe",
+   "en": "Imbe, the Bizen pottery town",
+   "local": "備前焼の里 伊部",
+   "he": "עיירת הקדרים אימבה",
+   "ll": [
+    34.73902,
+    134.16121
+   ],
+   "art": "museum",
+   "address": "岡山県備前市伊部",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 4,
+   "rank": 18,
+   "short": "A pottery town right next to the station",
+   "desc": "This is a small street of potters with brick chimneys. They make brown pottery without glaze (the shiny cover). Every mark comes from the oven, from ash, straw or not enough air, so no two pieces look the same. You do not have to buy. If you love colourful porcelain, you will be disappointed.",
+   "do": [
+    {
+     "t": "Visit the craft hall",
+     "x": "It is by the north exit. Learn the style here before you walk the street."
+    },
+    {
+     "t": "Find the patterns",
+     "x": "Look for hidasuki (red stripes made by straw) and goma (small dots of ash)."
+    },
+    {
+     "t": "Hold a cup",
+     "x": "The weight and the feel are what matter, so pick one up before you decide."
+    }
+   ],
+   "eat": [],
+   "story": "People fired hard pottery here 1,500 years ago, and from the 12th century the ovens were in Imbe. Tea masters loved its rough look. Then it went out of fashion, and the potters went back to making water jars. In the 20th century Kaneshige Toyo brought the old style back, and Japan named him a Living National Treasure.",
+   "best": "Come late in the morning, so you see the whole street in daylight. It is almost never crowded.",
+   "tip": "Take a photo of the train times when you arrive. Eat in Okayama. A small sake cup is the cheapest and lightest thing to take home.",
+   "skip": "Do not do Kojima on the same day, because that means too many trains. If you want to try working with clay, ask at the station building about the price and about shipping to Korea.",
+   "getThere": "Take the JR Ako Line from Okayama to Imbe (伊部).",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "3 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "備前焼 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%82%99%E5%89%8D%E7%84%BC",
+     "lang": "ja"
+    },
+    {
+     "title": "伊部駅 - Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%83%A8%E9%A7%85",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "shopping",
+    "village"
+   ]
   }
  ],
  "routes": [
   {
    "id": "kure-rain-day",
    "title": "Rainy day: Kure",
-   "summary": "A big museum and hot food, barely getting wet.",
+   "summary": "A big museum and hot food, and you hardly get wet.",
    "months": [
     1,
     2,
@@ -1586,7 +1640,7 @@
   {
    "id": "hiroshima-first-two-days",
    "title": "Two days: Hiroshima and Miyajima",
-   "summary": "The heavy day first, the island the next.",
+   "summary": "Do the heavy day first and the island the next day.",
    "months": [
     1,
     2,
@@ -1600,7 +1654,7 @@
    "days": [
     {
      "title": "Peace Park and okonomiyaki",
-     "text": "Spend the morning at the park and museum. Then walk about a kilometre east to Okonomimura for a griddle meal, and keep the evening quiet with no plans.",
+     "text": "Spend the morning at the park and the museum. Then walk about a kilometre east to Okonomimura for a meal from the griddle. Keep the evening quiet, with no plans.",
      "stops": [
       "hiroshima-peace-park",
       "hiroshima-okonomimura"
@@ -1608,7 +1662,7 @@
     },
     {
      "title": "Miyajima",
-     "text": "Take an early train and ferry. See the shrine before the crowds and the shopping street at midday. Check the tide the night before and arrange your hours around it.",
+     "text": "Take an early train and ferry. See the shrine before the crowds come, and the shopping street at midday. Check the tide the night before and plan your hours around it.",
      "stops": [
       "hiroshima-miyajima"
      ]
@@ -1618,7 +1672,7 @@
   {
    "id": "takehara-rabbits",
    "title": "Salt, sake and rabbits",
-   "summary": "Two days off the main route: old town, island.",
+   "summary": "Two days away from the main route, in an old town and on an island.",
    "months": [
     3,
     4,
@@ -1629,14 +1683,14 @@
    "days": [
     {
      "title": "Takehara",
-     "text": "Express bus from Hiroshima. See Fumeikaku, one merchant house and the main street. Avoid Tuesday and Wednesday, when some houses are shut. Sleep in Takehara.",
+     "text": "Take the express bus from Hiroshima. See Fumeikaku, one merchant house and the main street. Do not come on Tuesday or Wednesday, when some houses are closed. Sleep in Takehara.",
      "stops": [
       "takehara-old-town"
      ]
     },
     {
      "title": "Okunoshima",
-     "text": "A train of about 12 minutes to Tadanoumi, then the ferry. Visit the museum, do a short loop and meet the rabbits, then head back to Hiroshima in the afternoon.",
+     "text": "Take the train to Tadanoumi, about 12 minutes, and then the ferry. Visit the museum, walk a short loop and meet the rabbits. Head back to Hiroshima in the afternoon.",
      "stops": [
       "takehara-okunoshima"
      ]
@@ -1646,7 +1700,7 @@
   {
    "id": "okayama-three-days",
    "title": "Three days on the Okayama side",
-   "summary": "Garden and castle, canal and art, then potters.",
+   "summary": "A garden and a castle, then a canal and art, and then the potters.",
    "months": [
     3,
     4,
@@ -1657,7 +1711,7 @@
    "days": [
     {
      "title": "Korakuen and the castle",
-     "text": "Be at the garden for opening, then cross the bridge to the castle. Lunch on demi-glace katsudon in the city centre and leave the afternoon free.",
+     "text": "Be at the garden when it opens, then cross the bridge to the castle. Have demi-glace katsudon (pork cutlet on rice) for lunch in the city centre, and keep the afternoon free.",
      "stops": [
       "okayama-korakuen",
       "okayama-castle"
@@ -1665,14 +1719,14 @@
     },
     {
      "title": "Kurashiki",
-     "text": "A quarter-hour train ride. Museum in the morning, lanes in the afternoon, and stay for the evening lighting. Avoid Monday, when the museum is closed.",
+     "text": "It is a quarter of an hour by train. Visit the museum in the morning and the lanes in the afternoon, and stay for the evening lights. Do not go on a Monday, because the museum is closed.",
      "stops": [
       "okayama-kurashiki-bikan"
      ]
     },
     {
      "title": "Imbe",
-     "text": "Take the Ako Line to Imbe for the galleries and potters' street, then return to Okayama in the afternoon. Check the train back as soon as you arrive.",
+     "text": "Take the Ako Line to Imbe to see the galleries and the potters' street. Go back to Okayama in the afternoon. Check the time of the train back as soon as you arrive.",
      "stops": [
       "bizen-imbe"
      ]
@@ -1710,6 +1764,74 @@
    "title": "カキオコ - Wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%AD%E3%82%AA%E3%82%B3",
    "lang": "ja"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Lonely Planet: Western Honshu attractions",
+   "url": "https://www.lonelyplanet.com/japan/western-honshu/attractions"
+  },
+  {
+   "title": "Honichi: Chugoku and Shikoku spots popular with foreign visitors",
+   "url": "https://honichi.com/areas/chugokushikoku/ranking/"
+  },
+  {
+   "title": "Trip.com: Best things to do in Hiroshima Prefecture",
+   "url": "https://au.trip.com/toplist/tripbest/hiroshima-prefecture-best-things-to-do-10070014463090"
+  },
+  {
+   "title": "Honichi: Hiroshima inbound popularity ranking 2026",
+   "url": "https://honichi.com/news/2026/01/06/202601_inboundranking_hiroshima/"
+  }
+ ],
+ "months": [
+  {
+   "adj": 0,
+   "text": "Cool and fairly dry. Good for walking with a warm coat."
+  },
+  {
+   "adj": 0,
+   "text": "Still cold but mostly dry, with some clear days."
+  },
+  {
+   "adj": 0,
+   "text": "Mild and comfortable. Cherry trees start to bloom near the end of the month."
+  },
+  {
+   "adj": 0,
+   "text": "Warm and pleasant, with cherry blossom in the first part of the month."
+  },
+  {
+   "adj": 0,
+   "text": "Warm and green. The first week is a big holiday, with crowds and high prices."
+  },
+  {
+   "adj": 0,
+   "text": "The rainy season. The air gets damp and many days are wet."
+  },
+  {
+   "adj": 0,
+   "text": "Hot, sticky and very rainy, mostly in the first half."
+  },
+  {
+   "adj": -1,
+   "text": "Very hot and humid, and typhoons can come. Walking at midday is hard."
+  },
+  {
+   "adj": -1,
+   "text": "Still hot, sometimes rainy. It is a busy typhoon month, so keep plans flexible."
+  },
+  {
+   "adj": 0,
+   "text": "Comfortable and fairly dry. A great time to walk all day."
+  },
+  {
+   "adj": 0,
+   "text": "Cool, dry days and red autumn leaves. Miyajima is very crowded."
+  },
+  {
+   "adj": 0,
+   "text": "Cool and dry. Quieter, and still nice for walking."
   }
  ]
 }

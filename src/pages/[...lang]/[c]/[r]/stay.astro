@@ -1,0 +1,6 @@
+---
+import Base from '../../../../layouts/Base.astro';import Rich from '../../../../components/Rich.astro';import Icon from '../../../../components/Icon.astro';import {data} from '../../../../lib/data.mjs';import {ctx} from '../../../../i18n/page.mjs';import {each} from '../../../../i18n/index.mjs';import {area} from '../../../../lib/gmaps.mjs';
+export const getStaticPaths=()=>each(l=>data(l).regions.map(r=>({params:{c:r.c,r:r.id},props:{r}})));const {r}=Astro.props;const {T}=ctx(Astro);
+---
+<Base title={T('Where to stay in {x}',{x:r.name})} tab="explore" back={{href:r.url,label:r.name}}><h1>{T('Where to stay')}</h1><p class="nm"><span>{r.name}</span></p><dl>{r.stay.map(f=><div><dt>{f.area}</dt><dd><Rich t={f.why} c={r.c}/></dd></div>)}</dl><p style="margin-top:20px"><a class="btn q" href={area('hotels near '+r.en,r.local)} target="_blank" rel="noopener"><Icon n="arrow-square-out"/>{T('Places to stay on Google Maps')}</a></p></Base>
+<style>dl{margin-top:16px}dl>div{padding:13px 0;border-top:1px solid var(--line)}dt{font:700 1.0625rem/1.3 var(--round);margin-bottom:3px}dd{color:var(--text-2)}</style>

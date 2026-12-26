@@ -4,14 +4,14 @@
  "area": "southwest-korea",
  "en": "Suncheon and Yeosu",
  "local": "순천·여수·보성",
- "he": "סונצ'ון ויוסו",
+ "he": "סונצ׳ון ויוסו",
  "pin": [
   34.72,
   127.4
  ],
- "tagline": "Fishing port, fish markets, a walled village and hot morning soup",
- "intro": "Suncheon and Yeosu, with Boseong and Beolgyo, make a slow corner where you eat well: reed wetlands, mountain temples, markets, a port, tea and cockles. Sleep two or three nights in Suncheon. Suncheon is about 2 hours 45 from Seoul by KTX.",
- "weather": "April, May, October and November are kindest. June to August is very humid and rainy. Winter is cool, dry, and good for cockles and cranes.",
+ "tagline": "A fishing port, fish markets, a walled village and hot morning soup",
+ "intro": "Suncheon and Yeosu, with Boseong and Beolgyo, are a slow corner of Korea where you eat well. You get reed wetlands (wet land with tall grass), mountain temples, markets, a port, tea and cockles (small shellfish). Sleep two or three nights in Suncheon. It is about 2 hours 45 from Seoul by KTX (fast train).",
+ "weather": "Spring and autumn are kindest. Summer is very humid and rainy, with typhoon risk. Winter is cool, dry and breezy.",
  "climate": [
   [
    6.6,
@@ -75,67 +75,142 @@
   ]
  ],
  "station": {
-  "name": "יוסו",
+  "name": "Yeosu, 1991-2020",
   "url": "https://en.wikipedia.org/wiki/Yeosu"
  },
  "getThere": [
   {
    "from": "Seoul",
-   "how": "To Suncheon: KTX from Yongsan Station, about 2 hours 45, plus ITX and slower trains. Korail bookings open about a month ahead."
+   "how": "To Suncheon, take the KTX from Yongsan Station, about 2 hours 45. There are also ITX and slower trains. Korail starts to sell tickets about a month ahead."
   },
   {
    "from": "Seoul",
-   "how": "To Yeosu: KTX to Yeosu Expo Station, on the same line that passes Suncheon."
+   "how": "To Yeosu, take the KTX to Yeosu Expo Station. It is the same line that goes through Suncheon."
   }
  ],
- "getAround": "City buses and taxis in town. Take the train between Suncheon and Yeosu, and an intercity bus or local train to Beolgyo and Boseong. Rural rides can top an hour, so plan one big thing a day and check the last bus.",
+ "getAround": "In town there are city buses and taxis. Between Suncheon and Yeosu take the train. To Beolgyo and Boseong take an intercity bus or a local train. Rides in the country can be more than an hour, so plan one big thing a day and check when the last bus leaves.",
  "stay": [
   {
    "area": "Around Suncheon Station",
-   "why": "A handy base for the walled village, temple, wetland and Beolgyo, easy to reach at night and leave in the morning."
+   "why": "This is a handy base for the walled village, the temple, the wetland and Beolgyo. It is easy to arrive at night and to leave in the morning."
   },
   {
    "area": "Near Yi Sun-sin Square, Yeosu",
-   "why": "Port, market and stalls on foot, with people about at night. Pick a lit street over a hillside alley."
+   "why": "You can walk to the port, the market and the stalls, and there are people around at night. Choose a street with lights and not a small lane up the hill."
   }
  ],
  "food": [
   {
-   "name": "Cockles",
+   "name": "Cockles (small shellfish)",
    "local": "꼬막",
-   "text": "Beolgyo's dish, as a set meal or over rice. Best in the cold months."
+   "text": "This is the dish of Beolgyo, as a set meal or on rice. It is best in the cold months."
   },
   {
-   "name": "Utjang gukbap",
+   "name": "Utjang gukbap (soup with rice)",
    "local": "웃장 국밥",
-   "text": "Rice in hot soup in the alley at Suncheon's Utjang Market. Market days end in 5 or 0, but restaurants open between them too."
+   "text": "This is rice in hot soup, in the food lane at Utjang Market in Suncheon. Market days are dates that end in 5 or 0, but the restaurants are open on other days too."
   },
   {
    "name": "Marinated stone crabs",
    "local": "돌게장",
-   "text": "A Yeosu dish: small crabs in a salty sauce, eaten with rice. Look for a single portion."
+   "text": "This is a Yeosu dish of small crabs in a salty sauce, eaten with rice. Look for a place that serves one portion."
   },
   {
    "name": "Sea eel soup",
    "local": "장어탕",
-   "text": "A thick, warming soup well known in Yeosu. Great on a cold, wet day."
+   "text": "A thick soup that warms you, well known in Yeosu. It is great on a cold, wet day."
   }
  ],
  "places": [
   {
-   "id": "suncheon-songgwangsa",
-   "en": "Songgwangsa Temple",
-   "local": "송광사",
-   "he": "מקדש סונגוואנגסה",
+   "id": "suncheon-bay-wetland",
+   "en": "Suncheon Bay Wetland",
+   "local": "순천만습지",
+   "he": "ביצות מפרץ סונצ׳ון",
    "ll": [
-    35.00178,
-    127.27581
+    34.8852,
+    127.51032
    ],
-   "cat": "history",
-   "art": "palace",
-   "address": "전남 순천시 송광면 송광사",
+   "art": "sea",
+   "address": "전남 순천시 순천만길 513-25",
    "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
     3,
+    4,
+    5
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 7000,
+   "fame": 4,
+   "fit": 4,
+   "rank": 1,
+   "short": "Reed fields, mud and winter cranes",
+   "desc": "This is the biggest and best kept field of reeds (tall grass) in Korea, with mud flats and a river shaped like an S. It is green in summer, gold in autumn and full of birds in winter. Most of the way is a flat wooden walkway, so an easy walk gives you a lot. The famous viewpoint is up a small hill.",
+   "do": [
+    {
+     "t": "The walkways",
+     "x": "Cross the bridge from the entrance. In warm months look down for crabs and mudskippers (fish that walk on mud)."
+    },
+    {
+     "t": "Yongsan viewpoint",
+     "x": "It is about 20 minutes on foot to 용산전망대. Leave early enough to come down before dark."
+    },
+    {
+     "t": "Hooded cranes",
+     "x": "Look for these big birds in the fields and the shallow water. Watch quietly from far away."
+    }
+   ],
+   "eat": [],
+   "story": "People once thought this mud was useless land. In 2006 it was added to the Ramsar list of important wetlands, together with the coast up to Beolgyo. In 2021 it became UNESCO World Heritage with other Korean tide flats. The star here is the hooded crane, a bird in danger that comes from Siberia for the winter.",
+   "best": "October to February, two hours before sunset. Autumn weekends are crowded. There is no shade at midday in summer.",
+   "tip": "In winter bring a zoom lens, or the cranes will look like dots. Dress warmly because of the wind.",
+   "skip": "Do not step off the walkway into the mud for a photo.",
+   "getThere": "Take a city bus or taxi from Suncheon Station. The stop by the entrance is 순천만습지.",
+   "hours": "8:00-19:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₩7,000 for an adult",
+   "time": null,
+   "warn": null,
+   "sources": [
+    {
+     "title": "Suncheon tourism booklet (Suncheon City)",
+     "url": "https://new.suncheon.go.kr/tour/common/file/suncheon_tour_comprehensive_booklet_eng.pdf",
+     "lang": "en"
+    },
+    {
+     "title": "Suncheon Travel Guide",
+     "url": "https://www.ivisitkorea.com/suncheon-travel-guide-what-to-do-how-to-get/",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "water",
+    "garden"
+   ],
+   "why": "Golden reeds in autumn and thousands of cranes in winter."
+  },
+  {
+   "id": "suncheon-national-garden",
+   "en": "Suncheon Bay National Garden",
+   "local": "순천만국가정원",
+   "he": "הגן הלאומי של מפרץ סונצ׳ון",
+   "ll": [
+    34.92696,
+    127.49801
+   ],
+   "art": "sea",
+   "address": "전남 순천시 국가정원1호길 47",
+   "months": [
     4,
     5,
     9,
@@ -143,59 +218,311 @@
     11
    ],
    "rain": false,
-   "quiet": true,
-   "free": true,
+   "quiet": false,
+   "free": false,
    "fame": 4,
-   "fit": 4,
-   "rank": 1,
-   "short": "Great monks' temple at the end of the line",
-   "desc": "One of Korea's three jewel temples, standing for the monastic community, with a meditation centre for foreign monks. It is large, orderly and restrained: roofs, courtyards, grey robes, a stream. No single wow moment. At about 1.5 hours each way, go if temples are your thing.",
+   "fit": 3,
+   "rank": 2,
+   "short": "Planned gardens and shaped hills by a lake",
+   "desc": "This is a very large park of planned gardens, not wild nature. In the middle is the lake garden by Charles Jencks, with round green hills. There are gardens in the style of different countries, and others made by artists and local people. It is lovely in spring and autumn, but not important in winter. If you can only see one, choose the wetland.",
    "do": [
     {
-     "t": "Entrance path",
-     "x": "Walk 10 to 20 minutes by the stream to the one-pillar gate (일주문)."
+     "t": "Choose three",
+     "x": "Take a map and mark three gardens. If you do not, you will walk for an hour and miss the point."
     },
     {
-     "t": "Courtyard and museum",
-     "x": "See the Hall of 16 Masters (국사전) and the treasure museum (성보박물관), which closes 16:00 in winter."
+     "t": "The lake garden",
+     "x": "Climb the round path up one of the green hills and look over the lake."
     },
     {
-     "t": "Buril-am hermitage",
-     "x": "800 m, half an hour of quiet path to 불일암. Open 8:00-16:00."
+     "t": "The Dutch garden",
+     "x": "It has a windmill and tulips in spring. On some paths you can also walk with no shoes."
     }
    ],
    "eat": [],
-   "story": "It began late in the Silla era as a small hut under another name. After years of neglect the Goryeo monk Jinul brought his movement to return monks to meditation and discipline. Over about 180 years, 16 masters given the state's highest title came from here.",
-   "best": "Leave early on a weekday. Longer hours from April to October make the timing easier.",
-   "tip": "This is a working monastery: closed gates and paths really are closed. Set out early enough not to return in the dark.",
-   "skip": "Buril-am if you arrive in the afternoon. The bus back is long.",
-   "getThere": "Bus 111 from Suncheon Station, about 1.5 hours, then 10 to 20 minutes on foot.",
-   "hours": "April-October 8:00-18:00, November-March 9:00-17:00",
-   "closed": "Museum closed Mondays",
+   "story": "The city made the gardens for the international garden show of 2013, the first one in Korea. One reason was to stop the town from growing towards the wetland. In 2015 they became the first national garden in the country. A second show in 2023 brought about 9.8 million visitors in seven months.",
+   "best": "A weekday morning in April or May, when the flowers are at their best and before the groups come. At midday in July and August there is no shelter.",
+   "tip": "Towards evening, walk on to the Dongcheon stream (동천) nearby to see the night lights.",
+   "skip": "Do not try to see every garden.",
+   "getThere": "Take a city bus or a short taxi from Suncheon Station. The wetland is about 5 km more to the south.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": null,
+   "warn": null,
+   "sources": [
+    {
+     "title": "Suncheon tourism booklet (Suncheon City)",
+     "url": "https://new.suncheon.go.kr/tour/common/file/suncheon_tour_comprehensive_booklet_eng.pdf",
+     "lang": "en"
+    },
+    {
+     "title": "Suncheon Travel Guide",
+     "url": "https://www.ivisitkorea.com/suncheon-travel-guide-what-to-do-how-to-get/",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "garden"
+   ]
+  },
+  {
+   "id": "boseong-daehan-dawon",
+   "en": "Daehan Dawon Tea Plantation",
+   "local": "대한다원",
+   "he": "מטע התה דאהאן בבוסונג",
+   "ll": [
+    34.71585,
+    127.07796
+   ],
+   "art": "cafe",
+   "address": "전남 보성군 보성읍 녹차로 763-65",
+   "months": [
+    4,
+    5,
+    10
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 4000,
+   "fame": 4,
+   "fit": 3,
+   "rank": 3,
+   "short": "Lines of green tea bushes and a cedar forest",
+   "desc": "This is the tea farm in most photos of Boseong's green tea. Low rows of bushes go around a hill, and you reach them through tall cedar trees. You already see the view from the first rows, so climb only as much as you like. The trip is long, so give it a full day.",
+   "do": [
+    {
+     "t": "The cedar path",
+     "x": "Walk in slowly in the shade."
+    },
+    {
+     "t": "Steps to the view",
+     "x": "Climb the middle steps as far as you like and look down on the rows."
+    },
+    {
+     "t": "A tea break",
+     "x": "Sit at the tasting corner or a cafe that faces the fields. You can also buy tea leaves."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Green tea ice cream",
+     "local": "녹차 아이스크림",
+     "x": "Eat it at the tea farm after you come down."
+    },
+    {
+     "name": "Green tea latte",
+     "local": "녹차라떼",
+     "x": "Drink it in the farm cafe, facing the fields."
+    }
+   ],
+   "story": "Tea was planted on these hills in 1957, and it became the biggest farm in the area. It was free to enter until 1997, when the phone company SK Telecom filmed an advert between the rows. Suddenly everyone wanted to stand there. More filming came, and then they started to sell tickets.",
+   "best": "A weekday morning in April or May, when the leaves are bright and mist makes photos soft. Summer is very humid.",
+   "tip": "Check the bus back as soon as you arrive and plan your visit around it. If buses tire you, the places in Suncheon are easier.",
+   "skip": "Do not step between the bushes for a photo, because people work in this field.",
+   "getThere": "Take a bus or train to Boseong. Then take a country bus from the station or terminal. It comes about every 15 minutes, and the ride is 15 minutes.",
+   "hours": "9:00-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₩4,000 for an adult",
+   "time": "A full day with travel",
+   "warn": null,
+   "sources": [
+    {
+     "title": "JeonnamGwangju Tourist Map (VisitKorea)",
+     "url": "https://english.visitkorea.or.kr/public/contents/region/ENG/JeonnamGwangju_TouristMap_ENG.pdf",
+     "lang": "en"
+    },
+    {
+     "title": "위키트리: 보성 대한다원 (2026)",
+     "url": "https://www.wikitree.co.kr/articles/1133920",
+     "lang": "ko"
+    },
+    {
+     "title": "대한다원, 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/대한다원",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "garden"
+   ],
+   "why": "Tea leaves are brightest in April and May."
+  },
+  {
+   "id": "yeosu-cable-car",
+   "en": "Yeosu Maritime Cable Car",
+   "local": "여수해상케이블카",
+   "he": "הרכבל הימי של יוסו",
+   "ll": [
+    34.73946,
+    127.74998
+   ],
+   "art": "mountain",
+   "address": "전남 여수시 자산공원",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 17000,
+   "fame": 4,
+   "fit": 3,
+   "rank": 4,
+   "short": "A ride over the sea and the lit harbour",
+   "desc": "It goes from Jasan Park by the Odongdo entrance to Dolsan Park across the water. It is the easiest way to see the city, the bridges and the port with no climbing. It is not cheap and you do not have to do it, but it is worth it on one clear evening. Rain spoils the view.",
+   "do": [
+    {
+     "t": "Get on at Jasan",
+     "x": "Choose a regular cabin or a crystal cabin with a glass floor."
+    },
+    {
+     "t": "Face the port",
+     "x": "On the way there, sit facing the harbour to see Odongdo and the bridge."
+    },
+    {
+     "t": "Dolsan Park",
+     "x": "Walk around the viewpoint until the lights come on, and ride back in the dark."
+    }
+   ],
+   "eat": [],
+   "story": "It opened in December 2014 as the first cable car in Korea that goes over the sea. It joins Jasan Park on the mainland with Dolsan Park on the island. Dolsan is a big island that for a long time lived at its own speed across the water.",
+   "best": "A clear weekday evening, getting on just before sunset. At weekends and holidays there are lines.",
+   "tip": "Tell the taxi 자산공원 (Jasan Park) for the station on the city side, or 돌산공원 (Dolsan Park) for the other side. If you are afraid of heights, sit in the middle.",
+   "skip": "Skip the crystal cabin, unless you want to see the water through the floor. The view from the sides is the same.",
+   "getThere": "The Jasan Park station is by the Odongdo entrance. Take a short taxi or city bus from Yeosu Expo Station.",
+   "hours": "At least 9:30-21:00, and later on Saturdays and in the busy season",
+   "closed": null,
+   "closedDays": [],
+   "price": "₩17,000 return in a regular cabin, ₩24,000 in a crystal cabin",
+   "time": "About 25 minutes of riding there and back",
+   "warn": "It stops when the wind is strong.",
+   "sources": [
+    {
+     "title": "Yeosu cable car at dusk",
+     "url": "https://yeosu.si/en/plans/cable-car-dusk/",
+     "lang": "en"
+    },
+    {
+     "title": "여수 해상케이블카, 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/여수_해상케이블카",
+     "lang": "ko"
+    },
+    {
+     "title": "오마포: 여수 해상 케이블카 운영시간, 가격",
+     "url": "https://oh-my-post.com/yeosu-marine-cable-car/",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "fun",
+    "sea"
+   ]
+  },
+  {
+   "id": "yeosu-odongdo",
+   "en": "Odongdo Island",
+   "local": "오동도",
+   "he": "האי אודונגדו",
+   "ll": [
+    34.74503,
+    127.76709
+   ],
+   "art": "sea",
+   "address": "전남 여수시 오동도로 222",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "fame": 4,
+   "fit": 4,
+   "rank": 5,
+   "short": "A camellia island you can walk to",
+   "desc": "It is a tiny island with woods that stay green all year and sharp rocks on the shore. It is free and joined to the city by a 768 metre road over the water. Paths run under the trees. Nothing here is very exciting, and you come for the camellia flowers, the shade and the sea. When it is not February or March, it is just a nice walk of 1.5 hours.",
+   "do": [
+    {
+     "t": "The camellia paths",
+     "x": "Walk under the trees. In late winter, look down at the whole flowers that fell to the ground."
+    },
+    {
+     "t": "The lighthouse",
+     "x": "Climb to the viewpoint. It is closed on Mondays."
+    },
+    {
+     "t": "The music fountain",
+     "x": "From March to October it plays for 15 minutes on every hour and half hour."
+    }
+   ],
+   "eat": [],
+   "story": "The name means paulownia island. From far away its shape looked like a leaf of the paulownia tree, and people say many of these trees grew here. In the Joseon time navy soldiers trained here. The road over the water was built under Japanese rule and finished in 1935. It made the island the place where local people walk.",
+   "best": "Late February or March, early in the day. In the middle of February only about a third of the flowers are open, so aim for the middle of March.",
+   "tip": "It is next to the cable car, so do both in one afternoon. Take an extra layer, because the road over the water is windy.",
+   "skip": "Do not wait for the little train during its break from 12:00 to 13:00. You can walk there in that time.",
+   "getThere": "Take a short taxi or city bus from Yeosu Expo Station to the entrance. Then walk or ride the small train.",
+   "hours": "The train runs 9:30-18:00 (until 17:00 from November to February), with a break 12:00-13:00",
+   "closed": "The lighthouse is closed on Mondays",
    "closedDays": [
     {
      "d": 1,
      "part": true
     }
    ],
-   "price": "Free",
-   "time": "Half a day plus travel",
+   "price": "Free. The little train is ₩1,000 each way.",
+   "time": "1.5 hours",
    "warn": null,
    "sources": [
     {
-     "title": "순천 송광사 불일암 안내",
-     "url": "https://thetravelnews.co.kr/2026/12/suncheon-songgwangsa-burilam-trail/",
+     "title": "여수관광문화: 오동도 시설안내",
+     "url": "https://www.yeosu.go.kr/tour/travel/10tour/odongdo_open/facilities",
      "lang": "ko"
     },
     {
-     "title": "송광사, 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/송광사",
+     "title": "여수 오동도 동백",
+     "url": "https://www.telltrip.com/domestic-travel/yeosu-odongdo-island-camellia-grove/",
+     "lang": "ko"
+    },
+    {
+     "title": "오동도, 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/오동도",
      "lang": "ko"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "sea",
+    "garden"
+   ],
+   "why": "Red camellias bloom from late winter, most of all in March."
   },
   {
    "id": "suncheon-nagan-eupseong",
@@ -206,7 +533,6 @@
     34.90645,
     127.3401
    ],
-   "cat": "village",
    "art": "palace",
    "address": "전남 순천시 낙안면 충민길 30",
    "months": [
@@ -223,34 +549,34 @@
    "amount": 4000,
    "fame": 4,
    "fit": 5,
-   "rank": 2,
-   "short": "Lived-in village inside old stone walls",
-   "desc": "A Joseon walled town where people still live, with gardens, laundry and farmers heading out, many roofs thatched. It is a gentle half-day more than a quick sight, about 22 km from central Suncheon. The walking is flat. Put it off in rain, as nearly everything is outdoors.",
+   "rank": 6,
+   "short": "A living village inside old stone walls",
+   "desc": "This is a walled town from the Joseon time where people still live. There are gardens, laundry and farmers going out to work, and many roofs are made of straw. Give it a gentle half day, not a quick look. It is about 22 km from central Suncheon and the walking is flat. If it rains, go another day, because almost everything is outside.",
    "do": [
     {
      "t": "Start at Nangminnu",
-     "x": "Begin at Nangminnu pavilion (낙민루) and drift between the thatched houses."
+     "x": "Begin at the Nangminnu pavilion (낙민루, a small open house) and walk slowly between the houses with straw roofs."
     },
     {
      "t": "Climb the wall",
-     "x": "Take the southwestern section and look down over the thatched roofs. It is the view worth the trip."
+     "x": "Take the southwest part and look down at the straw roofs. This view is worth the trip."
     },
     {
-     "t": "Lanes",
-     "x": "Visit the craft shops and rest at the traditional inn before heading back."
+     "t": "The lanes",
+     "x": "Visit the craft shops and rest at the old style inn before you go back."
     }
    ],
    "eat": [],
-   "story": "In 1397 commander Kim Bin-gil asked the king for an earth wall against Japanese pirate raids. From 1424 it was rebuilt in stone, about 1.4 km around. This was a county seat until 1908; the county was abolished but people stayed, so this is no reconstruction.",
-   "best": "Early on a weekday, when lanes are quiet and the light is soft. Festivals in May and October fill them.",
-   "tip": "Keep your garden or wetland ticket for a discount. Don't enter private-looking yards or photograph through doors.",
-   "skip": "Squeezing this and Seonamsa temple into one day. You would spend it at bus stops.",
-   "getThere": "Bus 61, 63 or 68 from Suncheon Station or the terminal, or a taxi. Buses can be infrequent, so check your return.",
-   "hours": "February-April and October 9:00-18:00, May-September 8:30-18:30, November-January 9:00-17:30",
+   "story": "In 1397 the commander Kim Bin-gil asked the king for an earth wall to stop attacks by Japanese pirates. From 1424 it was built again in stone, about 1.4 km around. This was the main town of a county until 1908. The county was closed but the people stayed, so this is not a copy built for tourists.",
+   "best": "Early on a weekday, when the lanes are quiet and the light is soft. During festivals in May and October they are full.",
+   "tip": "Keep your garden or wetland ticket, because it gives you a discount. Do not go into yards that look private, and do not take photos through doors.",
+   "skip": "Do not try to see this and Seonamsa temple in one day. You will spend the day at bus stops.",
+   "getThere": "Take bus 61, 63 or 68 from Suncheon Station or the bus terminal, or take a taxi. Buses can be rare, so check the way back.",
+   "hours": "February to April and October 9:00-18:00, May to September 8:30-18:30, November to January 9:00-17:30",
    "closed": null,
    "closedDays": [],
-   "price": "₩4,000, discounted with a garden or wetland ticket",
-   "time": "2 to 3 hours plus travel",
+   "price": "₩4,000, and less with a garden or wetland ticket",
+   "time": "2 to 3 hours, plus travel",
    "warn": null,
    "sources": [
     {
@@ -274,7 +600,11 @@
     "by": "second",
     "url": "https://thetravelnews.co.kr/2026/12/suncheon-nagan-eupseong-winter-fortress-village/",
     "title": "순천 낙안읍성"
-   }
+   },
+   "cats": [
+    "village",
+    "history"
+   ]
   },
   {
    "id": "yeosu-hyangiram",
@@ -285,7 +615,6 @@
     34.5916,
     127.80381
    ],
-   "cat": "history",
    "art": "palace",
    "address": "전남 여수시 돌산읍 향일암로",
    "months": [
@@ -301,35 +630,35 @@
    "free": false,
    "fame": 4,
    "fit": 3,
-   "rank": 3,
-   "short": "Cliff hermitage facing the sunrise",
-   "desc": "A small temple clinging to a cliff at the southern tip of Dolsan Island, open sea ahead. It is one of Korea's four great places to pray to Gwaneum, bodhisattva of mercy. The last stretch is steep steps and narrow gaps. With only one day in Yeosu, stay in town.",
+   "rank": 7,
+   "short": "A temple on a cliff that faces the sunrise",
+   "desc": "This small temple holds on to a cliff at the south end of Dolsan Island, with open sea in front. It is one of the four great places in Korea to pray to Gwaneum, a Buddhist figure of mercy. The last part has steep steps and narrow gaps. If you have only one day in Yeosu, stay in town.",
    "do": [
     {
      "t": "The climb",
-     "x": "Take your time on the steps and squeeze, sometimes stooping, between rocks."
+     "x": "Go slowly on the steps and squeeze between the rocks, sometimes bending down."
     },
     {
-     "t": "Courtyard over the sea",
-     "x": "Look south from the main hall railing: almost nothing but water and islands."
+     "t": "The yard over the sea",
+     "x": "Look south from the rail of the main hall. You see almost only water and islands."
     },
     {
-     "t": "Gwaneum hall",
-     "x": "Climb a little further to the small hall, usually quieter."
+     "t": "The Gwaneum hall",
+     "x": "Climb a little more to the small hall, which is usually quieter."
     }
    ],
    "eat": [],
-   "story": "Tradition says the monk Wonhyo built a small temple here in 644. Rebuilt in the early 18th century, it was named the temple facing the sun. It also has a turtle name, after shell-like patterns on the rocks. A fire in December 2009 damaged the main hall.",
-   "best": "A clear weekday, setting out in the morning. New Year's Eve has a sunrise festival and big crowds.",
-   "tip": "Check the return bus before climbing, as taxis are hard to find. Don't try for sunrise without lodging nearby.",
-   "skip": "New Year's Eve night, unless you like being squeezed on dark steps.",
-   "getThere": "Bus 111 or 111-1 to 임포. Usually take bus 2 to 서교동성당 and change to 111. Allow half a day.",
+   "story": "People say the monk Wonhyo built a small temple here in 644. It was built again in the early 18th century and named the temple that faces the sun. It also has a turtle name, because of patterns on the rocks that look like a turtle shell. A fire in December 2009 damaged the main hall.",
+   "best": "A clear weekday, leaving in the morning. On New Year's Eve there is a sunrise festival with big crowds.",
+   "tip": "Check the bus back before you climb, because taxis are hard to find. Do not try to see the sunrise if you are not staying nearby.",
+   "skip": "Skip New Year's Eve night, unless you like being pressed by crowds on dark steps.",
+   "getThere": "Take bus 111 or 111-1 to 임포 (Impo). Usually you take bus 2 to 서교동성당 (Seogyo-dong church) and change to 111. Allow half a day.",
    "hours": null,
    "closed": null,
    "closedDays": [],
    "price": null,
    "time": "Half a day",
-   "warn": "Steps are uneven and slippery in rain, so choose a dry day, wear grippy shoes and don't climb after dark.",
+   "warn": "The steps are uneven and slippery in rain. Choose a dry day, wear shoes with a good grip and do not climb after dark.",
    "sources": [
     {
      "title": "브라보 마이 라이프: 여수 여행",
@@ -354,391 +683,11 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "suncheon-national-garden",
-   "en": "Suncheon Bay National Garden",
-   "local": "순천만국가정원",
-   "he": "הגן הלאומי של מפרץ סונצ'ון",
-   "ll": [
-    34.92696,
-    127.49801
-   ],
-   "cat": "photo",
-   "art": "sea",
-   "address": "전남 순천시 국가정원1호길 47",
-   "months": [
-    4,
-    5,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "fame": 4,
-   "fit": 3,
-   "rank": 4,
-   "short": "Designed gardens and sculpted hills by a lake",
-   "desc": "A very large park of planned gardens, not wild nature, around Charles Jencks's lake garden with its round green mounds. There are country-style gardens and others made by artists and residents. Lovely in spring and autumn, low priority in winter. If you only manage one, choose the wetland.",
-   "do": [
-    {
-     "t": "Choose three",
-     "x": "Take a map and mark three gardens, or you will walk an hour and miss the point."
-    },
-    {
-     "t": "Lake garden",
-     "x": "Climb the spiral path up a mound and look over the lake."
-    },
-    {
-     "t": "Dutch garden",
-     "x": "Windmill and spring tulips. Some paths also invite you to walk barefoot."
-    }
-   ],
-   "eat": [],
-   "story": "The city made the gardens for the 2013 international garden expo, Korea's first, partly to stop the town creeping towards the wetland. In 2015 they became the country's first national garden. A second expo in 2023 drew about 9.8 million visitors in seven months.",
-   "best": "A weekday morning in April or May, at peak bloom before the groups. July and August midday has no shelter.",
-   "tip": "Towards evening, carry on to the Dongcheon stream (동천) nearby for the night lighting.",
-   "skip": "Trying to see every garden.",
-   "getThere": "City bus or short taxi from Suncheon Station. The wetland is about 5 km further south.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": null,
-   "warn": null,
-   "sources": [
-    {
-     "title": "Suncheon tourism booklet (Suncheon City)",
-     "url": "https://new.suncheon.go.kr/tour/common/file/suncheon_tour_comprehensive_booklet_eng.pdf",
-     "lang": "en"
-    },
-    {
-     "title": "Suncheon Travel Guide",
-     "url": "https://www.ivisitkorea.com/suncheon-travel-guide-what-to-do-how-to-get/",
-     "lang": "en"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "yeosu-cable-car",
-   "en": "Yeosu Maritime Cable Car",
-   "local": "여수해상케이블카",
-   "he": "הרכבל הימי של יוסו",
-   "ll": [
-    34.73946,
-    127.74998
-   ],
-   "cat": "photo",
-   "art": "mountain",
-   "address": "전남 여수시 자산공원",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": true,
-   "quiet": false,
-   "free": false,
-   "amount": 17000,
-   "fame": 4,
-   "fit": 3,
-   "rank": 5,
-   "short": "Sea crossing over the lit-up harbour",
-   "desc": "From Jasan Park by the Odongdo entrance to Dolsan Park across the water, the easiest way to see city, bridges and port with no climbing. It isn't cheap or essential, but worth it for one clear evening. Rain spoils the view.",
-   "do": [
-    {
-     "t": "Board at Jasan",
-     "x": "Choose a regular cabin or a glass-floored crystal one."
-    },
-    {
-     "t": "Face the port",
-     "x": "On the way over, sit facing the harbour to see Odongdo and the bridge."
-    },
-    {
-     "t": "Dolsan Park",
-     "x": "Wander the lookout until the lights come on, then ride back in the dark."
-    }
-   ],
-   "eat": [],
-   "story": "It opened in December 2014 as Korea's first cable car over the sea, linking Jasan Park on the mainland with Dolsan Park on the island. Dolsan is a large island that long lived at its own pace across the water.",
-   "best": "A clear weekday evening, boarding just before sunset. Weekends and holidays have queues.",
-   "tip": "Tell taxis 자산공원 for the city station, 돌산공원 for the far side. If heights bother you, sit in the middle.",
-   "skip": "The crystal cabin, unless you want to see the water through the floor. Side views are identical.",
-   "getThere": "Jasan Park station by the Odongdo entrance. Short taxi or city bus from Yeosu Expo Station.",
-   "hours": "At least 9:30-21:00, later on Saturdays and in peak season",
-   "closed": null,
-   "closedDays": [],
-   "price": "₩17,000 return regular cabin, ₩24,000 crystal cabin",
-   "time": "About 25 minutes' ride return",
-   "warn": "It stops in strong wind.",
-   "sources": [
-    {
-     "title": "Yeosu cable car at dusk",
-     "url": "https://yeosu.si/en/plans/cable-car-dusk/",
-     "lang": "en"
-    },
-    {
-     "title": "여수 해상케이블카, 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/여수_해상케이블카",
-     "lang": "ko"
-    },
-    {
-     "title": "오마포: 여수 해상 케이블카 운영시간, 가격",
-     "url": "https://oh-my-post.com/yeosu-marine-cable-car/",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "yeosu-odongdo",
-   "en": "Odongdo Island",
-   "local": "오동도",
-   "he": "האי אודונגדו",
-   "ll": [
-    34.74503,
-    127.76709
-   ],
-   "cat": "photo",
-   "art": "sea",
-   "address": "전남 여수시 오동도로 222",
-   "months": [
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": true,
-   "fame": 4,
-   "fit": 4,
-   "rank": 6,
-   "short": "Camellia island reached by a causeway",
-   "desc": "A tiny island of evergreen woods and sharp rocky shores, free and joined to the city by a 768-metre causeway. Paths run under the trees. Nothing dramatic: you come for camellias, shade and sea. Outside February and March it is simply a pleasant 1.5-hour walk.",
-   "do": [
-    {
-     "t": "Camellia paths",
-     "x": "Walk under the trees; in late winter look down at the whole fallen blooms."
-    },
-    {
-     "t": "Lighthouse",
-     "x": "Climb to the lookout. Closed Mondays."
-    },
-    {
-     "t": "Musical fountain",
-     "x": "March to October, 15 minutes on the hour and half hour."
-    }
-   ],
-   "eat": [],
-   "story": "The name means paulownia island: from afar its shape recalled a paulownia leaf, and many are said to have grown here. Navy soldiers trained here in Joseon times. The causeway, built under Japanese rule and finished in 1935, turned it into the place where locals stroll.",
-   "best": "Late February or March, early in the day. Only about a third of flowers are out mid-February; aim for mid-March.",
-   "tip": "It is next to the cable car, so do both in one afternoon. Take a layer for the windy causeway.",
-   "skip": "Waiting out the little train's 12:00-13:00 break. Walking gets you there meanwhile.",
-   "getThere": "Short taxi or city bus from Yeosu Expo Station to the entrance, then walk or ride the small train.",
-   "hours": "Train 9:30-18:00 (to 17:00 November to February), break 12:00-13:00",
-   "closed": "Lighthouse closed Mondays",
-   "closedDays": [
-    {
-     "d": 1,
-     "part": true
-    }
-   ],
-   "price": "Free; little train ₩1,000 each way",
-   "time": "1.5 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "여수관광문화: 오동도 시설안내",
-     "url": "https://www.yeosu.go.kr/tour/travel/10tour/odongdo_open/facilities",
-     "lang": "ko"
-    },
-    {
-     "title": "여수 오동도 동백",
-     "url": "https://www.telltrip.com/domestic-travel/yeosu-odongdo-island-camellia-grove/",
-     "lang": "ko"
-    },
-    {
-     "title": "오동도, 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/오동도",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "boseong-daehan-dawon",
-   "en": "Daehan Dawon Tea Plantation",
-   "local": "대한다원",
-   "he": "מטע התה דאהאן בבוסונג",
-   "ll": [
-    34.71585,
-    127.07796
-   ],
-   "cat": "photo",
-   "art": "cafe",
-   "address": "전남 보성군 보성읍 녹차로 763-65",
-   "months": [
-    4,
-    5,
-    10
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "amount": 4000,
-   "fame": 4,
-   "fit": 3,
-   "rank": 7,
-   "short": "Striped tea terraces and a cedar forest",
-   "desc": "This is the plantation in most photos of Boseong's green tea: low rows wrapped round a hill, reached through tall cedars. You get the view from the first terraces, so climb only as far as you like. It is a long journey, so give it a full day.",
-   "do": [
-    {
-     "t": "Cedar avenue",
-     "x": "Walk slowly in through the shade."
-    },
-    {
-     "t": "Steps to the view",
-     "x": "Climb the central steps as far as suits you and look down on the rows."
-    },
-    {
-     "t": "Tea break",
-     "x": "Sit at the tasting corner or cafe facing the fields, and maybe buy leaves."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Green tea ice cream",
-     "local": "녹차 아이스크림",
-     "x": "At the plantation, after you come down."
-    },
-    {
-     "name": "Green tea latte",
-     "local": "녹차라떼",
-     "x": "In the plantation cafe, facing the fields."
-    }
-   ],
-   "story": "Tea was planted on these slopes in 1957 and it became the area's largest plantation. Entry was free until an SK Telecom advert was filmed among the rows in 1997. Suddenly everyone wanted to stand there, more filming followed, and a ticket was introduced.",
-   "best": "A weekday morning in April or May, when leaves are bright and mist softens photos. Summer is very humid.",
-   "tip": "Check the return bus as soon as you arrive and plan around it. Suncheon's sights are easier if buses tire you.",
-   "skip": "Stepping between the bushes for a photo. This is a working field.",
-   "getThere": "Bus or train to Boseong, then a rural bus from station or terminal, about every 15 minutes, 15 minutes' ride.",
-   "hours": "9:00-18:00",
-   "closed": null,
-   "closedDays": [],
-   "price": "₩4,000 adult",
-   "time": "A full day with travel",
-   "warn": null,
-   "sources": [
-    {
-     "title": "JeonnamGwangju Tourist Map (VisitKorea)",
-     "url": "https://english.visitkorea.or.kr/public/contents/region/ENG/JeonnamGwangju_TouristMap_ENG.pdf",
-     "lang": "en"
-    },
-    {
-     "title": "위키트리: 보성 대한다원 (2026)",
-     "url": "https://www.wikitree.co.kr/articles/1133920",
-     "lang": "ko"
-    },
-    {
-     "title": "대한다원, 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/대한다원",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "suncheon-bay-wetland",
-   "en": "Suncheon Bay Wetland",
-   "local": "순천만습지",
-   "he": "ביצות מפרץ סונצ'ון",
-   "ll": [
-    34.8852,
-    127.51032
-   ],
-   "cat": "photo",
-   "art": "sea",
-   "address": "전남 순천시 순천만길 513-25",
-   "months": [
-    10,
-    11,
-    12,
-    1,
-    2,
-    4,
-    5
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "amount": 7000,
-   "fame": 4,
-   "fit": 4,
-   "rank": 8,
-   "short": "Reed fields, mudflats and winter cranes",
-   "desc": "Korea's largest and best-kept reed field, with mudflats and an S-shaped channel, green in summer, gold in autumn and full of birds in winter. Most of it is flat boardwalk, so an easy walk gives a lot. The famous lookout is up a small hill.",
-   "do": [
-    {
-     "t": "Boardwalks",
-     "x": "Cross the bridge from the entrance and look down for crabs and mudskippers in warm months."
-    },
-    {
-     "t": "Yongsan lookout",
-     "x": "About 20 minutes' walk to 용산전망대. Leave in time to come down before dark."
-    },
-    {
-     "t": "Hooded cranes",
-     "x": "Look for them in fields and shallows, from a quiet distance."
-    }
-   ],
-   "eat": [],
-   "story": "These mudflats were once seen as wasted land. In 2006 they were listed under the Ramsar Convention, along with the coast to Beolgyo, and in 2021 became World Heritage with Korea's tidal flats. The star is the hooded crane, an endangered bird that comes from Siberia for winter.",
-   "best": "October to February, two hours before sunset. Autumn weekends are crowded. Summer midday has no shade.",
-   "tip": "Bring a zoom lens in winter or the cranes will be dots, and dress warmly against the wind.",
-   "skip": "Stepping off the boardwalk into the mud for a photo.",
-   "getThere": "City bus or taxi from Suncheon Station. The stop by the entrance is 순천만습지.",
-   "hours": "8:00-19:00",
-   "closed": null,
-   "closedDays": [],
-   "price": "₩7,000 adult",
-   "time": null,
-   "warn": null,
-   "sources": [
-    {
-     "title": "Suncheon tourism booklet (Suncheon City)",
-     "url": "https://new.suncheon.go.kr/tour/common/file/suncheon_tour_comprehensive_booklet_eng.pdf",
-     "lang": "en"
-    },
-    {
-     "title": "Suncheon Travel Guide",
-     "url": "https://www.ivisitkorea.com/suncheon-travel-guide-what-to-do-how-to-get/",
-     "lang": "en"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "temple",
+    "sea"
+   ]
   },
   {
    "id": "yeosu-old-harbor",
@@ -749,7 +698,6 @@
     34.7393,
     127.73594
    ],
-   "cat": "night",
    "art": "night",
    "address": "전남 여수시 중앙동 이순신광장",
    "months": [
@@ -765,40 +713,40 @@
    "free": false,
    "fame": 4,
    "fit": 4,
-   "rank": 9,
-   "short": "Seafront square, turtle ship, fish and night stalls",
-   "desc": "Yeosu's living room: an open square on the sea with Admiral Yi Sun-sin's statue, a life-size turtle ship and people strolling with ice cream. Above are the murals of Goso-dong, beside it the fish market. If you have one evening in town, spend it here.",
+   "rank": 8,
+   "short": "A square by the sea, fish and night stalls",
+   "desc": "This is the living room of Yeosu, an open square on the sea. It has a statue of Admiral Yi Sun-sin (a great Korean sea commander). There is a turtle ship (an old war ship with a roof) in real size, and people walk around with ice cream. Above are the wall paintings of Goso-dong, and next to it is the fish market. If you have one evening in town, spend it here.",
    "do": [
     {
-     "t": "Turtle ship",
-     "x": "Start at the ship and statue in the square."
+     "t": "The turtle ship",
+     "x": "Start at the ship and the statue in the square."
     },
     {
-     "t": "Angel Alley murals",
-     "x": "Before dark, climb past over a kilometre of murals to the Opodae (오포대) lookout."
+     "t": "Angel Alley wall paintings",
+     "x": "Before dark, climb past more than a kilometre of wall paintings to the Opodae (오포대) viewpoint."
     },
     {
-     "t": "Stalls by Hamel",
-     "x": "Stroll along the water to the Nangman Pocha stalls by the Hamel Museum (하멜)."
+     "t": "The stalls by Hamel",
+     "x": "Walk along the water to the Nangman Pocha stalls (small food tents) by the Hamel Museum (하멜)."
     }
    ],
    "eat": [
     {
      "name": "Raw fish",
      "local": "회",
-     "x": "Buy a live fish downstairs at the market and eat upstairs, paying a small table fee."
+     "x": "Buy a live fish on the ground floor of the market and eat it upstairs. You pay a small fee for the table."
     },
     {
      "name": "Pocha food",
      "local": "낭만포차",
-     "x": "Evening stalls at tourist prices. Keep it small."
+     "x": "These evening stalls ask tourist prices, so order only a little."
     }
    ],
-   "story": "Korea ran part of its naval war against Japan from this port. In 1591, a year before the invasion, Yi Sun-sin took command of the Left Jeolla fleet based here. He readied ships, including the spike-roofed turtle ship, and won battle after battle. Yeosu regards him as its own.",
-   "best": "A weekday evening from an hour before sunset. Weekends are very crowded around the stalls.",
-   "tip": "The fish market is better with company. Early risers can watch the daily dawn auction at the market near Jongpo Park (종포).",
-   "skip": "Queuing an hour for a particular stall. There is good, calmer food a few streets in.",
-   "getThere": "KTX or bus to Yeosu, then a short taxi or city bus from Yeosu Expo Station.",
+   "story": "Korea ran part of its sea war against Japan from this port. In 1591, a year before the invasion, Yi Sun-sin became the commander of the Left Jeolla fleet that was based here. He prepared ships, including the turtle ship with spikes on its roof, and won battle after battle. Yeosu feels that he belongs to the city.",
+   "best": "A weekday evening, starting an hour before sunset. At weekends it is very crowded around the stalls.",
+   "tip": "The fish market is better with company. If you get up early, you can watch the daily dawn auction at the market near Jongpo Park (종포).",
+   "skip": "Do not wait an hour in line for one special stall. There is good food in calmer places a few streets away.",
+   "getThere": "Take the KTX or a bus to Yeosu. Then take a short taxi or city bus from Yeosu Expo Station.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -819,77 +767,88 @@
    ],
    "checked": {
     "d": "2026-12-26"
-   }
+   },
+   "cats": [
+    "city",
+    "night"
+   ]
   },
   {
-   "id": "gwangyang-maehwa",
-   "en": "Gwangyang Maehwa Village",
-   "local": "광양 매화마을",
-   "he": "כפר השזיפים של גוואנגיאנג",
+   "id": "suncheon-songgwangsa",
+   "en": "Songgwangsa Temple",
+   "local": "송광사",
+   "he": "מקדש סונגוואנגסה",
    "ll": [
-    35.07476,
-    127.71626
+    35.00178,
+    127.27581
    ],
-   "cat": "festival",
-   "art": "garden",
-   "address": "전라남도 광양시 다압면 홍쌍리 청매실농원",
+   "art": "palace",
+   "address": "전남 순천시 송광면 송광사",
    "months": [
-    3
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
    ],
    "rain": false,
-   "quiet": false,
-   "free": false,
+   "quiet": true,
+   "free": true,
    "fame": 4,
    "fit": 4,
-   "rank": 10,
-   "short": "Riverside slopes white with March plum blossom",
-   "desc": "While Seoul is still grey, whole slopes above the Seomjin River turn white with plum blossom in Daap-myeon. Head for Hong Ssang-ri's plum farm, Cheongmaesil (청매실농원). It is a two-week sight: outside the bloom there is no reason to come.",
+   "rank": 9,
+   "short": "A great temple of monks at the line's end",
+   "desc": "This is one of the three jewel temples of Korea, and it stands for the community of monks. It has a meditation centre for monks from other countries. It is large, tidy and quiet in style, with roofs, yards, grey robes and a stream. There is no single big wow. The ride is about 1.5 hours each way, so go if you love temples.",
    "do": [
     {
-     "t": "Climb the farm paths",
-     "x": "Head up from the road and keep looking back at the river."
+     "t": "The way in",
+     "x": "Walk 10 to 20 minutes along the stream to the one pillar gate (일주문)."
     },
     {
-     "t": "Smell and taste",
-     "x": "Sniff a branch, then try a plum (매실) drink or syrup at the stalls."
+     "t": "The yard and museum",
+     "x": "See the Hall of 16 Masters (국사전) and the treasure museum (성보박물관). In winter the museum closes at 16:00."
     },
     {
-     "t": "Down to the river",
-     "x": "Finish on the bank of the Seomjin."
+     "t": "Buril-am hermitage",
+     "x": "It is a small house for a monk, 800 m away, half an hour on a quiet path to 불일암. It is open 8:00-16:00."
     }
    ],
    "eat": [],
-   "story": "In Korea, as in China, plum is one of the scholar's four plants, with orchid, chrysanthemum and bamboo. It blooms at winter's end, sometimes with snow still on the branches, so it came to stand for not giving in. Poets called it the flower in the snow.",
-   "best": "Early on a weekday in peak bloom week. The March festival brings crowds and long traffic jams.",
-   "tip": "Check that week's photos before booking. Search 광양매화축제 a week ahead for dates and shuttle stops.",
-   "skip": "Going without checking the bloom. A week early is twigs, a week late is leaves.",
-   "getThere": "Across the river from Hadong: a taxi from there is simplest. At festival time check shuttles from nearby towns.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "Half a day",
+   "story": "It began late in the Silla time as a small hut with a different name. Later nobody took care of it for years. Then the Goryeo monk Jinul brought his group here to bring monks back to meditation and strict rules. Over about 180 years, 16 masters who got the highest title of the state came from here.",
+   "best": "Leave early on a weekday. From April to October the hours are longer, so it is easier to plan.",
+   "tip": "Monks live and work here, so closed gates and paths really are closed. Start early enough, so you do not go back in the dark.",
+   "skip": "Skip Buril-am if you arrive in the afternoon, because the bus ride back is long.",
+   "getThere": "Take bus 111 from Suncheon Station, about 1.5 hours, then walk 10 to 20 minutes.",
+   "hours": "April to October 8:00-18:00, November to March 9:00-17:00",
+   "closed": "The museum is closed on Mondays",
+   "closedDays": [
+    {
+     "d": 1,
+     "part": true
+    }
+   ],
+   "price": "Free",
+   "time": "Half a day, plus travel",
    "warn": null,
    "sources": [
     {
-     "title": "광양시",
-     "url": "https://ko.wikipedia.org/wiki/광양시",
+     "title": "순천 송광사 불일암 안내",
+     "url": "https://thetravelnews.co.kr/2026/12/suncheon-songgwangsa-burilam-trail/",
      "lang": "ko"
     },
     {
-     "title": "제25회 광양매화축제, 입장료 전액 환급",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=434421",
-     "lang": "ko"
-    },
-    {
-     "title": "매실나무",
-     "url": "https://ko.wikipedia.org/wiki/매실나무",
+     "title": "송광사, 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/송광사",
      "lang": "ko"
     }
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "temple"
+   ]
   },
   {
    "id": "suncheon-seonamsa",
@@ -900,7 +859,6 @@
     34.99636,
     127.331
    ],
-   "cat": "history",
    "art": "palace",
    "address": "전남 순천시 승주읍 선암사길 450",
    "months": [
@@ -915,29 +873,29 @@
    "free": false,
    "fame": 3,
    "fit": 4,
-   "rank": 11,
-   "short": "Weathered mountain temple with arched stone bridge",
-   "desc": "On the east side of Jogye Mountain, a temple that looks truly old: faded wood, stone walls, little fresh paint. It joined UNESCO's mountain monasteries in 2018. There are no stalls, just old trees, water and roofs, reached by over a kilometre of forest walking.",
+   "rank": 10,
+   "short": "An old mountain temple with a stone arch bridge",
+   "desc": "This temple on the east side of Jogye Mountain looks truly old, with faded wood, stone walls and little new paint. In 2018 it joined the UNESCO list of mountain monasteries. There are no stalls, only old trees, water and roofs. You walk more than a kilometre through the forest to reach it.",
    "do": [
     {
-     "t": "Forest path",
-     "x": "Climb slowly by the stream to the two arched bridges."
+     "t": "The forest path",
+     "x": "Walk up slowly next to the stream to the two arch bridges."
     },
     {
      "t": "Seungseon Bridge",
-     "x": "Go down to the water and see Gangseon pavilion through the arch of 승선교."
+     "x": "Go down to the water. Through the arch of 승선교 you see the Gangseon pavilion (a small open house)."
     },
     {
-     "t": "Pond and plum trees",
-     "x": "Pass the small oval pond, then find the protected old plums by 각황전."
+     "t": "The pond and plum trees",
+     "x": "Walk past the small round pond. Then find the old protected plum trees near 각황전."
     }
    ],
    "eat": [],
-   "story": "A temple is said to have started here in 529 and been refounded by the monk Doseon in 861. It burned almost entirely in the late 16th century invasion. There were 65 buildings before the Korean War, about twenty now. The monk Hoam took six years, from 1713, to build the bridge.",
-   "best": "Late March for plum blossom or November for leaves. Weekday mornings are nearly empty.",
-   "tip": "Enter halls by the side door and take off your shoes. Speak quietly and don't photograph inside prayer halls.",
-   "skip": "The extra climb to the rock-carved Buddha (마애불) if you're tired.",
-   "getThere": "City bus from Suncheon to the Seonamsa (선암사) stop, then just over a kilometre through the forest. Or a taxi.",
+   "story": "People say a temple started here in 529, and the monk Doseon founded it again in 861. It burned almost completely in the invasion at the end of the 16th century. There were 65 buildings before the Korean War, and about twenty now. From 1713 the monk Hoam worked six years to build the bridge.",
+   "best": "Late March for plum flowers or November for autumn leaves. Weekday mornings are almost empty.",
+   "tip": "Go into halls by the side door and take off your shoes. Speak quietly and do not take photos inside prayer halls.",
+   "skip": "If you are tired, skip the extra climb to the Buddha carved in the rock (마애불).",
+   "getThere": "Take a city bus from Suncheon to the Seonamsa (선암사) stop. Then walk just over a kilometre through the forest. You can also take a taxi.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -963,7 +921,641 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "temple"
+   ]
+  },
+  {
+   "id": "suncheon-drama-set",
+   "en": "Suncheon Open Film Set",
+   "local": "순천 드라마촬영장",
+   "he": "אתר צילומי הדרמות של סונצ׳ון",
+   "ll": [
+    34.95708,
+    127.53755
+   ],
+   "art": "city",
+   "address": "전남 순천시 비례골길 24",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 3000,
+   "fame": 2,
+   "fit": 3,
+   "rank": 11,
+   "short": "Old style streets built for TV and films",
+   "desc": "This is one of the biggest open film sets in Korea for stories from the past. It copies the 60s to the 80s, with main streets of old shops and signs and a poor area on a hill. You do not need to know the TV shows. It shows a city from one generation ago, and not much of that is left in Seoul. Everything is outside.",
+   "do": [
+    {
+     "t": "An old school uniform",
+     "x": "Rent one at the entrance for ₩5,000 an hour. It is more fun with a friend."
+    },
+    {
+     "t": "The main streets",
+     "x": "They are flat, with shop windows, signs painted by hand and old posters."
+    },
+    {
+     "t": "The hill area",
+     "x": "Keep the small poor houses for the end. The climbs are short, and you can skip them."
+    }
+   ],
+   "eat": [],
+   "story": "In the 60s and 70s, millions left the villages of Korea for the city. People with no money built on hills, in areas called moon villages (달동네) because they were high and close to the sky. Most of them were later replaced by tall apartment buildings. Here they are built again for the camera.",
+   "best": "A weekday morning or afternoon, when the streets are empty and your photos are not full of people on phones.",
+   "tip": "The hour with the uniform passes fast. Take the photos that matter to you first, and walk around after that.",
+   "skip": "Do not rent a uniform on a hot day, because there is almost no shade. If old style things do not interest you, skip the whole place.",
+   "getThere": "Take a city bus to 드라마촬영장 (the drama film set) or a short taxi from Suncheon Station.",
+   "hours": "9:00-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₩3,000 to get in, and ₩5,000 an hour for a uniform",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "Suncheon tourism booklet (Suncheon City)",
+     "url": "https://new.suncheon.go.kr/tour/common/file/suncheon_tour_comprehensive_booklet_eng.pdf",
+     "lang": "en"
+    },
+    {
+     "title": "Suncheon Travel Guide",
+     "url": "https://www.ivisitkorea.com/suncheon-travel-guide-what-to-do-how-to-get/",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "workshop"
+   ]
+  },
+  {
+   "id": "yeosu-jinnamgwan",
+   "en": "Jinnamgwan Hall",
+   "local": "진남관",
+   "he": "אולם ג׳ינאמגואן",
+   "ll": [
+    34.74169,
+    127.7366
+   ],
+   "art": "palace",
+   "address": "전남 여수시 진남관",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 3,
+   "fit": 4,
+   "rank": 12,
+   "short": "A huge old wooden hall above the port",
+   "desc": "This wooden hall of one floor is about 780 square metres. It is the biggest government building of its kind that is left from the Joseon time, a few minutes above Yi Sun-sin Square. It opened again in late May 2025 after ten years of repair. There is not much to do except look at the columns and feel how big it is.",
+   "do": [
+    {
+     "t": "Up from the square",
+     "x": "Go in through the gate with two floors, Manghaeru (망해루)."
+    },
+    {
+     "t": "The rows of columns",
+     "x": "Stand at one end and look down the lines of columns."
+    },
+    {
+     "t": "Look up",
+     "x": "See the wooden supports, the dragon heads in the middle part and traces of old paint."
+    }
+   ],
+   "eat": [],
+   "story": "Yi Sun-sin gave his orders from a pavilion (a small open house) here until the Japanese burned it. In 1599 the new navy commander built a hall of 75 sections, and its name means calming the south. It burned in 1716 and was built again two years later. In the 20th century it was used as a school.",
+   "best": "In the morning or afternoon, when the low sun shines between the columns.",
+   "tip": "Before you go in, look at the roof line from the side. There are 54,000 new roof tiles, made the old way.",
+   "skip": "Do not travel far only for this. It works well as part of a day at the port.",
+   "getThere": "It is a few minutes on foot from Yi Sun-sin Square. From Yeosu Expo Station, take a short taxi or city bus to the square.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "Half an hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "경향신문: 진남관 재개관",
+     "url": "https://www.khan.co.kr/article/202505262024035",
+     "lang": "ko"
+    },
+    {
+     "title": "여수 진남관, 위키백과",
+     "url": "https://ko.wikipedia.org/wiki/여수_진남관",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "history"
+   ]
+  },
+  {
+   "id": "gwangyang-maehwa",
+   "en": "Gwangyang Maehwa Village",
+   "local": "광양 매화마을",
+   "he": "כפר השזיפים של גוואנגיאנג",
+   "ll": [
+    35.07476,
+    127.71626
+   ],
+   "art": "garden",
+   "address": "전라남도 광양시 다압면 홍쌍리 청매실농원",
+   "months": [
+    3
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "fame": 4,
+   "fit": 4,
+   "rank": 13,
+   "short": "River hills white with March plum flowers",
+   "desc": "When Seoul is still grey, whole hills above the Seomjin River in Daap-myeon turn white with plum flowers. Go to the plum farm of Hong Ssang-ri, called Cheongmaesil (청매실농원). The flowers last only two weeks, and at other times there is no reason to come.",
+   "do": [
+    {
+     "t": "The farm paths",
+     "x": "Walk up from the road and keep looking back at the river."
+    },
+    {
+     "t": "Smell and taste",
+     "x": "Smell a branch with flowers. Then try a plum (매실) drink or syrup at the stalls."
+    },
+    {
+     "t": "Down to the river",
+     "x": "Finish on the bank of the Seomjin River."
+    }
+   ],
+   "eat": [],
+   "story": "In Korea, as in China, plum is one of the four plants of the scholar, with orchid, chrysanthemum and bamboo. It flowers at the end of winter, sometimes with snow still on the branches. So it became a sign of not giving up, and poets called it the flower in the snow.",
+   "best": "Early on a weekday in the week of full bloom. The festival in March brings crowds and long traffic jams.",
+   "tip": "Look at photos from that week before you book. A week before, search 광양매화축제 (Gwangyang plum festival) for dates and shuttle stops.",
+   "skip": "Do not go without checking the flowers. A week too early you see bare branches, and a week too late you see leaves.",
+   "getThere": "It is across the river from Hadong, and a taxi from there is the easiest. At festival time, check for shuttle buses from towns nearby.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "Half a day",
+   "warn": null,
+   "sources": [
+    {
+     "title": "광양시",
+     "url": "https://ko.wikipedia.org/wiki/광양시",
+     "lang": "ko"
+    },
+    {
+     "title": "제25회 광양매화축제, 입장료 전액 환급",
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=434421",
+     "lang": "ko"
+    },
+    {
+     "title": "매실나무",
+     "url": "https://ko.wikipedia.org/wiki/매실나무",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "garden"
+   ],
+   "why": "White plum blossom covers the hills in March."
+  },
+  {
+   "id": "yeosu-arte-museum",
+   "en": "Arte Museum Yeosu",
+   "local": "아르떼뮤지엄 여수",
+   "he": "מוזיאון ארטה ביוסו",
+   "ll": [
+    34.75086,
+    127.74564
+   ],
+   "art": "museum",
+   "address": "전라남도 여수시 박람회길 1",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 19000,
+   "fame": 3,
+   "fit": 2,
+   "rank": 14,
+   "short": "Dark halls full of moving digital art",
+   "desc": "This is not art that will change your life, but it is fun. Huge pictures are thrown on walls and floors, about nature that never ends. There is a sea that moves around you and a garden of light. It costs quite a lot, so on a clear day go to the port. It is good in heavy rain.",
+   "do": [
+    {
+     "t": "Let your eyes get used to it",
+     "x": "Wait a minute at the entrance."
+    },
+    {
+     "t": "The sea rooms",
+     "x": "Sit on the floor and watch the whole show once, from start to end."
+    },
+    {
+     "t": "The garden of light",
+     "x": "Walk slowly and be careful of people who sit. Then get some harbour air."
+    }
+   ],
+   "eat": [],
+   "story": "In 2012 Yeosu held a world expo (a big international fair) about the sea, with a new train station and big halls. When the visitors left, the city had large buildings to fill. A huge hall with no windows is just right for these light shows, so one hall got a new sea made of light.",
+   "best": "A weekday morning. It gets full on rainy days and at weekends.",
+   "tip": "Wear something light, because the pictures show on you in photos. If you have bags, ask at the desk if you can leave them.",
+   "skip": "Do not come on a clear day when you could see the harbour or Odongdo, or if moving lights make you dizzy.",
+   "getThere": "It is on the Expo site, a walk from Yeosu Expo Station (여수엑스포역). From the old town take a short taxi or bus.",
+   "hours": "10:00-18:00, last entry 17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₩19,000 for an adult",
+   "time": "1.5 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "아르떼뮤지엄 여수 관람 안내",
+     "url": "https://www.ktriptips.com/kor/culture/2736360",
+     "lang": "ko"
+    },
+    {
+     "title": "arte museum yeosu",
+     "url": "https://kr.trip.com/guide/attraction/arte-museum-yeosu.html",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "museum"
+   ]
+  },
+  {
+   "id": "gwangyang-bulgogi-street",
+   "en": "Gwangyang Bulgogi Street",
+   "local": "광양불고기특화거리",
+   "he": "רחוב הבולגוגי של גוואנגיאנג",
+   "ll": [
+    34.97268,
+    127.575
+   ],
+   "art": "food",
+   "address": "전남 광양시 광양읍 서천1길",
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 25000,
+   "fame": 3,
+   "fit": 4,
+   "rank": 15,
+   "short": "Thin beef over charcoal next to a stream",
+   "desc": "Gwangyang bulgogi (grilled beef) does not sit in a lot of sauce like the Seoul kind. The beef is very thin, with only a little seasoning and sometimes local green plum. It cooks fast on a copper grill over charcoal, so it is soft, smoky and a little sweet. The restaurants are along the Seocheon stream (서천). It is not a cheap meal.",
+   "do": [
+    {
+     "t": "Compare the menus",
+     "x": "Walk along the stream and check the price of one portion."
+    },
+    {
+     "t": "Grill a few",
+     "x": "Put only a few slices on the grill, because they are ready in seconds."
+    },
+    {
+     "t": "A walk by the stream",
+     "x": "End with a walk on the bank, which is full of flowers in spring."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Gwangyang bulgogi",
+     "local": "광양불고기",
+     "x": "It is about ₩25,000 for 180 g of Korean beef."
+    }
+   ],
+   "story": "The story is about a scholar from the Joseon court who was sent here as a punishment. Here he taught poor children to read. The parents of one pupil killed a cow and gave him meat grilled on charcoal. Back in the capital he could not forget it. He called it the first taste under heaven, the roast of Maro, which is an old name of Gwangyang.",
+   "best": "Lunch on a weekday. In plum flower season the town is full, and you can see the plum village on the same day.",
+   "tip": "Barbecue places often want you to order two portions, so ask at the door if they serve one. End the meal with rice or cold noodles.",
+   "skip": null,
+   "getThere": "Take a bus to Gwangyang Terminal. Then take bus 9, 3, 20 or 21 to Seocheon, or a short taxi. It is close to Suncheon.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": "About ₩25,000 for 180 g of Korean beef, ₩19,000 for Australian beef",
+   "time": null,
+   "warn": null,
+   "sources": [
+    {
+     "title": "광양불고기 특화거리, 철도산업정보센터",
+     "url": "http://www.kric.go.kr/jsp/board/portal/sub05/res/themeEssayDetail.jsp?q_naGubunALL=all&board_seq=3670&board_cd=M020204",
+     "lang": "ko"
+    },
+    {
+     "title": "광양 불고기 맛집",
+     "url": "https://v.daum.net/v/2l0hKktWOY",
+     "lang": "ko"
+    },
+    {
+     "title": "광양숯불구이, 광양시 문화관광",
+     "url": "https://gwangyang.go.kr/gallery.es?mid=a30102010000&bid=0008&list_no=11018&act=view",
+     "lang": "ko"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "food"
+   ]
+  },
+  {
+   "id": "suncheon-araet-market",
+   "en": "Suncheon Araetjang Market",
+   "local": "순천 아랫장",
+   "he": "שוק אראטג׳אנג",
+   "ll": [
+    34.94649,
+    127.49324
+   ],
+   "art": "food",
+   "address": "전남 순천시 장평로 60",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 5,
+   "rank": 16,
+   "short": "A real old market, with food stalls at weekends",
+   "desc": "The people of the city really shop here: village vegetables, fish and shellfish, things for the house, work clothes and young plants. Nothing is staged, and you may be the only foreigner. The big market days are dates that end in 2 or 7, and other days are much quieter. On Friday and Saturday nights there are food stalls.",
+   "do": [
+    {
+     "t": "A morning walk",
+     "x": "Start with the vegetable rows where older women sit, then see the fish."
+    },
+    {
+     "t": "The night market",
+     "x": "On Friday or Saturday, 18:00-22:00, start with jeon (fried pancakes) and then decide what is next."
+    },
+    {
+     "t": "Take something home",
+     "x": "Buy a little kimchi or dried fish. It is a good way to start a talk."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Jeon (fried pancakes)",
+     "local": "전",
+     "x": "Fried pancakes that you eat at the night market."
+    },
+    {
+     "name": "Fried chicken",
+     "local": "치킨",
+     "x": "You find it at night market stalls, next to snacks made of flour and some foreign dishes."
+    }
+   ],
+   "story": "In the past villages had no shops. So the market came to each town every five days, and the sellers moved from place to place. Each town had its own dates. Suncheon still works like this, and its two markets share the week between them.",
+   "best": "The morning of a date that ends in 2 or 7. For evening food, come on Friday or Saturday.",
+   "tip": "Take small cash. The morning market and the night market feel totally different, so go to each on a different day.",
+   "skip": "Do not come late on a normal day and expect a full market. Half of the stalls are not there.",
+   "getThere": "It is in Pungdeok-dong in Suncheon. Take a city bus to 아랫장 or a short taxi from the station.",
+   "hours": "The night market is on Friday and Saturday 18:00-22:00",
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": null,
+   "warn": null,
+   "sources": [
+    {
+     "title": "Suncheon tourism booklet (Suncheon City)",
+     "url": "https://new.suncheon.go.kr/tour/common/file/suncheon_tour_comprehensive_booklet_eng.pdf",
+     "lang": "en"
+    },
+    {
+     "title": "ktriptips: 順天アレッチャン(2、7日)",
+     "url": "https://www.ktriptips.com/jpn/shopping/3074052",
+     "lang": "ja"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "food"
+   ]
+  },
+  {
+   "id": "boseong-yulpo-spa",
+   "en": "Yulpo Seawater Green Tea Spa",
+   "local": "율포해수녹차센터",
+   "he": "מרחצאות מי הים והתה ביולפו",
+   "ll": [
+    34.67746,
+    127.08145
+   ],
+   "art": "spring",
+   "address": "전라남도 보성군 회천면 우암길 21",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 8000,
+   "fame": 2,
+   "fit": 3,
+   "rank": 17,
+   "short": "A bathhouse by the sea with tea baths",
+   "desc": "This is a bathhouse and jjimjilbang (Korean sauna house) on the Boseong coast. It uses deep sea water and local green tea, and the third floor is open to the bay. The baths on the second floor are separate for women and men, and people bathe naked. The heat rooms are on the ground floor. It is a gentle first bathhouse, because nobody hurries.",
+   "do": [
+    {
+     "t": "Wash first",
+     "x": "Shower your whole body while you sit on the stool. Tie up long hair and keep the towel out of the water."
+    },
+    {
+     "t": "Tea bath, then outside",
+     "x": "Start in a warm bath. Then put on the suit for outside and sit facing the sea."
+    },
+    {
+     "t": "Heat rooms",
+     "x": "Try the yellow clay room, then the ice room for a minute."
+    }
+   ],
+   "eat": [],
+   "story": "Boseong grows tea on hills that face the sea, and this place joins these two things that it has a lot of. They pump sea water from the rock under the beach and add tea leaves. Spending an afternoon at the baths to rest and meet neighbours is as normal here as going for coffee.",
+   "best": "A weekday afternoon in winter or early spring. Families come at weekends.",
+   "tip": "The outdoor pools close at 18:30, before the baths, so go up there first. After that, rest on the warm floor with a boiled egg.",
+   "skip": "Do not go at midday on a hot day. This place is good in cool weather.",
+   "getThere": "Take a country bus from Boseong terminal or station to Yulpo, 20 to 30 minutes. From the new KTX station, a taxi takes 10-15 minutes.",
+   "hours": "6:00-20:00, last entry 19:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₩8,000, and ₩3,000 more for the outdoor suit",
+   "time": "2 hours",
+   "warn": null,
+   "sources": [
+    {
+     "title": "보성 율포해수녹차센터",
+     "url": "https://www.telltrip.com/domestic-travel/boseong-yulpo-green-tea-spa-ocean-view/",
+     "lang": "ko"
+    },
+    {
+     "title": "Yulpo Seawater Green Tea Center (율포해수녹차센터)",
+     "url": "https://www.ktriptips.com/eng/tourspot/4220253",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "spring"
+   ]
+  },
+  {
+   "id": "suncheon-wutjang",
+   "en": "Utjang Market gukbap alley",
+   "local": "순천 웃장 국밥골목",
+   "he": "סמטת הגוקבאפ בשוק אוטג׳אנג",
+   "ll": [
+    34.95878,
+    127.48521
+   ],
+   "art": "food",
+   "address": "전남 순천시 웃장",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12,
+    5
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "fame": 2,
+   "fit": 5,
+   "rank": 18,
+   "short": "A soup lane with free pork for two",
+   "desc": "About fifteen restaurants in an old market make almost the same gukbap (hot soup with rice). So each one tries to give you more than the others. If two or more people order, you get a free plate of boiled pork head and blood sausage, enough for two. If you are alone you get only the bowl, and it is still worth it.",
+   "do": [
+    {
+     "t": "Pick a busy one",
+     "x": "Walk the lane once and sit where many people are eating."
+    },
+    {
+     "t": "Order for two",
+     "x": "Say gukbap du gae juseyo (국밥 두 개 주세요, two soups please) and wait for the plate."
+    },
+    {
+     "t": "Season, then walk",
+     "x": "Taste before you add salt or sauce. Then look around the market."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Gukbap (soup with rice)",
+     "local": "국밥",
+     "x": "Soup with rice, the main dish of the lane."
+    },
+    {
+     "name": "Boiled pork and sundae (blood sausage)",
+     "local": "수육과 순대",
+     "x": "This plate is free when you order two or more bowls."
+    }
+   ],
+   "story": "Gukbap is the classic food of market days. It is hot, cheap and fast, with the rice already in the soup. So a seller could eat in a few minutes and go back to her stall. A whole lane grew around the soup pots in this market, and now the city is proud of it. The habit of adding a meat plate stayed.",
+   "best": "Lunch on a market day, a date that ends in 5 or 0. It is also just right on a cold or wet day.",
+   "tip": "Bring a friend to get the free plate. If you do not eat inside parts like liver or gut, say naejang ppae juseyo (내장 빼주세요) before you order.",
+   "skip": "Do not come right after a meal, because the free plate is big.",
+   "getThere": "Take a city bus to 웃장 or a short taxi from Suncheon Station.",
+   "hours": null,
+   "closed": null,
+   "closedDays": [],
+   "price": null,
+   "time": "1 hour",
+   "warn": null,
+   "sources": [
+    {
+     "title": "VisitKorea: 순천 웃장 국밥골목",
+     "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=0cc2a103-b756-4ad1-bbb4-e7d4735a57d0",
+     "lang": "ko"
+    },
+    {
+     "title": "Suncheon tourism booklet (Suncheon City)",
+     "url": "https://new.suncheon.go.kr/tour/common/file/suncheon_tour_comprehensive_booklet_eng.pdf",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-25"
+   },
+   "cats": [
+    "food"
+   ]
   },
   {
    "id": "boseong-beolgyo",
@@ -974,7 +1566,6 @@
     34.84363,
     127.34249
    ],
-   "cat": "food",
    "art": "village",
    "address": "전남 보성군 벌교읍",
    "months": [
@@ -990,40 +1581,40 @@
    "free": false,
    "fame": 3,
    "fit": 4,
-   "rank": 12,
-   "short": "Cockle town with an old novel's streets",
-   "desc": "Koreans know this small town for cockles and for Jo Jung-rae's novel Taebaek Mountains, set here. Under Japanese rule it boomed as a rail outlet, then faded. Order a cockle meal, then take a flat, quiet walk. Few foreigners stop. It's an easy trip from Suncheon.",
+   "rank": 19,
+   "short": "A cockle town and the streets of a novel",
+   "desc": "Koreans know this small town for cockles (small shellfish) and for Jo Jung-rae's novel Taebaek Mountains, which takes place here. Under Japanese rule it grew fast because goods left from here by train, and later it became less important. Order a cockle meal and then take a flat, quiet walk. Few foreigners stop here. It is an easy trip from Suncheon.",
    "do": [
     {
-     "t": "Arched stone bridge",
-     "x": "See the 홍교, built by Seonamsa monks in 1729 and still walked on."
+     "t": "The stone arch bridge",
+     "x": "See the 홍교 (rainbow bridge). Monks of Seonamsa built it in 1729, and people still walk on it."
     },
     {
      "t": "Boseong inn",
-     "x": "An old inn on the town street (보성여관), restored and reopened in 2012."
+     "x": "It is an old inn on the town street (보성여관), repaired and opened again in 2012."
     },
     {
-     "t": "Novel museum",
-     "x": "Taebaek Mountains museum (태백산맥문학관) and the reconstructed landowner's house."
+     "t": "The novel museum",
+     "x": "See the Taebaek Mountains museum (태백산맥문학관) and the rebuilt house of the land owner."
     }
    ],
    "eat": [
     {
      "name": "Cockle set meal",
      "local": "꼬막정식",
-     "x": "Cockles several ways with rice, near the station. If alone, ask first."
+     "x": "You get cockles cooked in a few ways with rice, near the station. If you are alone, ask first."
     },
     {
      "name": "Cockle bibimbap",
      "local": "꼬막비빔밥",
-     "x": "One bowl, when a full set is too much."
+     "x": "It is one bowl of mixed rice, for when a full set is too much."
     }
    ],
-   "story": "Jo Jung-rae's novel, serialised from 1983 and published in ten volumes, covers the years from liberation to the Korean War, when neighbours here found themselves on opposite sides. The right attacked it as leftist; readers bought it anyway. The town's name means raft bridge.",
-   "best": "November to April, at lunchtime, when cockles are in season. The August cockle festival is very hot.",
-   "tip": "Look for 벌교, not 보성, on bus or train tickets. They are separate stops.",
-   "skip": "Arriving mid-afternoon hoping to eat, when many restaurants are empty.",
-   "getThere": "Intercity bus from Suncheon to Beolgyo, then walk in the town centre.",
+   "story": "The novel by Jo Jung-rae came out in parts from 1983 and then in ten books. It tells about the years from liberation to the Korean War, when neighbours here found themselves on opposite sides. People on the political right attacked it for being leftist, but readers bought it anyway. The name of the town means raft bridge.",
+   "best": "November to April at lunch time, when it is the season for cockles. The cockle festival in August is very hot.",
+   "tip": "Look for 벌교 (Beolgyo) and not 보성 (Boseong) on bus or train tickets. They are two different stops.",
+   "skip": "Do not arrive in the middle of the afternoon to eat, because many restaurants are empty then.",
+   "getThere": "Take an intercity bus from Suncheon to Beolgyo, then walk in the town centre.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -1049,562 +1640,22 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "yeosu-jinnamgwan",
-   "en": "Jinnamgwan Hall",
-   "local": "진남관",
-   "he": "אולם ג'ינאמגואן",
-   "ll": [
-    34.74169,
-    127.7366
+   },
+   "cats": [
+    "food",
+    "history"
    ],
-   "cat": "history",
-   "art": "palace",
-   "address": "전남 여수시 진남관",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": false,
-   "fame": 3,
-   "fit": 4,
-   "rank": 13,
-   "short": "Vast Joseon wooden hall above the port",
-   "desc": "A single-storey timber hall of about 780 square metres, the largest surviving Joseon government building of its kind, minutes above Yi Sun-sin Square. It reopened in late May 2025 after ten years of restoration. There is little to do but look at the columns and grasp the scale.",
-   "do": [
-    {
-     "t": "Up from the square",
-     "x": "Enter through the two-storey gate pavilion, Manghaeru (망해루)."
-    },
-    {
-     "t": "Column rows",
-     "x": "Stand at one end and look down the lines of pillars."
-    },
-    {
-     "t": "Look up",
-     "x": "Wooden brackets, dragon heads in the central bay and traces of paint."
-    }
-   ],
-   "eat": [],
-   "story": "Yi Sun-sin commanded from a pavilion here until the Japanese burned it. In 1599 the new naval commander built a 75-bay hall named for pacifying the south. It burned in 1716 and was rebuilt two years later. In the 20th century it served as a school.",
-   "best": "Morning or afternoon, when a low sun slants between the columns.",
-   "tip": "Before going in, look at the roofline from the side: 54,000 new tiles, made the traditional way.",
-   "skip": "Travelling far for it alone. It works as part of a day at the port.",
-   "getThere": "A few minutes' walk from Yi Sun-sin Square. From Yeosu Expo Station, short taxi or city bus to the square.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "Half an hour",
-   "warn": null,
-   "sources": [
-    {
-     "title": "경향신문: 진남관 재개관",
-     "url": "https://www.khan.co.kr/article/202505262024035",
-     "lang": "ko"
-    },
-    {
-     "title": "여수 진남관, 위키백과",
-     "url": "https://ko.wikipedia.org/wiki/여수_진남관",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "yeosu-arte-museum",
-   "en": "Arte Museum Yeosu",
-   "local": "아르떼뮤지엄 여수",
-   "he": "מוזיאון ארטה ביוסו",
-   "ll": [
-    34.75086,
-    127.74564
-   ],
-   "cat": "art",
-   "art": "museum",
-   "address": "전라남도 여수시 박람회길 1",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": true,
-   "quiet": false,
-   "free": false,
-   "amount": 19000,
-   "fame": 3,
-   "fit": 2,
-   "rank": 14,
-   "short": "Dark halls of moving digital art",
-   "desc": "Not life-changing art, but fun: huge projections on walls and floors on the theme of eternal nature, a sea that moves round you and a garden of light. It costs a fair bit, so on a clear day go to the port instead. Good in pouring rain.",
-   "do": [
-    {
-     "t": "Let your eyes adjust",
-     "x": "Give them a minute at the entrance."
-    },
-    {
-     "t": "Sea rooms",
-     "x": "Sit on the floor and watch a full cycle."
-    },
-    {
-     "t": "Garden of light",
-     "x": "Walk slowly and mind seated people, then get some harbour air."
-    }
-   ],
-   "eat": [],
-   "story": "In 2012 Yeosu hosted a world expo about the sea, with a new railway station and big pavilions. When the visitors left, the city had large buildings to fill. A huge windowless hall is just what projections need, so one got a new sea, made of light.",
-   "best": "A weekday morning. It fills on rainy days and weekends.",
-   "tip": "Wear something light, as projections show on you in photos. With luggage, ask at the desk about storage.",
-   "skip": "Coming on a clear day instead of the harbour or Odongdo, or if moving lights make you dizzy.",
-   "getThere": "On the Expo site, walking distance from Yeosu Expo Station (여수엑스포역). Short taxi or bus from the old town.",
-   "hours": "10:00-18:00, last entry 17:00",
-   "closed": null,
-   "closedDays": [],
-   "price": "₩19,000 adult",
-   "time": "1.5 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "아르떼뮤지엄 여수 관람 안내",
-     "url": "https://www.ktriptips.com/kor/culture/2736360",
-     "lang": "ko"
-    },
-    {
-     "title": "arte museum yeosu",
-     "url": "https://kr.trip.com/guide/attraction/arte-museum-yeosu.html",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "gwangyang-bulgogi-street",
-   "en": "Gwangyang Bulgogi Street",
-   "local": "광양불고기특화거리",
-   "he": "רחוב הבולגוגי של גוואנגיאנג",
-   "ll": [
-    34.97268,
-    127.575
-   ],
-   "cat": "food",
-   "art": "food",
-   "address": "전남 광양시 광양읍 서천1길",
-   "months": [
-    3,
-    4,
-    5,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": false,
-   "amount": 25000,
-   "fame": 3,
-   "fit": 4,
-   "rank": 15,
-   "short": "Thin beef over charcoal beside a stream",
-   "desc": "Gwangyang bulgogi doesn't swim in sauce like Seoul's. Very thin beef, lightly seasoned, sometimes with local green plum, cooks fast on a copper grill over charcoal: tender, smoky, faintly sweet. Restaurants line the Seocheon stream (서천). It isn't a cheap meal.",
-   "do": [
-    {
-     "t": "Compare menus",
-     "x": "Walk along the stream and check prices per portion."
-    },
-    {
-     "t": "Grill a few",
-     "x": "Lay on only a few slices; they're ready in seconds."
-    },
-    {
-     "t": "Stream stroll",
-     "x": "Finish along the bank, full of blossom in spring."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Gwangyang bulgogi",
-     "local": "광양불고기",
-     "x": "About ₩25,000 for 180 g of Korean beef."
-    }
-   ],
-   "story": "The story goes that a Joseon court scholar exiled here taught poor children to read. One pupil's parents killed a cow and served him charcoal-grilled meat. Back in the capital he couldn't forget it and called it the first taste under heaven, Maro's roast, using Gwangyang's old name.",
-   "best": "A weekday lunch. In plum blossom season the town is full, and it pairs well with the plum village.",
-   "tip": "Barbecue places often want two portions, so ask at the door if they serve one. Finish with rice or cold noodles.",
-   "skip": null,
-   "getThere": "Bus to Gwangyang Terminal, then bus 9, 3, 20 or 21 to Seocheon, or a short taxi. Close to Suncheon.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": "About ₩25,000 per 180 g Korean beef, ₩19,000 Australian",
-   "time": null,
-   "warn": null,
-   "sources": [
-    {
-     "title": "광양불고기 특화거리, 철도산업정보센터",
-     "url": "http://www.kric.go.kr/jsp/board/portal/sub05/res/themeEssayDetail.jsp?q_naGubunALL=all&board_seq=3670&board_cd=M020204",
-     "lang": "ko"
-    },
-    {
-     "title": "광양 불고기 맛집",
-     "url": "https://v.daum.net/v/2l0hKktWOY",
-     "lang": "ko"
-    },
-    {
-     "title": "광양숯불구이, 광양시 문화관광",
-     "url": "https://gwangyang.go.kr/gallery.es?mid=a30102010000&bid=0008&list_no=11018&act=view",
-     "lang": "ko"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "suncheon-drama-set",
-   "en": "Suncheon Open Film Set",
-   "local": "순천 드라마촬영장",
-   "he": "אתר צילומי הדרמות של סונצ'ון",
-   "ll": [
-    34.95708,
-    127.53755
-   ],
-   "cat": "kpop",
-   "art": "city",
-   "address": "전남 순천시 비례골길 24",
-   "months": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11
-   ],
-   "rain": false,
-   "quiet": false,
-   "free": false,
-   "amount": 3000,
-   "fame": 2,
-   "fit": 3,
-   "rank": 16,
-   "short": "Retro streets and hillside shacks for filming",
-   "desc": "One of Korea's biggest open sets for period dramas, recreating the 60s to the 80s: main streets with old shops and signs, and a poor hillside quarter. You needn't know the shows. It shows a city a generation ago, little of which survives in Seoul. All outdoors.",
-   "do": [
-    {
-     "t": "Old school uniform",
-     "x": "Hire one at the entrance for ₩5,000 an hour. Funnier with a friend."
-    },
-    {
-     "t": "Main streets",
-     "x": "Flat streets of shop windows, hand-painted signs and old posters."
-    },
-    {
-     "t": "Hillside quarter",
-     "x": "Save the shacks for last. Short climbs, skippable."
-    }
-   ],
-   "eat": [],
-   "story": "In the 60s and 70s millions left Korea's villages for the city. Those without money built on slopes, in neighbourhoods called moon villages (달동네) because they sat high, close to the sky. Most have since made way for apartment towers; here they are rebuilt for the camera.",
-   "best": "A weekday morning or afternoon, when streets are empty and photos aren't full of people on phones.",
-   "tip": "The uniform hour goes fast, so take the photos you care about first and wander afterwards.",
-   "skip": "Uniforms on a hot day, when there is hardly any shade. Skip the set altogether if retro doesn't grab you.",
-   "getThere": "City bus to 드라마촬영장 or a short taxi from Suncheon Station.",
-   "hours": "9:00-18:00",
-   "closed": null,
-   "closedDays": [],
-   "price": "₩3,000 entry; uniform ₩5,000 an hour",
-   "time": "1.5 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "Suncheon tourism booklet (Suncheon City)",
-     "url": "https://new.suncheon.go.kr/tour/common/file/suncheon_tour_comprehensive_booklet_eng.pdf",
-     "lang": "en"
-    },
-    {
-     "title": "Suncheon Travel Guide",
-     "url": "https://www.ivisitkorea.com/suncheon-travel-guide-what-to-do-how-to-get/",
-     "lang": "en"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "suncheon-araet-market",
-   "en": "Suncheon Araetjang Market",
-   "local": "순천 아랫장",
-   "he": "שוק אראטג'אנג",
-   "ll": [
-    34.94649,
-    127.49324
-   ],
-   "cat": "food",
-   "art": "food",
-   "address": "전남 순천시 장평로 60",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    9,
-    10,
-    11,
-    12
-   ],
-   "rain": false,
-   "quiet": true,
-   "free": false,
-   "fame": 2,
-   "fit": 5,
-   "rank": 17,
-   "short": "Real five-day market, with weekend food stalls",
-   "desc": "A market the city really shops at: village vegetables, fish and shellfish, household goods, work clothes and seedlings. Nothing is staged, and you may be the only foreigner. Big market days end in 2 or 7; other days are much quieter. Friday and Saturday nights bring food stalls.",
-   "do": [
-    {
-     "t": "Morning round",
-     "x": "Start with the vegetable rows where older women sit, then the fish."
-    },
-    {
-     "t": "Night market",
-     "x": "On Friday or Saturday, 18:00-22:00, start with jeon pancakes and decide from there."
-    },
-    {
-     "t": "Take some home",
-     "x": "A little kimchi or dried fish is a good way to start a chat."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Jeon",
-     "local": "전",
-     "x": "Fried pancakes at the night market."
-    },
-    {
-     "name": "Fried chicken",
-     "local": "치킨",
-     "x": "Night market stalls, alongside flour snacks and some foreign dishes."
-    }
-   ],
-   "story": "Villages once had no shops, so the market came to town every five days and traders moved in rotation. Each town got its own calendar numbers. Suncheon still works this way, and its two markets split the week between them.",
-   "best": "The morning of a date ending 2 or 7. For evening food, Friday or Saturday.",
-   "tip": "Carry small cash. The morning market and night market feel completely different, so give them separate days.",
-   "skip": "Turning up late on an ordinary day expecting a full market. Half the stalls aren't there.",
-   "getThere": "Pungdeok-dong in Suncheon. City bus to 아랫장 or a short taxi from the station.",
-   "hours": "Night market Friday and Saturday 18:00-22:00",
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": null,
-   "warn": null,
-   "sources": [
-    {
-     "title": "Suncheon tourism booklet (Suncheon City)",
-     "url": "https://new.suncheon.go.kr/tour/common/file/suncheon_tour_comprehensive_booklet_eng.pdf",
-     "lang": "en"
-    },
-    {
-     "title": "ktriptips: 順天アレッチャン(2、7日)",
-     "url": "https://www.ktriptips.com/jpn/shopping/3074052",
-     "lang": "ja"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "suncheon-wutjang",
-   "en": "Utjang Market gukbap alley",
-   "local": "순천 웃장 국밥골목",
-   "he": "סמטת הגוקבאפ בשוק אוטג'אנג",
-   "ll": [
-    34.95878,
-    127.48521
-   ],
-   "cat": "food",
-   "art": "food",
-   "address": "전남 순천시 웃장",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12,
-    5
-   ],
-   "rain": true,
-   "quiet": true,
-   "free": false,
-   "fame": 2,
-   "fit": 5,
-   "rank": 18,
-   "short": "Soup alley with free pork for two",
-   "desc": "About fifteen restaurants in an old market make much the same gukbap, hot soup with rice, so they compete on generosity. Order two or more and you get a free plate of boiled pork head and blood sausage, enough for two. Alone you get just the bowl, still worth it.",
-   "do": [
-    {
-     "t": "Pick a full one",
-     "x": "Walk the alley once and sit where it is busy."
-    },
-    {
-     "t": "Order for two",
-     "x": "Say gukbap du gae juseyo (국밥 두 개 주세요) and wait for the plate."
-    },
-    {
-     "t": "Season, then stroll",
-     "x": "Taste before adding seasonings, then browse the market."
-    }
-   ],
-   "eat": [
-    {
-     "name": "Gukbap",
-     "local": "국밥",
-     "x": "Soup with rice, the alley's staple."
-    },
-    {
-     "name": "Boiled pork and sundae",
-     "local": "수육과 순대",
-     "x": "Free when you order two or more."
-    }
-   ],
-   "story": "Gukbap is classic market-day food: hot, cheap and fast, rice already in the soup, so a trader could eat in minutes and return to her stall. A whole alley grew around the pots at this market, and the city now shows it off. The custom of sending out meat stayed.",
-   "best": "Lunch on a market day, a date ending 5 or 0. Also just right on a cold or wet day.",
-   "tip": "Bring a friend to get the free plate. If you don't eat offal, say naejang ppae juseyo (내장 빼주세요) before ordering.",
-   "skip": "Coming after a meal. The free plate is big.",
-   "getThere": "City bus to 웃장 or a short taxi from Suncheon Station.",
-   "hours": null,
-   "closed": null,
-   "closedDays": [],
-   "price": null,
-   "time": "1 hour",
-   "warn": null,
-   "sources": [
-    {
-     "title": "VisitKorea: 순천 웃장 국밥골목",
-     "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=0cc2a103-b756-4ad1-bbb4-e7d4735a57d0",
-     "lang": "ko"
-    },
-    {
-     "title": "Suncheon tourism booklet (Suncheon City)",
-     "url": "https://new.suncheon.go.kr/tour/common/file/suncheon_tour_comprehensive_booklet_eng.pdf",
-     "lang": "en"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
-  },
-  {
-   "id": "boseong-yulpo-spa",
-   "en": "Yulpo Seawater Green Tea Spa",
-   "local": "율포해수녹차센터",
-   "he": "מרחצאות מי הים והתה ביולפו",
-   "ll": [
-    34.67746,
-    127.08145
-   ],
-   "cat": "shop",
-   "art": "spring",
-   "address": "전라남도 보성군 회천면 우암길 21",
-   "months": [
-    1,
-    2,
-    3,
-    4,
-    10,
-    11,
-    12
-   ],
-   "rain": true,
-   "quiet": true,
-   "free": false,
-   "amount": 8000,
-   "fame": 2,
-   "fit": 3,
-   "rank": 19,
-   "short": "Seaside bathhouse with green tea baths",
-   "desc": "A bathhouse and jjimjilbang on the Boseong coast, using deep seawater and local green tea, with a third floor open to the bay. Second-floor baths are single-sex and unclothed; heat rooms are on the ground floor. A gentle first bathhouse, because nobody rushes.",
-   "do": [
-    {
-     "t": "Wash first",
-     "x": "Shower fully, sitting on the stool. Tie up long hair and keep the towel out of the water."
-    },
-    {
-     "t": "Tea bath, then outdoors",
-     "x": "Start warm, then put on the outdoor suit and sit facing the sea."
-    },
-    {
-     "t": "Heat rooms",
-     "x": "Try the yellow clay room, then the ice room for a minute."
-    }
-   ],
-   "eat": [],
-   "story": "Boseong grows tea on slopes facing the sea, and this place joins its two plentiful things. Seawater is pumped from the rock under the beach, and tea leaves are added. An afternoon at the baths, to mend tiredness and meet neighbours, is as ordinary here as going for coffee.",
-   "best": "A weekday afternoon in winter or early spring. Families come at weekends.",
-   "tip": "Outdoor pools shut at 18:30, before the baths, so go up first. Afterwards, rest on the warm floor with a boiled egg.",
-   "skip": "Midday on a hot day. This suits cool weather.",
-   "getThere": "Rural bus from Boseong terminal or station to Yulpo, 20 to 30 minutes, or 10-15 minutes by taxi from the new KTX station.",
-   "hours": "6:00-20:00, last entry 19:00",
-   "closed": null,
-   "closedDays": [],
-   "price": "₩8,000, plus ₩3,000 for the outdoor suit",
-   "time": "2 hours",
-   "warn": null,
-   "sources": [
-    {
-     "title": "보성 율포해수녹차센터",
-     "url": "https://www.telltrip.com/domestic-travel/boseong-yulpo-green-tea-spa-ocean-view/",
-     "lang": "ko"
-    },
-    {
-     "title": "Yulpo Seawater Green Tea Center (율포해수녹차센터)",
-     "url": "https://www.ktriptips.com/eng/tourspot/4220253",
-     "lang": "en"
-    }
-   ],
-   "checked": {
-    "d": "2026-12-25"
-   }
+   "why": "Cockles are in season from November to April."
   },
   {
    "id": "suncheon-culture-street",
    "en": "Suncheon Culture Street",
    "local": "순천 문화의거리",
-   "he": "רחוב התרבות של סונצ'ון",
+   "he": "רחוב התרבות של סונצ׳ון",
    "ll": [
     34.95401,
     127.48417
    ],
-   "cat": "shop",
    "art": "food",
    "address": "전남 순천시 영동길 18",
    "months": [
@@ -1623,16 +1674,16 @@
    "fame": 2,
    "fit": 3,
    "rank": 20,
-   "short": "Old-town lanes of workshops, galleries and cafes",
-   "desc": "After temples and wetlands, an ordinary city rhythm: in Hyang-dong, craft workshops selling their own work, tiny galleries, murals and cafes, sometimes called Suncheon's Insa-dong. There is no big sight. Wander for an hour or two and find a handmade present you won't see at the market.",
+   "short": "Old town lanes with workshops, galleries and cafes",
+   "desc": "After temples and wetlands, here you get the normal rhythm of a city. In Hyang-dong there are craft workshops that sell their own work, tiny galleries, wall paintings and cafes. Some people call it the Insa-dong (a famous art street in Seoul) of Suncheon. There is no big sight. Walk around for an hour or two and find a handmade present that you will not see at the market.",
    "do": [
     {
-     "t": "Stroll Hyang-dong",
-     "x": "Walk the main street and duck into side lanes."
+     "t": "Walk around Hyang-dong",
+     "x": "Walk the main street and go into the small side lanes."
     },
     {
-     "t": "Workshops",
-     "x": "Step into one or two and ask about trying the craft."
+     "t": "The workshops",
+     "x": "Go into one or two and ask if you can try the craft."
     },
     {
      "t": "Coffee",
@@ -1640,11 +1691,11 @@
     }
    ],
    "eat": [],
-   "story": "Suncheon's walled town once stood here. When the centre moved to new districts, houses emptied, and from 2004 government money, local artists and workshops began reviving the street. It got its name in 2009, and a city rule helps makers stay.",
+   "story": "The walled town of Suncheon once stood here. When the centre moved to new areas, houses became empty. From 2004, government money, local artists and workshops started to bring the street back to life. It got its name in 2009, and a city rule helps the craft makers to stay.",
    "best": "Saturday afternoon, when more doors are open.",
-   "tip": "For a workshop, ask the same day wherever a door is open. Don't count on fixed hours.",
+   "tip": "For a workshop, ask on the same day where you see an open door. Do not count on fixed hours.",
    "skip": null,
-   "getThere": "City bus or short taxi from Suncheon Station to the old centre.",
+   "getThere": "Take a city bus or short taxi from Suncheon Station to the old centre.",
    "hours": null,
    "closed": null,
    "closedDays": [],
@@ -1665,13 +1716,17 @@
    ],
    "checked": {
     "d": "2026-12-25"
-   }
+   },
+   "cats": [
+    "city",
+    "cafe"
+   ]
   }
  ],
  "routes": [
   {
    "id": "south-yeosu-one-day",
-   "title": "A Yeosu day: island, cable, port",
+   "title": "A day in Yeosu: island, cable car, port",
    "summary": "Everything is close, with no long bus rides.",
    "months": [
     2,
@@ -1683,8 +1738,8 @@
    ],
    "days": [
     {
-     "title": "Island to city lights",
-     "text": "See Jinnamgwan in the morning and lunch at the fish market. Taxi about 3 km to Odongdo, then ride the cable car from beside its entrance before sunset. Return for an evening by the port.",
+     "title": "From the island to the city lights",
+     "text": "See Jinnamgwan in the morning and eat lunch at the fish market. Take a taxi about 3 km to Odongdo island. Then ride the cable car from next to its entrance before sunset. Come back for an evening by the port.",
      "stops": [
       "yeosu-odongdo",
       "yeosu-jinnamgwan",
@@ -1696,8 +1751,8 @@
   },
   {
    "id": "south-rainy-food-day",
-   "title": "Rainy day: soup and cockles",
-   "summary": "A day of hot food with little time outdoors.",
+   "title": "A rainy day: soup and cockles",
+   "summary": "A day of hot food with little time outside.",
    "months": [
     1,
     2,
@@ -1707,8 +1762,8 @@
    ],
    "days": [
     {
-     "title": "Pot to pot",
-     "text": "Start late with gukbap in Suncheon's Utjang alley. Take the intercity bus to Beolgyo for the novel museum and an early cockle dinner, and head back before dark.",
+     "title": "From one pot to the next",
+     "text": "Start late with gukbap (soup with rice) in the Utjang lane in Suncheon. Take the intercity bus to Beolgyo for the museum about a novel and an early cockle dinner. Go back before dark.",
      "stops": [
       "boseong-beolgyo",
       "suncheon-wutjang"
@@ -1719,7 +1774,7 @@
   {
    "id": "south-suncheon-two-days",
    "title": "Two days from Suncheon",
-   "summary": "A day of garden and reeds, a day of walled village and cockles.",
+   "summary": "One day for the garden and the reeds, one day for the walled village and cockles.",
    "months": [
     4,
     5,
@@ -1728,8 +1783,8 @@
    ],
    "days": [
     {
-     "title": "Garden and wetland",
-     "text": "Spend the morning in the national garden, just the lake garden and a little more. Rest and have lunch. Two hours before sunset, head about 5 km south to the wetland.",
+     "title": "The garden and the wetland",
+     "text": "Spend the morning in the national garden, only the lake garden and a little more. Rest and eat lunch. Two hours before sunset, go about 5 km south to the wetland.",
      "stops": [
       "suncheon-bay-wetland",
       "suncheon-national-garden"
@@ -1737,7 +1792,7 @@
     },
     {
      "title": "Nagan and Beolgyo",
-     "text": "Take the morning in the walled village, then go about 15 km to Beolgyo for a late cockle meal and ride the bus back to Suncheon.",
+     "text": "Spend the morning in the walled village. Then go about 15 km to Beolgyo for a late cockle meal and take the bus back to Suncheon.",
      "stops": [
       "suncheon-nagan-eupseong",
       "boseong-beolgyo"
@@ -1748,7 +1803,7 @@
   {
    "id": "south-suncheon-yeosu-three-days",
    "title": "Three days: temple, village, port",
-   "summary": "Two days around Suncheon and a last one in Yeosu.",
+   "summary": "Two days around Suncheon and the last one in Yeosu.",
    "months": [
     3,
     4,
@@ -1758,8 +1813,8 @@
    ],
    "days": [
     {
-     "title": "Songgwangsa",
-     "text": "Catch bus 111 in the morning, about 1.5 hours, for a calm day at the temple. Rest after you return. On Friday or Saturday, visit the Araetjang night market.",
+     "title": "Songgwangsa temple",
+     "text": "Take bus 111 in the morning, about 1.5 hours, for a calm day at the temple. Rest when you get back. On a Friday or Saturday, visit the Araetjang night market.",
      "stops": [
       "suncheon-songgwangsa",
       "suncheon-araet-market"
@@ -1767,15 +1822,15 @@
     },
     {
      "title": "Nagan",
-     "text": "Visit the walled village in the morning and Beolgyo for lunch, then return to Suncheon in the evening.",
+     "text": "Visit the walled village in the morning and go to Beolgyo for lunch. Then return to Suncheon in the evening.",
      "stops": [
       "suncheon-nagan-eupseong",
       "boseong-beolgyo"
      ]
     },
     {
-     "title": "Yeosu's port",
-     "text": "Take a short train to Yeosu. Jinnamgwan, lunch at the fish market, a rest, then murals and stalls towards evening, all on foot.",
+     "title": "The port of Yeosu",
+     "text": "Take a short train ride to Yeosu. See Jinnamgwan, eat lunch at the fish market and rest. Towards evening, see the wall paintings and the stalls. You can walk to all of it.",
      "stops": [
       "yeosu-old-harbor",
       "yeosu-jinnamgwan"
@@ -1799,6 +1854,78 @@
    "title": "Yeosu climate table",
    "url": "https://en.wikipedia.org/wiki/Yeosu",
    "lang": "en"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Tripadvisor: Things to do in Yeosu",
+   "url": "https://www.tripadvisor.com/Attractions-g1074108-Activities-Yeosu_Jeollanam_do.html"
+  },
+  {
+   "title": "Tripadvisor: Things to do in Suncheon",
+   "url": "https://www.tripadvisor.com/Attractions-g1074107-Activities-Suncheon_Jeollanam_do.html"
+  },
+  {
+   "title": "Tripadvisor: Things to do in Jeollanam-do",
+   "url": "https://www.tripadvisor.com/Attractions-g1072086-Activities-Jeollanam_do.html"
+  },
+  {
+   "title": "Seoul Shinmun: Korea's top places list, Suncheon Bay garden and wetland",
+   "url": "https://m.go.seoul.co.kr/news/2026/08/25/20260825500254"
+  },
+  {
+   "title": "Statista: Jeonnam attractions by visitor numbers",
+   "url": "https://statista.com/statistics/1411353/south-korea-main-tourist-attractions-in-jeonnam-by-visitor-numbers"
+  }
+ ],
+ "months": [
+  {
+   "adj": 0,
+   "text": "Cool and dry with sea wind. Cranes winter at Suncheon Bay and cockles are in season."
+  },
+  {
+   "adj": 0,
+   "text": "Still cool and fairly dry. Camellias and the first plum flowers open."
+  },
+  {
+   "adj": 0,
+   "text": "Mild, with a bit more rain. Plum blossom and camellias are at their best. Some days are dusty."
+  },
+  {
+   "adj": 0,
+   "text": "Comfortable and green, with some rainy days. Tea fields start to shine."
+  },
+  {
+   "adj": 0,
+   "text": "Warm and pleasant, with some rain. Fresh tea leaves and the tea festival."
+  },
+  {
+   "adj": 0,
+   "text": "Warm, sticky and often rainy, but not very hot."
+  },
+  {
+   "adj": 0,
+   "text": "The rainy season. Heavy rain and extremely damp air."
+  },
+  {
+   "adj": 0,
+   "text": "Hot, humid and rainy. Typhoons often reach this coast."
+  },
+  {
+   "adj": -1,
+   "text": "Warm and drier, but typhoons can still hit the coast."
+  },
+  {
+   "adj": 0,
+   "text": "Dry, mild and clear. The reeds at Suncheon Bay turn gold."
+  },
+  {
+   "adj": 0,
+   "text": "Cool and dry, with autumn leaves. Cranes arrive at the bay."
+  },
+  {
+   "adj": 0,
+   "text": "Cool, dry and breezy. Cranes, cockles and a sunrise festival at year end."
   }
  ]
 }

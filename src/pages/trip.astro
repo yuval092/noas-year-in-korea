@@ -1,4 +1,0 @@
----
-import Base from '../layouts/Base.astro';import Trip from '../islands/Trip.svelte';import {routes} from '../lib/data.mjs';
----
-<Base title="Trip" tab="saved" split over back={{href:'/saved/#trips',label:'Saved'}} desc="A trip, day by day."><Trip client:only="svelte" routes={Object.fromEntries(routes.map(t=>[t.key,{t:t.title,d:t.days.map(d=>d.stops)}]))}/></Base>

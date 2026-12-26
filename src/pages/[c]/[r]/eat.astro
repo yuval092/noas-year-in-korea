@@ -1,7 +1,0 @@
----
-import Base from '../../../layouts/Base.astro';import Art from '../../../components/Art.astro';import Rich from '../../../components/Rich.astro';import Row from '../../../components/Row.astro';import {regions,inRegion,COUNTRIES} from '../../../lib/data.mjs';
-export const getStaticPaths=()=>regions.map(r=>({params:{c:r.c,r:r.id},props:{r}}));const {r}=Astro.props;const P=inRegion(r.id).filter(p=>['food','night','cafe'].includes(p.art)).slice(0,6);
----
-<Base title={`What to eat in ${r.en}`} tab="explore" over back={{href:r.url,label:r.en}}><div class="hero"><span class="d"><Art n="food"/></span></div><h1 style="margin-top:20px">What to eat</h1><p class="nm"><span>{r.en}</span></p>
-<dl>{r.food.map(f=><div><dt>{f.name} <span lang={COUNTRIES[r.c].lang}>{f.local}</span></dt><dd><Rich t={f.text} c={r.c}/></dd></div>)}</dl>{P.length>0&&<section class="sec"><h2>Where to try it</h2><ul class="list pics">{P.map(p=><li><Row href={p.url} art={p.art} t={p.en} s={p.short} c={r.c}/></li>)}</ul></section>}</Base>
-<style>dl{margin-top:16px}dl>div{padding:13px 0;border-top:1px solid var(--line)}dt{font:700 1.0625rem/1.3 var(--round);margin-bottom:3px}dt span{font:400 1rem/1.3 var(--read);color:var(--text-2);margin-left:6px;white-space:nowrap}dd{color:var(--text-2)}</style>

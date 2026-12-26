@@ -1,0 +1,637 @@
+[
+ {
+  "id": "check-eligibility",
+  "phase": "visa",
+  "title": "לבדוק שאת עומדת בתנאים",
+  "why": "את הוויזה מקבלים רק פעם אחת, בגיל 18 עד 30, ויש מכסה שנתית.",
+  "how": [
+   "לקרוא את תנאי הכניסה באתר הרשמי",
+   "לוודא שתהיי בישראל גם כשתגישי וגם כשתקבלי את הוויזה"
+  ],
+  "link": {
+   "title": "מרכז הוויזות הרשמי",
+   "url": "https://whic.mofa.go.kr/contents.do?contentsNo=38"
+  },
+  "day": -56,
+  "after": [],
+  "official": true
+ },
+ {
+  "id": "passport-validity",
+  "phase": "visa",
+  "title": "לבדוק עד מתי הדרכון בתוקף",
+  "why": "בעמוד של השגרירות מבקשים 18 חודשים מיום קבלת הוויזה, ובשורה אחרת שם כתוב שנה.",
+  "how": [
+   "להסתכל על תאריך התפוגה",
+   "נשארו פחות מ-18 חודשים? לכתוב ל-israel@mofa.go.kr ולשאול לפני שמזמינים משהו",
+   "אם צריך לחדש אותו, לעשות את זה קודם, כי במסמכים האחרים מופיע המספר שלו"
+  ],
+  "day": -56,
+  "after": [],
+  "official": true,
+  "link": {
+   "title": "עמוד השגרירות על ויזת עבודה וחופשה",
+   "url": "https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=14&page=1"
+  }
+ },
+ {
+  "id": "ask-apostille",
+  "phase": "visa",
+  "title": "לקרוא את ההודעה של השגרירות",
+  "why": "אתר הוויזות לא עובד, אז ב-22 בדצמבר השגרירות שינתה את דרך ההגשה.",
+  "how": [
+   "להוריד מההודעה את טופס הבקשה ואת הדוגמה",
+   "אם משהו לא ברור, למשל האגרה, לכתוב ל-israel@mofa.go.kr",
+   "לבדוק את העמוד שוב ממש לפני ההגשה, כי ההוראות זמניות"
+  ],
+  "day": -56,
+  "after": [
+   "check-eligibility"
+  ],
+  "official": true,
+  "link": {
+   "title": "הודעת השגרירות, 22 בדצמבר 2026",
+   "url": "https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=17&page=1"
+  }
+ },
+ {
+  "id": "police-certificate",
+  "phase": "visa",
+  "title": "להזמין תעודת יושר",
+  "why": "זה השלב הכי איטי וכל השאר מחכה לו. להזמין השבוע.",
+  "how": [
+   "להגיש בקשה אונליין",
+   "לבקש שישלחו אותה לשגרירות קוריאה",
+   "אם גרת שנה או יותר במדינה אחרת בחמש השנים האחרונות, צריך תעודה גם משם"
+  ],
+  "time": "שבועיים או יותר",
+  "link": {
+   "title": "להגשת בקשה באתר הממשלה",
+   "url": "https://www.gov.il/he/service/request-for-criminal-information-certificate"
+  },
+  "day": -55,
+  "after": [
+   "ask-apostille"
+  ],
+  "official": true
+ },
+ {
+  "id": "apostille",
+  "phase": "visa",
+  "title": "לאסוף את התעודה ולהוציא אפוסטיל",
+  "why": "השגרירות מבקשת מישראלים אפוסטיל, חותמת רשמית שמוכיחה שהמסמך אמיתי.",
+  "how": [
+   "בערך שבועיים אחרי הבקשה, לכתוב ל-israel@mofa.go.kr ולשאול אם היא הגיעה",
+   "ללכת לשגרירות בהרצליה פיתוח ולקחת אותה. דלפק הוויזות פתוח בימים שלישי עד חמישי, 9:00 עד 12:00",
+   "להוציא עליה אפוסטיל, ואז לכתוב שוב לשגרירות ולקבוע ראיון"
+  ],
+  "link": {
+   "title": "עמוד השגרירות על ויזת עבודה וחופשה",
+   "url": "https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=14&page=1"
+  },
+  "day": -40,
+  "after": [
+   "police-certificate"
+  ],
+  "official": true
+ },
+ {
+  "id": "study-proof",
+  "phase": "visa",
+  "title": "להוציא אישור לימודים באנגלית",
+  "why": "הוכחת השכלה היא אחד ממסמכי החובה.",
+  "how": [
+   "לבקש תעודה או אישור באנגלית",
+   "אם אין באנגלית, לתרגם עם אישור נוטריון"
+  ],
+  "link": {
+   "title": "המדריך הרשמי",
+   "url": "https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf"
+  },
+  "day": -52,
+  "after": [
+   "check-eligibility"
+  ],
+  "official": true
+ },
+ {
+  "id": "health-insurance-year",
+  "phase": "visa",
+  "title": "לקנות ביטוח לכל השהות",
+  "why": "אם הכיסוי בביטוח נמוך מ-₩40,000,000, הבקשה לא עומדת בתנאים.",
+  "how": [
+   "לבדוק שהתאריכים מכסים את כל השהות",
+   "לבדוק שכתוב שהוא כולל COVID-19",
+   "לבקש אישור באנגלית"
+  ],
+  "link": {
+   "title": "עמוד השגרירות על ויזת עבודה וחופשה",
+   "url": "https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=14&page=1"
+  },
+  "day": -47,
+  "after": [
+   "check-eligibility"
+  ],
+  "official": true
+ },
+ {
+  "id": "flight-ticket",
+  "phase": "visa",
+  "title": "לסדר כרטיס הלוך ושוב",
+  "why": "השגרירות מבקשת כרטיס הלוך ושוב.",
+  "how": [
+   "לקנות כרטיס שאפשר לשנות בו תאריכים",
+   "עוד לא מוכנה לקנות? לשאול בשגרירות אם מספיק להראות שיש כסף לכרטיס"
+  ],
+  "link": {
+   "title": "עמוד השגרירות על ויזת עבודה וחופשה",
+   "url": "https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=14&page=1"
+  },
+  "day": -47,
+  "after": [
+   "check-eligibility"
+  ],
+  "official": true
+ },
+ {
+  "id": "medical-letter",
+  "phase": "visa",
+  "title": "להוציא אישור רפואי באנגלית",
+  "why": "צריך להראות שאת כשירה לשהות ולעבוד.",
+  "how": [
+   "לקבוע תור לרופא המשפחה",
+   "לבקש מכתב חתום באנגלית שכתוב בו שאת בריאה ואין לך מחלה מדבקת מסוכנת או מחלה כרונית מסוכנת"
+  ],
+  "link": {
+   "title": "עמוד השגרירות על ויזת עבודה וחופשה",
+   "url": "https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=14&page=1"
+  },
+  "day": -45,
+  "after": [
+   "check-eligibility"
+  ],
+  "official": true
+ },
+ {
+  "id": "bank-documents",
+  "phase": "visa",
+  "title": "להוציא דף חשבון באנגלית",
+  "why": "צריך להראות לפחות 3,000 דולר אמריקאי.",
+  "how": [
+   "לבקש מהבנק דף חשבון מאושר באנגלית",
+   "הוא צריך להראות את התנועות בחשבון ב-3 החודשים האחרונים"
+  ],
+  "link": {
+   "title": "עמוד השגרירות על ויזת עבודה וחופשה",
+   "url": "https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=14&page=1"
+  },
+  "day": -42,
+  "after": [
+   "check-eligibility"
+  ],
+  "official": true
+ },
+ {
+  "id": "travel-plan",
+  "phase": "visa",
+  "title": "לבנות תוכנית טיול",
+  "why": "השגרירות מבקשת תוכנית טיול ״in details״ (בפירוט). היא צריכה להראות שהמטרה העיקרית שלך היא לטייל.",
+  "how": [
+   "[לבנות אותה כאן](/visa/plan/): בוחרים סוג תוכנית, משנים חודשים ומדפיסים",
+   "לקרוא אותה פעם אחת כאילו את הפקידה שבודקת",
+   "לחתום ולכתוב תאריך"
+  ],
+  "link": {
+   "title": "עמוד השגרירות על ויזת עבודה וחופשה",
+   "url": "https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=14&page=1"
+  },
+  "day": -42,
+  "after": [
+   "check-eligibility"
+  ],
+  "official": true
+ },
+ {
+  "id": "visa-eform",
+  "phase": "visa",
+  "title": "למלא את טופס הבקשה",
+  "why": "אתר הוויזות לא עובד, אז בינתיים משתמשים בטופס מההודעה של השגרירות.",
+  "how": [
+   "למלא את כל השדות במחשב",
+   "להדפיס ולחתום ביד",
+   "לצרף תמונה 3.5x4.5 ס״מ מ-6 החודשים האחרונים"
+  ],
+  "link": {
+   "title": "הודעת השגרירות, 22 בדצמבר 2026",
+   "url": "https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=17&page=1"
+  },
+  "day": -38,
+  "after": [
+   "travel-plan",
+   "flight-ticket",
+   "ask-apostille"
+  ],
+  "official": true
+ },
+ {
+  "id": "embassy-submit",
+  "phase": "visa",
+  "title": "לקבוע ראיון ולהגיש",
+  "why": "כאן בודקים את הכול ביחד.",
+  "how": [
+   "כשהכול אצלך, לכתוב ל-israel@mofa.go.kr באיזו שעה נוח לך",
+   "להגיע בימים שלישי עד חמישי, 9:00 עד 11:30, עם כל המסמכים, תעודת זהות וכסף לאגרה בשקלים",
+   "להשאיר את הדרכון, וכשמקבלים אותו בחזרה לבדוק את הפרטים בוויזה"
+  ],
+  "time": "בערך 7 ימי עבודה",
+  "cost": "אגרה בשקלים, לשאול כשקובעים תור",
+  "link": {
+   "title": "הודעת השגרירות, 22 בדצמבר 2026",
+   "url": "https://overseas.mofa.go.kr/il-en/brd/m_23223/view.do?seq=17&page=1"
+  },
+  "day": -34,
+  "after": [
+   "apostille",
+   "study-proof",
+   "health-insurance-year",
+   "medical-letter",
+   "bank-documents",
+   "visa-eform"
+  ],
+  "official": true
+ },
+ {
+  "id": "short-stay",
+  "phase": "before",
+  "title": "להזמין חדר ללילות הראשונים",
+  "why": "ככה אפשר לראות חדרים בלי לחץ לפני שמתחייבים.",
+  "how": [
+   "לבחור מקום ליד תחנת מטרו",
+   "לבדוק שאפשר לבטל"
+  ],
+  "day": -30,
+  "after": [
+   "embassy-submit"
+  ],
+  "official": false
+ },
+ {
+  "id": "save-documents",
+  "phase": "before",
+  "title": "לשמור עותקים של כל המסמכים",
+  "why": "בהגירה ובבנק יבקשו אותם שוב.",
+  "how": [
+   "לסרוק את הדרכון, הוויזה והביטוח ולשמור בענן",
+   "להדפיס סט אחד לתיק היד"
+  ],
+  "day": -7,
+  "after": [
+   "embassy-submit"
+  ],
+  "official": false
+ },
+ {
+  "id": "cash-and-cards",
+  "phase": "before",
+  "title": "להכין כסף לשבועות הראשונים",
+  "why": "לפני שיש לך ARC (תעודת זרים), אולי לא תוכלי לפתוח חשבון בנק קוריאני.",
+  "how": [
+   "לקחת כרטיס בינלאומי שעובד בחו״ל",
+   "לקחת גם קצת מזומן"
+  ],
+  "link": {
+   "title": "מדריך ARC",
+   "url": "https://seoulstart.com/ko/guides/arc-registration-guide"
+  },
+  "day": -7,
+  "after": [],
+  "official": false
+ },
+ {
+  "id": "prepaid-sim",
+  "phase": "week1",
+  "title": "לקנות סים נטען על שמך",
+  "why": "בהמשך צריך מספר קוריאני על שמך כדי לפתוח חשבון בנק.",
+  "how": [
+   "לקנות בשדה התעופה עם הדרכון",
+   "לוודא שהשם זהה לשם בדרכון",
+   "עדיף מסלול עם שיחות והודעות"
+  ],
+  "link": {
+   "title": "מדריך סים",
+   "url": "https://seoulstart.com/ko/guides/korea-sim-card-guide"
+  },
+  "day": 0,
+  "after": [],
+  "official": false
+ },
+ {
+  "id": "transit-card",
+  "phase": "week1",
+  "title": "לקנות כרטיס T-money",
+  "why": "זה כרטיס התחבורה שתשתמשי בו מהיום הראשון.",
+  "how": [
+   "לקנות בשדה התעופה",
+   "לטעון סכום קטן ולנסות"
+  ],
+  "link": {
+   "title": "איפה קונים T-money",
+   "url": "https://thesoulofseoul.net/where-to-buy-a-tmoney-card-for-korea/"
+  },
+  "day": 0,
+  "after": [],
+  "official": false
+ },
+ {
+  "id": "naver-map",
+  "phase": "week1",
+  "title": "להתקין את Google Maps",
+  "why": "חיפוש ותחבורה ציבורית עובדים בקוריאה. בנובמבר 2026 הוראות הליכה ונהיגה עדיין לא עבדו, וצפוי שדרוג במהלך 2027.",
+  "how": [
+   "להתקין את האפליקציה",
+   "להתחבר לחשבון",
+   "לשמור את כתובת החדר בקוריאנית"
+  ],
+  "link": {
+   "title": "Google Maps בקוריאה",
+   "url": "https://en.sedaily.com/economy/2026/11/16/korea-clears-google-to-export-detailed-map-data-after-20"
+  },
+  "day": 0,
+  "after": [],
+  "official": false
+ },
+ {
+  "id": "view-goshiwon",
+  "phase": "week1",
+  "title": "לראות כמה גושיוונים לפני שבוחרים",
+  "why": "גושיוון הוא חדר קטן בבניין משותף, ובתמונות לא רואים את הרעש, החלון והמנעול.",
+  "how": [
+   "לבדוק חלון, רעש ומנעולים",
+   "לשאול אם יש קומה לנשים",
+   "לוודא שאפשר להירשם בכתובת"
+  ],
+  "cost": "בערך ₩400,000-500,000 לחודש במרכז סיאול",
+  "link": {
+   "title": "כתבה על גושיוונים",
+   "url": "https://www.koreaherald.com/article/10444124"
+  },
+  "day": 3,
+  "after": [
+   "prepaid-sim",
+   "naver-map"
+  ],
+  "official": false
+ },
+ {
+  "id": "sign-room-contract",
+  "phase": "week1",
+  "title": "לחתום על חוזה ולקבל אישור מגורים",
+  "why": "בלי הוכחת כתובת אי אפשר להירשם בהגירה.",
+  "how": [
+   "לבקש חוזה בכתב עם תנאי ביטול",
+   "לבקש 숙소제공확인서 (אישור מגורים)",
+   "לצלם את החדר ביום הכניסה"
+  ],
+  "link": {
+   "title": "המדריך הרשמי",
+   "url": "https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf"
+  },
+  "day": 7,
+  "after": [
+   "view-goshiwon"
+  ],
+  "official": true
+ },
+ {
+  "id": "arc-registration",
+  "phase": "month1",
+  "title": "להירשם בהגירה ולקבל ARC",
+  "why": "חייבים להירשם תוך 90 יום מהכניסה לקוריאה (אצלך עד 22 במאי), והרבה שירותים תלויים בכרטיס.",
+  "how": [
+   "לבדוק אם מי שעוד לא רשומה יכולה שוב לקבוע תור ב-HiKorea. אם לא, ללכת בלי תור",
+   "להביא דרכון, צילום שלו, תמונה והוכחת כתובת",
+   "לשלם את האגרה"
+  ],
+  "cost": "₩35,000",
+  "link": {
+   "title": "רישום זרים, אינצ׳ון",
+   "url": "https://www.incheon.go.kr/en/EN050102"
+  },
+  "day": 14,
+  "after": [
+   "sign-room-contract"
+  ],
+  "official": true
+ },
+ {
+  "id": "lease-report",
+  "phase": "month1",
+  "title": "לבדוק אם צריך לדווח על השכירות",
+  "why": "אם שכר הדירה מעל ₩300,000 בחודש, חייבים לדווח תוך 30 יום.",
+  "how": [
+   "לשאול את בעל המקום",
+   "אם צריך לדווח, ללכת למרכז הקהילתי בשכונה"
+  ],
+  "link": {
+   "title": "המדריך הרשמי",
+   "url": "https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf"
+  },
+  "day": 30,
+  "after": [
+   "sign-room-contract"
+  ],
+  "official": true
+ },
+ {
+  "id": "bank-account",
+  "phase": "month1",
+  "title": "לפתוח חשבון בנק",
+  "why": "תצטרכי אותו כדי לקבל שכר ולשלם בקוריאה.",
+  "how": [
+   "לשאול בסניף מה ישראלית צריכה להביא",
+   "להביא דרכון, ARC, מספר טלפון והוכחת כתובת"
+  ],
+  "link": {
+   "title": "מדריך לחשבון בנק",
+   "url": "https://kowork.kr/blog/Opening-Bank-Account-as-Foreigner"
+  },
+  "day": 45,
+  "after": [
+   "arc-registration",
+   "prepaid-sim"
+  ],
+  "official": false
+ },
+ {
+  "id": "phone-plan",
+  "phase": "month1",
+  "title": "לעבור למסלול טלפון עם ה-ARC",
+  "why": "למסלול חודשי צריך ARC ואמצעי תשלום קוריאני.",
+  "how": [
+   "להשוות בין חברות וירטואליות (알뜰폰), חברות זולות שמשתמשות ברשת של חברה גדולה",
+   "לרשום את אותו שם כמו ב-ARC"
+  ],
+  "link": {
+   "title": "מדריך סים",
+   "url": "https://seoulstart.com/ko/guides/korea-sim-card-guide"
+  },
+  "day": 50,
+  "after": [
+   "arc-registration",
+   "bank-account"
+  ],
+  "official": false
+ },
+ {
+  "id": "report-changes",
+  "phase": "later",
+  "title": "לדווח להגירה על כל מעבר דירה",
+  "why": "חייבים לדווח על כתובת חדשה תוך 15 יום מהמעבר.",
+  "how": [
+   "לקחת הוכחה לכתובת החדשה",
+   "לדווח בלשכת ההגירה או לשאול ב-1345"
+  ],
+  "link": {
+   "title": "שינוי כתובת, easylaw (בקוריאנית)",
+   "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=2042&ccfNo=4&cciNo=1&cnpClsNo=1"
+  },
+  "day": 100,
+  "after": [
+   "arc-registration"
+  ],
+  "official": true
+ },
+ {
+  "id": "national-health-insurance",
+  "phase": "later",
+  "title": "להתכונן לביטוח הבריאות הלאומי",
+  "why": "מהחודש השביעי הוא חובה, גם בוויזה הזאת.",
+  "how": [
+   "לשאול את NHIS (משרד הביטוח הלאומי הקוריאני) מתי מתחילים לשלם",
+   "לתכנן כסף לתשלום חודשי"
+  ],
+  "cost": "לפחות ₩158,630 בחודש ב-2026",
+  "link": {
+   "title": "NHIS",
+   "url": "https://www.nhis.or.kr/english/wbheaa02900m01.do"
+  },
+  "day": 165,
+  "after": [
+   "arc-registration"
+  ],
+  "official": true
+ },
+ {
+  "id": "room-contract-check",
+  "phase": "later",
+  "title": "לבדוק את תנאי היציאה מהחדר",
+  "why": "בחוזה כתוב כמה זמן מראש מודיעים ואיך מקבלים את הפיקדון בחזרה.",
+  "how": [
+   "למצוא בחוזה כמה זמן מראש צריך להודיע",
+   "לשלוח הודעה בכתב בזמן"
+  ],
+  "link": {
+   "title": "מדריך לעזיבת קוריאה",
+   "url": "https://seoulstart.com/ko/guides/leaving-korea-guide"
+  },
+  "day": 300,
+  "after": [
+   "sign-room-contract"
+  ],
+  "official": false
+ },
+ {
+  "id": "pension-and-tax",
+  "phase": "later",
+  "title": "אם עבדת, לשאול על פנסיה ומס",
+  "why": "פנסיה ומס יורדים מהשכר, אז כדאי לבדוק אם מגיע לך החזר פנסיה.",
+  "how": [
+   "לשמור את תלושי השכר",
+   "לשאול את קרן הפנסיה הלאומית (NPS)",
+   "לבקש מהמעסיק לסגור את חשבון המס"
+  ],
+  "link": {
+   "title": "מדריך NPS לזרים",
+   "url": "https://m.nps.or.kr/html/download/guide_for_foreigners_1.pdf"
+  },
+  "day": 320,
+  "after": [
+   "arc-registration"
+  ],
+  "official": false
+ },
+ {
+  "id": "close-room",
+  "phase": "later",
+  "title": "לפנות את החדר ולקבל את הפיקדון",
+  "why": "את הפיקדון מקבלים כשמחזירים את המפתחות.",
+  "how": [
+   "לצלם את החדר כשיוצאים",
+   "לוודא שאין חובות"
+  ],
+  "link": {
+   "title": "מדריך לעזיבת קוריאה",
+   "url": "https://seoulstart.com/ko/guides/leaving-korea-guide"
+  },
+  "day": 350,
+  "after": [
+   "room-contract-check"
+  ],
+  "official": false
+ },
+ {
+  "id": "close-phone",
+  "phase": "later",
+  "title": "לבטל את מסלול הטלפון",
+  "why": "מסלול שנשאר פתוח ממשיך לחייב.",
+  "how": [
+   "לבדוק מתי הקו מתנתק",
+   "לשלם את החשבון האחרון"
+  ],
+  "day": 352,
+  "after": [
+   "pension-and-tax"
+  ],
+  "official": false
+ },
+ {
+  "id": "close-bank",
+  "phase": "later",
+  "title": "להחליט מה לעשות עם חשבון הבנק",
+  "why": "החזרים וחיובים אחרונים יכולים להגיע אחרי שעזבת.",
+  "how": [
+   "לשאול את הבנק מה קורה כשאת כבר לא תושבת",
+   "אם לא אמור להגיע לך כסף, לסגור את החשבון"
+  ],
+  "link": {
+   "title": "מדריך לעזיבת קוריאה",
+   "url": "https://seoulstart.com/ko/guides/leaving-korea-guide"
+  },
+  "day": 353,
+  "after": [
+   "pension-and-tax",
+   "close-room"
+  ],
+  "official": false
+ },
+ {
+  "id": "return-arc",
+  "phase": "later",
+  "title": "לברר איך מחזירים את ה-ARC",
+  "why": "בדרך כלל מחזירים אותו ביום האחרון.",
+  "how": [
+   "לוודא את התהליך מול 1345",
+   "לא להחזיר אותו לפני שסיימת עם הבנק והפנסיה"
+  ],
+  "link": {
+   "title": "מדריך לעזיבת קוריאה",
+   "url": "https://seoulstart.com/ko/guides/leaving-korea-guide"
+  },
+  "day": 355,
+  "after": [
+   "close-bank",
+   "close-phone"
+  ],
+  "official": false
+ }
+]

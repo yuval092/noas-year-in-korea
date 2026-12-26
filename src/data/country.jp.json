@@ -1,153 +1,177 @@
 {
  "id": "jp",
- "tagline": "27 regions a short flight away: pick one or two",
- "intro": "There are 27 regions here; on a 5 to 12 day trip, pick one or two. Choose the season first, then the flight. Land close and sleep at least 3 nights in each base.",
- "best": "Best in October, with April close behind. August is the hardest: heat, Obon crowds and prices.",
+ "tagline": "27 regions, a short flight away. Pick one or two",
+ "intro": "There are 27 regions here. On a trip of 5 to 12 days, pick one or two. First choose the season, and then the flight. Land close to where you want to be, and sleep at least 3 nights in each base.",
+ "best": "April, October and November are best. March, May and December are very good too.",
  "months": [
   {
    "m": 1,
-   "headline": "Cold and clear",
-   "text": "Tokyo and Kansai are cold and mostly dry; Hokkaido and the Alps lie under deep snow. After week one, temples calm down. Eat ramen and hotpot, see Shirakawa-go.",
-   "avoid": null
+   "level": "ok",
+   "temp": 10,
+   "headline": "Cold, clear and snowy north",
+   "text": "Tokyo and Kyoto are cold but mostly dry. Hokkaido and the Alps have deep snow. New Year crowds calm after the first week.",
+   "avoid": "Famous shrines on 1-3 January"
   },
   {
    "m": 2,
-   "headline": "Snow north, lanterns south",
-   "text": "Snow and lantern festivals, crab season in Hokkaido, milder Kyushu, plum in Mito and Yokohama. Most festivals end before your 2027 landing, but plum blossom waits.",
+   "level": "ok",
+   "temp": 10,
+   "headline": "Snow festivals and plum blossom",
+   "text": "Still cold and fairly dry in the big cities. Sapporo's snow festival is a highlight, and plum trees bloom further south.",
    "avoid": "Sapporo in festival week without booking"
   },
   {
    "m": 3,
-   "headline": "Plum, then cherry",
-   "text": "The weather softens and cherry usually starts in the south late in the month. Omizutori in Nara fills the first fortnight. Kyushu and the Seto Inland Sea suit walking.",
+   "level": "great",
+   "temp": 14,
+   "headline": "Spring arrives, cherry late on",
+   "text": "Mild and pleasant for walking. Cherry blossom usually opens in Kyushu, Tokyo and Kyoto in the last ten days.",
    "avoid": null
   },
   {
    "m": 4,
-   "headline": "Mild spring, many people",
-   "text": "Great walking weather. Lowland cherry comes early, Tohoku and the mountains later. Strawberries, and float festivals in Inuyama and Takayama. Golden Week starts on the 29th.",
-   "avoid": "29 April onwards"
+   "level": "great",
+   "temp": 20,
+   "headline": "Cherry blossom time",
+   "text": "Lovely mild weather. Blossom peaks early in the month around Tokyo and Kyoto, later in the north. Famous spots are very busy.",
+   "avoid": "Golden Week, from 29 April"
   },
   {
    "m": 5,
-   "headline": "Wait out Golden Week",
-   "text": "After 5 May it is green, comfortable and calmer. Mid-month brings Sanja in Asakusa and Aoi in Kyoto. Good for fresh Uji tea, villages and Shikoku's islands.",
-   "avoid": "1-5 May"
+   "level": "great",
+   "temp": 25,
+   "headline": "Green and warm after holidays",
+   "text": "Comfortable, warm days. The first five days are Golden Week, with full trains and high prices. After that it is much calmer.",
+   "avoid": "Travel on 1-5 May"
   },
   {
    "m": 6,
-   "headline": "Rain almost everywhere",
-   "text": "Rainy season and rising humidity, though Hokkaido barely feels it. In Kanazawa or Kamakura, temple hydrangeas are lovely, and museums and covered markets save the day.",
+   "level": "maybe",
+   "temp": 27,
+   "headline": "Rainy season and hydrangeas",
+   "text": "Humid with frequent rain from about mid-month in most of Japan. Hokkaido mostly misses it. Hydrangeas are beautiful and crowds smaller.",
    "avoid": null
   },
   {
    "m": 7,
-   "headline": "Hokkaido, no contest",
-   "text": "The south and centre are very hot and humid. Hokkaido is cooler, with melon, corn, dairy and Furano lavender, usually peaking mid-month. Kyoto's Gion festival comes with heavy heat.",
-   "avoid": "Walking Kyoto at midday"
+   "level": "no",
+   "temp": 31,
+   "headline": "Rain, then heavy heat",
+   "text": "Rainy until about mid month, then very hot and humid in most of Japan. Hokkaido and the mountains are easier.",
+   "avoid": "City walking at midday"
   },
   {
    "m": 8,
-   "headline": "Heat, Obon and prices",
-   "text": "The hardest month in Tokyo, Kansai and Kyushu. Hokkaido is easiest. Tohoku's big festivals come early, though it is hot there too. Book everything early for Obon.",
+   "level": "no",
+   "temp": 33,
+   "headline": "Heat, Obon and typhoons",
+   "text": "The hottest month and very humid. Typhoons are frequent, and the Obon holiday in mid-August fills trains and hotels.",
    "avoid": "Moving between cities during Obon"
   },
   {
    "m": 9,
-   "headline": "Southern heat and typhoons",
-   "text": "Still summer down south, and typhoons can disrupt flights and trains. Hokkaido is pleasant with autumn harvest, and Owara in Toyama opens the month. Flexible tickets pay off.",
-   "avoid": null
+   "level": "maybe",
+   "temp": 29,
+   "headline": "Still hot, typhoon peak",
+   "text": "Hot and rainy, and typhoons can stop flights and trains. Hokkaido is pleasant. Two holidays make busy weekends late in the month.",
+   "avoid": "Tight plans with no spare day"
   },
   {
    "m": 10,
-   "headline": "The best autumn month",
-   "text": "Dry, comfortable air, pears, chestnuts and sanma fish. Festivals in Nagasaki, Kawagoe, Takayama and Kurama. Leaves start turning in Hokkaido, Tohoku and the mountains.",
+   "level": "great",
+   "temp": 23,
+   "headline": "Comfortable autumn and festivals",
+   "text": "Mild and good for walking. Early October can still be very wet or stormy, especially in Tokyo. Leaves turn in the north.",
    "avoid": null
   },
   {
    "m": 11,
-   "headline": "Autumn colour in Kyoto, Nara",
-   "text": "Cool days, and temple colour usually peaks in the second half. Sleep in Osaka to dodge Kyoto crowds. Karatsu Kunchi comes early; Izumo welcomes the gods.",
-   "avoid": "Famous Kyoto temples, weekend middays"
+   "level": "great",
+   "temp": 17,
+   "headline": "Autumn leaves at their best",
+   "text": "Cool, mostly dry days. Temple colours in Kyoto and Nara usually peak in the second half, with big crowds.",
+   "avoid": "Famous Kyoto temples on weekend middays"
   },
   {
    "m": 12,
-   "headline": "Winter lights and hot food",
-   "text": "Cold and clear in Tokyo and Kansai, milder in Okinawa and southern Kyushu. Chichibu's night festival comes early. Mid-month is calm; much closes towards New Year.",
+   "level": "great",
+   "temp": 12,
+   "headline": "Crisp days and winter lights",
+   "text": "Cool, dry and often sunny in Tokyo and Kyoto, with winter lights. The north is snowy. Many places close around New Year.",
    "avoid": "29 December to 3 January"
   }
  ],
  "around": [
   {
    "title": "Flights from Seoul",
-   "text": "Incheon flies direct to many cities, including Tokyo, Osaka, Fukuoka, Sapporo and Okinawa. Sendai starts 8 January 2027, Wednesdays, Fridays and Sundays. Gimpo serves Osaka too. Confirm smaller routes are direct.",
+   "text": "Incheon has direct flights to many cities, including Tokyo, Osaka, Fukuoka, Sapporo and Okinawa. Flights to Sendai start on 8 January 2027, on Wednesdays, Fridays and Sundays. You can also fly to Osaka from Gimpo. For smaller routes, check that the flight is direct.",
    "url": "https://www.g-enews.com/article/Industry/2026/10/202610231428446345ea14faf6f5_1"
   },
   {
    "title": "Flights from Busan",
-   "text": "Busan flies to Fukuoka, Osaka, Tokyo and Sapporo, plus Nagoya and Okinawa. Fukuoka is about an hour. If you are already in southern Korea, you skip the trip back to Incheon.",
+   "text": "From Busan you can fly to Fukuoka, Osaka, Tokyo and Sapporo, and also to Nagoya and Okinawa. Fukuoka is about an hour away. If you are already in the south of Korea, you do not need to go back to Incheon.",
    "url": "https://www.koreanair.com/flights/ko/flights-from-busan-to-japan"
   },
   {
-   "title": "Busan to Fukuoka ferry",
-   "text": "The New Camellia leaves Busan at 22:30, reaching Hakata at 7:30. Return is 12:30-18:30. Some days have no sailing, and fuel surcharges vary. The fast Queen Beetle is gone.",
+   "title": "The ferry from Busan to Fukuoka",
+   "text": "The New Camellia ferry leaves Busan at 22:30 and gets to Hakata (the port of Fukuoka) at 7:30. The way back is 12:30-18:30. On some days there is no sailing, and the fuel surcharge changes. The fast ferry, Queen Beetle, does not run any more.",
    "url": "https://portai.jp/hakata-busan-ferry-guide/"
   },
   {
-   "title": "Regional rail passes",
-   "text": "Adult prices from October 2026: Kansai-Hiroshima ¥17,000 (5 days), Northern Kyushu ¥15,000 (3), All Kyushu ¥22,000 (3), JR East ¥35,000 (5), Hokuriku Arch ¥35,000 (7). Buy only if your fares cost more.",
+   "title": "Regional train passes",
+   "text": "These are the adult prices from October 2026: Kansai-Hiroshima ¥17,000 (5 days), Northern Kyushu ¥15,000 (3), All Kyushu ¥22,000 (3), JR East ¥35,000 (5), Hokuriku Arch ¥35,000 (7). Buy a pass only if your train tickets would cost more.",
    "url": "https://thejapanode.com/guides/japan-regional-jr-passes"
   },
   {
    "title": "The national JR Pass",
-   "text": "Usually not worth it for one region. Seven days costs ¥50,000 on the official site and ¥53,000 through agents since October 2026. Add up fares, compare regional passes, and buy only on the official site.",
+   "text": "It is usually not worth it if you stay in one region. Since October 2026, seven days cost ¥50,000 on the official site and ¥53,000 through agents. Add up your train prices, compare with the regional passes, and buy only on the official site.",
    "url": "https://www.japanprep.com/tools/jr-pass-calculator/"
   },
   {
    "title": "Night buses",
-   "text": "Between big cities a night bus saves a night's lodging and usually costs far less than the Shinkansen. There are women-only buses and rows. Book well ahead for holidays.",
+   "text": "Between big cities, a night bus saves you one night in a hotel, and it usually costs much less than the Shinkansen (the fast train). There are buses and seat rows for women only. Book well before holidays.",
    "url": null
   },
   {
-   "title": "Luggage forwarding and lockers",
-   "text": "Courier services send bags from hotel or airport to your next base, usually next day. Ask at reception, then take a small bag overnight. Station lockers fill in busy seasons.",
+   "title": "Sending bags and using lockers",
+   "text": "Delivery companies can send your bags from a hotel or an airport to your next base, usually by the next day. Ask at the hotel desk, and keep a small bag with you for the night. In busy seasons the station lockers get full.",
    "url": null
   }
  ],
  "practical": [
   {
-   "title": "Entering on an Israeli passport",
-   "text": "Short tourist visits are visa-free. JESTA travel authorisation is not expected until 2028. Before booking, check permitted stay and passport terms with the Japanese embassy, and your Korean re-entry status.",
+   "title": "Entering with an Israeli passport",
+   "text": "You do not need a visa for a short tourist visit. JESTA, a travel permit that you get online before the trip, is not expected before 2028. Before you book, check with the Japanese embassy how long you may stay and what your passport needs. Also check your status for coming back into Korea.",
    "url": "https://www.israel.emb-japan.go.jp/itpr_en/visa.html"
   },
   {
    "title": "Visit Japan Web",
-   "text": "An official site where you pre-fill immigration and customs details and get a QR code. Optional, but saves forms on landing. Do it before flying and keep a screenshot.",
+   "text": "This is an official site where you fill in your immigration and customs details early and get a QR code. You do not have to use it, but it saves you forms when you land. Do it before you fly and keep a screenshot.",
    "url": null
   },
   {
    "title": "Tax-free shopping",
-   "text": "Since 1 November 2026 you pay tax in shops and claim it back on leaving. Scan your passport at the departure-hall tax kiosk before checking bags, and keep goods handy. Leave within 90 days.",
+   "text": "Since 1 November 2026 you pay the tax in the shop and get it back when you leave Japan. Scan your passport at the tax kiosk (a self-service machine) in the departure hall before you check in your bags, and keep the things you bought close by. You must leave within 90 days.",
    "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html"
   },
   {
    "title": "Departure tax and tourist prices",
-   "text": "From July 2026 departure tax is ¥3,000, usually inside your ticket. Himeji Castle charges non-residents ¥2,500, and Kyoto's lodging tax rose. Check current prices.",
+   "text": "Since July 2026 the departure tax is ¥3,000, and it is usually part of your ticket price. Himeji Castle charges ¥2,500 for people who do not live there, and the hotel tax in Kyoto went up. Check the prices again before you go.",
    "url": "https://travel.watch.impress.co.jp/docs/news/2109928.html"
   },
   {
    "title": "Cash, cards and internet",
-   "text": "Carry an international card and yen, as stalls, temples and tiny restaurants may not take cards. 7-Eleven ATMs usually accept foreign cards. Activate an eSIM before flying.",
+   "text": "Bring an international bank card and some yen, because food stalls, temples and very small restaurants may not take cards. The cash machines at 7-Eleven usually accept foreign cards. Turn on an eSIM (a digital SIM card) before you fly.",
    "url": null
   },
   {
    "title": "Onsen and tattoos",
-   "text": "Wash well first, no swimsuit, towel out of the water, usually separate sexes. Many baths refuse tattoos. Look for tattoo-friendly places, cover stickers or a private bath.",
+   "text": "At an onsen (a hot spring bath), wash well first, do not wear a swimsuit, and keep your towel out of the water. Men and women usually bathe separately. Many baths do not let people with tattoos in. Look for a place that accepts tattoos, use cover stickers, or book a private bath.",
    "url": null
   },
   {
    "title": "Manners and language",
-   "text": "Speak quietly on trains, no phone calls. Shoes off at steps or shelves. No tipping. Check signs before photos in temples. Download offline Japanese translation.",
+   "text": "Speak quietly on trains and do not talk on the phone. Take off your shoes where there is a step or a shoe shelf. Do not leave tips. In temples, check the signs before you take photos. Download Japanese in your translation app so it works without internet.",
    "url": null
   }
  ],
@@ -157,7 +181,7 @@
    "local": "建国記念の日",
    "date": "11 February 2027",
    "month": 2,
-   "text": "A day off on the last day of Sapporo's Snow Festival. It comes before you land.",
+   "text": "This is a day off on the last day of the Sapporo Snow Festival. It is before you land.",
    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
   },
   {
@@ -165,7 +189,7 @@
    "local": "天皇誕生日",
    "date": "23 February 2027",
    "month": 2,
-   "text": "A midweek holiday. Popular sights get busier; most else runs normally.",
+   "text": "This is a holiday in the middle of the week. Popular places get busier, and most other things work as usual.",
    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
   },
   {
@@ -173,7 +197,7 @@
    "local": "春分の日",
    "date": "21-22 March 2027",
    "month": 3,
-   "text": "A long weekend just before cherry blossom. Book your bed early.",
+   "text": "This is a long weekend just before the cherry blossom. Book your bed early.",
    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
   },
   {
@@ -181,7 +205,7 @@
    "local": "ゴールデンウィーク",
    "date": "29 April and 1-5 May 2027",
    "month": 5,
-   "text": "All Japan travels, and trains and lodging fill and cost more. Skip this week if you can.",
+   "text": "All of Japan travels this week, so trains and hotels get full and cost more. Skip this week if you can.",
    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
   },
   {
@@ -189,15 +213,15 @@
    "local": "海の日",
    "date": "19 July 2027",
    "month": 7,
-   "text": "A long weekend as summer holidays start. Kyoto also has Gion Matsuri, so crowds double.",
+   "text": "This is a long weekend when the summer holidays start. Kyoto also has Gion Matsuri (a big summer festival) then, so there are twice as many people.",
    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
   },
   {
    "name": "Mountain Day and Obon",
    "local": "山の日・お盆",
-   "date": "11 August 2027, Obon mid-August",
+   "date": "11 August 2027, Obon in mid-August",
    "month": 8,
-   "text": "Only the 11th is official. Many travel to family, trains fill and small businesses close. Reserve seats or postpone.",
+   "text": "Only the 11th is an official holiday. At Obon (a time to remember family members who died) many people travel to their families, trains get full and small businesses close. Reserve seats, or go at another time.",
    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
   },
   {
@@ -205,7 +229,7 @@
    "local": "敬老の日・秋分の日",
    "date": "20 and 23 September 2027",
    "month": 9,
-   "text": "Two holidays in one week, and many take the days between. Check lodging prices before fixing dates.",
+   "text": "There are two holidays in one week, and many people also take the days between them. Check hotel prices before you choose your dates.",
    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
   },
   {
@@ -213,7 +237,7 @@
    "local": "スポーツの日",
    "date": "11 October 2027",
    "month": 10,
-   "text": "A mild-season long weekend. Takayama, with its 9-10 October festival, should be very full.",
+   "text": "This is a long weekend in a season with nice weather. Takayama has its festival on 9-10 October, so it will probably be very full.",
    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
   },
   {
@@ -221,7 +245,7 @@
    "local": "文化の日・勤労感謝の日",
    "date": "3 and 23 November 2027",
    "month": 11,
-   "text": "Autumn leaf season. Kyoto and Nara are crowded on these days, so reach temples early.",
+   "text": "This is the season of red autumn leaves. Kyoto and Nara are crowded on these days, so get to the temples early.",
    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
   },
   {
@@ -229,7 +253,7 @@
    "local": "お正月",
    "date": "Late December 2027 to early January 2028",
    "month": 12,
-   "text": "Many museums, shops and restaurants close for days and shrines fill. Check hours everywhere.",
+   "text": "Many museums, shops and restaurants close for several days, and shrines fill up. Check the opening hours of every place.",
    "url": null
   }
  ],
@@ -238,9 +262,9 @@
    "id": "nara-wakakusa-yamayaki",
    "name": "Wakakusa Mountain Burning",
    "where": "Nara",
-   "when": "Fourth Saturday of January. 2027 is before you land; January 2028 should be the 22nd",
-   "text": "The grass on Wakakusa hill above Nara is set alight and seen from far off in the dark. Check again before January 2028.",
-   "tip": "Watch from an open spot in town and dress very warmly.",
+   "when": "The fourth Saturday of January. In 2027 it is before you land. In January 2028 it should be on the 22nd",
+   "text": "People set the grass on Wakakusa hill above Nara on fire, and you can see it from far away in the dark. Check the date again before January 2028.",
+   "tip": "Watch from an open place in town and dress very warmly.",
    "local": "若草山焼き",
    "en": "Wakakusa Yamayaki",
    "months": [
@@ -255,8 +279,8 @@
    "name": "Shirakawa-go Winter Light-up",
    "where": "Shirakawa-go, Gifu",
    "when": "A winter event. The 2027 dates, 11-31 January, are before you land",
-   "text": "Snowy thatched houses lit at night, 17:30-19:30, by advance booking only. Without a car, take a tour bus. The snowy village by day is also worth it.",
-   "tip": "Book lodging, parking or a tour; there are no tickets on the day.",
+   "text": "Snowy houses with thick straw roofs are lit at night, 17:30-19:30, and you must book before you come. Without a car, take a tour bus. The snowy village is also worth seeing in the daytime.",
+   "tip": "Book a hotel, parking or a tour before you go, because there are no tickets on the day.",
    "local": "白川郷ライトアップ",
    "en": "Shirakawa-go Light-up",
    "months": [
@@ -270,9 +294,9 @@
    "id": "kobe-luminarie",
    "name": "Kobe Luminarie",
    "where": "Kobe",
-   "when": "Winter. The 2027 run, 29 January to 7 February, precedes your landing",
-   "text": "Light installations commemorating the earthquake. Part of Meriken Park charges: weekdays ¥500 in advance, ¥1,000 on the day, more at weekends.",
-   "tip": "Go midweek if you can.",
+   "when": "Winter. In 2027 it is from 29 January to 7 February, before you land",
+   "text": "These are light displays in memory of the earthquake. You pay to enter part of Meriken Park: on weekdays it is ¥500 if you buy early and ¥1,000 on the day, and it costs more at weekends.",
+   "tip": "Go in the middle of the week if you can.",
    "local": "神戸ルミナリエ",
    "en": "Kobe Luminarie",
    "months": [
@@ -288,8 +312,8 @@
    "name": "Mito Plum Festival",
    "where": "Kairakuen Garden, Mito",
    "when": "11 February to 22 March 2027",
-   "text": "A large plum grove in Kairakuen Garden, a day trip from Tokyo. Festival entry is ¥500. Bring a snack and sit among the trees.",
-   "tip": "Check the bloom before buying a train ticket; early February is patchy.",
+   "text": "Kairakuen Garden has many plum trees, and you can visit from Tokyo in one day. The festival entry costs ¥500. Bring a snack and sit among the trees.",
+   "tip": "Check that the trees are in flower before you buy a train ticket, because in early February only some of them are.",
    "local": "水戸の梅まつり",
    "en": "Mito Plum Festival",
    "months": [
@@ -304,9 +328,9 @@
    "id": "sapporo-snow-festival",
    "name": "Sapporo Snow Festival",
    "where": "Sapporo",
-   "when": "Early February. The 2027 edition, 4-11 February, ends before you land",
-   "text": "Huge snow and ice sculptures in central Sapporo, during Hokkaido's priciest, busiest winter week. See it by day and again lit at night.",
-   "tip": "Book lodging far ahead. Non-slip shoes matter more than your coat.",
+   "when": "Early February. In 2027 it is 4-11 February and ends before you land",
+   "text": "There are huge statues made of snow and ice in the centre of Sapporo. It is the most expensive and busiest winter week in Hokkaido. See them in the daytime, and again at night with lights.",
+   "tip": "Book a hotel very early. Shoes that do not slip are more important than your coat.",
    "local": "さっぽろ雪まつり",
    "en": "Sapporo Snow Festival",
    "months": [
@@ -321,8 +345,8 @@
    "name": "Otaru Snow Light Path",
    "where": "Otaru, near Sapporo",
    "when": "Winter. The 2027 dates, 6-13 February, are before you land",
-   "text": "Candles and lanterns in the snow in a port town, 17:00-21:00. Far quieter and more intimate than Sapporo, for a short, slow walk.",
-   "tip": "Arrive in the afternoon and eat something hot.",
+   "text": "Candles and lanterns stand in the snow in a port town, 17:00-21:00. It is much quieter and cosier than Sapporo, and good for a short, slow walk.",
+   "tip": "Get there in the afternoon and eat something hot.",
    "local": "小樽雪あかりの路",
    "en": "Otaru Snow Light Path",
    "months": [
@@ -336,9 +360,9 @@
    "id": "nagasaki-lantern-festival",
    "name": "Nagasaki Lantern Festival",
    "where": "Nagasaki",
-   "when": "17 days from the first Friday of February. 5-21 February 2027; the last day is your landing day",
-   "text": "Chinese lanterns fill the city for Lunar New Year, for over two weeks. Come hungry to Chinatown and head out after dark.",
-   "tip": "A weekday evening avoids weekend crowds.",
+   "when": "17 days from the first Friday of February. In 2027 it is 5-21 February, and the last day is the day you land",
+   "text": "For more than two weeks, Chinese lanterns fill the city for Lunar New Year (the new year by the moon calendar). Come hungry to Chinatown and go out after dark.",
+   "tip": "Go on a weekday evening, when there are fewer people than at the weekend.",
    "local": "長崎ランタンフェスティバル",
    "en": "Nagasaki Lantern Festival",
    "months": [
@@ -352,9 +376,9 @@
    "id": "yokote-kamakura",
    "name": "Yokote Kamakura Snow Festival",
    "where": "Yokote, Akita",
-   "when": "Mid-February. The 2027 edition, 12-13 February, ends before you land",
-   "text": "Lit round snow huts in a small town's streets, where children invite you in to warm your hands and taste something sweet.",
-   "tip": "Come towards evening in non-slip shoes and book a bed early.",
+   "when": "Mid-February. In 2027 it is 12-13 February and ends before you land",
+   "text": "Round huts made of snow, with lights inside, stand in the streets of a small town. Children invite you in to warm your hands and taste something sweet.",
+   "tip": "Come towards evening in shoes that do not slip, and book a bed early.",
    "local": "横手のかまくら",
    "en": "Yokote Kamakura Snow Festival",
    "months": [
@@ -368,9 +392,9 @@
    "id": "yame-bonbori",
    "name": "Yame Bonbori Festival",
    "where": "Yame, Fukuoka",
-   "when": "Usually mid-February to mid-March",
-   "text": "Merchant houses and shops display Girls' Day dolls, with a weekend market. Entry is free, and this is a tea town, so stop for a cup.",
-   "tip": "Start at the information centre and ask for a doll map.",
+   "when": "Usually from mid-February to mid-March",
+   "text": "Old trader houses and shops show dolls for Girls' Day (a spring holiday for girls), and there is a weekend market. Entry is free. This is also a tea town, so stop for a cup.",
+   "tip": "Start at the information centre and ask for a map of the dolls.",
    "local": "雛の里・八女ぼんぼりまつり",
    "en": "Yame Bonbori Festival",
    "months": [
@@ -386,8 +410,8 @@
    "name": "Sankeien Plum Blossom Viewing",
    "where": "Yokohama",
    "when": "Usually February",
-   "text": "A large garden with old Japanese houses, a pagoda and teahouses, plus plum blossom. Much calmer than Kyoto.",
-   "tip": "Take the bus from Yokohama to the Sankeien entrance stop; check return times.",
+   "text": "This is a large garden with old Japanese houses, a pagoda (a tall temple tower), tea houses and plum blossom. It is much calmer than Kyoto.",
+   "tip": "Take the bus from Yokohama to the Sankeien entrance stop, and check the times for the way back.",
    "local": "三溪園 観梅会",
    "en": "Sankeien Plum Blossom Viewing",
    "months": [
@@ -402,8 +426,8 @@
    "name": "Konomiya Naked Festival",
    "where": "Inazawa, near Nagoya",
    "when": "19 February 2027, two days before you land",
-   "text": "Thousands of nearly naked men push through the cold towards one man who is meant to take away their bad luck. You watch.",
-   "tip": "Come early, dress warmly and stand at the crowd's edge.",
+   "text": "Thousands of almost naked men push through the cold towards one man who is meant to take away their bad luck. You only watch.",
+   "tip": "Come early, dress warmly and stand at the edge of the crowd.",
    "local": "国府宮はだか祭",
    "en": "Konomiya Hadaka Matsuri",
    "months": [
@@ -418,8 +442,8 @@
    "name": "Omizutori (Shuni-e), Todaiji",
    "where": "Nara",
    "when": "1-14 March 2027",
-   "text": "An ancient Buddhist rite at Todaiji Temple, with huge torches carried at night along the balcony of Nigatsudo Hall. Trains run back to Kyoto or Osaka.",
-   "tip": "Pick a weekday, come early and bring layers.",
+   "text": "This is a very old Buddhist ceremony at Todaiji Temple. At night, people carry huge torches along the balcony of Nigatsudo Hall. You can take a train back to Kyoto or Osaka.",
+   "tip": "Choose a weekday, come early and bring layers of clothes.",
    "local": "東大寺修二会・お水取り",
    "en": "Omizutori (Shuni-e), Todaiji",
    "months": [
@@ -433,9 +457,9 @@
    "id": "inuyama-festival",
    "name": "Inuyama Festival",
    "where": "Inuyama, near Nagoya",
-   "when": "Usually the first April weekend; by that rule 3-4 April 2027",
-   "text": "Tall floats with mechanical puppets move through the streets below the castle, usually in cherry season. An easy train day from Nagoya.",
-   "tip": "Stay for the evening, when lanterns are lit on the floats.",
+   "when": "Usually the first weekend of April, so it should be 3-4 April 2027",
+   "text": "Tall floats (decorated wagons) with moving puppets go through the streets below the castle, usually when the cherry trees are in flower. It is an easy day trip by train from Nagoya.",
+   "tip": "Stay for the evening, when the lanterns on the floats are lit.",
    "local": "犬山祭",
    "en": "Inuyama Festival",
    "months": [
@@ -450,8 +474,8 @@
    "name": "Takayama Spring Festival",
    "where": "Takayama",
    "when": "14-15 April 2027",
-   "text": "Decorated floats fill the old town's streets at one of Japan's best-known festivals. The town is small and beds vanish months ahead.",
-   "tip": "No room? Sleep in Toyama or Nagoya and come for the day.",
+   "text": "Decorated floats fill the streets of the old town. This is one of the most famous festivals in Japan. The town is small, and all the beds are taken months before.",
+   "tip": "If there is no room, sleep in Toyama or Nagoya and come for the day.",
    "local": "春の高山祭",
    "en": "Takayama Spring Festival",
    "months": [
@@ -466,8 +490,8 @@
    "name": "Nagahama Hikiyama Festival",
    "where": "Nagahama, Shiga",
    "when": "Usually 13-16 April",
-   "text": "Splendid festival floats in a town on Lake Biwa. Combine it with the old Kurokabe streets.",
-   "tip": "Wrong dates? The float museum shows them all year.",
+   "text": "Beautiful festival floats go through a town on Lake Biwa. You can also walk the old Kurokabe streets on the same day.",
+   "tip": "If you come on other dates, the float museum shows them all year.",
    "local": "長浜曳山祭",
    "en": "Nagahama Hikiyama Festival",
    "months": [
@@ -489,9 +513,9 @@
     5
    ],
    "type": "spring",
-   "when": "Usually mid or late April to 5 May",
-   "text": "Cherry trees ring the castle moats, and fallen petals turn the water pink. A good second blossom after Tokyo.",
-   "tip": "Dates move with the bloom. Check before booking.",
+   "when": "Usually from mid or late April to 5 May",
+   "text": "Cherry trees stand all around the water channels of the castle, and the fallen petals turn the water pink. It is a good second chance to see blossom after Tokyo.",
+   "tip": "The dates change with the blossom, so check before you book.",
    "url": "https://media.jreast.co.jp/articles/5510"
   },
   {
@@ -499,8 +523,8 @@
    "name": "Sanja Matsuri",
    "where": "Asakusa, Tokyo",
    "when": "14-16 May 2027",
-   "text": "Heavy portable shrines are carried with shouts through Asakusa. Very noisy and crowded; if crowds tire you, see Asakusa another day.",
-   "tip": "Come in the morning, wait on a side street, eat from stalls.",
+   "text": "People carry heavy portable shrines (small temples on poles) through Asakusa and shout as they go. It is very noisy and crowded. If crowds make you tired, visit Asakusa on another day.",
+   "tip": "Come in the morning, wait on a side street and eat from the food stalls.",
    "local": "三社祭",
    "en": "Sanja Matsuri",
    "months": [
@@ -515,8 +539,8 @@
    "name": "Aoi Matsuri",
    "where": "Kyoto",
    "when": "15 May every year",
-   "text": "A slow, calm procession in old court dress from the Imperial Palace to the Kamo shrines.",
-   "tip": "Wait in shade along the route. If it rains, check for postponement.",
+   "text": "A slow, quiet parade in old clothes of the royal court walks from the Imperial Palace to the Kamo shrines.",
+   "tip": "Wait in the shade along the route. If it rains, check if the parade moved to another day.",
    "local": "葵祭",
    "en": "Aoi Matsuri",
    "months": [
@@ -530,9 +554,9 @@
    "id": "naha-hari",
    "name": "Naha Dragon Boat Festival",
    "where": "Naha Port",
-   "when": "Usually 3-5 May, as in 2026",
-   "text": "Dragon boat races in the harbour with food stalls and trucks. In 2026 you could try a ride for ¥300 on 4 May.",
-   "tip": "It falls in Golden Week, so book flights and beds early.",
+   "when": "Usually 3-5 May, like in 2026",
+   "text": "Dragon boats (long rowing boats) race in the harbour, and there are food stalls and food trucks. In 2026 you could try a ride for ¥300 on 4 May.",
+   "tip": "It is during Golden Week, so book flights and beds early.",
    "local": "那覇ハーリー",
    "en": "Naha Hari Boat Festival",
    "months": [
@@ -553,9 +577,9 @@
     5
    ],
    "type": "religious",
-   "when": "Mid-May, in full only in odd years",
-   "text": "One of Tokyo's great festivals, with a long procession and many portable shrines. 2027 is a full year.",
-   "tip": "Same weekend as Sanja in 2027. Pick one day for each.",
+   "when": "Mid-May, and the full festival is only in odd years",
+   "text": "This is one of the great festivals of Tokyo, with a long parade and many portable shrines. 2027 is a full year.",
+   "tip": "In 2027 it is on the same weekend as Sanja Matsuri, so give each one its own day.",
    "url": "https://watabi.org/articles/kanda-matsuri-guide"
   },
   {
@@ -570,8 +594,8 @@
    ],
    "type": "religious",
    "when": "17-18 May every year",
-   "text": "Horseback archery, then a procession of about a thousand people dressed as warriors and attendants.",
-   "tip": "The procession is on the 18th. Arrive early.",
+   "text": "First people shoot bows while riding horses. Then about a thousand people walk in a parade, dressed as warriors and helpers.",
+   "tip": "The parade is on the 18th. Get there early.",
    "url": "https://rurubu.jp/andmore/spot/20002129"
   },
   {
@@ -579,8 +603,8 @@
    "name": "Kanazawa Hyakumangoku Festival",
    "where": "Kanazawa",
    "when": "Usually early June",
-   "text": "Kanazawa's big celebration of the Maeda family's rule, with a procession in historical costume.",
-   "tip": "Book early. See Omicho Market and the old quarters another day.",
+   "text": "This is Kanazawa's big festival about the time when the Maeda family ruled, with a parade in historical clothes.",
+   "tip": "Book early. See Omicho Market and the old neighbourhoods on another day.",
    "local": "金沢百万石まつり",
    "en": "Kanazawa Hyakumangoku Festival",
    "months": [
@@ -594,9 +618,9 @@
    "id": "kyoto-gion-matsuri",
    "name": "Gion Matsuri",
    "where": "Kyoto",
-   "when": "1-31 July 2027, processions on the 17th and 24th",
-   "text": "A month of rites around processions of tall wooden floats. The evenings before, with stalls and lit floats, are nicer than the day itself.",
-   "tip": "The heat is harsh; skip it guilt-free if you cannot bear it.",
+   "when": "1-31 July 2027, with parades on the 17th and 24th",
+   "text": "For a whole month there are ceremonies around parades of tall wooden floats. The evenings before the parades, with food stalls and lit floats, are nicer than the parade day itself.",
+   "tip": "The heat is very hard. If you cannot take it, skip the festival and do not feel bad.",
    "local": "祇園祭",
    "en": "Gion Matsuri",
    "months": [
@@ -611,8 +635,8 @@
    "name": "Hakata Gion Yamakasa",
    "where": "Fukuoka",
    "when": "Usually 1-15 July",
-   "text": "Teams of men run through the streets carrying heavy decorated floats while water is thrown on them. It peaks before dawn on the last day.",
-   "tip": "In the heat, see the displayed floats on earlier days.",
+   "text": "Teams of men run through the streets with heavy decorated floats on their shoulders, and people throw water on them. The biggest moment is before sunrise on the last day.",
+   "tip": "Because of the heat, you can see the floats on show on earlier days.",
    "local": "博多祇園山笠",
    "en": "Hakata Gion Yamakasa",
    "months": [
@@ -627,8 +651,8 @@
    "name": "Tenjin Matsuri",
    "where": "Osaka",
    "when": "Usually 24-25 July",
-   "text": "A procession, lit boats on the river and evening fireworks. The banks are packed and the air is sticky.",
-   "tip": "Choose your spot and way home in advance; consider leaving early.",
+   "text": "There is a parade, boats with lights on the river and fireworks in the evening. The river banks are very full and the air is hot and sticky.",
+   "tip": "Choose where to stand and how to get home before you go, and think about leaving early.",
    "local": "天神祭",
    "en": "Tenjin Matsuri",
    "months": [
@@ -643,8 +667,8 @@
    "name": "Sawara Grand Festival",
    "where": "Sawara, Chiba",
    "when": "Usually July and October",
-   "text": "Large floats pass along the canal and between wooden merchant houses. Normally quiet, the town gets very crowded now.",
-   "tip": "It is a long trip on the JR Narita line, so leave early.",
+   "text": "Large floats move along the canal and between old wooden houses of traders. The town is usually quiet, but now it gets very crowded.",
+   "tip": "It is a long ride on the JR Narita line, so leave early.",
    "local": "佐原の大祭",
    "en": "Sawara Grand Festival",
    "months": [
@@ -667,8 +691,8 @@
    ],
    "type": "fire",
    "when": "14 July every year",
-   "text": "Huge flaming torches meet tall fan shrines on the stone steps near Japan's famous waterfall.",
-   "tip": "Small mountain site. Take an early bus.",
+   "text": "Men with huge burning torches meet tall shrines in the shape of fans on the stone steps, near a famous waterfall.",
+   "tip": "The place is small and in the mountains, so take an early bus.",
    "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00216.html"
   },
   {
@@ -676,8 +700,8 @@
    "name": "Aomori Nebuta Festival",
    "where": "Aomori",
    "when": "Usually 2-7 August",
-   "text": "Giant lit paper figures parade with drums and dancers. Over a million people come and beds vanish very early.",
-   "tip": "Missed it? The Wa Rasse museum by the station shows floats all year.",
+   "text": "Giant figures made of paper, lit from inside, move through the streets with drums and dancers. More than a million people come, and the beds are taken very early.",
+   "tip": "If you miss it, the Wa Rasse museum near the station shows floats all year.",
    "local": "青森ねぶた祭",
    "en": "Aomori Nebuta Festival",
    "months": [
@@ -692,8 +716,8 @@
    "name": "Sendai Tanabata Festival",
    "where": "Sendai",
    "when": "Usually 6-8 August",
-   "text": "Long colourful paper decorations hang over shopping streets. Flat, easy and mostly under cover, so it is among the comfortable summer festivals.",
-   "tip": "Come in the morning, before the squeeze and heat.",
+   "text": "Long, colourful paper decorations hang over the shopping streets. The area is flat, easy to walk and mostly covered, so this is one of the more comfortable summer festivals.",
+   "tip": "Come in the morning, before the crowds and the heat.",
    "local": "仙台七夕まつり",
    "en": "Sendai Tanabata Festival",
    "months": [
@@ -708,8 +732,8 @@
    "name": "Awa Odori",
    "where": "Tokushima, Shikoku",
    "when": "Usually 11-15 August",
-   "text": "Dance troupes fill the streets with shamisen and drums, and the crowd gets swept along. It lands on Obon, so transport and beds fill.",
-   "tip": "Bring water and a fan. Street viewing needs no seat.",
+   "text": "Dance groups fill the streets with drums and the shamisen (a Japanese string instrument), and the crowd joins the mood. It is during Obon, so trains, buses and beds get full.",
+   "tip": "Bring water and a hand fan. You do not need a seat to watch in the street.",
    "local": "阿波おどり",
    "en": "Awa Odori",
    "months": [
@@ -724,8 +748,8 @@
    "name": "Shuzenji Summer Festival",
    "where": "Shuzenji, Izu",
    "when": "Usually 20-21 August",
-   "text": "A small hot spring town's riverside festival with stalls and fireworks, far more local than the famous ones. Very humid time.",
-   "tip": "Check the last bus and train beforehand.",
+   "text": "A small hot spring town has a festival by the river, with food stalls and fireworks. It feels much more local than the famous festivals. The air is very humid at this time.",
+   "tip": "Check the time of the last bus and train before you go.",
    "local": "修禅寺温泉の夏祭り",
    "en": "Shuzenji Onsen Summer Festival",
    "months": [
@@ -741,7 +765,7 @@
    "where": "Koenji, Tokyo",
    "when": "Usually the last weekend of August",
    "text": "Dancers and drummers fill the streets around Koenji station. It is hot and crowded.",
-   "tip": "Come early with water and stand near your route back to the station.",
+   "tip": "Come early with water, and stand near your way back to the station.",
    "local": "東京高円寺阿波おどり",
    "en": "Tokyo Koenji Awa Odori",
    "months": [
@@ -763,8 +787,8 @@
    ],
    "type": "summer",
    "when": "2-3 August every year",
-   "text": "Some of Japan's grandest fireworks over the Shinano River, with a message of remembrance and recovery.",
-   "tip": "Paid seats go by lottery. Plan months ahead.",
+   "text": "These are some of the biggest and most beautiful fireworks in Japan, over the Shinano River. They are about remembering the past and building again.",
+   "tip": "Seats that you pay for are given by lottery, so plan months before.",
    "url": "https://hanabi.walkerplus.com/detail/ar0415e00665/"
   },
   {
@@ -779,8 +803,8 @@
    ],
    "type": "summer",
    "when": "3-6 August every year",
-   "text": "Performers balance tall bamboo poles hung with lanterns on their palms, foreheads and hips.",
-   "tip": "Pairs with Nebuta in Aomori. Book beds very early.",
+   "text": "Performers hold tall bamboo poles full of lanterns on their hands, foreheads and hips, and keep them from falling.",
+   "tip": "It goes well with Nebuta in Aomori. Book beds very early.",
    "url": "https://www.tohokukanko.jp/festivals/detail_10031.html"
   },
   {
@@ -795,8 +819,8 @@
    ],
    "type": "music",
    "when": "9-12 August every year",
-   "text": "Teams in bright costumes dance through the city with wooden clappers. Loud, joyful and very hot.",
-   "tip": "The 9th is the opening eve. Dancing days are the 10th and 11th.",
+   "text": "Groups in bright costumes dance through the city with wooden clappers (small blocks that click). It is loud, happy and very hot.",
+   "tip": "The 9th is the opening evening. The dancing days are the 10th and 11th.",
    "url": "https://www.walkerplus.com/article/1424814/"
   },
   {
@@ -804,8 +828,8 @@
    "name": "Owara Kaze no Bon",
    "where": "Yatsuo, Toyama",
    "when": "1-3 September 2027",
-   "text": "Slow dances through a small town, with straw hats hiding the dancers' faces. Very unlike the noisy festivals.",
-   "tip": "Check the last train to Toyama before you set out.",
+   "text": "People dance slowly through a small town, and straw hats hide their faces. It is very different from the noisy festivals.",
+   "tip": "Check the time of the last train to Toyama before you leave.",
    "local": "おわら風の盆",
    "en": "Owara Kaze no Bon",
    "months": [
@@ -826,9 +850,9 @@
     9
    ],
    "type": "culture",
-   "when": "The weekend before Respect for the Aged Day",
-   "text": "Heavy wooden floats are pulled at a run and swung round street corners while carpenters dance on top.",
-   "tip": "Stand well back at corners, or watch from a paid seat.",
+   "when": "The weekend before Respect for the Aged Day (a holiday that honours old people)",
+   "text": "Teams run while they pull heavy wooden floats and turn them fast at street corners, and carpenters dance on the roof.",
+   "tip": "Stand far back from the corners, or watch from a seat that you pay for.",
    "url": "https://www.inyourpocket.com/osaka/kishiwada-danjiri-matsuri_31754e"
   },
   {
@@ -836,8 +860,8 @@
    "name": "Nagasaki Kunchi",
    "where": "Nagasaki",
    "when": "7-9 October every year",
-   "text": "Suwa Shrine's festival, with Chinese and European influences from open-port days. Main venue seats sell ahead.",
-   "tip": "Groups also perform in the streets, free to watch.",
+   "text": "This is the festival of Suwa Shrine. It has Chinese and European styles from the time when the port was open to foreigners. Seats at the main places are sold before the festival.",
+   "tip": "Groups also perform in the streets, and you can watch for free.",
    "local": "長崎くんち",
    "en": "Nagasaki Kunchi",
    "months": [
@@ -852,8 +876,8 @@
    "name": "Takayama Autumn Festival",
    "where": "Takayama",
    "when": "9-10 October every year",
-   "text": "Decorated floats in the old town in mild weather. In 2027 it lands on a long weekend.",
-   "tip": "Book a room months ahead, or day-trip from another city.",
+   "text": "Decorated floats go through the old town in mild weather. In 2027 it is on a long weekend.",
+   "tip": "Book a room months before, or come for one day from another city.",
    "local": "秋の高山祭",
    "en": "Takayama Autumn Festival",
    "months": [
@@ -867,9 +891,9 @@
    "id": "kawagoe-festival",
    "name": "Kawagoe Festival",
    "where": "Kawagoe, near Tokyo",
-   "when": "Usually third October weekend; by that rule 16-17 October 2027",
-   "text": "Tall floats carrying musicians move between old storehouses. An easy day trip from Tokyo, with sweet potato treats.",
-   "tip": "Arrive before noon and leave before the station jams.",
+   "when": "Usually the third weekend of October, so it should be 16-17 October 2027",
+   "text": "Tall floats with musicians move between old storehouses. It is an easy day trip from Tokyo, and there are sweet potato snacks.",
+   "tip": "Get there before noon, and leave before the station gets jammed.",
    "local": "川越まつり",
    "en": "Kawagoe Festival",
    "months": [
@@ -884,8 +908,8 @@
    "name": "Kurama Fire Festival",
    "where": "Kurama, north Kyoto",
    "when": "22 October every year",
-   "text": "Huge torches are carried through a mountain village at night. The street is narrow, crowds are directed and the train queue home is long.",
-   "tip": "Too much? Jidai Matsuri, a costume parade, is in town that day.",
+   "text": "At night, people carry huge torches through a village in the mountains. The street is narrow, staff tell the crowd where to go, and the line for the train home is long.",
+   "tip": "If this sounds like too much, Jidai Matsuri, a parade in historical clothes, is in the city the same day.",
    "local": "鞍馬の火祭",
    "en": "Kurama Fire Festival",
    "months": [
@@ -899,9 +923,9 @@
    "id": "jimbocho-books",
    "name": "Kanda Used Book Festival",
    "where": "Jimbocho, Tokyo",
-   "when": "Usually autumn",
-   "text": "Once a year the district's bookshops set up street stalls. Fun even without reading Japanese: posters, postcards, old art and photo books.",
-   "tip": "Add a plate of curry, a local speciality.",
+   "when": "Usually in autumn",
+   "text": "Once a year the bookshops in this area put stalls in the street. It is fun even if you cannot read Japanese, because there are posters, postcards, old art and photo books.",
+   "tip": "Eat a plate of curry too, because the area is known for it.",
    "local": "神田古本まつり",
    "en": "Kanda Used Book Festival",
    "months": [
@@ -917,8 +941,8 @@
    "name": "Saijo Sake Festival",
    "where": "Saijo, Hiroshima",
    "when": "Usually the second weekend of October",
-   "text": "The brewery street by the station closes to traffic and fills with stalls and shows. Very crowded.",
-   "tip": "To see the breweries quietly, come another week.",
+   "text": "The street near the station, where the sake (rice wine) makers are, closes to cars and fills with stalls and shows. It is very crowded.",
+   "tip": "If you want to see the sake makers quietly, come in another week.",
    "local": "西条酒まつり",
    "en": "Saijo Sake Festival",
    "months": [
@@ -939,9 +963,9 @@
     10
    ],
    "type": "culture",
-   "when": "22 October every year, later if it rains",
-   "text": "A long costume parade through Kyoto's history, from the Imperial Palace to Heian Shrine.",
-   "tip": "Kurama's fire festival is that evening, but choose one if tired.",
+   "when": "22 October every year, or later if it rains",
+   "text": "A long parade in costumes shows the history of Kyoto, from the Imperial Palace to Heian Shrine.",
+   "tip": "The fire festival in Kurama is the same evening, but choose only one if you are tired.",
    "url": "https://ja.kyoto.travel/event/major/jidai/"
   },
   {
@@ -949,8 +973,8 @@
    "name": "Karatsu Kunchi",
    "where": "Karatsu, near Fukuoka",
    "when": "Usually 2-4 November",
-   "text": "Giant floats shaped like helmets, fish and animals are hauled to rhythmic shouts. A day trip from Fukuoka by train.",
-   "tip": "3 November is a national holiday, so probably the busiest day.",
+   "text": "Teams pull giant floats in the shape of helmets, fish and animals, and shout in rhythm. You can go by train from Fukuoka for the day.",
+   "tip": "3 November is a national holiday, so it is probably the busiest day.",
    "local": "唐津くんち",
    "en": "Karatsu Kunchi",
    "months": [
@@ -964,9 +988,9 @@
    "id": "izumo-kamiari",
    "name": "Kamiari Festival, Izumo Taisha",
    "where": "Izumo, Shimane",
-   "when": "Gods welcomed 7 November 2027 at 19:00, farewell on the 14th",
-   "text": "Tradition says Japan's gods gather here, greeted with fire on Inasa beach and a procession to the shrine. Cold, with no seats.",
-   "tip": "Arrive around 17:00. No flash photography.",
+   "when": "The welcome for the gods is on 7 November 2027 at 19:00, and the goodbye is on the 14th",
+   "text": "People believe that the gods of Japan meet here. They are welcomed with fire on Inasa beach and a parade to the shrine. It is cold, and there are no seats.",
+   "tip": "Get there at about 17:00. Do not use a flash for photos.",
    "local": "出雲大社 神在祭",
    "en": "Kamiari Festival, Izumo Taisha",
    "months": [
@@ -980,9 +1004,9 @@
    "id": "takachiho-kagura",
    "name": "Takachiho Night Kagura",
    "where": "Takachiho, Miyazaki",
-   "when": "Every evening all year, in a hall by the shrine",
-   "text": "Masked dances about the sun goddess who hid in a cave. The evening show presents four of 33 pieces.",
-   "tip": "It is in the mountains, so book a bed in town first.",
+   "when": "Every evening all year, in a hall next to the shrine",
+   "text": "Dancers in masks tell the story of the sun goddess who hid in a cave. The evening show has four of the 33 parts.",
+   "tip": "The town is in the mountains, so book a bed there before you go.",
    "local": "高千穂の夜神楽",
    "en": "Takachiho Yokagura",
    "months": [
@@ -998,8 +1022,8 @@
    "name": "Chichibu Night Festival",
    "where": "Chichibu, Saitama",
    "when": "2-3 December every year",
-   "text": "Lantern-lit floats and winter fireworks in a mountain town. The evening of the 3rd is the main and busiest one.",
-   "tip": "Plan your way back to Tokyo, expect long queues and dress warmly.",
+   "text": "Floats full of lanterns and winter fireworks fill a town in the mountains. The evening of the 3rd is the main one and also the busiest.",
+   "tip": "Plan your way back to Tokyo, expect long lines and dress warmly.",
    "local": "秩父夜祭",
    "en": "Chichibu Night Festival",
    "months": [
@@ -1013,9 +1037,9 @@
    "id": "kitano-tenjin-market",
    "name": "Tenjin Market at Kitano Tenmangu",
    "where": "Kyoto",
-   "when": "The 25th of every month; December and January are biggest",
-   "text": "Stalls of antiques, old crockery, used clothes and food around the shrine, one of Kyoto's two great markets. Good for souvenirs.",
-   "tip": "In December and January go in the morning.",
+   "when": "On the 25th of every month. The markets in December and January are the biggest",
+   "text": "This is one of the two great markets of Kyoto. Around the shrine there are stalls with antiques, old dishes, used clothes and food. It is good for gifts to take home.",
+   "tip": "In December and January, go in the morning.",
    "local": "北野天満宮 天神市",
    "en": "Tenjin-san Market, Kitano Tenmangu",
    "months": [

@@ -1,4 +1,5 @@
 ---
-import {COUNTRIES} from '../data/areas.mjs';const {local,he,c}=Astro.props;
+// The name in the local script, and in the other language of the site
+import {ctx} from '../i18n/page.mjs';const {local,alt,c}=Astro.props;const {he,countries}=ctx(Astro);
 ---
-<p class="nm"><span lang={COUNTRIES[c].lang}>{local}</span>{he&&<span lang="he" dir="rtl">{he}</span>}</p>
+<p class="nm">{he&&alt&&<span lang="en" dir="ltr">{alt}</span>}<span lang={countries[c].lang} dir="ltr">{local}</span>{!he&&alt&&<span lang="he" dir="rtl">{alt}</span>}</p>

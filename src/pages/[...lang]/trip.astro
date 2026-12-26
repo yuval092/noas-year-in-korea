@@ -1,0 +1,5 @@
+---
+import Base from '../../layouts/Base.astro';import Trip from '../../islands/Trip.svelte';import {ctx} from '../../i18n/page.mjs';import {both} from '../../i18n/index.mjs';
+export const getStaticPaths=both;const {T,lang,routes,longs}=ctx(Astro);
+---
+<Base title={T('Trip')} tab="saved" split over back={{href:'/saved/#trips',label:T('Saved')}} desc={T('A trip, day by day.')}><Trip client:only="svelte" lang={lang} routes={Object.fromEntries([...routes,...longs.map(t=>({...t,days:t.legs.flatMap(l=>l.days)}))].map(t=>[t.key,{t:t.title,d:t.days.map(d=>d.stops)}]))}/></Base>

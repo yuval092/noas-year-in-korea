@@ -1,4 +1,0 @@
----
-import Base from '../layouts/Base.astro';import Todo from '../islands/Todo.svelte';import tasks from '../data/checklist.json';
----
-<Base title="Your steps" tab="today" back={{href:'/',label:'Today'}} desc="Every step from the visa to the last day."><h1>Your steps</h1><p class="lead">Only the next one matters. The rest waits here.</p><Todo client:load tasks={tasks}/></Base>
