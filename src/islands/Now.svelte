@@ -1,4 +1,5 @@
 <script>
+import Names from './Names.svelte';
 import {onMount} from 'svelte';
 import {get,list,subscribe} from '../lib/state.mjs';import {LANDING,phase,nextTasks,due,today} from '../lib/phase.mjs';import {art} from '../lib/art.mjs';import {MONTHS,LEVEL_HE} from '../lib/weather.mjs';
 import {moments,hello} from '../lib/moments.mjs';import {ended} from '../lib/fest.mjs';
@@ -36,10 +37,10 @@ let msg=$state('');async function tickOff(t){set('task:'+t.id,1);msg=`סומן: 
  <div class="hd"><h2>{MONTHS[m-1]} בקוריאה</h2><a href={`/calendar/${m}/`}>כל החודש</a></div>
  {#if mm}<p class="lead" style="margin-bottom:.4em">{mm.headline}</p>{/if}
  <p><span class={`tag ${scores[m-1]}`}>מזג האוויר בסיאול: {LEVEL_HE[scores[m-1]]}</span></p>
- {#if FM.length}<ul class="rows">{#each FM as f}<li><a href={`/kr/festivals/#${f.id}`}><div><b>{f.name}</b><small>{f.where}. {f.when}</small></div></a></li>{/each}</ul>{/if}
+ {#if FM.length}<ul class="rows">{#each FM as f}<li><a href={`/kr/festivals/#${f.id}`}><div><b>{f.name}</b><Names l={f.local} e={f.en}/><small>{f.where}. {f.when}</small></div></a></li>{/each}</ul>{/if}
 </div></section>
 <section class="ideas sec"><div class="wrap"><div class="hd"><h2>שלושה רעיונות לעכשיו</h2><a href="/places/">כל המקומות</a></div>
- <div class="grid g3">{#each pick as p}<article class="pc" data-acc={p.accent}><div class="art">{#if p.img}<img src={p.img} alt="" loading="lazy">{:else}{#key live}{@html art(p.id,p.k,p.c)}{/key}{/if}</div><div class="in"><h3><a href={p.url}>{p.he}</a></h3><span class="loc-n">{p.regionHe}</span><p>{p.summary}</p></div></article>{/each}</div>
+ <div class="grid g3">{#each pick as p}<article class="pc" data-acc={p.accent}><div class="art">{#key live}{@html art(p.id,p.k,p.c)}{/key}</div><div class="in"><h3><a href={p.url}>{p.he}</a></h3><Names l={p.loc} e={p.en} c={p.c}/><span class="loc-n">{p.regionHe}</span><p>{p.summary}</p></div></article>{/each}</div>
 </div></section>
 </div>
 <style>

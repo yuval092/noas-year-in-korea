@@ -14,12 +14,12 @@ const EN={ramen:'ראמן',sushi:'סושי',udon:'אודון',soba:'סובה',gy
 // 전주비빔밥 is also found as 비빔밥
 const tails=t=>t.replace(/[\uac00-\ud7a3]{4,}/g,w=>[w,...Array.from({length:w.length-2},(_,i)=>w.slice(i+1)).filter(x=>x.length>=2)].join(' '));const geresh=t=>t.replace(/[׳’`]/g,"'").toLowerCase();
 const fold=t=>col(norm(t)).replace(/ג/g,'ק').replace(/ט/g,'ת').replace(/ק+/g,'ק').replace(/(?<=.)א/g,'');
-export function makeIndex(docs){const m=new MiniSearch({idField:'i',fields:['t','n','s','g'],storeFields:['t','n','s','k','u','c'],tokenize:tok,processTerm:variants});m.addAll(docs.map((d,i)=>({...d,n:/[\uac00-\ud7a3]/.test(d.n||'')?`${d.n} ${roman(tails(d.n))}`:d.n,i})));m.folded=docs.map((d,i)=>({...d,i,f:tok(d.t).map(fold)}));return m}
+export function makeIndex(docs){const m=new MiniSearch({idField:'i',fields:['t','n','s','g'],storeFields:['t','n','s','k','u','c','l','e'],tokenize:tok,processTerm:variants});m.addAll(docs.map((d,i)=>({...d,n:/[\uac00-\ud7a3]/.test(d.n||'')?`${d.n} ${roman(tails(d.n))}`:d.n,i})));m.folded=docs.map((d,i)=>({...d,i,f:tok(d.t).map(fold)}));return m}
 export function find(m,q){const w=tok(q);if(!w.length)return[];const go=mode=>m.search({combineWith:mode,queries:w.map(x=>({combineWith:'OR',prefix:x.length>1||/[\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff]/.test(x),fuzzy:x.length>5?.15:false,boost:{t:4,n:3,g:1.5},tokenize:y=>[y],processTerm:y=>y,queries:[...variants(x),...(EN[x]?variants(norm(EN[x])):[])]}))});let r=go('AND');
  // the exact name as written, with its geresh, comes first; a region named that way comes before everything
  const g=geresh(q.trim());const ex=t=>{const x=' '+geresh(t).replace(/[^\p{L}\p{N}']+/gu,' ')+' ';return x.includes(` ${g} `)?2:x.includes(' '+g)?1:0};
  // forgives ג/ק, ט/ת, a missing א and an added "gung"
  const F=w.map(x=>fold(x).replace(/(?<=.{4})קונק$/,'')).filter(x=>x.length>2);const hits=F.length?m.folded.filter(d=>F.every(x=>d.f.some(y=>y===x||(x.length>3&&y.startsWith(x))))).slice(0,20).map(d=>({...d,id:d.i,score:1})).sort((a,b)=>(b.k==='אזור')-(a.k==='אזור')):[];
- if(r.length){const o=r.map(x=>{const e=ex(x.t);return{...x,e,score:x.score*(e===2?3:e?1.6:1)*(e&&x.k==='אזור'?20:1)}}).sort((a,b)=>b.score-a.score);if(o.some(x=>x.e)||!/[א-ת]/.test(q)||!hits.length)return o;const ids=new Set(hits.map(x=>x.id));return[...hits,...o.filter(x=>!ids.has(x.id))]}
+ if(r.length){const o=r.map(x=>{const y=ex(x.t);return{...x,hit:y,score:x.score*(y===2?3:y?1.6:1)*(y&&x.k==='אזור'?20:1)}}).sort((a,b)=>b.score-a.score);if(o.some(x=>x.hit)||!/[א-ת]/.test(q)||!hits.length)return o;const ids=new Set(hits.map(x=>x.id));return[...hits,...o.filter(x=>!ids.has(x.id))]}
  if(hits.length)return hits;
  r=go('OR').slice(0,10);return r}

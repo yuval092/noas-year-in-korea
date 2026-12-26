@@ -1,5 +1,6 @@
 // A drawn scene for every place. The parts live once per page in a hidden sprite; each picture only places them.
 // Colours come from CSS, so season and night change the pictures too.
+import {make} from './landmarks.mjs';
 const r=n=>Math.round(n*10)/10;const hash=s=>{let x=2166136261;for(const c of s){x^=c.charCodeAt(0);x=Math.imul(x,16777619)}return x>>>0};
 const P=(c,d)=>`<path class="${c}" d="${d}"/>`,Q=(c,x,y,w,h,q=0)=>`<rect class="${c}" x="${x}" y="${y}" width="${w}" height="${h}"${q?` rx="${q}"`:''}/>`,O=(c,x,y,a,b=a)=>`<ellipse class="${c}" cx="${x}" cy="${y}" rx="${a}" ry="${b}"/>`;
 const rep=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
@@ -21,7 +22,7 @@ jpagoda:rep(5,i=>{const w=30-i*4,y=-i*20;return Q('red',-w*.55,y-14,w*1.1,14)+Q(
 jtemple:Q('st',-70,-7,140,7)+Q('wall',-58,-34,116,27)+rep(7,i=>Q('wood',-58+i*18.6,-34,4,27))+Q('dk',-13,-30,26,23)+jpRoof(78,-36,34),
 twtemple:Q('st',-74,-6,148,6)+Q('twall',-64,-38,128,32)+rep(6,i=>Q('tpost',-64+i*24.6,-38,5,32))+Q('door',-11,-32,22,26)+O('rl',-38,-24,5,6)+O('rl',38,-24,5,6)+P('troof','M-84-44C-76-42-68-42-60-50Q0-42 60-50C68-42 76-42 84-44C80-36 74-33 68-33H-68C-74-33-80-36-84-44Z')+P('troof','M-50-62Q0-54 50-62L58-50Q0-42-58-50Z')+P('tridge','M-52-63C-62-62-65-68-68-74C-58-68-52-68-44-66Q0-58 44-66C52-68 58-68 68-74C65-68 62-62 52-63Q0-54-52-63Z')+O('ball',0,-66,4.6,7),
 castle:P('st','M-66 0C-58-14-54-24-52-36H52C54-24 58-14 66 0Z')+P('stl','M-58-12H58M-54-24H54M-34-36v12M0-24v12M32-36v12M-14-12V0M26-12V0')+Q('wall',-46,-58,92,22)+P('dk',rep(5,i=>`M${-36+i*17}-52h7v9h-7z`))+jpRoof(54,-58,13)+Q('wall',-34,-84,68,15)+P('dk',rep(4,i=>`M${-26+i*16}-81h6v8h-6z`))+jpRoof(41,-83,12)+Q('wall',-22,-106,44,14)+P('dk','M-14-103h6v8h-6zM8-103h6v8h-6z')+jpRoof(29,-105,17)+P('gold','M-17-122q-6-1-5-8q3 4 7 4ZM17-122q6-1 5-8q-3 4-7 4Z'),
-torii:`<g class="torii">${P('','M-46-74Q0-82 46-74L44-66Q0-73-44-66ZM-40-64H40V-59H-40ZM-32-66L-36 0H-28L-25-66ZM32-66L36 0H28L25-66ZM-36-50H36V-45H-36Z')}</g>`,
+torii:`<g class="torii">${['M-46-74Q0-82 46-74L44-66Q0-73-44-66Z','M-40-64H40V-59H-40Z','M-32-66L-36 0H-28L-25-66Z','M32-66L36 0H28L25-66Z','M-36-50H36V-45H-36Z'].map(d=>P('',d)).join('')}</g>`,
 machiya:Q('wood',-38,-44,76,44)+P('win',rep(5,i=>`M${-33+i*14}-40h9v11h-9z`))+Q('dk',-33,-22,20,22)+Q('win',-6,-22,38,16)+P('wdl',rep(9,i=>`M${-4+i*4.4}-22v16`))+jpRoof(43,-44,17)+jpRoof(42,-23,5)+P('red','M-34-20h22v9h-22z'),
 lanehouse:Q('brick',-34,-58,68,58)+P('stl','M-34-46H34')+P('win','M-26-42h12v15h-12zM-6-42h12v15h-12zM14-42h12v15h-12z')+P('dk','M-28 0V-14a8 8 0 0 1 16 0V0zM-8 0V-14a8 8 0 0 1 16 0V0zM12 0V-14a8 8 0 0 1 16 0V0z')+P('st2','M-38-58H38V-63H22C18-72 6-76 0-76S-18-72-22-63H-38Z')+O('gold',0,-67,4),
 stall:Q('wood',-40,-24,80,24)+P('win','M-36-20h22v9h-22zM-10-20h22v9h-22zM16-20h20v9h-20z')+O('red',-30,-27,6,4)+O('gold',-18,-27,6,4)+O('leaf2',-5,-27,6,4)+O('red',9,-27,6,4)+O('gold',22,-28,7,5)+O('leaf2',34,-27,5,4)+Q('ln2',-41,-62,3,40)+Q('ln2',38,-62,3,40)+rep(8,i=>P(i%2?'wt':'red',`M${-46+i*11.5}-66h11.5v14a5.75 5.75 0 0 1-11.5 0z`))+P('dkr','M-46-72H46V-65H-46Z'),
@@ -74,6 +75,8 @@ const DEP={waves:['wv'],lstr:['lan']};
 export const sprite=html=>{let E=Object.entries(G);if(html!=null){const w=new Set([...html.matchAll(/#a-(\w+)/g)].map(m=>m[1]));if(!w.size)return'';for(const k of [...w])for(const d of DEP[k]||[])w.add(d);E=E.filter(([k])=>w.has(k))}return`<svg class="scene k" width="0" height="0" style="position:absolute;top:0;left:0;width:0;height:0;overflow:hidden;pointer-events:none" aria-hidden="true" focusable="false"><defs>${E.map(([k,v])=>`<g id="a-${k}">${v}</g>`).join('')}</defs></svg>`};
 const u=(k,x,y,s=1,f=1)=>`<use href="#a-${k}" transform="translate(${r(x)} ${r(y)})${s!==1||f<0?` scale(${r(s*100)/100*f} ${r(s*100)/100})`:''}"/>`;
 const HOUSE={kr:'hanok',jp:'machiya',tw:'lanehouse'};
+let LM=null;
+export const landmark=id=>(LM??=Object.keys(make({P,Q,O,u,rep,r,jpRoof,krRoof}))).includes(id);
 export function art(id,kind='peak',c='kr'){const h=hash(id),b=(n,m)=>((h>>>n)%m);const sx=b(3,2)?[54,262][b(5,2)]+b(7,20):96+b(7,130),sy=30+b(11,18),f=b(13,2)?1:-1,j=b(15,17)-8;let s='';
  const back=(n=0)=>n===1?u('peak',50+j,150,1,1)+u('peak',268-j,150,.86)+u('peak',160+j*2,152,.62):n===2?u('hill',70+j,150,1)+u('hill',250-j,152,1.15):n===3&&c==='jp'?u('fuji',160+j,150,1.05):n===4?u('city',160+j,150,.92):u('hill',58+j,150,.9)+u('peak',236-j,150,.95)+u('hill',150,152,.8);
  const gr='<rect class="gr" y="148" width="320" height="32"/>',path=P('pth','M140 180L152 148H168L180 180Z'),sea=(y=146)=>`<rect class="w0" y="${y+8}" width="320" height="60"/>`+`<use href="#a-waves" y="${y}"/>`,H=HOUSE[c],T=(x,y,z)=>u(b(17,3)?'tree':'pine',x,y,b(17,3)?z:z*.7);const B=b(19,3);
@@ -123,4 +126,5 @@ export function art(id,kind='peak',c='kr'){const h=hash(id),b=(n,m)=>((h>>>n)%m)
  peak:()=>u('peak',50+j,152,1.05)+u('peak',272-j,152,1)+u('peak',160+j,154,1.34)+gr+u('pine',40,168,.95,f)+T(278,166,1.4)+(B===1?u(H,216,162,.6):T(246,168,1))+(B===2?u('waves',0,156):''),
  snow:()=>back(1)+gr+u('snowm',160+j,164,1.35)+u('pine',46,164,1,f)+u(H,262,156,.8),
  dune:()=>u('hill',250,140,.7)+u('dune',160,180,1.35)};
- return`<svg class="scene art k s${b(21,4)}" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect class="sky" width="320" height="180"/><circle class="${b(23,5)?'sun':'moon'}" cx="${sx}" cy="${sy}" r="${15+b(25,6)}"/>${u('cloud',b(9,60)-6,24+b(12,22),.8)+u('cloud',212+b(14,40),18+b(16,30),.72)}${(sc[kind]||sc.peak)()}</svg>`}
+ LM??=Object.keys(make({P,Q,O,u,rep,r,jpRoof,krRoof}));const own=LM.includes(id)&&make({P,Q,O,u,rep,r,jpRoof,krRoof,back,gr,path,sea,T,j,f})[id];const body=(own||sc[kind]||sc.peak)();
+ return`<svg class="scene art k s${b(21,4)}" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect class="sky" width="320" height="180"/>${body.includes('class="sun"')?'':`<circle class="${b(23,5)?'sun':'moon'}" cx="${sx}" cy="${sy}" r="${15+b(25,6)}"/>`}${u('cloud',b(9,60)-6,24+b(12,22),.8)+u('cloud',212+b(14,40),18+b(16,30),.72)}${body}</svg>`}

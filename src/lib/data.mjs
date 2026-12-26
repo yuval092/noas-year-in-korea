@@ -3,10 +3,11 @@ setRates(rates.perShekel);
 const files=import.meta.glob('../data/regions/*.json',{eager:true,import:'default'});
 const countries=import.meta.glob('../data/country.*.json',{eager:true,import:'default'});
 const md=import.meta.glob('../data/guides/*.md',{eager:true,query:'?raw',import:'default'});
-const photoFile=import.meta.glob('../data/photos.json',{eager:true,import:'default'});export const PHOTOS=Object.values(photoFile)[0]||{};
+// Places whose hours and prices were checked one by one: {d: date, by: 'official'|'second'|'none', url, title}
+const factFile=import.meta.glob('../data/facts.json',{eager:true,import:'default'});const FACTS=Object.values(factFile)[0]||{};
 export const regions=REGIONS.map(m=>{const d=files[`../data/regions/${m.id}.json`];return d?{...d,...m,vibe:d.vibe,scores:d.climate.months.map(level),url:`/${m.country}/${m.id}/`}:null}).filter(Boolean);
 export const region=id=>regions.find(r=>r.id===id);
-export const places=regions.flatMap(r=>r.places.map(p=>({...p,region:r.id,country:r.country,k:kindOf({...p,country:r.country}),accent:CATACC[p.category],regionHe:r.he,url:`/${r.country}/${r.id}/${p.id}/`,photo:PHOTOS[p.id]})));
+export const places=regions.flatMap(r=>r.places.map(p=>({...p,region:r.id,country:r.country,k:kindOf({...p,country:r.country}),accent:CATACC[p.category],regionHe:r.he,url:`/${r.country}/${r.id}/${p.id}/`,fact:FACTS[p.id]})));
 const popFile=import.meta.glob('../data/pop.json',{eager:true,import:'default'});const POP=Object.values(popFile)[0]||{};
 for(const r of regions){const L=places.filter(p=>p.region===r.id).sort((a,b)=>(b.fame||b.fit)-(a.fame||a.fit)||(POP[b.id]||0)-(POP[a.id]||0));L.forEach((p,i)=>p.rank=i+1)}
 export const place=id=>places.find(p=>p.id===id);

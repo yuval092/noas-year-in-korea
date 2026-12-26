@@ -9,6 +9,6 @@ self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(P
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('fsk-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 const put=(r,s)=>{if(s.ok&&s.type==='basic'){const c=s.clone();caches.open(V).then(x=>x.put(r,c))}return s};
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==location.origin||u.pathname.startsWith('/api/'))return;
-if(u.pathname.startsWith('/_astro/')||u.pathname.startsWith('/photos/')){e.respondWith(caches.match(r).then(h=>h||fetch(r).then(s=>put(r,s))));return}
+if(u.pathname.startsWith('/_astro/')){e.respondWith(caches.match(r).then(h=>h||fetch(r).then(s=>put(r,s))));return}
 e.respondWith(fetch(r).then(s=>put(r,s)).catch(()=>caches.match(r,{ignoreSearch:true}).then(h=>h||(r.mode==='navigate'?caches.match('/emergency/'):Response.error()))))});`);
 console.log('service worker:',list.length,'files,',all.length,'files in site');

@@ -2,7 +2,7 @@
 import {onMount} from 'svelte';
 import {get,set,list,subscribe} from '../lib/state.mjs';import {LANDING,phase,due,nextTasks,today} from '../lib/phase.mjs';
 let {tasks}=$props();const PH=[['visa','ויזה','מהמשטרה ועד השגרירות'],['before','לפני הטיסה','כסף, ביטוח וחדר ראשון'],['week1','שבוע ראשון','סים, חדר, רישום'],['month1','חודש ראשון','תעודה, בנק, שגרה'],['later','במהלך השנה','מועדים שקל לשכוח']];
-let v=$state(0);onMount(()=>subscribe(()=>{v=v+1}));let old=$state(false);let open=$state(null);let hide=$state(false);
+let v=$state(0),ready=$state(false);onMount(()=>{ready=true;return subscribe(()=>{v=v+1})});let old=$state(false);let open=$state(null);let hide=$state(false);
 const landing=$derived((v,get('set:landing')||LANDING));const done=$derived((v,new Set(list('task').map(x=>x[0]))));const next=$derived(nextTasks(tasks,done,landing)[0]);const ph=$derived(phase(landing));const gone=k=>ph.known&&ph.day>=0&&(k==='visa'||k==='before');const ORD=$derived([...PH.filter(x=>!gone(x[0])),...PH.filter(x=>gone(x[0]))]);
 const fmt=t=>{const d=new Date(t);return `${d.getUTCDate()}.${d.getUTCMonth()+1}.${String(d.getUTCFullYear()).slice(2)}`};
 $effect(()=>{const h=()=>{const id=location.hash.slice(1);const tk=tasks.find(t=>t.id===id);if(tk){if(gone(tk.phase))old=true;open=id;setTimeout(()=>document.getElementById(id)?.scrollIntoView({block:'start'}),60)}};h();addEventListener('hashchange',h);return()=>removeEventListener('hashchange',h)});
@@ -16,7 +16,7 @@ const link=h=>h.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])).re
 <section id={`ph-${k}`}><h2>{t}</h2>{#if !a.length}<p>הכול סגור כאן.</p>{/if}
 <ul class="list">{#each a as x (x.id)}{@const on=done.has(x.id)}{@const wait=(x.after||[]).filter(i=>!done.has(i)&&nm(i)&&!gone(tasks.find(t=>t.id===i).phase))}
 <li id={x.id} class:on class:nx={next?.id===x.id}>
- <div class="row"><input type="checkbox" id={`c-${x.id}`} checked={on} onchange={e=>set('task:'+x.id,e.currentTarget.checked?1:null)}><label class="vh" for={`c-${x.id}`}>{x.title}</label>
+ <div class="row"><input type="checkbox" disabled={!ready} id={`c-${x.id}`} checked={on} onchange={e=>set('task:'+x.id,e.currentTarget.checked?1:null)}><label class="vh" for={`c-${x.id}`}>{x.title}</label>
  <button type="button" class="tt" aria-expanded={open===x.id} aria-controls={`d-${x.id}`} onclick={()=>open=open===x.id?null:x.id}><span class="nm">{x.title}</span><span class="mt">{#if next?.id===x.id}<span class="tag h">הצעד הבא</span>{/if}{#if x.day!=null&&due(landing,x.day)}{#if !on&&due(landing,x.day)<today()}<span class="late">{ph.day>=0?'אם עוד לא עשית, זה הזמן':'המועד עבר, כדאי עכשיו'}</span>{:else}<span>עד {fmt(due(landing,x.day))}</span>{/if}{/if}</span></button></div>
  <div class="det" id={`d-${x.id}`} hidden={open!==x.id}><p>{x.why}</p>{#if wait.length}<p class="note">קודם: {wait.map(nm).join(', ')}.</p>{/if}<ol>{#each x.how as h}<li>{@html link(h)}</li>{/each}</ol>
  {#if x.time||x.cost}<p class="kv">{#if x.time}<span><b>זמן:</b> {x.time}</span>{/if}{#if x.cost}<span><b>עלות:</b> {x.cost}</span>{/if}</p>{/if}

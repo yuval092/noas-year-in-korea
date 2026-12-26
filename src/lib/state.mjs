@@ -13,7 +13,6 @@ export const all=()=>mem;
 export const list=p=>Object.entries(mem).filter(([k,x])=>k.startsWith(p+':')&&x.v!=null).map(([k,x])=>[k.slice(p.length+1),x.v,x.t]);
 export function set(k,v,silent){load();mem={...mem,[k]:{v,t:Math.max(Date.now(),(mem[k]?.t||0)+1)}};write();emit(silent?'remote':'local')}
 export function absorb(o){const before=JSON.stringify(mem);mem=merge(load(),clean(o));if(JSON.stringify(mem)!==before){write();emit('remote')}}
-export function wipe(){mem={};try{localStorage.removeItem(KEY)}catch{}emit('remote')}
 function emit(why){for(const f of subs)f(mem,why)}
 export function subscribe(f){subs.add(f);f(mem,'init');return()=>subs.delete(f)}
 if(typeof window!=='undefined'){load();window.addEventListener('storage',e=>{if(e.key===KEY){mem=merge(mem,read());emit('remote')}})}

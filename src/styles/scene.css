@@ -29,3 +29,13 @@
 .beam2{fill:#FFF3C9;opacity:.35}.glow{fill:#FFC233;opacity:.75}.fl{fill:var(--flw,#E4486B)}.fl2{fill:#FFD2DB}.art.s1{--flw:#FF8B3D}.stem{fill:none;stroke:#2F9A68;stroke-width:3}.rail{fill:none;stroke:#8E1E10;stroke-width:3}.msk{fill:#E8B27A}.mskl{fill:none;stroke:#8A5230;stroke-width:2.4;stroke-linecap:round}
 .ct{fill:#F0A13A}.ct2{fill:#C9741D}.dr{fill:#B5713E}.dr2{fill:none;stroke:#6E4122;stroke-width:3.2;stroke-linecap:round}.sn0{fill:#F4D9A0}.sn1{fill:#DDB46C}.snl{fill:none;stroke:#C2955A;stroke-width:1.6}.wl2{fill:none;stroke:#8FC4EA;stroke-width:2}.wl3{fill:#7CC3D6}.rd{fill:none;stroke:#8A9A3B;stroke-width:2}.art .moon{fill:#FFF6DA}
 [data-theme=dark]{--win:#FFD061}[data-theme=dark] .tb{fill:#4A130B}[data-theme=dark] .pth{fill:#8C8468}[data-theme=dark]{--wt:#E9E4D3}
+
+/* one-of-a-kind scenes */
+.bl0,.bl1{fill:none;stroke:#4C5B60;stroke-width:1.6;stroke-linecap:round;opacity:.6}.bl1{stroke:#5E130A;opacity:.55}.con{fill:#23906F}.con2{fill:#6FC09A}[data-season=autumn] .con{fill:#D9641C}[data-season=autumn] .con2{fill:#F5A03C}[data-season=winter] .con{fill:#C9DCE8}[data-season=winter] .con2{fill:#F2F7FA}.stem2{fill:#5FA68B}.cl0{fill:#FFFDF6}
+.q{fill:none;stroke-width:3.2;stroke-linecap:round}.q0{stroke:#E4486B}.q1{stroke:#FFC233}.q2{stroke:#3FA47E}.q3{stroke:#4B8FE0}.q4{stroke:#9A6BD0}.q5,.q6{fill:none;stroke:#FFFDF6;stroke-width:3}.q6{stroke-width:1.1}
+.q7{fill:none;stroke:#0F6A53;stroke-width:15;stroke-linecap:round}.q8{fill:none;stroke:#7CC79A;stroke-width:5;stroke-dasharray:2 7;stroke-linecap:round}.w8{fill:none;stroke:#33414B;stroke-width:2}
+[data-theme=dark] .cl0{fill:#5E6F98}[data-theme=dark] .bl0{stroke:#101C2B}
+/* a little life, only in the big drawings at the top of a page */
+@media(prefers-reduced-motion:no-preference){:is(.bp,.ph,.hero,.sc-h) use[href="#a-cloud"]{animation:drift 22s ease-in-out infinite alternate}:is(.bp,.ph,.hero,.sc-h) use[href="#a-cloud"]:nth-of-type(2){animation-duration:31s;animation-direction:alternate-reverse}
+:is(.bp,.ph) use[href="#a-steam"]{animation:rise 3.6s ease-in-out infinite alternate}:is(.bp,.ph) use[href="#a-boat"]{animation:bob 4.5s ease-in-out infinite alternate}:is(.bp,.ph) use[href="#a-lstr"]{animation:bob 5.5s ease-in-out infinite alternate}:is(.bp,.ph) use[href="#a-waves"]{animation:roll 7s ease-in-out infinite alternate}:is(.bp,.ph) .fly{animation:rise 6s ease-in-out infinite alternate}
+@keyframes drift{from{translate:-9px 0}to{translate:14px 0}}@keyframes rise{from{translate:0 2px}to{translate:0 -5px}}@keyframes bob{from{translate:0 1.4px}to{translate:0 -1.4px}}@keyframes roll{from{translate:-4px 0}to{translate:4px 0}}}

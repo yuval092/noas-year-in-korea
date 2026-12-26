@@ -5,5 +5,5 @@ const NEXT={peak:['lane','tea'],lane:['market','palace'],market:['bowl','night']
 const p=(same?more:[...(more||[]),...(NEXT[k]||[]),'lane','flower'].filter((x,i,a)=>x!==k&&a.indexOf(x)===i)).slice(0,2);
 ---
 <div class="bp"><div set:html={art(id,k,c)}/>{p.map((x,i)=><div class="xt" set:html={art(ids[i]||id+'-'+i,x,c)}/>)}</div>
-<style>.bp{height:clamp(138px,min(32vw,38svh),300px);overflow:hidden}.bp>div{height:100%;overflow:hidden}.bp :global(svg){width:100%;height:100%}.xt{display:none}
-@media(min-width:900px){.bp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;background:var(--acc-d)}.xt{display:block}}</style>
+<style>.bp{height:clamp(150px,min(50vw,34svh),250px);overflow:hidden}.bp>div{height:100%;overflow:hidden}.bp :global(svg){width:100%;height:100%}.xt{display:none}
+@media(min-width:900px){.bp{height:clamp(200px,min(32vw,38svh),300px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;background:var(--acc-d)}.xt{display:block}}</style>
