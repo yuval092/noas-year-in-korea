@@ -1,0 +1,7 @@
+// Writes the text of a calendar file. Used by the festival calendars and by her reminders.
+const esc=s=>String(s||'').replace(/\\/g,'\\\\').replace(/([,;])/g,'\\$1').replace(/\n/g,'\\n');const next=s=>new Date(Date.parse(s)+864e5).toISOString().slice(0,10).replaceAll('-','');
+const size=new TextEncoder();const fold=l=>{const o=[];let b='';for(const c of l){if(size.encode(b+c).length>72){o.push(b);b=' '}b+=c}o.push(b);return o.join('\r\n')};
+// n days before an all-day event, at nine in the morning
+const alarm=(n,name)=>['BEGIN:VALARM','ACTION:DISPLAY',`DESCRIPTION:${esc(name)}`,`TRIGGER:${n?`-P${n>1?`${n-1}D`:''}T15H`:'PT9H'}`,'END:VALARM'];
+// one event: {id, s, e, name, text, where, url, alarms:[days before]}
+export const ics=(L,name,every='P1D')=>['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Noa\'s Year in Korea//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH',`X-WR-CALNAME:${esc(name)}`,`REFRESH-INTERVAL;VALUE=DURATION:${every}`,`X-PUBLISHED-TTL:${every}`,...L.flatMap(e=>['BEGIN:VEVENT',`UID:${e.id}@noas-year-in-korea`,'DTSTAMP:20261226T000000Z',`DTSTART;VALUE=DATE:${e.s.replaceAll('-','')}`,`DTEND;VALUE=DATE:${next(e.e||e.s)}`,`SUMMARY:${esc(e.name)}`,...(e.where?[`LOCATION:${esc(e.where)}`]:[]),`DESCRIPTION:${esc(e.text)}`,...(e.url?[`URL:${e.url}`]:[]),'TRANSP:TRANSPARENT',...(e.alarms||[]).flatMap(n=>alarm(n,e.name)),'END:VEVENT']),'END:VCALENDAR'].map(fold).join('\r\n')+'\r\n';

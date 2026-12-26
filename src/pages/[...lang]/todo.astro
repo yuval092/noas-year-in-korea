@@ -1,5 +1,5 @@
 ---
-import Base from '../../layouts/Base.astro';import Todo from '../../islands/Todo.svelte';import {ctx} from '../../i18n/page.mjs';import {both} from '../../i18n/index.mjs';
+import Base from '../../layouts/Base.astro';import Todo from '../../islands/Todo.svelte';import Reminders from '../../islands/Reminders.svelte';import {ctx} from '../../i18n/page.mjs';import {both} from '../../i18n/index.mjs';
 export const getStaticPaths=both;const {T,lang,tasks}=ctx(Astro);
 ---
-<Base title={T('Your steps')} tab="today" back={{href:'/',label:T('Today')}} desc={T('Every step, from the visa to the last day.')}><h1>{T('Your steps')}</h1><p class="lead">{T('Just do the next step. The others can wait here.')}</p><Todo client:load lang={lang} tasks={tasks}/></Base>
+<Base title={T('Your steps')} tab="today" back={{href:'/',label:T('Today')}} desc={T('Every step, from the visa to the last day.')}><h1>{T('Your steps')}</h1><p class="lead">{T('Just do the next step. The others can wait here.')}</p><Reminders client:load lang={lang}/><Todo client:load lang={lang} tasks={tasks}/></Base>
