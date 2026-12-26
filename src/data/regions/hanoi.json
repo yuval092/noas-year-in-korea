@@ -1,0 +1,2089 @@
+{
+ "id": "hanoi",
+ "en": "Hanoi and around",
+ "he": "האנוי והסביבה",
+ "local": "Hà Nội",
+ "pin": [
+  21.0307,
+  105.8524
+ ],
+ "tagline": "Vietnam's capital: old streets, egg coffee, museums and craft villages",
+ "intro": "Hanoi is Vietnam's capital, and for many people it is the first stop in the north. It is loud, full of motorbikes and very good to eat in. Stay in or near the Old Quarter and walk. Give the city two or three days, and add day trips to villages if you have time.",
+ "climate": [
+  [
+   20.2,
+   80,
+   19.8
+  ],
+  [
+   21.7,
+   84,
+   20.2
+  ],
+  [
+   25.9,
+   88,
+   35.8
+  ],
+  [
+   28.5,
+   87,
+   103.7
+  ],
+  [
+   32.8,
+   83,
+   165.3
+  ],
+  [
+   34.9,
+   79,
+   264.4
+  ],
+  [
+   33.7,
+   79,
+   253.9
+  ],
+  [
+   33.2,
+   82,
+   273.7
+  ],
+  [
+   31.9,
+   81,
+   228.3
+  ],
+  [
+   30.4,
+   79,
+   155.1
+  ],
+  [
+   26.7,
+   77,
+   60.7
+  ],
+  [
+   21.3,
+   75,
+   19.5
+  ]
+ ],
+ "station": {
+  "name": "Hanoi (Lang), 1991-2020",
+  "url": "https://en.wikipedia.org/wiki/Hanoi"
+ },
+ "weather": "October, November, March and April are the easiest months. May to September is very hot and wet. December and January are cool and grey, sometimes with bad air.",
+ "getThere": [
+  {
+   "from": "Seoul",
+   "how": "Fly direct from Incheon to Noi Bai airport, about 5 hours, with Korean Air, Vietnam Airlines, VietJet, Jeju Air and others. One way in March 2027 starts around ₩130,000. Prices change."
+  },
+  {
+   "from": "Busan",
+   "how": "Fly direct from Gimhae to Noi Bai, about 5 hours, with VietJet or Vietnam Airlines. One way in March 2027 starts around ₩126,000."
+  },
+  {
+   "from": "Da Nang",
+   "how": "Fly in about 1.5 hours with VietJet or Vietnam Airlines, from about $28 without a checked bag. The Vietnam Railways train from Da Nang station to Hanoi station takes about 17 to 18 hours."
+  },
+  {
+   "from": "Ho Chi Minh City",
+   "how": "Fly from Tan Son Nhat in a little over 2 hours, from about $47 without a checked bag. The train from Saigon station takes about 34 hours, so take it only for the experience."
+  }
+ ],
+ "getAround": "From the airport, take bus 86 (about ₫45,000, about 50 minutes) or book a car in the Grab app (about ₫300,000 to ₫400,000). In town, walk in the Old Quarter and use Grab for longer rides. The metro does not yet reach most sights. Cross the road slowly and steadily, so that motorbikes can go around you. Save your address in Vietnamese for the driver.",
+ "stay": [
+  {
+   "area": "Old Quarter, especially the eastern side",
+   "why": "You can walk to the lake, food and tour buses, and it is busy late. A bed in a female dorm is about ₫200,000 to ₫300,000. Ask for a room away from the street, because it is noisy."
+  },
+  {
+   "area": "French Quarter, south of Hoan Kiem lake",
+   "why": "Wider streets and calmer nights, and the Old Quarter is still a short walk away. Good if noise bothers you."
+  },
+  {
+   "area": "Tay Ho, by West Lake",
+   "why": "Quiet cafes and many foreigners who live here. Chabad is here too. You will need Grab to reach the Old Quarter."
+  }
+ ],
+ "food": [
+  {
+   "name": "Pho",
+   "local": "phở bò, phở gà",
+   "text": "Rice noodle soup with beef or chicken, often eaten for breakfast. The broth is made from meat or bones, so it is not vegetarian."
+  },
+  {
+   "name": "Bun cha",
+   "local": "bún chả",
+   "text": "Grilled pork in a sweet and sour fish sauce, with cold noodles and herbs. A typical Hanoi lunch, easy to eat alone. If you do not eat pork, choose something else."
+  },
+  {
+   "name": "Egg coffee",
+   "local": "cà phê trứng",
+   "text": "Strong coffee under a thick sweet cream of egg yolk. It tastes like dessert, and you can order it hot or cold."
+  },
+  {
+   "name": "Banh mi",
+   "local": "bánh mì",
+   "text": "A crisp baguette with fillings and herbs, cheap and quick. Ask what is inside, because pork pate is common."
+  },
+  {
+   "name": "Pho cuon",
+   "local": "phở cuốn",
+   "text": "Soft rolls of wide rice noodle sheets with beef and herbs, dipped in sauce. The Truc Bach area near West Lake is known for them."
+  },
+  {
+   "name": "Vegetarian food",
+   "local": "cơm chay",
+   "text": "Look for the word chay, which means no meat or fish. Outside chay places, soups and dips often contain fish sauce."
+  },
+  {
+   "name": "Kosher food",
+   "local": "Chabad Hà Nội, 98 Tô Ngọc Vân",
+   "text": "Chabad in Tay Ho has a kosher restaurant and grocery, Sunday to Thursday 10:00-19:30. Book Shabbat meals in advance on their website."
+  }
+ ],
+ "routes": [
+  {
+   "id": "hanoi-first-two-days",
+   "title": "First two days in Hanoi",
+   "summary": "The lake, the old streets, the big history sites and a show, mostly on foot.",
+   "months": [
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Lake and old streets",
+     "text": "Start at Hoan Kiem lake early, while it is calm. Walk north into the Old Quarter for lunch and shops. In the afternoon drink egg coffee, then end the day at the water puppet show.",
+     "stops": [
+      "hanoi-hoan-kiem",
+      "hanoi-old-quarter",
+      "hanoi-egg-coffee",
+      "hanoi-water-puppets"
+     ]
+    },
+    {
+     "title": "Ba Dinh and the scholars",
+     "text": "Choose a Tuesday, Wednesday, Thursday or weekend, because the mausoleum is closed Monday and Friday. Go there first, then walk to the citadel. Take a short Grab to the Temple of Literature after lunch.",
+     "stops": [
+      "hanoi-mausoleum",
+      "hanoi-citadel",
+      "hanoi-temple-literature"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hanoi-women-and-history",
+   "title": "Museums and hard history",
+   "summary": "Two quiet indoor days that work well in rain or summer heat.",
+   "months": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "days": [
+    {
+     "title": "Prison and women",
+     "text": "Go to Hoa Lo when it opens. Walk to the Women's Museum, which is close. Afterwards stroll past the Opera House, which is closed for repairs, and have coffee in the French Quarter.",
+     "stops": [
+      "hanoi-hoa-lo",
+      "hanoi-womens-museum",
+      "hanoi-french-quarter"
+     ]
+    },
+    {
+     "title": "Peoples of Vietnam",
+     "text": "Take a Grab west to the Museum of Ethnology, and not on a Monday. Stay until after lunch. In the evening, go back to the Old Quarter for street food.",
+     "stops": [
+      "hanoi-ethnology",
+      "hanoi-night-food"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hanoi-lake-bridge-day",
+   "title": "Water, a bridge and train tracks",
+   "summary": "A slower day around West Lake and the Red River side of town.",
+   "months": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "title": "Slow day",
+     "text": "Walk onto Long Bien Bridge early in the morning. Take a Grab to Tran Quoc Pagoda and sit by West Lake. Later, check whether Train Street is open, and only enter through a cafe.",
+     "stops": [
+      "hanoi-long-bien",
+      "hanoi-west-lake",
+      "hanoi-train-street"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hanoi-craft-villages",
+   "title": "Craft villages and an old village",
+   "summary": "Two day trips to see pottery, incense and old laterite houses.",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    3
+   ],
+   "days": [
+    {
+     "title": "Clay by the river",
+     "text": "Take bus 47A or a Grab to Bat Trang. Visit the museum, try the wheel and buy small things. Return in the afternoon and have dinner in the Old Quarter.",
+     "stops": [
+      "hanoi-bat-trang",
+      "hanoi-night-food"
+     ]
+    },
+    {
+     "title": "Old village in the west",
+     "text": "Leave around 7:00 for Duong Lam. Walk or rent a bicycle between the old gate, the village hall and the family houses. Eat lunch in a home and go back before dark.",
+     "stops": [
+      "hanoi-duong-lam"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hanoi-incense-and-pagoda",
+   "title": "Incense and the Perfume Pagoda",
+   "summary": "Two longer trips south of the city, by car or bus, and by rowing boat.",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Red incense",
+     "text": "Book a Grab or a car early and reach Quang Phu Cau before the crowds. Take your photos, watch the work, and be back in Hanoi for lunch.",
+     "stops": [
+      "hanoi-quang-phu-cau"
+     ]
+    },
+    {
+     "title": "River and caves",
+     "text": "Give the Perfume Pagoda a full day. Row up the Yen stream, climb or take the cable car to Huong Tich cave, then row back. A small group tour is easiest alone.",
+     "stops": [
+      "hanoi-perfume-pagoda"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Hanoi - Wikipedia (climate table)",
+   "url": "https://en.wikipedia.org/wiki/Hanoi"
+  },
+  {
+   "title": "East Card: האנוי 2026",
+   "url": "https://eastcardil.co.il/hanoi-all-things-not-to-miss/"
+  },
+  {
+   "title": "בית חב״ד האנוי",
+   "url": "https://chabadvietnam.co.il/BranchHanoi"
+  },
+  {
+   "title": "VOV: vùng phát thải thấp trong Vành đai 1 từ 1/7/2026",
+   "url": "https://vov.vn/xa-hoi/ha-noi-bat-dau-thuc-hien-vung-phat-thai-thap-nguoi-dan-can-chu-y-nhung-gi-post1311177.vov"
+  },
+  {
+   "title": "Vietnam solo travel 2026: a safety guide for women",
+   "url": "https://www.vietnamtourism.com/en/vietnam-solo-travel-2026-a-safety-guide-for-first-time-women"
+  },
+  {
+   "title": "Intrepid: common scams in Vietnam",
+   "url": "https://www.intrepidtravel.com/adventures/common-scams-in-vietnam/"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Vietnam Vibe: האנוי, אטרקציות",
+   "url": "https://www.vietnamvibe.co.il/hanoi-guide/"
+  },
+  {
+   "title": "למטייל: האנוי",
+   "url": "https://www.lametayel.co.il/destinations/hanoi-1669"
+  },
+  {
+   "title": "Wandering Daniel: מה עושים בהאנוי",
+   "url": "https://wanderingdaniel.com/%D7%9E%D7%94-%D7%A2%D7%95%D7%A9%D7%99%D7%9D-%D7%91%D7%94%D7%90%D7%A0%D7%95%D7%99/"
+  },
+  {
+   "title": "Marc Wiener: מה לעשות בהאנוי",
+   "url": "https://marcwiner.com/he/activites-excursions-hanoi-he/"
+  },
+  {
+   "title": "Vietnamos: האנוי",
+   "url": "https://vietnamos.co.il/cities/hanoi/"
+  }
+ ],
+ "c": "vn",
+ "area": "north-vietnam",
+ "months": [
+  {
+   "adj": 0,
+   "text": "Cool and often grey, so bring a warm layer. Smog can be bad on some days, so check an air quality app."
+  },
+  {
+   "adj": 0,
+   "text": "Cool and damp. Tet (Lunar New Year) is around 6 February 2027, and many places close for several days."
+  },
+  {
+   "adj": 0,
+   "text": "Mild but very humid, with light drizzle. Good for walking, although clothes dry slowly and views can be hazy."
+  },
+  {
+   "adj": 0,
+   "text": "Warm and still humid, with more rain showers. A good month if you start early in the day."
+  },
+  {
+   "adj": 0,
+   "text": "Summer starts. It is very hot and sticky, so rest indoors at midday."
+  },
+  {
+   "adj": 0,
+   "text": "The hottest month, with heavy rain. Walking outside at midday is hard."
+  },
+  {
+   "adj": 0,
+   "text": "Very hot and wet, with sudden downpours and possible storms. Plan museums and cafes for the middle of the day."
+  },
+  {
+   "adj": 0,
+   "text": "Hot and the rainiest month. Storms can flood streets and stop day trips."
+  },
+  {
+   "adj": 0,
+   "text": "Still hot and rainy, especially early in the month. It gets nicer towards the end."
+  },
+  {
+   "adj": 0,
+   "text": "One of the best months, warm and drier, with softer light. Evenings by the lake are lovely."
+  },
+  {
+   "adj": 0,
+   "text": "Probably the best month: comfortable days and little rain. Book your room early."
+  },
+  {
+   "adj": 0,
+   "text": "Cool and dry, good for walking. Smog can spoil views, so carry a mask."
+  }
+ ],
+ "places": [
+  {
+   "id": "hanoi-old-quarter",
+   "en": "Old Quarter",
+   "he": "הרובע העתיק",
+   "local": "Khu phố cổ Hà Nội",
+   "ll": [
+    21.0344,
+    105.8536
+   ],
+   "address": "Mã Mây, Hoàn Kiếm, Hà Nội",
+   "art": "village",
+   "cats": [
+    "village",
+    "shopping",
+    "food"
+   ],
+   "rank": 1,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "Narrow trade streets full of food, shops and motorbikes",
+   "desc": "A tight net of old streets north of Hoan Kiem lake, where each street once had its own trade. You come to walk, eat on small stools and look into shops. It is crowded and noisy, and it is where many travellers sleep.",
+   "do": [
+    {
+     "t": "Get a little lost",
+     "x": "Walk without a plan and turn into side streets. Save your hotel pin in your map first."
+    },
+    {
+     "t": "Walk to Dong Xuan market",
+     "x": "The big covered market at the north end shows everyday shopping, mostly wholesale goods."
+    },
+    {
+     "t": "Silk on Hang Gai",
+     "x": "This street sells silk and tailoring. The first price is high, so offer much less or choose a fixed price shop."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Pho",
+     "local": "phở",
+     "x": "Sit where many local people are eating and the pot is busy. Point at what you want if words fail."
+    }
+   ],
+   "story": "The street names here often start with Hang, which points to goods: Hang Bac for silver, Hang Gai for silk and hemp. Craftspeople from villages outside the city settled street by street. Some streets still sell the old thing, and many now sell something else.",
+   "best": "Early morning for calm streets, or evening for life. From Friday to Sunday, 19:00-24:00, the area closes to motorbikes and cars.",
+   "tip": "A man may grab your shoe to repair it, or a fruit seller may offer her pole for a photo. Say no and keep walking. Both ask for money afterwards.",
+   "skip": "Cyclo (pedal cart) rides without an agreed price. A fair ride is about ₫100,000 to ₫150,000 for 30 to 45 minutes.",
+   "getThere": "It starts at the north end of Hoan Kiem lake. From the airport, bus 86 (about ₫45,000) or a Grab car (about ₫300,000 to ₫400,000) takes about an hour.",
+   "hours": "Always open",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "Half a day or more",
+   "warn": "Traffic does not stop for you. Cross slowly without sudden moves, and keep your phone away from the road edge.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Vietnam Vibe: האנוי",
+     "url": "https://www.vietnamvibe.co.il/hanoi-guide/",
+     "lang": "he"
+    },
+    {
+     "title": "Intrepid: common scams in Vietnam",
+     "url": "https://www.intrepidtravel.com/adventures/common-scams-in-vietnam/",
+     "lang": "en"
+    },
+    {
+     "title": "VOV: low emission zone from 1 July 2026",
+     "url": "https://vov.vn/xa-hoi/ha-noi-bat-dau-thuc-hien-vung-phat-thai-thap-nguoi-dan-can-chu-y-nhung-gi-post1311177.vov",
+     "lang": "vi"
+    },
+    {
+     "title": "Marc Wiener: מה לעשות בהאנוי",
+     "url": "https://marcwiner.com/he/activites-excursions-hanoi-he/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.vietnamvibe.co.il/hanoi-guide/",
+    "title": "Vietnam Vibe: האנוי"
+   }
+  },
+  {
+   "id": "hanoi-hoan-kiem",
+   "en": "Hoan Kiem Lake and Ngoc Son Temple",
+   "he": "אגם הואן קיאם ומקדש נגוק סון",
+   "local": "Hồ Hoàn Kiếm, Đền Ngọc Sơn",
+   "ll": [
+    21.0307,
+    105.8524
+   ],
+   "address": "Đinh Tiên Hoàng, Hoàn Kiếm, Hà Nội",
+   "art": "lake",
+   "cats": [
+    "water",
+    "temple",
+    "city"
+   ],
+   "rank": 2,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "The lake in the middle, with a red bridge",
+   "desc": "The small lake is the heart of Hanoi and the easiest place to find your way from. A red wooden bridge leads to Ngoc Son Temple on a tiny island. Locals exercise here early, and at weekends the streets around it become a walking zone.",
+   "do": [
+    {
+     "t": "Walk around the lake",
+     "x": "One loop takes about 20 minutes. Go at sunrise to see exercise groups."
+    },
+    {
+     "t": "Cross the red bridge",
+     "x": "The Huc bridge leads to the temple. Cover your shoulders and knees inside."
+    },
+    {
+     "t": "Weekend walking streets",
+     "x": "From Friday 19:00 until Sunday midnight traffic stops, unless heavy rain cancels it."
+    }
+   ],
+   "eat": [],
+   "story": "The name means Lake of the Returned Sword. The legend says that Le Loi, who drove out a Chinese army in the 15th century, got a magic sword. Later a golden turtle rose from this lake and took it back. The small tower in the water remembers the turtle.",
+   "best": "Sunrise for calm, or a weekend evening for the walking streets.",
+   "tip": "Use the lake as your compass. If someone friendly with good English invites you to a tour or a shop, you can simply say no thank you.",
+   "skip": "The temple is small and worth it mainly for the setting. If you are in a hurry, see the bridge and island from the shore.",
+   "getThere": "Walk from anywhere in the Old Quarter. A Grab from West Lake takes about 20 minutes.",
+   "hours": "Lake always open. Temple about 7:00-19:00, later on Friday to Sunday",
+   "closed": null,
+   "closedDays": [],
+   "price": "Lake free. Temple ₫50,000",
+   "time": "1 hour",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Nhân Dân: new fees for Hanoi sights",
+     "url": "https://nhandan.vn/ocop/infographic-muc-phi-tham-quan-moi-cac-danh-lam-thang-canh-di-tich-lich-su-cua-ha-noi-post786339.html",
+     "lang": "vi"
+    },
+    {
+     "title": "East Card: האנוי 2026",
+     "url": "https://eastcardil.co.il/hanoi-all-things-not-to-miss/",
+     "lang": "he"
+    },
+    {
+     "title": "Marc Wiener: מה לעשות בהאנוי",
+     "url": "https://marcwiner.com/he/activites-excursions-hanoi-he/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://nhandan.vn/ocop/infographic-muc-phi-tham-quan-moi-cac-danh-lam-thang-canh-di-tich-lich-su-cua-ha-noi-post786339.html",
+    "title": "Nhân Dân: new fees for Hanoi sights"
+   }
+  },
+  {
+   "id": "hanoi-temple-literature",
+   "en": "Temple of Literature",
+   "he": "מקדש הספרות",
+   "local": "Văn Miếu - Quốc Tử Giám",
+   "ll": [
+    21.0281,
+    105.8357
+   ],
+   "address": "58 Quốc Tử Giám, Đống Đa, Hà Nội",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "history",
+    "garden"
+   ],
+   "rank": 3,
+   "fame": 5,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 70000,
+   "short": "Calm courtyards of Vietnam's first national school",
+   "desc": "A long walled garden with gates, ponds and halls, built to honour Confucius and to train officials. You walk from courtyard to courtyard and see stone tablets on the backs of turtles. Students still come here to wish for good exam results.",
+   "do": [
+    {
+     "t": "Find the stone turtles",
+     "x": "The tablets list scholars who passed the highest exams. Please do not touch the turtles' heads."
+    },
+    {
+     "t": "Evening tour",
+     "x": "On some evenings there is a lit tour with music, about ₫199,000. Book in advance."
+    }
+   ],
+   "eat": [],
+   "story": "The temple was founded in 1070, and six years later a school for the sons of the court was added. In 2026 the city marked 950 years since that school began. Passing its exams could change the life of a whole family.",
+   "best": "At 8:00, before the groups arrive.",
+   "tip": "Cover your shoulders and knees, because staff can turn you away. Take cash, as the ticket office may not accept cards. Last entry is 16:30.",
+   "skip": "The cheap cover-ups sold outside. Bring your own scarf.",
+   "getThere": "About 2 km from the Old Quarter: a Grab car takes about 10 minutes, or walk about 30 minutes.",
+   "hours": "8:00-17:00",
+   "closed": "Some days around Tet",
+   "closedDays": [],
+   "price": "₫70,000, students ₫35,000",
+   "time": "1 to 1.5 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Vietnam Tourism: Văn Miếu, quy định trang phục",
+     "url": "https://www.vietnamtourism.com/vi/van-mieu-o-ha-noi-ve-quy-inh-trang-phuc-va-nhung-gi-can-xem",
+     "lang": "vi"
+    },
+    {
+     "title": "Nhân Dân: new fees for Hanoi sights",
+     "url": "https://nhandan.vn/ocop/infographic-muc-phi-tham-quan-moi-cac-danh-lam-thang-canh-di-tich-lich-su-cua-ha-noi-post786339.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Wandering Daniel: מה עושים בהאנוי",
+     "url": "https://wanderingdaniel.com/%D7%9E%D7%94-%D7%A2%D7%95%D7%A9%D7%99%D7%9D-%D7%91%D7%94%D7%90%D7%A0%D7%95%D7%99/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.vietnamtourism.com/vi/van-mieu-o-ha-noi-ve-quy-inh-trang-phuc-va-nhung-gi-can-xem",
+    "title": "Vietnam Tourism: Văn Miếu, quy định trang phục"
+   }
+  },
+  {
+   "id": "hanoi-mausoleum",
+   "en": "Ho Chi Minh Mausoleum and Ba Dinh",
+   "he": "המאוזוליאום של הו צ׳י מין ובאדין",
+   "local": "Lăng Chủ tịch Hồ Chí Minh",
+   "ll": [
+    21.0369,
+    105.8347
+   ],
+   "address": "1 Hùng Vương, Ba Đình, Hà Nội",
+   "art": "palace",
+   "cats": [
+    "history",
+    "city"
+   ],
+   "rank": 4,
+   "fame": 5,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "The national memorial on a wide ceremonial square",
+   "desc": "A large stone building where the body of Ho Chi Minh, the country's first president, lies. Visitors walk past in a quiet line. Around it are the square, gardens, his stilt house and the small One Pillar Pagoda, so give the whole area a morning.",
+   "do": [
+    {
+     "t": "Walk through the mausoleum",
+     "x": "The visit inside is very short and silent. No photos, no hats, and no hands in pockets."
+    },
+    {
+     "t": "One Pillar Pagoda",
+     "x": "A tiny wooden pagoda standing on one pillar in a pond, just behind the square."
+    },
+    {
+     "t": "Ho Chi Minh's stilt house",
+     "x": "His simple wooden house stands by a pond in the palace gardens. It is closed on Monday afternoons, and at midday, about 11:00-13:30."
+    }
+   ],
+   "eat": [],
+   "story": "On this square, on 2 September 1945, Ho Chi Minh read the declaration of independence. The mausoleum was opened in 1975. Many Vietnamese visitors come from far away and treat the visit with deep respect, so behave as you would at a memorial.",
+   "best": "Arrive by 8:00 on a Tuesday, Wednesday or Thursday, when lines are usually shorter.",
+   "tip": "Cover shoulders and knees. You leave your bag and camera at a counter. It closes about two months a year for care, in 2026 from September to early November, so check the dates.",
+   "skip": "If queues and strict rules are not for you, just see the square and the outside.",
+   "getThere": "About 10 to 15 minutes by Grab from the Old Quarter. Entrance lines start away from the building, so follow the guards.",
+   "hours": "November to March 8:00-11:00, weekends to 11:30. April to October 7:30-10:30, weekends to 11:00",
+   "closed": "Mondays, Fridays and the yearly maintenance weeks",
+   "closedDays": [
+    {
+     "d": 1
+    },
+    {
+     "d": 5
+    }
+   ],
+   "price": "The mausoleum is free. The stilt house gardens next to it cost ₫40,000 for foreigners",
+   "time": "1.5 to 3 hours with the queue",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Tuổi Trẻ: the mausoleum reopens 3 November 2026",
+     "url": "https://tuoitre.vn/lang-bac-mo-cua-tro-lai-phuc-vu-nhan-dan-khach-quoc-te-tu-hom-nay-3-11-10026110223395461.htm",
+     "lang": "vi"
+    },
+    {
+     "title": "East Card: האנוי 2026",
+     "url": "https://eastcardil.co.il/hanoi-all-things-not-to-miss/",
+     "lang": "he"
+    },
+    {
+     "title": "Vietnam Vibe: האנוי",
+     "url": "https://www.vietnamvibe.co.il/hanoi-guide/",
+     "lang": "he"
+    },
+    {
+     "title": "Vietnam Tourism: Lăng Bác, giờ mở cửa và quy định",
+     "url": "https://www.vietnamtourism.com/vi/lang-chu-tich-ho-chi-minh-gio-mo-cua-vao-cua-mien-phi-va-quy",
+     "lang": "vi"
+    },
+    {
+     "title": "Vietnam Discovery: Phủ Chủ tịch",
+     "url": "https://vietnamdiscovery.com/vi/hanoi/attractions/presidential-palace/",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://tuoitre.vn/lang-bac-mo-cua-tro-lai-phuc-vu-nhan-dan-khach-quoc-te-tu-hom-nay-3-11-10026110223395461.htm",
+    "title": "Tuổi Trẻ: the mausoleum reopens 3 November 2026"
+   }
+  },
+  {
+   "id": "hanoi-train-street",
+   "en": "Train Street",
+   "he": "רחוב הרכבת",
+   "local": "Phố đường tàu Trần Phú - Phùng Hưng",
+   "ll": [
+    21.0298,
+    105.8435
+   ],
+   "address": "5 Trần Phú, Hoàn Kiếm, Hà Nội",
+   "art": "train",
+   "cats": [
+    "city",
+    "cafe"
+   ],
+   "rank": 5,
+   "fame": 5,
+   "fit": 2,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "Cafes beside live tracks, with changing rules",
+   "desc": "A very narrow street where a working railway passes close to the doors of houses and cafes. People come for the photo and for the moment the train goes by. Police have closed it several times, so it may be blocked when you arrive.",
+   "do": [
+    {
+     "t": "Ask before you go",
+     "x": "Ask your hotel that day whether it is open and whether any train is expected."
+    },
+    {
+     "t": "Sit in a cafe",
+     "x": "Order a drink, ask its price first, and move against the wall when staff tell you."
+    }
+   ],
+   "eat": [],
+   "story": "The French built this line in colonial times, and homes for railway workers later grew right up to the rails. Tourists discovered it, and in 2019 the city closed it after crowds forced a train to change route. Since then it has opened and closed again and again.",
+   "best": "Daytime on a weekday. Do not build an evening around it.",
+   "tip": "In February 2026 the city and the ministry agreed to run fewer trains here, but it is not clear when that starts. Do not trust timetables you find online.",
+   "skip": "If it is closed or you have only one day, leave it out. It looks good in photos, but there is not much more to it.",
+   "getThere": "About 15 to 20 minutes on foot west from Hoan Kiem lake, or a few minutes by Grab.",
+   "hours": "No official hours",
+   "closed": "Not officially approved. Police can clear it at any time",
+   "closedDays": [],
+   "price": "No ticket. You pay for a drink",
+   "time": "30 to 60 minutes",
+   "warn": "Do not go around barriers or stand on the rails. Touts may lead you in through side ways, and people have been hurt by trains here.",
+   "why": null,
+   "sources": [
+    {
+     "title": "VnExpress: cafe owner fined, January 2026",
+     "url": "https://vnexpress.net/chu-quan-ca-phe-duong-tau-bi-phat-vi-de-khach-ngoi-sat-duong-ray-5010511.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Sức khỏe & Đời sống: two train streets, March 2026",
+     "url": "https://suckhoedoisong.vn/hai-pho-duong-tau-tai-ha-noi-noi-rao-chan-cho-lai-mo-tu-do-169260308164450518.htm",
+     "lang": "vi"
+    },
+    {
+     "title": "Hanoi Authority: Train Street",
+     "url": "https://hanoiauthority.com/en/attractions/hanoi-train-street",
+     "lang": "en"
+    },
+    {
+     "title": "Ynet: וייטנאם",
+     "url": "https://www.ynet.co.il/vacation/worldtrips/article/ryn983jlbg",
+     "lang": "he"
+    },
+    {
+     "title": "VOV: giảm tần suất tàu qua phố đường tàu, 25/2/2026",
+     "url": "https://vov.vn/xa-hoi/ha-noi-giam-tan-xuat-tau-qua-pho-ca-phe-duong-tau-dung-tau-hang-noi-do-post1271185.vov",
+     "lang": "vi"
+    },
+    {
+     "title": "Vietnam by Region: Train Street, December 2026",
+     "url": "https://vietnambyregion.com/north/hanoi-train-street/",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://vnexpress.net/chu-quan-ca-phe-duong-tau-bi-phat-vi-de-khach-ngoi-sat-duong-ray-5010511.html",
+    "title": "VnExpress: cafe owner fined, January 2026"
+   }
+  },
+  {
+   "id": "hanoi-hoa-lo",
+   "en": "Hoa Lo Prison",
+   "he": "בית הכלא הואה לו",
+   "local": "Di tích Nhà tù Hỏa Lò",
+   "ll": [
+    21.0253,
+    105.8465
+   ],
+   "address": "1 Hỏa Lò, Hoàn Kiếm, Hà Nội",
+   "art": "museum",
+   "cats": [
+    "history",
+    "museum"
+   ],
+   "rank": 6,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 50000,
+   "short": "A colonial prison, now a serious history museum",
+   "desc": "The French built this prison for Vietnamese who opposed their rule, and part of it is still standing. You walk through cells and rooms with objects and stories. A later section is about American pilots held here. It is heavy and worth your time.",
+   "do": [
+    {
+     "t": "Follow the route",
+     "x": "Signs are in Vietnamese and English. Read slowly in the first rooms, where the story begins."
+    },
+    {
+     "t": "Night tour",
+     "x": "There is an evening tour with acting and candlelight. Book ahead and check days and price at hoalo.vn."
+    }
+   ],
+   "eat": [],
+   "story": "The American prisoners gave the place the ironic name Hanoi Hilton. One of them was John McCain, later a US senator. The museum tells the story from the Vietnamese side, and other accounts of how the pilots were treated are very different.",
+   "best": "At 8:00, when there is usually no queue.",
+   "tip": "Give it at least an hour. It is close to the Women's Museum, so you can do both on the same morning.",
+   "skip": "If scenes of punishment upset you a lot, choose the Women's Museum instead.",
+   "getThere": "About 15 minutes on foot southwest of Hoan Kiem lake, or a short Grab ride.",
+   "hours": "8:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫50,000, students usually pay half",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Hỏa Lò official site",
+     "url": "https://hoalo.vn/",
+     "lang": "vi"
+    },
+    {
+     "title": "Nhân Dân: new fees for Hanoi sights",
+     "url": "https://nhandan.vn/ocop/infographic-muc-phi-tham-quan-moi-cac-danh-lam-thang-canh-di-tich-lich-su-cua-ha-noi-post786339.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Brief Vietnam: Hoa Lo",
+     "url": "https://briefvietnam.net/blog/nha-tu-hoa-lo-gia-ve/",
+     "lang": "vi"
+    },
+    {
+     "title": "East Card: האנוי 2026",
+     "url": "https://eastcardil.co.il/hanoi-all-things-not-to-miss/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://hoalo.vn/",
+    "title": "Hỏa Lò official site"
+   }
+  },
+  {
+   "id": "hanoi-water-puppets",
+   "en": "Thang Long Water Puppet Theatre",
+   "he": "תיאטרון בובות המים תאנג לונג",
+   "local": "Nhà hát Múa rối Thăng Long",
+   "ll": [
+    21.0317,
+    105.8533
+   ],
+   "address": "57B Đinh Tiên Hoàng, Hoàn Kiếm, Hà Nội",
+   "art": "spring",
+   "cats": [
+    "workshop"
+   ],
+   "rank": 7,
+   "fame": 5,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 100000,
+   "short": "Puppets dancing on water, with live music",
+   "desc": "A show in which wooden puppets move on a pool while the puppeteers stand hidden in the water. A small band plays and sings. The scenes show farm life and legends, so you can follow without the language. It is short and next to the lake.",
+   "do": [
+    {
+     "t": "Pick a seat",
+     "x": "Front rows see details best but can get splashed. Middle rows are a good choice."
+    },
+    {
+     "t": "Watch the band",
+     "x": "The musicians sit at the side of the stage and give the puppets their voices."
+    }
+   ],
+   "eat": [],
+   "story": "Water puppetry grew in the villages of the Red River delta, where flooded rice fields and village ponds made a natural stage. Farmers performed after work and at festivals. The water hides the long poles and strings, which is why the puppets seem to move alone.",
+   "best": "A 16:10 or 17:20 show often has seats on the same day. Evening shows sell out first.",
+   "tip": "Buy at the box office and check the time before you pay. A photo ticket costs ₫20,000 extra. The seats are tight.",
+   "skip": "If you expect a big modern show, you may be bored. It is simple and traditional.",
+   "getThere": "At the northeast corner of Hoan Kiem lake. On weekend evenings cars cannot reach the door, so walk the last part.",
+   "hours": "Shows 16:10, 17:20, 18:30, 20:00, and on Sunday also 9:30, 11:00, 14:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫100,000 to ₫200,000",
+   "time": "About 50 minutes",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Vietnam Tourism: Thang Long water puppets",
+     "url": "https://www.vietnamtourism.com/en/thang-long-water-puppet-theatre-in-hanoi-showtimes-tickets-and-how-long-it-lasts",
+     "lang": "en"
+    },
+    {
+     "title": "Marc Wiener: מה לעשות בהאנוי",
+     "url": "https://marcwiner.com/he/activites-excursions-hanoi-he/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.vietnamtourism.com/en/thang-long-water-puppet-theatre-in-hanoi-showtimes-tickets-and-how-long-it-lasts",
+    "title": "Vietnam Tourism: Thang Long water puppets"
+   }
+  },
+  {
+   "id": "hanoi-west-lake",
+   "en": "West Lake and Tran Quoc Pagoda",
+   "he": "אגם המערב ופגודת טראן קואוק",
+   "local": "Hồ Tây, Chùa Trấn Quốc",
+   "ll": [
+    21.0479,
+    105.8369
+   ],
+   "address": "46 Thanh Niên, Tây Hồ, Hà Nội",
+   "art": "lake",
+   "cats": [
+    "water",
+    "temple",
+    "cafe"
+   ],
+   "rank": 8,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "A big lake, an old pagoda and calm cafes",
+   "desc": "The largest lake in the city, with a path and road around it. Tran Quoc, a tall red pagoda on a small spit of land, is the main sight. The Tay Ho side has cafes and foreign residents. Come when you need air and space.",
+   "do": [
+    {
+     "t": "Visit Tran Quoc",
+     "x": "Cover shoulders and knees. It usually closes around midday, so check the time."
+    },
+    {
+     "t": "Cycle part of the loop",
+     "x": "The full way round is about 17 km. Go before 8:00, when traffic is lighter."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Pho cuon",
+     "local": "phở cuốn",
+     "x": "Rice noodle rolls with beef, in the Truc Bach area beside the lake."
+    }
+   ],
+   "story": "Tran Quoc is often called the oldest pagoda in Hanoi, with roots in the 6th century. It first stood by the Red River, and in the 17th century it was moved to this spot when the river bank was wearing away. Its name means protecting the nation.",
+   "best": "Late afternoon for sunset over the water.",
+   "tip": "Chabad is on the lake's east side at 98 To Ngoc Van, if you want kosher food or a Shabbat meal.",
+   "skip": "Do not try to walk the whole lake in the heat.",
+   "getThere": "About 10 to 15 minutes by Grab from the Old Quarter.",
+   "hours": "Pagoda about 7:30-11:00 and 13:30-17:00, sometimes longer. Come well before closing",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "2 hours to half a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Luhanh Vietnam: Hanoi ticket prices 2026",
+     "url": "https://luhanhvietnam.com.vn/du-lich/cap-nhat-gia-ve-tham-quan-cac-diem-o-ha-noi-2026.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Marc Wiener: מה לעשות בהאנוי",
+     "url": "https://marcwiner.com/he/activites-excursions-hanoi-he/",
+     "lang": "he"
+    },
+    {
+     "title": "בית חב״ד האנוי",
+     "url": "https://chabadvietnam.co.il/BranchHanoi",
+     "lang": "he"
+    },
+    {
+     "title": "Vietnam Tourism: Tran Quoc Pagoda",
+     "url": "https://www.vietnamtourism.com/en/tran-quoc-pagoda-in-hanoi-opening-hours-dress-code-and-what-to-see",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://luhanhvietnam.com.vn/du-lich/cap-nhat-gia-ve-tham-quan-cac-diem-o-ha-noi-2026.html",
+    "title": "Luhanh Vietnam: Hanoi ticket prices 2026"
+   }
+  },
+  {
+   "id": "hanoi-ethnology",
+   "en": "Vietnam Museum of Ethnology",
+   "he": "מוזיאון האתנולוגיה של וייטנאם",
+   "local": "Bảo tàng Dân tộc học Việt Nam",
+   "ll": [
+    21.0403,
+    105.7987
+   ],
+   "address": "Đường Nguyễn Văn Huyên, Nghĩa Đô, Hà Nội",
+   "art": "museum",
+   "cats": [
+    "museum",
+    "village"
+   ],
+   "rank": 9,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 40000,
+   "short": "Vietnam's 54 peoples, with real houses outside",
+   "desc": "Indoor halls show clothes, tools and rituals of the country's 54 ethnic groups. The garden has full-size traditional houses that you can enter. It is the best preparation before a trip to the mountains in the north or the highlands.",
+   "do": [
+    {
+     "t": "Climb into the houses",
+     "x": "Go up the ladders of the stilt houses in the garden. Remove shoes where asked."
+    },
+    {
+     "t": "Clothes and textiles",
+     "x": "Compare weaving and embroidery styles, which helps you later when shopping in mountain markets."
+    }
+   ],
+   "eat": [],
+   "story": "The Kinh, or Viet, are most of the population, but many of the other groups live in the mountains with their own languages and house styles. The houses in the garden were built to show these differences at real size, something a photo cannot do.",
+   "best": "A dry weekday morning, so you can enjoy the garden.",
+   "tip": "Take cash. Calling a Grab back to town can take longer than coming, so order it a bit early.",
+   "skip": "If you have only one day in Hanoi, it is too far.",
+   "getThere": "About 7 to 8 km west of Hoan Kiem lake. A Grab car takes 20 to 30 minutes, about ₫80,000 to ₫130,000.",
+   "hours": "8:30-17:30",
+   "closed": "Mondays and Tet",
+   "closedDays": [
+    {
+     "d": 1
+    }
+   ],
+   "price": "₫40,000, students ₫20,000",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Vietnam Museum of Ethnology official site",
+     "url": "https://vme-en.vass.gov.vn/",
+     "lang": "en"
+    },
+    {
+     "title": "Vietnam Tourism: Museum of Ethnology",
+     "url": "https://www.vietnamtourism.com/en/vietnam-museum-of-ethnology-in-hanoi-tickets-opening-hours-and-what-not-to-miss",
+     "lang": "en"
+    },
+    {
+     "title": "Wandering Daniel: מה עושים בהאנוי",
+     "url": "https://wanderingdaniel.com/%D7%9E%D7%94-%D7%A2%D7%95%D7%A9%D7%99%D7%9D-%D7%91%D7%94%D7%90%D7%A0%D7%95%D7%99/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://vme-en.vass.gov.vn/",
+    "title": "Vietnam Museum of Ethnology official site"
+   }
+  },
+  {
+   "id": "hanoi-night-food",
+   "en": "Ta Hien and the weekend night market",
+   "he": "רחוב טא הייאן ושוק הלילה",
+   "local": "Phố bia Tạ Hiện, chợ đêm phố cổ",
+   "ll": [
+    21.0346,
+    105.8523
+   ],
+   "address": "Phố Tạ Hiện, Hoàn Kiếm, Hà Nội",
+   "art": "night",
+   "cats": [
+    "food",
+    "night"
+   ],
+   "rank": 10,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "Low stools, fresh beer and street food after dark",
+   "desc": "In the evening the middle of the Old Quarter fills with tiny tables and grills. Ta Hien is the beer street, and at weekends a night market runs towards Dong Xuan. It is easy to eat alone here, because everyone sits close together.",
+   "do": [
+    {
+     "t": "Try bia hoi",
+     "x": "Light fresh beer brewed daily and very cheap. Ask the price before the first glass."
+    },
+    {
+     "t": "Stroll the night market",
+     "x": "Cheap clothes, souvenirs and snacks on weekend evenings. Bargain, and keep your bag in front."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Bun cha",
+     "local": "bún chả",
+     "x": "Grilled pork with noodles and herbs, the classic Hanoi plate."
+    }
+   ],
+   "story": "Bia hoi became part of daily life in northern Vietnam as a cheap beer poured straight from kegs and drunk on the pavement. It has little alcohol and is made to be finished the same day. Office workers and grandfathers sit on the same low plastic stools.",
+   "best": "Friday to Sunday after 19:00, when the area is closed to traffic.",
+   "tip": "Watch your glass, especially after 1:00. Leave when you like and take a Grab from a street outside the closed zone.",
+   "skip": "Ta Hien itself if pushy bar staff and loud music annoy you. The side streets are calmer.",
+   "getThere": "In the Old Quarter, about 10 minutes on foot north of Hoan Kiem lake.",
+   "hours": "Busiest from about 19:00 to 23:00",
+   "closed": "Night market runs only Friday to Sunday",
+   "closedDays": [],
+   "price": "Free to walk. Food and drink paid at each stall",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Vietnam Tourism: safety guide for women",
+     "url": "https://www.vietnamtourism.com/en/vietnam-solo-travel-2026-a-safety-guide-for-first-time-women",
+     "lang": "en"
+    },
+    {
+     "title": "למטייל וייטנאם: האנוי 2026",
+     "url": "https://lametayel-vietnam.com/destinations/%D7%94%D7%90%D7%A0%D7%95%D7%99/",
+     "lang": "he"
+    },
+    {
+     "title": "East Card: האנוי 2026",
+     "url": "https://eastcardil.co.il/hanoi-all-things-not-to-miss/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.vietnamtourism.com/en/vietnam-solo-travel-2026-a-safety-guide-for-first-time-women",
+    "title": "Vietnam Tourism: safety guide for women"
+   }
+  },
+  {
+   "id": "hanoi-egg-coffee",
+   "en": "Cafe Giang and egg coffee",
+   "he": "קפה ג׳יאנג וקפה ביצים",
+   "local": "Cà phê Giảng",
+   "ll": [
+    21.0335,
+    105.8545
+   ],
+   "address": "39 Nguyễn Hữu Huân, Hoàn Kiếm, Hà Nội",
+   "art": "cafe",
+   "cats": [
+    "cafe"
+   ],
+   "rank": 11,
+   "fame": 4,
+   "fit": 5,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 35000,
+   "short": "The old family cafe known for egg coffee",
+   "desc": "A narrow passage leads to a simple cafe on several floors with low wooden stools. It is known as the place where egg coffee began. The drink is strong coffee under a sweet, thick foam of egg yolk. A small, cheap and very Hanoi break.",
+   "do": [
+    {
+     "t": "Order it hot first",
+     "x": "The hot cup sits in a bowl of warm water. Stir a little from the bottom or eat the foam with a spoon."
+    },
+    {
+     "t": "Find the entrance",
+     "x": "Look for the number and the narrow corridor, then go upstairs if the ground floor is full."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Egg coffee",
+     "local": "cà phê trứng",
+     "x": "Tastes like a dessert. If you do not like it, try coconut coffee somewhere else."
+    }
+   ],
+   "story": "The usual story goes that Nguyen Van Giang worked as a bartender at the Metropole hotel in the 1940s, when fresh milk was hard to get. He whisked egg yolk instead. His family still runs the cafe that carries his name.",
+   "best": "Mid-morning or mid-afternoon, when it is less packed.",
+   "tip": "The egg is only lightly cooked by the hot coffee. If raw egg worries you, order something else.",
+   "skip": "If there is a long wait, many other Hanoi cafes make egg coffee too.",
+   "getThere": "In the east of the Old Quarter, a few minutes on foot from Hoan Kiem lake.",
+   "hours": "About 7:00-22:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ₫35,000 or a bit more",
+   "time": "30 to 45 minutes",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Marc Wiener: מה לעשות בהאנוי",
+     "url": "https://marcwiner.com/he/activites-excursions-hanoi-he/",
+     "lang": "he"
+    },
+    {
+     "title": "Wandering Daniel: מה עושים בהאנוי",
+     "url": "https://wanderingdaniel.com/%D7%9E%D7%94-%D7%A2%D7%95%D7%A9%D7%99%D7%9D-%D7%91%D7%94%D7%90%D7%A0%D7%95%D7%99/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://marcwiner.com/he/activites-excursions-hanoi-he/",
+    "title": "Marc Wiener: מה לעשות בהאנוי"
+   }
+  },
+  {
+   "id": "hanoi-womens-museum",
+   "en": "Vietnamese Women's Museum",
+   "he": "מוזיאון הנשים של וייטנאם",
+   "local": "Bảo tàng Phụ nữ Việt Nam",
+   "ll": [
+    21.0234,
+    105.8516
+   ],
+   "address": "36 Lý Thường Kiệt, Hoàn Kiếm, Hà Nội",
+   "art": "museum",
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "rank": 12,
+   "fame": 3,
+   "fit": 5,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 40000,
+   "short": "Family, war, work and dress through women's lives",
+   "desc": "Several clear floors about women in Vietnam: marriage and birth customs, their part in the wars, and clothes and crafts of many peoples. It is calm and well explained. A very good choice for a woman travelling alone who wants to understand the country.",
+   "do": [
+    {
+     "t": "Take the audio guide",
+     "x": "It adds personal stories behind the objects and lets you go at your own pace."
+    },
+    {
+     "t": "Women street sellers",
+     "x": "Look for the part about women who sell from baskets and bicycles. You will see them differently outside."
+    }
+   ],
+   "eat": [],
+   "story": "Among the people honoured here are mothers who lost several children or their husbands in the wars, and who received the title Heroic Mother. Their portraits and small belongings make the history of the 20th century feel close and personal.",
+   "best": "Any time, and especially on a rainy or very hot afternoon.",
+   "tip": "Some call it the best museum in Hanoi. Allow about an hour and a half.",
+   "skip": null,
+   "getThere": "About 10 to 15 minutes on foot south of Hoan Kiem lake.",
+   "hours": "8:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫40,000",
+   "time": "About 1.5 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Vietnam Tourism: Women's Museum",
+     "url": "https://www.vietnamtourism.com/en/places/hanoi/vietnamese-womens-museum",
+     "lang": "en"
+    },
+    {
+     "title": "Marc Wiener: מה לעשות בהאנוי",
+     "url": "https://marcwiner.com/he/activites-excursions-hanoi-he/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.vietnamtourism.com/en/places/hanoi/vietnamese-womens-museum",
+    "title": "Vietnam Tourism: Women's Museum"
+   }
+  },
+  {
+   "id": "hanoi-french-quarter",
+   "en": "French Quarter and Opera House",
+   "he": "הרובע הצרפתי ובית האופרה",
+   "local": "Khu phố Pháp, Nhà hát Lớn Hà Nội",
+   "ll": [
+    21.0243,
+    105.8576
+   ],
+   "address": "1 Tràng Tiền, Hoàn Kiếm, Hà Nội",
+   "art": "city",
+   "cats": [
+    "city",
+    "history"
+   ],
+   "rank": 13,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "Wide avenues and grand buildings from colonial times",
+   "desc": "South and east of the lake the streets become wide, with yellow villas, old hotels and the Opera House at the end of Trang Tien. It is an easy walk for photos and coffee. The Opera House is closed for restoration, so you see it from outside only.",
+   "do": [
+    {
+     "t": "Walk Trang Tien street",
+     "x": "Start at the lake and finish at the square in front of the Opera House."
+    },
+    {
+     "t": "History museum nearby",
+     "x": "The National History Museum is behind the Opera House, with entry about ₫40,000."
+    }
+   ],
+   "eat": [],
+   "story": "The Opera House was built in the early 20th century under French rule, with the Paris opera as its model. In 2026 it closed to visitors and shows, and work on a large restoration officially began on 24 December. The owners aim to finish in 2027.",
+   "best": "Late afternoon, when the walls turn warm yellow.",
+   "tip": "Check whether the Opera House has reopened before you plan a show there. The front may be covered during the work.",
+   "skip": "Do not make a special trip if old European buildings do not interest you.",
+   "getThere": "About 10 to 15 minutes on foot southeast of Hoan Kiem lake.",
+   "hours": "Streets always open",
+   "closed": "Opera House closed for restoration since 2026",
+   "closedDays": [],
+   "price": "Free to walk",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Báo Quốc tế: Opera House restoration begins",
+     "url": "https://baoquocte.vn/nha-hat-lon-ha-noi-buoc-vao-dot-tu-bo-quy-mo-lon-485437.html",
+     "lang": "vi"
+    },
+    {
+     "title": "VietnamTour: Hanoi Opera House",
+     "url": "https://vietnamtour.in/hanoi-opera-house/",
+     "lang": "en"
+    },
+    {
+     "title": "Luhanh Vietnam: Hanoi ticket prices 2026",
+     "url": "https://luhanhvietnam.com.vn/du-lich/cap-nhat-gia-ve-tham-quan-cac-diem-o-ha-noi-2026.html",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://baoquocte.vn/nha-hat-lon-ha-noi-buoc-vao-dot-tu-bo-quy-mo-lon-485437.html",
+    "title": "Báo Quốc tế: Opera House restoration begins"
+   }
+  },
+  {
+   "id": "hanoi-citadel",
+   "en": "Imperial Citadel of Thang Long",
+   "he": "המצודה הקיסרית תאנג לונג",
+   "local": "Hoàng thành Thăng Long",
+   "ll": [
+    21.0352,
+    105.8403
+   ],
+   "address": "19C Hoàng Diệu, Ba Đình, Hà Nội",
+   "art": "palace",
+   "cats": [
+    "palace",
+    "history"
+   ],
+   "rank": 14,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 100000,
+   "short": "A thousand years of rulers in one quiet site",
+   "desc": "The seat of Vietnamese rulers for many centuries, now a UNESCO site. You see a large gate, lawns, dug up foundations and an underground command room from the war. Much of the old palace is gone, so read the signs or take a guide.",
+   "do": [
+    {
+     "t": "Climb the Doan Mon gate",
+     "x": "From the top you look along the old central line of the citadel."
+    },
+    {
+     "t": "Go down to the bunker",
+     "x": "The underground rooms where war plans were made are the part many visitors remember."
+    }
+   ],
+   "eat": [],
+   "story": "In 1010 King Ly Thai To moved his capital here and, according to the story, saw a dragon rise. He named the city Thang Long, rising dragon. Later dynasties built on top of each other, so digging here finds layer under layer of palaces.",
+   "best": "A cool dry morning, as much of the site is open air.",
+   "tip": "It combines well with the mausoleum, which is a short walk away. Go to the mausoleum first, because it closes before noon.",
+   "skip": "If you want a complete palace to walk through, you will be disappointed.",
+   "getThere": "About 10 minutes by Grab from the Old Quarter.",
+   "hours": "8:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫100,000, students usually pay half",
+   "time": "1.5 to 2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Thang Long Citadel official site",
+     "url": "https://hoangthanhthanglong.vn/",
+     "lang": "vi"
+    },
+    {
+     "title": "Nhân Dân: new fees for Hanoi sights",
+     "url": "https://nhandan.vn/ocop/infographic-muc-phi-tham-quan-moi-cac-danh-lam-thang-canh-di-tich-lich-su-cua-ha-noi-post786339.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Marc Wiener: מה לעשות בהאנוי",
+     "url": "https://marcwiner.com/he/activites-excursions-hanoi-he/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://hoangthanhthanglong.vn/",
+    "title": "Thang Long Citadel official site"
+   }
+  },
+  {
+   "id": "hanoi-long-bien",
+   "en": "Long Bien Bridge",
+   "he": "גשר לונג ביין",
+   "local": "Cầu Long Biên",
+   "ll": [
+    21.0418,
+    105.8545
+   ],
+   "address": "Cầu Long Biên, Hoàn Kiếm, Hà Nội",
+   "art": "city",
+   "cats": [
+    "city",
+    "history"
+   ],
+   "rank": 15,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    1,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "An old iron bridge over the Red River",
+   "desc": "A long rusty bridge with a railway in the middle and narrow lanes for motorbikes and walkers. You walk a part of it to see the river, fields below and trains. It feels like old Hanoi, but the footpath is narrow and uneven.",
+   "do": [
+    {
+     "t": "Walk out and back",
+     "x": "You do not need to cross it all. About an hour is enough for a good part."
+    },
+    {
+     "t": "Morning market traffic",
+     "x": "At dawn watch sellers bring goods into the city on motorbikes."
+    }
+   ],
+   "eat": [],
+   "story": "The French built the bridge between 1898 and 1902. In the war it was bombed more than once and repaired each time, so some parts look different from others. For many people in Hanoi it stands for a city that keeps going.",
+   "best": "Sunrise, or late afternoon for sunset over the city.",
+   "tip": "The bridge was repaired and reopened in May 2026, with new slabs on the footpath. Wear closed shoes.",
+   "skip": "If heights scare you, do not go, because you can see down through gaps.",
+   "getThere": "About 15 minutes on foot north of the Old Quarter, near Dong Xuan market and Long Bien station.",
+   "hours": "Always open",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "About 1 hour",
+   "warn": "Motorbikes pass very close and fast. Stay on the walking side and hold your phone firmly.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Marc Wiener: מה לעשות בהאנוי",
+     "url": "https://marcwiner.com/he/activites-excursions-hanoi-he/",
+     "lang": "he"
+    },
+    {
+     "title": "Luhanh Vietnam: Hanoi ticket prices 2026",
+     "url": "https://luhanhvietnam.com.vn/du-lich/cap-nhat-gia-ve-tham-quan-cac-diem-o-ha-noi-2026.html",
+     "lang": "vi"
+    },
+    {
+     "title": "VOV: thông xe cầu Long Biên, 28/5/2026",
+     "url": "https://vov.vn/xa-hoi/chinh-thuc-thong-xe-cau-long-bien-sau-2-thang-sua-chua-post1295600.vov",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://marcwiner.com/he/activites-excursions-hanoi-he/",
+    "title": "Marc Wiener: מה לעשות בהאנוי"
+   }
+  },
+  {
+   "id": "hanoi-bat-trang",
+   "en": "Bat Trang pottery village",
+   "he": "כפר הקדרות באט טראנג",
+   "local": "Làng gốm Bát Tràng",
+   "ll": [
+    20.973,
+    105.9162
+   ],
+   "address": "Thôn 5, Bát Tràng, Hà Nội",
+   "art": "village",
+   "cats": [
+    "workshop",
+    "village",
+    "shopping"
+   ],
+   "rank": 16,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "Pottery shops, a wheel to try, a bold museum",
+   "desc": "A village across the Red River that has made ceramics for centuries. You walk old lanes, see workshops, buy bowls and cups and try the wheel yourself. The pottery museum is a striking curved building. It is the easiest craft village to visit alone.",
+   "do": [
+    {
+     "t": "Try the pottery wheel",
+     "x": "About an hour of making your own piece. It usually costs ₫150,000 or more."
+    },
+    {
+     "t": "Pottery museum",
+     "x": "Entry is about ₫80,000 and does not include the workshop. It is usually open 8:00-17:30."
+    },
+    {
+     "t": "Old village lanes",
+     "x": "Leave the big shops and walk inwards to the narrow lanes and old houses."
+    }
+   ],
+   "eat": [],
+   "story": "Potters have worked here for more than 500 years, helped by the river that carried clay and finished goods. For a long time the kilns burned wood and coal. Many families still pass the skill from parents to children, now with cleaner kilns in many workshops.",
+   "best": "A dry weekday morning.",
+   "tip": "Prices are usually better than in Old Quarter shops. Van Phuc silk village is a separate trip, southwest of the centre.",
+   "skip": "Buying large fragile things, unless you have a plan for getting them to Korea.",
+   "getThere": "About 13 km from the centre. Take city bus 47A from Long Bien, or a Grab car, about 30 to 45 minutes.",
+   "hours": "Shops and lanes by day. Museum about 8:00-17:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Village free. Museum about ₫80,000",
+   "time": "Half a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Marc Wiener: מה לעשות בהאנוי",
+     "url": "https://marcwiner.com/he/activites-excursions-hanoi-he/",
+     "lang": "he"
+    },
+    {
+     "title": "Luhanh Vietnam: Hanoi ticket prices 2026",
+     "url": "https://luhanhvietnam.com.vn/du-lich/cap-nhat-gia-ve-tham-quan-cac-diem-o-ha-noi-2026.html",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://marcwiner.com/he/activites-excursions-hanoi-he/",
+    "title": "Marc Wiener: מה לעשות בהאנוי"
+   }
+  },
+  {
+   "id": "hanoi-perfume-pagoda",
+   "en": "Perfume Pagoda",
+   "he": "פגודת הבושם",
+   "local": "Chùa Hương",
+   "ll": [
+    20.609,
+    105.7796
+   ],
+   "address": "Bến đò Yến Vĩ, Hương Sơn, Mỹ Đức, Hà Nội",
+   "art": "mountain",
+   "cats": [
+    "temple",
+    "water",
+    "mountain"
+   ],
+   "rank": 17,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 230000,
+   "short": "Rowing boats, steep steps and a cave shrine",
+   "desc": "A group of temples in limestone hills south of Hanoi. A woman or man rows you along the Yen stream for about an hour, then you climb or ride a cable car to Huong Tich cave. It is a long full day, beautiful when calm and very crowded in pilgrimage season.",
+   "do": [
+    {
+     "t": "Row on the Yen stream",
+     "x": "Sit low, wear the life jacket and enjoy the hills. Motor boats are not allowed."
+    },
+    {
+     "t": "Huong Tich cave",
+     "x": "Walk up the steep stone path or take the cable car, ₫260,000 return in 2026. For 2027 it may be ₫300,000, so check."
+    }
+   ],
+   "eat": [],
+   "story": "Pilgrims have come to these hills for centuries to pray to Quan Am, the Buddhist figure of mercy, often asking for children or good luck. The spring festival begins after Tet and lasts into the third lunar month. In 2027 it opens on 11 February.",
+   "best": "A weekday from October to December, or late spring after the crowds.",
+   "tip": "Boats take about six people, so alone it is easier to join a tour or share. Agree on the price and any tip before you get in.",
+   "skip": "Do not go on festival weekends, or if steps or long sitting are hard for you.",
+   "getThere": "About 60 km. A tour or car takes about 1.5 hours. By bus: line 211 from My Dinh to Te Tieu, then a motorbike taxi.",
+   "hours": "Daytime. Leave Hanoi early",
+   "closed": null,
+   "closedDays": [],
+   "price": "2026: entry and boat ₫230,000, cable car extra",
+   "time": "A full day",
+   "warn": "Some visitors complain of pressure for extra money on boats. Keep small cash and stay polite but firm.",
+   "why": "Festival crowds fill February to April, so autumn is much calmer",
+   "sources": [
+    {
+     "title": "VnExpress: Chùa Hương guide",
+     "url": "https://vnexpress.net/cam-nang-du-lich-chua-huong-5039763.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Linh Địa: prices and boats",
+     "url": "https://linhdia.vn/blog/di-chua-huong-gia-ve-cap-treo",
+     "lang": "vi"
+    },
+    {
+     "title": "Marc Wiener: מה לעשות בהאנוי",
+     "url": "https://marcwiner.com/he/activites-excursions-hanoi-he/",
+     "lang": "he"
+    },
+    {
+     "title": "VietnamPlus: giá cáp treo Chùa Hương 2027",
+     "url": "https://www.vietnamplus.vn/ha-noi-de-nghi-giu-nguyen-gia-ve-cap-treo-chua-huong-mua-le-hoi-2027-post1156333.vnp",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://vnexpress.net/cam-nang-du-lich-chua-huong-5039763.html",
+    "title": "VnExpress: Chùa Hương guide"
+   }
+  },
+  {
+   "id": "hanoi-van-phuc",
+   "en": "Van Phuc silk village",
+   "he": "כפר המשי ואן פוק",
+   "local": "Làng lụa Vạn Phúc",
+   "ll": [
+    20.9798,
+    105.7742
+   ],
+   "address": "Phố Lụa, Vạn Phúc, Hà Đông, Hà Nội",
+   "art": "village",
+   "cats": [
+    "shopping",
+    "village",
+    "workshop"
+   ],
+   "rank": 18,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": null,
+   "short": "Looms and silk shops, reachable by metro",
+   "desc": "An old weaving village that is now part of the city. A silk street with many stalls leads to workshops, a village hall and a pagoda. You can watch looms work and buy scarves or cloth. Come if you like fabric, not if you expect a quiet countryside village.",
+   "do": [
+    {
+     "t": "Watch the looms",
+     "x": "Walk past the shops to a workshop where you can see thread being wound and cloth being woven. Ask before taking photos."
+    },
+    {
+     "t": "Check the silk",
+     "x": "Real silk feels smooth but not slippery and creases softly. A scarf under ₫200,000 is probably not real silk."
+    }
+   ],
+   "eat": [],
+   "story": "Local temple records link the village's silk to a woman called A La De Nuong, honoured as its protector, around the 9th century. In the early 20th century the silk was shown at fairs in Marseille and Paris. In 2023 the weaving became national heritage.",
+   "best": "A weekday, mid-morning, when workshops are working.",
+   "tip": "Many stalls also sell polyester and mixes. Ask what the fabric is, compare a few shops and bargain politely.",
+   "skip": "If you are not buying fabric and have only two days in Hanoi, leave it out.",
+   "getThere": "Take metro line 2A from Cat Linh to Ha Dong station, then walk about 15 minutes. A Grab from the Old Quarter is about ₫150,000 to ₫200,000.",
+   "hours": "About 8:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free to walk in",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Local Vietnam: Van Phuc silk village",
+     "url": "https://localvietnam.com/hanoi/van-phuc-silk-village/",
+     "lang": "en"
+    },
+    {
+     "title": "VietnamPlus: làng nghề Vạn Phúc",
+     "url": "https://www.vietnamplus.vn/lang-nghe-van-phuc-nang-tam-khong-gian-trai-nghiem-sang-tao-va-gin-giu-di-san-post1128013.vnp",
+     "lang": "vi"
+    },
+    {
+     "title": "Vietnam Tourism: silk villages",
+     "url": "https://www.vietnamtourism.com/en/vietnam-s-silk-villages-van-phuc-hoi-an-and-the-craft-behind-the-fabric",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://localvietnam.com/hanoi/van-phuc-silk-village/",
+    "title": "Local Vietnam: Van Phuc silk village"
+   }
+  },
+  {
+   "id": "hanoi-duong-lam",
+   "en": "Duong Lam ancient village",
+   "he": "הכפר העתיק דוונג לאם",
+   "local": "Làng cổ Đường Lâm",
+   "ll": [
+    21.1584,
+    105.4701
+   ],
+   "address": "Làng Mông Phụ, Đường Lâm, Sơn Tây, Hà Nội",
+   "art": "village",
+   "cats": [
+    "village",
+    "history"
+   ],
+   "rank": 19,
+   "fame": 2,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 20000,
+   "short": "Old red stone houses in a living farm village",
+   "desc": "A farming village west of Hanoi with walls and houses of laterite, a rough red-brown stone. You walk or cycle past the gate, the village hall, wells and family homes that you can visit. It is slow and quiet, the opposite of the Old Quarter.",
+   "do": [
+    {
+     "t": "Mong Phu village hall",
+     "x": "The wooden hall in the centre, dated to 1684 by local guides, is where the village meets."
+    },
+    {
+     "t": "Visit a family house",
+     "x": "Some owners open old houses and make soy sauce in big jars. Ask before taking photos inside."
+    },
+    {
+     "t": "Rent a bicycle",
+     "x": "About ₫50,000 a day near the village hall, for the outer lanes and temples."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Home lunch",
+     "local": "gà ri, chè lam",
+     "x": "Village chicken, boiled greens and a chewy sweet, about ₫80,000 to ₫120,000. Ask ahead."
+    }
+   ],
+   "story": "The village is linked to King Ngo Quyen, who won a famous river battle in 938 that ended a long period of Chinese rule. His tomb and temple are here. In 2006 it became the first village in Vietnam to be ranked as a national heritage site.",
+   "best": "A dry day in autumn or spring. Arrive before 9:00.",
+   "tip": "People live here, so keep your voice low and do not walk into yards without being invited.",
+   "skip": "If you want big sights, leave it out. The pleasure here is slow walking.",
+   "getThere": "Bus 71 or 73 from My Dinh to Son Tay station, ₫9,000 to ₫20,000, then a short taxi. A car takes about 1.5 hours.",
+   "hours": "8:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫20,000",
+   "time": "Most of a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Du Lịch Free: Đường Lâm",
+     "url": "https://dulichfree.com/lang-co-duong-lam/",
+     "lang": "vi"
+    },
+    {
+     "title": "Luhanh Vietnam: Hanoi ticket prices 2026",
+     "url": "https://luhanhvietnam.com.vn/du-lich/cap-nhat-gia-ve-tham-quan-cac-diem-o-ha-noi-2026.html",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://dulichfree.com/lang-co-duong-lam/",
+    "title": "Du Lịch Free: Đường Lâm"
+   }
+  },
+  {
+   "id": "hanoi-quang-phu-cau",
+   "en": "Quang Phu Cau incense village",
+   "he": "כפר הקטורת קוואנג פו קאו",
+   "local": "Làng hương Quảng Phú Cầu",
+   "ll": [
+    20.7769,
+    105.7873
+   ],
+   "address": "Đạo Tú, Ứng Thiên, Hà Nội",
+   "art": "village",
+   "cats": [
+    "workshop",
+    "village"
+   ],
+   "rank": 20,
+   "fame": 2,
+   "fit": 2,
+   "months": [
+    10,
+    11,
+    12,
+    1
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 50000,
+   "short": "Fans of red incense sticks drying in the sun",
+   "desc": "A working village where families dye bamboo sticks red and spread them in big circles to dry. Some yards arrange them for photos. You can watch the steps of the work. It is small, and many visitors come only for a picture, so keep expectations modest.",
+   "do": [
+    {
+     "t": "Watch the work",
+     "x": "Splitting bamboo, dyeing and drying. Ask politely before photographing people."
+    },
+    {
+     "t": "Photo yard",
+     "x": "Agree on the fee first, including any costume or photographer."
+    }
+   ],
+   "eat": [],
+   "story": "Incense has been made here for more than a hundred years. The bamboo comes from provinces further away, and each family keeps its own mix of herbs for the scent. The sticks are burned at family altars and temples, most of all around Tet.",
+   "best": "A sunny morning, especially in the weeks before Tet.",
+   "tip": "Come early for soft light and fewer people. On a grey or rainy day there may be nothing drying.",
+   "skip": "If staged photo spots annoy you or you are short of days, leave it out.",
+   "getThere": "About 35 to 40 km south, about 1 to 1.5 hours by car. Cheaper: bus 91 from Yen Nghia bus station, about 1.5 hours. Grab is hard to find for the way back.",
+   "hours": "Usually daytime",
+   "closed": null,
+   "closedDays": [],
+   "price": "Usually ₫50,000 to ₫100,000 per person at the photo yards, in cash",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "why": "Sunny dry autumn and the weeks before Tet are best for drying",
+   "sources": [
+    {
+     "title": "VietnamPlus: Quảng Phú Cầu incense village",
+     "url": "https://www.vietnamplus.vn/lang-huong-quang-phu-cau-giu-nhip-nghe-tram-nam-vuon-minh-thanh-diem-hen-du-lich-van-hoa-post1147316.vnp",
+     "lang": "vi"
+    },
+    {
+     "title": "Local Vietnam: Quang Phu Cau",
+     "url": "https://localvietnam.com/hanoi/quang-phu-cau-incense-village/",
+     "lang": "en"
+    },
+    {
+     "title": "The World Travel Guy: Incense Village",
+     "url": "https://theworldtravelguy.com/incense-village-vietnam/",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.vietnamplus.vn/lang-huong-quang-phu-cau-giu-nhip-nghe-tram-nam-vuon-minh-thanh-diem-hen-du-lich-van-hoa-post1147316.vnp",
+    "title": "VietnamPlus: Quảng Phú Cầu incense village"
+   }
+  }
+ ]
+}

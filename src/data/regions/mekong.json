@@ -1,0 +1,1740 @@
+{
+ "id": "mekong",
+ "en": "Mekong Delta",
+ "he": "דלתת המקונג",
+ "local": "Đồng bằng sông Cửu Long",
+ "pin": [
+  10.0333,
+  105.7833
+ ],
+ "tagline": "River towns, boat markets, fruit islands and flooded forests",
+ "intro": "South of Saigon the Mekong River splits into many branches and canals. People grow fruit and rice here, and boats are still part of daily life. Come for slow mornings on the water. Sleep at least one night, because a day trip from Saigon feels rushed. Can Tho is the easiest base.",
+ "climate": [
+  [
+   30.2,
+   80.9,
+   10
+  ],
+  [
+   31.2,
+   79.4,
+   3.8
+  ],
+  [
+   32.7,
+   77.9,
+   15.4
+  ],
+  [
+   33.9,
+   78.2,
+   41.8
+  ],
+  [
+   33.2,
+   83.7,
+   223
+  ],
+  [
+   32,
+   86,
+   309.7
+  ],
+  [
+   31.4,
+   86.2,
+   336
+  ],
+  [
+   31.2,
+   87,
+   337.9
+  ],
+  [
+   31.1,
+   87.1,
+   451.4
+  ],
+  [
+   31,
+   86.2,
+   300.9
+  ],
+  [
+   30.7,
+   84.3,
+   137.1
+  ],
+  [
+   29.7,
+   82.1,
+   41.5
+  ]
+ ],
+ "station": {
+  "name": "Can Tho (table on Wikipedia)",
+  "url": "https://en.wikipedia.org/wiki/C%E1%BA%A7n_Th%C6%A1"
+ },
+ "weather": "Hot all year. December to April is dry. May to November is rainy, and September is the wettest. High water fills the forests from about September to November.",
+ "getThere": [
+  {
+   "from": "Seoul",
+   "how": "There is no direct flight to Can Tho. You usually change in Hanoi, which takes about 10 hours and costs from about €140. Or fly to Saigon and take a bus."
+  },
+  {
+   "from": "Ho Chi Minh City",
+   "how": "Take a FUTA (Phuong Trang) bus from Mien Tay bus station to Can Tho. It takes about 4 hours and costs about ₫195,000. There is no train to the delta."
+  },
+  {
+   "from": "Hanoi",
+   "how": "Fly direct to Can Tho with Vietnam Airlines, VietJet or Sun PhuQuoc Airways. About 2 hours and from about €50."
+  },
+  {
+   "from": "Da Nang",
+   "how": "Fly direct to Can Tho with Vietnam Airlines or VietJet. About 1.5 hours and from about €50."
+  }
+ ],
+ "getAround": "Use Grab (a taxi app) in Can Tho. In small towns it can be slow or missing, so ask your guesthouse to call a car. FUTA buses run from Can Tho to Vinh Long and Sa Dec, and Chau Doc is about 3 hours away. Wear the life jacket on small boats. Do not count on seeing the whole delta in two days, because the distances are long.",
+ "stay": [
+  {
+   "area": "Central Can Tho, near Ninh Kieu wharf",
+   "why": "The easiest base for one person. Morning boats leave from here, and the evening is lively. Hotels and dorms are both easy to find."
+  },
+  {
+   "area": "A family homestay on An Binh island, Vinh Long",
+   "why": "You sleep among fruit gardens and ride a bicycle. Choose a host with many recent reviews who meets guests at the ferry. Ask about air conditioning."
+  },
+  {
+   "area": "Central Chau Doc",
+   "why": "Good for the river, the market and Tra Su forest. It is usually a better choice than the expensive pilgrim hotels at Sam mountain."
+  }
+ ],
+ "food": [
+  {
+   "name": "Hu tieu noodle soup",
+   "local": "hủ tiếu",
+   "text": "Thin rice noodles in a clear soup, a delta breakfast. The broth usually has pork and seafood. My Tho is famous for its own kind."
+  },
+  {
+   "name": "Grilled snakehead fish",
+   "local": "cá lóc nướng trui",
+   "text": "A freshwater fish grilled whole over fire. You roll pieces in rice paper with herbs. It is large for one person, so ask for the price by weight first."
+  },
+  {
+   "name": "Fermented fish hotpot",
+   "local": "lẩu mắm",
+   "text": "A strong, salty hotpot with many water plants and vegetables. It has fish and often pork and shellfish. Try it with a group."
+  },
+  {
+   "name": "Chau Doc fish noodle soup",
+   "local": "bún cá Châu Đốc",
+   "text": "Yellow fish broth with rice noodles and herbs. It is easy to eat alone at the market. A bowl is about ₫20,000."
+  },
+  {
+   "name": "Vegetarian rice",
+   "local": "cơm chay",
+   "text": "Look for the word chay on signs. It means no meat or fish. Say it clearly, because tour lunches sometimes get this wrong. Do not count on a Chabad house or kosher food in the delta. You will find them in Saigon."
+  },
+  {
+   "name": "Palm sugar sponge cakes",
+   "local": "bánh bò thốt nốt",
+   "text": "Small soft yellow cakes sweetened with palm sugar from the An Giang area. They cost little and are good for the bus."
+  }
+ ],
+ "routes": [
+  {
+   "id": "mekong-can-tho-two-days",
+   "title": "Two days in Can Tho",
+   "summary": "The easy first visit: an old house, a small island, the river at night and the boat market at dawn.",
+   "months": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "House, island and riverside",
+     "text": "Visit the old house in the morning, then take the ferry to Con Son for lunch and fruit. Come back before dark and eat at the night market by Ninh Kieu wharf. Go to bed early.",
+     "stops": [
+      "mekong-binh-thuy",
+      "mekong-con-son",
+      "mekong-ninh-kieu"
+     ]
+    },
+    {
+     "title": "The floating market",
+     "text": "Leave the wharf around 5:00 in a boat you arranged the day before. Eat breakfast on the water. After you come back, rest, check out and take a bus onward.",
+     "stops": [
+      "mekong-cai-rang"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mekong-vinh-long-sa-dec",
+   "title": "Slow days: Vinh Long and Sa Dec",
+   "summary": "Sleep on a fruit island, see the old brick kilns and end among the flowers of Sa Dec.",
+   "months": [
+    1,
+    2,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "An Binh by bicycle",
+     "text": "Take the small ferry from Vinh Long and leave your bag at a homestay. Ride a bicycle through the gardens and villages, then eat dinner with the family.",
+     "stops": [
+      "mekong-an-binh"
+     ]
+    },
+    {
+     "title": "Red kilns by the canal",
+     "text": "Go by car to the Mang Thit kilns in the morning. Walk or take a boat along the canal. Return to your homestay, because the light and the trip are easier before evening.",
+     "stops": [
+      "mekong-mang-thit"
+     ]
+    },
+    {
+     "title": "Sa Dec",
+     "text": "Take a bus or car to Sa Dec. See the flower gardens early, then visit the old merchant house by the market. Continue to Can Tho in the afternoon.",
+     "stops": [
+      "mekong-sa-dec"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mekong-chau-doc-two-days",
+   "title": "Chau Doc and the flooded forest",
+   "summary": "A border town with a river market, fish farm houses, a famous temple and a green forest on water.",
+   "months": [
+    9,
+    10,
+    11,
+    12,
+    1
+   ],
+   "days": [
+    {
+     "title": "Market and mountain",
+     "text": "Eat fish noodle soup at the market in the morning. In the late afternoon go to the temple at the foot of Sam mountain and ride up for the view.",
+     "stops": [
+      "mekong-chau-doc-market",
+      "mekong-sam-mountain"
+     ]
+    },
+    {
+     "title": "River, then forest",
+     "text": "Take a small boat at dawn to the fish farm houses and a Cham village. Then hire a car to Tra Su forest and go back to town before dark.",
+     "stops": [
+      "mekong-chau-doc-river",
+      "mekong-tra-su"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mekong-ben-tre-day",
+   "title": "One day from Saigon: My Tho and Ben Tre",
+   "summary": "The short visit if you have only one day. It is touristy, but you still see the river and the coconut canals.",
+   "months": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "days": [
+    {
+     "title": "Pagoda and coconut canals",
+     "text": "Join a small group tour or hire a car. Stop at the big pagoda in My Tho, then cross the river for boats and coconut gardens. Return to Saigon in the evening.",
+     "stops": [
+      "mekong-vinh-trang",
+      "mekong-con-phung"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Daytrips Vietnam: Mekong Delta without a tour 2026",
+   "url": "https://daytripsvietnam.com/guides/mekong-delta-without-a-tour-2026/"
+  },
+  {
+   "title": "Visit Can Tho: from Ho Chi Minh City",
+   "url": "https://visitcantho.org/from-ho-chi-minh-city/"
+  },
+  {
+   "title": "למטייל: מקונג דלתא, מסלול עצמאי",
+   "url": "https://www.lametayel.co.il/tips/4plqn"
+  },
+  {
+   "title": "Go East: דלתת המקונג, מדריך למטייל",
+   "url": "https://goeast.co.il/%D7%99%D7%A2%D7%93%D7%99%D7%9D-%D7%91%D7%95%D7%99%D7%90%D7%98%D7%A0%D7%9D/%D7%9E%D7%A7%D7%95%D7%A0%D7%92-%D7%93%D7%9C%D7%AA%D7%90-%D7%A0%D7%97%D7%9C%D7%99%D7%9D-%D7%96%D7%95%D7%A8%D7%9E%D7%99%D7%9D-%D7%9C%D7%99%D7%9D/"
+  },
+  {
+   "title": "VietnamPlus: high tide in Can Tho, September 2026",
+   "url": "https://www.vietnamplus.vn/trieu-cuong-o-can-tho-len-muc-bao-dong-iii-post1138498.vnp"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Lonely Planet: Mekong Delta attractions",
+   "url": "https://www.lonelyplanet.com/vietnam/mekong-delta/attractions"
+  },
+  {
+   "title": "Go East: דלתת המקונג, מדריך למטייל",
+   "url": "https://goeast.co.il/%D7%99%D7%A2%D7%93%D7%99%D7%9D-%D7%91%D7%95%D7%99%D7%90%D7%98%D7%A0%D7%9D/%D7%9E%D7%A7%D7%95%D7%A0%D7%92-%D7%93%D7%9C%D7%AA%D7%90-%D7%A0%D7%97%D7%9C%D7%99%D7%9D-%D7%96%D7%95%D7%A8%D7%9E%D7%99%D7%9D-%D7%9C%D7%99%D7%9D/"
+  },
+  {
+   "title": "איש העולם: דלתת המקונג",
+   "url": "https://www.ish-haolam.co.il/%D7%93%D7%9C%D7%AA%D7%AA-%D7%94%D7%9E%D7%A7%D7%95%D7%A0%D7%92"
+  }
+ ],
+ "c": "vn",
+ "area": "south-vietnam",
+ "months": [
+  {
+   "adj": 0,
+   "text": "Dry and bright. A good month for boats, and Sa Dec grows flowers for Tet (Lunar New Year)."
+  },
+  {
+   "adj": 0,
+   "text": "Almost no rain. Around Tet buses fill up and prices can rise."
+  },
+  {
+   "adj": 0,
+   "text": "Dry and hot. Go out early, rest at noon and come out again late in the afternoon."
+  },
+  {
+   "adj": 0,
+   "text": "The hottest month. Boat mornings are fine, but the middle of the day is very hard."
+  },
+  {
+   "adj": 0,
+   "text": "The rains start. It is hot and sticky, with heavy showers."
+  },
+  {
+   "adj": 0,
+   "text": "Wet and green. Fruit gardens are lively. Plan boats for the morning."
+  },
+  {
+   "adj": 0,
+   "text": "Rainy and humid. Showers are often short and heavy, so carry a light raincoat."
+  },
+  {
+   "adj": 0,
+   "text": "Rainy. The yearly high water begins to reach the forests near the Cambodian border."
+  },
+  {
+   "adj": 0,
+   "text": "The wettest month. In 2026 high tides flooded central Can Tho twice this month."
+  },
+  {
+   "adj": 0,
+   "text": "High water season. Forests look great, but tides can flood Can Tho streets."
+  },
+  {
+   "adj": 1,
+   "text": "Less rain while the forests are still flooded. A lovely time for Tra Su and Tram Chim."
+  },
+  {
+   "adj": 0,
+   "text": "The dry season starts. Comfortable mornings for boats and bikes."
+  }
+ ],
+ "places": [
+  {
+   "id": "mekong-cai-rang",
+   "en": "Cai Rang Floating Market",
+   "he": "השוק הצף קאי ראנג",
+   "local": "Chợ nổi Cái Răng",
+   "ll": [
+    10.0051,
+    105.7461
+   ],
+   "address": "Chợ nổi Cái Răng, Cái Răng, Cần Thơ",
+   "art": "lake",
+   "cats": [
+    "water",
+    "food"
+   ],
+   "rank": 1,
+   "fame": 5,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 100000,
+   "short": "Boats selling fruit and breakfast at dawn",
+   "desc": "Traders sell fruit and vegetables from their boats on the Can Tho River. You go by small boat, watch the trade and eat noodle soup on the water. It is smaller than in old photos, so come with modest hopes. It suits early risers.",
+   "do": [
+    {
+     "t": "Read the poles",
+     "x": "Many boats hang a sample of what they sell on a tall pole. Look up to see who has pineapples or pumpkins."
+    },
+    {
+     "t": "Breakfast on the water",
+     "x": "Small boats come alongside with noodle soup, coffee and cut fruit. Ask the price before you take anything."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Noodle soup from a boat",
+     "local": "hủ tiếu",
+     "x": "The classic breakfast here. The broth usually has pork."
+    }
+   ],
+   "story": "Before there were many roads and bridges, people in the delta moved by water. Markets grew where river channels met, and this one dates to the early 20th century. In 2016 Vietnam listed it as national intangible heritage. In December 2026 a city official said it is less busy than before, because goods now travel by road.",
+   "best": "Be on the water from about 5:30 to 6:30. It fades before 9:00. It is very quiet or closed around Tet.",
+   "tip": "It is still worth it if you expect about 50 to 100 boats, not hundreds. The evening before, compare the price at your guesthouse and at the wharf. Ask for no shop stops.",
+   "skip": "Do not come on a day trip from Saigon, because you would miss the best hours. A shared boat that leaves late is also a bad idea.",
+   "getThere": "From Ninh Kieu wharf in central Can Tho, a motorboat takes about 30 to 40 minutes. A shared seat is about ₫100,000. A small private sampan for 2 or 3 people is about ₫300,000 to ₫400,000.",
+   "hours": "About 5:00-9:00",
+   "closed": "Very limited around Tet",
+   "closedDays": [],
+   "price": "About ₫100,000 for a shared boat, market free",
+   "time": "2 to 3 hours",
+   "warn": "In 2026 there were complaints about touts near Cai Rang bridge and prices that were not posted. Do not follow a stranger on a motorbike to a pier. Wear the life jacket.",
+   "why": "The dry months give calm mornings with little rain.",
+   "sources": [
+    {
+     "title": "Daytrips Vietnam: Mekong Delta without a tour 2026",
+     "url": "https://daytripsvietnam.com/guides/mekong-delta-without-a-tour-2026/",
+     "lang": "en"
+    },
+    {
+     "title": "Tuoi Tre News: posted boat prices, August 2026",
+     "url": "https://news.tuoitre.vn/southern-vietnams-iconic-floating-market-posts-public-prices-to-give-tourists-peace-of-mind-103260830123537121.htm",
+     "lang": "en"
+    },
+    {
+     "title": "Hostelworld: Cai Rang without a tour, November 2026",
+     "url": "https://www.hostelworld.com/blog/cai-rang-floating-markets-without-a-tour",
+     "lang": "en"
+    },
+    {
+     "title": "Local Vietnam: floating markets today",
+     "url": "https://localvietnam.com/mekong-delta/floating-markets-mekong-delta/",
+     "lang": "en"
+    },
+    {
+     "title": "Việt Giải Trí: touting at Cai Rang, December 2026",
+     "url": "https://vietgiaitri.com/giam-doc-so-noi-ve-viec-du-khach-bi-cheo-keo-o-cho-noi-cai-rang-20261218i7837598",
+     "lang": "vi"
+    },
+    {
+     "title": "למטייל: מקומות שכבר לא כדאי ללכת",
+     "url": "https://www.lametayel.co.il/tips/20r57l",
+     "lang": "he"
+    },
+    {
+     "title": "סיפור דרך: דלתת המקונג",
+     "url": "https://www.sipurderech.co.il/%D7%95%D7%99%D7%90%D7%98%D7%A0%D7%9D/%D7%93%D7%9C%D7%AA%D7%AA-%D7%94%D7%9E%D7%A7%D7%95%D7%A0%D7%92",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://daytripsvietnam.com/guides/mekong-delta-without-a-tour-2026/",
+    "title": "Daytrips Vietnam: Mekong Delta without a tour 2026"
+   }
+  },
+  {
+   "id": "mekong-con-phung",
+   "en": "Ben Tre coconut canals and Phoenix Islet",
+   "he": "בן טרה: תעלות הקוקוס והאי קון פונג",
+   "local": "Cồn Phụng, Bến Tre",
+   "ll": [
+    10.3367,
+    106.3687
+   ],
+   "address": "Cồn Phụng, ấp Tân Thạch, xã Phú Túc, Vĩnh Long",
+   "art": "village",
+   "cats": [
+    "water",
+    "village",
+    "fun"
+   ],
+   "rank": 2,
+   "fame": 5,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 50000,
+   "short": "Rowing boats, coconut candy and river islands",
+   "desc": "The classic day out from Saigon. A boat crosses the river, then a rower takes you along a narrow canal under palm leaves. There are coconut candy workshops, honey tasting and bicycles. It is touristy and sellers wait at each stop, but it is pretty and easy.",
+   "do": [
+    {
+     "t": "Row under the palms",
+     "x": "A small wooden boat moves through a shady coconut canal. It is the best part of the day."
+    },
+    {
+     "t": "See candy being made",
+     "x": "Workers cook coconut milk and sugar, then cut and wrap the pieces. You do not have to buy."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Coconut candy",
+     "local": "kẹo dừa",
+     "x": "The sweet that Ben Tre is known for. Taste first, then decide."
+    }
+   ],
+   "story": "Ben Tre is coconut country, and people use almost every part of the tree: the flesh for candy, the shell and wood for tools, the leaves for roofs. Since the 2025 province reform it is officially part of Vinh Long, but everyone still says Ben Tre.",
+   "best": "Start early, to arrive before the big groups.",
+   "tip": "Say no with a smile and keep walking. One Israeli asked for vegetarian food on a tour and got fish and meat. Say chay and no fish sauce, and carry a snack.",
+   "skip": "Say no to crocodile fishing and photos with snakes.",
+   "getThere": "The easiest way is a small group day tour from Saigon, about 2 hours each way. On your own, take a bus to My Tho or Ben Tre and then a taxi to a boat pier.",
+   "hours": "From 7:30, every day",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫50,000 for the islet with boat, tours cost more",
+   "time": "Half a day to a full day",
+   "warn": "Wear the life jacket on the small boats. Keep your phone in a bag when boats pass close.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Con Phung official site",
+     "url": "https://conphungtourist.com/",
+     "lang": "vi"
+    },
+    {
+     "title": "Go East: דלתת המקונג, מדריך למטייל",
+     "url": "https://goeast.co.il/%D7%99%D7%A2%D7%93%D7%99%D7%9D-%D7%91%D7%95%D7%99%D7%90%D7%98%D7%A0%D7%9D/%D7%9E%D7%A7%D7%95%D7%A0%D7%92-%D7%93%D7%9C%D7%AA%D7%90-%D7%A0%D7%97%D7%9C%D7%99%D7%9D-%D7%96%D7%95%D7%A8%D7%9E%D7%99%D7%9D-%D7%9C%D7%99%D7%9D/",
+     "lang": "he"
+    },
+    {
+     "title": "למטייל: שייט בדלתת המקונג",
+     "url": "https://www.lametayel.co.il/posts/r2rv5e",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://conphungtourist.com/",
+    "title": "Con Phung official site"
+   }
+  },
+  {
+   "id": "mekong-vinh-trang",
+   "en": "Vinh Trang Pagoda, My Tho",
+   "he": "פגודת וין טראנג במי תו",
+   "local": "Chùa Vĩnh Tràng",
+   "ll": [
+    10.3626,
+    106.3735
+   ],
+   "address": "Nguyễn Trung Trực, phường Mỹ Phong, Đồng Tháp",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "garden"
+   ],
+   "rank": 3,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "A garden pagoda with three very large Buddhas",
+   "desc": "The best known temple in this part of the delta. The front looks partly European, the halls are Vietnamese and the garden holds three huge statues: standing, sitting and lying down. It is free and calm early in the day. Many Mekong tours from Saigon stop here.",
+   "do": [
+    {
+     "t": "Meet the three Buddhas",
+     "x": "Walk the garden and find the standing Amitabha, the lying Buddha and the laughing Maitreya. Each has its own meaning."
+    },
+    {
+     "t": "Look at the front",
+     "x": "European arches stand next to Asian roofs and script. Take your time before you go inside."
+    }
+   ],
+   "eat": [],
+   "story": "The temple began in the early 19th century. A monk called Thich Hue Dang led a large rebuilding around the middle of that century. Later repairs added the mix of styles that visitors notice today. It is still a working pagoda, so you will see people praying.",
+   "best": "From 7:00 to 9:00, before the tour buses and the heat.",
+   "tip": "Cover your shoulders and knees. Take off your shoes where others do.",
+   "skip": null,
+   "getThere": "It is on the edge of My Tho. Most visitors come on a day tour from Saigon, about 2 hours. On your own, take a bus to My Tho and then a short taxi.",
+   "hours": "Usually 6:30-19:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, donations welcome",
+   "time": "45 minutes",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "VnGuide: Vinh Trang pagoda",
+     "url": "https://vnguide.vn/entertainment/chua-vinh-trang-my-tho-6224355",
+     "lang": "vi"
+    },
+    {
+     "title": "Lonely Planet: Mekong Delta attractions",
+     "url": "https://www.lonelyplanet.com/vietnam/mekong-delta/attractions",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://vnguide.vn/entertainment/chua-vinh-trang-my-tho-6224355",
+    "title": "VnGuide: Vinh Trang pagoda"
+   }
+  },
+  {
+   "id": "mekong-ninh-kieu",
+   "en": "Ninh Kieu Wharf and night market",
+   "he": "מזח נין קיאו ושוק הלילה",
+   "local": "Bến Ninh Kiều",
+   "ll": [
+    10.0323,
+    105.7882
+   ],
+   "address": "Bến Ninh Kiều, Hai Bà Trưng, Ninh Kiều, Cần Thơ",
+   "art": "night",
+   "cats": [
+    "city",
+    "food",
+    "night"
+   ],
+   "rank": 4,
+   "fame": 4,
+   "fit": 5,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "Riverside walk, lights and street food in Can Tho",
+   "desc": "This is the riverfront of Can Tho and the place to be in the evening. Walk along the water, cross the lit footbridge and eat at the market streets nearby. Boats for the floating market also leave from here. It is easy to enjoy alone.",
+   "do": [
+    {
+     "t": "Walk the footbridge",
+     "x": "The Ninh Kieu footbridge was built in 2016. Go after dark, when it is lit and the air is cooler."
+    },
+    {
+     "t": "Eat at the night market",
+     "x": "Stalls fill the streets around Hai Ba Trung and Nguyen Thai Hoc from late afternoon. Point at what you want and ask the price."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Thuan Tam vegetarian rice",
+     "local": "Cơm chay Thuận Tâm",
+     "x": "A simple vegetarian place at 60 Nguyen Thai Hoc. Visitors say a meal is about ₫40,000."
+    }
+   ],
+   "story": "Ninh Kieu sits where the Can Tho River meets the Hau, one of the two main arms of the Mekong. It was a port in the 19th century and later became the public riverside of the city. On weekends there can be shows, and some streets close to traffic.",
+   "best": "From about 17:00 into the evening.",
+   "tip": "Stay within a short walk of the wharf. You can walk home on lit streets and reach the morning boat easily.",
+   "skip": "If you want good food, leave out the dinner cruise. The stalls are cheaper and livelier.",
+   "getThere": "It is in the city centre. From most central hotels you can walk. From farther away, take Grab. From Can Tho airport take a Grab or a metered taxi.",
+   "hours": "Open all day, night market from about 16:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 to 3 hours",
+   "warn": "High tides flooded this park in September 2026. In autumn, check the tide news, especially for early morning and late afternoon.",
+   "why": null,
+   "sources": [
+    {
+     "title": "VnExpress: 48 hours in Can Tho",
+     "url": "https://vnexpress.net/48-gio-o-can-tho-4669250.html",
+     "lang": "vi"
+    },
+    {
+     "title": "למטייל: מקונג דלתא, מסלול עצמאי",
+     "url": "https://www.lametayel.co.il/tips/4plqn",
+     "lang": "he"
+    },
+    {
+     "title": "VietnamPlus: high tide in Can Tho, September 2026",
+     "url": "https://www.vietnamplus.vn/trieu-cuong-o-can-tho-len-muc-bao-dong-iii-post1138498.vnp",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://vnexpress.net/48-gio-o-can-tho-4669250.html",
+    "title": "VnExpress: 48 hours in Can Tho"
+   }
+  },
+  {
+   "id": "mekong-tra-su",
+   "en": "Tra Su cajuput forest",
+   "he": "יער הקאג׳פוט טרה סו",
+   "local": "Rừng tràm Trà Sư",
+   "ll": [
+    10.5851,
+    105.0579
+   ],
+   "address": "Rừng tràm Trà Sư, ấp Văn Trà, xã An Cư, An Giang",
+   "art": "lake",
+   "cats": [
+    "water",
+    "garden"
+   ],
+   "rank": 5,
+   "fame": 4,
+   "fit": 5,
+   "months": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 120000,
+   "short": "Rowing through a flooded green forest with birds",
+   "desc": "Tall cajuput trees stand in water that is covered with tiny green plants. You ride a motorboat, then a woman or man rows you in a small boat between the trunks. There is a tower for the view. For many people it is the most beautiful place in the delta.",
+   "do": [
+    {
+     "t": "Take both boats",
+     "x": "The motorboat shows the wide forest. The rowing boat is slow and silent, and that is the magic part."
+    },
+    {
+     "t": "Climb the tower",
+     "x": "From the top you see the forest and flocks of birds. Telescopes may cost a little extra."
+    }
+   ],
+   "eat": [],
+   "story": "The forest is young. It was planted in 1983 on poor, acid soil where little grew, to make the land green again and to reduce floods. The cajuput trees could live there. Birds followed, and about 70 species are recorded, including some rare ones.",
+   "best": "September to November in the flood season, early in the morning.",
+   "tip": "A full visit with both boats is about ₫270,000. Take cash, and check the price at the counter, because it changed in May 2026.",
+   "skip": "If you can come only once, come in autumn and not in the dry season.",
+   "getThere": "About 30 km from Chau Doc, 30 to 40 minutes by car. Take Grab or ask your hotel for a car and driver for the trip there and back.",
+   "hours": "6:30-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫120,000 entry, motorboat ₫80,000, rowing boat ₫70,000",
+   "time": "2 to 3 hours",
+   "warn": "There are many stairs on the way to the boats. Bring mosquito spray.",
+   "why": "High water from September to November turns the forest green and full.",
+   "sources": [
+    {
+     "title": "Tra Su: ticket price notice 2026",
+     "url": "https://www.trasu.vn/2026/05/thong-bao-ieu-chinh-gia-ve-tai-rung.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Merperle: Tra Su tickets and hours 2026",
+     "url": "https://merperle.vn/vi/properties/merperle-nui-sam-resort/articles/rung-tram-tra-su",
+     "lang": "vi"
+    },
+    {
+     "title": "Wikipedia: Trà Sư Cajuput Forest",
+     "url": "https://en.wikipedia.org/wiki/Tr%C3%A0_S%C6%B0_Cajuput_Forest",
+     "lang": "en"
+    },
+    {
+     "title": "Go East: דלתת המקונג, מדריך למטייל",
+     "url": "https://goeast.co.il/%D7%99%D7%A2%D7%93%D7%99%D7%9D-%D7%91%D7%95%D7%99%D7%90%D7%98%D7%A0%D7%9D/%D7%9E%D7%A7%D7%95%D7%A0%D7%92-%D7%93%D7%9C%D7%AA%D7%90-%D7%A0%D7%97%D7%9C%D7%99%D7%9D-%D7%96%D7%95%D7%A8%D7%9E%D7%99%D7%9D-%D7%9C%D7%99%D7%9D/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.trasu.vn/2026/05/thong-bao-ieu-chinh-gia-ve-tai-rung.html",
+    "title": "Tra Su: ticket price notice 2026"
+   }
+  },
+  {
+   "id": "mekong-an-binh",
+   "en": "An Binh island homestays, Vinh Long",
+   "he": "האי אן בין והומסטיי בוין לונג",
+   "local": "Cù lao An Bình",
+   "ll": [
+    10.262,
+    105.9695
+   ],
+   "address": "Bến phà An Bình, xã An Bình, Vĩnh Long",
+   "art": "village",
+   "cats": [
+    "village",
+    "garden",
+    "water"
+   ],
+   "rank": 6,
+   "fame": 3,
+   "fit": 5,
+   "months": [
+    1,
+    2,
+    6,
+    7,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 5000,
+   "short": "Sleep among orchards and cycle quiet lanes",
+   "desc": "A flat green island across the river from Vinh Long town. Family homestays often lend bicycles, and you ride between orchards, small bridges and pagodas. Rooms are simple, with mosquito nets. It is a good choice for a woman who wants quiet and company at dinner.",
+   "do": [
+    {
+     "t": "Cycle the lanes",
+     "x": "The land is flat, so riding is easy. Check the brakes first and go before the midday heat."
+    },
+    {
+     "t": "Visit a fruit garden",
+     "x": "Some gardens charge about ₫30,000 to ₫50,000 and let you eat the fruit of the season."
+    },
+    {
+     "t": "See Tien Chau Pagoda",
+     "x": "An old pagoda on the island, listed as a national historic site."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Home dinner",
+     "local": "cơm nhà",
+     "x": "Ask the family when you book. Tell them early if you eat no pork, shellfish or fish sauce."
+    }
+   ],
+   "story": "The island lies between branches of the river, and the soil is good for fruit. Life here still follows the water: ferries, small canals and boats. Homestays grew up around family orchards, so your host may also be a farmer.",
+   "best": "Stay one or two nights. Fruit is at its best in the middle of the year.",
+   "tip": "Guests praise Ngoc Sang Homestay and Happy Family Guesthouse, where hosts help with the ferry. Ask for a private room, the price with dinner for one, and air conditioning.",
+   "skip": "If you dislike animal attractions, stay away from Vinh Sang park.",
+   "getThere": "Take a bus to Vinh Long, then a short taxi to An Binh ferry. The ferry runs about every 20 to 30 minutes, takes about 15 minutes and costs about ₫5,000.",
+   "hours": "Ferry runs through the day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Ferry about ₫5,000",
+   "time": "1 to 2 days",
+   "warn": "Lanes are dark at night. Carry a light and be back at your homestay after dinner.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Local Vietnam: An Binh island",
+     "url": "https://localvietnam.com/mekong-delta/vinh-long/an-binh-island/",
+     "lang": "en"
+    },
+    {
+     "title": "Wikivoyage: Vinh Long",
+     "url": "https://en.wikivoyage.org/wiki/Vinh_Long",
+     "lang": "en"
+    },
+    {
+     "title": "למטייל: מקונג דלתא, מסלול עצמאי",
+     "url": "https://www.lametayel.co.il/tips/4plqn",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://localvietnam.com/mekong-delta/vinh-long/an-binh-island/",
+    "title": "Local Vietnam: An Binh island"
+   }
+  },
+  {
+   "id": "mekong-chau-doc-river",
+   "en": "Chau Doc river life and Cham village",
+   "he": "חיי הנהר בצ׳או דוק וכפר הצ׳אם",
+   "local": "Làng bè Châu Đốc, làng Chăm Đa Phước",
+   "ll": [
+    10.719,
+    105.1156
+   ],
+   "address": "Làng bè Châu Đốc, xã Vĩnh Hậu, An Giang",
+   "art": "village",
+   "cats": [
+    "village",
+    "water",
+    "temple"
+   ],
+   "rank": 7,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "short": "Floating fish farms and a Muslim weaving village",
+   "desc": "A small boat takes you past houses that float above fish cages, painted in bright colours, and across to a Cham village. The Cham are a Muslim people with their own language and weaving. It shows a very different side of Vietnam and takes one morning.",
+   "do": [
+    {
+     "t": "Step onto a fish farm",
+     "x": "Some owners let visitors up to feed the fish. A rush of splashing follows."
+    },
+    {
+     "t": "Walk the Cham village",
+     "x": "Da Phuoc has a mosque and houses that sell woven cloth. Dress modestly and ask before you take photos."
+    }
+   ],
+   "eat": [],
+   "story": "Chau Doc stands where rivers meet near the Cambodian border. Families raise catfish in cages under their floating houses, which is why the house and the farm are one. Across the water, Cham families have kept their religion and their looms for generations.",
+   "best": "At dawn or early morning.",
+   "tip": "There is no fixed fare. Agree the stops, the number of people and the total price before you get in.",
+   "skip": "If the owner will not give one clear price, find another boat.",
+   "getThere": "Boats leave from the riverbank about 200 m from Chau Doc market, near the big fish statue. Walk there from a central hotel.",
+   "hours": "Best in the morning",
+   "closed": null,
+   "closedDays": [],
+   "price": "No fixed price, agree per boat",
+   "time": "2 to 3 hours",
+   "warn": "Wear a life jacket, especially in flood season.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Merperle: Chau Doc floating village and Cham village",
+     "url": "https://merperle.vn/vi/properties/merperle-nui-sam-resort/articles/cho-noi-chau-doc",
+     "lang": "vi"
+    },
+    {
+     "title": "למטייל: בוקר טוב ויאטנם",
+     "url": "https://www.lametayel.co.il/articles/jvejj",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://merperle.vn/vi/properties/merperle-nui-sam-resort/articles/cho-noi-chau-doc",
+    "title": "Merperle: Chau Doc floating village and Cham village"
+   }
+  },
+  {
+   "id": "mekong-sam-mountain",
+   "en": "Sam Mountain and the Lady temple",
+   "he": "הר סאם ומקדש הגברת",
+   "local": "Miếu Bà Chúa Xứ Núi Sam",
+   "ll": [
+    10.6823,
+    105.0803
+   ],
+   "address": "Miếu Bà Chúa Xứ Núi Sam, phường Vĩnh Tế, An Giang",
+   "art": "mountain",
+   "cats": [
+    "temple",
+    "mountain"
+   ],
+   "rank": 8,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "A much-loved temple and a view over rice fields",
+   "desc": "Pilgrims from all over the south come to the temple of the Lady of the Land at the foot of Sam Mountain. Watch the offerings, visit the pagodas nearby and take the cable car up. From above you see flat fields toward Cambodia. It can be very crowded.",
+   "do": [
+    {
+     "t": "Visit the Lady",
+     "x": "Dress neatly, cover shoulders and knees, and move with the crowd. You do not need to buy an offering."
+    },
+    {
+     "t": "Ride up the mountain",
+     "x": "The return cable car costs about ₫250,000, with a meal on weekdays."
+    },
+    {
+     "t": "See Tay An Pagoda",
+     "x": "A colourful pagoda from 1847 close to the temple."
+    }
+   ],
+   "eat": [],
+   "story": "The statue of the Lady once stood higher on the mountain and was later moved down, and many legends tell how. People ask her for health and business luck. In December 2024 UNESCO added the yearly festival to its list of intangible heritage.",
+   "best": "A weekday, late in the afternoon. The big festival in 2027 is about 27 May to 1 June.",
+   "tip": "Carry your bag in front. Do not take lucky gifts from strangers, because they ask for money after.",
+   "skip": "If you dislike crowds, do not come in festival week.",
+   "getThere": "A short Grab or taxi ride from central Chau Doc. From Saigon, buses to Chau Doc cost about ₫170,000 to ₫200,000.",
+   "hours": "Temple open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Temple free, cable car about ₫250,000",
+   "time": "2 to 3 hours",
+   "warn": "In busy times there are pickpockets, pushy sellers and fortune tellers.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Merperle: visiting the Lady temple",
+     "url": "https://merperle.vn/vi/properties/merperle-nui-sam-resort/articles/kinh-nghiem-di-mieu-ba-chua-xu",
+     "lang": "vi"
+    },
+    {
+     "title": "Merperle: Sam cable car prices",
+     "url": "https://merperle.vn/vi/properties/merperle-nui-sam-resort/articles/gia-ve-cap-treo-nui-sam",
+     "lang": "vi"
+    },
+    {
+     "title": "VnExpress: An Giang guide",
+     "url": "https://vnexpress.net/cam-nang-du-lich-an-giang-4445399.html",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://merperle.vn/vi/properties/merperle-nui-sam-resort/articles/kinh-nghiem-di-mieu-ba-chua-xu",
+    "title": "Merperle: visiting the Lady temple"
+   }
+  },
+  {
+   "id": "mekong-sa-dec",
+   "en": "Sa Dec flower village and old house",
+   "he": "כפר הפרחים של סה דק והבית הישן",
+   "local": "Làng hoa Sa Đéc",
+   "ll": [
+    10.3204,
+    105.7411
+   ],
+   "address": "Đường Hoa Sa Đéc, phường Sa Đéc, Đồng Tháp",
+   "art": "spring",
+   "cats": [
+    "garden",
+    "history",
+    "village"
+   ],
+   "rank": 9,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    1,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 40000,
+   "short": "Flower nurseries and the house behind The Lover",
+   "desc": "Sa Dec grows flowers in pots for much of the south. Walk or ride between the nurseries, then visit the Huynh Thuy Le house by the market, linked to the novel The Lover. December and January are the colourful months. At other times the gardens are quieter.",
+   "do": [
+    {
+     "t": "Walk the flower lanes",
+     "x": "Some gardens charge an entry fee, so ask before you step in. Do not stand between the pots."
+    },
+    {
+     "t": "Visit the old house",
+     "x": "A guide usually explains the house and serves tea and ginger candy."
+    }
+   ],
+   "eat": [],
+   "story": "A merchant from a Chinese family built the house in 1895 and changed it in 1917. His son, Huynh Thuy Le, had a love affair with a young French girl. She became the writer Marguerite Duras and told the story in her novel The Lover in 1984.",
+   "best": "Early morning in December or January. The days before Tet are beautiful but crowded.",
+   "tip": "Grab can be slow here. Hire a car or keep your driver's number.",
+   "skip": "If you do not know the story and have little time, you can leave out the house.",
+   "getThere": "From Can Tho it takes about 1 to 1.5 hours by bus or car, about ₫60,000 to ₫120,000 by bus. From Saigon it takes about 3.5 to 4.5 hours.",
+   "hours": "House about 8:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "House ₫20,000 to ₫40,000, some gardens charge too",
+   "time": "Half a day",
+   "warn": null,
+   "why": "Flowers are at their best in December and January, before Tet.",
+   "sources": [
+    {
+     "title": "Dong Thap tourism: Huynh Thuy Le house",
+     "url": "https://dulich.dongthap.gov.vn/vi/nhacohuynhthuyle",
+     "lang": "vi"
+    },
+    {
+     "title": "Nụ Cười Mê Kông: Huynh Thuy Le house",
+     "url": "https://nucuoimekong.com/nha-co-huynh-thuy-le",
+     "lang": "vi"
+    },
+    {
+     "title": "Vietnam Tourism: Sa Dec guide 2026",
+     "url": "https://www.vietnamtourism.com/vi/cam-nang-du-lich-sa-ec-2026-i-au-en-bang-cach-nao-va-nen",
+     "lang": "vi"
+    },
+    {
+     "title": "Go East: דלתת המקונג, מדריך למטייל",
+     "url": "https://goeast.co.il/%D7%99%D7%A2%D7%93%D7%99%D7%9D-%D7%91%D7%95%D7%99%D7%90%D7%98%D7%A0%D7%9D/%D7%9E%D7%A7%D7%95%D7%A0%D7%92-%D7%93%D7%9C%D7%AA%D7%90-%D7%A0%D7%97%D7%9C%D7%99%D7%9D-%D7%96%D7%95%D7%A8%D7%9E%D7%99%D7%9D-%D7%9C%D7%99%D7%9D/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://dulich.dongthap.gov.vn/vi/nhacohuynhthuyle",
+    "title": "Dong Thap tourism: Huynh Thuy Le house"
+   }
+  },
+  {
+   "id": "mekong-binh-thuy",
+   "en": "Binh Thuy Ancient House",
+   "he": "הבית העתיק בין טוי",
+   "local": "Nhà cổ Bình Thủy",
+   "ll": [
+    10.0671,
+    105.7495
+   ],
+   "address": "144 Bùi Hữu Nghĩa, Bình Thủy, Cần Thơ",
+   "art": "palace",
+   "cats": [
+    "history",
+    "museum"
+   ],
+   "rank": 10,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 30000,
+   "short": "A family mansion that mixes French and Vietnamese style",
+   "desc": "From outside it looks like a French villa. Inside there is a Vietnamese ancestor altar, carved wood and old furniture. The family still looks after it. The visit is short and there is little written explanation, so it suits people who love old houses or films.",
+   "do": [
+    {
+     "t": "Compare outside and inside",
+     "x": "Look at the arches and columns outside, then at the Vietnamese layout inside. The mix is the point of the house."
+    },
+    {
+     "t": "Find the film rooms",
+     "x": "Scenes from the film The Lover were shot here. Watch it before or after your visit."
+    }
+   ],
+   "eat": [],
+   "story": "The Duong family were rich landowners and merchants who liked Western style but kept Eastern rules for the house, such as feng shui. The family story goes back to 1807. The house is a listed national art monument, and it became known to many foreigners through the film The Lover by Jean-Jacques Annaud.",
+   "best": "In the morning, before the lunch break.",
+   "tip": "It closes at lunch time. Take cash for the ticket.",
+   "skip": "With little time and no interest in old houses, leave it out.",
+   "getThere": "About 8 km from central Can Tho. A Grab car takes about 20 minutes. It is on the way to Con Son pier, so visit both on one morning.",
+   "hours": "About 7:30-12:00 and 13:30-17:30",
+   "closed": "Lunch break",
+   "closedDays": [],
+   "price": "About ₫30,000",
+   "time": "30 to 45 minutes",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Vietnam Discovery: Binh Thuy ancient house",
+     "url": "https://vietnamdiscovery.com/vi/can-tho/attractions/binh-thuy-ancient-house/",
+     "lang": "vi"
+    },
+    {
+     "title": "Mekong Delta ticket prices 2026",
+     "url": "https://dulichbinhminh.com/gia-ve-cac-khu-du-lich-mien-tay",
+     "lang": "vi"
+    },
+    {
+     "title": "VnExpress: 48 hours in Can Tho",
+     "url": "https://vnexpress.net/48-gio-o-can-tho-4669250.html",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://vietnamdiscovery.com/vi/can-tho/attractions/binh-thuy-ancient-house/",
+    "title": "Vietnam Discovery: Binh Thuy ancient house"
+   }
+  },
+  {
+   "id": "mekong-con-son",
+   "en": "Con Son islet",
+   "he": "האי הקטן קון סון",
+   "local": "Cồn Sơn",
+   "ll": [
+    10.0803,
+    105.7444
+   ],
+   "address": "Bến đò Cô Bắc, hẻm 13 Lê Hồng Phong, Bình Thủy, Cần Thơ",
+   "art": "village",
+   "cats": [
+    "village",
+    "food",
+    "water"
+   ],
+   "rank": 11,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 40000,
+   "short": "Fruit gardens, cake making and jumping fish",
+   "desc": "A green islet in the Hau River, a short ferry ride from Can Tho. Families here open their gardens, teach folk cakes and show fish farms. You pay small fees for each activity. It is a gentle half day for people who want village life without a long trip.",
+   "do": [
+    {
+     "t": "Make folk cakes",
+     "x": "Sit with local women and shape traditional rice cakes, then eat them warm."
+    },
+    {
+     "t": "Watch the flying fish",
+     "x": "At a fish farm, snakehead fish jump out of the water for food. The show costs about ₫35,000."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Grilled snakehead",
+     "local": "cá lóc nướng",
+     "x": "Sold by weight, about ₫200,000 a kilo. Good to share."
+    }
+   ],
+   "story": "The families of Con Son grow fruit and raise fish in floating cages in the river. They turned this daily work into community tourism, where one house cooks, another makes cakes and another shows the fish. So your money spreads between several homes.",
+   "best": "A weekday morning, about 8:00 to 12:00.",
+   "tip": "Call or book ahead if you want lunch in a home. Sellers at the pier may say that you must take a guide, but you do not have to.",
+   "skip": "The frog circus and other shows with trained animals are not worth it.",
+   "getThere": "Take Grab to Co Bac pier, about 15 to 20 minutes from Ninh Kieu. The ferry takes about 10 minutes and costs about ₫40,000 or less both ways.",
+   "hours": "About 8:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Ferry about ₫30,000 to ₫40,000, activities extra",
+   "time": "3 to 4 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Nụ Cười Mê Kông: Con Son",
+     "url": "https://nucuoimekong.com/con-son-can-tho",
+     "lang": "vi"
+    },
+    {
+     "title": "VnExpress: 48 hours in Can Tho",
+     "url": "https://vnexpress.net/48-gio-o-can-tho-4669250.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Mekong Delta ticket prices 2026",
+     "url": "https://dulichbinhminh.com/gia-ve-cac-khu-du-lich-mien-tay",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://nucuoimekong.com/con-son-can-tho",
+    "title": "Nụ Cười Mê Kông: Con Son"
+   }
+  },
+  {
+   "id": "mekong-chau-doc-market",
+   "en": "Chau Doc Market",
+   "he": "שוק צ׳או דוק",
+   "local": "Chợ Châu Đốc",
+   "ll": [
+    10.7108,
+    105.1185
+   ],
+   "address": "Chợ Châu Đốc, 44 Phan Văn Vàng, Châu Đốc, An Giang",
+   "art": "food",
+   "cats": [
+    "food",
+    "shopping"
+   ],
+   "rank": 12,
+   "fame": 2,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": true,
+   "short": "The kingdom of fermented fish, with a good breakfast",
+   "desc": "Rows of jars and dried fish fill this busy local market, known for mam (fermented fish). The smell is strong. Sit at a stall for fish noodle soup, then try palm sugar sweets. It is a real working market, so it suits curious eaters.",
+   "do": [
+    {
+     "t": "Taste before you buy",
+     "x": "Prices differ between stalls, so compare two or three. Ask the seller to seal the jar well."
+    },
+    {
+     "t": "Breakfast at a stall",
+     "x": "Sit on a low stool and order a bowl. Point if you do not know the words."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Chau Doc fish noodle soup",
+     "local": "bún cá Châu Đốc",
+     "x": "The local breakfast, about ₫20,000 a bowl."
+    },
+    {
+     "name": "Palm sugar cakes",
+     "local": "bánh bò thốt nốt",
+     "x": "Soft small cakes, about ₫5,000 each."
+    }
+   ],
+   "story": "When the yearly flood brings a lot of fish, families salt and ferment it so that it lasts for months. That habit made Chau Doc famous across Vietnam for its many kinds of mam, and shoppers carry jars home.",
+   "best": "From 6:00 to 9:00.",
+   "tip": "Do not put mam in a bag for a flight without checking the airline rules. The smell travels.",
+   "skip": "If you do not eat fish sauce, stay away from the fish dishes, because most use it.",
+   "getThere": "It is in the centre of Chau Doc, near the river. Walk from central hotels.",
+   "hours": "Early morning to evening",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 hour",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Merperle: Chau Doc market",
+     "url": "https://merperle.vn/vi/properties/merperle-nui-sam-resort/articles/cho-chau-doc",
+     "lang": "vi"
+    },
+    {
+     "title": "VnExpress: An Giang guide",
+     "url": "https://vnexpress.net/cam-nang-du-lich-an-giang-4445399.html",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://merperle.vn/vi/properties/merperle-nui-sam-resort/articles/cho-chau-doc",
+    "title": "Merperle: Chau Doc market"
+   }
+  },
+  {
+   "id": "mekong-bat-pagoda",
+   "en": "Bat Pagoda, Soc Trang",
+   "he": "פגודת העטלפים בסוק צ׳אנג",
+   "local": "Chùa Dơi",
+   "ll": [
+    9.5789,
+    105.9724
+   ],
+   "address": "Chùa Dơi, Văn Ngọc Chính, phường Phú Lợi, Cần Thơ",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "history"
+   ],
+   "rank": 13,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "A Khmer temple with large bats in the trees",
+   "desc": "A golden Khmer temple in a shady garden, where big fruit bats hang in the trees by day. Khmer people are a large community in this part of the delta, and their temples look different from Vietnamese ones. There are fewer bats than before, but the calm and colour are worth it.",
+   "do": [
+    {
+     "t": "Look up",
+     "x": "Search the tall trees behind the halls for sleeping bats. Stay quiet and do not clap."
+    },
+    {
+     "t": "See the Khmer paintings",
+     "x": "The main hall has bright wall paintings. It was rebuilt after a fire."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Soc Trang fish noodle soup",
+     "local": "bún nước lèo",
+     "x": "A local soup with a fermented fish broth, often with roast pork."
+    }
+   ],
+   "story": "The temple was founded in 1569 and is a national heritage site. A local legend tells of an unfair official who was reborn as a pig with five hooves, and the temple keeps graves for such pigs. In 2008 the main hall burned, and it was rebuilt the next year.",
+   "best": "From 7:00 to 9:00 or from 16:00 to 17:00.",
+   "tip": "Take off your shoes before the halls and cover your shoulders and knees.",
+   "skip": "Do not make the trip only for the bats. Their number has dropped a lot.",
+   "getThere": "Soc Trang town is now part of Can Tho city. Take a bus from Can Tho to Soc Trang, then a short Grab or taxi.",
+   "hours": "7:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, donations welcome",
+   "time": "45 minutes",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Nụ Cười Mê Kông: Bat Pagoda",
+     "url": "https://nucuoimekong.com/chua-doi-soc-trang",
+     "lang": "vi"
+    },
+    {
+     "title": "Mekong Delta ticket prices 2026",
+     "url": "https://dulichbinhminh.com/gia-ve-cac-khu-du-lich-mien-tay",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://nucuoimekong.com/chua-doi-soc-trang",
+    "title": "Nụ Cười Mê Kông: Bat Pagoda"
+   }
+  },
+  {
+   "id": "mekong-tram-chim",
+   "en": "Tram Chim National Park",
+   "he": "הפארק הלאומי טראם צ׳ים",
+   "local": "Vườn quốc gia Tràm Chim",
+   "ll": [
+    10.6819,
+    105.5575
+   ],
+   "address": "Vườn quốc gia Tràm Chim, xã Tràm Chim, Đồng Tháp",
+   "art": "lake",
+   "cats": [
+    "water",
+    "garden"
+   ],
+   "rank": 14,
+   "fame": 2,
+   "fit": 2,
+   "months": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 20000,
+   "short": "Big quiet wetland with birds and lotus",
+   "desc": "A wide protected wetland of flooded forest and grass. You sit in a motorboat that runs for one and a half to three hours among water birds. It is quiet and simple, and facilities are basic. The boat price is per boat, so it is expensive for one person.",
+   "do": [
+    {
+     "t": "Take the short route",
+     "x": "The Nang Ong route is about 12 km and takes about 1.5 hours. It is enough for most people."
+    },
+    {
+     "t": "Watch for birds",
+     "x": "Go early or late in the day, and bring binoculars if you have them."
+    }
+   ],
+   "eat": [],
+   "story": "The park is known for the sarus crane, a very tall bird with a red head. Today very few come, so do not expect to see one. The park became a Ramsar site, which means a wetland with world importance.",
+   "best": "September to December, when the water is high.",
+   "tip": "Try to share a boat with other visitors. The motor is loud, so earplugs help.",
+   "skip": "If you are going to Tra Su, you can leave this out, because Tra Su is easier for one person.",
+   "getThere": "Buses go from Mien Tay station in Saigon to Cao Lanh, about 4 hours. From Cao Lanh take city bus 668 to the park area, or Grab or a taxi.",
+   "hours": "7:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫20,000 entry, boat about ₫700,000 per boat",
+   "time": "Half a day",
+   "warn": "There is little shade on open water. Take a hat, sunscreen and drinking water.",
+   "why": "High water from September to December makes the forest and birds best.",
+   "sources": [
+    {
+     "title": "Vietnam Coracle: Tram Chim National Park",
+     "url": "https://www.vietnamcoracle.com/tram-chim-national-park/",
+     "lang": "en"
+    },
+    {
+     "title": "Thanktrip: Tram Chim",
+     "url": "https://thanktrip.com/vi/cam-nang-du-lich/vuon-quoc-gia-tram-chim-dong-thap",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.vietnamcoracle.com/tram-chim-national-park/",
+    "title": "Vietnam Coracle: Tram Chim National Park"
+   }
+  },
+  {
+   "id": "mekong-mang-thit",
+   "en": "Mang Thit brick kilns",
+   "he": "כבשני הלבנים של מאנג טיט",
+   "local": "Làng gạch gốm Mang Thít",
+   "ll": [
+    10.2389,
+    106.0707
+   ],
+   "address": "Cầu Thầy Cai, xã Nhơn Phú, Vĩnh Long",
+   "art": "village",
+   "cats": [
+    "village",
+    "history",
+    "workshop"
+   ],
+   "rank": 15,
+   "fame": 2,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "short": "Hundreds of red kiln towers along a canal",
+   "desc": "Round red brick kilns stand in rows beside the Thay Cai canal, like small towers. Some owners have added stairs to the top, and there are cafés, boat trips and pottery classes. Most lists forget it. Come if you like crafts, photos and quiet places.",
+   "do": [
+    {
+     "t": "Look from the top",
+     "x": "Climb only the stairs that the owner built. From there you see kiln roofs and the canal."
+    },
+    {
+     "t": "Shape a small pot",
+     "x": "Some potters show visitors how to shape a small piece of pottery. Ask the price first."
+    },
+    {
+     "t": "Float along the canal",
+     "x": "A café near Thay Cai bridge offers boat trips. Ask the price first."
+    }
+   ],
+   "eat": [],
+   "story": "People began making bricks here around the start of the 20th century, because boats could bring river clay and rice husks, which were burned as fuel. In the 1980s there were about 3,000 kilns. Today the protected heart has 213, and only some still fire bricks.",
+   "best": "In the morning for the boat, or from about 16:00 for warm light.",
+   "tip": "Ask before you enter a yard or photograph workers. Wear dark clothes and a mask inside a kiln.",
+   "skip": "Not for you if you expect a polished attraction. Plans for museums are still slow.",
+   "getThere": "Set your map to Thay Cai bridge (Cầu Thầy Cai), about 13 km from Vinh Long town. Take Grab or ask your homestay for a car, and ask the driver to wait, because return rides can be hard to find.",
+   "hours": "Daytime, each owner is different",
+   "closed": null,
+   "closedDays": [],
+   "price": "No general entry fee, boats and workshops extra",
+   "time": "2 hours",
+   "warn": "Do not climb on kiln walls, and stay away from kilns that are burning.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Nhân Dân: Mang Thit kilns, May 2026",
+     "url": "https://nhandan.vn/vinh-long-danh-thuc-vuong-quoc-do-gach-gom-post962380.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Nhân Dân: visiting the kilns, November 2026",
+     "url": "https://nhandan.vn/ben-nhung-lo-gach-da-nguoi-post1005383.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Vietmap Travel: Mang Thit kilns",
+     "url": "https://vietmaptravel.vn/lo-gach-mang-thit.html",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://nhandan.vn/vinh-long-danh-thuc-vuong-quoc-do-gach-gom-post962380.html",
+    "title": "Nhân Dân: Mang Thit kilns, May 2026"
+   }
+  },
+  {
+   "id": "mekong-ca-mau-cape",
+   "en": "Ca Mau Cape",
+   "he": "כף קה מאו",
+   "local": "Mũi Cà Mau",
+   "ll": [
+    8.6069,
+    104.7208
+   ],
+   "address": "Khu du lịch Mũi Cà Mau, xã Đất Mũi, Cà Mau",
+   "art": "sea",
+   "cats": [
+    "sea",
+    "garden"
+   ],
+   "rank": 16,
+   "fame": 2,
+   "fit": 2,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 30000,
+   "short": "The far southern tip of Vietnam, among mangroves",
+   "desc": "The southern end of the country, where mangrove forest meets the sea. There is a marker stone, a boat shaped monument, a sea wall and a temple. Vietnamese visitors love it as a symbol. For a foreigner it is a very long trip, so go only if the journey is the point.",
+   "do": [
+    {
+     "t": "Stand at the marker",
+     "x": "The stone marked GPS 0001 is the photo everyone takes. There can be a wait."
+    },
+    {
+     "t": "Boat through mangroves",
+     "x": "Canoe trips run from about ₫800,000 per boat, so share if you can."
+    }
+   ],
+   "eat": [],
+   "story": "The land here is still changing. The river and the sea move mud, and mangrove roots hold it. Parts of the province also suffer serious erosion, so this edge of the country is both growing and disappearing in different places.",
+   "best": "In the dry season, arriving before midday.",
+   "tip": "It is about 105 to 120 km from Ca Mau city. Sleep in Ca Mau or near the cape, and do not try it as a day trip from Can Tho.",
+   "skip": "With less than 2 free days, leave it out.",
+   "getThere": "Take a bus to Ca Mau city from Can Tho or from Mien Tay station in Saigon. Then continue by local bus or hired car to Dat Mui.",
+   "hours": "6:30-17:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫30,000, electric cart and boats extra",
+   "time": "3 hours at the site",
+   "warn": "Visitors have reported broken railings on the mangrove walkway. Watch your step.",
+   "why": null,
+   "sources": [
+    {
+     "title": "VnExpress: 48 hours in Ca Mau",
+     "url": "https://vnexpress.net/48-gio-o-ca-mau-4802478.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Du Lich Binh Minh: Ca Mau Cape hours and tickets 2026",
+     "url": "https://dulichbinhminh.com/dat-mui-ca-mau-mo-cua-may-gio-gia-ve",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://vnexpress.net/48-gio-o-ca-mau-4802478.html",
+    "title": "VnExpress: 48 hours in Ca Mau"
+   }
+  },
+  {
+   "id": "mekong-ba-om",
+   "en": "Ba Om Pond and Ang Pagoda, Tra Vinh",
+   "he": "בריכת בה אום ופגודת אנג בטרה וין",
+   "local": "Ao Bà Om, chùa Âng",
+   "ll": [
+    9.9176,
+    106.3041
+   ],
+   "address": "Ao Bà Om, khóm 3, phường Nguyệt Hóa, Vĩnh Long",
+   "art": "garden",
+   "cats": [
+    "garden",
+    "temple",
+    "water"
+   ],
+   "rank": 17,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "short": "A square lotus pond under giant old trees",
+   "desc": "A still, almost square pond ringed by trees that are hundreds of years old, with roots that rise out of the ground. A Khmer pagoda and a small Khmer museum are next to it. Few foreigners come. It is a place to sit, walk and breathe.",
+   "do": [
+    {
+     "t": "Walk around the pond",
+     "x": "The loop is flat and shady. Look at the huge roots, which make seats and little caves."
+    },
+    {
+     "t": "Visit Ang Pagoda",
+     "x": "A Khmer temple across the road. Leave your shoes outside and be quiet."
+    }
+   ],
+   "eat": [],
+   "story": "A Khmer tale says that men and women had a contest to dig a pond against drought. A woman called Om led the women. She hung lanterns in the trees so the men thought it was still night and kept resting. The women won, and the pond took her name.",
+   "best": "Early morning or late afternoon.",
+   "tip": "The museum may close for lunch, about 11:00 to 13:00, so check first.",
+   "skip": "Leave it out on a short first trip. It is far for one pond.",
+   "getThere": "It is about 5 to 7 km from Tra Vinh town. Take a bus to Tra Vinh from Can Tho or Saigon, then a Grab or taxi.",
+   "hours": "Pond open in daytime",
+   "closed": null,
+   "closedDays": [],
+   "price": "Usually free",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "VnExpress: Ao Ba Om",
+     "url": "https://vnexpress.net/thang-canh-ao-ba-om-2936068.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Vietmap Travel: Ao Ba Om",
+     "url": "https://vietmaptravel.vn/ao-ba-om.html",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://vnexpress.net/thang-canh-ao-ba-om-2936068.html",
+    "title": "VnExpress: Ao Ba Om"
+   }
+  }
+ ]
+}

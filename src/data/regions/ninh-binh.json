@@ -1,0 +1,1599 @@
+{
+ "id": "ninh-binh",
+ "en": "Ninh Binh",
+ "he": "נין בין",
+ "local": "Ninh Bình",
+ "pin": [
+  20.25,
+  105.93
+ ],
+ "tagline": "Green rivers, tall limestone hills and rowing boats, two hours from Hanoi",
+ "intro": "Ninh Binh has steep limestone hills that rise straight out of rice fields and rivers. You see them from a rowing boat, from a bicycle and from a viewpoint. It is calm, cheap and easy to do alone. Sleep two nights in Tam Coc instead of coming for one day from Hanoi.",
+ "climate": [
+  [
+   19.6,
+   85,
+   24
+  ],
+  [
+   19.8,
+   88,
+   29
+  ],
+  [
+   22.4,
+   90,
+   48
+  ],
+  [
+   26.7,
+   89,
+   78
+  ],
+  [
+   30.9,
+   85,
+   165
+  ],
+  [
+   32.5,
+   83,
+   232
+  ],
+  [
+   32.8,
+   82,
+   224
+  ],
+  [
+   31.8,
+   85,
+   317
+  ],
+  [
+   30.4,
+   85,
+   369
+  ],
+  [
+   28.1,
+   83,
+   244
+  ],
+  [
+   25,
+   81,
+   68
+  ],
+  [
+   21.7,
+   81,
+   32
+  ]
+ ],
+ "station": {
+  "name": "Hoa Lu station (Vietnam building code data)",
+  "url": "https://vi.wikipedia.org/wiki/Ninh_B%C3%ACnh"
+ },
+ "weather": "November to March is cooler and fairly dry. May to October is hot, humid and rainy, and August and September are the wettest. The air feels damp all year.",
+ "getThere": [
+  {
+   "from": "Seoul",
+   "how": "Fly from Seoul or Busan to Hanoi, about five hours. Ninh Binh has no airport, so sleep in Hanoi or go straight south by car or van."
+  },
+  {
+   "from": "Hanoi by van",
+   "how": "A limousine van (a small comfortable bus) picks you up in the Old Quarter and drops you in Tam Coc. It takes about 2 hours and costs about ₫200,000 to ₫240,000."
+  },
+  {
+   "from": "Hanoi by train",
+   "how": "Trains leave Hanoi station (Ga Hà Nội) and take about 2 hours 15 minutes to Ninh Binh station. Seats usually start around ₫186,000 on booking sites. Then take a taxi to Tam Coc."
+  },
+  {
+   "from": "Da Nang or Ho Chi Minh City",
+   "how": "The north-south trains stop at Ninh Binh, but the ride is very long. It is usually easier to fly to Hanoi and continue by van."
+  }
+ ],
+ "getAround": "Rent a bicycle for about ₫50,000 to ₫100,000 a day, or ask your hotel to lend one. For longer trips use Grab (a taxi app) or a taxi. Short rides around Tam Coc and Trang An cost about ₫80,000 to ₫120,000. Grab has fewer cars here than in Hanoi, especially in the evening.",
+ "stay": [
+  {
+   "area": "Tam Coc (Van Lam village)",
+   "why": "The best base alone. There are hostels with dorms, homestays, food and vans to Hanoi, and you can walk to the boats."
+  },
+  {
+   "area": "Countryside near Trang An and Hoa Lu",
+   "why": "Quiet bungalows between the hills. It is beautiful, but there are fewer places to eat, so you will need taxis after dark."
+  },
+  {
+   "area": "Ninh Binh city near the station",
+   "why": "Cheap and useful for a very early or late train. It has no views, so do not stay here for the scenery."
+  }
+ ],
+ "food": [
+  {
+   "name": "Goat meat",
+   "local": "dê núi",
+   "text": "This is the local special, often served thin with lemongrass, herbs and rice paper. Ask the price before you order, because plates are made for sharing."
+  },
+  {
+   "name": "Crispy rice",
+   "local": "cơm cháy",
+   "text": "Rice is dried and fried until it cracks, then eaten with a thick sauce. The sauce often has meat, so ask first."
+  },
+  {
+   "name": "Snails",
+   "local": "ốc núi",
+   "text": "Hill snails are a seasonal dish, usually from about May to August. If you do not eat shellfish, choose something else."
+  },
+  {
+   "name": "Nam Dinh pho",
+   "local": "phở bò Nam Định",
+   "text": "Beef noodle soup, from a city that says pho was born there. Try it in Nam Dinh, which is now part of this province."
+  },
+  {
+   "name": "Vegetarian food",
+   "local": "cơm chay",
+   "text": "Say chay (vegetarian). In Tam Coc, NGON Vegan and Ngo Dong Vegan are near the boats. Elsewhere, fish sauce and pork fat can hide in dishes."
+  }
+ ],
+ "routes": [
+  {
+   "id": "ninh-binh-two-days",
+   "title": "Two days: the classics from Tam Coc",
+   "summary": "The big boat ride, the old capital and the best view, with short taxi rides and a bicycle.",
+   "months": [
+    3,
+    5,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Trang An and the old capital",
+     "text": "Take a taxi to Trang An when the ticket office opens, before the groups. After the boat, go on by taxi to the Hoa Lu temples, and finish in Hoa Lu Old Town when the lanterns are lit.",
+     "stops": [
+      "ninh-binh-trang-an",
+      "ninh-binh-hoa-lu",
+      "ninh-binh-hoa-lu-old-town"
+     ]
+    },
+    {
+     "title": "Bicycle day and sunset",
+     "text": "Ride out early past the rice fields to Bich Dong pagoda and Thai Vi temple. Rest at noon. Climb Mua Cave in the late afternoon, when the heat is weaker.",
+     "stops": [
+      "ninh-binh-bich-dong",
+      "tam-coc-cycling-thai-vi",
+      "ninh-binh-mua-cave"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ninh-binh-quiet-nature",
+   "title": "Two quiet days with animals",
+   "summary": "Rare monkeys, an old forest and a slow boat, for when you are tired of crowds.",
+   "months": [
+    3,
+    4,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Cuc Phuong forest",
+     "text": "Book a car with a driver for the whole day. Visit the primate rescue centre first, then walk a forest trail. Agree on the price and waiting time before you leave.",
+     "stops": [
+      "ninh-binh-cuc-phuong"
+     ]
+    },
+    {
+     "title": "Van Long and Am Tien",
+     "text": "Start with a lake walk at Am Tien cave. In the afternoon take a taxi to Van Long and row through the wetland while the birds come home.",
+     "stops": [
+      "ninh-binh-am-tien",
+      "ninh-binh-van-long"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ninh-binh-faith-and-towns",
+   "title": "Pagodas, a stone cathedral and pho",
+   "summary": "Three days for temples, a church that looks like a pagoda and an everyday Vietnamese city.",
+   "months": [
+    1,
+    3,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "Bai Dinh",
+     "text": "Give the huge pagoda a half day and take the electric cart. In the afternoon go to the boats at Tam Coc for a shorter, softer outing.",
+     "stops": [
+      "ninh-binh-bai-dinh",
+      "ninh-binh-tam-coc"
+     ]
+    },
+    {
+     "title": "Phat Diem",
+     "text": "Take a taxi or Grab south to the cathedral, and ask the driver to wait. Come back for an easy evening and dinner in Tam Coc.",
+     "stops": [
+      "ninh-binh-phat-diem"
+     ]
+    },
+    {
+     "title": "Nam Dinh on the way north",
+     "text": "Take a train or car to Nam Dinh, eat pho and visit Tran temple. Then continue to Hanoi by train or van.",
+     "stops": [
+      "ninh-binh-nam-dinh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ninh-binh-golden-rice",
+   "title": "One day of golden rice in late May",
+   "summary": "For the short time when the fields along the river turn yellow. Start early because of the heat.",
+   "months": [
+    5
+   ],
+   "days": [
+    {
+     "title": "River first, hill last",
+     "text": "Be at the Tam Coc boats when they open. Rest through the heat, then climb Mua Cave late to look down on the yellow fields.",
+     "stops": [
+      "ninh-binh-tam-coc",
+      "ninh-binh-mua-cave"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Hanoi to Ninh Binh: trains, buses and limousines",
+   "url": "https://www.vietnamtourism.com/en/transport/hanoi-ninh-binh"
+  },
+  {
+   "title": "Đi lại ở Ninh Bình: cẩm nang",
+   "url": "https://vietnamdiscovery.com/vi/ninh-binh/how-to-get-around-ninh-binh/"
+  },
+  {
+   "title": "נין בין, וייטנאם: המדריך המלא - Check In/Out",
+   "url": "https://check-in-out.com/ninh-binh-vietnam/"
+  },
+  {
+   "title": "מדריך נין בין - Vietnam Tips",
+   "url": "https://vietnamtips.co.il/destinations/vietnam-ninh-binh-travel-guide/"
+  },
+  {
+   "title": "וייטנאם, אוכל, כשרות - למטייל",
+   "url": "https://www.lametayel.co.il/posts/kv4ywg"
+  },
+  {
+   "title": "Ninh Bình: khí hậu (Vietnamese Wikipedia)",
+   "url": "https://vi.wikipedia.org/wiki/Ninh_B%C3%ACnh"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "The Not-Your-Usual Guide to Ninh Binh - Indie Traveller",
+   "url": "https://www.indietraveller.co/tam-coc-guide-and-things-to-do/"
+  },
+  {
+   "title": "נין בין - Vietnam247",
+   "url": "https://vietnam247.co.il/%D7%99%D7%A2%D7%93%D7%99-%D7%98%D7%99%D7%95%D7%9C-%D7%91%D7%95%D7%99%D7%99%D7%98%D7%A0%D7%90%D7%9D/%D7%A0%D7%99%D7%9F-%D7%91%D7%99%D7%9F-%D7%A6%D7%A4%D7%95%D7%9F-%D7%95%D7%99%D7%99%D7%98%D7%A0%D7%90%D7%9D/"
+  },
+  {
+   "title": "נין בין וייטנאם 2026 - למטייל וייטנאם",
+   "url": "https://lametayel-vietnam.com/destinations/%D7%A0%D7%99%D7%9F-%D7%91%D7%99%D7%9F/"
+  },
+  {
+   "title": "מדריך נין בין - Vietnam Tips",
+   "url": "https://vietnamtips.co.il/destinations/vietnam-ninh-binh-travel-guide/"
+  }
+ ],
+ "c": "vn",
+ "area": "north-vietnam",
+ "months": [
+  {
+   "adj": 0,
+   "text": "Cool, grey and dry. Good for climbing and cycling, but the fields are bare."
+  },
+  {
+   "adj": 0,
+   "text": "Cool with drizzle. Around Tet (Lunar New Year) temples are crowded and transport fills up."
+  },
+  {
+   "adj": 0,
+   "text": "Mild and very humid, with young green rice. A good month, with some mist."
+  },
+  {
+   "adj": 0,
+   "text": "Getting warm and sticky, but green. Butterflies usually come to Cuc Phuong forest."
+  },
+  {
+   "adj": 1,
+   "text": "Hot, but late May usually brings golden rice along the Tam Coc river."
+  },
+  {
+   "adj": 0,
+   "text": "Very hot and wetter. The rice is golden only early in the month."
+  },
+  {
+   "adj": 0,
+   "text": "Very hot, humid and rainy. Go out early and late, and rest at noon."
+  },
+  {
+   "adj": 0,
+   "text": "Hot with heavy rain and possible storms. Keep your plans flexible."
+  },
+  {
+   "adj": -1,
+   "text": "The wettest month. In September 2026 high water stopped boats at several places."
+  },
+  {
+   "adj": 0,
+   "text": "Still warm and rainy at times. Check that the boats are running before you go."
+  },
+  {
+   "adj": 0,
+   "text": "Mild and much drier. One of the best months for boats, bikes and stairs."
+  },
+  {
+   "adj": 0,
+   "text": "Cool and dry with few crowds. The sky is often grey, so bring a layer."
+  }
+ ],
+ "places": [
+  {
+   "id": "ninh-binh-trang-an",
+   "en": "Trang An boat ride",
+   "he": "טראנג אן: שייט בין צוקים ומערות",
+   "local": "Tràng An",
+   "ll": [
+    20.2531,
+    105.9189
+   ],
+   "address": "Bến thuyền Tràng An, Hoa Lư, Ninh Bình",
+   "art": "lake",
+   "cats": [
+    "water",
+    "history"
+   ],
+   "rank": 1,
+   "fame": 5,
+   "fit": 5,
+   "months": [
+    1,
+    3,
+    4,
+    5,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 300000,
+   "short": "Rowing boats through caves and between green cliffs",
+   "desc": "A woman rows a small boat for two to three hours between limestone cliffs, through low caves and past temples. You choose one of a few routes at the ticket office. This is the one boat ride to do if you only do one. It suits anyone who can sit on a flat bench for that long.",
+   "do": [
+    {
+     "t": "Pick your route",
+     "x": "Route 1 is longest with the most caves. Route 2 passes a film set place, and route 3 is the shortest."
+    },
+    {
+     "t": "Duck in the caves",
+     "x": "Some cave roofs are very low. Keep your head down and your phone in a closed bag, because water drips."
+    },
+    {
+     "t": "Help with the oar",
+     "x": "There is often a spare paddle. Rowing a little is a friendly thing to do on a long route."
+    }
+   ],
+   "eat": [],
+   "story": "UNESCO listed Trang An in 2014 for both its nature and its culture. The hills around these rivers also protected Hoa Lu, the first capital of an independent Vietnam, like natural walls. Parts of the film Kong: Skull Island, from 2017, were shot here.",
+   "best": "Come at 7:00 or 8:00 on a weekday. Avoid weekends and Vietnamese holidays, when boats queue.",
+   "tip": "A boat takes about four people, so alone you usually share. Keep ₫50,000 to ₫100,000 ready as a tip for your rower.",
+   "skip": "If your back or knees hurt, skip route 1. The seats have no backrest.",
+   "getThere": "No public bus goes to the pier. A Grab or taxi is about ₫40,000 to ₫60,000 from Tam Coc and ₫50,000 to ₫80,000 from Ninh Binh city.",
+   "hours": "Tickets 7:00-16:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫300,000",
+   "time": "2 to 3.5 hours",
+   "warn": "High water can stop the boats after heavy rain, as happened in September 2026.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Giá vé tham quan Ninh Bình điều chỉnh - Báo Văn Hóa",
+     "url": "https://baovanhoa.vn/du-lich/gia-ve-tham-quan-ninh-binh-dieu-chinh-cao-nhat-toi-300000-dong-215804.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Trang An boat tours: complete guide",
+     "url": "https://www.vietnamtourism.com/en/trang-an-boat-tours-the-complete-guide-to-ninh-binh-s-karst-waterways",
+     "lang": "en"
+    },
+    {
+     "title": "Tràng An Scenic Landscape Complex - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tr%C3%A0ng_An_Scenic_Landscape_Complex",
+     "lang": "en"
+    },
+    {
+     "title": "נין בין, וייטנאם: המדריך המלא",
+     "url": "https://check-in-out.com/ninh-binh-vietnam/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://baovanhoa.vn/du-lich/gia-ve-tham-quan-ninh-binh-dieu-chinh-cao-nhat-toi-300000-dong-215804.html",
+    "title": "Giá vé tham quan Ninh Bình điều chỉnh - Báo Văn Hóa"
+   }
+  },
+  {
+   "id": "ninh-binh-mua-cave",
+   "en": "Mua Cave viewpoint",
+   "he": "מערת מואה: התצפית על טאם קוק",
+   "local": "Hang Múa",
+   "ll": [
+    20.2296,
+    105.9347
+   ],
+   "address": "Hang Múa, Hoa Lư, Ninh Bình",
+   "art": "mountain",
+   "cats": [
+    "mountain",
+    "garden"
+   ],
+   "rank": 2,
+   "fame": 5,
+   "fit": 4,
+   "months": [
+    2,
+    3,
+    4,
+    5,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 150000,
+   "short": "About 500 steep steps to the famous view",
+   "desc": "The cave itself is small. People come for the stone stairs above it, about 486 steps up Lying Dragon Mountain. At the top there is a stone dragon and a wide view of the river and rice fields. It is for you if you can climb for twenty or thirty minutes in the heat.",
+   "do": [
+    {
+     "t": "Climb to the dragon",
+     "x": "Go slowly and hold on near the top, where the rocks are sharp and uneven."
+    },
+    {
+     "t": "Walk by the lotus pond",
+     "x": "At the bottom there are ponds and gardens. Lotus flowers bloom there in summer."
+    }
+   ],
+   "eat": [],
+   "story": "The name means dance cave. Local legend says that in the 13th century King Tran Thai Tong had a retreat nearby. He came here to watch court women dance and sing, and their voices filled the cave. It is a story people tell, not proven history.",
+   "best": "Come at opening time, or about two hours before sunset. Around 16:00 the top can be very crowded.",
+   "tip": "Wear shoes with grip and carry water. On the road, people may wave you into private parking before the gate. Keep going to the official entrance.",
+   "skip": "Do not climb if your knees are weak or the stone is wet.",
+   "getThere": "It is a short bicycle ride or a short taxi from Tam Coc, a few kilometres on flat roads.",
+   "hours": "6:00-19:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫150,000",
+   "time": "1.5 to 2 hours",
+   "warn": "The steps are steep and slippery after rain, and the rocks at the top have no safe footing everywhere.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Hang Múa - Vietnam Discovery",
+     "url": "https://vietnamdiscovery.com/vi/ninh-binh/attractions/mua-cave/",
+     "lang": "vi"
+    },
+    {
+     "title": "Tên gọi Hang Múa có ý nghĩa gì - VTC News",
+     "url": "https://vtcnews.vn/ten-goi-hang-mua-co-y-nghia-gi-ar1045197.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Từ 1/4 Hang Múa tăng giá",
+     "url": "https://phunumoi.net.vn/tu-1-4-khong-chi-hang-mua-ma-1-dia-diem-noi-tieng-o-ninh-binh-dong-loat-tang-gia-d341943.html",
+     "lang": "vi"
+    },
+    {
+     "title": "נין בין - Vietnam Tips",
+     "url": "https://vietnamtips.co.il/destinations/vietnam-ninh-binh-travel-guide/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://vietnamdiscovery.com/vi/ninh-binh/attractions/mua-cave/",
+    "title": "Hang Múa - Vietnam Discovery"
+   }
+  },
+  {
+   "id": "ninh-binh-tam-coc",
+   "en": "Tam Coc boat ride",
+   "he": "טאם קוק: שייט בין שדות האורז",
+   "local": "Tam Cốc",
+   "ll": [
+    20.2165,
+    105.9374
+   ],
+   "address": "Bến thuyền Văn Lâm, Tam Cốc, Ninh Bình",
+   "art": "lake",
+   "cats": [
+    "water"
+   ],
+   "rank": 3,
+   "fame": 5,
+   "fit": 3,
+   "months": [
+    5,
+    3,
+    4,
+    11
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 250000,
+   "short": "A river through rice fields and three caves",
+   "desc": "A boat takes you along the Ngo Dong River under three caves and back, in about 1.5 to 2 hours. Many rowers push the oars with their feet. The view is at its best when the rice is golden. Outside that season Trang An is usually the better choice.",
+   "do": [
+    {
+     "t": "Watch the foot rowing",
+     "x": "The rowers lean back and work the oars with their feet for long stretches. It is a local skill."
+    },
+    {
+     "t": "Say no to stops",
+     "x": "A seller's boat may stop beside you with drinks or embroidery. A clear no, thank you is enough."
+    }
+   ],
+   "eat": [],
+   "story": "Tam Coc means three caves, and the river has cut all three straight through the hills. In late May the narrow water runs between yellow rice, and farmers work beside the boats. This short season is why the river is on so many posters.",
+   "best": "Late May to early June for golden rice. Go early in the morning, before the heat and the Hanoi groups.",
+   "tip": "The ticket price is per person, not per boat. A tip is fully your choice. Keep a small note ready and give it only at the end.",
+   "skip": "If pushy sellers and tip requests upset you, choose Trang An or Van Long instead.",
+   "getThere": "The pier is in Tam Coc village, so you can walk from most hotels there. Vans from Hanoi drop off nearby.",
+   "hours": "About 7:00-17:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫250,000 per person for entry and boat",
+   "time": "1.5 to 2 hours",
+   "warn": "In November 2026 posts said rowers chased tourists for tips. Cameras had not shown it, but the site managers admitted some rowers do bother people.",
+   "why": "Late May and early June are special because the rice along the river turns golden.",
+   "sources": [
+    {
+     "title": "Tam Cốc - hướng dẫn và giá vé",
+     "url": "https://nhahangdenuininhbinh.vn/du-lich/tam-coc/",
+     "lang": "vi"
+    },
+    {
+     "title": "Ninh Bình: xử lý phản ánh đòi tiền tip - VTV",
+     "url": "https://vtv.vn/ninh-binh-khong-de-nhung-phan-anh-lam-anh-huong-hinh-anh-diem-den-100261121005158919.htm",
+     "lang": "vi"
+    },
+    {
+     "title": "Tam Coc: entrance fees, boat ride, best season",
+     "url": "https://www.vietnamtourism.com/en/tam-coc-bich-ong-entrance-fees-boat-ride-best-season",
+     "lang": "en"
+    },
+    {
+     "title": "טאם קוק: המדריך למטייל",
+     "url": "https://check-in-out.com/tam-coc-tour-guide/",
+     "lang": "he"
+    },
+    {
+     "title": "VOV: lái đò Tam Cốc đòi tiền tip, 20/11/2026",
+     "url": "https://vov.vn/xa-hoi/vu-lai-do-tam-coc-doi-tien-tip-chua-du-can-cu-de-xu-ly-vi-pham-post1351962.vov",
+     "lang": "vi"
+    },
+    {
+     "title": "Vietnam Tips: נין בין",
+     "url": "https://vietnamtips.co.il/destinations/vietnam-ninh-binh-travel-guide/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://nhahangdenuininhbinh.vn/du-lich/tam-coc/",
+    "title": "Tam Cốc - hướng dẫn và giá vé"
+   }
+  },
+  {
+   "id": "ninh-binh-hoa-lu",
+   "en": "Hoa Lu ancient capital",
+   "he": "הואה לו: הבירה העתיקה",
+   "local": "Cố đô Hoa Lư",
+   "ll": [
+    20.2845,
+    105.9052
+   ],
+   "address": "Cố đô Hoa Lư, Tây Hoa Lư, Ninh Bình",
+   "art": "palace",
+   "cats": [
+    "history",
+    "temple"
+   ],
+   "rank": 4,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    3,
+    4,
+    11,
+    12,
+    1
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 20000,
+   "short": "Two quiet temples where Vietnam's first capital stood",
+   "desc": "Little of the palace is left. What you see are temples to two early kings, old courtyards and stone carvings, with hills all around. It is a short, cheap stop that gives the whole area its story. Come with a guide or read a little first, or it may feel like any other temple.",
+   "do": [
+    {
+     "t": "Temple of King Dinh",
+     "x": "Look at the carved wood and stone. Cover your shoulders and knees and step over the high threshold."
+    },
+    {
+     "t": "Temple of King Le",
+     "x": "It is a short walk from the first one and usually a little quieter."
+    }
+   ],
+   "eat": [],
+   "story": "In 968 Dinh Bo Linh united the country and made Hoa Lu his capital, choosing hills that worked as walls. The capital stayed here until 1010, when the next dynasty moved to the place that is now Hanoi.",
+   "best": "Morning, before tour buses, or late afternoon. The yearly Hoa Lu festival in spring is lively and crowded.",
+   "tip": "People may offer old-style costumes for photos. Ask the full price first, or just say no.",
+   "skip": "If you have only one day and do not care about history, give the time to the boat.",
+   "getThere": "Take a Grab or taxi from Tam Coc or Trang An. It also works by bicycle if you like a longer flat ride.",
+   "hours": "About 7:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫20,000",
+   "time": "1 to 1.5 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Giá vé du lịch Ninh Bình 2026",
+     "url": "https://nhahangdenuininhbinh.vn/du-lich/gia-ve/",
+     "lang": "vi"
+    },
+    {
+     "title": "Bảng giá vé các điểm du lịch Ninh Bình",
+     "url": "https://thungnham.com/bang-gia-ve-cac-diem-du-lich-ninh-binh/",
+     "lang": "vi"
+    },
+    {
+     "title": "Động Am Tiên: lịch sử kinh đô Hoa Lư",
+     "url": "https://www.vietnamtourism.com/vi/dong-am-tien-tuyet-tinh-coc-lich-su-truyen-thuyet-va-cach",
+     "lang": "vi"
+    },
+    {
+     "title": "נין בין - Vietnam247",
+     "url": "https://vietnam247.co.il/%D7%99%D7%A2%D7%93%D7%99-%D7%98%D7%99%D7%95%D7%9C-%D7%91%D7%95%D7%99%D7%99%D7%98%D7%A0%D7%90%D7%9D/%D7%A0%D7%99%D7%9F-%D7%91%D7%99%D7%9F-%D7%A6%D7%A4%D7%95%D7%9F-%D7%95%D7%99%D7%99%D7%98%D7%A0%D7%90%D7%9D/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://nhahangdenuininhbinh.vn/du-lich/gia-ve/",
+    "title": "Giá vé du lịch Ninh Bình 2026"
+   }
+  },
+  {
+   "id": "ninh-binh-bai-dinh",
+   "en": "Bai Dinh Pagoda",
+   "he": "פגודת באי דין",
+   "local": "Chùa Bái Đính",
+   "ll": [
+    20.2679,
+    105.8555
+   ],
+   "address": "Chùa Bái Đính, Tây Hoa Lư, Ninh Bình",
+   "art": "palace",
+   "cats": [
+    "temple"
+   ],
+   "rank": 5,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    1,
+    3,
+    4,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "A giant Buddhist complex with hundreds of statues",
+   "desc": "This is a very large pagoda area with long corridors of 500 stone figures, big bronze Buddhas and a tall tower. Most of it is new, next to an older cave temple. Come if you like large temples and records. It needs half a day and a lot of walking.",
+   "do": [
+    {
+     "t": "Walk the statue corridor",
+     "x": "Each of the 500 arhats (Buddhist saints) has a different face and pose."
+    },
+    {
+     "t": "Go up the tower",
+     "x": "There is a lift and a view over the hills. It costs extra, about ₫50,000."
+    },
+    {
+     "t": "Visit the old cave temple",
+     "x": "The older part is up a flight of stairs and feels much quieter and more natural."
+    }
+   ],
+   "eat": [],
+   "story": "An old temple has stood in a cave on this hill for many centuries. In this century a huge new complex was built beside it, and it became famous for size records. It now draws crowds of Vietnamese pilgrims, above all in the weeks after Lunar New Year.",
+   "best": "A weekday morning. In the first three lunar months, roughly February to April, it is packed.",
+   "tip": "Take the electric cart from the gate, because the distances are long. Dress with covered shoulders and knees, and wear socks, since shoes come off in halls.",
+   "skip": "If you prefer small old temples, skip it and go to Bich Dong.",
+   "getThere": "Take a taxi or Grab, roughly 30 minutes from Tam Coc. Ask the driver to wait or agree on a pickup time.",
+   "hours": "About 7:00-17:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Entry free, electric cart about ₫100,000 to ₫150,000",
+   "time": "3 to 4 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Giá vé du lịch Ninh Bình 2026",
+     "url": "https://nhahangdenuininhbinh.vn/du-lich/gia-ve/",
+     "lang": "vi"
+    },
+    {
+     "title": "Cập nhật giá vé Bái Đính 2026",
+     "url": "https://sunparadiseland.com/SunParadiseLandHaNam/tin-tuc/cap-nhat-gia-ve-bai-dinh-2026-va-thong-tin-tham-quan-moi-37314",
+     "lang": "vi"
+    },
+    {
+     "title": "נין בין, וייטנאם: המדריך המלא",
+     "url": "https://check-in-out.com/ninh-binh-vietnam/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://nhahangdenuininhbinh.vn/du-lich/gia-ve/",
+    "title": "Giá vé du lịch Ninh Bình 2026"
+   }
+  },
+  {
+   "id": "ninh-binh-bich-dong",
+   "en": "Bich Dong Pagoda",
+   "he": "פגודת ביק דונג",
+   "local": "Chùa Bích Động",
+   "ll": [
+    20.2176,
+    105.9157
+   ],
+   "address": "Chùa Bích Động, Nam Hoa Lư, Ninh Bình",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "mountain"
+   ],
+   "rank": 6,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    1,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "Three small temples climbing up a cave hill",
+   "desc": "You cross a stone bridge and climb through three levels of a pagoda built into a cliff. One part is inside a cave and the top looks over rice fields. It is free, small and easy to combine with a bicycle ride from Tam Coc. It suits anyone who does not mind stairs.",
+   "do": [
+    {
+     "t": "Climb all three levels",
+     "x": "The lower temple is easy. The way to the top is steep, with a narrow dark passage, so use your phone light."
+    },
+    {
+     "t": "Water lilies",
+     "x": "In autumn the water nearby can be full of lilies. They are open in the morning."
+    }
+   ],
+   "eat": [],
+   "story": "Tradition says two monks, Tri Kien and Tri The, came here around 1700 and put up a small hut in the cave. The pagoda was rebuilt in 1707, and a stone tablet from 1717 records who gave money for it. It is still a working place of worship.",
+   "best": "Before 8:30 or around 15:30, when it is quieter. October to April is the most comfortable.",
+   "tip": "Cover shoulders and knees and do not photograph monks without asking. Parking attendants may ask for money, so ask the price first.",
+   "skip": "If you dislike tight dark places, do not go to the top level.",
+   "getThere": "It is about 2 kilometres from the Tam Coc pier: 10 minutes by bicycle, 20 to 30 on foot, or a short Grab for about ₫60,000 to ₫100,000.",
+   "hours": "About 7:30-16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "45 to 75 minutes",
+   "warn": "The cave floor and steps can be slippery.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Chùa Bích Động: hướng dẫn",
+     "url": "https://www.vietnamtourism.com/vi/chua-bich-ong-huong-dan-ay-u-ve-ngoi-chua-khac-vao-vach-a",
+     "lang": "vi"
+    },
+    {
+     "title": "Giá vé du lịch Ninh Bình 2026",
+     "url": "https://nhahangdenuininhbinh.vn/du-lich/gia-ve/",
+     "lang": "vi"
+    },
+    {
+     "title": "נין בין - Vietnam247",
+     "url": "https://vietnam247.co.il/%D7%99%D7%A2%D7%93%D7%99-%D7%98%D7%99%D7%95%D7%9C-%D7%91%D7%95%D7%99%D7%99%D7%98%D7%A0%D7%90%D7%9D/%D7%A0%D7%99%D7%9F-%D7%91%D7%99%D7%9F-%D7%A6%D7%A4%D7%95%D7%9F-%D7%95%D7%99%D7%99%D7%98%D7%A0%D7%90%D7%9D/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.vietnamtourism.com/vi/chua-bich-ong-huong-dan-ay-u-ve-ngoi-chua-khac-vao-vach-a",
+    "title": "Chùa Bích Động: hướng dẫn"
+   }
+  },
+  {
+   "id": "tam-coc-cycling-thai-vi",
+   "en": "Cycling from Tam Coc to Thai Vi temple",
+   "he": "רכיבה מטאם קוק למקדש תאי וי",
+   "local": "Đền Thái Vi",
+   "ll": [
+    20.2242,
+    105.9299
+   ],
+   "address": "Đền Thái Vi, Nam Hoa Lư, Ninh Bình",
+   "art": "village",
+   "cats": [
+    "village",
+    "temple"
+   ],
+   "rank": 7,
+   "fame": 3,
+   "fit": 5,
+   "months": [
+    3,
+    4,
+    5,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "short": "A flat ride past fields to a stone temple",
+   "desc": "Small flat roads run from Tam Coc between rice fields, ponds and cliffs. Thai Vi, a calm stone temple of the Tran kings, is a good goal. You go at your own speed and stop where you like. This is often the best part of a stay, and it is nearly free.",
+   "do": [
+    {
+     "t": "Ride the back lanes",
+     "x": "Stay on small village roads and keep away from the big highway with trucks."
+    },
+    {
+     "t": "See the stone carving",
+     "x": "The temple's pillars are carved stone. Sometimes a musician plays, and you may leave a small gift."
+    }
+   ],
+   "eat": [],
+   "story": "In the 13th century the Tran kings came to these hills, and King Tran Thai Tong kept a retreat here called Am Thai Vi. The temple honours that time. The same family of kings led the fight against the Mongol armies.",
+   "best": "Early morning or the hour before sunset. In late May the fields are golden.",
+   "tip": "Check the brakes before you leave and save the map offline. After dark the lanes have little light, so be back before then.",
+   "skip": "In heavy rain some paths flood. Stay in and try the next day.",
+   "getThere": "Start at your hotel in Tam Coc. Bicycles cost about ₫50,000 to ₫80,000 a day, and many hotels lend them free.",
+   "hours": "Daylight",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, bicycle about ₫50,000",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "נין בין - Vietnam247",
+     "url": "https://vietnam247.co.il/%D7%99%D7%A2%D7%93%D7%99-%D7%98%D7%99%D7%95%D7%9C-%D7%91%D7%95%D7%99%D7%99%D7%98%D7%A0%D7%90%D7%9D/%D7%A0%D7%99%D7%9F-%D7%91%D7%99%D7%9F-%D7%A6%D7%A4%D7%95%D7%9F-%D7%95%D7%99%D7%99%D7%98%D7%A0%D7%90%D7%9D/",
+     "lang": "he"
+    },
+    {
+     "title": "טאם קוק - דברים שכדאי לדעת - למטייל",
+     "url": "https://www.lametayel.co.il/tips/jw07xj",
+     "lang": "he"
+    },
+    {
+     "title": "Tên gọi Hang Múa: Am Thái Vi",
+     "url": "https://vtcnews.vn/ten-goi-hang-mua-co-y-nghia-gi-ar1045197.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Chùa Bích Động: thuê xe đạp",
+     "url": "https://www.vietnamtourism.com/vi/chua-bich-ong-huong-dan-ay-u-ve-ngoi-chua-khac-vao-vach-a",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://vietnam247.co.il/%D7%99%D7%A2%D7%93%D7%99-%D7%98%D7%99%D7%95%D7%9C-%D7%91%D7%95%D7%99%D7%99%D7%98%D7%A0%D7%90%D7%9D/%D7%A0%D7%99%D7%9F-%D7%91%D7%99%D7%9F-%D7%A6%D7%A4%D7%95%D7%9F-%D7%95%D7%99%D7%99%D7%98%D7%A0%D7%90%D7%9D/",
+    "title": "נין בין - Vietnam247"
+   }
+  },
+  {
+   "id": "ninh-binh-cuc-phuong",
+   "en": "Cuc Phuong National Park",
+   "he": "הפארק הלאומי קוק פואונג",
+   "local": "Vườn quốc gia Cúc Phương",
+   "ll": [
+    20.2501,
+    105.7153
+   ],
+   "address": "Trung tâm du khách Vườn quốc gia Cúc Phương, Cúc Phương, Ninh Bình",
+   "art": "garden",
+   "cats": [
+    "garden",
+    "fun",
+    "mountain"
+   ],
+   "rank": 8,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 60000,
+   "short": "Old forest, rescued monkeys and spring butterflies",
+   "desc": "Vietnam's first national park is a thick forest on limestone hills. Near the gate, rescue centres care for rare monkeys and turtles taken from hunters and traders. Deeper in there are trails to very old trees and caves. Give it a full day and go with a driver.",
+   "do": [
+    {
+     "t": "Primate rescue centre",
+     "x": "See gibbons and langurs (long-tailed monkeys) that are being cared for. Do not use flash near the cages."
+    },
+    {
+     "t": "Walk to an old tree",
+     "x": "Trails start deep inside the park. Take water, long trousers and insect spray."
+    },
+    {
+     "t": "Night walk",
+     "x": "A guided night tour looks for animals by torch. Book at the park office, about ₫150,000."
+    }
+   ],
+   "eat": [],
+   "story": "The park was created in 1962. In 1993 a primate rescue centre opened inside it, with help from a German zoo society. It works with some of the rarest monkeys in the world, including Delacour's langur, which lives wild only in Vietnam.",
+   "best": "November to April is dry. April and May usually bring clouds of butterflies. In summer there are leeches and mud.",
+   "tip": "The monkey centre is usually open until about 16:30, so arrive in the morning. Keep your ticket for the checkpoints.",
+   "skip": "In heavy rain, or with only one day in Ninh Binh, leave it out.",
+   "getThere": "No public bus goes to the gate. From Tam Coc or Ninh Binh it is about 45 kilometres, so hire a car for the day or join a tour. A one-way taxi is about ₫300,000 to ₫400,000.",
+   "hours": "About 7:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫60,000, rescue centres may cost extra",
+   "time": "Full day",
+   "warn": "In heavy rain trails close or get slippery, and overnight stays in the forest can be stopped.",
+   "why": "November to April is dry, and April to May usually brings butterflies.",
+   "sources": [
+    {
+     "title": "Cuc Phuong National Park and how to visit it",
+     "url": "https://www.vietnamtourism.com/en/cuc-phuong-national-park-vietnam-s-oldest-nature-reserve-and-how-to-visit-it",
+     "lang": "en"
+    },
+    {
+     "title": "Cuc Phuong: basic information",
+     "url": "https://cucphuong-tourism.vercel.app/plan-your-visit/basic-information",
+     "lang": "en"
+    },
+    {
+     "title": "Cúc Phương National Park - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/C%C3%BAc_Ph%C6%B0%C6%A1ng_National_Park",
+     "lang": "en"
+    },
+    {
+     "title": "Vườn quốc gia Cúc Phương: giá vé và mùa bướm",
+     "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/vuon-quoc-gia-cuc-phuong",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.vietnamtourism.com/en/cuc-phuong-national-park-vietnam-s-oldest-nature-reserve-and-how-to-visit-it",
+    "title": "Cuc Phuong National Park and how to visit it"
+   }
+  },
+  {
+   "id": "ninh-binh-hoa-lu-old-town",
+   "en": "Hoa Lu Old Town at night",
+   "he": "העיר העתיקה של הואה לו בלילה",
+   "local": "Phố cổ Hoa Lư",
+   "ll": [
+    20.2634,
+    105.9682
+   ],
+   "address": "Phố cổ Hoa Lư, Hoa Lư, Ninh Bình",
+   "art": "night",
+   "cats": [
+    "night",
+    "village",
+    "food"
+   ],
+   "rank": 9,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    1,
+    3,
+    4,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "short": "Lanterns, a lake, food stalls and evening shows",
+   "desc": "This is a newly built area in old style around a lake, with a tower, lanterns and stalls. It is not an old town in the real sense. It is a safe, lively place for an evening when Tam Coc feels too quiet, and it is free to walk in.",
+   "do": [
+    {
+     "t": "Walk around the lake",
+     "x": "Come at dusk to see the lanterns come on and the tower reflected in the water."
+    },
+    {
+     "t": "Watch the history show",
+     "x": "The Hero of the Reed Flags show tells about King Dinh. In October 2026 it ran Thursday to Sunday at 20:45."
+    }
+   ],
+   "eat": [],
+   "story": "As a boy, the story goes, Dinh Bo Linh played war games with other buffalo herders and waved reed flowers as army flags. He grew up to unite the country. The show here takes its name from that childhood game.",
+   "best": "Friday or Saturday evening for life and lights. Weekdays are calmer.",
+   "tip": "The stalls are much alike, so check prices before you order. Arrange your ride back before it gets late.",
+   "skip": "If you dislike new buildings dressed as old ones, skip it.",
+   "getThere": "It is on the edge of Ninh Binh city. Take a Grab or taxi from Tam Coc, about 15 to 20 minutes.",
+   "hours": "About 7:00-23:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, show from ₫250,000",
+   "time": "1 to 3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Show Anh hùng cờ lau: lịch và giá",
+     "url": "https://sunparadiseland.com/SunParadiseLandHaNam/tin-tuc/kham-pha-trai-nghiem-xem-show-anh-hung-co-lau-day-cam-xuc-38891",
+     "lang": "vi"
+    },
+    {
+     "title": "Ninh Binh's show opens new path for night tourism",
+     "url": "https://vietnamnews.vn/life-style/1778662/ninh-binh-s-show-opens-new-path-for-night-tourism.html",
+     "lang": "en"
+    },
+    {
+     "title": "נין בין, וייטנאם: המדריך המלא",
+     "url": "https://check-in-out.com/ninh-binh-vietnam/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://sunparadiseland.com/SunParadiseLandHaNam/tin-tuc/kham-pha-trai-nghiem-xem-show-anh-hung-co-lau-day-cam-xuc-38891",
+    "title": "Show Anh hùng cờ lau: lịch và giá"
+   }
+  },
+  {
+   "id": "ninh-binh-van-long",
+   "en": "Van Long wetland boat ride",
+   "he": "שמורת ואן לונג: שייט שקט וקופים",
+   "local": "Khu bảo tồn Vân Long",
+   "ll": [
+    20.3621,
+    105.8824
+   ],
+   "address": "Bến thuyền Vân Long, Gia Vân, Ninh Bình",
+   "art": "lake",
+   "cats": [
+    "water",
+    "fun"
+   ],
+   "rank": 10,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "short": "A silent boat among birds and rare monkeys",
+   "desc": "A rower takes you over clear shallow water with reeds, with cliffs on the side. With luck you see white and black langur monkeys high on the rocks. It is much quieter than Trang An and more simple. Come for calm and animals, not for big caves.",
+   "do": [
+    {
+     "t": "Look for langurs",
+     "x": "Watch the cliff tops quietly. Binoculars help a lot, and the ticket office may have some."
+    },
+    {
+     "t": "Watch the birds return",
+     "x": "Go around 15:30 to 16:30, when water birds fly in to sleep."
+    }
+   ],
+   "eat": [],
+   "story": "The Delacour's langur has a dark body with a white patch like a pair of shorts, and it lives wild only in Vietnam. Van Long holds one of its biggest groups, more than 100 animals.",
+   "best": "The dry months from November to April, late in the afternoon.",
+   "tip": "The boat usually takes two people. Alone you may have to pay for the whole boat, which can be about ₫300,000. Ask before you buy.",
+   "skip": "If you want caves and temples, choose Trang An.",
+   "getThere": "Take a taxi or Grab, about 20 kilometres from Ninh Binh city. Ask the driver to wait, because a car back can be hard to find.",
+   "hours": "About 7:30-16:30, sometimes longer",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫100,000 per person on the official lists",
+   "time": "1.5 hours",
+   "warn": "High water can stop the boats, as in September 2026.",
+   "why": "November to April is dry, and many water birds are here.",
+   "sources": [
+    {
+     "title": "Khu bảo tồn Vân Long - Vietnam Discovery",
+     "url": "https://vietnamdiscovery.com/vi/ninh-binh/attractions/van-long-nature-reserve/",
+     "lang": "vi"
+    },
+    {
+     "title": "Giá vé du lịch Ninh Bình 2026",
+     "url": "https://nhahangdenuininhbinh.vn/du-lich/gia-ve/",
+     "lang": "vi"
+    },
+    {
+     "title": "The Not-Your-Usual Guide to Ninh Binh",
+     "url": "https://www.indietraveller.co/tam-coc-guide-and-things-to-do/",
+     "lang": "en"
+    },
+    {
+     "title": "Du lịch Ninh Bình: bảng giá vé 2026",
+     "url": "https://dulichninhbinh.com.vn/cat/0502",
+     "lang": "vi"
+    }
+   ],
+   "amount": 100000,
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://vietnamdiscovery.com/vi/ninh-binh/attractions/van-long-nature-reserve/",
+    "title": "Khu bảo tồn Vân Long - Vietnam Discovery"
+   }
+  },
+  {
+   "id": "ninh-binh-thung-nham",
+   "en": "Thung Nham bird park",
+   "he": "טונג ניאם: פארק הציפורים",
+   "local": "Vườn chim Thung Nham",
+   "ll": [
+    20.2181,
+    105.8933
+   ],
+   "address": "Khu du lịch Thung Nham, Nam Hoa Lư, Ninh Bình",
+   "art": "garden",
+   "cats": [
+    "garden",
+    "fun",
+    "water"
+   ],
+   "rank": 11,
+   "fame": 2,
+   "fit": 2,
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 250000,
+   "short": "Evening birds, a cave boat and flower gardens",
+   "desc": "This is a private nature resort with gardens, a boat into the Buddha cave and a wetland where many birds sleep. The birds at dusk are the reason to come. The rest is a holiday park, and some parts can feel empty. It is for slow travellers with time.",
+   "do": [
+    {
+     "t": "Birds at dusk",
+     "x": "Take the bird boat late in the afternoon, when storks and herons come home."
+    },
+    {
+     "t": "Buddha cave boat",
+     "x": "A boat goes into a water cave. The last one leaves at about 17:00."
+    }
+   ],
+   "eat": [],
+   "story": "The hills close this valley on the sides, and the quiet water became a sleeping place for thousands of water birds. They leave in the morning to feed in the fields around and come back in waves before dark.",
+   "best": "Late afternoon in the cooler months. At noon there are few birds to see.",
+   "tip": "The ticket covers both boats. Ask which parts are open before you pay, because some visitors found closed bars and areas.",
+   "skip": "If ₫250,000 is a lot just for birds, leave it out. Van Long is calmer and cheaper.",
+   "getThere": "It is a few kilometres west of Tam Coc. Take a taxi or ride a bicycle, and come back before the road gets dark.",
+   "hours": "7:00-22:00 in winter, from 6:30 in summer",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫250,000",
+   "time": "3 hours",
+   "warn": "In September 2026 the cave boat routes stopped because of high water.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Thung Nham: bảng giá vé và giờ mở cửa",
+     "url": "https://thungnham.com/bang-gia-ve-cac-diem-du-lich-ninh-binh/",
+     "lang": "vi"
+    },
+    {
+     "title": "Giá vé tham quan Ninh Bình điều chỉnh - Báo Văn Hóa",
+     "url": "https://baovanhoa.vn/du-lich/gia-ve-tham-quan-ninh-binh-dieu-chinh-cao-nhat-toi-300000-dong-215804.html",
+     "lang": "vi"
+    },
+    {
+     "title": "צפון וייטנאם - GoTravel",
+     "url": "https://www.gotravel.co.il/travel/?p=4148",
+     "lang": "he"
+    },
+    {
+     "title": "נין בין - Vietnam247",
+     "url": "https://vietnam247.co.il/%D7%99%D7%A2%D7%93%D7%99-%D7%98%D7%99%D7%95%D7%9C-%D7%91%D7%95%D7%99%D7%99%D7%98%D7%A0%D7%90%D7%9D/%D7%A0%D7%99%D7%9F-%D7%91%D7%99%D7%9F-%D7%A6%D7%A4%D7%95%D7%9F-%D7%95%D7%99%D7%99%D7%98%D7%A0%D7%90%D7%9D/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://thungnham.com/bang-gia-ve-cac-diem-du-lich-ninh-binh/",
+    "title": "Thung Nham: bảng giá vé và giờ mở cửa"
+   }
+  },
+  {
+   "id": "ninh-binh-am-tien",
+   "en": "Am Tien cave and lake",
+   "he": "מערת אם טיין והאגם",
+   "local": "Động Am Tiên",
+   "ll": [
+    20.2827,
+    105.9122
+   ],
+   "address": "Động Am Tiên, Tây Hoa Lư, Ninh Bình",
+   "art": "lake",
+   "cats": [
+    "water",
+    "temple"
+   ],
+   "rank": 12,
+   "fame": 2,
+   "fit": 4,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 100000,
+   "short": "A hidden green lake inside a ring of cliffs",
+   "desc": "You walk through a short tunnel and come out at a still lake closed in by cliffs. A path goes around it, and stone steps lead up to a small temple in a cave. It is very close to Hoa Lu, so visit both together. It is good for a quiet walk and photos.",
+   "do": [
+    {
+     "t": "Walk around the lake",
+     "x": "The path is mostly flat. Bicycles can usually be rented inside."
+    },
+    {
+     "t": "Climb to the cave",
+     "x": "About 200 stone steps go up to the temple in the rock."
+    }
+   ],
+   "eat": [],
+   "story": "People here call it Tuyet Tinh Coc, a valley name borrowed from a famous Chinese martial arts novel by Jin Yong. An older legend says that in the days of the first king the cave was used to punish palace women. Neither name nor tale is written history.",
+   "best": "A morning or late afternoon with some sun, when the water looks green.",
+   "tip": "There can be more than one gate. Enter at the east side if your driver asks.",
+   "skip": "If you are tired from Mua Cave, do not climb the steps. The lake alone is enough.",
+   "getThere": "Go together with Hoa Lu by Grab, taxi or bicycle. It is about 8 kilometres from Ninh Binh city.",
+   "hours": "About 7:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫100,000",
+   "time": "1 to 1.5 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Động Am Tiên: lịch sử và truyền thuyết",
+     "url": "https://www.vietnamtourism.com/vi/dong-am-tien-tuyet-tinh-coc-lich-su-truyen-thuyet-va-cach",
+     "lang": "vi"
+    },
+    {
+     "title": "Giá vé động Am Tiên 2026",
+     "url": "https://sunparadiseland.com/SunParadiseLandHaNam/tin-tuc/gia-ve-dong-am-tien-2026-va-kinh-nghiem-tham-quan-tu-a-z-37027",
+     "lang": "vi"
+    },
+    {
+     "title": "Bảng giá vé các điểm du lịch Ninh Bình",
+     "url": "https://thungnham.com/bang-gia-ve-cac-diem-du-lich-ninh-binh/",
+     "lang": "vi"
+    },
+    {
+     "title": "Du lịch Ninh Bình: bảng giá vé 2026",
+     "url": "https://dulichninhbinh.com.vn/cat/0502",
+     "lang": "vi"
+    },
+    {
+     "title": "Giá vé du lịch Ninh Bình 2026",
+     "url": "https://nhahangdenuininhbinh.vn/du-lich/gia-ve/",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.vietnamtourism.com/vi/dong-am-tien-tuyet-tinh-coc-lich-su-truyen-thuyet-va-cach",
+    "title": "Động Am Tiên: lịch sử và truyền thuyết"
+   }
+  },
+  {
+   "id": "ninh-binh-phat-diem",
+   "en": "Phat Diem Stone Cathedral",
+   "he": "קתדרלת האבן של פאט דיאם",
+   "local": "Nhà thờ đá Phát Diệm",
+   "ll": [
+    20.093,
+    106.0795
+   ],
+   "address": "75 Phố Phát Diệm Đông, Phát Diệm, Ninh Bình",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "history"
+   ],
+   "rank": 13,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    11,
+    12,
+    1,
+    3,
+    4
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "short": "A church of stone and wood shaped like a pagoda",
+   "desc": "This Catholic complex looks like nothing else: curved tiled roofs, a bell tower like a temple gate, huge wooden columns and stone carving. There are a pond, a main church and small chapels. Come if you like architecture. Inside may be closed outside mass times.",
+   "do": [
+    {
+     "t": "Walk through the bell tower",
+     "x": "Look up at the roofs and then at the carved stone below, with angels and Asian patterns side by side."
+    },
+    {
+     "t": "Find the stone chapel",
+     "x": "One small church is built almost fully of stone, even the window bars."
+    }
+   ],
+   "eat": [],
+   "story": "A local priest, Father Tran Luc, led the building in the late 19th century. He wanted a church that looked at home in Vietnam, so he used the shapes of village halls and pagodas. In 1988 the complex became a national heritage site.",
+   "best": "A weekday morning. At Christmas it is covered in lights and very crowded.",
+   "tip": "This is an active church. Cover shoulders and knees, keep quiet and do not walk in during mass for photos.",
+   "skip": "If churches do not interest you, the long ride is not worth it.",
+   "getThere": "It is about 28 kilometres from Ninh Binh city. A taxi or car with waiting time is the easy way, about 40 to 60 minutes each way. Ask the price first.",
+   "hours": "About 6:30-18:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 to 1.5 hours at the site",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Nhà thờ Phát Diệm: kiến trúc Đông Tây",
+     "url": "https://sunparadiseland.com/SunParadiseLandHaNam/tin-tuc/nha-tho-phat-diem-diem-hen-kien-truc-dong-tay-doc-dao-tai-ninh-binh-34921",
+     "lang": "vi"
+    },
+    {
+     "title": "Nhà thờ đá Phát Diệm rực sáng - Tuổi Trẻ",
+     "url": "https://tuoitre.vn/hang-chuc-ngan-bong-den-led-lam-ruc-sang-nha-tho-da-phat-diem-100261222104223362.htm",
+     "lang": "vi"
+    },
+    {
+     "title": "Giá vé du lịch Ninh Bình 2026",
+     "url": "https://nhahangdenuininhbinh.vn/du-lich/gia-ve/",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://sunparadiseland.com/SunParadiseLandHaNam/tin-tuc/nha-tho-phat-diem-diem-hen-kien-truc-dong-tay-doc-dao-tai-ninh-binh-34921",
+    "title": "Nhà thờ Phát Diệm: kiến trúc Đông Tây"
+   }
+  },
+  {
+   "id": "ninh-binh-tam-chuc",
+   "en": "Tam Chuc Pagoda",
+   "he": "פגודת טאם צ׳וק",
+   "local": "Chùa Tam Chúc",
+   "ll": [
+    20.5516,
+    105.7943
+   ],
+   "address": "Chùa Tam Chúc, Tam Chúc, Ninh Bình",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "water"
+   ],
+   "rank": 14,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    11,
+    12,
+    1,
+    3
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "short": "A vast new temple city on a mountain lake",
+   "desc": "Tam Chuc is a huge Buddhist complex beside a lake ringed by hills, in the north of the province. You cross the water by boat or go by electric cart, walk through giant halls and can climb to a small stone pagoda. It suits you if you like grand places.",
+   "do": [
+    {
+     "t": "Cross the lake",
+     "x": "Go by boat and return by cart, to see the halls from the water first."
+    },
+    {
+     "t": "Climb to Ngoc Pagoda",
+     "x": "There are 299 steps to a red stone pagoda on the peak, a long walk from the main halls."
+    }
+   ],
+   "eat": [],
+   "story": "The Ngoc Pagoda on top is built of red granite blocks fitted together without mortar. Below it the complex is still growing. Until 2025 this area was in Ha Nam province, which has now joined Ninh Binh, so older guides list it there.",
+   "best": "A weekday outside the spring festival. After Lunar New Year people wait for hours for the boats.",
+   "tip": "Wear flat shoes and modest clothes. Carts and boats are paid separately, so decide your route at the ticket office.",
+   "skip": "If you already saw Bai Dinh, you can skip it.",
+   "getThere": "It is about 60 kilometres from Hanoi. Take a coach to Phu Ly, about ₫55,000, then a taxi for the last 12 kilometres or so.",
+   "hours": "About 7:00-19:00. Ask for the last boat",
+   "closed": null,
+   "closedDays": [],
+   "price": "Entry is free. Tickets with the boat are usually ₫200,000 to ₫300,000, so check what is included",
+   "time": "Half a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Cẩm nang du lịch Tam Chúc - VnExpress",
+     "url": "https://vnexpress.net/cam-nang-du-lich-tam-chuc-4822957.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Giá vé du lịch Ninh Bình 2026",
+     "url": "https://nhahangdenuininhbinh.vn/du-lich/gia-ve/",
+     "lang": "vi"
+    },
+    {
+     "title": "Du lịch Ninh Bình: bảng giá vé 2026",
+     "url": "https://dulichninhbinh.com.vn/cat/0502",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://vnexpress.net/cam-nang-du-lich-tam-chuc-4822957.html",
+    "title": "Cẩm nang du lịch Tam Chúc - VnExpress"
+   }
+  },
+  {
+   "id": "ninh-binh-nam-dinh",
+   "en": "Nam Dinh old city and Tran Temple",
+   "he": "נאם דין: העיר הישנה ומקדש טראן",
+   "local": "Đền Trần Nam Định",
+   "ll": [
+    20.4556,
+    106.168
+   ],
+   "address": "Đền Trần, Trần Thừa, Nam Định, Ninh Bình",
+   "art": "food",
+   "cats": [
+    "food",
+    "temple",
+    "city"
+   ],
+   "rank": 15,
+   "fame": 1,
+   "fit": 3,
+   "months": [
+    11,
+    12,
+    1,
+    3,
+    4
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "short": "An everyday city, famous pho and old royal temples",
+   "desc": "Nam Dinh is a relaxed city with almost no foreign tourists, narrow old streets and a lake. You eat very well and visit the temple of the Tran kings and a brick tower next to it. Come if you want normal Vietnam and food, not scenery.",
+   "do": [
+    {
+     "t": "Tran Temple and tower",
+     "x": "The temple honours 14 kings. Pho Minh pagoda, a short walk away, keeps a rare old tower."
+    },
+    {
+     "t": "Eat around town",
+     "x": "Try xiu pao (small baked buns) and sticky rice besides pho."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Pho at Cu Tang",
+     "local": "Phở bò cụ Tặng, 23 Hàng Tiện",
+     "x": "A well known beef pho shop, about ₫40,000 to ₫60,000, open about 6:00-9:00 and 16:30-18:00."
+    }
+   ],
+   "story": "The Tran family came from this area and ruled in the 13th and 14th centuries, and they pushed back Mongol invasions. Nam Dinh served them as a second royal seat. Every year after Lunar New Year, crowds come at night for a blessed paper seal.",
+   "best": "A cool weekday. The seal festival brings huge crowds, in 2027 around 19 February.",
+   "tip": "The station is close to the centre. Little is written in English, so save the names in Vietnamese.",
+   "skip": "On a short trip, leave it out. The landscapes around Tam Coc matter more.",
+   "getThere": "About 10 trains a day run from Hanoi to Nam Dinh station, from about ₫100,000. From Ninh Binh it is a short train or car ride.",
+   "hours": "Daytime",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "Half a day to a day",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "48 giờ ở Nam Định - VnExpress",
+     "url": "https://vnexpress.net/48-gio-o-nam-dinh-4821262.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Notes on Nam Dinh - Nomadic Notes",
+     "url": "https://www.nomadicnotes.com/notes-on-nam-dinh",
+     "lang": "en"
+    },
+    {
+     "title": "VnExpress: cẩm nang đền Trần, 2026",
+     "url": "https://vnexpress.net/cam-nang-du-lich-den-tran-5044242.html",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://vnexpress.net/48-gio-o-nam-dinh-4821262.html",
+    "title": "48 giờ ở Nam Định - VnExpress"
+   }
+  }
+ ]
+}

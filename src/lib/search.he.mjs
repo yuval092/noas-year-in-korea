@@ -1,7 +1,7 @@
 // Search in Hebrew: one letter prefixes, plurals and spelling are forgiven. English and Korean names still work.
 import MiniSearch from 'minisearch';import {alias,none,first,quick} from './words.mjs';
 const F={'ך':'כ','ם':'מ','ן':'נ','ף':'פ','ץ':'צ'};
-const norm=t=>t.normalize('NFKD').replace(/[\u0300-\u036f\u0591-\u05C7]/g,'').normalize('NFC').replace(/[ךםןףץ]/g,c=>F[c]).replace(/["'׳״’`]/g,'').toLowerCase();
+const norm=t=>t.normalize('NFKD').replace(/[\u0300-\u036f\u0591-\u05C7]/g,'').normalize('NFC').replace(/[ךםןףץ]/g,c=>F[c]).replace(/["'׳״’`]/g,'').toLowerCase().replace(/đ/g,'d');
 const col=w=>w.replace(/וו/g,'ו').replace(/יי/g,'י');
 const SY=Object.fromEntries(Object.entries({'בתי':'בית','מסעדות':'מסעדה','ערים':'עיר','נשים':'אישה','מעיינות':'מעיין','סאול':'סיאול'}).map(([a,b])=>[col(norm(a)),col(norm(b))]));
 export const variants=w=>{const o=new Set();let x=w;for(let i=0;i<4;i++){const c=col(x);o.add(c);if(SY[c])o.add(SY[c]);if(x.length>3&&/[הת]$/.test(x))o.add(col(x.replace(/ו?ת$|ה$/,'')));if(!(x.length>3&&/^[ובהלמש]/.test(x)))break;x=x.slice(1)}return[...o].filter(z=>z.length>1||/[\p{N}\uac00-\ud7a3\u4e00-\u9fff]/u.test(z))};

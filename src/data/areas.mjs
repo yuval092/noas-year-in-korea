@@ -1,5 +1,5 @@
 // Countries, the areas inside them, and the regions inside each area.
-export const COUNTRIES={kr:{en:'Korea',local:'한국',he:'קוריאה',lang:'ko',cur:'₩'},jp:{en:'Japan',local:'日本',he:'יפן',lang:'ja',cur:'¥'},tw:{en:'Taiwan',local:'臺灣',he:'טאיוואן',lang:'zh-Hant',cur:'NT$'},cn:{en:'China',local:'中国',he:'סין',lang:'zh-Hans',cur:'¥'}};
+export const COUNTRIES={kr:{en:'Korea',local:'한국',he:'קוריאה',lang:'ko',cur:'₩'},jp:{en:'Japan',local:'日本',he:'יפן',lang:'ja',cur:'¥'},tw:{en:'Taiwan',local:'臺灣',he:'טאיוואן',lang:'zh-Hant',cur:'NT$'},cn:{en:'China',local:'中国',he:'סין',lang:'zh-Hans',cur:'¥'},vn:{en:'Vietnam',local:'Việt Nam',he:'וייטנאם',lang:'vi',cur:'₫'}};
 export const AREAS=[
 {id:'seoul',c:'kr',en:'Seoul and around',short:'Seoul',he:'סיאול והסביבה',shortHe:'סיאול',art:'city',ll:[37.52,127],r:['seoul-historic','seoul-east','seoul-west','seoul-south','around-seoul','incheon','dmz']},
 {id:'east-korea',c:'kr',en:'The east coast and mountains',short:'East coast',he:'החוף המזרחי וההרים',shortHe:'החוף המזרחי',art:'sea',ll:[37.75,128.6],r:['east-coast','gangwon-inland']},
@@ -24,6 +24,11 @@ export const AREAS=[
 {id:'south-china',c:'cn',en:'Guilin and the mountain villages',short:'Guilin',he:'גווילין וכפרי ההרים',shortHe:'גווילין',art:'lake',ll:[25.2,108.6],r:['guilin','guiyang-huangguoshu','guizhou-east','guangxi-south']},
 {id:'sichuan',c:'cn',en:'Sichuan',short:'Sichuan',he:'סצ׳ואן',shortHe:'סצ׳ואן',art:'food',ll:[30.8,102.9],r:['chengdu','jiuzhaigou','west-sichuan']},
 {id:'yunnan',c:'cn',en:'Yunnan',short:'Yunnan',he:'יונאן',shortHe:'יונאן',art:'village',ll:[25.1,101.2],r:['dali-lijiang','shangri-la','kunming','xishuangbanna-tengchong']},
+{id:'north-vietnam',c:'vn',en:'Hanoi and the north',short:'Hanoi',he:'האנוי והצפון',shortHe:'האנוי',art:'bay',ll:[20.7,106.3],r:['hanoi','ninh-binh','halong-catba']},
+{id:'mountain-vietnam',c:'vn',en:'The northern mountains',short:'Mountains',he:'הרי הצפון',shortHe:'ההרים',art:'mountain',ll:[22.2,104.9],r:['sapa','ha-giang','cao-bang','pu-luong-mai-chau']},
+{id:'middle-vietnam',c:'vn',en:'Hue, Hoi An and the caves',short:'The centre',he:'הואה, הוי אן והמערות',shortHe:'המרכז',art:'village',ll:[16.4,107.6],r:['phong-nha','hue','da-nang','hoi-an']},
+{id:'coast-vietnam',c:'vn',en:'Beaches and highlands',short:'The coast',he:'חופים ורמות גבוהות',shortHe:'החוף',art:'sea',ll:[12.6,108.6],r:['quy-nhon','nha-trang','da-lat','mui-ne','central-highlands']},
+{id:'south-vietnam',c:'vn',en:'Saigon, the Mekong and the islands',short:'The south',he:'סייגון, המקונג והאיים',shortHe:'הדרום',art:'city',ll:[10.2,106.2],r:['saigon','mekong','phu-quoc','con-dao']},
 ];
 // the English name of each region as it appears in the site
 export const NAMES={'seoul-historic':'Historic Seoul','seoul-east':'East and north Seoul','seoul-west':'West Seoul','seoul-south':'Gangnam and south Seoul','around-seoul':'Suwon and Gyeonggi',incheon:'Incheon and Ganghwa',dmz:'The DMZ','east-coast':'The east coast','gangwon-inland':'Inland Gangwon',chungcheong:'Baekje and Daejeon','north-chungcheong':'North Chungcheong','taean-coast':'Taean and the west coast',busan:'Busan',gyeongju:'Gyeongju',andong:'Andong and Yeongju',daegu:'Daegu and Haeinsa',ulsan:'Ulsan and Miryang','changwon-gimhae':'Changwon and Jinhae','tongyeong-geoje':'Tongyeong and Geoje','pohang-yeongdeok':'Pohang and Yeongdeok',jeonju:'Jeonju','jeonbuk-coast':'Gunsan and Buan',jirisan:'Jirisan villages',southwest:'Gwangju and Mokpo','south-coast':'Suncheon and Yeosu',jeju:'Jeju','jeju-south':'South Jeju',ulleungdo:'Ulleungdo'};

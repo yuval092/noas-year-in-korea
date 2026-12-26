@@ -1,5 +1,5 @@
 import MiniSearch from 'minisearch';import {alias,none,first,quick} from './words.mjs';
-const strip=t=>t.normalize('NFKD').replace(/[\u0300-\u036f\u0591-\u05C7]/g,'').normalize('NFC').replace(/['’`"״׳]/g,'').toLowerCase();
+const strip=t=>t.normalize('NFKD').replace(/[\u0300-\u036f\u0591-\u05C7]/g,'').normalize('NFC').replace(/['’`"״׳]/g,'').toLowerCase().replace(/đ/g,'d');
 export const tok=t=>strip(t).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
 const stem=w=>w.length>4&&/^[a-z]+$/.test(w)?w.replace(/ies$/,'y').replace(/(s|x|ch|sh)es$/,'$1').replace(/([^s])s$/,'$1'):w;
 const STOP=new Set('the a an of to in on at for and or is are am im when my i me how do does what where can get with it be you your'.split(' '));

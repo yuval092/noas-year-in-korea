@@ -1,7 +1,7 @@
 <script>
 // The card for a chosen place, on the map and beside it.
 import {ART} from '../lib/art.mjs';import {icon} from '../lib/icons.mjs';import {get,set,subscribe} from '../lib/state.mjs';import {onMount} from 'svelte';import {dot,word,best,range} from '../lib/months.mjs';import {months} from '../i18n/dates.mjs';import {emoji,catName} from '../lib/cats.mjs';import {use} from '../i18n/index.mjs';
-let {p,km='',onclose,more,lang='en'}=$props();const {T}=use(lang);let v=$state(0);onMount(()=>subscribe(()=>v++));const on=$derived((v,get('save:'+p.id)!=null));const LG={kr:'ko',jp:'ja',tw:'zh-Hant',cn:'zh-Hans'};
+let {p,km='',onclose,more,lang='en'}=$props();const {T}=use(lang);let v=$state(0);onMount(()=>subscribe(()=>v++));const on=$derived((v,get('save:'+p.id)!=null));const LG={kr:'ko',jp:'ja',tw:'zh-Hant',cn:'zh-Hans',vn:'vi'};
 // Google Maps always gets the English and the local name
 const q=$derived(encodeURIComponent(p.c==='kr'?`${(p.e||p.n).split(/,| and | \(/)[0]} ${p.l.split(/[·,(]/)[0]}`:p.l.split(/[·、，（]/)[0]));
 const LV={G:'great',O:'ok',M:'maybe',N:'no'};const now=new Date().getMonth();const line=$derived.by(()=>{const v={month:months(lang)[now],word:word(LV[p.m[now]],lang).toLowerCase(),months:best(p.m,lang)};return !v.months?T('{month}: {word}.',v):v.months===range([1,2,3,4,5,6,7,8,9,10,11,12],lang)?T('{month}: {word}. Best all year.',v):T('{month}: {word}. Best in {months}.',v)});

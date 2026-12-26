@@ -12,7 +12,7 @@ const made={};
 export function data(lang='en'){if(made[lang])return made[lang];const he=lang==='he',to=link(lang),T=tr(lang);const named=o=>({...o,name:he?o.he:o.en,alt:he?o.en:o.he});
  const countries=Object.fromEntries(Object.entries(COUNTRIES).map(([c,o])=>[c,named({...o,c,url:to(`/${c}/`)})]));
  const areas=AREAS.map(a=>({...named(a),short:he?a.shortHe||a.he:a.short,url:to(`/explore/${a.id}/`)}));
- const regions=areas.flatMap(a=>a.r.map(id=>file(lang,`regions/${id}.json`)).filter(Boolean)).map(r=>({...named({...r,he:r.he.split(':')[0]}),url:to(`/${r.c}/${r.id}/`),levels:r.climate.map((c,i)=>level(c,r.months?.[i]?.adj||0))}));
+ const regions=areas.flatMap(a=>a.r.map(id=>file(lang,`regions/${id}.json`)).filter(Boolean)).map(r=>({...named({...r,he:r.he.split(':')[0]}),url:to(`/${r.c}/${r.id}/`),levels:r.climate.map((c,i)=>level(c,r.months?.[i]?.adj||0,r.c))}));
  const cost=p=>p.free?T('Free'):p.amount?T('about ₪{n}',{n:Math.max(1,Math.round(p.amount/rates.perShekel[p.c]))}):'';
  const places=regions.flatMap(r=>r.places.map(p=>({...named(p),c:r.c,rg:r.id,region:r.name,url:`${r.url}${p.id}/`,levels:placeLevels(r.levels,p.months,p.rain)}))).map(p=>({...p,shekels:cost(p),mc:code(p.levels)}));
  const PB=new Map(places.map(p=>[p.id,p])),RB=new Map(regions.map(r=>[r.id,r])),AB=new Map(areas.map(a=>[a.id,a]));

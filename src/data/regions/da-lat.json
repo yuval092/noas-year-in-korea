@@ -1,0 +1,1740 @@
+{
+ "id": "da-lat",
+ "en": "Da Lat",
+ "he": "דא לאט",
+ "local": "Đà Lạt",
+ "pin": [
+  11.9417,
+  108.4383
+ ],
+ "tagline": "Cool pine hills, waterfalls, coffee farms and odd, playful houses",
+ "intro": "Da Lat is a mountain city at about 1,500 m, so the air is cool when the coast is hot. Come for waterfalls, coffee farms, colourful temples and warm street food at night. It feels relaxed and a little strange. Walk in the centre, and use taxis or a driver for places outside town.",
+ "climate": [
+  [
+   22,
+   81,
+   9
+  ],
+  [
+   24,
+   78,
+   21
+  ],
+  [
+   25,
+   78,
+   64
+  ],
+  [
+   25,
+   83,
+   170
+  ],
+  [
+   25,
+   87,
+   212
+  ],
+  [
+   24,
+   89,
+   204
+  ],
+  [
+   23,
+   90,
+   233
+  ],
+  [
+   23,
+   90,
+   238
+  ],
+  [
+   23,
+   90,
+   283
+  ],
+  [
+   23,
+   89,
+   245
+  ],
+  [
+   22,
+   85,
+   94
+  ],
+  [
+   21,
+   84,
+   36
+  ]
+ ],
+ "station": {
+  "name": "Da Lat, 1,513 m (Wikipedia climate table)",
+  "url": "https://en.wikipedia.org/wiki/Da_Lat"
+ },
+ "weather": "Mild all year, never really hot. December to March is dry and best. May to October is rainy, mostly later in the day. Nights are chilly, so bring a sweater.",
+ "getThere": [
+  {
+   "from": "Seoul",
+   "how": "There is usually no direct flight. Fly with one stop in Ho Chi Minh City, for example with Vietjet, about 8.5 hours in total."
+  },
+  {
+   "from": "Ho Chi Minh City",
+   "how": "Fly for about 50 minutes, or take a sleeper bus such as Futa (Phuong Trang). The bus takes 6 to 8 hours and costs about ₫280,000 to ₫350,000."
+  },
+  {
+   "from": "Nha Trang",
+   "how": "A day bus takes 3.5 to 4 hours and costs about ₫180,000 to ₫300,000. The Khanh Le pass closes from 18:00 to 5:00, so travel by day. Rocks fell there in December 2026."
+  },
+  {
+   "from": "Hanoi",
+   "how": "Fly to Lien Khuong airport in about 1 hour 50 minutes, about ₫800,000 to ₫2,500,000. From Da Nang it is about 1 hour 10 minutes."
+  },
+  {
+   "from": "Mui Ne",
+   "how": "A bus or shared van takes about 4 to 5 hours, and tickets start at about ₫190,000. Go by day and check the mountain road after heavy rain."
+  }
+ ],
+ "getAround": "The centre is walkable but hilly. Grab or Xanh SM is often ₫30,000 to ₫60,000 in town. The airport, open again since August 2026, is 30 km away. For far places take a car, or ride behind a licensed easy rider. Israelis on Lametayel often praise the guide Tin Tin. Prenn pass had slides in 2026, so check it.",
+ "stay": [
+  {
+   "area": "Around Da Lat Market and Xuan Huong Lake",
+   "why": "You walk to food and taxis, and streets stay busy in the evening. It is noisy at weekends, so ask for a room at the back."
+  },
+  {
+   "area": "A hostel with a female dorm, near the centre",
+   "why": "This is an easy way to meet people and share a car for day trips. Memory Hostel, for example, is listed with female dorms and a desk open all night."
+  },
+  {
+   "area": "Quiet hillside guesthouses outside the centre",
+   "why": "You get pine views and silent nights. You will need a taxi after dark, so read reviews about access first."
+  }
+ ],
+ "food": [
+  {
+   "name": "Banh can",
+   "local": "bánh căn",
+   "text": "Small rice flour cakes cooked in clay moulds, often with egg. You dip them in fish sauce or a broth with pork meatballs."
+  },
+  {
+   "name": "Grilled rice paper",
+   "local": "bánh tráng nướng",
+   "text": "People call it Da Lat pizza. It is crisp rice paper with egg and toppings, grilled while you watch."
+  },
+  {
+   "name": "Chicken hotpot with la e leaves",
+   "local": "lẩu gà lá é",
+   "text": "A warm soup pot with chicken, mushrooms and a fragrant basil. Some places serve a smaller pot for one person, about ₫150,000."
+  },
+  {
+   "name": "Hot soy milk",
+   "local": "sữa đậu nành nóng",
+   "text": "The classic drink for a cold evening. It costs about ₫10,000 to ₫15,000 at the night market."
+  },
+  {
+   "name": "Avocado ice cream",
+   "local": "kem bơ",
+   "text": "Mashed sweet avocado with a scoop of ice cream, often coconut. Da Lat grows a lot of avocados."
+  },
+  {
+   "name": "Vegetarian rice",
+   "local": "cơm chay",
+   "text": "Look for the word chay, which means vegetarian. There is no pork or fish sauce in real chay food, and it is cheap. Do not count on a Chabad house in Da Lat."
+  }
+ ],
+ "routes": [
+  {
+   "id": "da-lat-first-day",
+   "title": "One day in town: odd houses, palace and night food",
+   "summary": "A first day with short taxi rides and no early start.",
+   "months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "days": [
+    {
+     "title": "West side and the market",
+     "text": "Start at Crazy House when it opens. Ride to Bao Dai's summer palace, then to the pink Domaine de Marie convent. Finish at the night market with hot soy milk and grilled rice paper.",
+     "stops": [
+      "da-lat-crazy-house",
+      "da-lat-bao-dai-palace",
+      "da-lat-domaine-de-marie",
+      "da-lat-night-market"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "da-lat-two-days",
+   "title": "Two days: train, temples and waterfall",
+   "summary": "The most famous sights in two easy days, with no motorbike.",
+   "months": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "days": [
+    {
+     "title": "Train to the mosaic pagoda",
+     "text": "See the old station and take the short train to Trai Mat. Visit Linh Phuoc Pagoda, then ride back. In the afternoon walk by Xuan Huong Lake to the flower garden.",
+     "stops": [
+      "da-lat-railway-station",
+      "da-lat-linh-phuoc",
+      "da-lat-xuan-huong-lake",
+      "da-lat-flower-garden"
+     ]
+    },
+    {
+     "title": "Cable car and falls",
+     "text": "Ride the cable car over the pines to Truc Lam monastery and walk down towards Tuyen Lam Lake. Then take a taxi to Datanla for the falls and the mountain coaster.",
+     "stops": [
+      "da-lat-truc-lam",
+      "da-lat-datanla",
+      "da-lat-night-market"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "da-lat-mountain-coffee",
+   "title": "A day of mountain views and coffee",
+   "summary": "North of town, with a car for the day or two taxi rides.",
+   "months": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "days": [
+    {
+     "title": "Lang Biang and K'Ho coffee",
+     "text": "Go to Lang Biang in the morning, when the sky is usually clearer. Take the jeep or walk up. Then drink coffee at K'Ho Coffee, a short ride away, but message them first to check it is open.",
+     "stops": [
+      "da-lat-lang-biang",
+      "da-lat-kho-coffee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "da-lat-rainy-day",
+   "title": "A rainy day in Da Lat",
+   "summary": "Mostly indoor places and warm food when the sky opens.",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "days": [
+    {
+     "title": "Museum, palace and hot cakes",
+     "text": "Eat warm banh can for breakfast. Spend the late morning at the Lam Dong Museum. After the lunch break, take a taxi to Bao Dai's palace and have tea or coffee nearby.",
+     "stops": [
+      "da-lat-banh-can",
+      "da-lat-museum",
+      "da-lat-bao-dai-palace"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "da-lat-countryside",
+   "title": "Countryside with a driver: tea and waterfall",
+   "summary": "Two longer days out of town for people who like space and nature.",
+   "months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "days": [
+    {
+     "title": "Sunrise over tea",
+     "text": "Leave before dawn with a tour or booked car to Cau Dat. Wait for clouds over the tea. On the way back, stop at Linh Phuoc Pagoda in Trai Mat.",
+     "stops": [
+      "da-lat-cau-dat",
+      "da-lat-linh-phuoc"
+     ]
+    },
+    {
+     "title": "Seven steps of water",
+     "text": "Take a car with a driver to Pongour, about 50 km away. Walk down to the wide rock steps, eat something simple there and ride back before dark.",
+     "stops": [
+      "da-lat-pongour"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Lametayel: Dalat guide (Hebrew)",
+   "url": "https://www.lametayel.co.il/destinations/dalat-4217"
+  },
+  {
+   "title": "Lametayel: backpacker tips for Dalat (Hebrew, 2019)",
+   "url": "https://www.lametayel.co.il/backpackers/destinations/dalat-4217"
+  },
+  {
+   "title": "Getting to Da Lat: flights and sleeper buses",
+   "url": "https://www.vietnamtourism.com/en/getting-to-da-lat-flights-buses-and-the-sleeper-coach-routes"
+  },
+  {
+   "title": "Thanh Nien: international flights to Lien Khuong, November 2026",
+   "url": "https://thanhnien.vn/san-bay-lien-khuong-chuan-bi-don-them-nhieu-duong-bay-quoc-te-185261130160837504.htm"
+  },
+  {
+   "title": "Thanh Nien: night closure of Khanh Le pass, November 2026",
+   "url": "https://thanhnien.vn/deo-khanh-le-cam-tat-ca-nguoi-va-phuong-tien-luu-thong-vao-ban-dem-185261111115930409.htm"
+  },
+  {
+   "title": "Vietnam by Region: Da Lat, when to go",
+   "url": "https://vietnambyregion.com/central/da-lat/"
+  },
+  {
+   "title": "Da Lat Flower Festival, official site",
+   "url": "https://festivalhoadalat.lamdong.gov.vn/"
+  },
+  {
+   "title": "VietnamPlus: Lien Khuong airport reopened",
+   "url": "https://www.vietnamplus.vn/co-hoi-don-dong-dao-khach-quoc-te-den-voi-da-lat-ngay-cang-rong-mo-post1133144.vnp"
+  },
+  {
+   "title": "Dân Trí: Khánh Lê pass, December 2026",
+   "url": "https://dantri.com.vn/thoi-su/hien-truong-tang-da-nang-hang-tan-roi-xuong-duong-deo-du-troi-khong-mua-20261223214730173.htm"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Tripadvisor: things to do in Da Lat",
+   "url": "https://www.tripadvisor.com.au/Attractions-g293922-Activities-Da_Lat_Lam_Dong_Province.html"
+  },
+  {
+   "title": "EastCard: the best of Dalat (Hebrew)",
+   "url": "https://eastcardil.co.il/the-best-of-dalat/"
+  },
+  {
+   "title": "Lametayel: Dalat guide (Hebrew)",
+   "url": "https://www.lametayel.co.il/destinations/dalat-4217"
+  }
+ ],
+ "c": "vn",
+ "area": "coast-vietnam",
+ "months": [
+  {
+   "adj": 0,
+   "text": "Dry, bright days and cold nights. A very good month, with some late cherry blossom. Bring a warm layer."
+  },
+  {
+   "adj": 0,
+   "text": "Dry and sunny. Lovely weather, but the city is full and more expensive around Tet (Lunar New Year)."
+  },
+  {
+   "adj": 0,
+   "text": "Warm days, little rain. One of the best months for waterfall trips, treks and farms."
+  },
+  {
+   "adj": 0,
+   "text": "The rains begin, often in the afternoon. Go out early. The 30 April holiday is very crowded."
+  },
+  {
+   "adj": 0,
+   "text": "Rainy season. Mornings can still be nice, and the hills are very green."
+  },
+  {
+   "adj": 0,
+   "text": "Rain most days, with many Vietnamese visitors on summer holiday. Keep indoor plans ready."
+  },
+  {
+   "adj": 0,
+   "text": "Wet and grey much of the time. Waterfalls are strong, but paths are slippery."
+  },
+  {
+   "adj": 0,
+   "text": "Very wet and damp. Plan outdoor things for the morning and take a rain jacket."
+  },
+  {
+   "adj": 0,
+   "text": "The wettest month. Waterfall sports may be cancelled, and mountain roads can have landslides."
+  },
+  {
+   "adj": 0,
+   "text": "Still very rainy. Wild sunflowers start, but check the mountain passes before you travel."
+  },
+  {
+   "adj": -1,
+   "text": "Less rain and yellow wild sunflowers. Late storms can still cause landslides and close roads."
+  },
+  {
+   "adj": 0,
+   "text": "Dry, cool and clear, busy at New Year. The flower festival is usually every other year, so do not expect one in 2027."
+  }
+ ],
+ "places": [
+  {
+   "id": "da-lat-crazy-house",
+   "en": "Crazy House",
+   "he": "קרייזי האוס",
+   "local": "Biệt thự Hằng Nga",
+   "ll": [
+    11.93467,
+    108.43081
+   ],
+   "address": "03 Huỳnh Thúc Kháng, Đà Lạt",
+   "art": "palace",
+   "cats": [
+    "fun",
+    "city"
+   ],
+   "rank": 1,
+   "fame": 5,
+   "fit": 4,
+   "months": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 80000,
+   "short": "A wild fairy tale house you can climb through",
+   "desc": "This guesthouse looks like a giant tree from a dream. You walk through tunnels, up narrow stairs and across high bridges, and peek into themed rooms. It is playful and a bit silly. Go if you like odd buildings, and skip it if heights scare you.",
+   "do": [
+    {
+     "t": "Climb to the top",
+     "x": "Follow the stairs and bridges to the roof level for a view over the city. Go slowly, because some rails are low."
+    },
+    {
+     "t": "Look into the rooms",
+     "x": "Empty guest rooms are often open. Each one has its own animal or nature theme."
+    }
+   ],
+   "eat": [],
+   "story": "The architect Dang Viet Nga studied in Moscow and started this as her own project. To pay a large debt she opened it to paying guests in 1990. Local officials fought it for years. Visitors started calling it the Crazy House, and she kept the name. She said nature in Da Lat and the Spanish architect Gaudí inspired her.",
+   "best": "At opening time on a dry weekday, before the tour groups.",
+   "tip": "Wear shoes with grip. Most of the way is outside, so daylight and dry weather are best.",
+   "skip": "If you want calm or real history, this is not for you. One Israeli reviewer called it a waste of money.",
+   "getThere": "It is about 1.3 km from the centre. Walk uphill or take a short Grab ride.",
+   "hours": "8:30-18:00, sometimes later",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫80,000",
+   "time": "1 hour",
+   "warn": "Stairs are steep and narrow, and some rails are very low.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Đà Lạt attractions with prices and hours, checked October 2026",
+     "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/chon-diem-tham-quan-da-lat-theo-khu-vuc",
+     "lang": "vi"
+    },
+    {
+     "title": "Flydalat: Crazy House",
+     "url": "https://www.flydalat.com/post/crazy-house-da-lat",
+     "lang": "vi"
+    },
+    {
+     "title": "Wikipedia: Hằng Nga Guesthouse",
+     "url": "https://en.wikipedia.org/wiki/H%E1%BA%B1ng_Nga_Guesthouse",
+     "lang": "en"
+    },
+    {
+     "title": "למטייל: הבית המשוגע בדאלאת",
+     "url": "https://www.lametayel.co.il/pois/7verq",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/chon-diem-tham-quan-da-lat-theo-khu-vuc",
+    "title": "Đà Lạt attractions with prices and hours, checked October 2026"
+   }
+  },
+  {
+   "id": "da-lat-linh-phuoc",
+   "en": "Linh Phuoc Pagoda",
+   "he": "פגודת לין פואוק",
+   "local": "Chùa Linh Phước",
+   "ll": [
+    11.94463,
+    108.49932
+   ],
+   "address": "120 Tự Phước, Trại Mát, Xuân Trường, Đà Lạt",
+   "art": "palace",
+   "cats": [
+    "temple"
+   ],
+   "rank": 2,
+   "fame": 4,
+   "fit": 5,
+   "months": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": 0,
+   "short": "A temple covered in pieces of broken bottles and china",
+   "desc": "Locals call it the bottle pagoda. Dragons, pillars and roofs shine with thousands of pieces of glass and pottery. There is a tall bell tower and many floors of statues to explore. It is colourful, busy and very different from quiet old temples. Combine it with the little train.",
+   "do": [
+    {
+     "t": "Look at the mosaics",
+     "x": "Stand close to the dragons and pillars. You can see labels, rims and patterns from old bottles and bowls."
+    },
+    {
+     "t": "Visit the bell tower",
+     "x": "The tower has 7 levels and is 36 m tall. It holds a huge bell of 8,500 kg."
+    }
+   ],
+   "eat": [],
+   "story": "The pagoda is known for its recycled decoration. Broken bottles, bowls and tiles that could be thrown away became dragons and flowers on walls and roofs. This is why many people call it Chùa Ve Chai, which means roughly the scrap bottle pagoda. It stands in Trai Mat, a village at the end of the old tourist railway.",
+   "best": "In the morning, together with the morning train.",
+   "tip": "Cover your shoulders and knees. Take off your shoes where you see other shoes. Ask your driver to wait, because a ride back can be hard to find.",
+   "skip": null,
+   "getThere": "Take the tourist train from Da Lat station to Trai Mat, or a Grab for about 8 km.",
+   "hours": "About 8:00-16:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 hour",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "VinWonders: chùa Linh Phước",
+     "url": "https://vinwonders.com/vi/wonderpedia/news/chua-linh-phuoc-da-lat/",
+     "lang": "vi"
+    },
+    {
+     "title": "Đà Lạt attractions with prices and hours, checked October 2026",
+     "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/chon-diem-tham-quan-da-lat-theo-khu-vuc",
+     "lang": "vi"
+    },
+    {
+     "title": "למטייל: טיפים לתרמילאים בדאלאת",
+     "url": "https://www.lametayel.co.il/backpackers/destinations/dalat-4217",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://vinwonders.com/vi/wonderpedia/news/chua-linh-phuoc-da-lat/",
+    "title": "VinWonders: chùa Linh Phước"
+   }
+  },
+  {
+   "id": "da-lat-night-market",
+   "en": "Da Lat Market and Night Market",
+   "he": "שוק דא לאט ושוק הלילה",
+   "local": "Chợ đêm Đà Lạt",
+   "ll": [
+    11.9414,
+    108.43729
+   ],
+   "address": "Đường Nguyễn Thị Minh Khai, Xuân Hương, Đà Lạt",
+   "art": "night",
+   "cats": [
+    "food",
+    "night"
+   ],
+   "rank": 3,
+   "fame": 5,
+   "fit": 4,
+   "months": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": 0,
+   "short": "Warm snacks, sweaters and strawberries after dark",
+   "desc": "In the evening the streets around the old market fill with food stalls, clothes and fruit. You eat on small stools, drink something hot and watch the crowd in jackets. It is easy and fun alone. It gets very packed at weekends, when some sellers push hard.",
+   "do": [
+    {
+     "t": "Snack stall by stall",
+     "x": "Try grilled rice paper, skewers and hot soy milk. About ₫200,000 buys a full night of snacks."
+    },
+    {
+     "t": "Buy a warm layer",
+     "x": "Cheap jackets and knit hats are sold here. Check the seams before you pay."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Grilled rice paper",
+     "local": "bánh tráng nướng",
+     "x": "About ₫15,000 to ₫25,000. Ask whether extra toppings cost more."
+    },
+    {
+     "name": "Hot soy milk",
+     "local": "sữa đậu nành",
+     "x": "About ₫10,000 to ₫15,000 and perfect on a cold evening."
+    }
+   ],
+   "story": "The first market here was a wooden one, built by a missionary, and people called it the Tree Market. In 1960 a two storey market rose in the valley next to it. Sellers began trading at night on their own, and the city started to organise the night market in 2013.",
+   "best": "From 17:30 to 19:00, before the biggest crowd. Weekdays are calmer.",
+   "tip": "Ask the price and the unit before you order. Carry small notes, and keep your phone in a closed pocket.",
+   "skip": "Walk past sellers who pull you to a table. If a price sounds odd, say no thank you (không, cảm ơn) and walk on.",
+   "getThere": "It is in the centre, a short walk from Xuan Huong Lake.",
+   "hours": "About 17:00 until late, busiest 19:00-22:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free entry",
+   "time": "1 to 2 hours",
+   "warn": "Watch for pickpockets in the crowd around the roundabout.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Chợ đêm Đà Lạt: giờ, giá và mẹo",
+     "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/cho-dem-da-lat",
+     "lang": "vi"
+    },
+    {
+     "title": "Wikipedia: Da Lat Market",
+     "url": "https://en.wikipedia.org/wiki/Da_Lat_Market",
+     "lang": "en"
+    },
+    {
+     "title": "למטייל: טיפים לתרמילאים בדאלאת",
+     "url": "https://www.lametayel.co.il/backpackers/destinations/dalat-4217",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/cho-dem-da-lat",
+    "title": "Chợ đêm Đà Lạt: giờ, giá và mẹo"
+   }
+  },
+  {
+   "id": "da-lat-datanla",
+   "en": "Datanla Waterfall",
+   "he": "מפל דאטאנלה",
+   "local": "Thác Datanla",
+   "ll": [
+    11.90343,
+    108.4497
+   ],
+   "address": "Quốc lộ 20, đèo Prenn, Xuân Hương, Đà Lạt",
+   "art": "lake",
+   "cats": [
+    "water",
+    "fun"
+   ],
+   "rank": 4,
+   "fame": 5,
+   "fit": 4,
+   "months": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 80000,
+   "short": "Falls in pine forest, with a mountain coaster",
+   "desc": "A well organised park about 5 km from town. You walk or ride a small self controlled coaster down through the trees to the water. There are also ziplines and rope courses, and canyoning (going down falls on ropes) starts nearby. It is busy and commercial, but easy without any planning.",
+   "do": [
+    {
+     "t": "Ride the coaster",
+     "x": "The short ride to the first falls costs ₫130,000 both ways. The long one to the third falls is ₫250,000 with entry."
+    },
+    {
+     "t": "Think about canyoning",
+     "x": "It is exciting and popular with Israelis. Book only a company approved by the province, with insurance, helmet and life jacket."
+    },
+    {
+     "t": "Canyoning with a real company",
+     "x": "A full day is about ₫1,400,000 to ₫1,900,000. Highland Sport Travel, Highland Holiday Tours, Viet Challenge and Phat Tire are well known."
+    }
+   ],
+   "eat": [],
+   "story": "Da Lat is famous for canyoning, but there have been deaths. In 2016 three British tourists were swept over the falls at Datanla on a badly run trip. In 2018 a Korean visitor died after a jump there. Today operators must register with the province, use trained guides and brief you first. This is why a very cheap tour is a bad idea.",
+   "best": "A dry season morning, soon after opening.",
+   "tip": "For canyoning, tell the guide if you cannot swim. You can refuse any jump. Cancel after heavy rain.",
+   "skip": "Do not take an unknown cheap canyoning offer from the street.",
+   "getThere": "A Grab or taxi takes about 10 to 15 minutes from the centre.",
+   "hours": "7:30-16:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫80,000 entry, rides extra",
+   "time": "2 hours, or a full day with canyoning",
+   "warn": "Book only a licensed company, and ask to see the permit, insurance and Datanla tickets. Very cheap short sessions are a different product. Never go in high water.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Thác Datanla: giá vé và giờ mở cửa, October 2026",
+     "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/thac-datanla-da-lat",
+     "lang": "vi"
+    },
+    {
+     "title": "Next by Local: Da Lat canyoning and when not to go",
+     "url": "https://nextbylocal.com/stories/da-lat-canyoning",
+     "lang": "en"
+    },
+    {
+     "title": "EastCard: קניונינג בדאלאת",
+     "url": "https://eastcardil.co.il/attraction/canyoning-dalat-huan-tours/",
+     "lang": "he"
+    },
+    {
+     "title": "Hostelworld: is Da Lat canyoning safe",
+     "url": "https://www.hostelworld.com/blog/is-da-lat-canyoning-safe/",
+     "lang": "en"
+    },
+    {
+     "title": "CAND: adventure tour rules in Lâm Đồng",
+     "url": "https://cand.vn/Xa-hoi/siet-chat-quan-ly-dam-bao-an-toan-cho-du-khach-khi-tham-quan-da-lat-i713207",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/thac-datanla-da-lat",
+    "title": "Thác Datanla: giá vé và giờ mở cửa, October 2026"
+   }
+  },
+  {
+   "id": "da-lat-truc-lam",
+   "en": "Truc Lam Monastery, cable car and Tuyen Lam Lake",
+   "he": "מנזר טרוק לאם, הרכבל ואגם טוין לאם",
+   "local": "Thiền viện Trúc Lâm",
+   "ll": [
+    11.90363,
+    108.43571
+   ],
+   "address": "Trúc Lâm Yên Tử, Xuân Hương, Đà Lạt",
+   "art": "garden",
+   "cats": [
+    "temple",
+    "water",
+    "garden"
+   ],
+   "rank": 5,
+   "fame": 4,
+   "fit": 5,
+   "months": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": 0,
+   "short": "A calm Zen garden above a pine lake",
+   "desc": "A cable car carries you from Robin Hill over pine forest to a large Zen monastery. You find tidy gardens, wooden halls and views down to Tuyen Lam Lake. Walk slowly and speak quietly, because monks and nuns live here. It is a gentle half day for one person.",
+   "do": [
+    {
+     "t": "Take the cable car",
+     "x": "It costs ₫150,000 return or ₫120,000 one way. The monastery itself is free."
+    },
+    {
+     "t": "Walk down to the lake",
+     "x": "Steps and paths lead from the monastery to the water. From there you can continue to Datanla by taxi."
+    }
+   ],
+   "eat": [],
+   "story": "Truc Lam means bamboo forest. It is the name of a Vietnamese school of Zen Buddhism. King Tran Nhan Tong started it in the 13th century, after he left his throne to become a monk. The school teaches calm attention in daily life. This monastery in Da Lat carries that name and is a working place of practice.",
+   "best": "A weekday morning, when the cabins and gardens are quieter.",
+   "tip": "Cover your knees and shoulders. The cable car stops for lunch on weekdays, 12:00 to 13:00.",
+   "skip": null,
+   "getThere": "Take a short Grab to the cable car station on Robin Hill.",
+   "hours": "Monastery 7:00-17:00, cable car 7:30-17:00",
+   "closed": "Cable car: lunch break on weekdays",
+   "closedDays": [],
+   "price": "Monastery free, cable car ₫150,000 return",
+   "time": "2 to 3 hours",
+   "warn": "The cable car may be closed on Thursday afternoons, so check before you go then.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Cáp treo Đà Lạt: giá vé và giờ chạy",
+     "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/doi-robin",
+     "lang": "vi"
+    },
+    {
+     "title": "Đà Lạt attractions ticket list 2026",
+     "url": "https://lamdongtours.com/ve/",
+     "lang": "vi"
+    },
+    {
+     "title": "למטייל: המדריך לדאלאת",
+     "url": "https://www.lametayel.co.il/destinations/dalat-4217",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/doi-robin",
+    "title": "Cáp treo Đà Lạt: giá vé và giờ chạy"
+   }
+  },
+  {
+   "id": "da-lat-xuan-huong-lake",
+   "en": "Xuan Huong Lake",
+   "he": "אגם שואן הואנג",
+   "local": "Hồ Xuân Hương",
+   "ll": [
+    11.94074,
+    108.44154
+   ],
+   "address": "Hồ Xuân Hương, Đà Lạt",
+   "art": "lake",
+   "cats": [
+    "water",
+    "city"
+   ],
+   "rank": 6,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": 0,
+   "short": "The city's lake, for slow walks and sunsets",
+   "desc": "This man made lake sits in the middle of Da Lat, with trees, flower beds and cafés around it. People walk, run and take swan pedal boats. It is the easiest place to get your bearings on the first day. Come for a calm hour between busier sights.",
+   "do": [
+    {
+     "t": "Walk the shore",
+     "x": "Walk part of the way round in the early morning, when the air is cool and there is little traffic."
+    },
+    {
+     "t": "See Lam Vien Square",
+     "x": "The big square by the lake has flower shaped glass buildings. Events are often held here."
+    }
+   ],
+   "eat": [],
+   "story": "The lake was made in 1919. Da Lat was then a hill town where the French escaped the heat. It was once nicknamed Little Paris, partly because of a small tower like the Eiffel Tower. Today the shore is where the city meets, and at flower festival time it fills with displays.",
+   "best": "Early morning or just before sunset.",
+   "tip": "Agree on the price before you take a boat or a horse carriage.",
+   "skip": null,
+   "getThere": "Walk from the market in a few minutes.",
+   "hours": "Open all the time",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 hour",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Đà Lạt ticket prices 2026",
+     "url": "https://luhanhvietnam.com.vn/du-lich/gia-ve-tham-quan-cac-dia-diem-du-lich-da-lat-2026.html",
+     "lang": "vi"
+    },
+    {
+     "title": "למטייל: אטרקציות בדאלאת",
+     "url": "https://www.lametayel.co.il/articles/p04v2",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://luhanhvietnam.com.vn/du-lich/gia-ve-tham-quan-cac-dia-diem-du-lich-da-lat-2026.html",
+    "title": "Đà Lạt ticket prices 2026"
+   }
+  },
+  {
+   "id": "da-lat-flower-garden",
+   "en": "Da Lat Flower Garden",
+   "he": "גן הפרחים של דא לאט",
+   "local": "Vườn hoa thành phố Đà Lạt",
+   "ll": [
+    11.95025,
+    108.44983
+   ],
+   "address": "02 Trần Nhân Tông, Lâm Viên, Đà Lạt",
+   "art": "garden",
+   "cats": [
+    "garden"
+   ],
+   "rank": 7,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 100000,
+   "short": "Big flower beds by the north end of the lake",
+   "desc": "A city garden with large beds of flowers, greenhouses, a small lake and many photo corners. It is pretty and relaxed, though some parts look tired and the style is quite sweet. Go if you love flowers or want an easy, flat walk. Others can skip it and enjoy the free lake shore.",
+   "do": [
+    {
+     "t": "Walk the hillside path",
+     "x": "A raised path gives a view over the whole garden. A greenhouse full of roses is near the top."
+    },
+    {
+     "t": "Rest with a coffee",
+     "x": "Buy an iced coffee and sit by the water. It is a quiet break on weekdays."
+    }
+   ],
+   "eat": [],
+   "story": "The garden was started in 1966, in a city that grows flowers for much of Vietnam. Its greenhouses and fields are part of daily life here. Da Lat also holds a flower festival in some years. The 11th one ran from December 2026 into January 2027, with an international flower show inside this garden.",
+   "best": "A dry, bright morning from December to March.",
+   "tip": "Your ticket is for one entry only, so bring what you need.",
+   "skip": "If you have seen big flower parks elsewhere, this may not impress you.",
+   "getThere": "Walk along the lake from the centre, or take a short Grab ride.",
+   "hours": "6:30-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫100,000",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "why": "Flowers look best in the dry, cool months from December to March.",
+   "sources": [
+    {
+     "title": "Vườn hoa thành phố: giá vé và giờ mở cửa",
+     "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/vuon-hoa-thanh-pho-da-lat",
+     "lang": "vi"
+    },
+    {
+     "title": "Tuổi Trẻ: Festival hoa Đà Lạt 2026",
+     "url": "https://tuoitre.vn/festival-hoa-da-lat-2026-di-dau-xem-gi-luc-nao-100261216093313698.htm",
+     "lang": "vi"
+    },
+    {
+     "title": "למטייל: אטרקציות בדאלאת",
+     "url": "https://www.lametayel.co.il/articles/p04v2",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/vuon-hoa-thanh-pho-da-lat",
+    "title": "Vườn hoa thành phố: giá vé và giờ mở cửa"
+   }
+  },
+  {
+   "id": "da-lat-railway-station",
+   "en": "Da Lat Railway Station and Trai Mat train",
+   "he": "תחנת הרכבת של דא לאט והרכבת לטראי מאט",
+   "local": "Ga Đà Lạt",
+   "ll": [
+    11.94168,
+    108.45442
+   ],
+   "address": "1 Quang Trung, Đà Lạt",
+   "art": "train",
+   "cats": [
+    "history",
+    "fun"
+   ],
+   "rank": 8,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 50000,
+   "short": "A 1930s station and a short, slow train ride",
+   "desc": "The yellow station has three pointed roofs, coloured windows and old carriages to look at. From here a tourist train goes 7 km to Trai Mat, past farms and greenhouses. The ride is short and gentle. It is nice for photos and as the way to Linh Phuoc Pagoda.",
+   "do": [
+    {
+     "t": "Ride to Trai Mat",
+     "x": "A hard seat costs ₫78,000 one way and ₫119,000 return. A train ticket includes station entry."
+    },
+    {
+     "t": "See the old cars",
+     "x": "Walk along the platforms. Some carriages are now cafés."
+    }
+   ],
+   "eat": [],
+   "story": "Work on the line from the coast began in 1908, and the tracks reached Da Lat in 1932. It climbed nearly 1,400 m, using a rack (a toothed rail) on the steepest parts. The station was built between 1935 and 1938. Trains stopped in 1968 and the line was later taken apart. A short piece came back in the 1990s for visitors.",
+   "best": "The morning train, for Linh Phuoc afterwards.",
+   "tip": "One daily train leaves at 9:55. Other times change with demand, so ask at the counter.",
+   "skip": "If you have only a short time, take photos and use a taxi to the pagoda.",
+   "getThere": "About 2 km east of the lake. Take a short Grab ride or walk.",
+   "hours": "About 7:00-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫50,000 entry",
+   "time": "30 minutes, or 2 hours with the train",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Ga Đà Lạt: giá vé 2026 và vé tàu",
+     "url": "https://lamdongtours.com/ve/gia-ve-ga-da-lat/",
+     "lang": "vi"
+    },
+    {
+     "title": "Ga Đà Lạt: giờ mở cửa và giờ tàu",
+     "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/ga-da-lat",
+     "lang": "vi"
+    },
+    {
+     "title": "Wikipedia: Da Lat railway station",
+     "url": "https://en.wikipedia.org/wiki/Da_Lat_railway_station",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://lamdongtours.com/ve/gia-ve-ga-da-lat/",
+    "title": "Ga Đà Lạt: giá vé 2026 và vé tàu"
+   }
+  },
+  {
+   "id": "da-lat-lang-biang",
+   "en": "Lang Biang Mountain",
+   "he": "הר לאנג ביאנג",
+   "local": "Núi Lang Biang",
+   "ll": [
+    12.01932,
+    108.42439
+   ],
+   "address": "305 Langbiang, phường Lang Biang, Đà Lạt",
+   "art": "mountain",
+   "cats": [
+    "mountain"
+   ],
+   "rank": 9,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 50000,
+   "short": "Wide views from a mountain north of the city",
+   "desc": "Lang Biang is about 12 km from town. A jeep takes you to a viewpoint on Radar Peak, or you can walk up the road and forest path in about two hours. From the top you see hills, farms and lakes. Choose a clear morning, because cloud can hide everything.",
+   "do": [
+    {
+     "t": "Ride a jeep up",
+     "x": "A shared seat costs ₫120,000 return. The car leaves when it is full, so alone you may wait."
+    },
+    {
+     "t": "Hike to the peak",
+     "x": "The higher peak trail is steep at the end. Start early, wear good shoes and bring water."
+    }
+   ],
+   "eat": [],
+   "story": "A local legend tells of H'Biang and K'Lang, a young woman and man from two rival groups. They fell in love and fled to the mountain. H'Biang died from an arrow meant for K'Lang, and he died of grief. Their deaths moved the two groups to make peace. The mountain's name joins their names.",
+   "best": "A clear morning in the dry season.",
+   "tip": "Signs warn against starting the climb late in the afternoon. Take a jacket, as it is windy on top.",
+   "skip": "Do not go on a cloudy day, because the view is the whole point.",
+   "getThere": "Take a Grab or taxi, about 25 to 30 minutes. Keep the app ready for the ride back.",
+   "hours": "About 7:30-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫50,000, jeep ₫120,000 extra",
+   "time": "3 to 4 hours",
+   "warn": "Do not hike alone late in the day, and turn back in heavy rain.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Đà Lạt attractions with prices and hours, checked October 2026",
+     "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/chon-diem-tham-quan-da-lat-theo-khu-vuc",
+     "lang": "vi"
+    },
+    {
+     "title": "Review khu du lịch Langbiang",
+     "url": "https://namthientravel.com.vn/review-khu-du-lich-langbiang-da-lat/",
+     "lang": "vi"
+    },
+    {
+     "title": "QDND: Lang Biang and its love story",
+     "url": "https://en.qdnd.vn/travel/people-and-land/lang-biang-and-the-legendary-love-story-in-da-lat-459978",
+     "lang": "en"
+    },
+    {
+     "title": "למטייל: טיפים לתרמילאים בדאלאת",
+     "url": "https://www.lametayel.co.il/backpackers/destinations/dalat-4217",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/chon-diem-tham-quan-da-lat-theo-khu-vuc",
+    "title": "Đà Lạt attractions with prices and hours, checked October 2026"
+   }
+  },
+  {
+   "id": "da-lat-clay-tunnel",
+   "en": "Clay Tunnel (Sculpture Tunnel)",
+   "he": "מנהרת החימר",
+   "local": "Đường hầm đất sét",
+   "ll": [
+    11.8864,
+    108.4092
+   ],
+   "address": "Đường Hoa Hồng, Khu du lịch hồ Tuyền Lâm, Đà Lạt",
+   "art": "museum",
+   "cats": [
+    "museum",
+    "fun"
+   ],
+   "rank": 10,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 120000,
+   "short": "Da Lat's story carved into red earth walls",
+   "desc": "A long open trench with large figures and buildings shaped from the local red soil. You walk past a mini version of the old station, the church and other city landmarks. It is popular for photos, especially with families. Go if you are already near Tuyen Lam Lake.",
+   "do": [
+    {
+     "t": "Follow the city's history",
+     "x": "Walk in order from the start. The scenes show how a mountain village became a city."
+    },
+    {
+     "t": "See the clay house",
+     "x": "A house built of the same soil is on the site and holds a Vietnamese record."
+    }
+   ],
+   "eat": [],
+   "story": "The project was started in 2010 by Trinh Ba Dung. The red basalt soil of the highlands does not normally stand up to heavy rain, so it took about four years of testing materials. Additives were mixed into the soil to make the walls strong enough for the weather. The route has grown over the years.",
+   "best": "A dry morning. It is mostly in the open.",
+   "tip": "Ask your driver to wait or agree on a pickup time, because it is out of town.",
+   "skip": "If staged photo spots are not for you, you can leave it out.",
+   "getThere": "It is by Tuyen Lam Lake, south of town. Take a Grab, taxi or day tour.",
+   "hours": "7:00-17:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫120,000",
+   "time": "1 hour",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Đường hầm đất sét: giá vé và giờ mở cửa, 2026",
+     "url": "https://lamdongtours.com/dia-diem-du-lich-da-lat/cong-trinh-kien-truc/duong-ham-dat-set-da-lat/",
+     "lang": "vi"
+    },
+    {
+     "title": "Đà Lạt attractions ticket list 2026",
+     "url": "https://lamdongtours.com/ve/",
+     "lang": "vi"
+    },
+    {
+     "title": "למטייל: טיפים מטיילים על דאלאת",
+     "url": "https://www.lametayel.co.il/destinations/dalat-4217/tips",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://lamdongtours.com/dia-diem-du-lich-da-lat/cong-trinh-kien-truc/duong-ham-dat-set-da-lat/",
+    "title": "Đường hầm đất sét: giá vé và giờ mở cửa, 2026"
+   }
+  },
+  {
+   "id": "da-lat-cau-dat",
+   "en": "Cau Dat Tea Hills",
+   "he": "גבעות התה של קאו דאט",
+   "local": "Đồi chè Cầu Đất",
+   "ll": [
+    11.87908,
+    108.56051
+   ],
+   "address": "Đồi chè Cầu Đất, Xuân Trường, Đà Lạt",
+   "art": "mountain",
+   "cats": [
+    "garden",
+    "mountain"
+   ],
+   "rank": 11,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": 0,
+   "short": "Tea rows, wind turbines and a sea of clouds",
+   "desc": "About 25 km from town, tea bushes cover rolling hills under tall white wind turbines. Many people come at dawn to look for cloud filling the valleys. Walking among the tea is free, and small cafés sell drinks with a view. Clouds are never promised, so enjoy the landscape anyway.",
+   "do": [
+    {
+     "t": "Watch the sunrise",
+     "x": "The best window is about 5:30 to 6:30. Leave town around 4:30 with a tour or booked car."
+    },
+    {
+     "t": "Walk the tea paths",
+     "x": "Stay on the marked paths and do not pick leaves. It is a working farm."
+    }
+   ],
+   "eat": [],
+   "story": "The French started growing tea here in the early 20th century, and a factory for black tea was set up in 1927 to sell to Europe. The hills are still used for tea. Today visitors come as much for the morning cloud and the wind turbines as for the drink.",
+   "best": "Dawn in the dry season, from December to March.",
+   "tip": "It is very cold and windy before sunrise, so wear your warmest layers. Download an offline map.",
+   "skip": "Do not plan your trip around the old tea factory, because its tour may not run.",
+   "getThere": "Join a sunrise tour, about ₫450,000, or take a taxi for about ₫350,000 one way. The bus is not practical.",
+   "hours": "Hills open all day, cafés usually 7:00-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free to walk, tea tour about ₫90,000",
+   "time": "Half a day",
+   "warn": "Do not go alone on the dark road before dawn with a driver you do not know.",
+   "why": "The dry months give the best chance of morning cloud and safe paths.",
+   "sources": [
+    {
+     "title": "Đồi chè Cầu Đất: lịch sử, vé và giờ",
+     "url": "https://hoadalattravel.vn/dia-diem-du-lich/doi-che-cau-dat-da-lat/",
+     "lang": "vi"
+    },
+    {
+     "title": "Săn mây ở đồi chè Cầu Đất 2026",
+     "url": "https://melieuhouse.com/2026/04/30/doi-che-cau-dat-da-lat-san-may-2026/",
+     "lang": "vi"
+    },
+    {
+     "title": "UrbanB: đồi chè Cầu Đất",
+     "url": "https://urbanb.vn/cam-nang-du-lich/da-lat/doi-che-cau-dat",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://hoadalattravel.vn/dia-diem-du-lich/doi-che-cau-dat-da-lat/",
+    "title": "Đồi chè Cầu Đất: lịch sử, vé và giờ"
+   }
+  },
+  {
+   "id": "da-lat-bao-dai-palace",
+   "en": "Bao Dai's Summer Palace (Palace III)",
+   "he": "ארמון הקיץ של באו דאי (ארמון 3)",
+   "local": "Dinh III Bảo Đại",
+   "ll": [
+    11.93145,
+    108.42685
+   ],
+   "address": "1 Triệu Việt Vương, Xuân Hương, Đà Lạt",
+   "art": "palace",
+   "cats": [
+    "palace",
+    "history"
+   ],
+   "rank": 12,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 60000,
+   "short": "The last emperor's villa among pine trees",
+   "desc": "A 1930s villa on a pine hill, where Vietnam's last emperor spent time with his family. You walk through offices, bedrooms and living rooms with old furniture and photos. It is more a large elegant house than a palace. It suits a rainy hour and people who like history.",
+   "do": [
+    {
+     "t": "Tour the family rooms",
+     "x": "Look for the personal things of the emperor, the queen and their children."
+    },
+    {
+     "t": "Walk in the garden",
+     "x": "The grounds are calm and shaded. They are a nice place to rest after the rooms."
+    }
+   ],
+   "eat": [],
+   "story": "Bao Dai was the last emperor of the Nguyen family, who ruled from Hue. Da Lat was his cool summer retreat in the years of French rule. The villa was built in the 1930s in the clean, simple style of that time. In 1945 he gave up the throne, and the monarchy ended.",
+   "best": "In the morning, or when it rains.",
+   "tip": "Come before 16:30. There are two other Bao Dai sites, so tell your driver Dinh III.",
+   "skip": "You do not need the costume photos unless you really want one. They cost extra.",
+   "getThere": "About 3 km from the centre. Take a short Grab ride.",
+   "hours": "7:00-17:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ₫60,000",
+   "time": "1 hour",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Dinh Bảo Đại: giá vé và giờ mở cửa, 2026",
+     "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/dinh-bao-dai-da-lat",
+     "lang": "vi"
+    },
+    {
+     "title": "Đà Lạt ticket prices 2026",
+     "url": "https://luhanhvietnam.com.vn/du-lich/gia-ve-tham-quan-cac-dia-diem-du-lich-da-lat-2026.html",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/dinh-bao-dai-da-lat",
+    "title": "Dinh Bảo Đại: giá vé và giờ mở cửa, 2026"
+   }
+  },
+  {
+   "id": "da-lat-domaine-de-marie",
+   "en": "Domaine de Marie Church",
+   "he": "כנסיית דומיין דה מארי",
+   "local": "Nhà thờ Domaine de Marie",
+   "ll": [
+    11.94966,
+    108.43024
+   ],
+   "address": "1 Ngô Quyền, Cam Ly, Đà Lạt",
+   "art": "palace",
+   "cats": [
+    "temple",
+    "history"
+   ],
+   "rank": 13,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "amount": 0,
+   "short": "A soft pink convent church with a flower garden",
+   "desc": "A pink church and convent on a small hill, mixing French design with a highland style roof. The garden has flowers and benches, and sometimes pink blossom in winter. It is quiet outside weekends. Come for half an hour of calm and be gentle, because nuns live here.",
+   "do": [
+    {
+     "t": "Sit in the garden",
+     "x": "Find a bench behind the church, away from the people taking photos at the front."
+    },
+    {
+     "t": "Look at the building",
+     "x": "Notice the pink walls and how the French style meets the steep highland roof."
+    }
+   ],
+   "eat": [],
+   "story": "The convent was built around the late 1930s and early 1940s. Suzanne Humbert, wife of the French governor general, helped raise money for it. She died in 1944 after a road accident on the Prenn pass, the road into Da Lat, and she is buried in the grounds.",
+   "best": "A weekday morning.",
+   "tip": "Entry is free, so do not pay anyone for a ticket. Dress modestly and keep quiet during mass.",
+   "skip": null,
+   "getThere": "About 1.5 km from the market. Walk uphill or take a short Grab.",
+   "hours": "About 7:30-11:30 and 13:30-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "30 to 45 minutes",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Nhà thờ Domaine de Marie: giờ mở cửa và lịch sử",
+     "url": "https://hoadalattravel.vn/dia-diem-du-lich/nha-tho-domaine-de-marie/",
+     "lang": "vi"
+    },
+    {
+     "title": "Tripadvisor: things to do in Da Lat",
+     "url": "https://www.tripadvisor.com.au/Attractions-g293922-Activities-Da_Lat_Lam_Dong_Province.html",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://hoadalattravel.vn/dia-diem-du-lich/nha-tho-domaine-de-marie/",
+    "title": "Nhà thờ Domaine de Marie: giờ mở cửa và lịch sử"
+   }
+  },
+  {
+   "id": "da-lat-pongour",
+   "en": "Pongour Waterfall",
+   "he": "מפל פונגור",
+   "local": "Thác Pongour",
+   "ll": [
+    11.6893,
+    108.26563
+   ],
+   "address": "Thôn Tân Nghĩa, Tân Hội, Lâm Đồng",
+   "art": "lake",
+   "cats": [
+    "water"
+   ],
+   "rank": 14,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": false,
+   "amount": 40000,
+   "short": "A very wide fall over steps of dark rock",
+   "desc": "Water spreads across a broad staircase of rock inside green forest, about 50 km from Da Lat. It is wider and wilder than the falls near town, and often calm on weekdays. There are many steps, with a small shuttle for those who prefer it. Litter is sometimes a complaint.",
+   "do": [
+    {
+     "t": "Walk down to the rocks",
+     "x": "The walk from parking takes about 15 minutes. Wear shoes with grip."
+    },
+    {
+     "t": "Take the small shuttle",
+     "x": "It costs about ₫15,000 one way and saves the climb back."
+    }
+   ],
+   "eat": [],
+   "story": "A K'Ho story says that a woman chief named Kanai, a skilled hunter, had four huge rhinoceroses. When she died, on the 15th day of the first lunar month, her hair turned into the waterfall and the rhinos' horns into mossy rocks. A festival for her is held on that day.",
+   "best": "Late in the year after the rains, on a weekday morning.",
+   "tip": "Elephant Falls, which many old guides recommend, has been closed since 2021. Do not let a driver take you there to climb down.",
+   "skip": "Not worth it if you have only two days, or if you expect a big roar in the dry season.",
+   "getThere": "No easy public transport. Book a car with a driver or a countryside tour, about 1 hour each way.",
+   "hours": "7:30-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫40,000",
+   "time": "Half a day with the drive",
+   "warn": "Wet rocks are slippery. Do not climb out on them for a photo.",
+   "why": "After the rainy season there is still plenty of water and paths are drier.",
+   "sources": [
+    {
+     "title": "Thác Pongour: giá vé và giờ mở cửa",
+     "url": "https://lamdongtours.com/dia-diem-du-lich-da-lat/thien-nhien/thac-pongour/",
+     "lang": "vi"
+    },
+    {
+     "title": "Báo Lâm Đồng: Thác Voi, September 2026",
+     "url": "https://baolamdong.vn/thac-voi-ngu-den-bao-gio-464168.html",
+     "lang": "vi"
+    },
+    {
+     "title": "למטייל: מפלים בדאלאת",
+     "url": "https://www.lametayel.co.il/backpackers/destinations/dalat-4217",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://lamdongtours.com/dia-diem-du-lich-da-lat/thien-nhien/thac-pongour/",
+    "title": "Thác Pongour: giá vé và giờ mở cửa"
+   }
+  },
+  {
+   "id": "da-lat-banh-can",
+   "en": "Banh can breakfast at Banh Can Le",
+   "he": "ארוחת באן קאן אצל לה",
+   "local": "Bánh căn Lệ",
+   "ll": [
+    11.94227,
+    108.45061
+   ],
+   "address": "27/44 Yersin, Xuân Hương, Đà Lạt",
+   "art": "food",
+   "cats": [
+    "food"
+   ],
+   "rank": 15,
+   "fame": 2,
+   "fit": 4,
+   "months": [
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "rain": true,
+   "quiet": false,
+   "free": false,
+   "amount": 35000,
+   "short": "Hot little rice cakes from clay moulds, in an alley",
+   "desc": "A simple, much loved place down an alley, where you watch cooks fill clay moulds over the fire. A portion is about ten pieces, enough for one person, with dipping sauce and green mango. It is warm, cheap and local. Expect a queue and no English menu.",
+   "do": [
+    {
+     "t": "Order a mixed plate",
+     "x": "Point to egg, squid or a mix. Sauce and mango salad may be ordered separately."
+    },
+    {
+     "t": "Watch the moulds",
+     "x": "Stand near the stove for a minute. The cakes are lifted out in pairs."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Banh can",
+     "local": "bánh căn",
+     "x": "About ₫30,000 to ₫65,000 a portion. The dip usually has fish sauce and the broth has pork."
+    }
+   ],
+   "story": "Banh can comes from the south central coast. The batter is only rice flour, water and a little salt, poured into small clay moulds and cooked over the fire. People who moved up to the highlands brought it with them, and in cool Da Lat it became a favourite warm breakfast.",
+   "best": "Breakfast on a weekday, soon after opening.",
+   "tip": "If you avoid shellfish or pork, say it clearly and choose egg only. Banh can Nha Chung at 1 Nha Chung Street is open later.",
+   "skip": null,
+   "getThere": "It is in an alley off Yersin Street, near the old station. Take a short Grab.",
+   "hours": "Usually 6:30-15:30, so go in the morning",
+   "closed": null,
+   "closedDays": [],
+   "price": "About ₫30,000 to ₫65,000",
+   "time": "45 minutes",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Mia: quán bánh căn Đà Lạt",
+     "url": "https://mia.vn/cam-nang-du-lich/banh-can-da-lat-top-nhung-quan-ngon-nhat-tai-thanh-pho-suong-mu-1343",
+     "lang": "vi"
+    },
+    {
+     "title": "Mia: review quán bánh căn Lệ",
+     "url": "https://mia.vn/cam-nang-du-lich/review-quan-banh-can-le-da-lat-18801",
+     "lang": "vi"
+    },
+    {
+     "title": "VinWonders: quán bánh căn Đà Lạt",
+     "url": "https://vinwonders.com/vi/wonderpedia/news/12-quan-banh-can-da-lat-sieu-ngon/",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://mia.vn/cam-nang-du-lich/banh-can-da-lat-top-nhung-quan-ngon-nhat-tai-thanh-pho-suong-mu-1343",
+    "title": "Mia: quán bánh căn Đà Lạt"
+   }
+  },
+  {
+   "id": "da-lat-museum",
+   "en": "Lam Dong Museum",
+   "he": "מוזיאון לאם דונג",
+   "local": "Bảo tàng Lâm Đồng",
+   "ll": [
+    11.94077,
+    108.45985
+   ],
+   "address": "4 Hùng Vương, Xuân Hương, Đà Lạt",
+   "art": "museum",
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "rank": 16,
+   "fame": 1,
+   "fit": 4,
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": false,
+   "amount": 22000,
+   "short": "A quiet, cheap museum about the highlands",
+   "desc": "Most visitors miss it. The halls cover nature, old finds and the lives of the K'Ho, Ma and Churu peoples, with cloth, tools and stone instruments. Many labels are in English. Outside are stilt houses and bonsai on a pine slope. It is ideal for a rainy afternoon.",
+   "do": [
+    {
+     "t": "Meet the highland peoples",
+     "x": "Spend most of your time in the culture rooms with textiles, hunting tools and the stone xylophone."
+    },
+    {
+     "t": "Walk up the garden",
+     "x": "A gentle slope leads past the garden to an old villa that belongs to the same grounds."
+    }
+   ],
+   "eat": [],
+   "story": "The highlands around Da Lat were home to the K'Ho, Ma, Churu and other peoples long before the French built a hill town. Their languages, weaving and gong music are still alive in villages around the city. The museum keeps many thousands of objects and helps you understand who you meet on countryside trips.",
+   "best": "A rainy afternoon after the lunch break.",
+   "tip": "It closes for lunch, so do not arrive just before 11:30.",
+   "skip": null,
+   "getThere": "It is about 3 km east of the centre. Take a Grab.",
+   "hours": "7:30-11:30 and 13:30-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫22,000",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Bảo tàng Lâm Đồng: giá vé và giờ 2026",
+     "url": "https://lamdongtours.com/dia-diem-du-lich-da-lat/du-lich-van-hoa/bao-tang-lam-dong/",
+     "lang": "vi"
+    },
+    {
+     "title": "Đà Lạt attractions by area, October 2026",
+     "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/chon-diem-tham-quan-da-lat-theo-khu-vuc",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://lamdongtours.com/dia-diem-du-lich-da-lat/du-lich-van-hoa/bao-tang-lam-dong/",
+    "title": "Bảo tàng Lâm Đồng: giá vé và giờ 2026"
+   }
+  },
+  {
+   "id": "da-lat-kho-coffee",
+   "en": "K'Ho Coffee farm",
+   "he": "חוות הקפה של קהו",
+   "local": "K'Ho Coffee",
+   "ll": [
+    12.00942,
+    108.41282
+   ],
+   "address": "2 Duy Tân, phường Lang Biang, Đà Lạt",
+   "art": "cafe",
+   "cats": [
+    "cafe",
+    "workshop",
+    "village"
+   ],
+   "rank": 17,
+   "fame": 2,
+   "fit": 5,
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "amount": 0,
+   "short": "Coffee grown and roasted by a K'Ho village family",
+   "desc": "A small farm and roastery in a K'Ho village at the foot of Lang Biang. You drink arabica among the trees, see the greenhouse and the drying beds, and buy beans. Longer farm tours can be arranged. It is personal and calm, and very good for someone travelling alone.",
+   "do": [
+    {
+     "t": "Follow the bean",
+     "x": "Ask to see where the cherries are sorted, fermented and dried before roasting."
+    },
+    {
+     "t": "Book a workshop",
+     "x": "Message before you come to join a picking and roasting tour. Ask the price and the road there."
+    }
+   ],
+   "eat": [],
+   "story": "Rolan Co Lieng grew up on a coffee farm in this village, where her great grandfather planted the old Bourbon arabica trees about a century ago. She met Josh, from Michigan, while he was crossing Vietnam. They married and in 2014 began roasting on the farm, so more of the value stays with growers.",
+   "best": "A dry morning. In the harvest months at the end of the year the cherries are red.",
+   "tip": "Call or message first, because this is a family farm. For a full day tour, the hill road is rough.",
+   "skip": "Do not buy weasel coffee in other places. It is often linked to caged animals.",
+   "getThere": "Take a Grab or taxi about 10 to 12 km north. Arrange the ride back before you go.",
+   "hours": "Café usually from 8:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Drinks paid, farm tour about ₫400,000 to ₫700,000",
+   "time": "1 to 3 hours",
+   "warn": "The farm may be closed for a while (seen on 23 December 2026). Get a reply from them before you go.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Barista Magazine: K'Ho Coffee farm and roastery",
+     "url": "https://www.baristamagazine.com/community-at-the-kho-coffee-farm-and-roastery/",
+     "lang": "en"
+    },
+    {
+     "title": "Lonely Planet: K'Ho Coffee",
+     "url": "https://www.lonelyplanet.com/points-of-interest/kho-coffee/1526225",
+     "lang": "en"
+    },
+    {
+     "title": "Tripadvisor: K'Ho Coffee",
+     "url": "https://www.tripadvisor.co.uk/Restaurant_Review-g293922-d16153063-Reviews-K_Ho_Coffee-Da_Lat_Lam_Dong_Province.html",
+     "lang": "en"
+    },
+    {
+     "title": "Day Trips Vietnam: Da Lat coffee farm tours",
+     "url": "https://daytripsvietnam.com/guides/da-lat-coffee-farm-tours/",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://www.baristamagazine.com/community-at-the-kho-coffee-farm-and-roastery/",
+    "title": "Barista Magazine: K'Ho Coffee farm and roastery"
+   }
+  }
+ ]
+}

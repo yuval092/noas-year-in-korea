@@ -1,0 +1,1589 @@
+{
+ "id": "phu-quoc",
+ "en": "Phu Quoc and Ha Tien",
+ "he": "פו קוק והא טיאן",
+ "local": "Phú Quốc, Hà Tiên",
+ "pin": [
+  10.22,
+  103.96
+ ],
+ "tagline": "An island of beaches and boats, with a quiet old town across the water",
+ "intro": "Phu Quoc is Vietnam's biggest island, with warm sea, theme parks, night food and one very long cable car. Big building work covers parts of it, so choose your beach with care. Come in the dry months, sleep near Duong Dong, and take a boat to Ha Tien if you want a slower, local town.",
+ "climate": [
+  [
+   30.6,
+   75.9,
+   27.7
+  ],
+  [
+   31.1,
+   77.4,
+   27.2
+  ],
+  [
+   32.1,
+   77.5,
+   61
+  ],
+  [
+   32.5,
+   80.2,
+   148.2
+  ],
+  [
+   31.6,
+   83.2,
+   280.8
+  ],
+  [
+   30.4,
+   85.2,
+   381.9
+  ],
+  [
+   29.8,
+   85.9,
+   419.2
+  ],
+  [
+   29.6,
+   86.5,
+   485.6
+  ],
+  [
+   29.5,
+   87.5,
+   473.6
+  ],
+  [
+   30.2,
+   86.3,
+   354.2
+  ],
+  [
+   30.7,
+   79.5,
+   163.5
+  ],
+  [
+   30.3,
+   73.8,
+   59.1
+  ]
+ ],
+ "station": {
+  "name": "Phu Quoc (Wikipedia climate table)",
+  "url": "https://en.wikipedia.org/wiki/Phu_Quoc"
+ },
+ "weather": "Come December to March. From May to October the west coast gets waves and rubbish, and the south east beaches are more sheltered. Warm all year.",
+ "getThere": [
+  {
+   "from": "Seoul",
+   "how": "Fly direct from Incheon to Phu Quoc (PQC), about 5 and a half hours, from about $125 one way in April 2027. You need no visa for up to 30 days if you stay only on the island. Then fly direct, or stay in the transit area on the way. For the mainland you need a visa."
+  },
+  {
+   "from": "Busan",
+   "how": "Direct flights take about 5 and a half hours. For April 2027, VietJet had a flight at 07:45, from about $117. Sun PhuQuoc Airways had one at 08:05, from about $200."
+  },
+  {
+   "from": "Ho Chi Minh City and Hanoi",
+   "how": "Fly. It is about 1 hour from Ho Chi Minh City and about 2 hours from Hanoi. Several Vietnamese airlines fly the route many times a day."
+  },
+  {
+   "from": "Ha Tien or Rach Gia on the mainland",
+   "how": "Fast boats, Superdong and Phu Quoc Express, take about 1 hour 15 minutes. They leave Ha Tien from early morning to about 13:00, about ₫230,000. They land at Bai Vong. Bring your passport."
+  }
+ ],
+ "getAround": "Use Grab or Xanh SM (Vietnamese ride apps) for cars, because the price is fixed in the app. VinBus runs between the airport, Duong Dong and the northern parks for about ₫20,000 to ₫50,000. It does not go to Sunset Town. Do not rent a motorbike.",
+ "stay": [
+  {
+   "area": "Duong Dong and the north end of Long Beach",
+   "why": "This is the easiest base alone. Food, cheap rooms and rides are close, and streets stay busy in the evening."
+  },
+  {
+   "area": "Ong Lang",
+   "why": "It is a quiet coast a short ride north of town, good for sunsets. Small places stand far apart, so plan rides back at night."
+  },
+  {
+   "area": "Sunset Town in the south",
+   "why": "Good for one night, for the cable car and the evening show. There are fireworks and there is heavy construction nearby."
+  }
+ ],
+ "food": [
+  {
+   "name": "Stir-it noodle soup",
+   "local": "bún quậy",
+   "text": "The island's own noodle soup. The rice noodles are pressed fresh, with fish and shrimp paste, and you mix your own dipping sauce. Kien Xay, at 28 Bach Dang, is the well-known place."
+  },
+  {
+   "name": "Herring salad",
+   "local": "gỏi cá trích",
+   "text": "Raw small herring with coconut, onion and herbs, rolled in rice paper with fish sauce. Ham Ninh is one place to try it. Skip it if you do not eat raw fish."
+  },
+  {
+   "name": "Flower crab",
+   "local": "ghẹ",
+   "text": "Small sweet crabs, usually steamed. Ham Ninh and Ha Tien are known for them. Ask the price per kilo and watch the weighing before they cook."
+  },
+  {
+   "name": "Fish sauce",
+   "local": "nước mắm",
+   "text": "The island's famous product, made from anchovies and salt. It is in many dishes, so say chay (vegetarian) if you avoid fish. Airlines do not let you carry it in your bag freely."
+  },
+  {
+   "name": "Coconut curry fish noodles",
+   "local": "bún kèn",
+   "text": "A Ha Tien breakfast: rice noodles with a thick sauce of ground fish and coconut milk. A bowl is about ₫25,000 to ₫50,000."
+  }
+ ],
+ "routes": [
+  {
+   "id": "phu-quoc-south-day",
+   "title": "The south: cable car, prison and sunset",
+   "summary": "One full day in the south, with history in the morning, the cable car after it and the sunset at the end.",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "days": [
+    {
+     "title": "From An Thoi to Sunset Town",
+     "text": "Start early at the Coconut Prison museum, then ride a few minutes to the cable car. Spend the middle of the day on Hon Thom. Come back in the afternoon and watch the sun go down from Sunset Town.",
+     "stops": [
+      "phu-quoc-coconut-prison",
+      "phu-quoc-hon-thom-cable-car",
+      "phu-quoc-sunset-town"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phu-quoc-three-days",
+   "title": "Three days: north, sea and town",
+   "summary": "A first visit without a motorbike: animals in the north, a boat in the south and a slow day around Duong Dong.",
+   "months": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "days": [
+    {
+     "title": "The north parks",
+     "text": "Go to the safari when it opens, while the animals are active. In the late afternoon move to Grand World next door, and stay for the free light show on the water.",
+     "stops": [
+      "phu-quoc-vinpearl-safari",
+      "phu-quoc-grand-world"
+     ]
+    },
+    {
+     "title": "A boat day",
+     "text": "Join a small group boat from An Thoi to the southern islands, with swimming and lunch. Ask about group size before you pay. You usually get back in the afternoon.",
+     "stops": [
+      "phu-quoc-an-thoi-islands"
+     ]
+    },
+    {
+     "title": "Fish sauce, beach and market",
+     "text": "See the big wooden barrels in the morning and rest on Long Beach through the hot hours. Finish at the Sonasea night market with a bowl of something warm.",
+     "stops": [
+      "phu-quoc-fish-sauce",
+      "phu-quoc-long-beach",
+      "phu-quoc-night-market"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phu-quoc-quiet-east",
+   "title": "The quieter east side",
+   "summary": "A day by car or Grab with a fishing village, a temple above the sea and a white beach.",
+   "months": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "days": [
+    {
+     "title": "Village, temple, beach",
+     "text": "Start in Ham Ninh, then go south to Ho Quoc Pagoda and on to Sao Beach. Hire a car with a driver for the day, because rides back from these places are hard to find.",
+     "stops": [
+      "phu-quoc-ham-ninh",
+      "phu-quoc-ho-quoc-pagoda",
+      "phu-quoc-sao-beach"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phu-quoc-ha-tien-trip",
+   "title": "Over the water to Ha Tien",
+   "summary": "Two slow days in a small mainland town with markets, old tombs and a cave temple.",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "days": [
+    {
+     "title": "Boat and old town",
+     "text": "Take a morning fast boat. Leave your bag at the room and walk up to the Mac family tombs when the heat drops. Eat dinner by the river and at the night market.",
+     "stops": [
+      "ha-tien-town"
+     ]
+    },
+    {
+     "title": "Morning market and back",
+     "text": "Eat bun ken at the market before it slows down, then take a taxi to the cave temple at Thach Dong. Return on an afternoon boat, after checking the time the day before. The last boat may leave around 13:00.",
+     "stops": [
+      "ha-tien-town"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Phu Quoc Island Guide: APEC 2027",
+   "url": "https://phuquocislandguide.com/plan/apec-2027/"
+  },
+  {
+   "title": "mako: האי שיחליף בקרוב את החופים המוכרים של תאילנד",
+   "url": "https://www.mako.co.il/travel-world/Article-1163121c4f73f91026.htm"
+  },
+  {
+   "title": "Kiwi.com: Busan to Phu Quoc",
+   "url": "https://kiwi.com/u/hxwsjntn74"
+  },
+  {
+   "title": "Hopitrip: tàu đi Phú Quốc 2026",
+   "url": "https://hopitrip.com/tau-di-phu-quoc/"
+  },
+  {
+   "title": "vietnam.travel: visa requirements",
+   "url": "https://vietnam.travel/plan-your-trip/visa-requirements"
+  },
+  {
+   "title": "Phu Quoc Island Guide: weather",
+   "url": "https://phuquocislandguide.com/plan/weather/"
+  },
+  {
+   "title": "Phu Quoc VinBus guide",
+   "url": "https://www.trvlogue.com/en/phu-quoc-vinbus-guide"
+  },
+  {
+   "title": "Phu Quoc Island Guide: scams and safety",
+   "url": "https://phuquocislandguide.com/plan/scams-safety/"
+  }
+ ],
+ "ranked": [
+  {
+   "title": "Trip.com: Best things to do in Phu Quoc",
+   "url": "https://www.trip.com/toplist/tripbest/phu-quoc-island-best-things-to-do-100000015137"
+  },
+  {
+   "title": "מזרחניק: פו קוק",
+   "url": "https://mizrahnik.co.il/destination/phu-quoc/"
+  },
+  {
+   "title": "gotravel: האי פוקוק",
+   "url": "https://www.gotravel.co.il/travel/?p=1509"
+  },
+  {
+   "title": "mako: פו קוק",
+   "url": "https://www.mako.co.il/travel-world/Article-1163121c4f73f91026.htm"
+  }
+ ],
+ "c": "vn",
+ "area": "south-vietnam",
+ "months": [
+  {
+   "adj": 1,
+   "text": "Dry, sunny and calm sea. One of the best months, and prices and crowds are high."
+  },
+  {
+   "adj": 1,
+   "text": "Dry and good for boats. Around Tet, the Lunar New Year, book rooms and flights early."
+  },
+  {
+   "adj": 1,
+   "text": "Still dry and calm, but hotter. Good for snorkelling and the beach in the morning."
+  },
+  {
+   "adj": 0,
+   "text": "Very hot, and the first real showers come. The sea is usually still good."
+  },
+  {
+   "adj": 0,
+   "text": "The rainy season starts, with heavy showers and rougher days at sea."
+  },
+  {
+   "adj": 0,
+   "text": "Wet and windy. Waves bring rubbish to some beaches, and boat trips can be cancelled."
+  },
+  {
+   "adj": -1,
+   "text": "Very wet, with rough sea and red flags on beaches. Not the time for this island."
+  },
+  {
+   "adj": -1,
+   "text": "One of the wettest months, with rough sea. Come only for a cheap, quiet hotel."
+  },
+  {
+   "adj": -1,
+   "text": "Heavy rain almost every day and the sea is often too rough for boats."
+  },
+  {
+   "adj": 0,
+   "text": "Still rainy and hard to predict. It gets better towards the end of the month."
+  },
+  {
+   "adj": 0,
+   "text": "The dry season begins. In November 2027 the APEC leaders meet here. Expect crowds and maybe closed areas."
+  },
+  {
+   "adj": 1,
+   "text": "Dry and calm, a great month. Debris and jellyfish can show up early on."
+  }
+ ],
+ "places": [
+  {
+   "id": "phu-quoc-hon-thom-cable-car",
+   "en": "Hon Thom cable car",
+   "he": "הרכבל להון טום",
+   "local": "Cáp treo Hòn Thơm",
+   "ll": [
+    10.027,
+    104.0072
+   ],
+   "address": "Ga cáp treo Hòn Thơm, Bãi Đất Đỏ, An Thới, Phú Quốc",
+   "art": "sea",
+   "cats": [
+    "fun",
+    "sea"
+   ],
+   "rank": 1,
+   "fame": 5,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 850000,
+   "short": "About 8 kilometres over the sea to a water park",
+   "desc": "A very long cable car takes you from the south of Phu Quoc over fishing boats and small islands to Hon Thom. The ride is about 20 minutes. The ticket also includes a water park and a beach on the other side. It is the most popular thing on the island, and the view is the main reason to go.",
+   "do": [
+    {
+     "t": "Ride out in the morning",
+     "x": "Take one of the first cabins so you have time on the island before the parks close."
+    },
+    {
+     "t": "Water park and beach",
+     "x": "Bring a swimsuit and a towel. Aquatopia has slides, and Trao beach is for a calmer swim."
+    }
+   ],
+   "eat": [],
+   "story": "The company that runs it says Guinness lists this as the longest three-rope cable car over the sea that does not stop on the way. It is about 8 kilometres long. Below you, the old port of An Thoi still works, so you see two very different islands at once.",
+   "best": "A dry, clear weekday, at the first ride of the morning",
+   "tip": "Times change, and there is often a long lunch break, 11:30 to 13:30. Check the board that day.",
+   "skip": "On a budget, you do not need the buffet package, so eat before you go.",
+   "getThere": "The station is in Sunset Town. From Duong Dong take Grab or Xanh SM, about 40 minutes and about ₫300,000 one way. Sun World also runs free buses along the main road, so check the current times.",
+   "hours": "First ride about 9:00-9:30, last ride back about 17:00-17:30",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫850,000 for an adult, with the water park",
+   "time": "half to a full day",
+   "warn": "Strong wind or storms can stop the cabins. Do not leave your return to the last one.",
+   "why": "December to April gives clear views and calm weather for the island side",
+   "sources": [
+    {
+     "title": "Sun Paradise Land: giá vé Hòn Thơm 2026",
+     "url": "https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/cap-nhat-gia-ve-sun-world-hon-thom-moi-va-day-du-nhat-2026-18758",
+     "lang": "vi"
+    },
+    {
+     "title": "Phu Quoc Express: cáp treo Phú Quốc",
+     "url": "https://phuquocexpress.com/cap-treo-phu-quoc",
+     "lang": "vi"
+    },
+    {
+     "title": "mako: פו קוק",
+     "url": "https://www.mako.co.il/travel-world/Article-1163121c4f73f91026.htm",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/cap-nhat-gia-ve-sun-world-hon-thom-moi-va-day-du-nhat-2026-18758",
+    "title": "Sun Paradise Land: giá vé Hòn Thơm 2026"
+   }
+  },
+  {
+   "id": "phu-quoc-vinpearl-safari",
+   "en": "Vinpearl Safari Phu Quoc",
+   "he": "הספארי Vinpearl בפו קוק",
+   "local": "Vinpearl Safari Phú Quốc",
+   "ll": [
+    10.337,
+    103.8914
+   ],
+   "address": "Vinpearl Safari, Bãi Dài, Phú Quốc",
+   "art": "garden",
+   "cats": [
+    "fun"
+   ],
+   "rank": 2,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 950000,
+   "short": "A large animal park with a bus ride among animals",
+   "desc": "This is a big zoo in the forest in the north of the island. In one part you walk past giraffes, birds and monkeys. In the other you sit in a closed bus while tigers and other animals are outside. It costs a lot, so go if you love animals. VinWonders, a theme park, is next door.",
+   "do": [
+    {
+     "t": "The bus through the safari",
+     "x": "The safari part runs about 9:00 to 15:20. Do it early, before the queue grows."
+    },
+    {
+     "t": "Walk the open zoo",
+     "x": "Walk slowly in the shade. The open zoo part closes earlier, at about 14:00."
+    }
+   ],
+   "eat": [],
+   "story": "The park turns the usual zoo around in one section. The people are inside the vehicle and the animals walk free around it. Feeding shows and dance shows happen at set times during the day, so look at the timetable at the gate and plan your walk around it.",
+   "best": "At opening time on a dry day",
+   "tip": "The ticket QR code lets you ride VinBus to the park for free.",
+   "skip": "If you do not like zoos, or the price is too high, leave it out.",
+   "getThere": "From Duong Dong take Grab, about 45 minutes. VinBus goes to Grand World, and a free shuttle continues to the safari. The bus is slow, so leave early.",
+   "hours": "8:30-16:00, every day",
+   "closed": null,
+   "closedDays": [],
+   "price": "₫950,000 for an adult",
+   "time": "3 to 5 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "VinWonders: giờ mở cửa và giá vé Safari",
+     "url": "https://vinwonders.com/vi/wonderpedia/news/update-gio-mo-cua-vinpearl-safari-phu-quoc-va-gia-ve-moi-nhat/",
+     "lang": "vi"
+    },
+    {
+     "title": "Trip.com: things to do in Phu Quoc",
+     "url": "https://www.trip.com/toplist/tripbest/phu-quoc-island-best-things-to-do-100000015137",
+     "lang": "en"
+    },
+    {
+     "title": "Phu Quoc VinBus guide",
+     "url": "https://www.trvlogue.com/en/phu-quoc-vinbus-guide",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "official",
+    "url": "https://vinwonders.com/vi/wonderpedia/news/update-gio-mo-cua-vinpearl-safari-phu-quoc-va-gia-ve-moi-nhat/",
+    "title": "VinWonders: giờ mở cửa và giá vé Safari"
+   }
+  },
+  {
+   "id": "phu-quoc-grand-world",
+   "en": "Grand World Phu Quoc",
+   "he": "גרנד וורלד פו קוק",
+   "local": "Grand World Phú Quốc",
+   "ll": [
+    10.3283,
+    103.8628
+   ],
+   "address": "Grand World, Bãi Dài, Phú Quốc",
+   "art": "night",
+   "cats": [
+    "night",
+    "fun"
+   ],
+   "rank": 3,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": 0,
+   "short": "A copy of Venice that wakes up at night",
+   "desc": "A new town built to look like Venice, with a canal, boats and bright houses. Walking there costs nothing, and you pay only for some shows and attractions. In the day it is hot and quiet. In the evening there are lights, music and a free show on the lake, so it is easy and safe to wander alone.",
+   "do": [
+    {
+     "t": "The free water show",
+     "x": "The Colors of Venice show is around 21:30 at the lake. Come early to get a seat."
+    },
+    {
+     "t": "Quintessence of Vietnam show",
+     "x": "A paid stage show about Vietnam, about ₫300,000, usually 20:15 to 21:00."
+    }
+   ],
+   "eat": [],
+   "story": "Grand World is part of a huge holiday area that one Vietnamese company built on the north coast, with hotels, the theme park and the safari. It is often called the city that does not sleep. An Israeli visitor wrote that the afternoon heat was hard and the show was better than expected.",
+   "best": "From sunset to about 22:00",
+   "tip": "Check the show times on the day. Book your ride home before the show ends, or wait a little for the crowd to leave.",
+   "skip": "Do not come at midday, and do not wait in a long queue for the paid boat.",
+   "getThere": "VinBus goes from the airport and Duong Dong for about ₫20,000 to ₫50,000. It is slow. Grab from Duong Dong takes about 40 minutes.",
+   "hours": "Streets are open all day and night",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free to walk, shows from about ₫200,000",
+   "time": "3 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "travel.com.vn: Grand World Phú Quốc",
+     "url": "https://travel.com.vn/tin-tuc-du-lich/grand-world-phu-quoc-v18492.aspx",
+     "lang": "vi"
+    },
+    {
+     "title": "למטייל: 5 ימים בפו קוק",
+     "url": "https://www.lametayel.co.il/posts/eqeng1",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://travel.com.vn/tin-tuc-du-lich/grand-world-phu-quoc-v18492.aspx",
+    "title": "travel.com.vn: Grand World Phú Quốc"
+   }
+  },
+  {
+   "id": "phu-quoc-sunset-town",
+   "en": "Sunset Town and Kiss Bridge",
+   "he": "Sunset Town וגשר הנשיקה",
+   "local": "Thị trấn Hoàng Hôn, Cầu Hôn",
+   "ll": [
+    10.028,
+    104.0038
+   ],
+   "address": "Cầu Hôn, Thị trấn Hoàng Hôn, An Thới, Phú Quốc",
+   "art": "city",
+   "cats": [
+    "city",
+    "night"
+   ],
+   "rank": 4,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": 0,
+   "short": "An Italian-style town for sunset and evening lights",
+   "desc": "Colourful streets built in an Italian style climb from the sea next to the cable car. Walking around is free. The Kiss Bridge, two arms that almost meet over the water, needs a ticket. There is a paid evening show with fireworks and a night market. It is pretty and very planned, so do not expect an old town.",
+   "do": [
+    {
+     "t": "Watch the sun set",
+     "x": "The island faces west here. Find a free spot on the seafront about an hour before sunset."
+    },
+    {
+     "t": "Kiss of the Sea show",
+     "x": "A show with water, fire and fireworks, about 30 minutes. Check the time and price on the day."
+    }
+   ],
+   "eat": [],
+   "story": "A large Vietnamese company built this town from new, as part of its plan for the south of the island. Now the same area is one of the biggest building sites in Vietnam, because Phu Quoc hosts the APEC meeting of Pacific leaders in November 2027. The new convention centre is going up next to it, at Bai Dat Do.",
+   "best": "Late afternoon on a dry day",
+   "tip": "Entry to the Kiss Bridge is often only until about 17:45, and some cable car tickets include it. Read your ticket.",
+   "skip": "For a photo you do not need a bridge ticket, because you can see it from the shore.",
+   "getThere": "Grab or Xanh SM from Duong Dong takes about 40 minutes and costs about ₫300,000. VinBus does not come here. Book the ride back early after the show.",
+   "hours": "Streets are open all day, the show is usually around 21:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free to walk, bridge about ₫100,000 to ₫200,000",
+   "time": "2 to 4 hours",
+   "warn": "Expect building sites and lorries in 2027. The road from the airport to the south is being widened.",
+   "why": "The dry months give the clearest sunsets",
+   "sources": [
+    {
+     "title": "Crystal Bay: cầu Hoàng Hôn 2026",
+     "url": "https://crystalbay.com/35-review-cau-hoang-hon-phu-quoc-2026-gia-ve-gio-dep-va-bi-kip-check-in-n65236.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Kiss of the Sea: showtime and tickets",
+     "url": "https://www.vietnamtourism.com/en/kiss-of-the-sea-show-in-phu-quoc-showtime-tickets",
+     "lang": "en"
+    },
+    {
+     "title": "Phu Quoc Island Guide: APEC 2027",
+     "url": "https://phuquocislandguide.com/plan/apec-2027/",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://crystalbay.com/35-review-cau-hoang-hon-phu-quoc-2026-gia-ve-gio-dep-va-bi-kip-check-in-n65236.html",
+    "title": "Crystal Bay: cầu Hoàng Hôn 2026"
+   }
+  },
+  {
+   "id": "phu-quoc-sao-beach",
+   "en": "Sao Beach",
+   "he": "חוף סאו",
+   "local": "Bãi Sao",
+   "ll": [
+    10.0573,
+    104.0364
+   ],
+   "address": "Bãi Sao, An Thới, Phú Quốc",
+   "art": "sea",
+   "cats": [
+    "sea"
+   ],
+   "rank": 5,
+   "fame": 5,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": 0,
+   "short": "The famous white sand beach of the south east",
+   "desc": "A curve of very fine white sand with shallow water. On a good day it is the prettiest beach on the island. There are restaurants with sunbeds, and you can sit at one for the price of a drink or a meal. It is also busy and sometimes dirty, so keep your hopes realistic and come early.",
+   "do": [
+    {
+     "t": "Swim in the morning",
+     "x": "Come 7:00 to 8:30, before the tour groups that arrive from about 10:00."
+    },
+    {
+     "t": "Walk away from the crowd",
+     "x": "The north end by the restaurants is the busiest. Walk further for more space."
+    }
+   ],
+   "eat": [],
+   "story": "In the first days of 2026, Sao and Khem beaches were covered with water plants and rubbish. The local office said currents carry it from rivers on the mainland, mostly after the flood season. Some businesses cleaned their own part and could not keep up. So look at recent photos before you ride all the way.",
+   "best": "An early weekday morning from December to March",
+   "tip": "Ask before you sit whether the sunbed has its own price. Take cash, because there is no ATM on the beach.",
+   "skip": "Not worth it in the rainy season, when waves bring rubbish and the water is muddy.",
+   "getThere": "It is about 25 kilometres from Duong Dong. A Grab or taxi costs about ₫250,000 to ₫400,000 each way. Arrange the way back before 16:00.",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, sunbed about ₫100,000 to ₫200,000",
+   "time": "half a day",
+   "warn": "Some restaurants charge to walk through to the beach. At the north end, one keeps its sand clean and charges for entry, a chair and car parking.",
+   "why": "December to March has calm, clear water",
+   "sources": [
+    {
+     "title": "Bãi Sao: cẩm nang đầy đủ",
+     "url": "https://www.vietnamtourism.com/vi/bai-sao-o-phu-quoc-cam-nang-ay-u-ve-bai-cat-trang-nhat-viet",
+     "lang": "vi"
+    },
+    {
+     "title": "VnExpress: trash swamps Phu Quoc beaches",
+     "url": "https://e.vnexpress.net/news/travel/places/tourists-shocked-as-trash-swamps-phu-quoc-s-most-famous-beaches-5001398.html",
+     "lang": "en"
+    },
+    {
+     "title": "למטייל: פו קוק",
+     "url": "https://www.lametayel.co.il/pois/gwere",
+     "lang": "he"
+    },
+    {
+     "title": "gate06: מדריך פו קוק",
+     "url": "https://gate06.com/trip/phu-quoc-travel-guide-by-rotem/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.vietnamtourism.com/vi/bai-sao-o-phu-quoc-cam-nang-ay-u-ve-bai-cat-trang-nhat-viet",
+    "title": "Bãi Sao: cẩm nang đầy đủ"
+   }
+  },
+  {
+   "id": "phu-quoc-night-market",
+   "en": "Sonasea night market",
+   "he": "שוק הלילה Sonasea",
+   "local": "Chợ đêm Sonasea, Bãi Trường",
+   "ll": [
+    10.131,
+    103.9834
+   ],
+   "address": "Chợ đêm Sonasea, Đường Bào, Phú Quốc",
+   "art": "food",
+   "cats": [
+    "food",
+    "night"
+   ],
+   "rank": 6,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": 0,
+   "short": "Open evening market south of Long Beach",
+   "desc": "An open, tidy evening market with grilled seafood, fruit, coconut ice cream, clothes, pearls and many Korean and Vietnamese restaurants. It is newer and roomier than the old town market, and prices can be higher. It is an easy dinner alone, especially if you sleep on the southern part of Long Beach.",
+   "do": [
+    {
+     "t": "Eat your way along",
+     "x": "Buy small things from several stalls instead of one big seafood meal."
+    },
+    {
+     "t": "Walk to the beach",
+     "x": "Come before sunset, look at the sea nearby, and then eat when the stalls fill up."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Coconut ice cream",
+     "local": "kem dừa",
+     "x": "Served in a coconut shell with toppings."
+    }
+   ],
+   "story": "For about ten years, the island's best known night market was on Bach Dang street in Duong Dong town. The local office ended it after Tet, the Lunar New Year, in 2026, to clear the streets. Since then, markets like this one have taken many of the evening visitors.",
+   "best": "From about 18:00",
+   "tip": "Some stalls may still be open in Duong Dong, near the Dinh Cau shrine. Ask your hotel before you go there.",
+   "skip": "Do not buy pearls unless you know them well, because some are not real.",
+   "getThere": "It is at Sonasea, on the southern part of Long Beach. Take Grab or Xanh SM from Duong Dong and check the price in the app.",
+   "hours": "About 16:00 to 23:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free entry",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "veve: chợ đêm Phú Quốc còn mở",
+     "url": "https://veve.vn/cho-dem-phu-quoc/",
+     "lang": "vi"
+    },
+    {
+     "title": "VnExpress: chợ đêm Phú Quốc dừng sau Tết 2026",
+     "url": "https://vnexpress.net/cho-dem-phu-quoc-dung-hoat-dong-sau-tet-nguyen-dan-5003719.html",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://veve.vn/cho-dem-phu-quoc/",
+    "title": "veve: chợ đêm Phú Quốc còn mở"
+   }
+  },
+  {
+   "id": "phu-quoc-an-thoi-islands",
+   "en": "An Thoi islands boat trip",
+   "he": "שיוט לאיי אן טוי",
+   "local": "Quần đảo An Thới",
+   "ll": [
+    10.015,
+    104.0146
+   ],
+   "address": "Cảng An Thới, Nguyễn Văn Cừ, An Thới, Phú Quốc",
+   "art": "sea",
+   "cats": [
+    "sea"
+   ],
+   "rank": 7,
+   "fame": 4,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": false,
+   "amount": 600000,
+   "short": "A day of swimming around small green islands",
+   "desc": "Boats leave An Thoi harbour for small islands such as Hon May Rut, Hon Mong Tay and Hon Gam Ghi. A day trip includes swimming, snorkelling and lunch. It is a good day alone, because you join a group. Choose a small group, since some big boats are very crowded.",
+   "do": [
+    {
+     "t": "Three island boat",
+     "x": "About ₫550,000 to ₫750,000 with lunch and gear, usually 8:00 to 16:00."
+    },
+    {
+     "t": "Try a dive",
+     "x": "Two beginner dives cost about US$110 with a dive school. Ask about the group size and your insurance."
+    }
+   ],
+   "eat": [],
+   "story": "Divers who write about these waters say the coral is healthy in places. Big fish are rare after years of heavy fishing, and visibility is often only a few metres. Part of the reef by one island was damaged when a resort pier was built. Come for the colours of the sea, not for a perfect reef.",
+   "best": "A calm day from December to April",
+   "tip": "Take seasickness pills, sun cream and small notes for tips. A speedboat costs more but has more time at the islands.",
+   "skip": "You can say no to extra fishing and paid photo stops.",
+   "getThere": "Most tours pick you up from hotels in Duong Dong and drive to An Thoi. Book with your hotel or a known company and get the price in writing.",
+   "hours": "Usually about 8:00-16:00",
+   "closed": "Trips are cancelled in rough sea",
+   "closedDays": [],
+   "price": "About ₫550,000 to ₫1,300,000 for a day trip",
+   "time": "one full day",
+   "warn": "There is no decompression chamber on Phu Quoc, so dive carefully and do not fly the same day.",
+   "why": "The sea is calmest and clearest in the dry season",
+   "sources": [
+    {
+     "title": "Let's Fly Travel: giá tour đảo Phú Quốc",
+     "url": "https://letsflytravel.vn/bang-gia-tour-dao-phu-quoc",
+     "lang": "vi"
+    },
+    {
+     "title": "Phu Quoc Island Guide: scuba diving",
+     "url": "https://phuquocislandguide.com/things-to-do/scuba-diving/",
+     "lang": "en"
+    },
+    {
+     "title": "מזרחניק: פו קוק",
+     "url": "https://mizrahnik.co.il/destination/phu-quoc/",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://letsflytravel.vn/bang-gia-tour-dao-phu-quoc",
+    "title": "Let's Fly Travel: giá tour đảo Phú Quốc"
+   }
+  },
+  {
+   "id": "phu-quoc-long-beach",
+   "en": "Long Beach",
+   "he": "לונג ביץ׳",
+   "local": "Bãi Trường",
+   "ll": [
+    10.1814,
+    103.967
+   ],
+   "address": "Bãi Trường, Trần Hưng Đạo, Phú Quốc",
+   "art": "sea",
+   "cats": [
+    "sea"
+   ],
+   "rank": 8,
+   "fame": 4,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": 0,
+   "short": "The long sunset beach next to town",
+   "desc": "A very long strip of sand on the west coast, with hotels, beach bars, massage sellers and great sunsets. It is the easy beach if you sleep near Duong Dong. Hotels stand in a row in front of much of it, so you sometimes need to look for the alley that leads to the sand.",
+   "do": [
+    {
+     "t": "Sunset with a drink",
+     "x": "Sit at a beach bar from about 17:00. Many are open to people who do not stay in the hotel."
+    },
+    {
+     "t": "Find the public part",
+     "x": "Sonasea has a long public walkway by the sea, south of town."
+    }
+   ],
+   "eat": [],
+   "story": "The old airport of Duong Dong was right behind this coast, and its runway is now used as an ordinary road. The island grew so fast since then that hotels now line the shore. A visitor in January 2026 was even stopped by a guard while walking through a resort to get back to the road.",
+   "best": "Late afternoon in the dry months",
+   "tip": "It is fine to say no, thank you, to sellers once and look away.",
+   "skip": "Not for you if you want wide, empty, very clear water. From May to October, expect waves and rubbish here.",
+   "getThere": "The north end is a short walk or ride from Duong Dong. Grab takes you to any part of it.",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, sunbeds often with a drink",
+   "time": "2 to 3 hours",
+   "warn": null,
+   "why": "The sea is calm and the sunsets are clear from December to April",
+   "sources": [
+    {
+     "title": "Future Southeast Asia: Phu Quoc trip report 2026",
+     "url": "https://futuresoutheastasia.com/phu-quoc-trip-report-2026/",
+     "lang": "en"
+    },
+    {
+     "title": "למטייל: פו קוק",
+     "url": "https://www.lametayel.co.il/pois/gwere",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://futuresoutheastasia.com/phu-quoc-trip-report-2026/",
+    "title": "Future Southeast Asia: Phu Quoc trip report 2026"
+   }
+  },
+  {
+   "id": "phu-quoc-coconut-prison",
+   "en": "Phu Quoc Prison museum (Coconut Prison)",
+   "he": "מוזיאון כלא הקוקוס",
+   "local": "Di tích Nhà tù Phú Quốc",
+   "ll": [
+    10.0444,
+    104.018
+   ],
+   "address": "350 Nguyễn Văn Cừ, An Thới, Phú Quốc",
+   "art": "museum",
+   "cats": [
+    "history",
+    "museum"
+   ],
+   "rank": 9,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": 0,
+   "short": "A war prison camp, hard to see and important",
+   "desc": "A former prison camp with barbed wire, watchtowers, rebuilt cells and an escape tunnel. Life size figures show how prisoners were treated, and some scenes are hard. It gives real history to an island of resorts. Entry is free. If violent scenes upset you, walk the grounds and pass the rooms you do not want to see.",
+   "do": [
+    {
+     "t": "See the escape tunnel",
+     "x": "A rebuilt tunnel of about 25 metres is near cell 14. It is very low and narrow."
+    },
+    {
+     "t": "Take a guide",
+     "x": "A guide or audio tour costs about ₫100,000 to ₫200,000 and explains who was held here and why."
+    }
+   ],
+   "eat": [],
+   "story": "The French first used this place as a prison, and it was made much larger in the 1960s. At its peak it held up to 40,000 people, and about 4,000 died here. In May 1969 a group of prisoners escaped through a tunnel that they had dug with very simple tools. The camp closed in 1975.",
+   "best": "Before 10:00, while it is cooler",
+   "tip": "It closes for lunch. Do not buy a ticket online, because entry is free.",
+   "skip": null,
+   "getThere": "It is on the main road in An Thoi, about 25 minutes by car from Duong Dong. Use Grab, and add it to your cable car day, a few minutes away.",
+   "hours": "About 7:30-11:00 and 13:30-17:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "1 to 1.5 hours",
+   "warn": "The scenes show torture and can be very upsetting.",
+   "why": null,
+   "sources": [
+    {
+     "title": "Bảo tàng Nhà tù Phú Quốc",
+     "url": "https://www.vietnamtourism.com/vi/bao-tang-nha-tu-phu-quoc-nha-lao-cay-dua-lich-su-nhung-gi",
+     "lang": "vi"
+    },
+    {
+     "title": "gotravel: האי פוקוק",
+     "url": "https://www.gotravel.co.il/travel/?p=1509",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.vietnamtourism.com/vi/bao-tang-nha-tu-phu-quoc-nha-lao-cay-dua-lich-su-nhung-gi",
+    "title": "Bảo tàng Nhà tù Phú Quốc"
+   }
+  },
+  {
+   "id": "phu-quoc-rach-vem",
+   "en": "Rach Vem, the starfish beach",
+   "he": "ראץ׳ וום, חוף כוכבי הים",
+   "local": "Làng chài Rạch Vẹm",
+   "ll": [
+    10.3654,
+    103.9329
+   ],
+   "address": "Làng chài Rạch Vẹm, Gành Dầu, Phú Quốc",
+   "art": "village",
+   "cats": [
+    "sea",
+    "village"
+   ],
+   "rank": 10,
+   "fame": 3,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "rain": false,
+   "quiet": false,
+   "free": true,
+   "amount": 0,
+   "short": "Red starfish in shallow water by a fishing village",
+   "desc": "A fishing village on the north coast with stilt houses, floating seafood restaurants and very shallow clear water where red starfish lie. The road at the end is rough and there is little shade. Visitors disagree: some love it, and others find a small, littered beach. Go only if the starfish really matter to you.",
+   "do": [
+    {
+     "t": "Look, do not touch",
+     "x": "Photograph the starfish under water. Out of the water they can die."
+    },
+    {
+     "t": "Walk the wooden paths",
+     "x": "See the stilt houses and fish farms. The boards can be slippery."
+    }
+   ],
+   "eat": [],
+   "story": "This was a working fishing village long before it appeared on social media, and people still live from crabs and shrimp. Photos made it popular, and some visitors began to lift starfish out of the sea for pictures. That is why guides now ask you to leave them where they are.",
+   "best": "A calm morning",
+   "tip": "Agree the price of boats and platforms first. Some visitors were asked ₫500,000 and got it down to ₫200,000.",
+   "skip": "Do not go in wind or rain, when you cannot see much in the water.",
+   "getThere": "There is no bus. It is about 20 to 25 kilometres north of Duong Dong. Hire a car with driver from about ₫650,000 a day, and let the driver wait.",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, boats and sunbeds cost extra",
+   "time": "2 to 3 hours",
+   "warn": "Do not ride back after dark on these rural roads.",
+   "why": "Calm dry weather keeps the water clear enough to see",
+   "sources": [
+    {
+     "title": "Rach Vem: guide to the starfish village",
+     "url": "https://www.vietnamtourism.com/en/rach-vem-starfish-beach-phu-quoc-a-guide-to-the-starfish",
+     "lang": "en"
+    },
+    {
+     "title": "mako: פו קוק",
+     "url": "https://www.mako.co.il/travel-world/Article-1163121c4f73f91026.htm",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.vietnamtourism.com/en/rach-vem-starfish-beach-phu-quoc-a-guide-to-the-starfish",
+    "title": "Rach Vem: guide to the starfish village"
+   }
+  },
+  {
+   "id": "phu-quoc-ho-quoc-pagoda",
+   "en": "Ho Quoc Pagoda",
+   "he": "פגודת הו קווק",
+   "local": "Chùa Hộ Quốc",
+   "ll": [
+    10.1101,
+    104.0289
+   ],
+   "address": "Chùa Hộ Quốc, Dương Tơ, Phú Quốc",
+   "art": "palace",
+   "cats": [
+    "temple"
+   ],
+   "rank": 11,
+   "fame": 3,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "amount": 0,
+   "short": "A calm temple on a hill facing the sea",
+   "desc": "A large Buddhist temple with wide stairs carved with dragons, a tall white statue of the goddess of mercy and terraces that look at the sea. It is calm and beautiful, especially early in the day. It suits you if you want one quiet hour between beaches. Cover your shoulders and knees.",
+   "do": [
+    {
+     "t": "Climb to the main hall",
+     "x": "Go up slowly past the gate and the dragons, then turn around for the view."
+    },
+    {
+     "t": "Sit on a terrace",
+     "x": "Find a shady bench facing the sea. Speak quietly, because people pray here."
+    }
+   ],
+   "eat": [],
+   "story": "It looks old, but it opened only in 2012. It follows Truc Lam, a Vietnamese school of Zen Buddhism. It goes back to a king of the 13th century who left the throne to become a monk. The builders chose the hill so that the temple looks out to sea, with green mountain behind it.",
+   "best": "Early morning on a clear day",
+   "tip": "Wear shoes that are easy to take off. Skirts to borrow are sometimes at the entrance.",
+   "skip": null,
+   "getThere": "It is on the south east coast, 40 to 50 minutes by Grab from Duong Dong and 10 to 20 minutes from Sao Beach. Arrange the ride back before you go up.",
+   "hours": "About 6:00-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, donations welcome",
+   "time": "1 hour",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Local Vietnam: Ho Quoc Pagoda",
+     "url": "https://localvietnam.com/phu-quoc/ho-quoc-pagoda/",
+     "lang": "en"
+    },
+    {
+     "title": "gotravel: האי פוקוק",
+     "url": "https://www.gotravel.co.il/travel/?p=1509",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://localvietnam.com/phu-quoc/ho-quoc-pagoda/",
+    "title": "Local Vietnam: Ho Quoc Pagoda"
+   }
+  },
+  {
+   "id": "phu-quoc-fish-sauce",
+   "en": "Khai Hoan fish sauce house",
+   "he": "בית רוטב הדגים Khai Hoan",
+   "local": "Nhà thùng nước mắm Khải Hoàn",
+   "ll": [
+    10.2198,
+    103.9716
+   ],
+   "address": "11 Hùng Vương, Dương Đông, Phú Quốc",
+   "art": "museum",
+   "cats": [
+    "food",
+    "workshop"
+   ],
+   "rank": 12,
+   "fame": 2,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "rain": true,
+   "quiet": true,
+   "free": true,
+   "amount": 0,
+   "short": "Giant wooden barrels where the island's sauce ages",
+   "desc": "A working fish sauce house in town. Under one roof stand huge wooden barrels of anchovies and salt, and the smell is very strong. You can usually walk in, look and taste in the shop. It is short, free and a good choice on a rainy hour. Some visitors got a tour in English, and others got none.",
+   "do": [
+    {
+     "t": "Look into the barrel hall",
+     "x": "Ask politely at the shop. The barrels are taller than a person."
+    },
+    {
+     "t": "Taste two strengths",
+     "x": "The number on the bottle, such as 43 or 45, shows protein strength. Compare them."
+    }
+   ],
+   "eat": [],
+   "story": "Anchovies are mixed with sea salt, about three parts fish to one part salt, sometimes already on the boat. The mix is pressed down in wooden barrels with bamboo and weights and left for about 12 to 15 months. Only then the sauce is drawn off and filtered. Many families on the island have done this for generations.",
+   "best": "In the morning, or when it rains",
+   "tip": "Airlines do not allow fish sauce in hand luggage, and often not in checked bags without special packing. Ask before you buy.",
+   "skip": "If strong smells make you sick, leave it out.",
+   "getThere": "It is on Hung Vuong street in Duong Dong, a few minutes by Grab from the night market.",
+   "hours": "About 7:00-19:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free",
+   "time": "30 minutes",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "Sun Paradise Land: nhà thùng nước mắm Phú Quốc",
+     "url": "https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/trai-nghiem-lam-nuoc-mam-phu-quoc-quy-trinh-va-cac-nha-thung-noi-tieng-39935",
+     "lang": "vi"
+    },
+    {
+     "title": "gotravel: האי פוקוק",
+     "url": "https://www.gotravel.co.il/travel/?p=1509",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/trai-nghiem-lam-nuoc-mam-phu-quoc-quy-trinh-va-cac-nha-thung-noi-tieng-39935",
+    "title": "Sun Paradise Land: nhà thùng nước mắm Phú Quốc"
+   }
+  },
+  {
+   "id": "phu-quoc-ong-lang",
+   "en": "Ong Lang Beach",
+   "he": "חוף אונג לאנג",
+   "local": "Bãi Ông Lang",
+   "ll": [
+    10.2699,
+    103.9272
+   ],
+   "address": "Bãi Ông Lang, Cửa Dương, Phú Quốc",
+   "art": "sea",
+   "cats": [
+    "sea"
+   ],
+   "rank": 13,
+   "fame": 2,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "amount": 0,
+   "short": "Quiet coves and soft sunsets north of town",
+   "desc": "A beach of about 1.5 kilometres, cut into small coves by rocks, with low resorts and family restaurants behind it. The sand is coarser than in the south and the water is shallow and calm in the dry season. It is for reading, swimming and watching the sun go down, not for action.",
+   "do": [
+    {
+     "t": "Choose your cove",
+     "x": "The south end is busiest, the middle is calmer, and the north end is the emptiest."
+    },
+    {
+     "t": "Day pass at a resort",
+     "x": "Sunbeds at Green Bay were about ₫180,000 a few years ago. Ask today's price."
+    }
+   ],
+   "eat": [],
+   "story": "While the south of Phu Quoc fills with towers and cranes, this stretch of the west coast still has low buildings and trees behind the sand. Some resorts block the direct way in, so people enter through a restaurant and then walk along the water.",
+   "best": "Before 9:00 or after 16:00 on a weekday",
+   "tip": "Wear sandals on the rocks. At low tide the water can be far from the shore.",
+   "skip": "Not for you if you need shops, cafes and people around you all day.",
+   "getThere": "It is about 6 kilometres north of Duong Dong. There is no bus. A Grab car takes 15 to 20 minutes, about ₫100,000 to ₫150,000.",
+   "hours": "Open all day",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free, sunbeds often need a minimum order",
+   "time": "2 to 4 hours",
+   "warn": null,
+   "why": "November to March is dry, with calm water",
+   "sources": [
+    {
+     "title": "Ong Lang Beach: a quiet west-coast shore",
+     "url": "https://www.vietnamtourism.com/en/ong-lang-beach-a-quiet-west-coast-shore-on-phu-quoc",
+     "lang": "en"
+    },
+    {
+     "title": "למטייל: פו קוק",
+     "url": "https://www.lametayel.co.il/pois/gwere",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://www.vietnamtourism.com/en/ong-lang-beach-a-quiet-west-coast-shore-on-phu-quoc",
+    "title": "Ong Lang Beach: a quiet west-coast shore"
+   }
+  },
+  {
+   "id": "phu-quoc-ham-ninh",
+   "en": "Ham Ninh fishing village",
+   "he": "כפר הדייגים האם נין",
+   "local": "Làng chài Hàm Ninh",
+   "ll": [
+    10.1809,
+    104.0485
+   ],
+   "address": "Làng chài Hàm Ninh, Hàm Ninh, Phú Quốc",
+   "art": "village",
+   "cats": [
+    "village",
+    "food"
+   ],
+   "rank": 14,
+   "fame": 2,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "amount": 0,
+   "short": "Crab lunch over the water on the east coast",
+   "desc": "A simple village on the east coast where restaurants stand on stilts over the sea. People come for crab and herring salad. It is not pretty in every corner, and some visitors find it dirty or dull. It is for you if you want to see ordinary island life and eat fresh seafood.",
+   "do": [
+    {
+     "t": "Lunch over the water",
+     "x": "Choose a place that shows the price per kilo, and pick your seafood alive."
+    },
+    {
+     "t": "Walk along the shore",
+     "x": "Look at the boats and drying fish. The old long pier may be broken, so check before you step on it."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Flower crab",
+     "local": "ghẹ",
+     "x": "The village is known for it, usually steamed and eaten with salt, pepper and lime."
+    }
+   ],
+   "story": "Ham Ninh began as empty coast where people from elsewhere settled. They lived from the sea, especially from sea cucumbers and from pearls. The village became one of the main places that supplied seafood to the rest of the island.",
+   "best": "Early morning for the light, or a late lunch",
+   "tip": "Taxis back are hard to find, so ask your driver to wait.",
+   "skip": "Do not come for a nice beach, because there is none here.",
+   "getThere": "It is 20 to 30 minutes by car or Grab from Duong Dong. Combine it with Ho Quoc Pagoda and Sao Beach on one day with a driver.",
+   "hours": "Daytime and early evening",
+   "closed": null,
+   "closedDays": [],
+   "price": "Free to visit, pay for food",
+   "time": "1 to 2 hours",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "VinWonders: làng chài Hàm Ninh",
+     "url": "https://vinwonders.com/vi/wonderpedia/news/lang-chai-ham-ninh-phu-quoc/",
+     "lang": "vi"
+    },
+    {
+     "title": "gotravel: האי פוקוק",
+     "url": "https://www.gotravel.co.il/travel/?p=1509",
+     "lang": "he"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://vinwonders.com/vi/wonderpedia/news/lang-chai-ham-ninh-phu-quoc/",
+    "title": "VinWonders: làng chài Hàm Ninh"
+   }
+  },
+  {
+   "id": "ha-tien-town",
+   "en": "Ha Tien town, tombs and cave temple",
+   "he": "העיירה הא טיאן, הקברים ומקדש המערה",
+   "local": "Hà Tiên: Lăng Mạc Cửu, Thạch Động",
+   "ll": [
+    10.3855,
+    104.4832
+   ],
+   "address": "Lăng Mạc Cửu, phường Hà Tiên, An Giang",
+   "art": "village",
+   "cats": [
+    "city",
+    "history"
+   ],
+   "rank": 15,
+   "fame": 2,
+   "fit": 4,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "amount": 0,
+   "short": "A slow river town with old tombs and markets",
+   "desc": "A small town on the mainland, close to Cambodia, about an hour and a quarter by boat from Phu Quoc. See the hillside tombs of the Mac family, the morning market, the cave temple of Thach Dong and Mui Nai beach. It is cheap and local, with few foreign visitors. Stay one night.",
+   "do": [
+    {
+     "t": "Climb to the tombs",
+     "x": "The Mac Cuu tombs sit in a shady wood above town. Entry is free and it takes about an hour."
+    },
+    {
+     "t": "Visit Thach Dong cave",
+     "x": "A temple inside a limestone hill, about 5 kilometres out. Entry is a small fee, about ₫20,000."
+    },
+    {
+     "t": "Night market",
+     "x": "It opens from about 18:00, with snacks and seafood. Ask the price first."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Coconut curry fish noodles",
+     "local": "bún kèn",
+     "x": "The local breakfast, at the market, about ₫25,000 to ₫50,000."
+    }
+   ],
+   "story": "Mac Cuu, who came from China, founded a port here in the late 17th century, and his family ran the area for generations. Thach Dong cave has a sad memorial too: people who hid near it were killed in a border raid from Cambodia in 1978. The town is quiet and safe today.",
+   "best": "Dry months, with the tombs late in the afternoon",
+   "tip": "Bring cash and your passport for the boat. Ask which pier your ticket uses.",
+   "skip": "With only a few days, and if you want beaches, leave out the town.",
+   "getThere": "From Phu Quoc take a fast boat from Bai Vong or the port on your ticket, about 1 hour 15 minutes. From Ho Chi Minh City a sleeper bus takes about 8 to 9 hours.",
+   "hours": "Open all day, the cave about 6:00-18:00",
+   "closed": null,
+   "closedDays": [],
+   "price": "Tombs free, cave about ₫20,000",
+   "time": "1 to 2 days",
+   "warn": null,
+   "why": null,
+   "sources": [
+    {
+     "title": "VnExpress: ăn chơi ở Hà Tiên",
+     "url": "https://vnexpress.net/an-choi-o-ha-tien-4506227.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Local Vietnam: Ha Tien",
+     "url": "https://localvietnam.com/mekong-delta/kien-giang/ha-tien/",
+     "lang": "en"
+    },
+    {
+     "title": "Cẩm nang du lịch Hà Tiên 2026",
+     "url": "https://www.vietnamtourism.com/vi/cam-nang-du-lich-ha-tien-2026-cach-en-xem-gi-o-au-va-khi-nao",
+     "lang": "vi"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": "second",
+    "url": "https://vnexpress.net/an-choi-o-ha-tien-4506227.html",
+    "title": "VnExpress: ăn chơi ở Hà Tiên"
+   }
+  },
+  {
+   "id": "phu-quoc-nam-du",
+   "en": "Nam Du islands",
+   "he": "איי נאם דו",
+   "local": "Quần đảo Nam Du",
+   "ll": [
+    9.6827,
+    104.353
+   ],
+   "address": "Củ Tron, đặc khu Kiên Hải, An Giang",
+   "art": "sea",
+   "cats": [
+    "sea"
+   ],
+   "rank": 16,
+   "fame": 1,
+   "fit": 3,
+   "months": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "rain": false,
+   "quiet": true,
+   "free": true,
+   "amount": 0,
+   "short": "Small simple islands with few foreign visitors",
+   "desc": "A group of small islands south east of Phu Quoc, with fishing villages, a lighthouse, clear coves and cheap guesthouses. Vietnamese travellers know it, but few foreigners go. Come if you want two quiet days and do not need English or comforts. Boats depend on the weather, so keep a spare day.",
+   "do": [
+    {
+     "t": "Boat around the islets",
+     "x": "A day boat costs about ₫200,000 to ₫300,000, with swimming and snorkelling."
+    },
+    {
+     "t": "Walk to the lighthouse",
+     "x": "It stands about 300 metres high on the main island and looks over the other islands."
+    }
+   ],
+   "eat": [
+    {
+     "name": "Grilled sea urchin",
+     "local": "nhum nướng",
+     "x": "A local favourite, often grilled with spring onion and peanuts. Ask the price first."
+    }
+   ],
+   "story": "Life on these islands turns around fishing, and you see cages for farming fish in the bays. The islands lie far enough out that storms and waves decide the timetable. That is one reason why they stayed simple while Phu Quoc filled with resorts.",
+   "best": "December to March, on calm days",
+   "tip": "Take cash and your passport. Ask your guesthouse to meet the boat.",
+   "skip": "Do not go in the rainy season, or if you have a flight the next day.",
+   "getThere": "Fast boats run from Phu Quoc (Bai Vong), about 1.5 hours and about ₫200,000 to ₫260,000, or from Rach Gia, about 2.5 hours and about ₫330,000. Not every day has a boat.",
+   "hours": "Always open",
+   "closed": "Boats stop in rough sea",
+   "closedDays": [],
+   "price": "No entry fee, room about ₫300,000 to ₫500,000",
+   "time": "2 days",
+   "warn": null,
+   "why": "Calm seas make the boats reliable",
+   "sources": [
+    {
+     "title": "VnExpress: cẩm nang du lịch Nam Du",
+     "url": "https://vnexpress.net/cam-nang-du-lich-nam-du-4764453.html",
+     "lang": "vi"
+    },
+    {
+     "title": "Rạch Giá - Nam Du",
+     "url": "https://www.vietnamtourism.com/en/transport/rach-gia-nam-du",
+     "lang": "en"
+    }
+   ],
+   "checked": {
+    "d": "2026-12-26",
+    "by": null,
+    "url": "https://vnexpress.net/cam-nang-du-lich-nam-du-4764453.html",
+    "title": "VnExpress: cẩm nang du lịch Nam Du"
+   }
+  }
+ ]
+}
